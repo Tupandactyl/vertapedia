@@ -5,7 +5,12 @@ on:
     - cron: "2,32,47 * * * *"
     - cron: "17 1-5,7-11,13-17,19-23 * * *"
     - cron: "17 */6 * * *"   # 기존 관리자 동기화 주기
-  workflow_dispatch:          # Actions 탭에서 바로 돌리기
+  workflow_dispatch:
+    inputs:
+      check_sheets:
+        description: 시트 변경과 대기 시간 확인 (해제하면 즉시 배포)
+        type: boolean
+        default: false
   push:
     branches: [main]
 
@@ -20,6 +25,9 @@ concurrency:
 
 jobs:
   build:
+    permissions:
+      contents: read
+      actions: write
     outputs:
       deploy: ${{ steps.plan.outputs.deploy }}
       digest: ${{ steps.plan.outputs.digest }}
@@ -43,7 +51,15 @@ jobs:
           key: sheets-v1-${{ github.run_id }}-${{ github.run_attempt }}-pending
           restore-keys: sheets-v1-
       - id: plan
+        env:
+          CHECK_SHEETS: ${{ inputs.check_sheets }}
         run: python scripts/sheet_deploy.py
+      - name: 최초 감지 시 후속 점검 예약
+        if: steps.plan.outputs.wake != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SINCE: ${{ steps.plan.outputs.wake }}
+        run: gh workflow run sheet-followup.yml --repo "$GITHUB_REPOSITORY" --ref main -f since="$SINCE"
       - uses: actions/cache/save@v4
         if: steps.plan.outputs.changed == 'true'
         with:

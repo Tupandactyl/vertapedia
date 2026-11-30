@@ -24,10 +24,11 @@ if __name__ == "__main__":
         digest.update(hashlib.sha256(Path(f"data/{name}.json").read_bytes()).digest())
     fingerprint = digest.hexdigest()
     state = json.loads(STATE.read_text()) if STATE.exists() else {}
-    deploy, pending = decide(state, fingerprint, os.environ["GITHUB_SHA"],
-                             os.environ["GITHUB_EVENT_NAME"] == "schedule", int(time.time()))
+    check_sheets = os.environ["GITHUB_EVENT_NAME"] == "schedule" or os.environ.get("CHECK_SHEETS") == "true"
+    deploy, pending = decide(state, fingerprint, os.environ["GITHUB_SHA"], check_sheets, int(time.time()))
+    wake = pending["since"] if "since" in pending and "since" not in state else ""
     if state != pending:
         STATE.write_text(json.dumps(pending))
     with open(os.environ["GITHUB_OUTPUT"], "a") as output:
         print(f"deploy={str(deploy).lower()}", f"changed={str(state != pending).lower()}",
-              f"digest={fingerprint}", sep="\n", file=output)
+              f"digest={fingerprint}", f"wake={wake}", sep="\n", file=output)

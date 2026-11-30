@@ -1,0 +1,31 @@
+name: 시트 변경 한 시간 뒤 재확인
+on:
+  workflow_dispatch:
+    inputs:
+      since:
+        description: 최초 감지 시각 (Unix 초)
+        required: true
+        type: string
+
+permissions:
+  actions: write
+
+jobs:
+  recheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - name: 최초 감지 후 한 시간까지 대기
+        env:
+          SINCE: ${{ inputs.since }}
+        run: |
+          python - <<'PY'
+          import os
+          import time
+          since = int(os.environ["SINCE"])
+          time.sleep(max(0, min(3600, since + 3600 - time.time())))
+          PY
+      - name: 현재 시트와 마지막 배포 대조
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run build.yml --repo "$GITHUB_REPOSITORY" --ref main -f check_sheets=true
