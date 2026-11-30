@@ -10,9 +10,10 @@
 - data/name_aliases.json {학명: [번역문에 쓰인 다른 표기]}: 지침과 다르게 쓴 표기를 함께 바꾸게 한다.
 """
 import re
+import unicodedata
 
 # (받침 있을 때, 받침 없을 때). 긴 것부터 찾는다
-PAIRS = [("이었다", "였다"), ("이라고", "라고"), ("이라는", "라는"), ("이라", "라"), ("이다", "다"), ("이며", "며"), ("이고", "고"), ("이나", "나"),
+PAIRS = [("이지만", "지만"), ("으로서", "로서"), ("으로써", "로써"), ("으로는", "로는"), ("으로도", "로도"), ("이었다", "였다"), ("이라고", "라고"), ("이라는", "라는"), ("이라", "라"), ("이다", "다"), ("이며", "며"), ("이고", "고"), ("이나", "나"),
          ("으로", "로"), ("은", "는"), ("이", "가"), ("을", "를"), ("과", "와")]
 ROWS = {x: p for p in PAIRS for x in p}
 JOSA = sorted(set(ROWS) | {"의", "에", "도", "만", "에서", "에게", "보다", "처럼", "까지", "부터", "류", "들"}, key=len, reverse=True)
@@ -35,8 +36,8 @@ def fit(josa, new):
     if not pair:
         return josa
     b = batchim(new)
-    if josa in ("으로", "로"):
-        return "로" if b in (None, 8) else "으로"
+    if pair[0].startswith("으로"):
+        return pair[1] if b in (None, 8) else pair[0]
     return pair[1] if b is None else pair[0]
 
 
@@ -84,6 +85,79 @@ def apply(text, wanted):
     return out
 
 
+# 번역 시점에 국명이 없었던 종. 학명과 영명이 함께 적힌 자리에서만 종을 식별한다.
+BINOMIAL = re.compile(r"\*([A-Z](?:[a-z]+|\.) [a-z-]+)\*")
+PAREN = re.compile(r"\(([^()*]+)\)")
+PARTICLE = re.compile(r"(?:" + "|".join(JOSA) + r")(?![가-힣])")
+
+
+def unaccented(text):
+    return "".join(c for c in unicodedata.normalize("NFD", text.casefold()) if not unicodedata.combining(c))
+
+
+class SpeciesMentions:
+    def __init__(self, species):
+        self.by_sci = {}
+        self.short = {}
+        for t in species:
+            sci = t["sci"]
+            self.by_sci[sci] = t
+            genus, _, epithet = sci.partition(" ")
+            self.short.setdefault(genus[0] + ". " + epithet, []).append(t)
+
+    def apply(self, text, subject, title, lead=False):
+        spans = []
+        for m in BINOMIAL.finditer(text):
+            sci = m[1]
+            options = self.short.get(sci, []) if ". " in sci else [self.by_sci.get(sci)]
+            matches = []
+            for t in options:
+                if not t:
+                    continue
+                en = t.get("en") or ""
+                # 병기된 학명이 이 문서의 종일 때만 첫머리의 다른 영명도 허용한다.
+                paren = PAREN.match(text, m.end())
+                if paren:
+                    gloss = paren[1]
+                    if (en and gloss.casefold() == en.casefold()) or (
+                        lead and m.start() == 0 and sci == subject and title
+                        and (unaccented(title) in unaccented(gloss) or (en and unaccented(en) in unaccented(gloss)))
+                    ):
+                        matches.append((m.start(), paren.end(), gloss, t))
+                elif en and text[m.end():m.end()+1] == ")" and text[:m.start()].endswith("("):
+                    end = m.start() - 1
+                    start = end - len(en)
+                    if start >= 0 and text[start:end].casefold() == en.casefold() and (
+                        start == 0 or not (text[start-1].isalnum() or text[start-1] in "-'’(")
+                    ):
+                        matches.append((start, m.end()+1, text[start:end], t))
+            # 문장 첫 주어로만 쓰인 해당 종의 학명은 국명이 생기면 국명으로 읽는다.
+            if sci == subject and not matches and (m.start() == 0 or text[:m.start()].endswith(". ")):
+                t = self.by_sci.get(sci)
+                particle = PARTICLE.match(text, m.end())
+                if t and t.get("name") and particle and particle[0] in ("은", "는", "이", "가"):
+                    spans.append((m.start(), particle.end(), t["name"] + fit(particle[0], t["name"])))
+                    continue
+            if len(matches) != 1:
+                continue
+            start, end, gloss, t = matches[0]
+            name = t.get("name")
+            if not name or (spans and start < spans[-1][1]):
+                continue
+            # 학명(영명)이 기존 국명에 이어지는 괄호 속 표기라면 그대로 둔다.
+            if start and text[start-1] in "(*":
+                continue
+            particle = PARTICLE.match(text, end)
+            replacement = f"{name}({gloss}, *{t['sci']}*)"
+            if particle:
+                replacement += fit(particle[0], name)
+                end = particle.end()
+            spans.append((start, end, replacement))
+        for start, end, replacement in reversed(spans):
+            text = text[:start] + replacement + text[end:]
+        return text
+
+
 if __name__ == "__main__":
     w = {"재갈매기": "큰갈매기", "유럽/양벌매": "European honey buzzard", "벌매": "매사촌"}
     for a, b in [("재갈매기는 크다", "큰갈매기는 크다"), ("쇠재갈매기는 크다", "쇠재갈매기는 크다"), ("재갈매기속이다", "재갈매기속이다"),
@@ -92,4 +166,13 @@ if __name__ == "__main__":
                  ("벌매과 재갈매기와", "매사촌과 큰갈매기와"), ("재갈매기류", "큰갈매기류"), ("벌매이다", "매사촌이다")]:
         assert apply(a, w) == b, (a, apply(a, w), b)
     assert apply("벌매는", {"벌매": "황새"}) == "황새는" and apply("황새가", {"황새": "벌매"}) == "벌매가"
+    mentions = SpeciesMentions([dict(sci="Abeillia abeillei", en="Emerald-chinned hummingbird", name="녹보석벌새"),
+                               dict(sci="Turdus iliacus", en="Redwing", name="붉은날개지빠귀")])
+    def render(p):
+        return mentions.apply(p, "Abeillia abeillei", "Emerald-chinned hummingbird", True)
+    lead = render("*Abeillia abeillei*(Emerald-chinned hummingbird)은 작다.")
+    assert lead == "녹보석벌새(Emerald-chinned hummingbird, *Abeillia abeillei*)는 작다."
+    assert render(lead) == lead
+    assert render("redwing(*T. iliacus*)이지만") == "붉은날개지빠귀(redwing, *Turdus iliacus*)지만"
+    assert render("옛 학명은 *Abeillia abeillei*이다.") == "옛 학명은 *Abeillia abeillei*이다."
     print("ok")

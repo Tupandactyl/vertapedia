@@ -85,12 +85,12 @@
   }
 
   // 아무 분류군(종·속·과·목 …)까지 가는 자식 번호들
-  function findAny(list, target) {
+  function findAny(list, target, rank) {
     for (var i = 0; i < list.length; i++) {
       var n = list[i];
       if (isLeaf(n)) { if (n[0] === target) return [i]; continue; }
-      if (n[1] === target) return [i];
-      var sub = findAny(n[3], target);
+      if (n[1] === target && n[0] === rank) return [i];
+      var sub = findAny(n[3], target, rank);
       if (sub) return [i].concat(sub);
     }
     return null;
@@ -102,19 +102,19 @@
     if (IDX && IDX_OF === data) return IDX;
     var out = [];
     ["A", "R"].forEach(function (g) {
-      (function walk(list) {
-        list.forEach(function (n) {
+      (function walk(list, path) {
+        list.forEach(function (n, i) {
           if (isLeaf(n)) { out.push({ g: g, r: "sp", sci: n[0], ko: n[1] || "", en: n[2] || "" }); return; }
-          if (n[0] !== "h") out.push({ g: g, r: n[0], sci: n[1], ko: n[2] || "", en: "" });
-          walk(n[3]);
+          if (n[0] !== "h" || n[2]) out.push({ g: g, r: n[0], sci: n[1], ko: n[2] || "", en: "", path: path.concat(i) });
+          walk(n[3], path.concat(i));
         });
-      })(data[g] || []);
+      })(data[g] || [], []);
     });
     out.forEach(function (x) { x.k = (x.ko + "\u0001" + x.sci + "\u0001" + x.en).toLowerCase(); });
     IDX = out; IDX_OF = data;
     return out;
   }
-  var RORD = { o: 0, u: 1, p: 2, f: 3, s: 4, g: 5, sp: 6 };
+  var RORD = { o: 0, u: 1, p: 2, f: 3, s: 4, g: 5, h: 6, sp: 7 };
   function search(data, q) {
     q = q.trim().toLowerCase();
     if (!q) return [];
@@ -216,6 +216,7 @@
       var inp = box.querySelector(".tsearch"), sug = box.querySelector(".tsugg"), list = [], sel = -1;
       var go = function (x) {
         var o2 = {}; for (var k in opts) o2[k] = opts[k];
+        if (x.r === "h" && mode === "phylo") { try { localStorage.setItem(MODE_KEY, "drawer"); } catch (e) {} }
         o2.focus = x; o2.phyloGroup = pg === "X" ? "X" : x.g;
         o2.folded = (opts.folded || []).filter(function (g) { return g !== x.g; });
         window.VTree(box, data, o2);
@@ -338,7 +339,7 @@
     // 찾은 분류군: 조상들을 펴고 그 줄을 표시한다
     var f = opts.focus;
     if (f && tops_by[f.g]) {
-      var p2 = findAny(data[f.g], f.sci);
+      var p2 = f.path || findAny(data[f.g], f.sci, f.r);
       if (p2) {
         var e2 = tops_by[f.g][p2[0]];
         for (var j = 1; j < p2.length; j++) {

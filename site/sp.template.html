@@ -281,7 +281,7 @@ function setPanel(on){
   document.getElementById('tree').hidden=!on;
   const b=document.getElementById('paneltog');b.setAttribute('aria-expanded',String(on));b.querySelector('.arr').textContent=on?'▾':'▸';
   try{localStorage.setItem('vp-panel',on?'open':'closed')}catch(e){}
-  if(on&&!TREE&&!TREE_LOADING){TREE_LOADING=1;fetch('data/tree.json').then(r=>r.json()).then(t=>{TREE=t;drawTree()})}
+  if(on&&!TREE&&!TREE_LOADING){TREE_LOADING=1;fetch('data/tree.json', {cache: 'no-cache'}).then(r=>r.json()).then(t=>{TREE=t;drawTree()})}
   drawTree();
 }
 document.getElementById('paneltog').onclick=()=>setPanel(!OPEN);
@@ -598,7 +598,7 @@ function render(d){
 }
 function load(){
   const sci=decodeURIComponent(location.pathname.split('/').pop().replace(/\.html$/,''));
-  fetch(`sp/${encodeURIComponent(sci)}.json`).then(r=>{if(!r.ok)throw 0;return r.json()}).then(render)
+  fetch(`sp/${encodeURIComponent(sci)}.json`, {cache: 'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(render)
     .catch(()=>{document.getElementById('main').innerHTML=`<p class="empty">“${esc(sci.replace(/_/g,' '))}” 종을 찾지 못했습니다. <a href="find.html">이름 찾기</a>로 돌아가기</p>`});
   scrollTo(0,0);
 }

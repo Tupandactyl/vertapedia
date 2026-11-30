@@ -95,7 +95,7 @@ button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(-
 <script>
 const META=/*META*/null;
 const ST={kos:'한국조류목록 2025',kshr:'한국양서파충류학회 2025',consensus:'편집진 합의',proposal:'편집진 제안',none:'국명 없음',split:'국명 없음',kos_held:'보류종 국명',derived:'과 국명에서 만든 이름'};
-const RK={o:'목',u:'아목',f:'과',g:'속',s:'종'};
+const RK={o:'목',u:'아목',p:'상과',f:'과',sf:'아과',g:'속',h:'아속',s:'종'};
 const esc=t=>String(t==null?'':t).replace(/[<>&"]/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'}[c]));
 let rows=[],g='',q='',limit=60,TREE=null;
 const s=META.stats;
@@ -168,8 +168,8 @@ function render(){
   }).join(''):'<li class="empty">검색 결과 없음 · 학명·영명·초성(ㄷㄹㅁ)으로도 검색</li>';
   document.getElementById('more').hidden=hits.length<=limit;
 }
-fetch('data/tree.json').then(r=>r.json()).then(d=>{TREE=d;if(!key(q))render()});
-fetch('data/names.min.json').then(r=>r.json()).then(d=>{
+fetch('data/tree.json', {cache: 'no-cache'}).then(r=>r.json()).then(d=>{TREE=d;if(!key(q))render()});
+fetch('data/names.min.json', {cache: 'no-cache'}).then(r=>r.json()).then(d=>{
   rows=d.map(r=>Object.assign(r,{_n:key(r[3]),_k:key([r[3],r[2],r[4]].join(' '))+key((r[7]||[]).map(x=>x[1]+x[0]).join('')),
     _w:[r[2],r[4]].join(' ').toLowerCase().split(/[\s\-']+/).filter(Boolean),_c:cho(key(r[3])),
     _a:[...(r[10]||[]).map(x=>key(x[1])),...(r[7]||[]).map(x=>key(x[1]))].filter(Boolean)}));

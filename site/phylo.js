@@ -272,7 +272,7 @@
     var G = opts.group || "A";
     if (!PS[G]) {
       box.innerHTML = '<p class="pnote">분기도를 불러오는 중…</p>';
-      loading[G] = loading[G] || fetch("data/phylo_" + G + ".json").then(function (r) { if (!r.ok) throw r; return r.json(); });
+      loading[G] = loading[G] || fetch("data/phylo_" + G + ".json", {cache: "no-cache"}).then(function (r) { if (!r.ok) throw r; return r.json(); });
       loading[G].then(function (raw) { if (!PS[G]) PS[G] = prepare(raw, tree, G); window.VPhylo(box, tree, opts); })
         .catch(function () { box.innerHTML = '<p class="pnote">분기도 자료를 불러오지 못했습니다.</p>'; });
       return;

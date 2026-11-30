@@ -158,6 +158,7 @@ def subgenus_of(t):
         return None
     return t["subgenus"] if _has_sub(t) else NOSUB
 species = [t for t in names if t["rank"] == "species"]
+species_mentions = ko_names.SpeciesMentions(species)
 linker = Linker(names)
 
 
@@ -257,7 +258,7 @@ def wiki_ko_of(t, wiki):
 
     notes = [n for n in k.get("notes", []) if n.get("type") != "번역 메모"]
     secs = [dict(h=s.get("h"), level=s.get("level") or 2,
-                 paras=[dict(p=link(fix(q["text"])), n=[i + 1 for i, n in enumerate(notes) if n["ref"] == q["ref"]]) for q in s["paras"]])
+                 paras=[dict(p=link(species_mentions.apply(fix(q["text"]), t["sci"], k.get("title"), lead=q["ref"] == "0.0")), n=[i + 1 for i, n in enumerate(notes) if n["ref"] == q["ref"]]) for q in s["paras"]])
             for s in k["sections"]]
     return dict(revision=k.get("revision"), date=k.get("date"), translator=k.get("translator"), sections=secs, skipped=k.get("skipped") or [],
                 renamed=renamed, notes=[dict(type=n["type"], text=fix(n["text"])) for n in notes])
@@ -443,12 +444,18 @@ def emit(g, d, genus=None):
 
 # --- 검색 목록 ---
 rows = []
-for t in names:
-    if t["rank"] not in ("order", "suborder", "family", "genus", "species"):
+search_ranks = {"order": "o", "suborder": "u", "superfamily": "p", "family": "f", "subfamily": "sf",
+                "genus": "g", "subgenus": "h", "species": "s"}
+sheet_orders = {(t["group"], t["sci"]) for t in names if t["rank"] in ("order", "suborder", "superfamily")}
+extra_orders = [t for key, t in orders.items() if key not in sheet_orders]
+extra_subgenera = [dict(t, group=g, rank="subgenus", status="consensus" if t["name"] else "none")
+                   for (g, genus, sci), t in subgens.items()]
+for t in names + extra_orders + extra_subgenera:
+    if t["rank"] not in search_ranks:
         continue
     ssp = [[s["sci"], s.get("ko"), s.get("note")] for s in t.get("subspecies", []) if s.get("ko")]
     fam = families.get((t["group"], t.get("family")))
-    rk = "u" if t["rank"] == "suborder" else t["rank"][0]
+    rk = search_ranks[t["rank"]]
     # 별칭: 북한 동물명·환경부 지정명·국내 관용명(정식 국명과 다를 때만)
     alias = [[label, v] for label, v in (("북한 동물명", t.get("nk")), ("환경부 지정명", t.get("moe")), ("국내 관용명", t.get("trade")))
              if v and v not in ("-", t.get("name"))]

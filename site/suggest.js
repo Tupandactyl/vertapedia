@@ -17,12 +17,12 @@
     }
     return d + (a.length - i) + (b.length - j) <= 1;
   }
-  var RK = { o: "목", u: "아목", f: "과", g: "속", s: "종" };
+  var RK = { o: "목", u: "아목", p: "상과", f: "과", sf: "아과", g: "속", h: "아속", s: "종" };
   var rows = null, loading = null;
   function load() {
     if (rows || loading) return loading;
-    loading = fetch("data/names.min.json").then(function (r) { return r.json(); }).then(function (d) {
-      rows = d.filter(function (r) { return r[1] === "s" || r[1] === "f"; }).map(function (r) {
+    loading = fetch("data/names.min.json", {cache: 'no-cache'}).then(function (r) { return r.json(); }).then(function (d) {
+      rows = d.map(function (r) {
         var al = function (label) { return (r[10] || []).filter(function (x) { return x[0] === label; }).map(function (x) { return key(x[1]); }); };
         var nk = al("북한 동물명"), tr = al("국내 관용명"), mo = al("환경부 지정명"), ss = (r[7] || []).map(function (x) { return key(x[1]); }).filter(Boolean);
         var a = nk.concat(tr, mo, ss).filter(Boolean);
@@ -67,7 +67,8 @@
   }
   var href = function (r) {
     var s = encodeURIComponent(r[2].replace(/ /g, "_"));
-    return r[1] === "f" ? "fam/" + s + ".html" : "sp/" + s + ".html";
+    if (r[1] === "s" || r[1] === "f") return (r[1] === "s" ? "sp/" : "fam/") + s + ".html";
+    return "find.html?q=" + encodeURIComponent(r[2]);
   };
 
   document.addEventListener("DOMContentLoaded", function () {
