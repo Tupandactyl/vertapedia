@@ -37,8 +37,8 @@ class Sheet:
             self.cred.refresh(Request())
         return {"Authorization": "Bearer " + self.cred.token}
 
-    def meta(self):
-        r = requests.get(API + self.id, headers=self._h(), params={"fields": "properties.title,sheets.properties"}, timeout=60)
+    def meta(self, fields="properties.title,sheets.properties"):
+        r = requests.get(API + self.id, headers=self._h(), params={"fields": fields}, timeout=60)
         r.raise_for_status()
         return r.json()
 

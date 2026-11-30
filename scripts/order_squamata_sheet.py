@@ -7,7 +7,7 @@ DATA = Path(__file__).resolve().parents[1] / "data"
 TAB = "과단위 번역"
 
 
-def moves(rows, sheet_id):
+def moves(rows, sheet_id, merges=()):
     order = json.loads((DATA / "phylo/squamata_family_order.json").read_text())
     rank = {family: i for i, family in enumerate(order)}
     aliases = json.loads((DATA / "overrides.json").read_text())["family_alias"]["REPTILIA"]
@@ -55,7 +55,15 @@ def moves(rows, sheet_id):
                                                     "destinationIndex": pos}})
                 blocks.insert(i, blocks.pop(j))
             pos += target[2]
-    return requests
+    if not requests:
+        return []
+    # Order 열은 도마뱀 전체·뱀아목 전체에 걸쳐 각각 세로 병합돼 있다.
+    # 같은 원자적 업데이트 안에서 이 두 범위만 풀었다가 원래 자리에 복원한다.
+    spans = {(min(b[1] for b in blocks) - 1, max(b[1] + b[2] for b in blocks)) for blocks in groups.values()}
+    section_merges = [m for m in merges if m.get("startColumnIndex", 0) == 5
+                      and m["endColumnIndex"] == 6 and (m["startRowIndex"], m["endRowIndex"]) in spans]
+    return ([{"unmergeCells": {"range": m}} for m in section_merges] + requests
+            + [{"mergeCells": {"range": m, "mergeType": "MERGE_ALL"}} for m in section_merges])
 
 
 if __name__ == "__main__":
@@ -64,10 +72,11 @@ if __name__ == "__main__":
     args = parser.parse_args()
     from sheets_api import Sheet
     sheet = Sheet("reptiles")
-    tab_id = next(x["properties"]["sheetId"] for x in sheet.meta()["sheets"] if x["properties"]["title"] == TAB)
+    tab = next(x for x in sheet.meta(fields="sheets(properties,merges)")["sheets"] if x["properties"]["title"] == TAB)
+    tab_id = tab["properties"]["sheetId"]
     rows = sheet.values(TAB)
-    plan = moves(rows, tab_id)
-    print(f"과·아과 묶음 이동 {len(plan)}건")
+    plan = moves(rows, tab_id, tab.get("merges", []))
+    print("과·아과 묶음 이동", sum("moveDimension" in request for request in plan), "건")
     if args.apply and plan:
         if sheet.values(TAB) != rows:
             raise SystemExit("점검 중 시트가 바뀌었다. 다시 실행할 것.")
