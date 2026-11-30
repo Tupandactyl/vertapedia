@@ -1,0 +1,33 @@
+"""Decide when the current sheet-derived site data is ready for deployment."""
+import hashlib
+import json
+import os
+import time
+from pathlib import Path
+
+STATE = Path(".sheet-deploy.json")
+INPUTS = ("names", "review", "conflicts", "kos", "kshr", "rdb")
+
+
+def decide(state, digest, revision, scheduled, now):
+    if not scheduled or state.get("revision") != revision:
+        return True, state
+    if state["digest"] == digest:
+        return False, {k: v for k, v in state.items() if k != "since"}
+    pending = {**state, "since": state.get("since", now)}
+    return now - pending["since"] >= 3600, pending
+
+
+if __name__ == "__main__":
+    digest = hashlib.sha256()
+    for name in INPUTS:
+        digest.update(hashlib.sha256(Path(f"data/{name}.json").read_bytes()).digest())
+    fingerprint = digest.hexdigest()
+    state = json.loads(STATE.read_text()) if STATE.exists() else {}
+    deploy, pending = decide(state, fingerprint, os.environ["GITHUB_SHA"],
+                             os.environ["GITHUB_EVENT_NAME"] == "schedule", int(time.time()))
+    if state != pending:
+        STATE.write_text(json.dumps(pending))
+    with open(os.environ["GITHUB_OUTPUT"], "a") as output:
+        print(f"deploy={str(deploy).lower()}", f"changed={str(state != pending).lower()}",
+              f"digest={fingerprint}", sep="\n", file=output)

@@ -61,6 +61,7 @@ def merged(stem):
         tr["notes"] += d.get("notes", [])
         tr["omit"] += d.get("omit", [])
         tr["date"] = d.get("date") or tr.get("date")
+        tr["translator"] = d.get("translator") or tr.get("translator")
     return tr
 
 
@@ -290,7 +291,7 @@ def check():
         levels = [s.get("level") for s in w.get("sections") or []]
         sections = [dict(h=heads.get(str(i)), en=src["heads"].get(str(i)), level=levels[i] if i < len(levels) else 2,
                          paras=[dict(ref=k, text=ko[k]) for k in refs]) for i, refs in sorted(secs_by.items())]
-        final = dict(sci=sci, title=src["title"], url=src["url"], revision=src["revision"], translator="Claude", date=tr.get("date") or date.today().isoformat(),
+        final = dict(sci=sci, title=src["title"], url=src["url"], revision=src["revision"], translator=tr.get("translator") or "Claude", date=tr.get("date") or date.today().isoformat(),
                      names=names_used(src), sections=sections, skipped=src.get("skipped") or [], notes=notes)
         (FINAL / f.name).write_text(json.dumps(final, ensure_ascii=False, indent=1), encoding="utf-8")
         ok += 1

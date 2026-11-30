@@ -2,7 +2,9 @@ name: 시트 반영과 배포
 
 on:
   schedule:
-    - cron: "17 */6 * * *"   # 6시간마다 (UTC)
+    - cron: "2,32,47 * * * *"
+    - cron: "17 1-5,7-11,13-17,19-23 * * *"
+    - cron: "17 */6 * * *"   # 기존 관리자 동기화 주기
   workflow_dispatch:          # Actions 탭에서 바로 돌리기
   push:
     branches: [main]
@@ -14,10 +16,13 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:
+    outputs:
+      deploy: ${{ steps.plan.outputs.deploy }}
+      digest: ${{ steps.plan.outputs.digest }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -29,25 +34,43 @@ jobs:
       - name: 편집진 시트 내려받기
         run: python scripts/fetch_sheets.py
       - name: 국명 합치기
+        env:
+          PYTHONHASHSEED: "0"
         run: python scripts/import_names.py
+      - uses: actions/cache/restore@v4
+        with:
+          path: .sheet-deploy.json
+          key: sheets-v1-${{ github.run_id }}-${{ github.run_attempt }}-pending
+          restore-keys: sheets-v1-
+      - id: plan
+        run: python scripts/sheet_deploy.py
+      - uses: actions/cache/save@v4
+        if: steps.plan.outputs.changed == 'true'
+        with:
+          path: .sheet-deploy.json
+          key: sheets-v1-${{ github.run_id }}-${{ github.run_attempt }}-pending
       - name: 의견창 관리자 목록 동기화 (시트 편집자)
+        if: steps.plan.outputs.deploy == 'true' || github.event.schedule == '17 */6 * * *'
         continue-on-error: true
         env:
           COMMENTS_SYNC_TOKEN: ${{ secrets.COMMENTS_SYNC_TOKEN }}
           GOOGLE_SHEETS_KEY: ${{ secrets.GOOGLE_SHEETS_KEY }}
         run: python scripts/sync_admins.py
       - name: 페이지 만들기
+        if: steps.plan.outputs.deploy == 'true'
         run: |
           python scripts/build_site.py
           python scripts/build_phylo.py
           python scripts/build_review.py
           rm site/*.template.html
       - uses: actions/upload-pages-artifact@v3
+        if: steps.plan.outputs.deploy == 'true'
         with:
           path: site
 
   deploy:
     needs: build
+    if: needs.build.outputs.deploy == 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -55,3 +78,12 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+      - name: 배포한 시트 상태 저장
+        env:
+          DIGEST: ${{ needs.build.outputs.digest }}
+        run: |
+          python -c 'import json, os; print(json.dumps(dict(digest=os.environ["DIGEST"], revision=os.environ["GITHUB_SHA"])))' > .sheet-deploy.json
+      - uses: actions/cache/save@v4
+        with:
+          path: .sheet-deploy.json
+          key: sheets-v1-${{ github.run_id }}-${{ github.run_attempt }}-deployed

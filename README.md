@@ -29,7 +29,7 @@
 
 ## 자동 갱신
 
-GitHub Actions(`.github/workflows/build.yml`)가 6시간마다 시트를 받아 국명을 다시 합치고 GitHub Pages에 배포한다. 바로 반영하려면 저장소의 Actions 탭 → "시트 반영과 배포" → Run workflow.
+GitHub Actions(`.github/workflows/build.yml`)가 약 15분마다 시트를 확인한다. 사이트에 반영할 변경을 처음 감지한 뒤 1시간이 지나면 다음 점검에서 최신 내용으로 배포한다. 그사이 추가로 편집해도 대기 시간은 늘어나지 않는다. main 푸시와 수동 실행은 바로 배포한다. 바로 반영하려면 저장소의 Actions 탭 → "시트 반영과 배포" → Run workflow.
 
 ## 문서
 
