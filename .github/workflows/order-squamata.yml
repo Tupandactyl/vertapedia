@@ -1,0 +1,24 @@
+name: 유린목 과 단위 시트 정렬
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: order-squamata-sheet
+jobs:
+  order:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: 유린목 과·아과 행 이동 및 검증
+        env:
+          GOOGLE_SHEETS_KEY: ${{ secrets.GOOGLE_SHEETS_KEY }}
+        run: |
+          if [ -z "$GOOGLE_SHEETS_KEY" ]; then
+            echo "::error::GOOGLE_SHEETS_KEY is not configured"
+            exit 1
+          fi
+          python scripts/order_squamata_sheet.py --apply

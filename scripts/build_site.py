@@ -411,6 +411,22 @@ def taxon(rank_map, g, sci):
     return short(x) if x else ({"sci": sci} if sci else None)
 
 
+# 유린목은 공개 분기도에서 각 과의 첫 종이 나타나는 순서로 표시한다.
+# 다른 목의 위치와 같은 과 안의 시트 순서를 유지한다.
+family_order = {f: i for i, f in enumerate(load("phylo/squamata_family_order.json"))}
+
+
+def order_squamates(rows):
+    def family(row):
+        return row["sci"] if row["rank"] == "family" else row.get("family")
+    positions = [i for i, t in enumerate(rows) if t["group"] == "REPTILIA" and family(t) in family_order]
+    ordered = sorted((rows[i] for i in positions), key=lambda t: family_order[family(t)])
+    for i, t in zip(positions, ordered):
+        rows[i] = t
+
+
+order_squamates(species)
+
 # --- 분류군: 내부 마디 [계급, 학명, 국명, 자식들], 종 [학명, 국명, 영명, 사진] ---
 tree = {}
 for t in species:
@@ -450,7 +466,9 @@ sheet_orders = {(t["group"], t["sci"]) for t in names if t["rank"] in ("order", 
 extra_orders = [t for key, t in orders.items() if key not in sheet_orders]
 extra_subgenera = [dict(t, group=g, rank="subgenus", status="consensus" if t["name"] else "none")
                    for (g, genus, sci), t in subgens.items()]
-for t in names + extra_orders + extra_subgenera:
+search_taxa = names + extra_orders + extra_subgenera
+order_squamates(search_taxa)
+for t in search_taxa:
     if t["rank"] not in search_ranks:
         continue
     ssp = [[s["sci"], s.get("ko"), s.get("note")] for s in t.get("subspecies", []) if s.get("ko")]

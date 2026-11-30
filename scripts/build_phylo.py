@@ -177,6 +177,24 @@ def site_rows(G):
         for c in n[3]:
             walk(c, p)
 
+    # 분류군 서랍은 분기도의 과 순서를 따르지만, 가지 회전과 추정 종 배치는
+    # 원래 종 시트의 순서를 써야 한다. 표시 순서가 다시 계통수 입력이 되는 것을 피한다.
+    if G == "R":
+        species = [r["sci"] for r in json.loads((ROOT / "data/names.json").read_text(encoding="utf-8"))
+                   if r["group"] == "REPTILIA" and r["rank"] == "species"]
+        position = {sci: i for i, sci in enumerate(species)}
+
+        def sheet_position(node):
+            if not isinstance(node[3], list):
+                return position[node[0]]
+            children = [(sheet_position(c), c) for c in node[3]]
+            children.sort(key=lambda pair: pair[0])
+            node[3] = [c for _, c in children]
+            return children[0][0]
+
+        for node in t[G]:
+            if node[1] == "Squamata":
+                sheet_position(node)
     for o in t[G]:
         walk(o, {})
     return rows
