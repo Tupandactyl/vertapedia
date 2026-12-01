@@ -106,7 +106,7 @@ def parse_birds_v2026(title, rows):
     """AviList v2026 형식 탭. 과단위 탭은 order·family 행, 나머지는 family·genus·species 행."""
     h = [clean(c) for c in rows[0]]
     col = lambda name: h.index(name) if name in h else None
-    i_rank, i_ord, i_fam = col("RANK"), col("ORDER"), col("FAMILY")
+    i_rank, i_ord, i_fam = 0, col("ORDER"), col("FAMILY")
     i_sci = col("SCIENTIFIC NAME")
     i_en = col("ENGLISH NAME: AVILIST") if col("ENGLISH NAME: AVILIST") is not None else col("English common name(s)")
     i_cons, i_why = col("명칭 제안"), col("해설")
@@ -146,7 +146,11 @@ def parse_birds(path):
         if not rows:
             continue
         h0 = [clean(c) for c in rows[0]]
-        if h0 and h0[0] == "RANK":  # AviList v2026 형식(RANK·ORDER·FAMILY·SCIENTIFIC NAME·영명·명칭 제안·…제안·해설)
+        missing_rank_header = (
+            h0[:4] == [None, "ORDER", "FAMILY", "SCIENTIFIC NAME"]
+            and any(clean(row[0]) in ("family", "genus", "species") for row in rows[1:])
+        )
+        if (h0 and h0[0] == "RANK") or missing_rank_header:  # AviList v2026 형식(RANK·ORDER·FAMILY·SCIENTIFIC NAME·영명·명칭 제안·…제안·해설)
             taxa += parse_birds_v2026(ws.title, rows)
             continue
         if ws.title == "과단위 번역":
