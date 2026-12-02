@@ -26,7 +26,7 @@ concurrency:
 jobs:
   build:
     permissions:
-      contents: read
+      contents: write   # 번역용 시트 사본(sheets 브랜치)
       actions: write
     outputs:
       deploy: ${{ steps.plan.outputs.deploy }}
@@ -54,6 +54,12 @@ jobs:
         env:
           CHECK_SHEETS: ${{ inputs.check_sheets }}
         run: python scripts/sheet_deploy.py
+      - name: 번역용 시트 사본 올리기 (sheets 브랜치, 국명 자료가 바뀌었을 때만)
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DIGEST: ${{ steps.plan.outputs.digest }}
+        run: bash scripts/push_sheets_branch.sh
       - name: 최초 감지 시 후속 점검 예약
         if: steps.plan.outputs.wake != ''
         env:

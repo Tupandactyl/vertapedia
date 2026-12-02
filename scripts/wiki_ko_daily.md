@@ -15,7 +15,9 @@
 ## 2. 준비
 - 시작할 때 `translation_review/LOCK`에 현재 시각을 쓰고, 4단계가 끝나면 지운다.
 - `python scripts/wiki_ko.py status`: 남은 양. 0종이면 끝낸다.
-- `git pull --rebase --autostash`, `python scripts/fetch_sheets.py`, `python scripts/import_names.py`
+- `git pull --rebase --autostash`
+- 최신 시트: `python scripts/fetch_sheets.py`. 구글에 닿지 못하는 환경(클라우드 세션)이면 GitHub Actions가 국명 자료가 바뀔 때마다 올려 두는 sheets 브랜치 사본을 쓴다: `git fetch --depth=1 origin sheets`, `git show FETCH_HEAD:birds.xlsx > data/birds.xlsx`, `git show FETCH_HEAD:reptiles.xlsx > data/reptiles.xlsx`
+- `python scripts/import_names.py`
 - `python scripts/wiki_ko.py next --chars 300000`: 묶음은 `translation_review/batches.json`. 글자 수의 30%는 파충류, 나머지는 조류(각각 시트 순서). 한쪽이 끝나면 다른 쪽이 전부 쓴다.
 
 ## 3. 번역
