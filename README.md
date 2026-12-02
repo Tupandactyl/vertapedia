@@ -41,7 +41,7 @@ GitHub Actions(`.github/workflows/build.yml`)가 약 15분마다 시트를 확�
 ## 사진·설명
 
 - 종 페이지(`sp/학명.html`)는 iNaturalist 연구등급 관찰 사진 가운데 재사용이 허락된 것(CC0, CC BY, CC BY-SA, CC BY-NC, CC BY-NC-SA)만 싣고 촬영자를 밝힌다.
-- 설명은 지금은 영문 위키백과 요약을 그대로 싣는다(CC BY-SA). 한국어 번역은 비용 문제로 미뤄 두었다.
+- 설명은 영문 위키백과 본문을 한국어로 옮겨 싣고(CC BY-SA, `data/wiki_ko/`), 아직 번역하지 않은 종은 영문 요약을 그대로 싣는다. 번역 절차는 `scripts/wiki_ko_daily.md`, 번역 지침은 `scripts/wiki_ko_brief.md`. 2026-12-02부터 조류와 파충류를 두 계정이 나눠 번역한다.
 - eBird·Macaulay Library·Birds of the World는 링크로만 잇는다(재게시 불가).
 - `.github/workflows/media.yml`: 매주 국명이 있는 종의 사진·본문을 갱신하고, 매일 국명이 없는 종을 2,500종씩 채워 `data/media/`에 커밋한다. Actions 탭에서 범위(`named`/`unnamed`/`korean`/`all`)를 골라 바로 돌릴 수도 있다.
 
