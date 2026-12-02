@@ -248,7 +248,7 @@ function descKo(d){
   const skip=k.skipped.length?`<p class="src">번역 생략한 절: ${k.skipped.map(esc).join(', ')}</p>`:'';
   const gen=w.genus_doc?`<div class="notice">종 문서 없음 · <b>속(<i>${esc(w.title)}</i>) 문서</b>로 대신함</div>`:'';
   return `<div class="l-ko">${gen}${body}${skip}<div class="notice">AI(${esc(k.translator || "Claude")}) 번역본으로, 엄밀성을 위해 원본 문서 및 연구논문과의 대조를 권장합니다.${k.renamed&&k.renamed.length?` · 바뀐 국명 반영: ${k.renamed.map(([a,b])=>`${esc(a)} → ${koText(b)}`).join(', ')}`:''}</div>${notes}<p class="src">출처: ${src}${k.revision?` (번역 기준 판 ${k.revision})`:''} · 번역 ${esc(k.translator || "Claude")}${k.date?`, ${esc(k.date)}`:''} · <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ko" target="_blank" rel="noopener">CC BY-SA 4.0</a></p></div>
-  <div class="l-en">${gen}<div class="notice">영문 위키백과 원문 (참고문헌·외부 링크 제외)</div>${w.sections.map(s=>(s.h?`<h${Math.min(s.level+1,5)} lang="en">${esc(s.h)}</h${Math.min(s.level+1,5)}>`:'')+s.paras.map(p=>`<p lang="en">${paraEn(p,d.sci)}</p>`).join('')).join('')}<p class="src">출처: ${src}${w.revision?` (판 ${w.revision})`:''} · <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ko" target="_blank" rel="noopener">CC BY-SA 4.0</a></p></div>`;
+  <div class="l-en">${gen}${w.sections.map(s=>(s.h?`<h${Math.min(s.level+1,5)} lang="en">${esc(s.h)}</h${Math.min(s.level+1,5)}>`:'')+s.paras.map(p=>`<p lang="en">${paraEn(p,d.sci)}</p>`).join('')).join('')}<p class="src">출처: ${src}${w.revision?` (판 ${w.revision})`:''} · <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ko" target="_blank" rel="noopener">CC BY-SA 4.0</a></p></div>`;
 }
 const langTog=()=>`<span class="langtog" role="group" aria-label="설명 언어"><button type="button" data-l="ko" aria-pressed="${DESC_LANG==='ko'}" title="한국어 번역 보기" aria-label="한국어 번역 보기">가</button><button type="button" data-l="en" aria-pressed="${DESC_LANG==='en'}" title="영어 원문 보기" aria-label="영어 원문 보기">A</button></span>`;
 const ST={kos:'한국조류목록 2025',kshr:'한국양서파충류학회 2025',consensus:'편집진 합의',proposal:'편집진 제안',none:'국명 없음',split:'국명 없음',kos_held:'보류종 국명',derived:'과 국명에서 만든 이름'};
@@ -546,7 +546,7 @@ function render(d){
   if(d.kos&&d.kos.category)chips.push(`<span class="chip">${esc(KOS[d.kos.category]||d.kos.category)}</span>`);
   if(d.kr)chips.push(`<span class="chip" title="한국양서파충류학회 2025 수록">${esc(d.kr)}</span>`);
   if(d.type_species)chips.push(`<span class="chip" title="${esc(d.genus&&(d.genus.name||d.genus.sci))}의 모식종">모식종</span>`);
-  if(d.iucn){const c=d.iucn.split(' ')[0];if(IUCN[c]&&c!=='NE')chips.unshift(`<span class="iucn i-${c}" title="IUCN 적색목록 ${IUCN_EN[c]}"><b>${c}</b>${IUCN[c]}</span>`);}
+  if(d.iucn){const c=d.iucn.split(' ')[0];if(IUCN[c]&&c!=='NE')chips.push(`<span class="iucn i-${c}" title="IUCN 적색목록 ${IUCN_EN[c]}"><b>${c}</b>${IUCN[c]}</span>`);}
   const ph=d.photos||[];
   const gal=ph.length?`<div class="gallery">${ph.map((p,i)=>`<figure class="ph${p.src==='commons'?' cm':''}"><a href="${p.src==='commons'?esc(p.page):`https://www.inaturalist.org/${p.obs?`observations/${p.obs}`:`photos/${p.photo}`}`}" target="_blank" rel="noopener"><img src="${esc(p.url.replace('{size}',i===0?'large':'medium'))}" alt="${esc(d.name||d.sci)} 사진 ${i+1}" loading="${i<3?'eager':'lazy'}" onerror="this.closest('figure').remove()"></a><figcaption>${esc(credit(p))}${i===0&&p.place?' · '+esc(p.place):''}</figcaption></figure>`).join('')}</div>
 `
@@ -554,7 +554,7 @@ function render(d){
   const w=d.wiki;
   const body=w&&w.sections?w.sections.map(s=>(s.h?`<h${Math.min(s.level+1,5)} lang="en">${esc(s.h)}</h${Math.min(s.level+1,5)}>`:'')+s.paras.map(p=>`<p lang="en">${para(p,d.sci)}</p>`).join('')).join('')
     :w&&w.extract?`<p lang="en">${esc(w.extract)}</p>`:'';
-  const desc=d.wiki_ko&&w&&w.sections?descKo(d):body?`${w.genus_doc?`<div class="notice">종 문서 없음 · <b>속(<i>${esc(w.title)}</i>) 문서</b>로 대신함</div>`:''}<div class="notice">${w.sections?'영문 위키백과 원문 (참고문헌·외부 링크 제외)'+(w.ko_linked?' · 생물 이름: 버타피디아 국명':''):'영문 위키백과 요약'} · 번역 준비 중</div>${body}<p class="src">출처: <a href="${esc(w.url)}" target="_blank" rel="noopener">Wikipedia, “${esc(w.title)}”</a>${w.revision?` (판 ${w.revision})`:''} · <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ko" target="_blank" rel="noopener">CC BY-SA 4.0</a></p>`
+  const desc=d.wiki_ko&&w&&w.sections?descKo(d):body?`${w.genus_doc?`<div class="notice">종 문서 없음 · <b>속(<i>${esc(w.title)}</i>) 문서</b>로 대신함</div>`:''}${body}<p class="src">출처: <a href="${esc(w.url)}" target="_blank" rel="noopener">Wikipedia, “${esc(w.title)}”</a>${w.revision?` (판 ${w.revision})`:''} · <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ko" target="_blank" rel="noopener">CC BY-SA 4.0</a></p>`
     :`<p class="src">위키백과 문서 없음</p>`;
   const why=d.rationale?`<p class="why"><b>명칭 근거</b>${esc(d.rationale)}</p>`:'';
   const refs=[];
@@ -622,6 +622,24 @@ addEventListener('keydown',e=>{
   const x=e.key==='ArrowLeft'?CUR.prev:e.key==='ArrowRight'?CUR.next:null;
   if(x)go(link(x));
 });
+// 좁은 화면: 옆으로 밀면 이전·다음 종(왼쪽으로 밀면 다음). 지도·분류군 창·입력란·가로로 넘치는 곳에서 시작한 밀기와 세로 스크롤은 무시
+let SW=null;
+addEventListener('touchstart',e=>{
+  SW=null;
+  if(!CUR||!NARROW.matches||e.touches.length!==1)return;
+  const t=e.target;
+  if(t.closest&&t.closest('.navtree,.distwrap,.distmap,input,textarea,select,.vt,[contenteditable]'))return;
+  for(let el=t;el&&el!==document.body;el=el.parentElement)if(el.scrollWidth>el.clientWidth+2&&/auto|scroll/.test(getComputedStyle(el).overflowX))return;
+  SW={x:e.touches[0].clientX,y:e.touches[0].clientY,t:Date.now()};
+},{passive:true});
+addEventListener('touchend',e=>{
+  if(!SW)return;
+  const p=e.changedTouches[0],dx=p.clientX-SW.x,dy=p.clientY-SW.y,dt=Date.now()-SW.t;SW=null;
+  if(dt>700||Math.abs(dx)<Math.max(80,innerWidth*.22)||Math.abs(dy)>Math.abs(dx)*.5)return;
+  if(getSelection&&String(getSelection()).length)return;
+  const x=dx<0?CUR.next:CUR.prev;
+  if(x)go(link(x));
+},{passive:true});
 </script>
 </body>
 </html>
