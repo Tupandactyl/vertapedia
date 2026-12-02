@@ -11,7 +11,7 @@
     python scripts/fetch_media.py --wiki-fix      # 위키 문서가 없거나 속 문서뿐인 종을 옛 학명·영명으로 다시 찾기
     python scripts/fetch_media.py --commons       # iNaturalist 사진이 2장 이하인 종에 위키미디어 커먼즈 자유 이미지(논문 도판·표본 포함) 채우기
 
-위키 문서: data/wiki_overrides.json 에 적은 문서 → iNaturalist 가 걸어 둔 문서 → 학명·옛 학명·영명으로 찾은 문서(wiki_found) 순서.
+위키 문서: data/wiki_overrides.json 에 적은 문서(null 이면 문서 없음) → iNaturalist 가 걸어 둔 문서 → 학명·옛 학명·영명으로 찾은 문서(wiki_found) 순서.
 찾은 문서는 첫머리에 그 종의 학명(또는 옛 학명)과 영명이 함께 있을 때만 받아들인다.
 """
 import argparse
@@ -248,6 +248,8 @@ def wiki_find(t):
 def wiki_for(t, inat_url, old=None):
     """종의 위키 문서: 지정 문서 → iNaturalist 문서 → 찾은 문서 → 전에 찾아 둔 문서"""
     if t["sci"] in OVERRIDES:
+        if not OVERRIDES[t["sci"]]:  # null: 이 종을 다루는 문서가 없다(iNaturalist가 다른 종 문서를 걸어 둔 경우)
+            return None
         w = wiki_full("/wiki/" + OVERRIDES[t["sci"]])
         if w:
             return w
@@ -276,6 +278,12 @@ def wiki_fix(scope):
         m = json.loads(f.read_text(encoding="utf-8")) if f.exists() else dict(sci=t["sci"], fetched=date.today().isoformat(), inat=None, photos=[], wiki=None)
         w = m.get("wiki") or {}
         if t["sci"] in OVERRIDES:
+            if not OVERRIDES[t["sci"]]:
+                if w:
+                    m["wiki"] = None
+                    f.write_text(json.dumps(m, ensure_ascii=False, indent=1), encoding="utf-8")
+                    fixed += 1
+                continue
             new = wiki_full("/wiki/" + OVERRIDES[t["sci"]])
         elif w.get("sections") and not is_genus_doc(w, t["sci"]):
             continue
