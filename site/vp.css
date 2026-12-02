@@ -174,7 +174,8 @@ button.more{border-radius:2px;background:none}
   body.sp #top .hs{display:none}
   body.sp #top.srch .top-in{flex-wrap:wrap;padding-bottom:10px}
   body.sp #top.srch .hs{display:block;order:3;flex:1 0 100%}
-  body.sp .hsbtn{display:inline-block;background:none;border:0;color:var(--side-ink);font-size:19px;line-height:1;padding:0 2px;cursor:pointer}
+  body.sp .hsbtn{display:inline-flex;background:none;border:0;color:var(--side-ink);line-height:1;padding:0 2px;cursor:pointer}
+  body.sp .hsbtn svg{width:22px;height:22px}
   body.sp .top{position:relative}
   body.sp .top nav .rnd .rt{display:none}
   body.sp .top nav .rnd .dice{width:22px;height:22px}
