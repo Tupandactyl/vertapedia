@@ -634,11 +634,18 @@ function sizeBig(w){
   const rest=h.getBoundingClientRect().top+scrollY-f.offsetHeight;
   w.style.setProperty('--bigmax',Math.max(200,Math.round(innerHeight-rest-6))+'px');
 }
-document.addEventListener('click',e=>{const b=e.target.closest('.phzoom');if(!b)return;
-  const w=b.closest('.galwrap'),g=w.querySelector('.gallery'),on=w.classList.toggle('multi');
-  b.textContent=on?'한 장씩 보기':'여러 장 보기';b.setAttribute('aria-pressed',on);g.scrollLeft=0;
+// 고른 보기(여러 장 / 한 장씩)는 이 브라우저에 기억해(localStorage 'vp-photo-multi') 다른 종 문서에서도 그대로 연다
+let MULTI=false;try{MULTI=localStorage.getItem('vp-photo-multi')==='1'}catch(e){}
+function setMulti(w,on){
+  const g=w.querySelector('.gallery'),b=w.querySelector('.phzoom');w.classList.toggle('multi',on);
+  if(b){b.textContent=on?'한 장씩 보기':'여러 장 보기';b.setAttribute('aria-pressed',on)}g.scrollLeft=0;
   if(on)sizeBig(w);else w.style.removeProperty('--bigmax');
-  g.querySelectorAll('img').forEach(fitPh);if(!on)hint(w,g)});
+  g.querySelectorAll('img').forEach(fitPh);if(!on)hint(w,g);
+}
+document.addEventListener('click',e=>{const b=e.target.closest('.phzoom');if(!b)return;
+  const w=b.closest('.galwrap');MULTI=!w.classList.contains('multi');
+  try{localStorage.setItem('vp-photo-multi',MULTI?'1':'0')}catch(err){}
+  setMulti(w,MULTI)});
 // 넘길 수 있는 쪽에 반투명 화살표를 잠깐 띄웠다가 지운다(옆으로 밀면 다음 사진이라는 안내)
 function hint(box,sc){
   if(!box||!sc)return;const n=sc.children.length;if(n<2)return;
@@ -646,7 +653,9 @@ function hint(box,sc){
   box.querySelector('.gp')?.classList.toggle('on',i>0);box.querySelector('.gn')?.classList.toggle('on',i<n-1);
   box.classList.remove('flash');void box.offsetWidth;box.classList.add('flash');
 }
-function galHint(){const w=document.querySelector('.galwrap');if(w&&matchMedia('(max-width:640px)').matches)setTimeout(()=>hint(w,w.querySelector('.gallery')),400)}
+function galHint(){const w=document.querySelector('.galwrap');if(!w||!matchMedia('(max-width:640px)').matches)return;
+  if(MULTI&&w.querySelector('.phzoom')){setMulti(w,true);return}
+  setTimeout(()=>hint(w,w.querySelector('.gallery')),400)}
 // 모바일 머리: 검색 단추로 이름 찾기 칸을 펼친다
 document.getElementById('hsbtn').addEventListener('click',()=>{const t=document.getElementById('top'),on=t.classList.toggle('srch');
   document.getElementById('hsbtn').setAttribute('aria-expanded',on);if(on){menu(false);t.querySelector('.hs input').focus()}});
