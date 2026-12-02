@@ -1,36 +1,35 @@
-@import url("https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap");
 /* Vertapedia 편집 디자인(2026-12): 상자·둥근 모서리 대신 글자 위계·여백·가는 선으로 나눈다.
-   라이트 = 기록관(청록 사이드바·아이보리·구리), 다크 = 표본실(남색·황토).
+   글꼴은 본문 하나(Pretendard), 바탕은 무채색(라이트 백색·다크 짙은 회색), 강조는 청록 하나.
    모든 페이지가 자기 <style> 뒤에 불러 색 토큰과 공통 부품을 덮어쓴다. 시안: Claude Design 캔버스 "버타피디아 디자인 시안" A+B 조합. */
 :root{
-  --bg:#f5f3ec; --panel:#f5f3ec; --ink:#1f2a2e; --muted:#566164; --line:#cfcabc;
-  --moss:#23474e; --moss-soft:#e8e3d6; --accent:#9b4f22;
-  --ok:#2f6b4f; --warn:#8a4b12; --info:#23474e; --ok-bg:#e3ebe2; --warn-bg:#f1e6d0; --info-bg:#e1e9ea;
-  --side:#1f3237; --side-ink:#ecf1ee; --side-muted:#a9bab6; --side-line:#3f5a60;
-  --sea:#e9e5d9; --land:#d3ccb9; --hab:#b4532a; --hab-soft:#d9c9a8; --intro:#2f6f8a; --hab-dot:#9b3d14; --rare-dot:#7d776a;
-  --display:"Gowun Batang",Georgia,serif; --body:"Pretendard Variable",Pretendard,"Malgun Gothic",system-ui,sans-serif;
+  --bg:#fff; --panel:#fff; --ink:#202122; --muted:#5f6368; --line:#dcdfe3;
+  --moss:#23474e; --moss-soft:#eef0f2; --accent:#9b4f22;
+  --ok:#2f6b4f; --warn:#8a4b12; --info:#23474e; --ok-bg:#e8f0ea; --warn-bg:#f6eedf; --info-bg:#eaf0f2;
+  --side:#fff; --side-ink:#202122; --side-muted:#5f6368; --side-line:#dcdfe3;
+  --sea:#eef1f4; --land:#d6dade; --hab:#b4532a; --hab-soft:#e3dccb; --intro:#2f6f8a; --hab-dot:#9b3d14; --rare-dot:#7d776a;
+  --display:var(--body); --body:"Pretendard Variable",Pretendard,"Malgun Gothic",system-ui,sans-serif;
   color-scheme:light}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#11161d; --panel:#11161d; --ink:#e5eaf0; --muted:#9aa6b4; --line:#2c3644;
-  --moss:#9bb8e8; --moss-soft:#1c2531; --accent:#e6b062;
-  --ok:#8fcfa5; --warn:#e6b062; --info:#9bb8e8; --ok-bg:#1a2a22; --warn-bg:#2a2316; --info-bg:#1a2433;
-  --side:#0b0f14; --side-ink:#dfe5ec; --side-muted:#8c98a6; --side-line:#222c38;
-  --sea:#151b23; --land:#2b3542; --hab:#e6b062; --hab-soft:#5a4b2e; --intro:#5fc4c9; --hab-dot:#ffc56b; --rare-dot:#7d8896;
+  --bg:#141619; --panel:#141619; --ink:#e6e8ea; --muted:#9aa0a6; --line:#2f3337;
+  --moss:#8cc7c4; --moss-soft:#1e2124; --accent:#e6b062;
+  --ok:#8fcfa5; --warn:#e6b062; --info:#8cc7c4; --ok-bg:#1a241e; --warn-bg:#2a2418; --info-bg:#1b2326;
+  --side:#141619; --side-ink:#e6e8ea; --side-muted:#9aa0a6; --side-line:#2f3337;
+  --sea:#1a1d21; --land:#30353a; --hab:#e6b062; --hab-soft:#4d4636; --intro:#5fc4c9; --hab-dot:#ffc56b; --rare-dot:#858b91;
   color-scheme:dark}}
 :root[data-theme="dark"]{
-  --bg:#11161d; --panel:#11161d; --ink:#e5eaf0; --muted:#9aa6b4; --line:#2c3644;
-  --moss:#9bb8e8; --moss-soft:#1c2531; --accent:#e6b062;
-  --ok:#8fcfa5; --warn:#e6b062; --info:#9bb8e8; --ok-bg:#1a2a22; --warn-bg:#2a2316; --info-bg:#1a2433;
-  --side:#0b0f14; --side-ink:#dfe5ec; --side-muted:#8c98a6; --side-line:#222c38;
-  --sea:#151b23; --land:#2b3542; --hab:#e6b062; --hab-soft:#5a4b2e; --intro:#5fc4c9; --hab-dot:#ffc56b; --rare-dot:#7d8896;
+  --bg:#141619; --panel:#141619; --ink:#e6e8ea; --muted:#9aa0a6; --line:#2f3337;
+  --moss:#8cc7c4; --moss-soft:#1e2124; --accent:#e6b062;
+  --ok:#8fcfa5; --warn:#e6b062; --info:#8cc7c4; --ok-bg:#1a241e; --warn-bg:#2a2418; --info-bg:#1b2326;
+  --side:#141619; --side-ink:#e6e8ea; --side-muted:#9aa0a6; --side-line:#2f3337;
+  --sea:#1a1d21; --land:#30353a; --hab:#e6b062; --hab-soft:#4d4636; --intro:#5fc4c9; --hab-dot:#ffc56b; --rare-dot:#858b91;
   color-scheme:dark}
 body{background:var(--bg);color:var(--ink);font-family:var(--body)}
 a{color:var(--moss)}
 button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 
 /* 머리: 맨 위 가로 띠(사이드바 색). 로고·찾기는 왼쪽, 메뉴는 오른쪽. 본문은 가운데 그대로 */
-.top{background:var(--side);color:var(--side-ink);border:0}
-.top .logo{color:var(--side-ink);font-family:var(--display)}
+.top{background:var(--side);color:var(--side-ink);border:0;border-bottom:1px solid var(--side-line)}
+.top .logo{color:var(--side-ink);font-family:var(--body);font-weight:800;letter-spacing:-.02em}
 .top nav a{color:var(--side-ink);text-decoration:none}
 .top nav a:hover{text-decoration:underline;text-underline-offset:4px}
 .top .hs input,.top input[type=search]{background:transparent;color:var(--side-ink);border:0;border-bottom:1px solid var(--side-muted);border-radius:0;padding:6px 0}
@@ -146,7 +145,19 @@ button.more{border-radius:2px;background:none}
 }
 
 /* 사진 크게 보기 */
-.phn,.phzoom,.hsbtn,.menubtn{display:none}
+.phn,.phzoom,.hsbtn,.menubtn,.gnav{display:none}
+/* 무작위 종: 주사위 + 글자(모바일은 주사위만) */
+.top nav .rnd{display:inline-flex;align-items:center;gap:6px}
+.top nav .rnd .dice{width:18px;height:18px;color:var(--moss);fill:var(--moss)}
+.top nav .rnd .dice rect{fill:none}
+/* 넘김 안내 화살표: 반투명 흰색으로 잠깐 깜빡였다가 사라진다 */
+.galwrap,.lb{position:relative}
+.lb{position:fixed}
+.gnav{position:absolute;top:50%;z-index:2;width:34px;height:34px;margin-top:-17px;color:#fff;opacity:0;pointer-events:none;filter:drop-shadow(0 1px 3px rgba(0,0,0,.6))}
+.gnav svg{width:100%;height:100%}
+.gp{left:6px}.gn{right:6px}
+.flash .gnav.on{display:block;animation:gflash 1.8s ease-out}
+@keyframes gflash{0%{opacity:0}15%{opacity:.85}35%{opacity:.35}55%{opacity:.85}100%{opacity:0}}
 .mnu{display:contents}
 .lb{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.94);color:#fff}
 html.lbopen{overflow:hidden}
@@ -170,8 +181,8 @@ html.lbopen{overflow:hidden}
   body.sp #top.srch .hs{display:block;order:3;flex:1 0 100%}
   body.sp .hsbtn{display:inline-block;background:none;border:0;color:var(--side-ink);font-size:19px;line-height:1;padding:0 2px;cursor:pointer}
   body.sp .top{position:relative}
-  body.sp .top nav .rnd{color:#e6b062;border:1px solid #e6b062;border-radius:999px;padding:3px 11px;font-weight:600;font-size:13px}
-  body.sp .top nav .rnd:hover{text-decoration:none;background:rgba(230,176,98,.14)}
+  body.sp .top nav .rnd .rt{display:none}
+  body.sp .top nav .rnd .dice{width:22px;height:22px}
   body.sp .menubtn{display:inline-block;background:none;border:0;color:var(--side-ink);font-size:20px;line-height:1;padding:0 2px;cursor:pointer}
   body.sp .mnu{display:none}
   body.sp #top.menu .mnu{display:flex;flex-direction:column;align-items:stretch;position:absolute;right:12px;top:100%;z-index:60;min-width:150px;background:var(--side);border:1px solid var(--side-line);box-shadow:0 6px 18px rgba(0,0,0,.35);padding:4px 0}
@@ -179,7 +190,7 @@ html.lbopen{overflow:hidden}
   body.sp #top.menu .mnu>.themetog{font-size:13px;width:100%}
   body.sp #main{display:flex;flex-direction:column}
   body.sp #main>.pn:first-child{order:-2;margin:0;padding:4px 0}
-  body.sp #main>.gallery{order:-1;margin:0 -16px 12px}
+  body.sp #main>.galwrap{order:-1;margin:0 -16px 12px}
   body.sp .pn small,body.sp .pn .pos{display:none}
   body.sp .pn a{padding:2px 0}
   body.sp .pn b{font-size:12.5px;font-weight:500;color:var(--muted)}

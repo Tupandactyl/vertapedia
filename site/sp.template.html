@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Vertapedia</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=IBM+Plex+Mono:wght@400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&display=swap">
 <link rel="stylesheet" href="tree.css">
 <link rel="stylesheet" href="comments.css">
 <link rel="preconnect" href="https://api.vertapedia.org" crossorigin>
@@ -184,7 +184,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--moss);outline-offse
 <header class="top" id="top"><div class="top-in">
   <a class="logo" href="./">Vertapedia</a>
   <form class="hs" action="find.html" role="search"><input name="q" type="search" placeholder="이름 찾기 (국명·학명·초성)" aria-label="이름 찾기"></form>
-  <nav><button type="button" class="hsbtn" id="hsbtn" aria-label="이름 찾기" aria-expanded="false" aria-controls="top">⌕</button><a href="./" class="rnd" title="무작위 종 문서">무작위 종</a><button type="button" class="menubtn" id="menubtn" aria-label="메뉴" aria-expanded="false" aria-controls="mnu">☰</button><span class="mnu" id="mnu"><a href="find.html">분류군</a><a href="review.html">국명 기준</a></span></nav>
+  <nav><button type="button" class="hsbtn" id="hsbtn" aria-label="이름 찾기" aria-expanded="false" aria-controls="top">⌕</button><a href="./" class="rnd" title="무작위 종 문서" aria-label="무작위 종"><svg class="dice" viewBox="0 0 20 20" aria-hidden="true"><rect x="1.5" y="1.5" width="17" height="17" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="6" cy="6" r="1.5"/><circle cx="14" cy="6" r="1.5"/><circle cx="10" cy="10" r="1.5"/><circle cx="6" cy="14" r="1.5"/><circle cx="14" cy="14" r="1.5"/></svg><span class="rt">무작위 종</span></a><button type="button" class="menubtn" id="menubtn" aria-label="메뉴" aria-expanded="false" aria-controls="mnu">☰</button><span class="mnu" id="mnu"><a href="find.html">분류군</a><a href="review.html">국명 기준</a></span></nav>
 </div></header>
 <div class="stickbar" id="stickbar" hidden title="맨 위로"><div class="stickbar-in"></div></div>
 <div class="page">
@@ -549,7 +549,7 @@ function render(d){
   if(d.iucn){const c=d.iucn.split(' ')[0];if(IUCN[c]&&c!=='NE')chips.push(`<span class="iucn i-${c}" title="IUCN 적색목록 ${IUCN_EN[c]}"><b>${c}</b>${IUCN[c]}</span>`);}
   const ph=d.photos||[];window.PH=ph;
   const MOB=matchMedia('(max-width:640px)').matches;
-  const gal=ph.length?`<div class="gallery">${ph.map((p,i)=>`<figure class="ph${p.src==='commons'?' cm':''}"><a href="${p.src==='commons'?esc(p.page):`https://www.inaturalist.org/${p.obs?`observations/${p.obs}`:`photos/${p.photo}`}`}" target="_blank" rel="noopener"><img src="${esc(p.url.replace('{size}',i===0||MOB?'large':'medium'))}" alt="${esc(d.name||d.sci)} 사진 ${i+1}" loading="${i<3?'eager':'lazy'}" onerror="this.closest('figure').remove()"></a><figcaption>${esc(credit(p))}${i===0&&p.place?' · '+esc(p.place):''}</figcaption>${ph.length>1?`<span class="phn">${i+1} / ${ph.length}</span>`:''}<button type="button" class="phzoom" data-i="${i}">크게 보기</button></figure>`).join('')}</div>
+  const gal=ph.length?`<div class="galwrap"><div class="gallery">${ph.map((p,i)=>`<figure class="ph${p.src==='commons'?' cm':''}"><a href="${p.src==='commons'?esc(p.page):`https://www.inaturalist.org/${p.obs?`observations/${p.obs}`:`photos/${p.photo}`}`}" target="_blank" rel="noopener"><img src="${esc(p.url.replace('{size}',i===0||MOB?'large':'medium'))}" alt="${esc(d.name||d.sci)} 사진 ${i+1}" loading="${i<3?'eager':'lazy'}" onerror="this.closest('figure').remove()"></a><figcaption>${esc(credit(p))}${i===0&&p.place?' · '+esc(p.place):''}</figcaption>${ph.length>1?`<span class="phn">${i+1} / ${ph.length}</span>`:''}<button type="button" class="phzoom" data-i="${i}">크게 보기</button></figure>`).join('')}</div>${ph.length>1?`<span class="gnav gp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="gnav gn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>`:''}</div>
 `
     :`<div class="nophoto">${d.fetched?'사진 없음':'사진 준비 중'}</div>`;
   const w=d.wiki;
@@ -597,6 +597,7 @@ function render(d){
     </div>
     <section id="talk"></section>
     <div class="pnb" style="margin-top:28px">${pn(d)}</div>`;
+  if(typeof galHint==='function')galHint();
   VTalk.mount(document.getElementById('talk'),'sp:'+d.sci.replace(/ /g,'_'),d.name||d.sci);
   placeNav();
   drawDist(d);
@@ -622,16 +623,26 @@ document.addEventListener('click',e=>{
 
 function openLB(i){
   const lb=document.createElement('div');lb.className='lb';lb.setAttribute('role','dialog');lb.setAttribute('aria-label','사진 크게 보기');
-  lb.innerHTML=`<button type="button" class="lbx" aria-label="닫기">✕</button><div class="lbs">${window.PH.map((p,k)=>`<figure><img src="${esc(p.src==='commons'?p.url:p.url.replace('{size}','original'))}" alt="사진 ${k+1}" loading="${Math.abs(k-i)<2?'eager':'lazy'}"><figcaption>${window.PH.length>1?`${k+1} / ${window.PH.length} · `:''}<a href="${p.src==='commons'?esc(p.page):`https://www.inaturalist.org/${p.obs?`observations/${p.obs}`:`photos/${p.photo}`}`}" target="_blank" rel="noopener">${esc(credit(p))} ↗</a></figcaption></figure>`).join('')}</div>`;
+  lb.innerHTML=`<button type="button" class="lbx" aria-label="닫기">✕</button>${window.PH.length>1?`<span class="gnav gp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="gnav gn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>`:''}<div class="lbs">${window.PH.map((p,k)=>`<figure><img src="${esc(p.src==='commons'?p.url:p.url.replace('{size}','original'))}" alt="사진 ${k+1}" loading="${Math.abs(k-i)<2?'eager':'lazy'}"><figcaption>${window.PH.length>1?`${k+1} / ${window.PH.length} · `:''}<a href="${p.src==='commons'?esc(p.page):`https://www.inaturalist.org/${p.obs?`observations/${p.obs}`:`photos/${p.photo}`}`}" target="_blank" rel="noopener">${esc(credit(p))} ↗</a></figcaption></figure>`).join('')}</div>`;
   document.body.append(lb);document.documentElement.classList.add('lbopen');
-  const s=lb.querySelector('.lbs');s.scrollLeft=i*s.clientWidth;
+  const s=lb.querySelector('.lbs');s.scrollLeft=i*s.clientWidth;hint(lb,s);
   const close=()=>{lb.remove();document.documentElement.classList.remove('lbopen');removeEventListener('keydown',key,true)};
   const key=e=>{if(e.key==='Escape'){e.stopPropagation();close()}else if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.stopPropagation();e.preventDefault();s.scrollBy({left:(e.key==='ArrowRight'?1:-1)*s.clientWidth,behavior:'smooth'})}};
   addEventListener('keydown',key,true);
   lb.addEventListener('click',e=>{if(e.target.closest('.lbx')||!e.target.closest('img,figcaption'))close()});
   lb.querySelector('.lbx').focus();
 }
-document.addEventListener('click',e=>{const b=e.target.closest('.phzoom');if(b){e.preventDefault();openLB(+b.dataset.i)}});
+// 모바일: 사진을 누르면(크게 보기 단추도) 사이트 안에서 크게 본다. 원본 페이지는 크게 보기 창의 출처 링크로
+document.addEventListener('click',e=>{const b=e.target.closest('.phzoom'),a=!b&&matchMedia('(max-width:640px)').matches&&e.target.closest('.gallery .ph a');
+  if(b||a){e.preventDefault();const f=(b||a).closest('.ph');openLB([...f.parentElement.children].indexOf(f))}});
+// 넘길 수 있는 쪽에 반투명 화살표를 잠깐 띄웠다가 지운다(옆으로 밀면 다음 사진이라는 안내)
+function hint(box,sc){
+  if(!box||!sc)return;const n=sc.children.length;if(n<2)return;
+  const i=Math.round(sc.scrollLeft/Math.max(1,sc.clientWidth));
+  box.querySelector('.gp')?.classList.toggle('on',i>0);box.querySelector('.gn')?.classList.toggle('on',i<n-1);
+  box.classList.remove('flash');void box.offsetWidth;box.classList.add('flash');
+}
+function galHint(){const w=document.querySelector('.galwrap');if(w&&matchMedia('(max-width:640px)').matches)setTimeout(()=>hint(w,w.querySelector('.gallery')),400)}
 // 모바일 머리: 검색 단추로 이름 찾기 칸을 펼친다
 document.getElementById('hsbtn').addEventListener('click',()=>{const t=document.getElementById('top'),on=t.classList.toggle('srch');
   document.getElementById('hsbtn').setAttribute('aria-expanded',on);if(on){menu(false);t.querySelector('.hs input').focus()}});
@@ -652,7 +663,7 @@ addEventListener('touchstart',e=>{
   SW=null;
   if(!CUR||!NARROW.matches||e.touches.length!==1)return;
   const t=e.target;
-  if(t.closest&&t.closest('.navtree,.distwrap,.distmap,.lb,input,textarea,select,.vt,[contenteditable]'))return;
+  if(t.closest&&t.closest('.navtree,.distwrap,.distmap,.lb,.gallery,input,textarea,select,.vt,[contenteditable]'))return;
   for(let el=t;el&&el!==document.body;el=el.parentElement)if(el.scrollWidth>el.clientWidth+2&&/auto|scroll/.test(getComputedStyle(el).overflowX))return;
   SW={x:e.touches[0].clientX,y:e.touches[0].clientY,t:Date.now()};
 },{passive:true});
