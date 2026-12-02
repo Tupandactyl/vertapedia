@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap");
 /* Vertapedia 편집 디자인(2026-12): 상자·둥근 모서리 대신 글자 위계·여백·가는 선으로 나눈다.
    라이트 = 기록관(청록 사이드바·아이보리·구리), 다크 = 표본실(남색·황토).
    모든 페이지가 자기 <style> 뒤에 불러 색 토큰과 공통 부품을 덮어쓴다. 시안: Claude Design 캔버스 "버타피디아 디자인 시안" A+B 조합. */
@@ -8,7 +8,7 @@
   --ok:#2f6b4f; --warn:#8a4b12; --info:#23474e; --ok-bg:#e3ebe2; --warn-bg:#f1e6d0; --info-bg:#e1e9ea;
   --side:#1f3237; --side-ink:#ecf1ee; --side-muted:#a9bab6; --side-line:#3f5a60;
   --sea:#e9e5d9; --land:#d3ccb9; --hab:#b4532a; --hab-soft:#d9c9a8; --intro:#2f6f8a; --hab-dot:#9b3d14; --rare-dot:#7d776a;
-  --display:"Gowun Batang",Georgia,serif; --body:"IBM Plex Sans KR","Pretendard Variable",Pretendard,"Malgun Gothic",system-ui,sans-serif;
+  --display:"Gowun Batang",Georgia,serif; --body:"Pretendard Variable",Pretendard,"Malgun Gothic",system-ui,sans-serif;
   color-scheme:light}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
   --bg:#11161d; --panel:#11161d; --ink:#e5eaf0; --muted:#9aa6b4; --line:#2c3644;
