@@ -189,7 +189,7 @@ button.more{border-radius:2px;background:none}
   body.sp #main>.galwrap{order:-1;margin:0 -16px 12px}
   body.sp .pn small,body.sp .pn .pos{display:none}
   body.sp .pn a{padding:2px 0}
-  body.sp .pn b{font-size:12.5px;font-weight:500;color:var(--muted)}
+  body.sp .pn b{font-size:14px;font-weight:500;color:var(--muted)}
   body.sp .pn .pv b::before{content:"‹ "}
   body.sp .pn .nx b::after{content:" ›"}
   body.sp .crumb{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:12px}
