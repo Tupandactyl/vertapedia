@@ -291,8 +291,10 @@ function drawTree(){if(!OPEN||!TREE||!CUR)return;const g=CUR.group==='AVES'?['A'
 let STICK=null;
 function stickTitle(d){
   const bar=document.getElementById('stickbar'),h=document.querySelector('#main h1');
-  bar.querySelector('.stickbar-in').innerHTML=`<b>${esc(d.name||d.en||d.sci)}</b><i>${esc(d.sci)}</i>`;
-  bar.onclick=()=>window.scrollTo({top:0,behavior:'smooth'});
+  // 오른쪽에 이전·다음 종(모바일 문서 맨 위 이전·다음 줄과 같은 글꼴)
+  const sb=(x,c)=>x?`<a class="${c}" href="${link(x)}" title="${c==='pv'?'이전 종':'다음 종'}"><b>${esc(x.name||x.sci)}</b></a>`:'';
+  bar.querySelector('.stickbar-in').innerHTML=`<span class="sbt"><b>${esc(d.name||d.en||d.sci)}</b><i>${esc(d.sci)}</i></span><span class="sbpn">${sb(d.prev,'pv')}${sb(d.next,'nx')}</span>`;
+  bar.onclick=e=>{if(!e.target.closest('a'))window.scrollTo({top:0,behavior:'smooth'})};
   if(STICK)STICK.disconnect();
   STICK=new IntersectionObserver(([e])=>{
     const on=!e.isIntersecting&&e.boundingClientRect.top<0;
