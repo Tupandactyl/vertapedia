@@ -146,7 +146,8 @@ button.more{border-radius:2px;background:none}
 }
 
 /* 사진 크게 보기 */
-.phn,.phzoom,.hsbtn{display:none}
+.phn,.phzoom,.hsbtn,.menubtn{display:none}
+.mnu{display:contents}
 .lb{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.94);color:#fff}
 html.lbopen{overflow:hidden}
 .lbs{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
@@ -168,6 +169,14 @@ html.lbopen{overflow:hidden}
   body.sp #top.srch .top-in{flex-wrap:wrap;padding-bottom:10px}
   body.sp #top.srch .hs{display:block;order:3;flex:1 0 100%}
   body.sp .hsbtn{display:inline-block;background:none;border:0;color:var(--side-ink);font-size:19px;line-height:1;padding:0 2px;cursor:pointer}
+  body.sp .top{position:relative}
+  body.sp .top nav .rnd{color:#e6b062;border:1px solid #e6b062;border-radius:999px;padding:3px 11px;font-weight:600;font-size:13px}
+  body.sp .top nav .rnd:hover{text-decoration:none;background:rgba(230,176,98,.14)}
+  body.sp .menubtn{display:inline-block;background:none;border:0;color:var(--side-ink);font-size:20px;line-height:1;padding:0 2px;cursor:pointer}
+  body.sp .mnu{display:none}
+  body.sp #top.menu .mnu{display:flex;flex-direction:column;align-items:stretch;position:absolute;right:12px;top:100%;z-index:60;min-width:150px;background:var(--side);border:1px solid var(--side-line);box-shadow:0 6px 18px rgba(0,0,0,.35);padding:4px 0}
+  body.sp #top.menu .mnu>*{display:block;padding:10px 16px;font-size:14px;text-align:left;white-space:nowrap}
+  body.sp #top.menu .mnu>.themetog{font-size:13px;width:100%}
   body.sp #main{display:flex;flex-direction:column}
   body.sp #main>.pn:first-child{order:-2;margin:0;padding:4px 0}
   body.sp #main>.gallery{order:-1;margin:0 -16px 12px}
@@ -178,7 +187,7 @@ html.lbopen{overflow:hidden}
   body.sp .pn .nx b::after{content:" ›"}
   body.sp .crumb{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:12px}
   body.sp .crumb span{display:inline}
-  body.sp h1{font-size:25px;margin:4px 0 0;line-height:1.25}
+  body.sp h1{font-size:25px;margin:10px 0 0;line-height:1.25}
   body.sp h1.en{font-size:22px}
   body.sp .sci{font-size:15px}
   body.sp .chips{margin:6px 0 4px}

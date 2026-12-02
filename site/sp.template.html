@@ -184,7 +184,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--moss);outline-offse
 <header class="top" id="top"><div class="top-in">
   <a class="logo" href="./">Vertapedia</a>
   <form class="hs" action="find.html" role="search"><input name="q" type="search" placeholder="이름 찾기 (국명·학명·초성)" aria-label="이름 찾기"></form>
-  <nav><button type="button" class="hsbtn" id="hsbtn" aria-label="이름 찾기" aria-expanded="false" aria-controls="top">⌕</button><a href="./" title="무작위 종 문서">무작위 종</a><a href="find.html">분류군</a><a href="review.html">국명 기준</a></nav>
+  <nav><button type="button" class="hsbtn" id="hsbtn" aria-label="이름 찾기" aria-expanded="false" aria-controls="top">⌕</button><a href="./" class="rnd" title="무작위 종 문서">무작위 종</a><button type="button" class="menubtn" id="menubtn" aria-label="메뉴" aria-expanded="false" aria-controls="mnu">☰</button><span class="mnu" id="mnu"><a href="find.html">분류군</a><a href="review.html">국명 기준</a></span></nav>
 </div></header>
 <div class="stickbar" id="stickbar" hidden title="맨 위로"><div class="stickbar-in"></div></div>
 <div class="page">
@@ -634,7 +634,13 @@ function openLB(i){
 document.addEventListener('click',e=>{const b=e.target.closest('.phzoom');if(b){e.preventDefault();openLB(+b.dataset.i)}});
 // 모바일 머리: 검색 단추로 이름 찾기 칸을 펼친다
 document.getElementById('hsbtn').addEventListener('click',()=>{const t=document.getElementById('top'),on=t.classList.toggle('srch');
-  document.getElementById('hsbtn').setAttribute('aria-expanded',on);if(on)t.querySelector('.hs input').focus()});
+  document.getElementById('hsbtn').setAttribute('aria-expanded',on);if(on){menu(false);t.querySelector('.hs input').focus()}});
+// 모바일 머리 메뉴(☰): 분류군·국명 기준·화면 모드. 나중에 늘어나는 메뉴도 #mnu 에 넣는다
+function menu(on){const t=document.getElementById('top');t.classList.toggle('menu',on);document.getElementById('menubtn').setAttribute('aria-expanded',on)}
+document.getElementById('menubtn').addEventListener('click',e=>{e.stopPropagation();menu(!document.getElementById('top').classList.contains('menu'))});
+document.addEventListener('click',e=>{if(!e.target.closest('#mnu,#menubtn'))menu(false)});
+addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
+document.addEventListener('DOMContentLoaded',()=>{const b=document.querySelector('header .themetog');if(b)document.getElementById('mnu').append(b)});
 addEventListener('keydown',e=>{
   if(!CUR||e.altKey||e.ctrlKey||e.metaKey||/input|textarea|select/i.test(e.target.tagName))return;
   const x=e.key==='ArrowLeft'?CUR.prev:e.key==='ArrowRight'?CUR.next:null;
