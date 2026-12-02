@@ -149,6 +149,10 @@ def queue():
     제안 국명이 나중에 바뀌어도 번역본의 names 기록으로 새 국명이 들어간다(ko_names.py)."""
     names = [t for t in load(DATA / "names.json", []) if t.get("rank") == "species" and not (FINAL / fname(t["sci"])).exists()]
     out, seen = [], set()
+    per_genus, species = {}, {t["sci"] for t in load(DATA / "names.json", []) if t.get("rank") == "species"}
+    for t in load(DATA / "names.json", []):
+        if t.get("rank") == "species":
+            per_genus[t["sci"].split()[0]] = per_genus.get(t["sci"].split()[0], 0) + 1
     # 3순위(2026-11-24): 국명이 없거나 미확정이어도 사진과 위키 문서가 있는 종
     for ok in (lambda t: t.get("status") in AGREED, lambda t: t.get("status") in LATER and t.get("name"), has_photo):
         for t in names:
@@ -156,6 +160,11 @@ def queue():
                 continue
             m = load(DATA / "media" / fname(t["sci"]), {}) or {}
             w = m.get("wiki") or {}
+            # 종 문서가 없어 속 문서로 넘어간 경우(예: Draco taeniopterus → Draco (lizard)): 여러 종이 있는 속이면 번역하지 않는다
+            # 사이트의 다른 종 문서로 넘어간 경우(예: Draco reticulatus → Draco guentheri)도 번역하지 않는다
+            genus, title = t["sci"].split()[0], re.sub(r" \(.*\)$", "", w.get("title") or "")
+            if (title == genus and per_genus.get(genus, 0) > 1) or (title != t["sci"] and title in species):
+                continue
             if w.get("sections"):
                 seen.add(t["sci"])
                 out.append((t["sci"], sum(len(p) for s in w["sections"] for p in s["paras"])))
