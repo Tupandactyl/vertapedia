@@ -179,6 +179,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--moss);outline-offse
 .iucnoff{font-size:12px;color:var(--muted);margin:8px 0 0}
 .iucnsrc{color:var(--muted);font-size:11.5px}
 </style>
+<link rel="stylesheet" href="vp.css">
 <body>
 <header class="top"><div class="top-in">
   <a class="logo" href="./">Vertapedia</a>
@@ -545,6 +546,7 @@ function render(d){
   if(d.kos&&d.kos.category)chips.push(`<span class="chip">${esc(KOS[d.kos.category]||d.kos.category)}</span>`);
   if(d.kr)chips.push(`<span class="chip" title="한국양서파충류학회 2025 수록">${esc(d.kr)}</span>`);
   if(d.type_species)chips.push(`<span class="chip" title="${esc(d.genus&&(d.genus.name||d.genus.sci))}의 모식종">모식종</span>`);
+  if(d.iucn){const c=d.iucn.split(' ')[0];if(IUCN[c]&&c!=='NE')chips.unshift(`<span class="iucn i-${c}" title="IUCN 적색목록 ${IUCN_EN[c]}"><b>${c}</b>${IUCN[c]}</span>`);}
   const ph=d.photos||[];
   const gal=ph.length?`<div class="gallery">${ph.map((p,i)=>`<figure class="ph${p.src==='commons'?' cm':''}"><a href="${p.src==='commons'?esc(p.page):`https://www.inaturalist.org/${p.obs?`observations/${p.obs}`:`photos/${p.photo}`}`}" target="_blank" rel="noopener"><img src="${esc(p.url.replace('{size}',i===0?'large':'medium'))}" alt="${esc(d.name||d.sci)} 사진 ${i+1}" loading="${i<3?'eager':'lazy'}" onerror="this.closest('figure').remove()"></a><figcaption>${esc(credit(p))}${i===0&&p.place?' · '+esc(p.place):''}</figcaption></figure>`).join('')}</div>
 `
@@ -571,6 +573,7 @@ function render(d){
   if(d.group==='REPTILIA')links.push(`<li><a href="https://reptile-database.reptarium.cz/species?genus=${encodeURIComponent(g)}&species=${encodeURIComponent(e)}" target="_blank" rel="noopener">The Reptile Database ↗</a><small>분류, 분포, 문헌</small></li>`);
   if(d.inat)links.push(`<li><a href="https://www.inaturalist.org/taxa/${d.inat.id}" target="_blank" rel="noopener">iNaturalist ↗</a><small>관찰 기록, 사진</small></li>`);
   if(w)links.push(`<li><a href="${esc(w.url)}" target="_blank" rel="noopener">영문 위키백과 ↗</a></li>`);
+  const dist=distCard(d);
   document.querySelector('.page').prepend(document.querySelector('.navtree'));
   document.getElementById('main').innerHTML=`
     ${pn(d)}
@@ -587,9 +590,10 @@ function render(d){
         ${why}
         ${refs.length?`<dl>${refs.map(r=>`<dt>${r[0]}</dt><dd>${r[1].startsWith('<')?r[1]:esc(r[1])}</dd>`).join('')}</dl>`:''}
       </div>
-      <div class="distbox">${iucnCard(d)}${distCard(d)}</div>
+      <div class="distbox">${iucnCard(d)}</div>
       <div class="more">${ssp}<div class="card"><h3>더 보기</h3><ul class="links">${links.join('')}</ul></div></div>
     </div>
+    ${dist?`<section class="distsec">${dist}</section>`:''}
     <section id="talk"></section>
     <div style="margin-top:28px">${pn(d)}</div>`;
   VTalk.mount(document.getElementById('talk'),'sp:'+d.sci.replace(/ /g,'_'),d.name||d.sci);

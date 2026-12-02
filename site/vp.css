@@ -1,0 +1,143 @@
+@import url("https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap");
+/* Vertapedia 편집 디자인(2026-12): 상자·둥근 모서리 대신 글자 위계·여백·가는 선으로 나눈다.
+   라이트 = 기록관(청록 사이드바·아이보리·구리), 다크 = 표본실(남색·황토).
+   모든 페이지가 자기 <style> 뒤에 불러 색 토큰과 공통 부품을 덮어쓴다. 시안: Claude Design 캔버스 "버타피디아 디자인 시안" A+B 조합. */
+:root{
+  --bg:#f5f3ec; --panel:#f5f3ec; --ink:#1f2a2e; --muted:#566164; --line:#cfcabc;
+  --moss:#23474e; --moss-soft:#e8e3d6; --accent:#9b4f22;
+  --ok:#2f6b4f; --warn:#8a4b12; --info:#23474e; --ok-bg:#e3ebe2; --warn-bg:#f1e6d0; --info-bg:#e1e9ea;
+  --side:#1f3237; --side-ink:#ecf1ee; --side-muted:#a9bab6; --side-line:#3f5a60;
+  --sea:#e9e5d9; --land:#d3ccb9; --hab:#b4532a; --hab-soft:#d9c9a8; --intro:#2f6f8a; --hab-dot:#9b3d14; --rare-dot:#7d776a;
+  --display:"Gowun Batang",Georgia,serif; --body:"IBM Plex Sans KR","Pretendard Variable",Pretendard,"Malgun Gothic",system-ui,sans-serif;
+  color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#11161d; --panel:#11161d; --ink:#e5eaf0; --muted:#9aa6b4; --line:#2c3644;
+  --moss:#9bb8e8; --moss-soft:#1c2531; --accent:#e6b062;
+  --ok:#8fcfa5; --warn:#e6b062; --info:#9bb8e8; --ok-bg:#1a2a22; --warn-bg:#2a2316; --info-bg:#1a2433;
+  --side:#0b0f14; --side-ink:#dfe5ec; --side-muted:#8c98a6; --side-line:#222c38;
+  --sea:#151b23; --land:#2b3542; --hab:#e6b062; --hab-soft:#5a4b2e; --intro:#5fc4c9; --hab-dot:#ffc56b; --rare-dot:#7d8896;
+  color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#11161d; --panel:#11161d; --ink:#e5eaf0; --muted:#9aa6b4; --line:#2c3644;
+  --moss:#9bb8e8; --moss-soft:#1c2531; --accent:#e6b062;
+  --ok:#8fcfa5; --warn:#e6b062; --info:#9bb8e8; --ok-bg:#1a2a22; --warn-bg:#2a2316; --info-bg:#1a2433;
+  --side:#0b0f14; --side-ink:#dfe5ec; --side-muted:#8c98a6; --side-line:#222c38;
+  --sea:#151b23; --land:#2b3542; --hab:#e6b062; --hab-soft:#5a4b2e; --intro:#5fc4c9; --hab-dot:#ffc56b; --rare-dot:#7d8896;
+  color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--body)}
+a{color:var(--moss)}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* 머리: 넓은 화면은 왼쪽 세로 사이드바, 좁은 화면은 맨 위 띠. 둘 다 사이드바 색 */
+.top{background:var(--side);color:var(--side-ink);border:0}
+.top .logo{color:var(--side-ink);font-family:var(--display)}
+.top nav a{color:var(--side-ink);text-decoration:none}
+.top nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.top .hs input,.top input[type=search]{background:transparent;color:var(--side-ink);border:0;border-bottom:1px solid var(--side-muted);border-radius:0;padding:6px 0}
+.top .hs input::placeholder{color:var(--side-muted)}
+.top .themetog{color:var(--side-muted);border:0;border-radius:0;padding:0;background:none;font-size:13px}
+.top .themetog:hover{color:var(--side-ink);text-decoration:underline}
+@media (min-width:981px){
+  body:has(>.top){padding-left:232px}
+  .top{position:fixed;top:0;bottom:0;left:0;width:232px;box-sizing:border-box;padding:36px 26px;overflow-y:auto;z-index:30}
+  .top-in{flex-direction:column;align-items:stretch;gap:28px;max-width:none;margin:0}
+  .top .logo{font-size:24px}
+  .top .hs{order:3;flex:none;max-width:none;margin:0}
+  .top nav{margin:0;flex-direction:column;align-items:flex-start;gap:0;font-size:14.5px;line-height:2.3}
+  .top nav .themetog{margin-top:14px}
+  .stickbar{left:232px}
+}
+.stickbar{background:var(--bg);box-shadow:none;border-bottom:1px solid var(--line)}
+
+/* 상자 걷어 내기: 카드는 윗줄 하나로 시작하는 곁글 */
+.card{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:12px 0 0}
+.card h3,.card .iucnh{font-family:var(--body);font-size:14px;font-weight:700;letter-spacing:0;color:var(--ink);margin:0 0 8px}
+.namecard{border-top:2px solid var(--ink)}
+.big{font-size:26px}
+.notice{background:none;border:0;border-radius:0;padding:0;margin-bottom:10px}
+.nophoto{border-radius:0}
+.prose h2{border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:16px;font-size:24px}
+.prose{font-size:16.5px;line-height:1.85}
+
+/* 칩 → 제목 아래 한 줄 글. IUCN 등급만 색 표찰 */
+.chips{gap:6px 14px;align-items:center;margin:12px 0 28px}
+.chip{background:none;color:var(--muted);padding:0;border-radius:0;font-size:14px;font-weight:400}
+.chips>.chip+.chip::before{content:"·";margin:0 14px 0 0;color:var(--muted)}
+.iucn{border-radius:2px;padding:2px 8px 3px;font-size:13px;font-weight:600;gap:6px;align-items:baseline}
+.iucn b{font-size:11.5px;letter-spacing:.04em}
+.iucn.i-VU{background:#e0b452;color:#1d1a12}.iucn.i-NT{background:#a3a64d;color:#1d1a12}.iucn.i-LC{background:#4f7a35;color:#fff}
+.iucn.i-EN{background:#d97f4a;color:#1d1a12}.iucn.i-CR{background:#bf4a3f;color:#fff}.iucn.i-EW{background:#6e5f57;color:#fff}.iucn.i-EX{background:#3d3d3b;color:#fff}.iucn.i-DD{background:#8a8f8c;color:#1d1a12}
+.st{border-radius:2px;background:none!important;border:1px solid currentColor;padding:0 6px}
+
+/* 사진: 모서리 없이 크게 */
+.gallery{gap:4px}
+.ph{border-radius:0}
+
+/* 넘기기·전환 단추 → 글자 링크 */
+.pn a{border:0;background:none;padding:6px 0;border-radius:0}
+.pn a:hover b{text-decoration:underline;text-underline-offset:3px}
+.langtog{border:0;border-radius:0;overflow:visible}
+.langtog button{border-radius:0;padding:0 6px;font-size:13px}
+.langtog button[aria-pressed=true]{background:none;color:var(--ink);font-weight:700}
+.paneltog{border:0;border-radius:0;background:none;padding:0}
+.kt{border-radius:2px}
+
+/* 보전 현황: 일곱 칸 위 색 띠, 해당 등급만 채움 */
+.iucnscale{gap:2px}
+.iucnscale .lv{border-radius:0;opacity:1;background:none;border-top:3px solid;padding:4px 0;color:var(--muted)!important;box-shadow:none;outline:0;transform:none}
+.iucnscale .lv-LC{border-color:#4f7a35}.iucnscale .lv-NT{border-color:#a3a64d}.iucnscale .lv-VU{border-color:#e0b452}.iucnscale .lv-EN{border-color:#d97f4a}
+.iucnscale .lv-CR{border-color:#bf4a3f}.iucnscale .lv-EW{border-color:#6e5f57}.iucnscale .lv-EX{border-color:#3d3d3b}
+.iucnscale .lv.on.lv-LC{background:#4f7a35;color:#fff!important}.iucnscale .lv.on.lv-NT{background:#a3a64d;color:#1d1a12!important}.iucnscale .lv.on.lv-VU{background:#e0b452;color:#1d1a12!important}
+.iucnscale .lv.on.lv-EN{background:#d97f4a;color:#1d1a12!important}.iucnscale .lv.on.lv-CR{background:#bf4a3f;color:#fff!important}.iucnscale .lv.on.lv-EW{background:#6e5f57;color:#fff!important}.iucnscale .lv.on.lv-EX{background:#3d3d3b;color:#fff!important}
+.iucnname .dot,.iucnh span{display:none}
+.iucnname i{font-family:var(--display)}
+
+/* 분포: 본문 폭 전체, 지도 왼쪽 · 글 오른쪽 */
+.distsec{margin-top:40px}
+.distsec .distcard{border-top:0;display:grid;grid-template-columns:minmax(0,1fr) 260px;column-gap:40px;align-items:start;grid-auto-flow:row dense}
+.distsec .distcard>h3{grid-column:1/-1;font-family:var(--display);font-size:24px;font-weight:700;border-bottom:1px solid var(--line);padding-bottom:8px;margin:0 0 16px}
+.distsec .distwrap,.distsec .distleg,.distsec .distnote,.distsec .distexp{grid-column:1}
+.distsec .obs,.distsec .range,.distsec .src{grid-column:2}
+.distsec .distwrap{grid-row:span 6}
+.distsec .range span:last-child{font-family:var(--display);font-style:italic}
+@media (max-width:760px){.distsec .distcard{grid-template-columns:minmax(0,1fr)}.distsec .obs,.distsec .range,.distsec .src{grid-column:1}.distsec .distwrap{grid-row:auto}}
+.distmap{border-radius:0}
+.distzoom,.distexp button{border-radius:2px;background:var(--bg)}
+.distleg .sw{border-radius:0}
+
+/* 분류 나무 */
+.trow{border-radius:0}
+.trow:hover{background:var(--moss-soft)}
+.trow.leaf.current{background:none;box-shadow:inset 2px 0 var(--accent);font-weight:700}
+.tmode,.plev{border-radius:2px}
+.tmode button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+
+/* 의견창: 상자 대신 가는 선으로 나눈 목록 */
+.vt-thread{background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:12px 0;margin:0}
+.vt-kids{border-left:1px solid var(--line)}
+.vt-adm{background:none;color:var(--moss);padding:0;border-radius:0}
+.vt-tag{border-radius:2px}
+.vt textarea,.vt input[type=text],.vt input:not([type]){border-radius:0}
+.vt button{border-radius:2px}
+
+/* 입력란·단추 공통 */
+input[type=search],input[type=text],textarea,select{border-radius:0}
+.vt-form{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:14px 0 0}
+.vt-form input,.vt-form select,.vt-form textarea{border-radius:0;background:transparent}
+.vt-row button{border-radius:2px}
+.iucnscale .lv.on{box-shadow:none;outline:0;transform:none}
+/* 과 문서 */
+.why{background:none;border:0;border-left:2px solid var(--accent);border-radius:0;padding:2px 0 2px 14px}
+.genus{background:none;border:0;border-top:1px solid var(--line);border-radius:0;margin-bottom:8px}
+.genus>header{border-bottom:0;padding:12px 0 4px}
+.genus>p{padding:0 0 4px}
+.genus li a{padding:6px 0}
+.genus li a:hover{background:none}
+.genus li a:hover b{text-decoration:underline;text-underline-offset:3px}
+.tsp{border-radius:2px;background:none;border:1px solid currentColor}
+/* 이름 찾기 */
+.search input{border:0;border-bottom:1px solid var(--ink);border-radius:0;background:transparent;padding:10px 0}
+.seg{border-radius:2px}
+ul.res{background:none;border:0;border-top:1px solid var(--line);border-radius:0}
+.treebox{background:none;border:0;border-radius:0;padding:4px 0 10px}
+button.more{border-radius:2px;background:none}
