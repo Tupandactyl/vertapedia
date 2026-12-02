@@ -153,6 +153,7 @@ def queue():
     for t in load(DATA / "names.json", []):
         if t.get("rank") == "species":
             per_genus[t["sci"].split()[0]] = per_genus.get(t["sci"].split()[0], 0) + 1
+    shared = shared_bird_docs()
     # 3순위(2026-11-24): 국명이 없거나 미확정이어도 사진과 위키 문서가 있는 종
     for ok in (lambda t: t.get("status") in AGREED, lambda t: t.get("status") in LATER and t.get("name"), has_photo):
         for t in names:
@@ -165,10 +166,25 @@ def queue():
             genus, title = t["sci"].split()[0], re.sub(r" \(.*\)$", "", w.get("title") or "")
             if (title == genus and per_genus.get(genus, 0) > 1) or (title != t["sci"] and title in species):
                 continue
+            # 조류: 영명 제목 문서 하나를 여러 종이 함께 쓰면(분리 전 종 문서, 예: Halcyon gularis → White-throated kingfisher)
+            # 사이트 영명이 문서 제목과 같은 종만 번역한다
+            if t["sci"] in shared:
+                continue
             if w.get("sections"):
                 seen.add(t["sci"])
                 out.append((t["sci"], sum(len(p) for s in w["sections"] for p in s["paras"])))
     return out
+
+
+def shared_bird_docs():
+    """여러 조류 종이 같은 위키 문서를 가리킬 때, 사이트 영명이 문서 제목과 다른 종(그 문서의 주인이 아닌 종)"""
+    birds = [t for t in load(DATA / "names.json", []) if t.get("rank") == "species" and t.get("group") == "AVES"]
+    by = {}
+    for t in birds:
+        title = ((load(DATA / "media" / fname(t["sci"]), {}) or {}).get("wiki") or {}).get("title")
+        if title:
+            by.setdefault(re.sub(r" \(.*\)$", "", title).lower(), []).append(t)
+    return {t["sci"] for title, ts in by.items() if len(ts) > 1 for t in ts if (t.get("en") or "").lower() != title}
 
 
 def has_photo(t):

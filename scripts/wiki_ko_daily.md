@@ -20,6 +20,7 @@
 - `python scripts/import_names.py`
 - `python scripts/wiki_ko.py next --chars 300000`: 묶음은 `translation_review/batches.json`. 글자 수의 30%는 파충류, 나머지는 조류(각각 시트 순서). 한쪽이 끝나면 다른 쪽이 전부 쓴다.
 - 2026-12-02부터 두 계정이 나눠 돌린다: 이 계정(클라우드 세션)은 파충류만 `next --chars N --reptiles 1`, 다른 계정은 조류만 `next --chars N --reptiles 0`. 0이나 1이면 다른 무리는 한 종도 넣지 않는다.
+- 대기열은 다른 종이나 속의 위키 문서로 넘어간 종을 건너뛴다. 조류는 영명 제목 문서 하나를 여러 종이 함께 쓰면(분리 전 종 문서) 사이트 영명이 문서 제목과 같은 종만 넣는다. 전용 문서가 있으면 `data/wiki_overrides.json`에 적어 바로잡는다.
 
 ## 3. 번역
 - 묶음마다 서브에이전트(model: sonnet)를 하나씩, 동시에 최대 4개. 지침은 `scripts/wiki_ko_brief.md`.
