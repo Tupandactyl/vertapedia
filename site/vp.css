@@ -144,30 +144,25 @@ button.more{border-radius:2px;background:none}
   .konotes{font-size:13px}
 }
 
-/* 사진 크게 보기 */
 .phn,.phzoom,.hsbtn,.menubtn,.gnav{display:none}
 /* 무작위 종: 주사위 + 글자(모바일은 주사위만) */
 .top nav .rnd{display:inline-flex;align-items:center;gap:6px}
 .top nav .rnd .dice{width:18px;height:18px;color:var(--moss);fill:var(--moss)}
 .top nav .rnd .dice rect{fill:none}
 /* 넘김 안내 화살표: 반투명 흰색으로 잠깐 깜빡였다가 사라진다 */
-.galwrap,.lb{position:relative}
-.lb{position:fixed}
+.galwrap{position:relative}
+/* 칸과 비율이 크게 다른 사진: 통째로 담고 남는 자리에 같은 사진을 흐리게 */
+.ph::before{content:"";position:absolute;inset:-24px;background:var(--bgi) center/cover;filter:blur(16px) brightness(.8);opacity:0}
+.ph.fit::before{opacity:1}
+.ph a{position:relative;z-index:1}
+.ph figcaption,.phn{z-index:2}
+.ph.fit img{object-fit:contain}
 .gnav{position:absolute;top:50%;z-index:2;width:34px;height:34px;margin-top:-17px;color:#fff;opacity:0;pointer-events:none;filter:drop-shadow(0 1px 3px rgba(0,0,0,.6))}
 .gnav svg{width:100%;height:100%}
 .gp{left:6px}.gn{right:6px}
 .flash .gnav.on{display:block;animation:gflash 1.8s ease-out}
 @keyframes gflash{0%{opacity:0}15%{opacity:.85}35%{opacity:.35}55%{opacity:.85}100%{opacity:0}}
 .mnu{display:contents}
-.lb{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.94);color:#fff}
-html.lbopen{overflow:hidden}
-.lbs{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
-.lbs::-webkit-scrollbar{display:none}
-.lbs figure{flex:0 0 100%;margin:0;scroll-snap-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:44px 0 10px;box-sizing:border-box}
-.lbs img{max-width:100%;max-height:calc(100% - 40px);object-fit:contain;display:block}
-.lbs figcaption{font-size:12px;padding:10px 16px 0;text-align:center;color:#ccc}
-.lbs figcaption a{color:#ccc}
-.lbx{position:absolute;top:6px;right:8px;z-index:1;background:none;border:0;color:#fff;font-size:22px;line-height:1;padding:8px 10px;cursor:pointer}
 /* 모바일 종 문서(시안 C): 머리 한 줄, 사진을 맨 위에 화면 너비로, 제목·요약 순 */
 @media (max-width:640px){
   body.sp .top{padding-block:0}
@@ -208,11 +203,19 @@ html.lbopen{overflow:hidden}
   body.sp #main>.pnb{order:1}body.sp #main>.navtree{order:2}body.sp #main>#talk{order:3}
   body.sp .gallery{display:flex;gap:0;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
   body.sp .gallery::-webkit-scrollbar{display:none}
-  body.sp .gallery .ph,body.sp .gallery .ph:nth-child(n+4){display:block;flex:0 0 100%;aspect-ratio:16/10;scroll-snap-align:start;grid-row:auto;grid-column:auto}
+  body.sp .gallery .ph,body.sp .gallery .ph:nth-child(n+4){display:block;flex:0 0 100%;aspect-ratio:3/2;scroll-snap-align:start;grid-row:auto;grid-column:auto}
   body.sp .gallery .ph a,body.sp .gallery .ph:first-child a{height:100%}
   body.sp .gallery .ph img,body.sp .gallery .ph:first-child img{height:100%;max-height:none;object-fit:cover}
-  body.sp .gallery .ph.cm img{object-fit:contain}
+  body.sp .gallery .ph.cm img,body.sp .gallery .ph.fit img{object-fit:contain}
+  /* 여러 장 보기: 대표 1장(원래 비율) + 아래 2장 */
+  body.sp .galwrap.multi .gallery{display:grid;grid-template-columns:1fr 1fr;gap:4px;overflow:visible;scroll-snap-type:none}
+  body.sp .galwrap.multi .gallery .ph{aspect-ratio:auto;height:120px}
+  body.sp .galwrap.multi .gallery .ph:nth-child(n+4){display:none}
+  body.sp .galwrap.multi .gallery .ph:first-child{grid-column:span 2;height:auto}
+  body.sp .galwrap.multi .gallery .ph:first-child a{height:auto}
+  body.sp .galwrap.multi .gallery .ph:first-child img{height:auto;max-height:var(--bigmax,70vh);object-fit:contain}
+  body.sp .galwrap.multi .phn,body.sp .galwrap.multi .gnav{display:none}
   body.sp .phn{display:block;position:absolute;left:8px;top:8px;font-size:11px;line-height:1.4;padding:1px 7px;border-radius:9px;background:rgba(0,0,0,.55);color:#fff;font-variant-numeric:tabular-nums}
-  body.sp .phzoom{display:block;position:absolute;right:8px;top:8px;font:inherit;font-size:11.5px;line-height:1.4;padding:2px 9px;border:0;border-radius:9px;background:rgba(0,0,0,.55);color:#fff;cursor:pointer}
+  body.sp .phzoom{display:block;position:absolute;z-index:3;right:8px;top:8px;font:inherit;font-size:11.5px;line-height:1.4;padding:2px 9px;border:0;border-radius:9px;background:rgba(0,0,0,.55);color:#fff;cursor:pointer}
   body.sp .ph figcaption{padding-right:8px}
 }
