@@ -8,10 +8,12 @@
 - site/sp/<학명>.html      : 종 주소. 공유 미리보기(Open Graph) 태그를 담고 본문은 sp.css·sp.js 로 그린다
 - site/{index,find,sp,fam}.html (sp.html 은 옛 주소 sp.html#학명 을 새 주소로 넘긴다)
 """
+import hashlib
 import html
 import json
 import re
 import shutil
+import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import quote
@@ -309,18 +311,59 @@ def cut(txt, n):
     return (t[:k + 2] if k > n * 0.5 else t.rstrip() + "…").strip()
 
 
+ST_KO = {"kos": "한국조류목록 2025", "kshr": "한국양서파충류학회 2025", "consensus": "편집진 합의", "proposal": "편집진 제안",
+         "kos_held": "보류종 국명", "derived": "과 국명에서 만든 이름"}
+IUCN_KO = {"EX": "절멸", "EW": "야생절멸", "CR": "위급", "EN": "위기", "VU": "취약", "NT": "준위협", "LC": "관심대상", "DD": "정보부족"}
+KOS_KO = {"가-1": "한국 기록종", "가-2": "북한 기록종", "나": "보류(선박 등 인위적 도래)", "다": "보류(재검토 필요)", "라": "보류(근거 부족)", "마": "도입종"}
+
+
+def lead_sentence(rec):
+    """번역 첫 문장. 첫머리 괄호(영명·학명·외국어 표기)는 빼서 검색 결과 설명을 짧고 읽기 좋게"""
+    p = (plain_paras(rec, 1) or [""])[0]
+    p = re.sub(r"^([^(]{1,40})\([^)]*\)", r"\1", p, count=1)
+    m = re.search(r"(.+?다\.)(\s|$)", p)
+    return (m.group(1) if m else p).strip()
+
+
 def search_desc(rec):
-    """검색 결과에 보일 한국어 설명"""
-    head = f"{rec['name']}({rec['sci']})" if rec.get("name") else rec["sci"]
+    """검색 결과에 보일 한국어 설명: 국명·학명·영명과 이 사이트에만 있는 정보(명칭 근거, 북한 동물명)를 앞에"""
+    names = ", ".join(filter(None, [rec["sci"], rec.get("en")]))
+    head = f"{rec['name']}({names})" if rec.get("name") else rec["sci"] + (f"({rec['en']})" if rec.get("en") else "")
     fam = rec.get("family") or {}
     kind = " ".join(filter(None, [fam.get("name") or fam.get("sci"), GROUP_KO.get(rec["group"])]))
-    body = (plain_paras(rec, 1) or [None])[0] or rec.get("rationale") or rec.get("en") or ""
-    return cut(f"{head} — {kind}. {body}", 155)
+    extra = []
+    nk = (rec.get("refs") or {}).get("nk")
+    if nk and nk not in ("-", rec.get("name")):
+        extra.append(f"북한 동물명 {nk}")
+    if rec.get("iucn") in IUCN_KO:
+        extra.append(f"IUCN {IUCN_KO[rec['iucn']]}")
+    body = lead_sentence(rec) or rec.get("rationale") or ""
+    what = "의 한국어 이름과 명칭 근거, 분포, 사진" if rec.get("name") else "의 학명·영명, 분포, 사진"
+    return cut(f"{head}{what}. {kind}" + (f" · {' · '.join(extra)}" if extra else "") + f". {body}", 160)
 
 
-def seo_body(rec):
-    """검색엔진이 자바스크립트 없이 읽는 본문. 화면은 sp.js 가 곧바로 새로 그린다."""
+def rich_html(p, e, self_sci):
+    """번역 문단(글과 [이름, 이름, 종류, 학명, _] 링크 조각) → HTML. *학명*은 기울임, 다른 종·과 이름은 링크"""
+    out = []
+    for x in [p] if isinstance(p, str) else p or []:
+        if isinstance(x, str):
+            out.append(re.sub(r"\*([^*]+)\*", r"<i>\1</i>", e(x)))
+        else:
+            txt, rk, sci = x[0], x[2], x[3]
+            if rk == "s" and sci != self_sci:
+                out.append(f'<a href="sp/{quote(sci.replace(" ", "_"))}.html">{e(txt)}</a>')
+            elif rk == "f":
+                out.append(f'<a href="fam/{quote(sci)}.html">{e(txt)}</a>')
+            else:
+                out.append(e(txt))
+    return "".join(out)
+
+
+def seo_body(rec, siblings=()):
+    """검색엔진이 자바스크립트 없이 읽는 본문. 화면은 sp.js 가 곧바로 새로 그린다.
+    이름 정보, 명칭 근거, 한국어 번역 전문, 같은 속의 다른 종과 이전·다음 종 링크를 담는다."""
     e = lambda t: html.escape(str(t), quote=True)
+    sp_a = lambda t: f'<a href="sp/{quote(t["sci"].replace(" ", "_"))}.html">{e(t.get("name") or t["sci"])}</a>'
     fam = rec.get("family") or {}
     nm = lambda k: (rec.get(k) or {}).get("name") or (rec.get(k) or {}).get("sci")
     cr = [e(x) for x in [GROUP_KO.get(rec["group"]), nm("order")] if x]
@@ -331,14 +374,55 @@ def seo_body(rec):
     parts = [f'<p class="crumb">{" › ".join(cr)}</p>',
              f'<h1>{e(rec.get("name") or rec.get("en") or rec["sci"])}</h1>',
              f'<p class="sci"><i>{e(rec["sci"])}</i> {e(rec.get("author") or "")}</p>']
-    if rec.get("en"):
-        parts.append(f"<p>{e(rec['en'])}</p>")
     if rec.get("rationale"):
         parts.append(f"<section><h2>명칭 근거</h2><p>{e(rec['rationale'])}</p></section>")
-    paras = plain_paras(rec, 2)
-    if paras:
-        parts.append("<section><h2>설명</h2>" + "".join(f"<p>{e(p)}</p>" for p in paras) + "</section>")
-    return "\n".join(parts)
+    # 여기부터는 자바스크립트가 켜진 화면에서 숨긴다(sp.js 가 곧 같은 내용을 꾸며 그리므로, 긴 글이 먼저 떴다가 바뀌며 화면이 튀지 않게)
+    visible, parts = parts, []
+    # 이름 정보
+    rows = []
+    if rec.get("name"):
+        rows.append(("국명", f'{e(rec["name"])}' + (f' ({e(ST_KO[rec["status"]])})' if rec.get("status") in ST_KO else "")))
+    if rec.get("en"):
+        rows.append(("영명", e(rec["en"])))
+    refs = rec.get("refs") or {}
+    for label, k in (("북한 동물명", "nk"), ("환경부 지정명", "moe"), ("국내 관용명", "trade")):
+        if refs.get(k) and refs[k] not in ("-", rec.get("name")):
+            rows.append((label, e(refs[k])))
+    if rec.get("synonyms"):
+        rows.append(("이명", ", ".join(f"<i>{e(x)}</i>" for x in rec["synonyms"])))
+    if (rec.get("kos") or {}).get("category") in KOS_KO:
+        rows.append(("한국조류목록", e(KOS_KO[rec["kos"]["category"]])))
+    if rec.get("iucn") in IUCN_KO:
+        rows.append(("IUCN 적색목록", f'{e(IUCN_KO[rec["iucn"]])} ({e(rec["iucn"])})'))
+    mk = (rec.get("dist") or {}).get("mk") or []
+    if mk:
+        rows.append(("분포", e(", ".join(mk))))
+    if rows:
+        parts.append("<section><h2>이름</h2><dl>" + "".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in rows) + "</dl></section>")
+    ssp = [x for x in rec.get("subspecies") or [] if x.get("sci")]
+    if ssp:
+        parts.append("<section><h2>아종</h2><ul>" + "".join(
+            f"<li><i>{e(x['sci'])}</i> {e(x.get('ko') or '')}</li>" for x in ssp) + "</ul></section>")
+    k = rec.get("wiki_ko")
+    if k and k.get("sections"):
+        body = ["<section><h2>설명</h2>"]
+        for sec in k["sections"]:
+            if sec.get("h"):
+                lv = min((sec.get("level") or 2) + 1, 5)
+                body.append(f"<h{lv}>{e(sec['h'])}</h{lv}>")
+            body += [f"<p>{rich_html(q.get('p'), e, rec['sci'])}</p>" for q in sec.get("paras") or []]
+        w = rec.get("wiki") or {}
+        if w.get("url"):
+            body.append(f'<p class="src">출처: 영문 위키백과 「{e(w.get("title"))}」의 한국어 번역 (CC BY-SA 4.0)</p>')
+        parts.append("".join(body) + "</section>")
+    sib = [t for t in siblings if t["sci"] != rec["sci"]]
+    if sib:
+        parts.append(f"<section><h2>{e(nm('genus') or '같은 속')}의 다른 종</h2><ul>"
+                     + "".join(f"<li>{sp_a(t)} <i>{e(t['sci'])}</i></li>" for t in sib) + "</ul></section>")
+    nav = [f"이전: {sp_a(rec['prev'])}" if rec.get("prev") else None, f"다음: {sp_a(rec['next'])}" if rec.get("next") else None]
+    if any(nav):
+        parts.append(f'<nav class="seqnav"><p>{" · ".join(filter(None, nav))}</p></nav>')
+    return "\n".join(visible + (['<div class="seo-more">'] + parts + ["</div>"] if parts else []))
 
 
 def ld_json(rec):
@@ -373,7 +457,7 @@ def share_tags(rec):
     desc = " · ".join(filter(None, desc))
     url = SITE_URL + "sp/" + quote(rec["sci"].replace(" ", "_")) + ".html"
     sdesc = search_desc(rec)
-    page_title = f"{rec['name']} ({rec['sci']})" if rec["name"] else (rec["en"] or rec["sci"]) + (f" ({rec['sci']})" if rec["en"] else "")
+    page_title = f"{rec['name']} ({rec['sci']})" if rec["name"] else rec["sci"] + (f" ({rec['en']})" if rec["en"] else "")
     tags = [f"<title>{e(page_title)} · Vertapedia</title>",
             f'<meta name="description" content="{e(sdesc)}">',
             f'<link rel="canonical" href="{e(url)}">',
@@ -492,6 +576,9 @@ pool = [t["sci"] for t in species if t.get("name") and has_pic(t["sci"])]
 shutil.rmtree(SITE / "sp", ignore_errors=True)
 (SITE / "sp").mkdir(parents=True)
 seq = {g: [t for t in species if t["group"] == g] for g in G}
+by_genus = {}
+for t in species:
+    by_genus.setdefault((t["group"], t["sci"].split()[0]), []).append(t)
 shares, bodies = {}, {}
 for g, lst in seq.items():
     for i, t in enumerate(lst):
@@ -526,7 +613,7 @@ for g, lst in seq.items():
                                                       if (s.get("h") or "").strip().lower() not in BIB_SECTIONS])
         (SITE / "sp" / fname(t["sci"])).write_text(dump(rec), encoding="utf-8")
         shares[t["sci"]] = share_tags(rec)
-        bodies[t["sci"]] = seo_body(rec)
+        bodies[t["sci"]] = seo_body(rec, by_genus.get((g, t["sci"].split()[0]), ()))
 
 # --- 과 문서: 명칭 근거 + 포함 속·종 ---
 def fam_seo(rec, sps):
@@ -658,11 +745,37 @@ for sci, (tags, body) in fam_pages.items():
 
 # 검색엔진: robots.txt 와 사이트맵(종·과 문서). 편집진 검토 페이지는 뺀다
 (SITE / "robots.txt").write_text(f"User-agent: *\nDisallow: /review.html\n\nSitemap: {SITE_URL}sitemap.xml\n", encoding="utf-8")
-urls = [SITE_URL, SITE_URL + "find.html"] + [SITE_URL + "fam/" + quote(f) + ".html" for f in fam_pages] + \
-       [SITE_URL + "sp/" + quote(x.replace(" ", "_")) + ".html" for x in shares]
-# lastmod 는 넣지 않는다: 6시간마다 다시 빌드하므로 모두 오늘 날짜가 되면 검색엔진이 그 값을 믿지 않는다
+# lastmod: 페이지 내용(머리말·본문)의 해시가 지난 배포와 달라진 페이지만 이번 빌드 날짜로 바꾼다.
+# 지난 배포의 해시·날짜는 배포된 사이트의 data/lastmod.json 에서 읽는다. 처음이거나 읽지 못하면 날짜를 비워 두고(=lastmod 없음),
+# 다음 배포부터 실제로 바뀐 페이지에만 날짜가 붙는다. 6시간마다 다시 빌드해도 바뀌지 않은 페이지의 날짜는 그대로다.
+pages = {SITE_URL: None, SITE_URL + "find.html": None}
+pages.update({SITE_URL + "fam/" + quote(f) + ".html": "".join(v) for f, v in fam_pages.items()})
+pages.update({SITE_URL + "sp/" + quote(x.replace(" ", "_")) + ".html": shares[x] + bodies[x] for x in shares})
+try:
+    with urllib.request.urlopen(SITE_URL + "data/lastmod.json", timeout=30) as r:
+        prev_mod = json.load(r)
+except Exception as err:  # 첫 배포·네트워크 오류: 날짜 없이 해시만 기록
+    print("지난 lastmod 를 읽지 못함:", err)
+    prev_mod = None
+today = datetime.now(timezone(timedelta(hours=9))).strftime("%Y-%m-%d")
+lastmod = {}
+for u, content in pages.items():
+    if content is None:
+        continue
+    h = hashlib.sha1(content.encode("utf-8")).hexdigest()[:12]
+    old = (prev_mod or {}).get(u)
+    lastmod[u] = [h, (old[1] if old and old[0] == h else today if prev_mod is not None else None)]
+(SITE / "data" / "lastmod.json").write_text(dump(lastmod), encoding="utf-8")
+print("lastmod: 바뀐 페이지", sum(1 for v in lastmod.values() if v[1] == today), "/", len(lastmod))
+
+
+def url_tag(u):
+    d = (lastmod.get(u) or [None, None])[1]
+    return f"<url><loc>{html.escape(u)}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "") + "</url>\n"
+
+
 (SITE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-                                  + "".join(f"<url><loc>{html.escape(u)}</loc></url>\n" for u in urls)
+                                  + "".join(url_tag(u) for u in pages)
                                   + "</urlset>\n", encoding="utf-8")
 # 학명을 바꾼 종의 옛 주소는 새 주소로 넘긴다
 for t in species:

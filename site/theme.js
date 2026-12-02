@@ -1,5 +1,7 @@
 // 화면 모드: 자동(기기 설정) · 밝게 · 어둡게. 고른 값은 이 브라우저에 기억한다(localStorage 'vp-theme').
 // <head> 맨 앞에서 불러야 깜빡임 없이 적용된다. 머리 메뉴(header nav)에 작은 단추를 붙인다.
+// 자바스크립트가 도는 브라우저 표시: 종 문서의 검색엔진용 긴 본문(.seo-more)은 sp.js 가 그리는 화면으로 곧 바뀌므로 처음부터 숨긴다
+document.documentElement.classList.add("js");
 (function () {
   var KEY = "vp-theme", MODES = ["auto", "light", "dark"];
   var LABEL = { auto: "◐ 자동", light: "☀ 밝게", dark: "☾ 어둡게" };
