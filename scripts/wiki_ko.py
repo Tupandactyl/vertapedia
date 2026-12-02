@@ -178,6 +178,8 @@ def by_group(q):
 def take(lst, budget, start=0):
     """lst[start:]에서 시트 순서대로 budget 글자까지(첫 종은 길어도 넣는다). (고른 수, 글자 수)"""
     n, total = 0, 0
+    if budget <= 0:  # --reptiles 1 이나 0 으로 한쪽만 돌릴 때 다른 쪽은 한 종도 넣지 않는다
+        return n, total
     for sci, c in lst[start:]:
         if (n or start) and total + c > budget:
             break
@@ -193,8 +195,8 @@ def next_batch(chars, reptile_share=REPTILE_SHARE):
     g = by_group(q)
     birds, reps = g["AVES"], g["REPTILIA"]
     nr, cr = take(reps, chars * reptile_share)
-    nb, cb = take(birds, chars - cr)
-    if nb == len(birds) and nr < len(reps):  # 조류가 다 끝났으면 파충류로 채운다
+    nb, cb = take(birds, chars - cr if reptile_share < 1 else 0)
+    if nb == len(birds) and nr < len(reps) and reptile_share > 0:  # 조류가 다 끝났으면 파충류로 채운다
         k, c = take(reps, chars - cb - cr, nr)
         nr, cr = nr + k, cr + c
     picked = [s for s, _ in birds[:nb]] + [s for s, _ in reps[:nr]]

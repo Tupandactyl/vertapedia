@@ -19,6 +19,7 @@
 - 최신 시트: `python scripts/fetch_sheets.py`. 구글에 닿지 못하는 환경(클라우드 세션)이면 GitHub Actions가 국명 자료가 바뀔 때마다 올려 두는 sheets 브랜치 사본을 쓴다: `git fetch --depth=1 origin sheets`, `git show FETCH_HEAD:birds.xlsx > data/birds.xlsx`, `git show FETCH_HEAD:reptiles.xlsx > data/reptiles.xlsx`
 - `python scripts/import_names.py`
 - `python scripts/wiki_ko.py next --chars 300000`: 묶음은 `translation_review/batches.json`. 글자 수의 30%는 파충류, 나머지는 조류(각각 시트 순서). 한쪽이 끝나면 다른 쪽이 전부 쓴다.
+- 2026-12-02부터 두 계정이 나눠 돌린다: 이 계정(클라우드 세션)은 파충류만 `next --chars N --reptiles 1`, 다른 계정은 조류만 `next --chars N --reptiles 0`. 0이나 1이면 다른 무리는 한 종도 넣지 않는다.
 
 ## 3. 번역
 - 묶음마다 서브에이전트(model: sonnet)를 하나씩, 동시에 최대 4개. 지침은 `scripts/wiki_ko_brief.md`.
