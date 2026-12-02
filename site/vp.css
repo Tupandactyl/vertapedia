@@ -136,7 +136,7 @@ ul.res{background:none;border:0;border-top:1px solid var(--line);border-radius:0
 button.more{border-radius:2px;background:none}
 /* 모바일: 본문·제목을 한 단계 작게(공통 스타일이 종 문서의 모바일 크기를 덮지 않게) */
 @media (max-width:640px){
-  .prose{font-size:15px;line-height:1.7}
+  .prose{font-size:15px;line-height:1.6}
   .prose h2,.distsec .distcard>h3{font-size:20px}
   .prose h3{font-size:17px}
   .prose h4,.prose h5{font-size:15px}
