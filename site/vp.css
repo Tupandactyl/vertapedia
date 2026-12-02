@@ -39,15 +39,15 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
 .stickbar{background:var(--bg);box-shadow:none;border-bottom:1px solid var(--line)}
 .stickbar-in{flex-wrap:nowrap;align-items:baseline}
 .stickbar .sbt{display:flex;align-items:baseline;gap:0 10px;min-width:0;flex:1 1 auto;overflow:hidden;white-space:nowrap}
-.stickbar .sbt b{overflow:hidden;text-overflow:ellipsis;flex:0 1 auto;min-width:0}
-.stickbar .sbt i{overflow:hidden;text-overflow:ellipsis;min-width:0}
+.stickbar .sbt b{overflow:hidden;text-overflow:ellipsis;flex:0 0 auto;max-width:100%}
+.stickbar .sbt i{overflow:hidden;text-overflow:ellipsis;min-width:0;flex:0 3 auto}
 .stickbar .sbpn{display:flex;gap:14px;flex:0 1 auto;min-width:0;margin-left:auto}
-.stickbar .sbpn a{min-width:0;max-width:10em;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;color:var(--muted)}
+.stickbar .sbpn a{min-width:0;max-width:10em;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;color:var(--muted);text-decoration:none}
 .stickbar .sbpn b{font-family:var(--body);font-size:14px;font-weight:500;color:var(--muted)}
-.stickbar .sbpn a:hover b{color:var(--moss);text-decoration:underline;text-underline-offset:3px}
+.stickbar .sbpn a:hover,.stickbar .sbpn a:hover b{color:var(--moss);text-decoration:none}
 .stickbar .sbpn .pv b::before{content:"‹ "}
 .stickbar .sbpn .nx b::after{content:" ›"}
-@media (max-width:640px){.stickbar .sbt i{display:none}.stickbar .sbpn{gap:10px;max-width:55%}.stickbar .sbpn a{max-width:7.5em}}
+@media (max-width:640px){.stickbar .sbt{gap:0 7px}.stickbar .sbt b{font-size:16px}.stickbar .sbt i{font-size:12.5px}.stickbar .sbpn{gap:10px;max-width:50%}.stickbar .sbpn a{max-width:6em}}
 
 /* 상자 걷어 내기: 카드는 윗줄 하나로 시작하는 곁글 */
 .card{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:12px 0 0}
