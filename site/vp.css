@@ -197,7 +197,10 @@ button.more{border-radius:2px;background:none}
   body.sp #top.menu .mnu>.themetog{font-size:13px;width:100%}
   body.sp #main{display:flex;flex-direction:column}
   body.sp #main>.pn:first-child{order:-2;margin:0;padding:4px 0}
-  body.sp #main>.galwrap{order:-1;margin:0 -16px 12px}
+  body.sp #main>.galwrap{order:-2;margin:0 -16px 12px}
+  /* 사진 없음: 분류 경로와 국명 사이 */
+  body.sp #main>.crumb,body.sp #main>.nophoto{order:-1}
+  body.sp #main>.nophoto{margin:10px 0 0;padding:16px}
   body.sp .pn small,body.sp .pn .pos{display:none}
   body.sp .pn a{padding:2px 0}
   body.sp .pn b{font-size:14px;font-weight:500;color:var(--muted)}
