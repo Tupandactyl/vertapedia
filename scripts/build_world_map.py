@@ -39,7 +39,9 @@ OVERSEAS = {"FRA": [("GF", -55, -51, 1, 6.5), ("GP", -62, -60.9, 15.8, 16.6), ("
                     ("RE", 55, 56, -21.5, -20.7), ("YT", 44.9, 45.4, -13.1, -12.5)],
             "NOR": [("SJ", -10, 40, 74, 82)],
             "NLD": [("BQ", -69, -62, 11.5, 18.5)]}
-NAMES = {"US": "United States", "US-HI": "Hawaii", "US-AK": "Alaska", "ID": "Indonesia", "ID-PAP": "Papua (Indonesia)",
+# 미국 서부: 몬태나·와이오밍·콜로라도·뉴멕시코와 그 서쪽(대략 서경 100도, 그레이트플레인스 서쪽 경계)
+US_WEST = {"washington", "oregon", "california", "nevada", "idaho", "montana", "wyoming", "utah", "colorado", "arizona", "newmexico"}
+NAMES = {"US": "Eastern United States", "US-W": "Western United States", "US-HI": "Hawaii", "US-AK": "Alaska", "ID": "Indonesia", "ID-PAP": "Papua (Indonesia)",
          "ID-WAL": "Wallacea (Sulawesi, Maluku, Nusa Tenggara)", "ES": "Spain", "ES-CN": "Canary Islands", "PT": "Portugal",
          "PT-AC": "Azores", "PT-MA": "Madeira", "EC": "Ecuador", "EC-GAL": "Galápagos", "JP": "Japan", "JP-OKI": "Okinawa",
          "RU": "Russia (Europe)", "RU-AS": "Russia (Asia)", "CN": "China", "CN-NE": "Northeast China", "CN-W": "Western China",
@@ -55,6 +57,8 @@ def region(iso3, name, lon=None, lat=None):
     """행정구역 이름(·중심점) → 지역 코드"""
     base, n = SPLIT[iso3], norm(name)
     if iso3 == "USA":
+        if n in US_WEST:
+            return "US-W"
         return "US-HI" if n == "hawaii" else "US-AK" if n == "alaska" else base
     if iso3 == "IDN":
         if "papua" in n:

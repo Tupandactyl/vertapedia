@@ -9,7 +9,7 @@ from babel import Locale
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 # 지도에서 따로 그리는 지역과, 지역을 떼어 낸 나머지 본토(scripts/build_world_map.py)
-REGION = {"US": "미국 본토", "US-HI": "하와이", "US-AK": "알래스카", "ID": "인도네시아 서부", "ID-PAP": "인도네시아령 파푸아",
+REGION = {"US": "미국 동부", "US-W": "미국 서부", "US-HI": "하와이", "US-AK": "알래스카", "ID": "인도네시아 서부", "ID-PAP": "인도네시아령 파푸아",
           "ID-WAL": "월리시아", "ES": "스페인 본토", "ES-CN": "카나리아제도", "PT": "포르투갈 본토", "PT-AC": "아조레스제도",
           "PT-MA": "마데이라제도", "EC": "에콰도르 본토", "EC-GAL": "갈라파고스제도", "JP": "일본 본토", "JP-OKI": "오키나와",
           "RU": "러시아(유럽)", "RU-AS": "러시아(아시아)", "CN": "중국 중남부", "CN-NE": "중국 동북부", "CN-W": "중국 서부",

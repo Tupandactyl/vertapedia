@@ -84,6 +84,11 @@ def dist_of(sci):
     places = RANGE_PLACES.get(sci)
     if places and "Holarctic" in (bird_range.get(sci) or ""):
         places = dict(places, n=sorted(set(places.get("n", [])) | set(HOLARCTIC_EAST)))
+    # 미국 서부(US-W)는 AviList 지명표에 따로 없다: 미국이 나오면 '일부만 걸치는 곳'으로 두어 기록으로 판정한다
+    if places and {"US"} & (set(places.get("n", [])) | set(places.get("h", [])) | set(places.get("t", []))):
+        places = dict(places, t=sorted(set(places.get("t", [])) | {"US-W"}))
+    if places and "US" in places.get("i", []):
+        places = dict(places, i=sorted(set(places["i"]) | {"US-W"}))
     intro_flag, native_flag = distrule.flags(estab.get(sci), c)
     major = distrule.bird_habitat(c, GEO, places, intro_flag) if places else distrule.habitat(c, GEO)
     if c.get("KR"):
