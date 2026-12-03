@@ -44,7 +44,7 @@ body{background:var(--bg);color:var(--ink)}
 .bigs button{align-self:stretch;border:0;background:var(--moss);color:var(--bg);font:inherit;font-size:15px;font-weight:700;padding:0 18px;cursor:pointer}
 .quick{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0 0}
 .quick>*{display:flex;flex-direction:column;align-items:center;gap:6px;padding:10px 0 8px;border:1px solid var(--line);font-size:13px;font-weight:600}
-.qi{width:28px;height:28px;color:var(--moss);flex:none}
+.qi{width:28px;height:28px;color:var(--moss);flex:none;overflow:visible}
 .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:0;margin:18px 0 0;border-top:1px solid var(--line)}
 .stats>*{padding:12px 0;border-bottom:1px solid var(--line)}
 .stats>:nth-child(odd){padding-right:10px}
@@ -87,7 +87,7 @@ body{background:var(--bg);color:var(--ink)}
 .rbtn.l{left:-14px}.rbtn.r{right:-14px}
 .rbtn[disabled]{opacity:0;pointer-events:none}
 .shuf{font:inherit;font-size:13px;background:none;border:1px solid var(--line);color:var(--muted);padding:2px 10px;cursor:pointer;display:inline-flex;align-items:center;gap:5px;margin-left:auto}
-.shuf svg{width:15px;height:15px}
+.shuf svg{width:15px;height:15px;overflow:visible}
 .shuf:hover{color:var(--ink);border-color:var(--moss)}
 @media (hover:hover) and (min-width:641px){.rbtn{display:block}}
 /* PC */
@@ -120,6 +120,15 @@ body{background:var(--bg);color:var(--ink)}
   .top .logo{font-size:20px}
   .top .hs,.mnu,.rnd .rt{display:none}
   .rc .ri:nth-child(n+6){display:none}
+  /* 첫 화면 세로 간격 */
+  .today .cap{padding-top:12px}
+  .intro{padding-top:28px}
+  .intro .sub{margin:10px 0 24px}
+  .quick{margin-top:20px;gap:10px}
+  .quick>*{padding:13px 0 11px}
+  .stats{margin-top:28px}
+  .stats>*{padding:15px 0}
+  .sec{margin-top:44px}
   .top nav{gap:12px}
   .hsbtn,.menubtn{display:inline-flex}
   .menubtn{font-size:20px;line-height:1}
@@ -166,7 +175,7 @@ body{background:var(--bg);color:var(--ink)}
     </section>
     <section class="sec">
       <h2>한국에서 기록된 종 <span id="krn" style="font-size:14px;font-weight:500;color:var(--muted)"></span><a class="all" href="region.html?r=KR">모두 보기 ›</a></h2>
-      <p class="note">GBIF 기록 기준</p>
+      <div class="tabs"><span class="note" style="margin:0">GBIF 기록 기준 · 무작위 순서</span><button type="button" class="shuf" id="krshuf" title="무작위로 다시 섞기"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="1.5" y="1.5" width="17" height="17" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="6" cy="6" r="1.5" fill="currentColor"/><circle cx="14" cy="6" r="1.5" fill="currentColor"/><circle cx="10" cy="10" r="1.5" fill="currentColor"/><circle cx="6" cy="14" r="1.5" fill="currentColor"/><circle cx="14" cy="14" r="1.5" fill="currentColor"/></svg>섞기</button></div>
       <div class="rw"><button type="button" class="rbtn l" aria-label="앞으로">‹</button><div class="rail" id="kr"></div><button type="button" class="rbtn r" aria-label="뒤로">›</button></div>
     </section>
   </div>
@@ -209,7 +218,8 @@ const $=id=>document.getElementById(id);
   $('props').innerHTML=D.props.map(e=>row(e,'편집진 제안')).join('');
   $('krn').textContent=n(C.kr)+'종';
   showF(false);
-  $('kr').innerHTML=D.kr.map(k=>`<a class="kr" href="${sp(k.sci)}"><div class="im"><img src="${esc(img(k.ph,'small'))}" alt="" loading="lazy"></div><b>${esc(k.name||k.sci)}</b></a>`).join('');
+  const krDraw=()=>{$('kr').innerHTML=mix(D.kr).slice(0,24).map(k=>`<a class="kr" href="${sp(k.sci)}"><div class="im"><img src="${esc(img(k.ph,'small'))}" alt="" loading="lazy"></div><b>${esc(k.name||k.sci)}</b></a>`).join('');$('kr').scrollLeft=0;edge($('kr'))};
+  krDraw();$('krshuf').onclick=krDraw;
   document.querySelectorAll('.rw').forEach(w=>{const r=w.querySelector('.rail');
     w.querySelector('.l').onclick=()=>r.scrollBy({left:-r.clientWidth*.9,behavior:'smooth'});
     w.querySelector('.r').onclick=()=>r.scrollBy({left:r.clientWidth*.9,behavior:'smooth'});

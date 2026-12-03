@@ -812,7 +812,7 @@ home = dict(
     famn={g: sum(1 for f in fams_all if f["g"] == g) for g in ("A", "R")},
     recent=[home_card(e, e["ko"]) for e in sorted((e for e in HL if e["ko"] and e["ph"] and e["name"]), key=lambda e: (e["ko"], e["sci"]), reverse=True)[:8]],
     props=prop_list,
-    kr=[home_card(e) for e in kr_all if e["ph"]][:12],
+    kr=[home_card(e) for e in kr_all if e["ph"]],  # 메인에서 섞어 24종씩
 )
 
 (DATA / "name_changes.json").write_text(json.dumps(name_changes, ensure_ascii=False, indent=0), encoding="utf-8")  # 검토 페이지에서 읽는다

@@ -158,7 +158,7 @@ button.more{border-radius:2px;background:none}
 .phn,.phzoom,.hsbtn,.menubtn,.gnav{display:none}
 /* 무작위 종: 주사위 + 글자(모바일은 주사위만) */
 .top nav .rnd{display:inline-flex;align-items:center;gap:6px}
-.top nav .rnd .dice{width:18px;height:18px;color:var(--moss);fill:var(--moss)}
+.top nav .rnd .dice{width:18px;height:18px;color:var(--moss);fill:var(--moss);flex:none;overflow:visible}
 .top nav .rnd .dice rect{fill:none}
 /* 넘김 안내 화살표: 반투명 흰색으로 잠깐 깜빡였다가 사라진다 */
 .galwrap{position:relative}
