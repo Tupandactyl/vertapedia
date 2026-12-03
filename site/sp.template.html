@@ -600,6 +600,7 @@ function render(d){
     <section id="talk"></section>
     <div class="pnb" style="margin-top:28px">${pn(d)}</div>`;
   if(typeof galHint==='function')galHint();
+  crumbMore();
   VTalk.mount(document.getElementById('talk'),'sp:'+d.sci.replace(/ /g,'_'),d.name||d.sci);
   placeNav();
   drawDist(d);
@@ -648,6 +649,12 @@ document.addEventListener('click',e=>{const b=e.target.closest('.phzoom');if(!b)
   const w=b.closest('.galwrap');MULTI=!w.classList.contains('multi');
   try{localStorage.setItem('vp-photo-multi',MULTI?'1':'0')}catch(err){}
   setMulti(w,MULTI)});
+// 모바일: 분류 경로가 길어 한 줄을 넘으면 끝에 '…' 단추. 누르면 전체 경로를 펼친다
+function crumbMore(){
+  const c=document.querySelector('#main>.crumb');if(!c||!matchMedia('(max-width:640px)').matches||c.scrollWidth<=c.clientWidth+1)return;
+  c.classList.add('clip');const b=document.createElement('button');b.type='button';b.className='crmore';b.textContent='…';b.setAttribute('aria-label','분류 경로 전체 보기');
+  b.onclick=()=>{c.classList.remove('clip');c.classList.add('open');b.remove()};c.append(b);
+}
 // 넘길 수 있는 쪽에 반투명 화살표를 잠깐 띄웠다가 지운다(옆으로 밀면 다음 사진이라는 안내)
 function hint(box,sc){
   if(!box||!sc)return;const n=sc.children.length;if(n<2)return;
