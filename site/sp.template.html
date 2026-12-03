@@ -142,7 +142,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--moss);outline-offse
 .distmap .sphere{fill:none;stroke:var(--line);stroke-width:.8}
 .distmap:hover .sphere{stroke:var(--moss);stroke-width:1.5}
 .card h3 .distnames{display:block;margin-top:3px;font-family:var(--body);font-size:12.5px;font-weight:400;line-height:1.55;color:var(--muted)}
-.distnames .nm{white-space:nowrap}.distnames details{display:inline}.distnames summary{display:inline;cursor:pointer;color:var(--moss);margin-left:4px;list-style:none}.distnames summary::-webkit-details-marker{display:none}.distnames details[open] summary{display:none}.distnames .in{display:block}
+.distnames .nm{white-space:nowrap}.distnames a.nm{color:inherit;text-decoration:none}.distnames a.nm:hover{color:var(--moss);text-decoration:underline;text-underline-offset:2px}.distnames details{display:inline}.distnames summary{display:inline;cursor:pointer;color:var(--moss);margin-left:4px;list-style:none}.distnames summary::-webkit-details-marker{display:none}.distnames details[open] summary{display:none}.distnames .in{display:block}
 .distleg{font-size:12px;color:var(--muted);margin:8px 0 2px;display:flex;align-items:center;gap:4px 12px;flex-wrap:wrap}
 .distleg .lg{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
 .distleg .sw{display:inline-block;width:12px;height:12px;border-radius:3px}
@@ -519,8 +519,10 @@ function iucnCard(d){
 // 분포: 지도(누르면 iNaturalist 관찰 지도) + 관찰 수 + 조류는 AviList 분포 설명
 function distNames(g){
   if(!g||!(g.mk||[]).length&&!(g.ik||[]).length)return '';
-  const list=a=>a.map(n=>`<span class="nm">${esc(n)}</span>`).join(', ');
-  const m=g.mk||[],i=g.ik||[],FEW=15;  // 많으면 기록 많은 곳만 먼저 보이고 나머지는 접어 둔다
+  // 나라·지역 이름을 누르면 지역 페이지(region.html)로 간다. 이름(mk·ik)과 코드(m·i)는 같은 순서
+  const pair=(ns,cs)=>ns.map((n,k)=>[n,(cs||[])[k]]);
+  const list=a=>a.map(([n,c])=>c&&c!=='XZ'?`<a class="nm" href="region.html?r=${encodeURIComponent(c)}">${esc(n)}</a>`:`<span class="nm">${esc(n)}</span>`).join(', ');
+  const m=pair(g.mk||[],g.m),i=pair(g.ik||[],g.i),FEW=15;  // 많으면 기록 많은 곳만 먼저 보이고 나머지는 접어 둔다
   const shown=m.length>FEW+3?`${list(m.slice(0,FEW))}<details class="more"><summary>외 ${m.length-FEW}곳</summary>${list(m.slice(FEW))}</details>`:list(m);
   return `<small class="distnames">${shown}${i.length?`<span class="in">이입: ${list(i)}</span>`:''}</small>`;
 }
