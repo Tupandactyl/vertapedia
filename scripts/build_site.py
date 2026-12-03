@@ -64,6 +64,14 @@ estab = load("establishment.json", {})  # iNaturalist 나라별 토착/도입 �
 
 DIST_C = {}  # 종별 지역 기록 수(지역 페이지에서 씀)
 DIST_I = {}  # 종별 iNaturalist 가 도입으로 표시한 지역
+# 한국: 국내 목록을 기록보다 앞세운다. 한국조류목록(가 범주)에 있고 한국 기록이 100건 이상이면 서식국(미조는 기록이 적다),
+# 한국양서파충류학회 목록에 있으면 서식국. 학회 목록의 도입 거북류는 이입종으로 둔다.
+KR_LIST = {t["sci"] for t in names if t["rank"] == "species" and ((t.get("kos") or {}).get("category") or "").startswith("가")}
+KR_REPT = {t["sci"] for t in names if t["rank"] == "species" and t.get("kshr")}
+KR_ANY = {t["sci"] for t in names if t["rank"] == "species" and (t.get("kos") or t.get("kshr"))}
+KR_INTRO = {"Trachemys scripta", "Pseudemys concinna", "Pseudemys nelsoni", "Pelodiscus sinensis"}
+# AviList 설명의 'Holarctic' 을 지명으로 바꿀 때 동아시아가 빠졌던 것(build_range_places 의 표를 고치기 전 자료) 보충
+HOLARCTIC_EAST = ["RU-AS", "KZ", "KG", "TJ", "TM", "UZ", "MN", "CN", "CN-NE", "CN-W", "JP", "KR", "KP"]
 
 
 def dist_of(sci):
@@ -74,13 +82,22 @@ def dist_of(sci):
         return None
     DIST_C[sci] = c
     places = RANGE_PLACES.get(sci)
+    if places and "Holarctic" in (bird_range.get(sci) or ""):
+        places = dict(places, n=sorted(set(places.get("n", [])) | set(HOLARCTIC_EAST)))
     intro_flag, native_flag = distrule.flags(estab.get(sci), c)
     major = distrule.bird_habitat(c, GEO, places, intro_flag) if places else distrule.habitat(c, GEO)
+    if c.get("KR"):
+        if sci in KR_INTRO:
+            major.add("KR")
+            intro_flag = set(intro_flag) | {"KR"}
+        elif (sci in KR_LIST and c["KR"] >= 100) or sci in KR_REPT:
+            major.add("KR")
+            native_flag = set(native_flag) | {"KR"}
     said_native, said_intro = set((places or {}).get("n", [])), set((places or {}).get("i", []))
     intro_flag, native_flag = (intro_flag - said_native) | said_intro, (native_flag | said_native) - said_intro
     DIST_I[sci] = set(intro_flag)
     home = distrule.home_range(major, c, intro_flag, native_flag, GEO)
-    intro = ((major - home) & intro_flag) | (major & said_intro)
+    intro = ((major - home) & intro_flag) | (major & said_intro) | ({"KR"} & major if sci in KR_INTRO else set())
     rare = sorted(k for k in c if k not in major)
     native, intro = (sorted(s, key=lambda k: (-c[k], k)) for s in (major - intro, intro))  # 기록 많은 곳부터
     ko = lambda a: [REGION_KO.get(k, k) for k in a]
@@ -773,6 +790,7 @@ for k in used:
     else:
         reg_pages[k] = (REGION_KO.get(k, k), {k}, base if "-" in k and base in split else None)
 PH_PRE = "https://inaturalist-open-data.s3.amazonaws.com/photos/"
+RARE_MIN = 10  # 지역 페이지 드문 기록에 올릴 최소 기록 수
 shutil.rmtree(SITE / "data" / "region", ignore_errors=True)
 (SITE / "data" / "region").mkdir(parents=True)
 reg_index = []
@@ -788,6 +806,11 @@ for rid, (rname, codes, parent) in reg_pages.items():
         # 세계 기록 비율로는 드문 기록이지만 이 지역에 기록이 넉넉하고 iNaturalist 가 도입으로 표시하면 이입종(집비둘기·붉은귀거북 등)
         if cat == "r" and rec >= 20 and codes & DIST_I.get(e["sci"], set()):
             cat = "i"
+        if cat == "r" and rec < RARE_MIN:  # 기록이 몇 건뿐인 드문 기록은 오동정·좌표 오류가 많아 빼 둔다
+            continue
+        # 한국: 국내 목록에 없는 드문 기록은 분류가 갈린 자매종 기록(대륙까치 ← 까치 등)이나 사육 개체라 뺀다
+        if cat == "r" and "KR" in codes and e["sci"] not in KR_ANY:
+            continue
         ph = e["ph"] or ""
         rrows.append([e["g"], e["sci"], e["name"], e["en"], e["fam"], e["famko"], cat, rec,
                      "~" + ph[len(PH_PRE):] if ph.startswith(PH_PRE) else ph, e["iucn"], e["pos"]])

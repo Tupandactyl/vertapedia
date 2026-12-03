@@ -110,7 +110,7 @@ CURATED = {
     "Kauai": "US-HI", "Oahu": "US-HI", "Maui": "US-HI", "Molokai": "US-HI", "Lanai": "US-HI", "Alaskan": "US-AK",
     "Ogasawara": "JP", "Bonin": "JP", "Iwo": "JP", "Yakushima": "JP", "Izu": "JP",
     "Chukotskiy Peninsula": "RU-AS", "Chukotka": "RU-AS", "Amurland": "RU-AS", "Russian Far East": "RU-AS", "Transbaikalia": "RU-AS", "Lake Baikal": "RU-AS", "Wrangel Island": "RU-AS", "New Siberian": "RU-AS", "Lena": "RU-AS", "Kuril": "RU-AS", "Commander": "RU-AS", "Ural Mountains": "RU RU-AS", "Novaya Zemlya": "RU", "Altai": "RU-AS MN CN-W KZ", "Inner Mongolia": "CN-NE",
-    "Holarctic": f"{EUROPE} RU-AS CA US US-AK GL", "Old World": f"{EUROPE} {ASIA} {SSA} {NORTH_AF}",
+    "Holarctic": f"{EUROPE} RU-AS {CENT_ASIA} MN CN CN-NE CN-W JP KR KP CA US US-AK GL", "Old World": f"{EUROPE} {ASIA} {SSA} {NORTH_AF}",
     "Tenasserim": "MM TH", "Tonkin": "VN", "Langbian": "VN", "Hong Kong": "HK", "Goa": "IN", "Indian Peninsula": "IN", "Indian Subcontinent": "IN PK NP BT BD LK", "Indus Valley": "PK", "Punjab": "IN PK", "Brahmaputra": "IN BD", "Peninsular Malaysia": "MY", "Sinai Peninsula": "EG", "Nile Valley": "EG SD", "Nile River": "EG SD",
     "Unguja": "TZ", "Mafia Island": "TZ", "Aldabra": "SC", "Mahé": "SC", "Malagasy": "MG", "Mascarene": "RE MU", "Mohéli": "KM", "Grand Comoro Island": "KM", "Fynbos": "ZA", "Cape Province": "ZA", "Albertine Rift": "CD UG RW BI TZ", "Namib and Kalahari": "NA BW ZA", "Kalahari": "NA BW ZA",
     "Pyrenees": "ES FR", "European Alps": "FR IT CH AT DE SI",
