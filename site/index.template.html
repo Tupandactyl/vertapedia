@@ -132,8 +132,7 @@ body{background:var(--bg);color:var(--ink)}
 <body class="home">
 <header class="top" id="top"><div class="top-in">
   <a class="logo" href="./">Vertapedia</a>
-  <form class="hs" action="find.html" role="search"><input name="q" type="search" placeholder="이름 찾기 (한글·학명·초성)" aria-label="이름 찾기"></form>
-  <nav><button type="button" class="hsbtn" id="hsbtn" aria-label="이름 찾기"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13 13l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><a href="random.html" class="rnd" title="무작위 종 문서" aria-label="무작위 종"><svg class="dice" viewBox="0 0 20 20" aria-hidden="true"><rect x="1.5" y="1.5" width="17" height="17" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="6" cy="6" r="1.5"/><circle cx="14" cy="6" r="1.5"/><circle cx="10" cy="10" r="1.5"/><circle cx="6" cy="14" r="1.5"/><circle cx="14" cy="14" r="1.5"/></svg><span class="rt">무작위 종</span></a><button type="button" class="menubtn" id="menubtn" aria-label="메뉴" aria-expanded="false" aria-controls="mnu">☰</button><span class="mnu" id="mnu"><a href="find.html">분류군</a><a href="review.html">명칭 기준</a></span></nav>
+  <nav></nav>
 </div></header>
 <main class="hm" id="hm">
   <section class="hero">
@@ -218,12 +217,6 @@ const $=id=>document.getElementById(id);
 })(HOME);
 function edge(r){const w=r.parentNode;if(!w.classList.contains('rw'))return;
   w.querySelector('.l').disabled=r.scrollLeft<4;w.querySelector('.r').disabled=r.scrollLeft+r.clientWidth>=r.scrollWidth-4}
-// 모바일 머리: 돋보기는 큰 검색창으로, ☰ 은 메뉴(분류군·명칭 기준·화면 모드)
-$('hsbtn').onclick=()=>{const q=$('bq');q.scrollIntoView({block:'center'});q.focus()};
-function menu(on){$('top').classList.toggle('menu',on);$('menubtn').setAttribute('aria-expanded',on)}
-$('menubtn').addEventListener('click',e=>{e.stopPropagation();menu(!$('top').classList.contains('menu'))});
-document.addEventListener('click',e=>{if(!e.target.closest('#mnu,#menubtn'))menu(false)});
-document.addEventListener('DOMContentLoaded',()=>{const b=document.querySelector('header .themetog');if(b)$('mnu').append(b)});
 </script>
 </body>
 </html>
