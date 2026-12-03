@@ -239,3 +239,5 @@ button.more{border-radius:2px;background:none}
   body.sp .phzoom{display:block;position:absolute;z-index:3;right:8px;top:8px;font:inherit;font-size:11.5px;line-height:1.4;padding:2px 9px;border:0;border-radius:9px;background:rgba(0,0,0,.55);color:#fff;cursor:pointer}
   body.sp .ph figcaption{padding-right:8px}
 }
+
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
