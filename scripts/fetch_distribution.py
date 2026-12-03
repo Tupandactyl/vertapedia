@@ -12,10 +12,12 @@
     python scripts/fetch_distribution.py --verbatim      # 못 찾은 종을 원자료에 적힌 학명(옛 학명 포함)으로 찾기
 """
 import json
+import os
 import re
 import sys
 import time
 import unicodedata
+import urllib.error
 import urllib.parse
 import urllib.request
 from collections import Counter
@@ -40,6 +42,8 @@ def get(url, params):
     for attempt in range(5):
         try:
             return json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60))
+        except urllib.error.HTTPError as e:  # 429: 요청이 많다 → 길게 쉰다
+            time.sleep(90 * (attempt + 1) if e.code == 429 else 5 * (attempt + 1))
         except Exception:
             time.sleep(5 * (attempt + 1))
     return None
@@ -150,6 +154,8 @@ def get_multi(url, params, extra):
     for attempt in range(5):
         try:
             return json.load(urllib.request.urlopen(urllib.request.Request(url + "?" + q, headers=UA), timeout=60))
+        except urllib.error.HTTPError as e:  # 429: 요청이 많다 → 길게 쉰다
+            time.sleep(90 * (attempt + 1) if e.code == 429 else 5 * (attempt + 1))
         except Exception:
             time.sleep(5 * (attempt + 1))
     return None
@@ -226,15 +232,30 @@ def main():
         print("IUCN 등급 채움:", len(old), flush=True)
     if "--wild" in sys.argv:  # 받아 둔 종마다 야생 출처 나라별 기록(w)을 채운다
         todo_w = [s for s, v in out.items() if v and "g" not in v]  # 행정구역 집계(g)까지 없는 종
+        if "--countries" in sys.argv:  # 새로 나눈 나라(BR,CA 등)에 기록이 있는 종은 행정구역 집계를 다시 받는다
+            cs = set(sys.argv[sys.argv.index("--countries") + 1].split(","))
+            iso3 = {"BR": "BRA", "CA": "CAN", "MX": "MEX", "AR": "ARG", "PE": "PER", "CO": "COL", "CL": "CHL"}
+            pre = tuple(iso3[c] + "." for c in cs if c in iso3)
+            # 이미 다시 받은 종(그 나라 행정구역 기록이 있는 종)은 건너뛴다: 중간에 멈추면 이어서 받는다
+            todo_w = [s for s, v in out.items() if v and v.get("key") and not v.get("via") and cs & set(v.get("w") or {})
+                      and not any(g.startswith(pre) for g in (v.get("g") or {}))]
         done = 0
-        with ThreadPoolExecutor(max_workers=2) as ex:  # GBIF 가 429 를 내지 않게 둘씩
-            for s, w in zip(todo_w, ex.map(lambda s: wild(out[s]["key"]), todo_w)):
-                if w is not None:
-                    out[s]["w"], out[s]["g"] = w
-                done += 1
-                if done % 500 == 0:
-                    OUT.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-                    print(f"야생 {done}/{len(todo_w)}", flush=True)
+        ex = ThreadPoolExecutor(max_workers=1)  # 많이 받으면 GBIF 가 429 를 낸다: 하나씩
+        futs = [(s, ex.submit(wild, out[s]["key"])) for s in todo_w]
+        for s, fu in futs:
+            try:
+                w = fu.result(timeout=1500)
+            except TimeoutError:  # 가끔 연결이 끊긴 채 멈춘다: 받은 데까지 저장하고 끝낸다(다시 돌리면 이어서 받는다)
+                OUT.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+                print(f"멈춤: {done}/{len(todo_w)} 에서 저장하고 끝냄", flush=True)
+                os._exit(3)
+            if w is not None:
+                out[s]["w"], out[s]["g"] = w
+            done += 1
+            if done % 500 == 0:
+                OUT.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+                print(f"야생 {done}/{len(todo_w)}", flush=True)
+        ex.shutdown(wait=False)
         OUT.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         print("야생 기록 채운 종:", done, flush=True)
         return

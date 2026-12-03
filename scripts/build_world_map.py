@@ -33,19 +33,30 @@ DATA = Path(__file__).resolve().parent.parent / "data"
 TOL = 0.08  # 단순화(도)
 
 SPLIT = {"USA": "US", "IDN": "ID", "ESP": "ES", "PRT": "PT", "ECU": "EC", "JPN": "JP", "RUS": "RU", "CHN": "CN",
-         "AUS": "AU", "IND": "IN"}
+         "AUS": "AU", "IND": "IN", "BRA": "BR", "CAN": "CA", "MEX": "MX", "ARG": "AR"}
 # 해외 영토: (코드, 서경·동경 최소, 최대, 위도 최소, 최대)
 OVERSEAS = {"FRA": [("GF", -55, -51, 1, 6.5), ("GP", -62, -60.9, 15.8, 16.6), ("MQ", -61.3, -60.7, 14.3, 15),
                     ("RE", 55, 56, -21.5, -20.7), ("YT", 44.9, 45.4, -13.1, -12.5)],
             "NOR": [("SJ", -10, 40, 74, 82)],
             "NLD": [("BQ", -69, -62, 11.5, 18.5)]}
 # 미국 서부: 몬태나·와이오밍·콜로라도·뉴멕시코와 그 서쪽(대략 서경 100도, 그레이트플레인스 서쪽 경계)
+# 브라질: 아마존(북부 주), 세하두·카칭가·판타나우(중서부·북동부), 나머지는 대서양림(남동부·남부)
+BR_AMAZON = {"acre", "amazonas", "amapa", "para", "rondonia", "roraima"}
+BR_CENTRAL = {"tocantins", "maranhao", "piaui", "ceara", "riograndedonorte", "paraiba", "pernambuco", "alagoas", "sergipe",
+              "bahia", "goias", "distritofederal", "matogrosso", "matogrossodosul"}
+# 캐나다 서부(로키·태평양 연안), 멕시코 북부(사막·건조 지대), 아르헨티나 파타고니아
+CA_WEST = {"britishcolumbia", "alberta", "yukon"}
+MX_NORTH = ("bajacalifornia", "sonora", "chihuahua", "coahuila", "nuevoleon", "tamaulipas", "durango", "sinaloa", "zacatecas")
+AR_SOUTH = {"neuquen", "rionegro", "chubut", "santacruz", "tierradelfuego"}
 US_WEST = {"washington", "oregon", "california", "nevada", "idaho", "montana", "wyoming", "utah", "colorado", "arizona", "newmexico"}
 NAMES = {"US": "Eastern United States", "US-W": "Western United States", "US-HI": "Hawaii", "US-AK": "Alaska", "ID": "Indonesia", "ID-PAP": "Papua (Indonesia)",
          "ID-WAL": "Wallacea (Sulawesi, Maluku, Nusa Tenggara)", "ES": "Spain", "ES-CN": "Canary Islands", "PT": "Portugal",
          "PT-AC": "Azores", "PT-MA": "Madeira", "EC": "Ecuador", "EC-GAL": "Galápagos", "JP": "Japan", "JP-OKI": "Okinawa",
          "RU": "Russia (Europe)", "RU-AS": "Russia (Asia)", "CN": "China", "CN-NE": "Northeast China", "CN-W": "Western China",
-         "AU": "Australia", "AU-TAS": "Tasmania", "IN": "India", "IN-AN": "Andaman and Nicobar Islands"}
+         "AU": "Australia", "AU-TAS": "Tasmania", "IN": "India", "IN-AN": "Andaman and Nicobar Islands",
+         "BR": "Southeastern and Southern Brazil", "BR-N": "Brazilian Amazon", "BR-C": "Central and Northeastern Brazil",
+         "CA": "Eastern and Northern Canada", "CA-W": "Western Canada", "MX": "Central and Southern Mexico",
+         "MX-N": "Northern Mexico", "AR": "Northern and Central Argentina", "AR-S": "Patagonia (Argentina)"}
 
 
 def norm(s):
@@ -76,6 +87,14 @@ def region(iso3, name, lon=None, lat=None):
         return base
     if iso3 == "ECU":
         return "EC-GAL" if "galapagos" in n or (lon is not None and lon < -85) else base
+    if iso3 == "BRA":
+        return "BR-N" if n in BR_AMAZON else "BR-C" if n in BR_CENTRAL else base
+    if iso3 == "CAN":
+        return "CA-W" if n in CA_WEST else base
+    if iso3 == "MEX":
+        return "MX-N" if n.startswith(MX_NORTH) else base
+    if iso3 == "ARG":
+        return "AR-S" if n.startswith(tuple(AR_SOUTH)) else base
     if iso3 == "JPN":
         return "JP-OKI" if "okinawa" in n else base
     if iso3 == "CHN":

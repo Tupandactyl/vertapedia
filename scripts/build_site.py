@@ -72,6 +72,7 @@ KR_ANY = {t["sci"] for t in names if t["rank"] == "species" and (t.get("kos") or
 KR_INTRO = {"Trachemys scripta", "Pseudemys concinna", "Pseudemys nelsoni", "Pelodiscus sinensis"}
 # AviList 설명의 'Holarctic' 을 지명으로 바꿀 때 동아시아가 빠졌던 것(build_range_places 의 표를 고치기 전 자료) 보충
 HOLARCTIC_EAST = ["RU-AS", "KZ", "KG", "TJ", "TM", "UZ", "MN", "CN", "CN-NE", "CN-W", "JP", "KR", "KP"]
+LATER_SPLIT = {"US": ["US-W"], "BR": ["BR-N", "BR-C"], "CA": ["CA-W"], "MX": ["MX-N"], "AR": ["AR-S"]}
 
 
 def dist_of(sci):
@@ -84,11 +85,13 @@ def dist_of(sci):
     places = RANGE_PLACES.get(sci)
     if places and "Holarctic" in (bird_range.get(sci) or ""):
         places = dict(places, n=sorted(set(places.get("n", [])) | set(HOLARCTIC_EAST)))
-    # 미국 서부(US-W)는 AviList 지명표에 따로 없다: 미국이 나오면 '일부만 걸치는 곳'으로 두어 기록으로 판정한다
-    if places and {"US"} & (set(places.get("n", [])) | set(places.get("h", [])) | set(places.get("t", []))):
-        places = dict(places, t=sorted(set(places.get("t", [])) | {"US-W"}))
-    if places and "US" in places.get("i", []):
-        places = dict(places, i=sorted(set(places["i"]) | {"US-W"}))
+    # 나중에 나눈 지역(US-W·BR-N 등)은 AviList 지명표에 따로 없다: 본국이 나오면 '일부만 걸치는 곳'으로 두어 기록으로 판정한다
+    if places:
+        named = set(places.get("n", [])) | set(places.get("h", [])) | set(places.get("t", []))
+        add_t = {x for b, xs in LATER_SPLIT.items() if b in named for x in xs}
+        add_i = {x for b, xs in LATER_SPLIT.items() if b in places.get("i", []) for x in xs}
+        if add_t or add_i:
+            places = dict(places, t=sorted(set(places.get("t", [])) | add_t), i=sorted(set(places.get("i", [])) | add_i))
     intro_flag, native_flag = distrule.flags(estab.get(sci), c)
     major = distrule.bird_habitat(c, GEO, places, intro_flag) if places else distrule.habitat(c, GEO)
     if c.get("KR"):
@@ -774,7 +777,8 @@ kr_all = sorted((e for e in HL if e["kr"]), key=lambda e: -e["obs"])
 # 지도 단위(나라, 나눈 나라의 지역 JP-OKI 등)마다 한 파일. 나눈 나라는 본토와 지역을 합친 나라 페이지(JP)로 묶고,
 # 지역(JP-OKI)은 따로도 둔다. 종의 갈래: e 고유종(서식국이 모두 이 페이지 안), m 주로 사는 종, i 도입·정착, r 드문 기록.
 COUNTRY_KO = {"RU": "러시아", "US": "미국", "CN": "중국", "ID": "인도네시아", "AU": "호주", "ES": "스페인",
-              "PT": "포르투갈", "IN": "인도", "EC": "에콰도르", "JP": "일본"}
+              "PT": "포르투갈", "IN": "인도", "EC": "에콰도르", "JP": "일본",
+              "BR": "브라질", "CA": "캐나다", "MX": "멕시코", "AR": "아르헨티나"}
 SUBREGION_KO = {"Eastern Asia": "동아시아", "South-eastern Asia": "동남아시아", "Southern Asia": "남아시아", "Central Asia": "중앙아시아",
                 "Northern Asia": "북아시아", "Western Asia": "서아시아", "Northern Europe": "북유럽", "Western Europe": "서유럽",
                 "Southern Europe": "남유럽", "Eastern Europe": "동유럽", "Northern Africa": "북아프리카", "Western Africa": "서아프리카",
