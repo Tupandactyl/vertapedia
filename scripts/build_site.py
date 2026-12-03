@@ -63,6 +63,7 @@ estab = load("establishment.json", {})  # iNaturalist 나라별 토착/도입 �
 
 
 DIST_C = {}  # 종별 지역 기록 수(지역 페이지에서 씀)
+DIST_I = {}  # 종별 iNaturalist 가 도입으로 표시한 지역
 
 
 def dist_of(sci):
@@ -77,6 +78,7 @@ def dist_of(sci):
     major = distrule.bird_habitat(c, GEO, places, intro_flag) if places else distrule.habitat(c, GEO)
     said_native, said_intro = set((places or {}).get("n", [])), set((places or {}).get("i", []))
     intro_flag, native_flag = (intro_flag - said_native) | said_intro, (native_flag | said_native) - said_intro
+    DIST_I[sci] = set(intro_flag)
     home = distrule.home_range(major, c, intro_flag, native_flag, GEO)
     intro = ((major - home) & intro_flag) | (major & said_intro)
     rare = sorted(k for k in c if k not in major)
@@ -782,8 +784,12 @@ for rid, (rname, codes, parent) in reg_pages.items():
             continue
         m, i = set(d["m"]), set(d["i"])
         cat = ("e" if m <= codes else "m") if m & codes else ("i" if i & codes else "r")
+        rec = sum(c.get(x, 0) for x in codes)
+        # 세계 기록 비율로는 드문 기록이지만 이 지역에 기록이 넉넉하고 iNaturalist 가 도입으로 표시하면 이입종(집비둘기·붉은귀거북 등)
+        if cat == "r" and rec >= 20 and codes & DIST_I.get(e["sci"], set()):
+            cat = "i"
         ph = e["ph"] or ""
-        rrows.append([e["g"], e["sci"], e["name"], e["en"], e["fam"], e["famko"], cat, sum(c.get(x, 0) for x in codes),
+        rrows.append([e["g"], e["sci"], e["name"], e["en"], e["fam"], e["famko"], cat, rec,
                      "~" + ph[len(PH_PRE):] if ph.startswith(PH_PRE) else ph, e["iucn"], e["pos"]])
     if not rrows:
         continue
