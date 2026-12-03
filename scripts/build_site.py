@@ -2,11 +2,12 @@
 
 - site/data/names.min.json : 검색용 가벼운 목록
 - site/data/tree.json      : 목 > (아목) > (상과) > 과 > (아과) > 속 > 종 분류군 (시트 순서)
-- site/data/random.json    : 첫 화면에서 고를 종 (국명과 사진이 있는 종)
+- site/data/random.json    : 무작위 종(random.html)에서 고를 종 (국명과 사진이 있는 종)
+- site/data/proposals.json : 편집진 제안 명칭과 처음 보인 날짜 (메인 화면의 최근 명칭 제안)
 - site/sp/<학명>.json      : 종 문서 (시트 기준 이전·다음 종 포함)
 - site/fam/<학명>.json     : 과 문서 — 명칭 근거와 포함 속·종 목록
 - site/sp/<학명>.html      : 종 주소. 공유 미리보기(Open Graph) 태그를 담고 본문은 sp.css·sp.js 로 그린다
-- site/{index,find,sp,fam}.html (sp.html 은 옛 주소 sp.html#학명 을 새 주소로 넘긴다)
+- site/{index,random,find,sp,fam}.html (sp.html 은 옛 주소 sp.html#학명 을 새 주소로 넘긴다)
 """
 import hashlib
 import html
@@ -573,6 +574,18 @@ pool = [t["sci"] for t in species if t.get("name") and has_pic(t["sci"])]
 (SITE / "data" / "nicks.json").write_text(dump(sorted({t["name"] for t in species if t.get("name") and len(t["name"]) <= 16 and " " not in t["name"]})), encoding="utf-8")
 
 # --- 종 문서 ---
+home_lite = {}  # 메인 화면에 쓸 종 요약
+
+
+def home_entry(rec):
+    ph = rec.get("photos") or []
+    return dict(sci=rec["sci"], g=rec["group"][0], name=rec.get("name"), en=rec.get("en"), status=rec["status"],
+                fam=(rec.get("family") or {}).get("sci"), ph=ph[0]["url"] if ph else None,
+                cr=ph[0].get("attribution") if ph else None, obs=(rec.get("inat") or {}).get("observations") or 0,
+                ko=(rec.get("wiki_ko") or {}).get("date") if rec.get("wiki_ko") else None,
+                kr="KR" in ((rec.get("dist") or {}).get("m") or []))
+
+
 shutil.rmtree(SITE / "sp", ignore_errors=True)
 (SITE / "sp").mkdir(parents=True)
 seq = {g: [t for t in species if t["group"] == g] for g in G}
@@ -612,6 +625,7 @@ for g, lst in seq.items():
             rec["wiki"] = dict(rec["wiki"], sections=[s for s in rec["wiki"].get("sections") or []
                                                       if (s.get("h") or "").strip().lower() not in BIB_SECTIONS])
         (SITE / "sp" / fname(t["sci"])).write_text(dump(rec), encoding="utf-8")
+        home_lite[t["sci"]] = home_entry(rec)
         shares[t["sci"]] = share_tags(rec)
         bodies[t["sci"]] = seo_body(rec, by_genus.get((g, t["sci"].split()[0]), ()))
 
@@ -678,6 +692,66 @@ for g, lst in fam_seq.items():
         (SITE / "fam" / fname(f["sci"])).write_text(dump(rec), encoding="utf-8")
         fam_pages[f["sci"]] = fam_seo(rec, sps)
 
+# --- 메인 화면(index.html) 자료 ---
+# 명칭 제안 날짜: 시트에는 날짜가 없으므로, 배포된 사이트의 data/proposals.json 과 비교해 새로 생기거나 바뀐 제안에
+# 이번 빌드 날짜를 붙인다. 처음(또는 읽지 못했을 때)은 기준선이라 날짜를 비워 둔다.
+KST = timezone(timedelta(hours=9))
+now_kst = datetime.now(KST)
+try:
+    with urllib.request.urlopen(SITE_URL + "data/proposals.json", timeout=30) as r:
+        prev_prop = json.load(r)
+except Exception as err:
+    print("지난 proposals 를 읽지 못함:", err)
+    prev_prop = None
+proposals = {}
+for t in species:
+    if t["status"] == "proposal" and t.get("name"):
+        old = (prev_prop or {}).get(t["sci"])
+        proposals[t["sci"]] = [t["name"], old[1] if old and old[0] == t["name"] else (now_kst.strftime("%Y-%m-%d") if prev_prop is not None else None)]
+(SITE / "data" / "proposals.json").write_text(dump(proposals), encoding="utf-8")
+
+
+def home_card(e, date=None):
+    c = dict(sci=e["sci"], name=e["name"], en=e["en"], ph=e["ph"])
+    if date:
+        c["date"] = date
+    return c
+
+
+HL = list(home_lite.values())
+fam_cards = {}
+for e in HL:
+    if not e["fam"]:
+        continue
+    f = fam_cards.setdefault((e["g"], e["fam"]), dict(g=e["g"], sci=e["fam"], name=(families.get(({"A": "AVES", "R": "REPTILIA"}[e["g"]], e["fam"])) or {}).get("name"), n=0, rep=None, _o=-1))
+    f["n"] += 1
+    if e["ph"] and e["name"] and e["obs"] > f["_o"]:
+        f["rep"], f["_o"] = e["ph"], e["obs"]
+fams_all = sorted(fam_cards.values(), key=lambda f: -f["n"])
+for f in fams_all:
+    f.pop("_o")
+cands = sorted((e for e in HL if e["ph"] and e["name"] and e["ko"] and e["obs"] > 500), key=lambda e: e["sci"])
+day0 = (now_kst.date() - datetime(1970, 1, 1).date()).days - 1
+today_list = [dict(home_card(cands[((d * 2654435761) & 0xFFFFFFFF) % len(cands)]), cr=cands[((d * 2654435761) & 0xFFFFFFFF) % len(cands)]["cr"])
+              for d in range(day0, day0 + 62)] if cands else []
+dated = sorted(((v[1], k) for k, v in proposals.items() if v[1]), reverse=True)
+prop_list = [home_card(home_lite[k], d) for d, k in dated if home_lite.get(k, {}).get("ph")][:5]
+if len(prop_list) < 5:  # 날짜가 쌓이기 전에는 관찰이 많은 제안으로 채운다(날짜 없음)
+    seen = {c["sci"] for c in prop_list}
+    prop_list += [home_card(e) for e in sorted(HL, key=lambda e: -e["obs"])
+                  if e["sci"] in proposals and e["ph"] and e["sci"] not in seen][:5 - len(prop_list)]
+kr_all = sorted((e for e in HL if e["kr"]), key=lambda e: -e["obs"])
+home = dict(
+    day0=day0, today=today_list,
+    counts=dict(A=sum(1 for e in HL if e["g"] == "A"), R=sum(1 for e in HL if e["g"] == "R"), named=sum(1 for e in HL if e["name"]), ko=sum(1 for e in HL if e["ko"]),
+                photo=sum(1 for e in HL if e["ph"]), kr=len(kr_all)),
+    fams={g: [f for f in fams_all if f["g"] == g and f["rep"]][:16] for g in ("A", "R")},
+    famn={g: sum(1 for f in fams_all if f["g"] == g) for g in ("A", "R")},
+    recent=[home_card(e, e["ko"]) for e in sorted((e for e in HL if e["ko"] and e["ph"] and e["name"]), key=lambda e: (e["ko"], e["sci"]), reverse=True)[:8]],
+    props=prop_list,
+    kr=[home_card(e) for e in kr_all if e["ph"]][:12],
+)
+
 (DATA / "name_changes.json").write_text(json.dumps(name_changes, ensure_ascii=False, indent=0), encoding="utf-8")  # 검토 페이지에서 읽는다
 
 # --- 분포 지도 ---
@@ -715,9 +789,10 @@ stats = {g: dict(total=len(seq[g]), named=sum(1 for t in seq[g] if t.get("name")
                  photos=sum(1 for t in seq[g] if has_pic(t["sci"])),
                  translated=sum(1 for t in seq[g] if (DATA / "wiki_ko" / fname(t["sci"])).exists())) for g in G}
 meta = dict(stats=stats, built=datetime.now(timezone(timedelta(hours=9))).strftime("%Y-%m-%d %H:%M KST"))
-for name in ("index", "find", "fam"):
+for name in ("index", "random", "find", "fam"):
     tpl = (SITE / f"{name}.template.html").read_text(encoding="utf-8")
-    (SITE / f"{name}.html").write_text(tpl.replace("/*META*/null", json.dumps(meta, ensure_ascii=False)), encoding="utf-8")
+    (SITE / f"{name}.html").write_text(tpl.replace("/*META*/null", json.dumps(meta, ensure_ascii=False))
+                                       .replace("/*HOME*/null", json.dumps(home, ensure_ascii=False, separators=(",", ":"))), encoding="utf-8")
 
 # 종 문서: 2만 개가 넘으니 CSS와 JS는 한 벌만 두고 종별 HTML은 머리말과 뼈대만 담는다
 tpl = (SITE / "sp.template.html").read_text(encoding="utf-8").replace("/*META*/null", json.dumps(meta, ensure_ascii=False))
@@ -748,7 +823,7 @@ for sci, (tags, body) in fam_pages.items():
 # lastmod: 페이지 내용(머리말·본문)의 해시가 지난 배포와 달라진 페이지만 이번 빌드 날짜로 바꾼다.
 # 지난 배포의 해시·날짜는 배포된 사이트의 data/lastmod.json 에서 읽는다. 처음이거나 읽지 못하면 날짜를 비워 두고(=lastmod 없음),
 # 다음 배포부터 실제로 바뀐 페이지에만 날짜가 붙는다. 6시간마다 다시 빌드해도 바뀌지 않은 페이지의 날짜는 그대로다.
-pages = {SITE_URL: None, SITE_URL + "find.html": None}
+pages = {SITE_URL: None, SITE_URL + "find.html": None, SITE_URL + "about.html": None}
 pages.update({SITE_URL + "fam/" + quote(f) + ".html": "".join(v) for f, v in fam_pages.items()})
 pages.update({SITE_URL + "sp/" + quote(x.replace(" ", "_")) + ".html": shares[x] + bodies[x] for x in shares})
 try:

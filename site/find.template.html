@@ -71,8 +71,8 @@ button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(-
 <div class="wrap">
   <header>
     <h1><a href="./" style="color:inherit;text-decoration:none">Vertapedia</a></h1>
-    <span class="tag">척추동물 국명 사전 · 조류 · 파충류</span>
-    <nav><a href="./">무작위 종</a><a href="review.html">국명 기준</a><a href="https://github.com/Tupandactyl/vertapedia">GitHub</a></nav>
+    <span class="tag">세계 척추동물 온라인 사전</span>
+    <nav><a href="random.html">무작위 종</a><a href="review.html">명칭 기준</a><a href="https://github.com/Tupandactyl/vertapedia">GitHub</a></nav>
   </header>
   <div class="stats" id="stats"></div>
 
@@ -92,6 +92,7 @@ button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(-
     <p>편집진 시트는 약 15분마다 확인하며, 변경을 처음 감지하면 1시간 안에 최신 내용을 반영합니다. <span id="built"></span></p>
   </footer>
 </div>
+<script>if(location.hash==='#phylo')try{localStorage.setItem('vp-treemode','phylo')}catch(e){}</script>
 <script src="tree.js"></script>
 <script>
 const META=/*META*/null;
