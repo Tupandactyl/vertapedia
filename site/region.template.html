@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<script src="theme.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>지역으로 찾기 · Vertapedia</title>
+<meta name="description" content="나라·지역별로 그곳에 사는 조류·파충류를 봅니다. 주로 사는 종, 고유종, 도입·정착종, 드문 기록. GBIF 기록 기준.">
+<link rel="canonical" href="https://vertapedia.org/region.html">
+<meta property="og:site_name" content="Vertapedia">
+<meta property="og:title" content="지역으로 찾기 · Vertapedia">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+body{margin:0;font-family:"Pretendard Variable",Pretendard,"Malgun Gothic",system-ui,sans-serif;word-break:keep-all}
+a{color:inherit;text-decoration:none}
+.top-in{max-width:1320px;margin:0 auto;display:flex;align-items:center;gap:16px;padding:10px 16px}
+.top .logo{font-size:21px}
+.top nav{margin-left:auto;display:flex;gap:16px;align-items:center;font-size:14px}
+</style>
+<link rel="stylesheet" href="vp.css">
+<style>
+body{background:var(--bg);color:var(--ink)}
+.top{position:relative}
+.rg{max-width:1000px;margin:0 auto;padding:20px 16px 56px}
+.crumb{font-size:13px;color:var(--muted);margin:0 0 6px}
+.crumb a{color:var(--moss)}
+.rg h1{font-size:28px;margin:0;letter-spacing:-.01em}
+.rg .sub{color:var(--muted);font-size:14px;margin:6px 0 0}
+.parts{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0;font-size:13px}
+.parts>*{border:1px solid var(--line);padding:4px 10px}
+.parts a{color:var(--moss)}
+.parts span{color:var(--muted)}
+/* 갈래 탭 */
+.tabs{display:flex;gap:4px;margin:22px 0 0;border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{font:inherit;font-size:14.5px;background:none;border:0;border-bottom:2px solid transparent;padding:8px 10px;color:var(--muted);cursor:pointer;white-space:nowrap;margin-bottom:-1px}
+.tabs button small{font-size:12px;margin-left:4px;font-variant-numeric:tabular-nums}
+.tabs button[aria-pressed=true]{color:var(--ink);font-weight:700;border-bottom-color:var(--moss)}
+.tnote{font-size:12.5px;color:var(--muted);margin:10px 0 0}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0 4px}
+.seg{display:flex;border:1px solid var(--line)}
+.seg button{font:inherit;font-size:13px;background:none;border:0;padding:5px 12px;color:var(--muted);cursor:pointer}
+.seg button+button{border-left:1px solid var(--line)}
+.seg button[aria-pressed=true]{background:var(--moss-soft);color:var(--ink);font-weight:600}
+.bar input{flex:1 1 160px;min-width:0;font:inherit;font-size:14px;border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:5px 10px}
+.cnt{font-size:12.5px;color:var(--muted);margin:6px 0 0}
+/* 종 목록 */
+.ls{display:grid;grid-template-columns:1fr;gap:0;margin-top:4px}
+.it{display:flex;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);min-width:0}
+.it .th{flex:0 0 56px;height:56px;overflow:hidden;background:var(--moss-soft)}
+.it .th img{width:100%;height:100%;object-fit:cover;display:block}
+.it .tx{min-width:0;flex:1}
+.it b{display:block;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.it .s{font-size:12.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.it .s i{margin-right:6px}
+.it .n{flex:none;text-align:right;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.it .n b{font-size:14px;color:var(--ink);font-weight:600}
+.iu{display:inline-block;font-size:10.5px;font-weight:700;padding:0 4px;margin-left:6px;vertical-align:2px;border:1px solid currentColor}
+.iu.VU{color:#c9a227}.iu.EN{color:#e07b39}.iu.CR{color:#d64545}.iu.EW,.iu.EX{color:var(--muted)}
+.more{display:block;margin:14px auto 0;font:inherit;font-size:14px;border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:8px 22px;cursor:pointer}
+.empty{padding:28px 0;text-align:center;color:var(--muted)}
+.foot{margin-top:36px;padding-top:14px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted);line-height:1.7}
+/* 지역 목록 */
+.find{display:flex;align-items:center;gap:10px;border:2px solid var(--moss);padding:0 14px;height:48px;background:var(--moss-soft);margin:16px 0 4px;max-width:520px}
+.find svg{width:20px;height:20px;color:var(--moss);flex:none}
+.find input{flex:1;border:0;background:none;font:inherit;font-size:16px;color:var(--ink);outline:none;min-width:0}
+.grp h2{font-size:16px;margin:26px 0 8px;color:var(--muted);font-weight:600}
+.cl{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:0 20px}
+.cl>div{padding:7px 0;border-bottom:1px solid var(--line);font-size:15px;min-width:0}
+.cl a.c{display:flex;justify-content:space-between;gap:8px}
+.cl a.c small{color:var(--muted);font-size:12.5px;font-variant-numeric:tabular-nums}
+.cl .pt{font-size:12.5px;color:var(--muted);margin-top:2px}
+.cl .pt a{color:var(--moss);margin-right:8px}
+@media (min-width:900px){.ls{grid-template-columns:1fr 1fr;column-gap:32px}.rg h1{font-size:32px}}
+/* 모바일 머리 */
+.hsbtn,.menubtn{display:none;background:none;border:0;color:var(--side-ink);padding:0 2px;cursor:pointer}
+.hsbtn svg{width:22px;height:22px}
+@media (max-width:640px){
+  .top-in{min-height:48px;padding-block:0;gap:8px}
+  .top .logo{font-size:20px}
+  .top .hs,.mnu,.rnd .rt{display:none}
+  .top nav{gap:12px}
+  .menubtn{display:inline-flex;font-size:20px;line-height:1}
+  .top nav .rnd .dice{width:22px;height:22px}
+  #top.menu .mnu{display:flex;flex-direction:column;align-items:stretch;position:absolute;right:12px;top:100%;z-index:60;min-width:150px;background:var(--side);border:1px solid var(--side-line);box-shadow:0 6px 18px rgba(0,0,0,.35);padding:4px 0}
+  #top.menu .mnu>*{display:block;padding:10px 16px;font-size:14px;text-align:left;white-space:nowrap}
+  #top.menu .mnu>.themetog{font-size:13px;width:100%}
+  .it .n span{display:none}
+}
+</style>
+<body>
+<header class="top" id="top"><div class="top-in">
+  <a class="logo" href="./">Vertapedia</a>
+  <form class="hs" action="find.html" role="search"><input name="q" type="search" placeholder="이름 찾기 (한글·학명·초성)" aria-label="이름 찾기"></form>
+  <nav><a href="random.html" class="rnd" title="무작위 종 문서" aria-label="무작위 종"><svg class="dice" viewBox="0 0 20 20" aria-hidden="true"><rect x="1.5" y="1.5" width="17" height="17" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="6" cy="6" r="1.5"/><circle cx="14" cy="6" r="1.5"/><circle cx="10" cy="10" r="1.5"/><circle cx="6" cy="14" r="1.5"/><circle cx="14" cy="14" r="1.5"/></svg><span class="rt">무작위 종</span></a><button type="button" class="menubtn" id="menubtn" aria-label="메뉴" aria-expanded="false" aria-controls="mnu">☰</button><span class="mnu" id="mnu"><a href="find.html">분류군</a><a href="review.html">명칭 기준</a></span></nav>
+</div></header>
+<main class="rg" id="rg"><p class="empty">불러오는 중입니다.</p></main>
+<script>
+const esc=t=>String(t==null?'':t).replace(/[<>&"]/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'}[c]));
+const n=x=>Number(x).toLocaleString('ko-KR');
+const $=id=>document.getElementById(id);
+const sp=s=>'sp/'+encodeURIComponent(s.replace(/ /g,'_'))+'.html';
+const ph=u=>u?(u[0]==='~'?'https://inaturalist-open-data.s3.amazonaws.com/photos/'+u.slice(1):u).replace('{size}','small'):'';
+const reg=id=>'region.html?r='+encodeURIComponent(id);
+const SUBS=['동아시아','동남아시아','남아시아','중앙아시아','북아시아','서아시아','북유럽','서유럽','남유럽','동유럽','북아프리카','서아프리카','중앙아프리카','동아프리카','남아프리카','북아메리카','중앙아메리카','카리브해','남아메리카','오스트레일리아·뉴질랜드','멜라네시아','미크로네시아','폴리네시아','기타'];
+const TABS=[['m','주로 사는 종','이 지역이 서식권인 종(고유종 포함)'],['e','고유종','서식국이 모두 이 지역 안에 있는 종'],['i','도입·정착','사람이 들여와 자리 잡은 종'],['r','드문 기록','기록이 적은 종. 길 잃은 개체나 잘못된 기록이 섞여 있을 수 있음']];
+const IU={VU:'취약',EN:'위기',CR:'위급',EW:'야생 절멸',EX:'절멸'};
+const Q=new URLSearchParams(location.search);
+const RID=Q.get('r');
+function setQ(k,v){const u=new URL(location);if(v)u.searchParams.set(k,v);else u.searchParams.delete(k);history.replaceState(null,'',u)}
+
+// 지역 목록
+function index(L){
+  const bySub={};
+  for(const r of L)if(!r.parent)(bySub[r.sub]=bySub[r.sub]||[]).push(r);
+  const kids={};for(const r of L)if(r.parent)(kids[r.parent[0]]=kids[r.parent[0]]||[]).push(r);
+  const item=r=>`<div data-k="${esc(r.name+' '+(kids[r.id]||[]).map(k=>k.name).join(' '))}"><a class="c" href="${reg(r.id)}"><span>${esc(r.name)}</span><small>${n(r.n.e+r.n.m)}종</small></a>${kids[r.id]?`<div class="pt">${kids[r.id].map(k=>`<a href="${reg(k.id)}">${esc(k.name)}</a>`).join('')}</div>`:''}</div>`;
+  $('rg').innerHTML=`<h1>지역으로 찾기</h1><p class="sub">나라·지역을 고르면 그곳에 사는 조류·파충류를 봅니다. 숫자는 주로 사는 종 수.</p>
+  <label class="find"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13 13l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input id="rq" type="search" placeholder="나라·지역 이름 (예: 일본, 하와이)" aria-label="나라·지역 찾기"></label>
+  ${SUBS.filter(s=>bySub[s]).map(s=>`<section class="grp"><h2>${s}</h2><div class="cl">${bySub[s].map(item).join('')}</div></section>`).join('')}
+  <p class="foot">분포: GBIF 야생 기록(eBird·iNaturalist 연구등급·표본)을 나라·지역별로 모아 판정</p>`;
+  $('rq').addEventListener('input',e=>{const q=e.target.value.trim();
+    document.querySelectorAll('.cl>div').forEach(d=>d.hidden=q&&!d.dataset.k.includes(q));
+    document.querySelectorAll('.grp').forEach(g=>g.hidden=![...g.querySelectorAll('.cl>div')].some(d=>!d.hidden))});
+}
+
+// 지역 한 곳
+function page(D){
+  document.title=D.name+' · 지역 · Vertapedia';
+  let tab=Q.get('t')||'m',grp=Q.get('g')||'',sort=Q.get('s')||'n',q='',lim=60;
+  if(!TABS.some(t=>t[0]===tab))tab='m';
+  const nA=D.sp.filter(r=>r[0]==='A'&&r[6]!=='r'&&r[6]!=='i').length,nR=D.sp.filter(r=>r[0]==='R'&&r[6]!=='r'&&r[6]!=='i').length;
+  const cnt={m:D.n.m+D.n.e,e:D.n.e,i:D.n.i,r:D.n.r};
+  const parts=D.parts.length?`<div class="parts">${D.main?`<span>${esc(D.main)}</span>`:''}${D.parts.map(p=>`<a href="${reg(p[0])}">${esc(p[1])}</a>`).join('')}</div>`:'';
+  $('rg').innerHTML=`<p class="crumb"><a href="region.html">지역</a> › ${esc(D.sub)}${D.parent?` › <a href="${reg(D.parent[0])}">${esc(D.parent[1])}</a>`:''}</p>
+  <h1>${esc(D.name)}</h1><p class="sub">주로 사는 종: 조류 ${n(nA)}종 · 파충류 ${n(nR)}종</p>${parts}
+  <div class="tabs" id="tabs" role="group" aria-label="갈래">${TABS.map(([k,l])=>`<button type="button" data-t="${k}">${l}<small>${n(cnt[k])}</small></button>`).join('')}</div>
+  <p class="tnote" id="tnote"></p>
+  <div class="bar"><div class="seg" id="grp"><button type="button" data-g="">전체</button><button type="button" data-g="A">조류</button><button type="button" data-g="R">파충류</button></div>
+  <div class="seg" id="sort"><button type="button" data-s="n">기록 많은 순</button><button type="button" data-s="t">분류 순</button></div>
+  <input id="fq" type="search" placeholder="이 목록에서 찾기" aria-label="이 목록에서 찾기"></div>
+  <p class="cnt" id="cnt"></p><div class="ls" id="ls"></div><button type="button" class="more" id="more" hidden>더 보기</button>
+  <p class="foot">기록 수: 이 지역의 GBIF 야생 기록(eBird·iNaturalist 연구등급·표본) 수. 많을수록 자주 관찰되는 종<br>분류 순: 조류 AviList, 파충류 The Reptile Database 순서</p>`;
+  const row=r=>{const [g,sci,name,en,fam,famko,cat,rec,p,iu]=r;
+    return `<a class="it" href="${sp(sci)}"><div class="th">${p?`<img src="${esc(ph(p))}" alt="" loading="lazy">`:''}</div><div class="tx"><b>${esc(name||en||sci)}${IU[iu]?`<span class="iu ${iu}" title="IUCN 적색목록 ${IU[iu]}">${iu}</span>`:''}</b><div class="s"><i>${esc(sci)}</i>${esc(famko||fam||'')}</div></div><div class="n"><b>${n(rec)}</b><span> 건</span></div></a>`};
+  function draw(){
+    const ok=r=>(tab==='m'?(r[6]==='m'||r[6]==='e'):r[6]===tab)&&(!grp||r[0]===grp)&&(!q||(r[2]||'').includes(q)||r[1].toLowerCase().includes(q.toLowerCase())||(r[3]||'').toLowerCase().includes(q.toLowerCase())||(r[5]||'').includes(q));
+    let L=D.sp.filter(ok);
+    if(sort==='t')L=L.slice().sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:a[10]-b[10]);
+    $('ls').innerHTML=L.length?L.slice(0,lim).map(row).join(''):'<p class="empty">해당하는 종이 없습니다.</p>';
+    $('more').hidden=L.length<=lim;
+    $('cnt').textContent=`${n(L.length)}종`;
+    $('tnote').textContent=TABS.find(t=>t[0]===tab)[2];
+    for(const b of $('tabs').children)b.setAttribute('aria-pressed',b.dataset.t===tab);
+    for(const b of $('grp').children)b.setAttribute('aria-pressed',b.dataset.g===grp);
+    for(const b of $('sort').children)b.setAttribute('aria-pressed',b.dataset.s===sort);
+  }
+  $('tabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;tab=b.dataset.t;lim=60;setQ('t',tab==='m'?'':tab);draw()};
+  $('grp').onclick=e=>{const b=e.target.closest('button');if(!b)return;grp=b.dataset.g;lim=60;setQ('g',grp);draw()};
+  $('sort').onclick=e=>{const b=e.target.closest('button');if(!b)return;sort=b.dataset.s;lim=60;setQ('s',sort==='n'?'':sort);draw()};
+  $('fq').oninput=e=>{q=e.target.value.trim();lim=60;draw()};
+  $('more').onclick=()=>{lim+=120;draw()};
+  draw();
+}
+
+if(RID)fetch('data/region/'+encodeURIComponent(RID)+'.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(page)
+  .catch(()=>{$('rg').innerHTML='<p class="empty">지역을 찾지 못했습니다. <a href="region.html" style="color:var(--moss)">지역 목록</a></p>'});
+else fetch('data/regions.json').then(r=>r.json()).then(index);
+
+function menu(on){$('top').classList.toggle('menu',on);$('menubtn').setAttribute('aria-expanded',on)}
+$('menubtn').addEventListener('click',e=>{e.stopPropagation();menu(!$('top').classList.contains('menu'))});
+document.addEventListener('click',e=>{if(!e.target.closest('#mnu,#menubtn'))menu(false)});
+document.addEventListener('DOMContentLoaded',()=>{const b=document.querySelector('header .themetog');if(b)$('mnu').append(b)});
+</script>
+</body>
+</html>

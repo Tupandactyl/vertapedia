@@ -62,12 +62,16 @@ REGION_KO = load("region_ko.json", {})  # 나라·지역 코드 → 한국어 �
 estab = load("establishment.json", {})  # iNaturalist 나라별 토착/도입 표시 (scripts/fetch_establishment.py)  # GeoNames 이웃 나라, UN 소지역
 
 
+DIST_C = {}  # 종별 지역 기록 수(지역 페이지에서 씀)
+
+
 def dist_of(sci):
     """서식국(노랑)·도입 정착지(청록)·드문 기록(옅게). 판정 규칙은 scripts/distrule.py"""
     d = dist.get(sci)
     c = distrule.counts(d, GADM)
     if not c:
         return None
+    DIST_C[sci] = c
     places = RANGE_PLACES.get(sci)
     intro_flag, native_flag = distrule.flags(estab.get(sci), c)
     major = distrule.bird_habitat(c, GEO, places, intro_flag) if places else distrule.habitat(c, GEO)
@@ -583,7 +587,8 @@ def home_entry(rec):
                 fam=(rec.get("family") or {}).get("sci"), ph=ph[0]["url"] if ph else None,
                 cr=ph[0].get("attribution") if ph else None, obs=(rec.get("inat") or {}).get("observations") or 0,
                 ko=(rec.get("wiki_ko") or {}).get("date") if rec.get("wiki_ko") else None,
-                kr="KR" in ((rec.get("dist") or {}).get("m") or []))
+                kr="KR" in ((rec.get("dist") or {}).get("m") or []),
+                dist=rec.get("dist"), iucn=rec.get("iucn"), famko=(rec.get("family") or {}).get("name"), pos=rec["pos"][0])
 
 
 shutil.rmtree(SITE / "sp", ignore_errors=True)
@@ -731,9 +736,8 @@ fams_all = sorted(fam_cards.values(), key=lambda f: -f["n"])
 for f in fams_all:
     f.pop("_o")
 cands = sorted((e for e in HL if e["ph"] and e["name"] and e["ko"] and e["obs"] > 500), key=lambda e: e["sci"])
-day0 = (now_kst.date() - datetime(1970, 1, 1).date()).days - 1
-today_list = [dict(home_card(cands[((d * 2654435761) & 0xFFFFFFFF) % len(cands)]), cr=cands[((d * 2654435761) & 0xFFFFFFFF) % len(cands)]["cr"])
-              for d in range(day0, day0 + 62)] if cands else []
+import random as _rnd
+hero = [dict(home_card(e), cr=e["cr"]) for e in _rnd.Random(now_kst.strftime("%Y-%m-%d")).sample(cands, min(300, len(cands)))]  # 메인 첫 사진: 들어올 때마다 이 가운데 무작위
 dated = sorted(((v[1], k) for k, v in proposals.items() if v[1]), reverse=True)
 prop_list = [home_card(home_lite[k], d) for d, k in dated if home_lite.get(k, {}).get("ph")][:5]
 if len(prop_list) < 5:  # 날짜가 쌓이기 전에는 관찰이 많은 제안으로 채운다(날짜 없음)
@@ -741,11 +745,64 @@ if len(prop_list) < 5:  # 날짜가 쌓이기 전에는 관찰이 많은 제안�
     prop_list += [home_card(e) for e in sorted(HL, key=lambda e: -e["obs"])
                   if e["sci"] in proposals and e["ph"] and e["sci"] not in seen][:5 - len(prop_list)]
 kr_all = sorted((e for e in HL if e["kr"]), key=lambda e: -e["obs"])
+
+# --- 지역 페이지(region.html) 자료 ---
+# 지도 단위(나라, 나눈 나라의 지역 JP-OKI 등)마다 한 파일. 나눈 나라는 본토와 지역을 합친 나라 페이지(JP)로 묶고,
+# 지역(JP-OKI)은 따로도 둔다. 종의 갈래: e 고유종(서식국이 모두 이 페이지 안), m 주로 사는 종, i 도입·정착, r 드문 기록.
+COUNTRY_KO = {"RU": "러시아", "US": "미국", "CN": "중국", "ID": "인도네시아", "AU": "호주", "ES": "스페인",
+              "PT": "포르투갈", "IN": "인도", "EC": "에콰도르", "JP": "일본"}
+SUBREGION_KO = {"Eastern Asia": "동아시아", "South-eastern Asia": "동남아시아", "Southern Asia": "남아시아", "Central Asia": "중앙아시아",
+                "Northern Asia": "북아시아", "Western Asia": "서아시아", "Northern Europe": "북유럽", "Western Europe": "서유럽",
+                "Southern Europe": "남유럽", "Eastern Europe": "동유럽", "Northern Africa": "북아프리카", "Western Africa": "서아프리카",
+                "Middle Africa": "중앙아프리카", "Eastern Africa": "동아프리카", "Southern Africa": "남아프리카",
+                "Northern America": "북아메리카", "Central America": "중앙아메리카", "Caribbean": "카리브해", "South America": "남아메리카",
+                "Australia and New Zealand": "오스트레일리아·뉴질랜드", "Melanesia": "멜라네시아", "Micronesia": "미크로네시아",
+                "Polynesia": "폴리네시아", "Macaronesia": "남유럽", "Wallacea": "동남아시아", "Galapagos": "남아메리카", "Andaman": "남아시아"}
+SUB_EXTRA = {"X-CYN": "Western Asia", "X-KAS": "Southern Asia", "X-SOL": "Eastern Africa", "XK": "Southern Europe"}
+used = {k for c in DIST_C.values() for k in c}
+split = {k.split("-")[0] for k in used if "-" in k and not k.startswith("X-")}
+reg_pages = {}  # id → (이름, 묶는 지역들, 부모 나라)
+for k in used:
+    if k == "XZ":
+        continue
+    base = k.split("-")[0]
+    if k in split:
+        reg_pages[k] = (COUNTRY_KO.get(k, REGION_KO.get(k, k)), {k} | {x for x in used if x.startswith(k + "-")}, None)
+    else:
+        reg_pages[k] = (REGION_KO.get(k, k), {k}, base if "-" in k and base in split else None)
+PH_PRE = "https://inaturalist-open-data.s3.amazonaws.com/photos/"
+shutil.rmtree(SITE / "data" / "region", ignore_errors=True)
+(SITE / "data" / "region").mkdir(parents=True)
+reg_index = []
+for rid, (rname, codes, parent) in reg_pages.items():
+    rrows = []
+    for e in HL:
+        c, d = DIST_C.get(e["sci"]), e["dist"]
+        if not c or not d or not (codes & c.keys()):
+            continue
+        m, i = set(d["m"]), set(d["i"])
+        cat = ("e" if m <= codes else "m") if m & codes else ("i" if i & codes else "r")
+        ph = e["ph"] or ""
+        rrows.append([e["g"], e["sci"], e["name"], e["en"], e["fam"], e["famko"], cat, sum(c.get(x, 0) for x in codes),
+                     "~" + ph[len(PH_PRE):] if ph.startswith(PH_PRE) else ph, e["iucn"], e["pos"]])
+    if not rrows:
+        continue
+    rrows.sort(key=lambda r: (-r[7], r[1]))
+    sub = GEO["subregion"].get(rid) or SUB_EXTRA.get(rid) or GEO["subregion"].get(rid.split("-")[0]) or ""
+    parts = [[x, REGION_KO.get(x, x)] for x in sorted(codes - {rid}, key=lambda x: REGION_KO.get(x, x))] if len(codes) > 1 else []
+    cnt = {k: sum(1 for r in rrows if r[6] == k) for k in "emir"}
+    info = dict(id=rid, name=rname, sub=SUBREGION_KO.get(sub, "기타"), parent=[parent, COUNTRY_KO.get(parent, parent)] if parent else None,
+                parts=parts, main=REGION_KO.get(rid) if parts else None, n=cnt)
+    (SITE / "data" / "region" / f"{rid}.json").write_text(dump(dict(info, sp=rrows)), encoding="utf-8")
+    reg_index.append(info)
+reg_index.sort(key=lambda r: r["name"])
+(SITE / "data" / "regions.json").write_text(dump(reg_index), encoding="utf-8")
+print("지역 페이지", len(reg_index))
 home = dict(
-    day0=day0, today=today_list,
+    hero=hero,
     counts=dict(A=sum(1 for e in HL if e["g"] == "A"), R=sum(1 for e in HL if e["g"] == "R"), named=sum(1 for e in HL if e["name"]), ko=sum(1 for e in HL if e["ko"]),
                 photo=sum(1 for e in HL if e["ph"]), kr=len(kr_all)),
-    fams={g: [f for f in fams_all if f["g"] == g and f["rep"]][:16] for g in ("A", "R")},
+    fams={g: [f for f in fams_all if f["g"] == g and f["rep"]] for g in ("A", "R")},
     famn={g: sum(1 for f in fams_all if f["g"] == g) for g in ("A", "R")},
     recent=[home_card(e, e["ko"]) for e in sorted((e for e in HL if e["ko"] and e["ph"] and e["name"]), key=lambda e: (e["ko"], e["sci"]), reverse=True)[:8]],
     props=prop_list,
@@ -789,7 +846,7 @@ stats = {g: dict(total=len(seq[g]), named=sum(1 for t in seq[g] if t.get("name")
                  photos=sum(1 for t in seq[g] if has_pic(t["sci"])),
                  translated=sum(1 for t in seq[g] if (DATA / "wiki_ko" / fname(t["sci"])).exists())) for g in G}
 meta = dict(stats=stats, built=datetime.now(timezone(timedelta(hours=9))).strftime("%Y-%m-%d %H:%M KST"))
-for name in ("index", "random", "find", "fam"):
+for name in ("index", "random", "region", "find", "fam"):
     tpl = (SITE / f"{name}.template.html").read_text(encoding="utf-8")
     (SITE / f"{name}.html").write_text(tpl.replace("/*META*/null", json.dumps(meta, ensure_ascii=False))
                                        .replace("/*HOME*/null", json.dumps(home, ensure_ascii=False, separators=(",", ":"))), encoding="utf-8")
@@ -823,7 +880,7 @@ for sci, (tags, body) in fam_pages.items():
 # lastmod: 페이지 내용(머리말·본문)의 해시가 지난 배포와 달라진 페이지만 이번 빌드 날짜로 바꾼다.
 # 지난 배포의 해시·날짜는 배포된 사이트의 data/lastmod.json 에서 읽는다. 처음이거나 읽지 못하면 날짜를 비워 두고(=lastmod 없음),
 # 다음 배포부터 실제로 바뀐 페이지에만 날짜가 붙는다. 6시간마다 다시 빌드해도 바뀌지 않은 페이지의 날짜는 그대로다.
-pages = {SITE_URL: None, SITE_URL + "find.html": None, SITE_URL + "about.html": None}
+pages = {SITE_URL: None, SITE_URL + "find.html": None, SITE_URL + "region.html": None}
 pages.update({SITE_URL + "fam/" + quote(f) + ".html": "".join(v) for f, v in fam_pages.items()})
 pages.update({SITE_URL + "sp/" + quote(x.replace(" ", "_")) + ".html": shares[x] + bodies[x] for x in shares})
 try:

@@ -11,6 +11,7 @@
 <meta property="og:description" content="세계 척추동물 온라인 사전. 현재 조류·파충류 업데이트 중.">
 <meta property="og:url" content="https://vertapedia.org/">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Vertapedia","alternateName":["버타피디아","vertapedia.org"],"url":"https://vertapedia.org/","inLanguage":"ko","potentialAction":{"@type":"SearchAction","target":"https://vertapedia.org/find.html?q={search_term_string}","query-input":"required name=search_term_string"}}</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@700&text=%20%3AVadeiprt%EA%B3%84%EB%8F%99%EB%9D%BC%EB%AC%BC%EC%82%AC%EC%84%B8%EC%98%A8%EC%9D%B8%EC%A0%84%EC%B2%99%EC%B6%94&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
 body{margin:0;font-family:"Pretendard Variable",Pretendard,"Malgun Gothic",system-ui,sans-serif;word-break:keep-all}
@@ -23,19 +24,19 @@ a{color:inherit;text-decoration:none}
 <style>
 body{background:var(--bg);color:var(--ink)}
 .top{position:relative}
-.hm{max-width:1200px;margin:0 auto;padding:0 16px 40px}
+.hm{max-width:1200px;margin:0 auto;padding:0 16px 40px;overflow-x:clip}
 /* 첫 화면 */
 .hero{display:grid;grid-template-columns:1fr;gap:0}
 .today{margin:0 -16px;position:relative;display:block}
 .today .im{position:relative;aspect-ratio:3/2;overflow:hidden;background:var(--moss-soft)}
 .today img{width:100%;height:100%;object-fit:cover;display:block}
 .today .cr{position:absolute;left:8px;bottom:6px;font-size:10.5px;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.7)}
-.today .tag{position:absolute;left:8px;top:8px;font-size:11px;padding:2px 8px;border-radius:9px;background:rgba(0,0,0,.55);color:#fff}
 .today .cap{display:block;padding:10px 16px 0}
 .today .cap b{font-size:17px}
 .today .cap i{color:var(--muted);font-size:13.5px;margin-left:6px}
 .intro{padding-top:18px}
-.intro h1{font-size:26px;line-height:1.3;margin:0;letter-spacing:-.01em}
+.intro h1{font-family:"Noto Serif KR",var(--body),serif;font-weight:700;font-size:27px;line-height:1.3;margin:0;letter-spacing:-.02em}
+.intro h1 span{display:inline-block}
 .intro .sub{color:var(--muted);font-size:14px;margin:6px 0 16px}
 .bigs{display:flex;align-items:center;gap:10px;border:2px solid var(--moss);padding:0 0 0 14px;height:50px;background:var(--moss-soft);box-shadow:0 2px 10px rgba(0,0,0,.08)}
 .bigs svg{width:20px;height:20px;color:var(--moss);flex:none}
@@ -43,9 +44,7 @@ body{background:var(--bg);color:var(--ink)}
 .bigs button{align-self:stretch;border:0;background:var(--moss);color:var(--bg);font:inherit;font-size:15px;font-weight:700;padding:0 18px;cursor:pointer}
 .quick{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0 0}
 .quick>*{display:flex;flex-direction:column;align-items:center;gap:6px;padding:10px 0 8px;border:1px solid var(--line);font-size:13px;font-weight:600}
-.ico{width:34px;height:34px;border:1.5px dashed var(--muted);border-radius:50%;opacity:.55;flex:none}
-.quick .soon{color:var(--muted)}
-.quick .soon small{font-size:10px;font-weight:400;margin-top:-4px}
+.qi{width:28px;height:28px;color:var(--moss);flex:none}
 .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:0;margin:18px 0 0;border-top:1px solid var(--line)}
 .stats>*{padding:12px 0;border-bottom:1px solid var(--line)}
 .stats>:nth-child(odd){padding-right:10px}
@@ -56,7 +55,7 @@ body{background:var(--bg);color:var(--ink)}
 .sec h2{font-size:19px;margin:0 0 4px;display:flex;align-items:baseline;gap:8px}
 .sec h2 a.all{margin-left:auto;font-size:13px;font-weight:500;color:var(--moss)}
 .sec .note{font-size:12.5px;color:var(--muted);margin:0 0 12px}
-.tabs{display:flex;gap:14px;font-size:14px;margin:0 0 10px}
+.tabs{display:flex;gap:14px;font-size:14px;margin:0 0 10px;align-items:center}
 .tabs button{font:inherit;background:none;border:0;padding:0 0 3px;color:var(--muted);cursor:pointer;border-bottom:2px solid transparent}
 .tabs button[aria-pressed=true]{color:var(--ink);font-weight:700;border-bottom-color:var(--ink)}
 .rail{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:16px;scrollbar-width:none;margin:0 -16px;padding:0 16px}
@@ -64,7 +63,6 @@ body{background:var(--bg);color:var(--ink)}
 .oc{flex:0 0 140px;scroll-snap-align:start}
 .oc .im{aspect-ratio:1;overflow:hidden;background:var(--moss-soft);position:relative}
 .oc img{width:100%;height:100%;object-fit:cover;display:block}
-.oc .ico{position:absolute;right:6px;top:6px;width:26px;height:26px;background:rgba(255,255,255,.7);opacity:.8}
 .oc b{display:block;font-size:14px;margin-top:6px}
 .oc span{font-size:12px;color:var(--muted)}
 .rc{display:grid;grid-template-columns:1fr;gap:0}
@@ -81,8 +79,17 @@ body{background:var(--bg);color:var(--ink)}
 .kr .im{aspect-ratio:1;overflow:hidden;background:var(--moss-soft)}
 .kr img{width:100%;height:100%;object-fit:cover;display:block}
 .kr b{display:block;font-size:12.5px;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.foot{margin-top:44px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted);line-height:1.7}
-.foot a{text-decoration:underline;text-underline-offset:2px;margin-right:12px}
+.foot{margin-top:44px;padding-top:14px;border-top:1px solid var(--line);font-size:12px;color:var(--muted);line-height:1.8;display:flex;flex-wrap:wrap;gap:0 18px}
+.foot a{text-decoration:underline;text-underline-offset:2px}
+/* 옆으로 넘기기: PC 는 ‹ › 단추, 섞기 */
+.rw{position:relative}
+.rbtn{display:none;position:absolute;top:calc(50% - 40px);width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-size:20px;line-height:1;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.25);z-index:2}
+.rbtn.l{left:-14px}.rbtn.r{right:-14px}
+.rbtn[disabled]{opacity:0;pointer-events:none}
+.shuf{font:inherit;font-size:13px;background:none;border:1px solid var(--line);color:var(--muted);padding:2px 10px;cursor:pointer;display:inline-flex;align-items:center;gap:5px;margin-left:auto}
+.shuf svg{width:15px;height:15px}
+.shuf:hover{color:var(--ink);border-color:var(--moss)}
+@media (hover:hover) and (min-width:641px){.rbtn{display:block}}
 /* PC */
 @media (min-width:900px){
   .hm{padding:0 24px 60px}
@@ -91,12 +98,12 @@ body{background:var(--bg);color:var(--ink)}
   .today .im{aspect-ratio:4/3}
   .today .cap{padding:10px 0 0}
   .intro{padding-top:6px}
-  .intro h1{font-size:34px}
+  .intro h1{font-size:36px}
   .intro .sub{font-size:15.5px;margin-bottom:22px}
   .bigs{height:54px}
   .quick{gap:10px;margin-top:16px}
   .quick>*{padding:14px 0 12px;font-size:14px}
-  .ico{width:40px;height:40px}
+  .qi{width:32px;height:32px}
   .stats{grid-template-columns:repeat(3,1fr);margin-top:22px}
   .stats>*{padding:14px 10px 14px 0}
   .rail{margin:0;padding:0}
@@ -132,14 +139,14 @@ body{background:var(--bg);color:var(--ink)}
   <section class="hero">
     <a class="today" id="today" href="find.html"></a>
     <div class="intro">
-      <h1>세계 척추동물 온라인 사전</h1>
+      <h1 class="ttl"><span>Vertapedia:</span> <span>세계 척추동물 온라인 사전</span></h1>
       <p class="sub">현재 조류·파충류 업데이트 중</p>
       <form class="bigs" action="find.html" role="search"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13 13l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input name="q" id="bq" type="search" placeholder="이름·학명·영명·초성으로 찾기" aria-label="이름 찾기"><button>찾기</button></form>
       <nav class="quick" aria-label="바로가기">
-        <a href="find.html"><span class="ico"></span>분류군</a>
-        <a href="find.html#phylo"><span class="ico"></span>계통수</a>
-        <span class="soon"><span class="ico"></span>지역으로<small>준비 중</small></span>
-        <a href="random.html"><span class="ico"></span>무작위 종</a>
+        <a href="find.html"><svg class="qi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3.5" width="7" height="5" rx="1"/><rect x="14" y="10" width="7" height="4.5" rx="1"/><rect x="14" y="16.5" width="7" height="4.5" rx="1"/><path d="M6.5 8.5v10h7.5M6.5 12.2h7.5"/></svg>분류군</a>
+        <a href="find.html#phylo"><svg class="qi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4M7 6v12M7 6h5M7 18h14M12 3v6M12 3h9M12 9h9"/></svg>계통수</a>
+        <a href="region.html"><svg class="qi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c-2.6 2.4-3.8 5.2-3.8 8.5s1.2 6.1 3.8 8.5M12 3.5c2.6 2.4 3.8 5.2 3.8 8.5s-1.2 6.1-3.8 8.5"/></svg>지역으로</a>
+        <a href="random.html"><svg class="qi" viewBox="0 0 20 20" aria-hidden="true"><rect x="1.5" y="1.5" width="17" height="17" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="6" cy="6" r="1.4" fill="currentColor"/><circle cx="14" cy="6" r="1.4" fill="currentColor"/><circle cx="10" cy="10" r="1.4" fill="currentColor"/><circle cx="6" cy="14" r="1.4" fill="currentColor"/><circle cx="14" cy="14" r="1.4" fill="currentColor"/></svg>무작위 종</a>
       </nav>
       <div class="stats" id="stats"></div>
     </div>
@@ -147,7 +154,7 @@ body{background:var(--bg);color:var(--ink)}
   <section class="sec">
     <h2>과별로 둘러보기<a class="all" href="find.html">분류군 전체 ›</a></h2>
     <div class="tabs" id="ftabs" role="group" aria-label="동물군"></div>
-    <div class="rail" id="frail"></div>
+    <div class="rw"><button type="button" class="rbtn l" aria-label="앞으로">‹</button><div class="rail" id="frail"></div><button type="button" class="rbtn r" aria-label="뒤로">›</button></div>
   </section>
   <section class="sec">
     <h2>최근 바뀐 문서</h2>
@@ -159,14 +166,15 @@ body{background:var(--bg);color:var(--ink)}
       <div class="rc one" id="props"></div>
     </section>
     <section class="sec">
-      <h2>한국에서 기록된 종 <span id="krn" style="font-size:14px;font-weight:500;color:var(--muted)"></span></h2>
+      <h2>한국에서 기록된 종 <span id="krn" style="font-size:14px;font-weight:500;color:var(--muted)"></span><a class="all" href="region.html?r=KR">모두 보기 ›</a></h2>
       <p class="note">GBIF 기록 기준</p>
-      <div class="rail" id="kr"></div>
+      <div class="rw"><button type="button" class="rbtn l" aria-label="앞으로">‹</button><div class="rail" id="kr"></div><button type="button" class="rbtn r" aria-label="뒤로">›</button></div>
     </section>
   </div>
   <footer class="foot">
-    <div><a href="about.html">소개</a><a href="about.html#sources">출처·라이선스</a><a href="talk.html">의견 모아보기</a></div>
-    분류: AviList · The Reptile Database · 사진: iNaturalist·위키미디어 공용 · 분포: GBIF
+    <span>운영자 및 편집진 최준석 <a href="mailto:wnstjrbug@gmail.com">wnstjrbug@gmail.com</a></span>
+    <span>편집진 이상윤 <a href="mailto:jontony@snu.ac.kr">jontony@snu.ac.kr</a></span>
+    <span>편집진 최종환 <a href="mailto:cjhalbert11@gmail.com">cjhalbert11@gmail.com</a></span>
   </footer>
 </main>
 <script>
@@ -179,26 +187,37 @@ const n=x=>Number(x).toLocaleString('ko-KR');
 const $=id=>document.getElementById(id);
 (function(D){
   if(!D)return;
-  // 오늘의 종: 빌드가 한국 시간 날짜별로 미리 정해 둔 목록에서 고른다
-  const day=Math.floor((Date.now()+9*36e5)/864e5),T=D.today[Math.min(Math.max(day-D.day0,0),D.today.length-1)];
+  // 첫 사진: 들어올 때마다 사진·이름·한국어 설명이 있는 종 가운데 무작위
+  const T=D.hero[Math.floor(Math.random()*D.hero.length)];
   if(T){const a=$('today');a.href=sp(T.sci);
-    a.innerHTML=`<div class="im"><img src="${esc(img(T.ph,'large'))}" alt="${esc(T.name)}"><span class="tag">오늘의 종</span><span class="cr">${esc(cr(T.cr))}</span></div><span class="cap"><b>${esc(T.name)}</b><i>${esc(T.sci)}</i></span>`}
+    a.innerHTML=`<div class="im"><img src="${esc(img(T.ph,'large'))}" alt="${esc(T.name)}"><span class="cr">${esc(cr(T.cr))}</span></div><span class="cap"><b>${esc(T.name)}</b><i>${esc(T.sci)}</i></span>`}
   const C=D.counts;
-  $('stats').innerHTML=[[C.A,'조류','find.html'],[C.R,'파충류','find.html'],[C.named,'명칭 부여된 종','review.html'],[C.ko,'한국어 설명'],[C.photo,'사진이 있는 종'],[C.kr,'한국에서 기록된 종','#kr']]
+  $('stats').innerHTML=[[C.A,'조류','find.html'],[C.R,'파충류','find.html'],[C.named,'명칭 부여된 종','review.html'],[C.ko,'한국어 설명'],[C.photo,'사진이 있는 종'],[C.kr,'한국에서 기록된 종','region.html?r=KR']]
     .map(([v,l,h])=>h?`<a href="${h}"><b>${n(v)}</b><span>${l}</span></a>`:`<div><b>${n(v)}</b><span>${l}</span></div>`).join('');
-  const fam=g=>D.fams[g].map(f=>`<a class="oc" href="fam/${encodeURIComponent(f.sci)}.html"><div class="im"><img src="${esc(img(f.rep,'medium'))}" alt="" loading="lazy"><span class="ico"></span></div><b>${esc(f.name||f.sci)}</b><span>${esc(f.sci)} · ${n(f.n)}종</span></a>`).join('');
-  const tb=$('ftabs'),rl=$('frail');
-  tb.innerHTML=`<button type="button" data-g="A" aria-pressed="true">조류 ${n(D.famn.A)}과</button><button type="button" data-g="R" aria-pressed="false">파충류 ${n(D.famn.R)}과</button>`;
-  rl.innerHTML=fam('A');
+  const fam=g=>D.fams[g].map(f=>`<a class="oc" href="fam/${encodeURIComponent(f.sci)}.html"><div class="im"><img src="${esc(img(f.rep,'medium'))}" alt="" loading="lazy"></div><b>${esc(f.name||f.sci)}</b><span>${esc(f.sci)} · ${n(f.n)}종</span></a>`).join('');
+  // 과 카드: 처음엔 무작위 순서, 섞기 단추로 다시 섞고 종 수 순으로도 볼 수 있다
+  const tb=$('ftabs'),rl=$('frail');let fg='A';
+  const mix=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+  const showF=shuffle=>{if(shuffle)D.fams[fg]=mix(D.fams[fg]);rl.innerHTML=fam(fg);rl.scrollLeft=0;edge(rl)};
+  D.fams.A=mix(D.fams.A);D.fams.R=mix(D.fams.R);
+  tb.innerHTML=`<button type="button" data-g="A" aria-pressed="true">조류 ${n(D.famn.A)}과</button><button type="button" data-g="R" aria-pressed="false">파충류 ${n(D.famn.R)}과</button><button type="button" class="shuf" id="shuf" title="과를 무작위로 다시 섞기"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="1.5" y="1.5" width="17" height="17" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="6" cy="6" r="1.5" fill="currentColor"/><circle cx="14" cy="6" r="1.5" fill="currentColor"/><circle cx="10" cy="10" r="1.5" fill="currentColor"/><circle cx="6" cy="14" r="1.5" fill="currentColor"/><circle cx="14" cy="14" r="1.5" fill="currentColor"/></svg>섞기</button>`;
   tb.onclick=e=>{const b=e.target.closest('button');if(!b)return;
-    tb.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));rl.innerHTML=fam(b.dataset.g);rl.scrollLeft=0};
+    if(b.id==='shuf'){showF(true);return}
+    fg=b.dataset.g;tb.querySelectorAll('[data-g]').forEach(x=>x.setAttribute('aria-pressed',x===b));showF(false)};
   const md=d=>d?d.slice(5).replace('-','.'):'';
   const row=(e,tag)=>`<a class="ri" href="${sp(e.sci)}"><div class="th">${e.ph?`<img src="${esc(img(e.ph,'small'))}" alt="" loading="lazy">`:''}</div><div class="tx"><em>${tag}</em><b>${esc(e.name||e.sci)}</b><i>${esc(e.sci)}</i>${tag==='편집진 제안'&&e.en?`<i> · ${esc(e.en)}</i>`:''}</div><span class="dt">${md(e.date)}</span></a>`;
   $('recent').innerHTML=D.recent.map(e=>row(e,'새 한국어 설명')).join('');
   $('props').innerHTML=D.props.map(e=>row(e,'편집진 제안')).join('');
   $('krn').textContent=n(C.kr)+'종';
+  showF(false);
   $('kr').innerHTML=D.kr.map(k=>`<a class="kr" href="${sp(k.sci)}"><div class="im"><img src="${esc(img(k.ph,'small'))}" alt="" loading="lazy"></div><b>${esc(k.name||k.sci)}</b></a>`).join('');
+  document.querySelectorAll('.rw').forEach(w=>{const r=w.querySelector('.rail');
+    w.querySelector('.l').onclick=()=>r.scrollBy({left:-r.clientWidth*.9,behavior:'smooth'});
+    w.querySelector('.r').onclick=()=>r.scrollBy({left:r.clientWidth*.9,behavior:'smooth'});
+    r.addEventListener('scroll',()=>edge(r),{passive:true});edge(r)});
 })(HOME);
+function edge(r){const w=r.parentNode;if(!w.classList.contains('rw'))return;
+  w.querySelector('.l').disabled=r.scrollLeft<4;w.querySelector('.r').disabled=r.scrollLeft+r.clientWidth>=r.scrollWidth-4}
 // 모바일 머리: 돋보기는 큰 검색창으로, ☰ 은 메뉴(분류군·명칭 기준·화면 모드)
 $('hsbtn').onclick=()=>{const q=$('bq');q.scrollIntoView({block:'center'});q.focus()};
 function menu(on){$('top').classList.toggle('menu',on);$('menubtn').setAttribute('aria-expanded',on)}
