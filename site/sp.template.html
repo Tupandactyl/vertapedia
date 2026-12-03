@@ -655,6 +655,19 @@ function crumbMore(){
   c.classList.add('clip');const b=document.createElement('button');b.type='button';b.className='crmore';b.textContent='…';b.setAttribute('aria-label','분류 경로 전체 보기');
   b.onclick=()=>{c.classList.remove('clip');c.classList.add('open');b.remove()};c.append(b);
 }
+// 한 장씩 보기(좁은 창)에서 마우스로 사진을 끌어 옆으로 넘긴다. 끈 뒤에는 원본 페이지로 가지 않는다
+(()=>{let g=null,x0=0,l0=0,moved=false;
+  const one=t=>{const w=t&&t.closest('.galwrap');return w&&!w.classList.contains('multi')&&matchMedia('(max-width:640px)').matches?w.querySelector('.gallery'):null};
+  document.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||e.button!==0)return;g=one(e.target.closest('.gallery'));if(!g)return;
+    x0=e.clientX;l0=g.scrollLeft;moved=false;g.style.scrollSnapType='none';g.style.cursor='grabbing'});
+  document.addEventListener('pointermove',e=>{if(!g)return;const dx=e.clientX-x0;if(Math.abs(dx)>5)moved=true;if(moved){g.scrollLeft=l0-dx;e.preventDefault()}});
+  document.addEventListener('pointerup',e=>{if(!g)return;const w=g.clientWidth,dx=e.clientX-x0,n=g.children.length;
+    let i=Math.round(l0/w);if(dx<-40)i++;else if(dx>40)i--;i=Math.max(0,Math.min(n-1,i));
+    g.style.scrollSnapType='';g.style.cursor='';g.scrollTo({left:i*w,behavior:'smooth'});const gg=g;g=null;
+    if(moved)setTimeout(()=>hint(gg.closest('.galwrap'),gg),350)});
+  document.addEventListener('click',e=>{if(moved&&e.target.closest('.gallery')){e.preventDefault();e.stopPropagation();moved=false}},true);
+  document.addEventListener('dragstart',e=>{if(e.target.closest&&e.target.closest('.gallery'))e.preventDefault()});
+})();
 // 넘길 수 있는 쪽에 반투명 화살표를 잠깐 띄웠다가 지운다(옆으로 밀면 다음 사진이라는 안내)
 function hint(box,sc){
   if(!box||!sc)return;const n=sc.children.length;if(n<2)return;
