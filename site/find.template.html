@@ -92,7 +92,10 @@ button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(-
     <p>편집진 시트는 약 15분마다 확인하며, 변경을 처음 감지하면 1시간 안에 최신 내용을 반영합니다. <span id="built"></span></p>
   </footer>
 </div>
-<script>if(location.hash==='#phylo')try{localStorage.setItem('vp-treemode','phylo')}catch(e){}</script>
+<script>/* 메인의 바로가기: #drawer 는 서랍, #phylo 는 계통수(끝을 종까지). 기억해 둔 보기보다 앞선다 */
+(function(){var h=location.hash;if(h!=='#phylo'&&h!=='#drawer')return;try{localStorage.setItem('vp-treemode',h.slice(1));
+if(h==='#phylo'){var o=JSON.parse(localStorage.getItem('vp-phylo')||'{}');o.level='sp';localStorage.setItem('vp-phylo',JSON.stringify(o))}}catch(e){}
+try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}})()</script>
 <script src="tree.js"></script>
 <script>
 const META=/*META*/null;

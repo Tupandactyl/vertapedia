@@ -221,7 +221,7 @@ function page(D){
   <p class="cnt" id="cnt"></p><div class="ls" id="ls"></div><button type="button" class="more" id="more" hidden>더 보기</button>
   <p class="foot">기록 수: 이 지역의 GBIF 야생 기록(eBird·iNaturalist 연구등급·표본) 수. 많을수록 자주 관찰되는 종<br>분류 순: 조류 AviList, 파충류 The Reptile Database 순서</p>`;
   const row=r=>{const [g,sci,name,en,fam,famko,cat,rec,p,iu]=r;
-    return `<a class="it" href="${sp(sci)}"><div class="th">${p?`<img src="${esc(ph(p,view==='p'?'medium':'small'))}" alt="" loading="lazy">`:''}</div><div class="tx"><b>${esc(name||en||sci)}${IU[iu]?`<span class="iu ${iu}" title="IUCN 적색목록 ${IU[iu]}">${iu}</span>`:''}</b><div class="s"><i>${esc(sci)}</i></div><div class="f">${esc(famko||fam||'')}${view==='p'?` · <b>${n(rec)}</b>건`:''}</div></div><div class="n"><b>${n(rec)}</b>건</div></a>`};
+    return `<a class="it" href="${sp(sci)}"><div class="th">${p?`<img src="${esc(ph(p,view==='p'?'medium':'small'))}" alt="" loading="lazy">`:''}</div><div class="tx"><b>${esc(name||en||sci)}${IU[iu]?`<span class="iu ${iu}" title="IUCN 적색목록 ${IU[iu]}">${iu}</span>`:''}</b><div class="s"><i>${esc(sci)}</i>${name&&en?` · ${esc(en)}`:''}</div><div class="f">${esc(famko||fam||'')}${view==='p'?` · <b>${n(rec)}</b>건`:''}</div></div><div class="n"><b>${n(rec)}</b>건</div></a>`};
   function draw(){
     const ok=r=>(tab==='m'?(r[6]==='m'||r[6]==='e'):r[6]===tab)&&(!grp||r[0]===grp)&&(!q||(r[2]||'').includes(q)||r[1].toLowerCase().includes(q.toLowerCase())||(r[3]||'').toLowerCase().includes(q.toLowerCase())||(r[5]||'').includes(q));
     let L=D.sp.filter(ok);
