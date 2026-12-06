@@ -69,7 +69,9 @@ DIST_I = {}  # 종별 iNaturalist 가 도입으로 표시한 지역
 KR_LIST = {t["sci"] for t in names if t["rank"] == "species" and ((t.get("kos") or {}).get("category") or "").startswith("가")}
 KR_REPT = {t["sci"] for t in names if t["rank"] == "species" and t.get("kshr")}
 KR_ANY = {t["sci"] for t in names if t["rank"] == "species" and (t.get("kos") or t.get("kshr"))}
-KR_INTRO = {"Trachemys scripta", "Pseudemys concinna", "Pseudemys nelsoni", "Pelodiscus sinensis"}
+KR_INTRO = {"Trachemys scripta", "Pseudemys concinna", "Pseudemys nelsoni", "Pelodiscus sinensis", "Mauremys sinensis"}
+# 파충류는 한국양서파충류학회 목록에 있는 종만 한국 자생으로 친다(옛 분류의 자매종 기록·사육 개체가 섞인다)
+REPT = {t["sci"] for t in names if t["rank"] == "species" and t["group"] == "REPTILIA"}
 # AviList 설명의 'Holarctic' 을 지명으로 바꿀 때 동아시아가 빠졌던 것(build_range_places 의 표를 고치기 전 자료) 보충
 HOLARCTIC_EAST = ["RU-AS", "KZ", "KG", "TJ", "TM", "UZ", "MN", "CN", "CN-NE", "CN-W", "JP", "KR", "KP"]
 LATER_SPLIT = {"US": ["US-W"], "BR": ["BR-N", "BR-C"], "CA": ["CA-W"], "MX": ["MX-N"], "AR": ["AR-S"]}
@@ -101,11 +103,13 @@ def dist_of(sci):
         elif (sci in KR_LIST and c["KR"] >= 100) or sci in KR_REPT:
             major.add("KR")
             native_flag = set(native_flag) | {"KR"}
+        elif sci in REPT and "KR" not in intro_flag:  # 목록에 없고 도입 표시도 없으면 드문 기록
+            major.discard("KR")
     said_native, said_intro = set((places or {}).get("n", [])), set((places or {}).get("i", []))
     intro_flag, native_flag = (intro_flag - said_native) | said_intro, (native_flag | said_native) - said_intro
     DIST_I[sci] = set(intro_flag)
     home = distrule.home_range(major, c, intro_flag, native_flag, GEO)
-    intro = ((major - home) & intro_flag) | (major & said_intro) | ({"KR"} & major if sci in KR_INTRO else set())
+    intro = ((major - home) & intro_flag) | (major & said_intro) | ({"KR"} & major if sci in KR_INTRO or (sci in REPT and sci not in KR_REPT) else set())
     rare = sorted(k for k in c if k not in major)
     native, intro = (sorted(s, key=lambda k: (-c[k], k)) for s in (major - intro, intro))  # 기록 많은 곳부터
     ko = lambda a: [REGION_KO.get(k, k) for k in a]
