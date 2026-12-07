@@ -53,6 +53,8 @@ def subspecies_of(t):
 
 bird_range = load("bird_range.json", {})  # 조류 분포 설명(AviList v2026 RANGE, 영문)
 bird_iucn = load("bird_iucn.json", {})  # 조류 IUCN 등급(AviList v2026). 파충류는 distribution.json 의 GBIF 값  # GBIF 나라별 기록 수 (scripts/fetch_distribution.py)
+# AviList 이후 BirdLife 적색목록 갱신분(data/iucn_updates.json). AviList 값보다 앞선다
+bird_iucn.update({k: v for k, v in load("iucn_updates.json", {}).items() if not k.startswith("_")})
 
 
 GEO = load("geo.json", {"neighbours": {}, "subregion": {}})
