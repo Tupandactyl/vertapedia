@@ -134,6 +134,9 @@ const esc=t=>String(t==null?'':t).replace(/[<>&"]/g,c=>({'<':'&lt;','>':'&gt;','
 const n=x=>Number(x).toLocaleString('ko-KR');
 const $=id=>document.getElementById(id);
 const sp=s=>'sp/'+encodeURIComponent(s.replace(/ /g,'_'))+'.html';
+/* 사진은 화면 300px 안으로 들어올 때 받는다 */
+const LZ='IntersectionObserver' in window?new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){const i=e.target;i.src=i.dataset.src;o.unobserve(i)}}),{rootMargin:'300px 0px'}):null;
+const lazyImgs=r=>r.querySelectorAll('img[data-src]').forEach(i=>LZ?LZ.observe(i):i.src=i.dataset.src);
 const ph=(u,z)=>u?(u[0]==='~'?'https://inaturalist-open-data.s3.amazonaws.com/photos/'+u.slice(1):u).replace('{size}',z||'small'):'';
 const reg=id=>'region.html?r='+encodeURIComponent(id);
 // 국기: flag-icons(SVG). 나눈 지역(JP-OKI 등)은 그 나라 국기, 분쟁 지역(X-…)은 없음
@@ -222,7 +225,7 @@ function page(D){
   <p class="cnt" id="cnt"></p><div class="ls" id="ls"></div><button type="button" class="more" id="more" hidden>더 보기</button>
   <p class="foot">기록 수: 이 지역의 GBIF 야생 기록(eBird·iNaturalist 연구등급·표본) 수. 많을수록 자주 관찰되는 종<br>분류 순: 조류 AviList, 파충류 The Reptile Database 순서</p>`;
   const row=r=>{const [g,sci,name,en,fam,famko,cat,rec,p,iu]=r;
-    return `<a class="it" href="${sp(sci)}"><div class="th">${p?`<img src="${esc(ph(p,view==='p'?'medium':'small'))}" alt="" loading="lazy">`:''}</div><div class="tx"><b>${en&&name?`<span class="en">${esc(en)}</span>`:''}${esc(name||en||sci)}${IU[iu]?`<span class="iu ${iu}" title="IUCN 적색목록 ${IU[iu]}">${iu}</span>`:''}</b><div class="s"><i>${esc(sci)}</i></div><div class="f">${esc(famko||fam||'')}${view==='p'?` · <b>${n(rec)}</b>건`:''}</div></div><div class="n"><b>${n(rec)}</b>건</div></a>`};
+    return `<a class="it" href="${sp(sci)}"><div class="th">${p?`<img data-src="${esc(ph(p,view==='p'?'medium':'small'))}" alt="">`:''}</div><div class="tx"><b>${en&&name?`<span class="en">${esc(en)}</span>`:''}${esc(name||en||sci)}${IU[iu]?`<span class="iu ${iu}" title="IUCN 적색목록 ${IU[iu]}">${iu}</span>`:''}</b><div class="s"><i>${esc(sci)}</i></div><div class="f">${esc(famko||fam||'')}${view==='p'?` · <b>${n(rec)}</b>건`:''}</div></div><div class="n"><b>${n(rec)}</b>건</div></a>`};
   function draw(){
     const ok=r=>(tab==='m'?(r[6]==='m'||r[6]==='e'):r[6]===tab)&&(!grp||r[0]===grp)&&(!q||(r[2]||'').includes(q)||r[1].toLowerCase().includes(q.toLowerCase())||(r[3]||'').toLowerCase().includes(q.toLowerCase())||(r[5]||'').includes(q));
     let L=D.sp.filter(ok);
@@ -233,6 +236,7 @@ function page(D){
     else h=S.map(row).join('');
     $('ls').className='ls'+(view==='p'?' grid':'');
     $('ls').innerHTML=L.length?h:'<p class="empty">해당하는 종이 없습니다.</p>';
+    lazyImgs($('ls'));
     $('more').hidden=L.length<=lim;
     $('cnt').textContent=`${n(L.length)}종`;
     $('tnote').textContent=TABS.find(t=>t[0]===tab)[2];

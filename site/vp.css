@@ -165,8 +165,8 @@ button.more{border-radius:2px;background:none}
 /* PC: 사진 7장. 대표 사진이 왼쪽 절반(세 줄 높이)을 채우고 오른쪽에 2×3 */
 @media (min-width:641px){.gallery .ph:first-child{grid-row:span 3}.gallery .ph:nth-child(n+8){display:none}}
 /* 칸과 비율이 크게 다른 사진: 통째로 담고 남는 자리에 같은 사진을 흐리게 */
-.ph::before{content:"";position:absolute;inset:-24px;background:var(--bgi) center/cover;filter:blur(16px) brightness(.8);opacity:0}
-.ph.fit::before{opacity:1}
+.ph::before{content:"";position:absolute;inset:-24px;filter:blur(16px) brightness(.8);opacity:0}
+.ph.fit::before{opacity:1;background:var(--bgi) center/cover}
 .ph a{position:relative;z-index:1}
 .ph figcaption,.phn{z-index:2}
 .ph.fit img{object-fit:contain}
