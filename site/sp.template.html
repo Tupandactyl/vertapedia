@@ -157,6 +157,10 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--moss);outline-offse
   grid-template-areas:"prose name" "prose dist" "prose more" "map map";grid-template-rows:auto auto 1fr auto;align-items:start}
 .cols>.prose{grid-area:prose}.cols>.namecard{grid-area:name}.cols>.distbox{grid-area:dist}.cols>.more{grid-area:more}.cols>.distsec{grid-area:map}
 .distbox,.more{display:flex;flex-direction:column;gap:14px}
+/* 긴 설명은 몇 문단만 보이고 '더 보기'로 펼친다(foldProse) */
+.pfold.folded{overflow:hidden;-webkit-mask-image:linear-gradient(#000 calc(100% - 72px),transparent);mask-image:linear-gradient(#000 calc(100% - 72px),transparent)}
+.pmore{display:block;margin:2px 0 18px;padding:6px 16px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--ink);font:inherit;font-size:13.5px;cursor:pointer}
+.pmore:hover{border-color:var(--moss)}
 @media (max-width:900px){.cols{grid-template-columns:minmax(0,1fr);grid-template-areas:"prose" "name" "dist" "map" "more";grid-template-rows:auto}}
 @media (max-width:640px){.gallery .ph:nth-child(n+4){display:none}}
 .distcard .obs{margin:8px 0 0;font-size:13.5px}.distcard .obs a{color:var(--moss)}
@@ -229,7 +233,48 @@ document.addEventListener('click',e=>{
   const sec=b.closest('.prose');
   sec.dataset.lang=DESC_LANG;
   sec.querySelectorAll('.langtog button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  sizeFold();
 });
+/* 설명 접기: 넓은 화면은 오른쪽 칸(국명·보전·더 보기) 높이까지, 좁은 화면은 약 3문단(440px)까지 보인다.
+   그보다 35% 넘게 길 때만 접고, 자르는 자리는 문단 경계에 맞춘다. 출처·번역 안내는 접지 않는다 */
+function foldProse(){
+  const sec=document.querySelector('.cols>.prose');if(!sec)return;
+  const boxes=[...sec.querySelectorAll(':scope>.l-ko,:scope>.l-en')];
+  (boxes.length?boxes:[sec]).forEach(box=>{
+    const kids=[...box.children].filter(e=>e.tagName!=='H2');if(!kids.length)return;
+    const tail=kids.filter((e,i)=>i>0&&e.matches('.notice,p.src'));
+    const f=document.createElement('div');f.className='pfold';
+    kids.forEach(e=>{if(!tail.includes(e))f.appendChild(e)});
+    box.insertBefore(f,tail[0]||null);
+    const b=document.createElement('button');b.type='button';b.className='pmore';b.hidden=true;
+    b.onclick=()=>{const open=!f.classList.contains('folded');
+      if(open){f.dataset.open='';sizeFold();const t=sec.getBoundingClientRect().top;if(t<0)window.scrollBy(0,t-70)}
+      else{f.dataset.open='1';f.classList.remove('folded');f.style.maxHeight='';b.textContent='접기 ▴';b.setAttribute('aria-expanded','true')}};
+    f.after(b);
+  });
+  sizeFold();
+}
+function sizeFold(){
+  const sec=document.querySelector('.cols>.prose');if(!sec)return;
+  const wide=matchMedia('(min-width:901px)').matches,mob=matchMedia('(max-width:640px)').matches;
+  sec.querySelectorAll('.pfold').forEach(f=>{
+    const b=f.nextElementSibling;
+    if(!f.offsetParent||f.dataset.open==='1')return;
+    f.classList.remove('folded');f.style.maxHeight='';
+    let L=mob?440:520;
+    if(wide){const n=document.querySelector('.cols>.namecard'),m=document.querySelector('.cols>.more');
+      if(n&&m)L=Math.max(L,m.getBoundingClientRect().bottom-f.getBoundingClientRect().top)}
+    const H=f.scrollHeight;
+    if(H<=L*1.35){b.hidden=true;return}
+    const top=f.getBoundingClientRect().top;let cut=0;
+    for(const e of f.children){const y=e.getBoundingClientRect().bottom-top;if(y<=L)cut=y;else break}
+    if(cut<L*.6)cut=L;
+    f.style.maxHeight=Math.round(cut+8)+'px';f.classList.add('folded');
+    b.hidden=false;b.textContent='더 보기 ▾';b.setAttribute('aria-expanded','false');
+  });
+}
+let foldT;addEventListener('resize',()=>{clearTimeout(foldT);foldT=setTimeout(sizeFold,200)});
+if(document.fonts)document.fonts.ready.then(()=>sizeFold());
 const koText=s=>esc(s).replace(/\*([^*]+)\*/g,'<i>$1</i>');
 const paraKo=(p,self)=>typeof p==='string'?koText(p):p.map(x=>typeof x==='string'?koText(x):nmHtml(x,self)).join('');
 // 원문 보기: 끼워 넣은 국명 없이 위키백과 문장 그대로. 이름 링크만 남긴다.
@@ -603,6 +648,7 @@ function render(d){
     <div class="pnb" style="margin-top:28px">${pn(d)}</div>`;
   if(typeof galHint==='function')galHint();
   crumbMore();
+  foldProse();
   VTalk.mount(document.getElementById('talk'),'sp:'+d.sci.replace(/ /g,'_'),d.name||d.sci);
   placeNav();
   drawDist(d);
