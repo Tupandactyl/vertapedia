@@ -82,7 +82,10 @@ body{background:var(--bg);color:var(--ink)}
 .ri .dt{font-size:11.5px;color:var(--muted);margin-left:auto;flex:none;align-self:flex-start}
 .two{display:grid;grid-template-columns:1fr;gap:0}.two>.sec{min-width:0}
 .kr{flex:0 0 96px;scroll-snap-align:start}
-.kr .im{aspect-ratio:1;overflow:hidden;background:var(--moss-soft)}
+.kr .im{aspect-ratio:1;overflow:hidden;background:var(--moss-soft);position:relative}
+/* 칸과 비율이 크게 다른 사진은 자르지 않고, 같은 사진을 흐리게 깔아 채운다(fitIm) */
+.im.fit::before{content:"";position:absolute;inset:-20px;background:var(--bgi) center/cover;filter:blur(14px) brightness(.8)}
+.im.fit img{position:relative;object-fit:contain}
 .kr img{width:100%;height:100%;object-fit:cover;display:block}
 .kr b{display:block;font-size:12.5px;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .foot{margin-top:44px;padding-top:14px;border-top:1px solid var(--line);font-size:12px;color:var(--muted);line-height:1.8;display:flex;flex-wrap:wrap;gap:0 18px}
@@ -192,6 +195,8 @@ body{background:var(--bg);color:var(--ink)}
   </footer>
 </main>
 <script>
+function fitIm(i){const b=i.parentElement;if(!b||!i.naturalWidth||!b.clientHeight)return;const m=(i.naturalWidth/i.naturalHeight)/(b.clientWidth/b.clientHeight);
+  if(m<.72||m>1.4){b.style.setProperty('--bgi',`url("${i.currentSrc||i.src}")`);b.classList.add('fit')}}
 const HOME=/*HOME*/null;
 const esc=t=>String(t==null?'':t).replace(/[<>&"]/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'}[c]));
 const sp=s=>'sp/'+encodeURIComponent(s.replace(/ /g,'_'))+'.html';
@@ -204,11 +209,11 @@ const $=id=>document.getElementById(id);
   // 첫 사진: 들어올 때마다 사진·이름·한국어 설명이 있는 종 가운데 무작위
   const T=D.hero[Math.floor(Math.random()*D.hero.length)];
   if(T){const a=$('today');a.href=sp(T.sci);
-    a.innerHTML=`<div class="im"><img src="${esc(img(T.ph,'large'))}" alt="${esc(T.name)}"><span class="cr">${esc(cr(T.cr))}</span></div><span class="cap"><b>${esc(T.name)}</b><i>${esc(T.sci)}</i></span>`}
+    a.innerHTML=`<div class="im"><img src="${esc(img(T.ph,'large'))}" alt="${esc(T.name)}" onload="fitIm(this)"><span class="cr">${esc(cr(T.cr))}</span></div><span class="cap"><b>${esc(T.name)}</b><i>${esc(T.sci)}</i></span>`}
   const C=D.counts;
   $('stats').innerHTML=[[C.A,'조류','find.html'],[C.R,'파충류','find.html'],[C.named,'명칭 부여된 종','review.html'],[C.ko,'한국어 설명'],[C.photo,'사진이 있는 종'],[C.kr,'한국에서 기록된 종','region.html?r=KR']]
     .map(([v,l,h])=>h?`<a href="${h}"><b>${n(v)}</b><span>${l}</span></a>`:`<div><b>${n(v)}</b><span>${l}</span></div>`).join('');
-  const fam=g=>D.fams[g].map(f=>`<a class="oc" href="fam/${encodeURIComponent(f.sci)}.html"><div class="im"><img src="${esc(img(f.rep,'medium'))}" alt="" loading="lazy"></div><b>${esc(f.name||f.sci)}</b><span>${esc(f.sci)} · ${n(f.n)}종</span></a>`).join('');
+  const fam=g=>D.fams[g].map(f=>`<a class="oc" href="fam/${encodeURIComponent(f.sci)}.html"><div class="im"><img src="${esc(img(f.rep,'medium'))}" alt="" loading="lazy" onload="fitIm(this)"></div><b>${esc(f.name||f.sci)}</b><span>${esc(f.sci)} · ${n(f.n)}종</span></a>`).join('');
   // 과 카드: 처음엔 무작위 순서, 섞기 단추로 다시 섞고 종 수 순으로도 볼 수 있다
   const tb=$('ftabs'),rl=$('frail');let fg='A';
   const mix=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -220,11 +225,13 @@ const $=id=>document.getElementById(id);
     fg=b.dataset.g;tb.querySelectorAll('[data-g]').forEach(x=>x.setAttribute('aria-pressed',x===b));showF(false)};
   const md=d=>d?d.slice(5).replace('-','.'):'';
   const row=(e,tag)=>`<a class="ri" href="${sp(e.sci)}"><div class="th">${e.ph?`<img src="${esc(img(e.ph,'small'))}" alt="" loading="lazy">`:''}</div><div class="tx"><em>${tag}</em><b>${esc(e.name||e.sci)}</b><i>${esc(e.sci)}</i>${tag==='편집진 제안'&&e.en?`<i> · ${esc(e.en)}</i>`:''}</div><span class="dt">${md(e.date)}</span></a>`;
-  $('recent').innerHTML=D.recent.map(e=>row(e,'새 한국어 설명')).join('');
+  // 최근 2주 사이 새로 번역·개정·국명 반영된 문서를 들어올 때마다 섞어 8개
+  const KIND={n:'새 한국어 설명',r:'설명 개정',c:'바뀐 국명 반영'};
+  $('recent').innerHTML=mix(D.recent).slice(0,8).map(e=>row(e,KIND[e.k]||KIND.n)).join('');
   $('props').innerHTML=D.props.map(e=>row(e,'편집진 제안')).join('');
   $('krn').textContent=n(C.kr)+'종';
   showF(false);
-  const krDraw=()=>{$('kr').innerHTML=mix(D.kr).slice(0,24).map(k=>`<a class="kr" href="${sp(k.sci)}"><div class="im"><img src="${esc(img(k.ph,'small'))}" alt="" loading="lazy"></div><b>${esc(k.name||k.sci)}</b></a>`).join('');$('kr').scrollLeft=0;edge($('kr'))};
+  const krDraw=()=>{$('kr').innerHTML=mix(D.kr).slice(0,24).map(k=>`<a class="kr" href="${sp(k.sci)}"><div class="im"><img src="${esc(img(k.ph,'small'))}" alt="" loading="lazy" onload="fitIm(this)"></div><b>${esc(k.name||k.sci)}</b></a>`).join('');$('kr').scrollLeft=0;edge($('kr'))};
   krDraw();$('krshuf').onclick=krDraw;
   document.querySelectorAll('.rw').forEach(w=>{const r=w.querySelector('.rail');
     w.querySelector('.l').onclick=()=>r.scrollBy({left:-r.clientWidth*.9,behavior:'smooth'});

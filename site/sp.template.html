@@ -598,7 +598,7 @@ function render(d){
   if(d.iucn){const c=d.iucn.split(' ')[0];if(IUCN[c]&&c!=='NE')chips.push(`<span class="iucn i-${c}" title="IUCN 적색목록 ${IUCN_EN[c]}"><b>${c}</b>${IUCN[c]}</span>`);}
   const ph=d.photos||[];window.PH=ph;
   const MOB=matchMedia('(max-width:640px)').matches;
-  const gal=ph.length?`<div class="galwrap"><div class="gallery">${ph.map((p,i)=>`<figure class="ph${p.src==='commons'?' cm':''}" style="--bgi:url(&quot;${esc(p.url.replace('{size}','small'))}&quot;)"><a href="${p.src==='commons'?esc(p.page):`https://www.inaturalist.org/${p.obs?`observations/${p.obs}`:`photos/${p.photo}`}`}" target="_blank" rel="noopener"><img src="${esc(p.url.replace('{size}',i===0||MOB?'large':'medium'))}" alt="${esc(d.name||d.sci)} 사진 ${i+1}" loading="${i<3?'eager':'lazy'}" onload="fitPh(this)" onerror="this.closest('figure').remove()"></a><figcaption>${esc(credit(p))}${i===0&&p.place?' · '+esc(p.place):''}</figcaption>${ph.length>1?`<span class="phn">${i+1} / ${ph.length}</span>`:''}</figure>`).join('')}</div>${ph.length>1?'<button type="button" class="phzoom" aria-pressed="false">여러 장 보기</button>':''}${ph.length>1?`<span class="gnav gp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="gnav gn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>`:''}</div>
+  const gal=ph.length?`<div class="galwrap"><div class="gallery">${ph.map((p,i)=>`<figure class="ph${p.src==='commons'?' cm':''}"><a href="${p.src==='commons'?esc(p.page):`https://www.inaturalist.org/${p.obs?`observations/${p.obs}`:`photos/${p.photo}`}`}" target="_blank" rel="noopener"><img src="${esc(p.url.replace('{size}',i===0||MOB?'large':'medium'))}" alt="${esc(d.name||d.sci)} 사진 ${i+1}" loading="${i<3?'eager':'lazy'}" onload="fitPh(this)" onerror="this.closest('figure').remove()"></a><figcaption>${esc(credit(p))}${i===0&&p.place?' · '+esc(p.place):''}</figcaption>${ph.length>1?`<span class="phn">${i+1} / ${ph.length}</span>`:''}</figure>`).join('')}</div>${ph.length>1?'<button type="button" class="phzoom" aria-pressed="false">여러 장 보기</button>':''}${ph.length>1?`<span class="gnav gp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="gnav gn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>`:''}</div>
 `
     :`<div class="nophoto">${d.fetched?'사진 없음':'사진 준비 중'}</div>`;
   const w=d.wiki;
@@ -674,9 +674,10 @@ document.addEventListener('click',e=>{
 function fitPh(img){
   const f=img.closest('.ph');if(!f||f.classList.contains('cm')||!img.naturalWidth)return;
   const w=f.closest('.galwrap');
-  if(w&&w.classList.contains('multi')&&!f.previousElementSibling){f.classList.add('fit');sizeBig(w);return}
+  if(w&&w.classList.contains('multi')&&!f.previousElementSibling){f.classList.add('fit');f.style.setProperty('--bgi',`url("${img.currentSrc||img.src}")`);sizeBig(w);return}
   const bw=f.clientWidth,bh=f.clientHeight;if(!bw||!bh)return;
-  const m=(img.naturalWidth/img.naturalHeight)/(bw/bh);f.classList.toggle('fit',m<.72||m>1.4);
+  const m=(img.naturalWidth/img.naturalHeight)/(bw/bh),fit=m<.72||m>1.4;f.classList.toggle('fit',fit);
+  if(fit)f.style.setProperty('--bgi',`url("${img.currentSrc||img.src}")`);
 }
 // 모바일 여러 장 보기: 대표 사진은 원래 비율로 화면 너비를 채우되, 첫 화면이 '설명' 소제목 바로 위에서 끝나게 높이를 맞춘다
 function sizeBig(w){

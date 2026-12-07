@@ -224,6 +224,7 @@ for _t in names:
 NAME_ALIASES = {k: v for k, v in load("name_aliases.json", {}).items() if not k.startswith("_")}
 name_changes = []  # 번역문에 자동으로 반영한 국명 변경
 stale_docs = []  # 국명을 고쳐도 본문에 이 종 국명이 없는 번역 문서
+ko_hash = {}  # 학명 → [번역 원문 해시, 국명 반영 뒤 해시, 번역 날짜] (메인의 최근 바뀐 문서)
 
 
 def show_name(sci):
@@ -300,6 +301,9 @@ def wiki_ko_of(t, wiki):
     secs = [dict(h=s.get("h"), level=s.get("level") or 2,
                  paras=[dict(p=link(species_mentions.apply(fix(q["text"]), t["sci"], k.get("title"), lead=q["ref"] == "0.0")), n=[i + 1 for i, n in enumerate(notes) if n["ref"] == q["ref"]]) for q in s["paras"]])
             for s in k["sections"]]
+    raw = json.dumps([k["sections"], k.get("notes")], ensure_ascii=False, sort_keys=True)
+    ko_hash[t["sci"]] = [hashlib.sha1(raw.encode("utf-8")).hexdigest()[:10],
+                         hashlib.sha1(json.dumps(secs, ensure_ascii=False).encode("utf-8")).hexdigest()[:10], k.get("date")]
     if t.get("name") and t["name"] not in json.dumps(secs, ensure_ascii=False):  # 고쳐도 이 종 국명이 본문에 없는 문서(다른 종·속 문서 번역 등)
         stale_docs.append(dict(sci=t["sci"], name=t["name"], title=k.get("title")))
     return dict(revision=k.get("revision"), date=k.get("date"), translator=k.get("translator"), sections=secs, skipped=k.get("skipped") or [],
@@ -759,6 +763,34 @@ def home_card(e, date=None):
 
 
 HL = list(home_lite.values())
+# 최근 바뀐 문서: 새로 번역(n), 번역 개정(r), 바뀐 국명 반영(c). 지난 배포의 data/ko_changes.json 과 해시를 견준다.
+# 처음이거나 읽지 못하면 번역 날짜를 새 번역 날짜로 친다. 메인은 최근 14일 안의 문서를 우선순위 없이 섞어 보인다
+try:
+    with urllib.request.urlopen(SITE_URL + "data/ko_changes.json", timeout=30) as r:
+        prev_ko = json.load(r)
+except Exception as err:
+    print("지난 ko_changes 를 읽지 못함:", err)
+    prev_ko = {}
+today_kst = datetime.now(timezone(timedelta(hours=9))).strftime("%Y-%m-%d")
+ko_changes = {}
+for sci, (raw_h, ren_h, kdate) in ko_hash.items():
+    old = prev_ko.get(sci)
+    if not old:
+        kind, when = "n", (today_kst if prev_ko else kdate)
+    elif old[0] != raw_h:
+        kind, when = "r", today_kst
+    elif old[1] != ren_h:
+        kind, when = "c", today_kst
+    else:
+        kind, when = old[2], old[3]
+    ko_changes[sci] = [raw_h, ren_h, kind, when]
+(SITE / "data" / "ko_changes.json").write_text(dump(ko_changes), encoding="utf-8")
+since = (datetime.now(timezone(timedelta(hours=9))) - timedelta(days=14)).strftime("%Y-%m-%d")
+recent_pool = [e for e in HL if e["ph"] and e["name"] and e["sci"] in ko_changes and (ko_changes[e["sci"]][3] or "") >= since]
+import random as _random
+_random.Random(today_kst).shuffle(recent_pool)
+recent_cards = [dict(home_card(e, ko_changes[e["sci"]][3]), k=ko_changes[e["sci"]][2]) for e in recent_pool[:60]]
+print("최근 바뀐 문서 후보", len(recent_pool), {k: sum(1 for e in recent_pool if ko_changes[e["sci"]][2] == k) for k in "nrc"})
 fam_cards = {}
 for e in HL:
     if not e["fam"]:
@@ -850,7 +882,7 @@ home = dict(
                 photo=sum(1 for e in HL if e["ph"]), kr=len(kr_all)),
     fams={g: [f for f in fams_all if f["g"] == g and f["rep"]] for g in ("A", "R")},
     famn={g: sum(1 for f in fams_all if f["g"] == g) for g in ("A", "R")},
-    recent=[home_card(e, e["ko"]) for e in sorted((e for e in HL if e["ko"] and e["ph"] and e["name"]), key=lambda e: (e["ko"], e["sci"]), reverse=True)[:8]],
+    recent=recent_cards,  # 메인에서 섞어 8개
     props=prop_list,
     kr=[home_card(e) for e in kr_all if e["ph"]],  # 메인에서 섞어 24종씩
 )
