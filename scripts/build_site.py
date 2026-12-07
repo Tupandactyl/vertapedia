@@ -223,6 +223,7 @@ for _t in names:
     _by_sci.setdefault(_t["sci"], _t)
 NAME_ALIASES = {k: v for k, v in load("name_aliases.json", {}).items() if not k.startswith("_")}
 name_changes = []  # 번역문에 자동으로 반영한 국명 변경
+stale_docs = []  # 국명을 고쳐도 본문에 이 종 국명이 없는 번역 문서
 
 
 def show_name(sci):
@@ -257,9 +258,10 @@ def wiki_ko_of(t, wiki):
         return None
     k = json.loads(p.read_text(encoding="utf-8"))
     # 번역 뒤 바뀐 국명을 현재 국명으로
-    wanted, skipped = ko_names.plan(k.get("names") or {}, show_name, NAME_ALIASES)
-    fix = lambda s: ko_names.apply(s, wanted)
     joined = " ".join(q["text"] for s in k["sections"] for q in s["paras"])
+    wanted, skipped = ko_names.plan(k.get("names") or {}, show_name, NAME_ALIASES)
+    # 번역 당시 국명이 없어 번역문이 지어 쓴 이름('잎가락부치(…, *Dixonius mekongensis*)')은 그 자리만 지금 국명으로
+    fix = lambda s: ko_names.fix_coined(ko_names.apply(s, wanted), lambda sci: (_by_sci.get(sci) or {}).get("name"))
     renamed = sorted((o, n) for o, n in wanted.items() if ko_names.pattern([o]).search(joined))
     name_changes.extend(dict(doc=t["sci"], old=o, new=n) for o, n in renamed)
     name_changes.extend(dict(doc=t["sci"], old=o, new=None, sci=s) for s, o in skipped if ko_names.pattern([o]).search(joined))
@@ -298,6 +300,8 @@ def wiki_ko_of(t, wiki):
     secs = [dict(h=s.get("h"), level=s.get("level") or 2,
                  paras=[dict(p=link(species_mentions.apply(fix(q["text"]), t["sci"], k.get("title"), lead=q["ref"] == "0.0")), n=[i + 1 for i, n in enumerate(notes) if n["ref"] == q["ref"]]) for q in s["paras"]])
             for s in k["sections"]]
+    if t.get("name") and t["name"] not in json.dumps(secs, ensure_ascii=False):  # 고쳐도 이 종 국명이 본문에 없는 문서(다른 종·속 문서 번역 등)
+        stale_docs.append(dict(sci=t["sci"], name=t["name"], title=k.get("title")))
     return dict(revision=k.get("revision"), date=k.get("date"), translator=k.get("translator"), sections=secs, skipped=k.get("skipped") or [],
                 renamed=renamed, notes=[dict(type=n["type"], text=fix(n["text"])) for n in notes])
 
@@ -852,6 +856,8 @@ home = dict(
 )
 
 (DATA / "name_changes.json").write_text(json.dumps(name_changes, ensure_ascii=False, indent=0), encoding="utf-8")  # 검토 페이지에서 읽는다
+(DATA / "translation_stale.json").write_text(json.dumps(stale_docs, ensure_ascii=False, indent=0), encoding="utf-8")
+print("번역 국명 자동 교체", len(name_changes), "· 본문에 이 종 국명이 없는 문서", len(stale_docs))
 
 # --- 분포 지도 ---
 # 지역을 나눈 세계지도(scripts/build_world_map.py). 지도에 마우스를 올리면 한국어 이름
