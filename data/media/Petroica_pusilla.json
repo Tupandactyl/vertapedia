@@ -1,10 +1,10 @@
 {
  "sci": "Petroica pusilla",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 552081,
   "name": "Petroica pusilla",
-  "observations": 58,
+  "observations": 59,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Pacific_robin",
   "common": "Pacific Robin"
  },
@@ -34,6 +34,14 @@
    "date": "2024-06-13"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/534752796/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Dominik Maximilián Ramík, some rights reserved (CC BY)",
+   "obs": 296953813,
+   "place": null,
+   "date": "2025-05-12"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/330308675/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Rosario Douglas, some rights reserved (CC BY)",
@@ -48,14 +56,6 @@
    "obs": 67844330,
    "place": "Savusavu, Fiji",
    "date": "2020-12-31"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/534752796/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Dominik Maximilián Ramík, some rights reserved (CC BY)",
-   "obs": 296953813,
-   "place": null,
-   "date": "2025-05-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31023181/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Pacific robin",
   "url": "https://en.wikipedia.org/wiki/Pacific_robin",
-  "revision": 1361923253,
+  "revision": 1389898182,
   "sections": [
    {
     "h": null,
@@ -90,7 +90,7 @@
     "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "The Pacific robin was originally described by German naturalist Johann Friedrich Gmelin in 1789 from a collection in Norfolk Island. It was considered conspecific with the scarlet robin of Australia until split in 1999 by Schodde and Mason. It forms a species group along with the scarlet robin and the tomtit of New Zealand. It was further split from the Norfolk robin in 2015.  Since the Norfolk birds were discovered first, the Norfolk robin presumed the specific name multicolor, with the Pacific group talking the next earliest name of pusilla.  The nominate subspecies of Pacific robin, found in Samoa, was described by American naturalist Titian Peale in 1848.",
+     "The Pacific robin was originally described by German naturalist Johann Friedrich Gmelin in 1789 from a bird collected on Norfolk Island. It was considered conspecific with the scarlet robin of Australia until split in 1999 by Schodde and Mason. It forms a species group along with the scarlet robin and the tomtit of New Zealand. It was further split from the Norfolk robin in 2015.  Since the Norfolk birds were discovered first, the Norfolk robin presumed the specific name multicolor, with the Pacific group talking the next earliest name of pusilla.  The nominate subspecies of Pacific robin, found in Samoa, was described by American naturalist Titian Peale in 1848.",
      "The generic name Petroica is derived from the Ancient Greek words petros 'stone' and oikos 'home'. The specific name pusilla derives from the Latin pusillus meaning 'very small'.",
      "It is one of five red- or pink-breasted species of robin in the genus Petroica that are colloquially known as \"red robins\". Although named after the European robin, it is not closely related to either the European robin or the American robin. Along with the other Australian robins, it was classified for many years as a member of the old world flycatcher family Muscicapidae, before being placed in the whistler family Pachycephalidae. The Australasian robins are now placed in their own family Petroicidae.",
      "Sibley and Alquist's DNA-DNA hybridisation studies placed the robins in a Corvida parvorder comprising many tropical and Australian passerines, including pardalotes, fairy-wrens, and honeyeaters, as well as crows. However, subsequent molecular research (and current consensus) places the robins as a very early offshoot of the Passerida (\"advanced\" songbirds)."

@@ -1,10 +1,10 @@
 {
  "sci": "Trachyphonus margaritatus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 117132,
   "name": "Trachyphonus margaritatus",
-  "observations": 64,
+  "observations": 70,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Yellow-breasted_barbet",
   "common": "Yellow-breasted Barbet"
  },
@@ -50,6 +50,14 @@
    "date": "2010-12-05"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/385198122/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Nathan Mesnildrey, some rights reserved (CC BY)",
+   "obs": 217724788,
+   "place": "Arta, Djibouti",
+   "date": "2024-05-23"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/108247985/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Xavier Rufray, some rights reserved (CC BY-NC)",
@@ -64,14 +72,6 @@
    "obs": 229530992,
    "place": "Zone 3 (Gabi Rasu), Ethiopia",
    "date": "2024-01-17"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27416503/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Mikael Bauer, some rights reserved (CC BY-NC)",
-   "obs": 17944260,
-   "place": "Afar Zone 3, ET-AF, ET",
-   "date": "2014-12-26"
   }
  ],
  "wiki": {

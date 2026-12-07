@@ -1,22 +1,14 @@
 {
  "sci": "Margarobyas lawrencii",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 339607,
   "name": "Margarobyas lawrencii",
-  "observations": 148,
+  "observations": 152,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Bare-legged_owl",
   "common": "Bare-legged Owl"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/368233804/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Cheryl Rosenfeld, some rights reserved (CC BY-NC)",
-   "obs": 208132325,
-   "place": "Carretera Jagüey Grande - Australia, Matanzas, CU",
-   "date": "2024-03-26"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/395355453/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 223150041,
    "place": "Ciénaga de Zapata, Cuba",
    "date": "2024-06-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/368233804/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Cheryl Rosenfeld, some rights reserved (CC BY-NC)",
+   "obs": 208132325,
+   "place": "Carretera Jagüey Grande - Australia, Matanzas, CU",
+   "date": "2024-03-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348146920/{size}.jpg",
@@ -115,16 +115,22 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/104124129/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Christoph Moning, some rights reserved (CC BY), uploaded by Christoph Moning",
+   "photo": 104124129
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30334531/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Dave Wendelken, some rights reserved (CC BY-NC), uploaded by Dave Wendelken",
    "photo": 30334531
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/39794841/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617707066/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Peter Hollinger, some rights reserved (CC BY-NC), uploaded by Peter Hollinger",
-   "photo": 39794841
+   "attribution": "(c) Anne - Marie, some rights reserved (CC BY-NC), uploaded by Anne - Marie",
+   "photo": 617707066
   }
  ]
 }

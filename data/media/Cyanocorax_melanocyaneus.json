@@ -1,10 +1,10 @@
 {
  "sci": "Cyanocorax melanocyaneus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 8471,
   "name": "Cyanocorax melanocyaneus",
-  "observations": 870,
+  "observations": 893,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Bushy-crested_jay",
   "common": "Bushy-crested Jay"
  },
@@ -42,14 +42,6 @@
    "date": "2022-12-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474109851/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Henry Nahir Caballero Elizondro, some rights reserved (CC BY-NC)",
-   "obs": 263866521,
-   "place": "2WRC+VM, Joya Grande, Francisco Morazán, Honduras",
-   "date": "2025-02-28"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/198350264/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) ADLAI MENESES, some rights reserved (CC BY-NC)",
@@ -66,6 +58,14 @@
    "date": "2022-12-24"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474109851/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Henry Nahir Caballero Elizondro, some rights reserved (CC BY-NC)",
+   "obs": 263866521,
+   "place": "2WRC+VM, Joya Grande, Francisco Morazán, Honduras",
+   "date": "2025-02-28"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/206164191/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) María Chavarría, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Bushy-crested jay",
   "url": "https://en.wikipedia.org/wiki/Bushy-crested_jay",
-  "revision": 1313987508,
+  "revision": 1385662169,
   "sections": [
    {
     "h": null,
@@ -124,16 +124,16 @@
    "photo": 64605586
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/65401684/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Eric van den Berghe, some rights reserved (CC BY-NC), uploaded by Eric van den Berghe",
-   "photo": 65401684
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64732118/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Francisco Dubón, some rights reserved (CC BY-NC), uploaded by Francisco Dubón",
    "photo": 64732118
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/65401684/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Eric van den Berghe, some rights reserved (CC BY-NC), uploaded by Eric van den Berghe",
+   "photo": 65401684
   }
  ]
 }

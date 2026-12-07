@@ -1,14 +1,22 @@
 {
  "sci": "Pachycephala albiventris",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 7923,
   "name": "Pachycephala albiventris",
-  "observations": 77,
+  "observations": 79,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Green-backed_whistler",
   "common": "Green-backed Whistler"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579210584/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) astronorm, some rights reserved (CC BY-NC)",
+   "obs": 320360095,
+   "place": "Philippines",
+   "date": "2025-10-11"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/443964885/{size}.png",
    "license": "cc-by-nc",
@@ -18,17 +26,9 @@
    "date": "2024-10-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/453661648/{size}.png",
-   "license": "cc-by-nc",
-   "attribution": "(c) astronorm, some rights reserved (CC BY-NC)",
-   "obs": 253374084,
-   "place": "Happy Hollow, Baguio, Benguet, Philippines",
-   "date": "2024-11-27"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/537435352/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) kenny_well, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Martin Kennewell, some rights reserved (CC BY-NC)",
    "obs": 298372802,
    "place": "Poblacion, Tuba, Benguet, Philippines",
    "date": "2025-06-15"
@@ -37,7 +37,7 @@
  "wiki": {
   "title": "Green-backed whistler",
   "url": "https://en.wikipedia.org/wiki/Green-backed_whistler",
-  "revision": 1349119398,
+  "revision": 1380747900,
   "sections": [
    {
     "h": null,

@@ -1,22 +1,14 @@
 {
  "sci": "Pterodroma solandri",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 4032,
   "name": "Pterodroma solandri",
-  "observations": 386,
+  "observations": 401,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Providence_petrel",
   "common": "Providence Petrel"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/315529312/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 181075767,
-   "place": null,
-   "date": "2023-07-22"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469287288/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 261236195,
    "place": null,
    "date": "2022-07-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/315529312/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 181075767,
+   "place": null,
+   "date": "2023-07-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/712011300/{size}.jpg",
@@ -50,12 +50,20 @@
    "date": "2019-08-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449433488/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Simon Gorta, some rights reserved (CC BY-NC)",
-   "obs": 251204794,
-   "place": "2899, Norfolk Island",
-   "date": "2024-11-10"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/691207451/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Patrick Connolly, some rights reserved (CC BY)",
+   "obs": 377959007,
+   "place": null,
+   "date": "2026-06-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/321300944/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) naturewatchwidow, some rights reserved (CC BY)",
+   "obs": 184097690,
+   "place": "Lord Howe Island, Lord Howe Island, AU-NS, AU",
+   "date": "2023-09-20"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/657425380/{size}.jpg",
@@ -69,7 +77,7 @@
  "wiki": {
   "title": "Providence petrel",
   "url": "https://en.wikipedia.org/wiki/Providence_petrel",
-  "revision": 1314561269,
+  "revision": 1379734457,
   "sections": [
    {
     "h": null,
@@ -95,22 +103,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59410459/{size}.jpeg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Toby Hudson, some rights reserved (CC BY-SA)",
-   "photo": 59410459
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59410460/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/705218762/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Department of Environment & Primary Industries, some rights reserved (CC BY-NC)",
-   "photo": 59410460
+   "attribution": "(c) Steve Murray, some rights reserved (CC BY-NC), uploaded by Steve Murray",
+   "photo": 705218762
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59410461/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Tom Tarrant, some rights reserved (CC BY-NC-SA)",
-   "photo": 59410461
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/218429104/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Morten Ross, some rights reserved (CC BY), uploaded by Morten Ross",
+   "photo": 218429104
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/315529312/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved, uploaded by Лариса Артемьева",
+   "photo": 315529312
   }
  ]
 }

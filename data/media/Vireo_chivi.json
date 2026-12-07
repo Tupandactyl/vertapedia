@@ -1,10 +1,10 @@
 {
  "sci": "Vireo chivi",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 827395,
   "name": "Vireo chivi",
-  "observations": 2830,
+  "observations": 2962,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Chivi_vireo",
   "common": "Chivi Vireo"
  },
@@ -42,14 +42,6 @@
    "date": "2025-02-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469064205/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Luciano Massa, some rights reserved (CC BY)",
-   "obs": 261125989,
-   "place": "La Lucila, Provincia de Buenos Aires, Argentina",
-   "date": "2024-01-21"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174122768/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Tomás Aguirre Vallés, some rights reserved (CC BY-NC)",
@@ -58,12 +50,12 @@
    "date": "2020-11-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109534025/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) edvandroabreuribeiro, some rights reserved (CC BY-NC)",
-   "obs": 67745097,
-   "place": "Magé, RJ, Brasil",
-   "date": "2020-01-12"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469064205/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Luciano Massa, some rights reserved (CC BY)",
+   "obs": 261125989,
+   "place": "La Lucila, Provincia de Buenos Aires, Argentina",
+   "date": "2024-01-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249503531/{size}.jpeg",
@@ -72,12 +64,20 @@
    "obs": 145264895,
    "place": "Andorinhas, Magé - RJ, Brasil",
    "date": "2022-12-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109534025/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) edvandroabreuribeiro, some rights reserved (CC BY-NC)",
+   "obs": 67745097,
+   "place": "Magé, RJ, Brasil",
+   "date": "2020-01-12"
   }
  ],
  "wiki": {
   "title": "Chivi vireo",
   "url": "https://en.wikipedia.org/wiki/Chivi_vireo",
-  "revision": 1371443733,
+  "revision": 1380747855,
   "sections": [
    {
     "h": null,

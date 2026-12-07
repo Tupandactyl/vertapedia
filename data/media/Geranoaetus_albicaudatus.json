@@ -1,10 +1,10 @@
 {
  "sci": "Geranoaetus albicaudatus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 201043,
   "name": "Geranoaetus albicaudatus",
-  "observations": 8763,
+  "observations": 9076,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-tailed_hawk",
   "common": "White-tailed Hawk"
  },
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "White-tailed hawk",
   "url": "https://en.wikipedia.org/wiki/White-tailed_hawk",
-  "revision": 1332980297,
+  "revision": 1380711896,
   "sections": [
    {
     "h": null,
@@ -148,16 +148,16 @@
    "photo": 28307351
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255345010/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) mickeydylan, some rights reserved (CC BY-NC)",
+   "photo": 255345010
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/287711664/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Mike Stewart, some rights reserved (CC BY-NC), uploaded by Mike Stewart",
    "photo": 287711664
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/171030241/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ken Butler, some rights reserved (CC BY-NC), uploaded by Ken Butler",
-   "photo": 171030241
   }
  ]
 }

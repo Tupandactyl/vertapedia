@@ -1,14 +1,30 @@
 {
  "sci": "Psilopogon rubricapillus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 367520,
   "name": "Psilopogon rubricapillus",
-  "observations": 315,
+  "observations": 328,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Crimson-fronted_barbet",
   "common": "Crimson-fronted Barbet"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/466160183/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Aleksey Levashkin, some rights reserved (CC BY-NC)",
+   "obs": 259683129,
+   "place": "Галле, Шри-Ланка",
+   "date": "2024-01-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/482337786/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Luca Boscain, some rights reserved (CC BY-NC)",
+   "obs": 268342939,
+   "place": "Kegalle, Sri Lanka",
+   "date": "2025-03-23"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/587576303/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,30 +40,6 @@
    "obs": 327481519,
    "place": "Western Province, LK",
    "date": "2025-11-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/690659883/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 377668672,
-   "place": "Maskeliya, Sri Lanka",
-   "date": "2018-08-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/482337786/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Luca Boscain, some rights reserved (CC BY-NC)",
-   "obs": 268342939,
-   "place": "Kegalle, Sri Lanka",
-   "date": "2025-03-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/466160183/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Aleksey Levashkin, some rights reserved (CC BY-NC)",
-   "obs": 259683129,
-   "place": "Галле, Шри-Ланка",
-   "date": "2024-01-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604759975/{size}.jpg",
@@ -66,12 +58,20 @@
    "date": "2026-01-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248249663/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/690659883/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 377668672,
+   "place": "Maskeliya, Sri Lanka",
+   "date": "2018-08-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/753319741/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Aleksey Levashkin, some rights reserved (CC BY-NC)",
-   "obs": 144619549,
-   "place": "Унаватуна, Шри-Ланка",
-   "date": "2022-02-16"
+   "attribution": "(c) Benny Cottele, some rights reserved (CC BY-NC)",
+   "obs": 409680676,
+   "place": "349/1 Naiwala Roundabout, Veyangoda 11100, Sri Lanka",
+   "date": "2023-11-26"
   }
  ],
  "wiki": {

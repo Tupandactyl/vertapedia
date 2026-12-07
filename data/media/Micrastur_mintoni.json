@@ -1,10 +1,10 @@
 {
  "sci": "Micrastur mintoni",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 4695,
   "name": "Micrastur mintoni",
-  "observations": 42,
+  "observations": 43,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Cryptic_forest_falcon",
   "common": "Cryptic Forest-Falcon"
  },
@@ -42,6 +42,14 @@
    "date": "2026-07-31"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766893978/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nick Moore, some rights reserved (CC BY-NC)",
+   "obs": 416417415,
+   "place": "Linhares, ES, Brazil",
+   "date": "2026-11-08"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114734280/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Bradley Davis, some rights reserved (CC BY-NC)",
@@ -64,26 +72,18 @@
    "obs": 215995850,
    "place": "Parauapebas, PA, 68515-000, Brasil",
    "date": "2024-04-22"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338390767/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nereston (Nelinho) Camargo, some rights reserved (CC BY-NC)",
-   "obs": 192723982,
-   "place": "Parauapebas - PA, 68515-000, Brasil",
-   "date": "2019-02-23"
   }
  ],
  "wiki": {
   "title": "Cryptic forest falcon",
   "url": "https://en.wikipedia.org/wiki/Cryptic_forest_falcon",
-  "revision": 1314147307,
+  "revision": 1388533468,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The cryptic forest falcon (Micrastur mintoni) is a species of bird of prey in the family Falconidae. It is found in the southeastern Amazon rainforest in Brazil and Bolivia. While uncommon in its Amazonian range, it remains widespread and is therefore rated as least concern by BirdLife International and IUCN. Unlike the lined forest falcon, with which it has long been confused in a cryptic species complex, adult cryptic forest falcons only have a single white tail-band (in addition to a narrow white tail-tip)."
+     "The cryptic forest falcon (Micrastur mintoni) is a species of bird of prey in the family Falconidae. It is found in the southeastern Amazon rainforest in Brazil and Bolivia. It is uncommon across its Amazonian range, with forest loss and habitat degradation causing it to be assessed as Near Threatened by BirdLife International and IUCN. Unlike the lined forest falcon, with which it has long been confused in a cryptic species complex, adult cryptic forest falcons only have a single white tail-band (in addition to a narrow white tail-tip)."
     ]
    },
    {
@@ -183,7 +183,7 @@
     "h": "Threats and conservation status",
     "level": 2,
     "paras": [
-     "The IUCN classified the cryptic forest falcon as least concern in 2016, which is consistent with its 2004, 2008, 2009, and 2012 assessments. This is largely due to its extremely large range. This range however, is decreasing. An analysis of forest cover change from 2000 to 2012 showed that this species lost 22% of its habitat within three generations, leading some to believe it should be considered globally Near Threatened. While its population size hasn't been quantified, it is believed to be decreasing. This decrease is largely based on its habitat loss due to deforestation. It is suspected to lose 34-51% of its habitat over three generations (26 years)."
+     "The IUCN classified the cryptic forest falcon as Least Concern from 2006 – 2023. As of 2024, the species is considered Near Threatened Its range is subject to rapid degradation. An analysis of forest cover change from 2000 to 2012 showed that this species lost 22% of its habitat within three generations. Its population, estimated at 1.0 – 2.5 million mature individuals, is expected to be decreasing."
     ]
    },
    {

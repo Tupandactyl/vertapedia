@@ -1,10 +1,10 @@
 {
  "sci": "Myzomela vulnerata",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 12412,
   "name": "Myzomela vulnerata",
-  "observations": 28,
+  "observations": 29,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black-breasted_myzomela",
   "common": "Black-breasted Myzomela"
  },
@@ -19,11 +19,19 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/633585503/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
+   "license": "cc-by",
+   "attribution": "(c) Andrew Holle, some rights reserved (CC BY)",
    "obs": 347487101,
    "place": "Aileu, Timor-Leste",
    "date": "2025-08-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764625802/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) rickyabatan_04, some rights reserved (CC BY-NC)",
+   "obs": 415265555,
+   "place": "Bipolo, Kec. Sulamu, Kabupaten Kupang, Nusa Tenggara Tim., Indonesia",
+   "date": "2026-11-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/333551812/{size}.jpeg",
@@ -69,15 +77,34 @@
  "wiki": {
   "title": "Black-breasted myzomela",
   "url": "https://en.wikipedia.org/wiki/Black-breasted_myzomela",
-  "revision": 1343570196,
+  "revision": 1389209889,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The black-breasted myzomela or red-rumped myzomela (Myzomela vulnerata) is a species of bird in the family Meliphagidae.",
-     "It is found on Timor island.",
-     "Its natural habitat is subtropical or tropical dry forests."
+     "The black-breasted myzomela or red-rumped myzomela (Myzomela vulnerata) is a species of bird in the family Meliphagidae. It is a distinctive myzomela, with largely glossy-black upperparts and face, a scarlet-red crown, chin, throat, and rump, and greyish-white underparts. It reaches an average length of 10.5 cm (4.1 in). It is endemic to Timor and inhabits monsoon forest and scrublands at elevations of up to 1,300 m (4,300 ft) above sea level. It is classified as being of least concern by the IUCN."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "The black-breasted myzomela is an easily-identified species that reaches an average length of 10.5 cm (4.1 in). Adult males have largely glossy-black upperparts and faces, with scarlet-red crowns, chins, and throats. The breast is also black, separating the greyish-white underparts from the scarlet of the throat. The rump is scarlet-red, while the tail is black. The bill and feet are black. Females are largely like males in their appearance, but are smaller in size and lack the sheen on their plumage."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "The black-breasted myzomela is endemic to Timor, one of the Lesser Sunda Islands in the east of the Indonesian archipelago. An inhabitant of monsoon forests, it prefers secondary growth and scrublands, but will also live in primary forest. It is found at elevations of up to 1,300 m (4,300 ft) above sea level. It is largely non-migratory, but may migrate locally in some areas."
+    ]
+   },
+   {
+    "h": "Conservation",
+    "level": 2,
+    "paras": [
+     "The black-breasted myzomela is classified as being of least concern by the IUCN on the IUCN Red List. Despite having a distribution that is restricted to a single island, it does not have a particularly small range and is described as a common bird within its range."
     ]
    }
   ]

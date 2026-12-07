@@ -1,10 +1,10 @@
 {
  "sci": "Monarcha richardsii",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 8104,
   "name": "Monarcha richardsii",
-  "observations": 21,
+  "observations": 23,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-capped_monarch",
   "common": "White-capped Monarch"
  },
@@ -34,9 +34,17 @@
    "date": "2019-06-18"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761071457/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Oscar Thomas, some rights reserved (CC BY-NC)",
+   "obs": 413508373,
+   "place": "Kolombangara Island, Solomon Islands",
+   "date": "2026-10-31"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/541761445/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) mcmadd, some rights reserved (CC BY-NC)",
+   "attribution": "(c) McMadd, some rights reserved (CC BY-NC)",
    "obs": 300669636,
    "place": "North Kolombangara, Solomon Islands",
    "date": "2011-05-03"
@@ -64,26 +72,18 @@
    "obs": 276631482,
    "place": "Imbu Rano Mountain Lodge, Kolombangara Island, Solomon Islands",
    "date": "2025-03-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484042931/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Oscar Thomas, some rights reserved (CC BY-NC)",
-   "obs": 269228278,
-   "place": "Imbu Rano Mountain Lodge, Kolombangara Island, Solomon Islands",
-   "date": "2025-03-24"
   }
  ],
  "wiki": {
   "title": "White-capped monarch",
   "url": "https://en.wikipedia.org/wiki/White-capped_monarch",
-  "revision": 1348052798,
+  "revision": 1387869327,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The White-capped monarch (Monarcha richardsii), or Richards' monarch, is a species of bird in the family Monarchidae.",
+     "The white-capped monarch (Monarcha richardsii), or Richards' monarch, is a species of bird in the family Monarchidae.",
      "It is endemic to the Western Province in the Solomon Islands."
     ]
    },

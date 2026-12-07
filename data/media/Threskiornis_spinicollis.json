@@ -1,22 +1,14 @@
 {
  "sci": "Threskiornis spinicollis",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 3741,
   "name": "Threskiornis spinicollis",
-  "observations": 10253,
+  "observations": 10725,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Straw-necked_ibis",
   "common": "Straw-necked Ibis"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246834947/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Kathy Webb + Bill Depew, some rights reserved (CC BY-NC)",
-   "obs": 143882757,
-   "place": "Auckland, New Zealand",
-   "date": "2003-03-14"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/282685670/{size}.jpg",
    "license": "cc-by-nc",
@@ -58,20 +50,28 @@
    "date": "2026-04-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/97010440/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) gillbsydney, some rights reserved (CC BY-NC)",
-   "obs": 60659908,
-   "place": "Point Samson WA 6720, Australia",
-   "date": "2017-09-08"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469662369/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Harry_Cooper, some rights reserved (CC BY-NC)",
    "obs": 261425629,
    "place": "The University of Queensland, St Lucia, QLD, AU",
    "date": "2025-02-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/699410434/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Roy Anderson, some rights reserved (CC BY-NC)",
+   "obs": 382195940,
+   "place": "Gardens Oval, The Gardens, NT, AU",
+   "date": "2026-07-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/97010440/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) gillbsydney, some rights reserved (CC BY-NC)",
+   "obs": 60659908,
+   "place": "Point Samson WA 6720, Australia",
+   "date": "2017-09-08"
   }
  ],
  "wiki": {
@@ -130,22 +130,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166954770/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Charles Lam, some rights reserved (CC BY-SA)",
-   "photo": 166954770
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/699410510/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Roy Anderson, some rights reserved (CC BY-NC), uploaded by Roy Anderson",
+   "photo": 699410510
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10151918/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/76453309/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Tan Kok Hui, some rights reserved (CC BY-NC), uploaded by Tan Kok Hui",
-   "photo": 10151918
+   "attribution": "(c) pdubbin, some rights reserved (CC BY-NC)",
+   "photo": 76453309
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/46577457/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57009831/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Allan Lugg, some rights reserved (CC BY-NC), uploaded by Allan Lugg",
-   "photo": 46577457
+   "attribution": "(c) David White, some rights reserved (CC BY-NC), uploaded by David White",
+   "photo": 57009831
   }
  ]
 }

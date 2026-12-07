@@ -1,18 +1,18 @@
 {
  "sci": "Myzomela eichhorni",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 12457,
   "name": "Myzomela eichhorni",
-  "observations": 4,
+  "observations": 5,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Crimson-rumped_myzomela",
-  "common": "Yellow-vented Myzomela"
+  "common": "Crimson-rumped Myzomela"
  },
  "photos": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/541760642/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) mcmadd, some rights reserved (CC BY-NC)",
+   "attribution": "(c) McMadd, some rights reserved (CC BY-NC)",
    "obs": 300669021,
    "place": "North Kolombangara, Solomon Islands",
    "date": "2011-05-03"
@@ -32,19 +32,66 @@
    "obs": 28083897,
    "place": "New Georgia Group, Solomon Islands",
    "date": "2019-06-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761071485/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Oscar Thomas, some rights reserved (CC BY-NC)",
+   "obs": 413508374,
+   "place": "Kolombangara Island, Solomon Islands",
+   "date": "2026-10-31"
   }
  ],
  "wiki": {
   "title": "Crimson-rumped myzomela",
   "url": "https://en.wikipedia.org/wiki/Crimson-rumped_myzomela",
-  "revision": 1314082153,
+  "revision": 1388680835,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The crimson-rumped myzomela (Myzomela eichhorni) or yellow-vented myzomela, is a species of bird in the family Meliphagidae.",
-     "It is endemic to the Western Province (Solomon Islands)."
+     "The crimson-rumped myzomela (Myzomela eichhorni) or yellow-vented myzomela, is a species of bird in the family Meliphagidae, the honeyeaters. It is endemic to the Western Province (Solomon Islands)."
+    ]
+   },
+   {
+    "h": "Taxonomy and systemics",
+    "level": 2,
+    "paras": [
+     "Myzomela eichhorni contains three subspecies:",
+     "Myzomela eichhorni eichhorni – Distribution: Ghizo, Kolombangara, Vonavona, Arundel, New Georgia, Vangunu, Rendova, Tetepare, and Nggatokae (Rothschild and Hartert, 1901)",
+     "Myzomela eichhorni ganongae – Distribution: Ranongga (Mayr, 1932)",
+     "Myzomela eichhorni atrata – Distribution: Vella Lavella and Bagga (Hartert, 1908)"
+    ]
+   },
+   {
+    "h": "Etymology",
+    "level": 2,
+    "paras": [
+     "The specific epithet, eichhorni, is an honorific to Albert Frederic Eichhorn, an Australian farmer, goldminer, and collector. By reduplication, eichhorni is also used as a subspecies name. The subspecies name ganongae is derived from historical Ganonga (now Ghanongga), one of the Solomon Islands. The subspecies name atrata comes from the Latin atratus, meaning \"clothed in mourning\", which is derived from the hypothetical atrare, meaning \"to blacken\", further derived from ater, \"black\"."
+    ]
+   },
+   {
+    "h": "Habitat and conservation status",
+    "level": 2,
+    "paras": [
+     "The crimson-rumped myzomela's main habitat is subtropical to tropical moist lowland forests in the Solomon Islands to which it is endemic. Subtropical to tropical moist montane forests and some artificial habitats are suitable. Its extent of occurrence is 14,800 km2 (5,700 sq mi). It occurs at an elevation of up to 1,500 km (930 mi).",
+     "While the mature population size is unknown, the species is thought to be common. The current population trend is unknown as well; while tree cover has declined by about 10% over 10 years, this species occurs in forest and scrub, more commonly in mountains."
+    ]
+   },
+   {
+    "h": "Ecology",
+    "level": 2,
+    "paras": [
+     "It is non-migratory and sedentary. While its main trophic niche is that of a nectarivore (nectar-eater), it consumes some invertebrates, making up a fifth of its diet. It reaches reproductive age at around 1 year, then living to 2.75 years on average, though some specimens have lived to be 8.66 years old. They group into pairs and family groups."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "Its dominant colors are grey, brown, black, and white, with smaller amounts of red, green, orange, and yellow, among others. It is a small, mostly black bird with a downward curved bill and red throat patch and rump. Females are a duller brownish below.",
+     "The length of its bill is 1.25–1.38 cm (0.49–0.54 in), with width and height being 0.28–0.342 cm (0.110–0.135 in) and 0.31–0.36 cm (0.12–0.14 in), respectively. It weighs 10.4–15.2 g (0.37–0.54 oz), with males being larger than females, on average. Its tail length is 4.2–4.7 cm (1.7–1.9 in). The length of its tarsus is 1.68–1.82 cm (0.66–0.72 in). Its wingspan is 12.2–13.8 cm (4.8–5.4 in)."
     ]
    }
   ]

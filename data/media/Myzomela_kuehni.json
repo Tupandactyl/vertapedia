@@ -1,18 +1,18 @@
 {
  "sci": "Myzomela kuehni",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 12455,
   "name": "Myzomela kuehni",
   "observations": 4,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Crimson-hooded_myzomela",
-  "common": "Crimson-hooded Myzomela"
+  "common": "Wetar Myzomela"
  },
  "photos": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451971612/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) kenny_well, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Martin Kennewell, some rights reserved (CC BY-NC)",
    "obs": 252475935,
    "place": "Maluku Barat Daya Regency, Maluku, Indonesia",
    "date": "2024-10-17"
@@ -28,7 +28,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451965279/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) kenny_well, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Martin Kennewell, some rights reserved (CC BY-NC)",
    "obs": 252472918,
    "place": "Uhak, Kabupaten Maluku Barat Daya, Maluku County, Maluku, Indonesia",
    "date": "2024-10-16"
@@ -45,7 +45,7 @@
  "wiki": {
   "title": "Wetar myzomela",
   "url": "https://en.wikipedia.org/wiki/Wetar_myzomela",
-  "revision": 1337025642,
+  "revision": 1385822372,
   "sections": [
    {
     "h": null,
@@ -61,10 +61,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451971643/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593578901/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) kenny_well, some rights reserved (CC BY-NC)",
-   "photo": 451971643
+   "attribution": "(c) John Sterling, some rights reserved (CC BY-NC), uploaded by John Sterling",
+   "photo": 593578901
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593578892/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) John Sterling, some rights reserved (CC BY-NC), uploaded by John Sterling",
+   "photo": 593578892
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593310402/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) John Sterling, some rights reserved (CC BY-NC), uploaded by John Sterling",
+   "photo": 593310402
   }
  ]
 }

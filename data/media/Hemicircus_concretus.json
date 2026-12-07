@@ -1,10 +1,10 @@
 {
  "sci": "Hemicircus concretus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 18482,
   "name": "Hemicircus concretus",
-  "observations": 273,
+  "observations": 279,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Red-crested_woodpecker",
   "common": "Gray-and-buff Woodpecker"
  },
@@ -16,6 +16,14 @@
    "obs": 149881206,
    "place": "Jawa Barat - Sawal",
    "date": "2023-02-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/236249287/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Yingyod Lapwong, some rights reserved (CC BY-NC)",
+   "obs": 138242204,
+   "place": "Bahoi, Saba Yoi District, Songkhla 90210, Thailand",
+   "date": "2022-10-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463504669/{size}.jpeg",
@@ -42,14 +50,6 @@
    "date": "2024-10-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/236249287/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Yingyod Lapwong, some rights reserved (CC BY-NC)",
-   "obs": 138242204,
-   "place": "Bahoi, Saba Yoi District, Songkhla 90210, Thailand",
-   "date": "2022-10-08"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/302445718/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) BioM_Akekachoke.B, some rights reserved (CC BY-NC)",
@@ -66,18 +66,18 @@
    "date": "2025-03-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/547347857/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Ian Dugdale, some rights reserved (CC BY)",
-   "obs": 303665391,
-   "place": "Khlong Thom Nuea, Khlong Thom District, Krabi, Thailand",
-   "date": "2012-02-15"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764547779/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ivan, some rights reserved (CC BY-NC)",
+   "obs": 415224612,
+   "place": "Tanah Bumbu Regency, South Kalimantan, Indonesia",
+   "date": "2026-11-11"
   }
  ],
  "wiki": {
   "title": "Grey-and-buff woodpecker",
   "url": "https://en.wikipedia.org/wiki/Grey-and-buff_woodpecker",
-  "revision": 1314683956,
+  "revision": 1385827101,
   "sections": [
    {
     "h": null,
@@ -92,8 +92,8 @@
     "paras": [
      "The grey-and-buff woodpecker was formally described by the Dutch zoologist Coenraad Jacob Temminck in 1821 and given the binomial name Picus concretus. The type locality is western and central Java. The species is now placed in the genus Hemicircus that was introduced in 1837 by the English naturalist William Swainson.",
      "Two subspecies are recognised:",
-     "H. c. sordidus (Eyton, 1845) – Malay Peninsula, Sumatra, Borneo and nearby islands",
-     "H. c. concretus (Temminck, 1821) – Java",
+     "H. c. sordidus (Eyton, 1845) – Malay Peninsula, Sumatra, Borneo and nearby islands;",
+     "H. c. concretus (Temminck, 1821) – Java.",
      "The species is sometimes split with H. concretus as the red-crested woodpecker and H. sordidus as the grey-and-buff woodpecker."
     ]
    },

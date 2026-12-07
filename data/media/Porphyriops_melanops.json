@@ -1,10 +1,10 @@
 {
  "sci": "Porphyriops melanops",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 507881,
   "name": "Porphyriops melanops",
-  "observations": 2784,
+  "observations": 2916,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Spot-flanked_gallinule",
   "common": "Spot-flanked Gallinule"
  },
@@ -50,20 +50,20 @@
    "date": "2023-04-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109057969/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) May Bedoya, some rights reserved (CC BY-NC)",
-   "obs": 67492820,
-   "place": "Sotaquirá, Boyacá, Colombia",
-   "date": "2020-12-28"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/721627212/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) SebaArosZ, some rights reserved (CC BY)",
    "obs": 393683170,
    "place": "Monte Patria, Coquimbo, Chile",
    "date": "2026-08-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109057969/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) May Bedoya, some rights reserved (CC BY-NC)",
+   "obs": 67492820,
+   "place": "Sotaquirá, Boyacá, Colombia",
+   "date": "2020-12-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/220243689/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Spot-flanked gallinule",
   "url": "https://en.wikipedia.org/wiki/Spot-flanked_gallinule",
-  "revision": 1360560793,
+  "revision": 1386010301,
   "sections": [
    {
     "h": null,
@@ -105,7 +105,7 @@
      "Porphyriops melanops bogotensis (Colombia)",
      "Porphyriops melanops crassirostris (Argentina and Chile)",
      "Porphyriops melanops melanops (Brazil, Paraguay, Uruguay, Argentina)",
-     "P.m. crassirostrus gets its name from 'crassus' ,meaning thick or heavy, and 'rostris', meaning 'billed', its name translates to 'thick billed' to describe its thicker bill than the nominate P.m. melanops subspecies.",
+     "P.m. crassirostrus gets its name from 'crassus', meaning thick or heavy, and 'rostris', meaning 'billed', its name translates to 'thick billed' to describe its thicker bill than the nominate P.m. melanops subspecies.",
      "P.m. bogotensis is named after its population range being found within Bogotá, Colombia."
     ]
    },

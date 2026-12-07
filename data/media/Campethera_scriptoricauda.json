@@ -1,10 +1,10 @@
 {
  "sci": "Campethera scriptoricauda",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 144675,
   "name": "Campethera scriptoricauda",
-  "observations": 52,
+  "observations": 57,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Speckle-throated_woodpecker",
   "common": "Speckle-throated Woodpecker"
  },
@@ -42,6 +42,14 @@
    "date": "2018-06-26"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766200916/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) sandilombard, some rights reserved (CC BY-NC)",
+   "obs": 416070669,
+   "place": "Cheringoma, Mozambique",
+   "date": "2019-12-15"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110304004/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Gregoire Dubois, some rights reserved (CC BY-NC)",
@@ -64,20 +72,12 @@
    "obs": 265500026,
    "place": "Kilosa, Tanzania",
    "date": "2023-09-30"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28007536/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) markusgmeiner, some rights reserved (CC BY-NC)",
-   "obs": 18328309,
-   "place": "Liwonde National Park, Machinga, Malawi",
-   "date": "2018-11-10"
   }
  ],
  "wiki": {
   "title": "Speckle-throated woodpecker",
   "url": "https://en.wikipedia.org/wiki/Speckle-throated_woodpecker",
-  "revision": 1336818246,
+  "revision": 1380595552,
   "sections": [
    {
     "h": null,
@@ -112,16 +112,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1414428/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607675636/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Celesta, some rights reserved (CC BY-NC), uploaded by Celesta",
-   "photo": 1414428
+   "attribution": "(c) Niall Perrins, algunos derechos reservados (CC BY-NC), subido por Niall Perrins",
+   "photo": 607675636
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/536005/{size}.JPG",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446986094/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Kirsten Skinner, some rights reserved (CC BY-NC), uploaded by Kirsten Skinner",
-   "photo": 536005
+   "attribution": "(c) Rob Shepherd, algunos derechos reservados (CC BY-NC), subido por Rob Shepherd",
+   "photo": 446986094
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/167217969/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Niall Perrins, algunos derechos reservados (CC BY-NC), subido por Niall Perrins",
+   "photo": 167217969
   }
  ]
 }

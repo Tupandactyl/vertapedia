@@ -1,10 +1,10 @@
 {
  "sci": "Buteo galapagoensis",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 5190,
   "name": "Buteo galapagoensis",
-  "observations": 1259,
+  "observations": 1308,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Galapagos_hawk",
   "common": "Galápagos Hawk"
  },
@@ -18,36 +18,12 @@
    "date": "2018-04-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177377274/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jessee J. Smith, some rights reserved (CC BY-NC)",
-   "obs": 105685991,
-   "place": "Punta Suarez, Isla Española, Ecuador",
-   "date": "2012-12-31"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/627054358/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Uri Wolkowski, some rights reserved (CC BY-NC)",
-   "obs": 344175700,
-   "place": "San Cristobal, Ecuador",
-   "date": "2025-07-03"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15577572/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) John D Reynolds, some rights reserved (CC BY-NC)",
    "obs": 11040526,
    "place": "Isabela, Parque Nacional Galápagos, Galápagos, Ecuador",
    "date": "2018-03-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/558287346/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Lautaro Pereira Vena, some rights reserved (CC BY-NC)",
-   "obs": 309387963,
-   "place": "Santa Cruz, EC-GA, EC",
-   "date": "2025-08-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/430169330/{size}.jpeg",
@@ -58,26 +34,50 @@
    "date": "2022-11-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/549174195/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Tom Benson, some rights reserved (CC BY-NC)",
-   "obs": 304622541,
-   "place": "Punta Espinoza, Fernandina Island, Galapagos Islands",
-   "date": "2025-07-29"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/551421245/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) leekelai, some rights reserved (CC BY-NC)",
    "obs": 305809347,
    "place": "Isabela, Galápagos, Ecuador",
    "date": "2025-08-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177377274/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jessee J. Smith, some rights reserved (CC BY-NC)",
+   "obs": 105685991,
+   "place": "Punta Suarez, Isla Española, Ecuador",
+   "date": "2012-12-31"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12537990/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) patrickc, some rights reserved (CC BY)",
+   "obs": 9258048,
+   "place": "Galápagos Islands, Ecuador",
+   "date": "2017-03-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387865672/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) John Murnane, some rights reserved (CC BY-NC)",
+   "obs": 219149853,
+   "place": "Isabela, Ecuador",
+   "date": "2024-05-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/466009868/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Barbra Schuessler Sobhani, some rights reserved (CC BY-NC)",
+   "obs": 259585965,
+   "place": "San Cristobal, Ecuador",
+   "date": "2024-08-18"
   }
  ],
  "wiki": {
   "title": "Galapagos hawk",
   "url": "https://en.wikipedia.org/wiki/Galapagos_hawk",
-  "revision": 1351193039,
+  "revision": 1383474971,
   "sections": [
    {
     "h": null,
@@ -90,7 +90,7 @@
     "h": "Description",
     "level": 2,
     "paras": [
-     "The Galapágos hawk is similar in size to the red-tailed hawk (Buteo jamaicensis) and the Swainson's hawk (Buteo swainsoni) of North America, but the size is variable across the islands as is recorded for many animals native to the Galapágos. They appear to be somewhat more heavily built than those well-known mainland species, and going on average weights, this species is the second heaviest Buteo in the Americas, behind only the ferruginous hawk. The Galapágos hawk can range from 45 to 58 cm (18 to 23 in) in length from beak to tail with a wingspan of 116 to 140 cm (46 to 55 in). The smallest hawk sizes recorded are on Marchena Island, where males average 844 g (1.861 lb) and females average 1,223 g (2.696 lb). Intermediate in size are the hawks of Santiago Island, on which males weigh an average of 963 g (2.123 lb) while females average 1,295 g (2.855 lb). The largest known are the hawks on Española Island, which are amongst the largest Buteo known anywhere, with males averaging 1,137 g (2.507 lb) and females averaging 1,578 g (3.479 lb). The adult hawk has various coloring within the species.",
+     "The Galapágos hawk is similar in size to the red-tailed hawk (Buteo jamaicensis) and the Swainson's hawk (Buteo swainsoni) of North America, but the size is variable across the islands as is recorded for many animals native to the Galápagos. They appear to be somewhat more heavily built than those well-known mainland species, and going on average weights, this species is the second heaviest Buteo in the Americas, behind only the ferruginous hawk. The Galápagos hawk can range from 45 to 58 cm (18 to 23 in) in length from beak to tail with a wingspan of 116 to 140 cm (46 to 55 in). The smallest hawk sizes recorded are on Marchena Island, where males average 844 g (1.861 lb) and females average 1,223 g (2.696 lb). Intermediate in size are the hawks of Santiago Island, on which males weigh an average of 963 g (2.123 lb) while females average 1,295 g (2.855 lb). The largest known are the hawks on Española Island, which are amongst the largest Buteo known anywhere, with males averaging 1,137 g (2.507 lb) and females averaging 1,578 g (3.479 lb). The adult hawk has various coloring within the species.",
      "The adult Galapagos hawk is generally a sooty brownish-black color; the crown being slightly blacker than the back. Its feathers of the mantle are partially edged with paler brown, grey, or buff, with their white bases showing to some extent. Their tail coverts are also barred with white. The tail itself is silvery grey above, with about ten narrow black bars; below it is quite pale. The wing feathers are paler on inner webs, barred with white. Below it has indistinct rufous edges to the feathers of the flanks and lower abdomen. The under-tail coverts are barred with white. Under-wing coverts are black, contrasting with the pale bases of the wing quills. The eyes are brown, the beak greyish black, paler at its base which is known as the 'cere', legs, and feet are yellow. The male hawk is smaller than the female hawk, as with many birds of prey.",
      "The young hawks however appear quite different from the adults in that they are well camouflaged with an overall brown appearance with varying amounts of striping below and paler mottling above. Their eyes are light grey-brown, and the beak is black, blue-grey at its base. The cere is grey-green, the feet pale yellow-green. When the immature plumage becomes badly worn, the pale areas become almost white.",
      "The Galapágos hawk has broad wings and a broad tail. It is an apex predator and possesses excellent vision. Their young appear different from adults because they are darker and have camouflage which aids them in remaining protected from potential predators until they are fully grown."
@@ -141,19 +141,19 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/627054612/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Uri Wolkowski, einige Rechte vorbehalten (CC BY-NC), hochgeladen von Uri Wolkowski",
+   "attribution": "(c) Uri Wolkowski, some rights reserved (CC BY-NC), uploaded by Uri Wolkowski",
    "photo": 627054612
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/549174195/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Tom Benson, einige Rechte vorbehalten (CC BY-NC), hochgeladen von Tom Benson",
+   "attribution": "(c) Tom Benson, some rights reserved (CC BY-NC), uploaded by Tom Benson",
    "photo": 549174195
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387865672/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) John Murnane, einige Rechte vorbehalten (CC BY-NC), hochgeladen von John Murnane",
+   "attribution": "(c) John Murnane, some rights reserved (CC BY-NC), uploaded by John Murnane",
    "photo": 387865672
   }
  ]

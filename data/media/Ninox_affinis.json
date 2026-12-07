@@ -1,10 +1,10 @@
 {
  "sci": "Ninox affinis",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 20149,
   "name": "Ninox affinis",
-  "observations": 37,
+  "observations": 38,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Andaman_hawk-owl",
   "common": "Andaman Boobook"
  },
@@ -42,14 +42,6 @@
    "date": "2022-02-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/297349896/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Avinash Bhagat, some rights reserved (CC BY-NC)",
-   "obs": 171362777,
-   "place": "South Andaman, Andaman and Nicobar Islands",
-   "date": "2022-02-07"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/186664393/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) malayadak, some rights reserved (CC BY-NC)",
@@ -58,12 +50,12 @@
    "date": "2022-03-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174243995/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/297349896/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Melvin Jaison, some rights reserved (CC BY-NC)",
-   "obs": 104024287,
-   "place": "GP33+CC4, Port Blair, Andaman and Nicobar Islands 744105, India",
-   "date": "2021-12-26"
+   "attribution": "(c) Avinash Bhagat, some rights reserved (CC BY-NC)",
+   "obs": 171362777,
+   "place": "South Andaman, Andaman and Nicobar Islands",
+   "date": "2022-02-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/625267027/{size}.jpg",
@@ -72,19 +64,54 @@
    "obs": 343271264,
    "place": "Chidiya Tapu Beach, Sri Vijaya Puram, Andaman and Nicobar Islands 744105, India",
    "date": "2026-03-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174243995/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Melvin Jaison, some rights reserved (CC BY-NC)",
+   "obs": 104024287,
+   "place": "GP33+CC4, Port Blair, Andaman and Nicobar Islands 744105, India",
+   "date": "2021-12-26"
   }
  ],
  "wiki": {
   "title": "Andaman boobook",
   "url": "https://en.wikipedia.org/wiki/Andaman_boobook",
-  "revision": 1313692418,
+  "revision": 1384526923,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The Andaman boobook or Andaman hawk-owl (Ninox affinis) is a species of owl in the family Strigidae. It is endemic to the Andaman Islands.",
-     "Its natural habitats are subtropical or tropical moist lowland forest and subtropical or tropical mangrove forest. It is becoming rare due to habitat loss."
+     "The Andaman boobook (Ninox affinis), or Andaman hawk owl, is a species of bird belonging to the family Strigidae, the typical owls. This owl is endmeic to the Andaman Islands in India."
+    ]
+   },
+   {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
+     "The Andaman boobook was first formally described in 1867 by the British Bengal Army officer and zoologist Robert Cecil Beavan with its type locality given as Aberdeen Point, Port Blair on the Andaman Islands. This species is included in the genus Ninox which is the only genus in the tribe Ninoxini in the subfamily Ninoxinae of the typical owl family Strigidae in the order Strigiformes."
+    ]
+   },
+   {
+    "h": "Etymology",
+    "level": 2,
+    "paras": [
+     "The Andaman boobook is classified in the genus Ninox, this name is derived from the genus names Nisus and Noctua, the first was used for the Eurasian sparrowhawk (Accipter nisus) while the second was used for the little owl (Athene noctua). Hodgson, the proposer of the genus, described Strix lugubris, the type species of the genus as being the \"most acciptrine of the owls\". The specific name, affinis, means \"related to\" or \"allied to\", and refers to the similarity of the Andaman boobook to the brown boobook (N. scutulata)."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "The Andaman boobook is very similar to the brown hawk owl and to Hume's boobook (N. obscura) but this species is smaller and briowner with clear bright reddish streaks on the underparts and yellow eyes. The facial disc is greyish, the rest of the crown and mantle are a uniform brown. There are some buffy patches on the scapulars and the flight and tail feathers are barred with brown and buff. The underparts are pale buff, typically streaked with rufous, the underwing coverts and axillaries are more orange but the coverrs are barred. Theere are feathers on the tarsi down to the base of the toes. This species has a total length of 25 to 30 cm (9.8 to 11.8 in) and a weight of 236 g (8.3 oz).  The call of this owl is  a clear loud and low growling “kroooo.”"
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "The Andaman boobookis endemic to the Andaman Islands which are part of the Indian Union territory of the Andaman and Nicobar Islands. It is found in  lowland moist forest and secondary forest, occasionally it has been recorded in mangrove and has been reported from settlement, plantations, clearings and open woodland."
     ]
    }
   ]

@@ -1,10 +1,10 @@
 {
  "sci": "Veniliornis cassini",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 18029,
   "name": "Veniliornis cassini",
-  "observations": 89,
+  "observations": 95,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Golden-collared_woodpecker",
   "common": "Golden-collared Woodpecker"
  },
@@ -16,6 +16,14 @@
    "obs": 22663494,
    "place": "Bven Saramacca, SR-SI, SR",
    "date": "2019-04-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/724114948/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Joao Quental, some rights reserved (CC BY)",
+   "obs": 394947797,
+   "place": "Serra Do Navio, AP, BR",
+   "date": "2026-07-20"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/300191317/{size}.jpeg",
@@ -34,14 +42,6 @@
    "date": "2025-11-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/706264301/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ronaldo Garcia, some rights reserved (CC BY-NC)",
-   "obs": 385772539,
-   "place": "Serra do Navio, AP, 68948-000, Brasil",
-   "date": "2026-07-21"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608952785/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) pierre_mallet, some rights reserved (CC BY-NC)",
@@ -50,12 +50,12 @@
    "date": "2025-03-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/724114948/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Joao Quental, some rights reserved (CC BY)",
-   "obs": 394947797,
-   "place": "Serra Do Navio, AP, BR",
-   "date": "2026-07-20"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/706264301/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ronaldo Garcia, some rights reserved (CC BY-NC)",
+   "obs": 385772539,
+   "place": "Serra do Navio, AP, 68948-000, Brasil",
+   "date": "2026-07-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/424125322/{size}.jpeg",

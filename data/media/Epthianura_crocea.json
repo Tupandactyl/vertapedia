@@ -1,10 +1,10 @@
 {
  "sci": "Epthianura crocea",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 12647,
   "name": "Epthianura crocea",
-  "observations": 64,
+  "observations": 69,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Yellow_chat",
   "common": "Yellow Chat"
  },
@@ -19,8 +19,8 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/582914311/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jim Moore (Maryland), some rights reserved (CC BY-NC)",
+   "license": "cc-by",
+   "attribution": "(c) Jim Moore (Maryland), some rights reserved (CC BY)",
    "obs": 322248541,
    "place": "Lake Argyle, WA 6743, Australia",
    "date": "2025-10-01"
@@ -28,18 +28,10 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444194986/{size}.png",
    "license": "cc-by-nc",
-   "attribution": "(c) jakeh2022, some rights reserved (CC BY-NC)",
+   "attribution": "(c) thewyldbornes, some rights reserved (CC BY-NC)",
    "obs": 248593432,
    "place": "Roebuck WA 6725, Australia",
    "date": "2022-01-09"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111939164/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Marie Tarrant, some rights reserved (CC BY-NC)",
-   "obs": 69040295,
-   "place": "Queensland, AU",
-   "date": "2021-01-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/741515819/{size}.jpg",
@@ -50,6 +42,22 @@
    "date": "2026-09-26"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111939164/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Marie Tarrant, some rights reserved (CC BY-NC)",
+   "obs": 69040295,
+   "place": "Queensland, AU",
+   "date": "2021-01-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767589077/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ray Duffy, some rights reserved (CC BY-NC)",
+   "obs": 416767418,
+   "place": "Lake Argyle WA 6743, Australia",
+   "date": "2026-09-08"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/549572199/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) ceejay93, some rights reserved (CC BY-NC)",
@@ -58,26 +66,18 @@
    "date": "2025-07-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/368384071/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) pimelea, some rights reserved (CC BY)",
-   "obs": 208079647,
-   "place": "Broome, AU-WA, AU",
-   "date": "2018-06-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/431774545/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Mark Clarke, some rights reserved (CC BY)",
-   "obs": 242207226,
-   "place": "Roebuck WA 6725, Australia",
-   "date": "2024-09-05"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767589305/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ray Duffy, some rights reserved (CC BY-NC)",
+   "obs": 416767421,
+   "place": "Lake Argyle WA 6743, Australia",
+   "date": "2026-09-08"
   }
  ],
  "wiki": {
   "title": "Yellow chat",
   "url": "https://en.wikipedia.org/wiki/Yellow_chat",
-  "revision": 1315295166,
+  "revision": 1380593484,
   "sections": [
    {
     "h": null,

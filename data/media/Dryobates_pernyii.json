@@ -1,10 +1,10 @@
 {
  "sci": "Dryobates pernyii",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 1505421,
   "name": "Dryobates pernyii",
-  "observations": 86,
+  "observations": 94,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Necklaced_woodpecker",
   "common": "Necklaced Woodpecker"
  },
@@ -42,6 +42,14 @@
    "date": "2023-12-31"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/771152126/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Birdbug, some rights reserved (CC BY-NC)",
+   "obs": 418542970,
+   "place": "中国陕西省汉中市洋县",
+   "date": "2026-01-26"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/386792562/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Wang.QG, some rights reserved (CC BY)",
@@ -50,12 +58,12 @@
    "date": "2023-03-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579673181/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/759027875/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) yee1994, some rights reserved (CC BY-NC)",
-   "obs": 320595884,
-   "place": "中国四川省绵阳市北川羌族自治县",
-   "date": "2025-07-04"
+   "attribution": "(c) parnassius, some rights reserved (CC BY-NC)",
+   "obs": 412500455,
+   "place": "Qingchuan County, Guangyuan, Sichuan, Cina",
+   "date": "2026-06-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/132101396/{size}.jpg",
@@ -64,14 +72,6 @@
    "obs": 80593812,
    "place": "Foping County, Hanzhong, Shaanxi, China",
    "date": "2011-11-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/546306340/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Ian Dugdale, some rights reserved (CC BY)",
-   "obs": 303116606,
-   "place": "Mae Sao, Mae Ai District, Chiang Mai, Thailand",
-   "date": "2012-11-21"
   }
  ],
  "wiki": {
@@ -111,10 +111,16 @@
    "photo": 108667473
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52568569/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/628451499/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) leithallb, some rights reserved (CC BY-NC), uploaded by leithallb",
-   "photo": 52568569
+   "attribution": "(c) Haitong and Nicola, some rights reserved (CC BY-NC), uploaded by Haitong and Nicola",
+   "photo": 628451499
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/705881595/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) longarms, some rights reserved (CC BY-NC), uploaded by longarms",
+   "photo": 705881595
   }
  ]
 }

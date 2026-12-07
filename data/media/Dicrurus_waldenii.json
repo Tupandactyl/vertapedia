@@ -1,10 +1,10 @@
 {
  "sci": "Dicrurus waldenii",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 8278,
   "name": "Dicrurus waldenii",
-  "observations": 39,
+  "observations": 42,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Mayotte_drongo",
   "common": "Mayotte Drongo"
  },
@@ -42,14 +42,6 @@
    "date": "2011-04-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/657847734/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) tombrien, some rights reserved (CC BY-NC)",
-   "obs": 360516952,
-   "place": null,
-   "date": "2026-05-11"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/554630686/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) mmous, some rights reserved (CC BY-NC)",
@@ -58,12 +50,12 @@
    "date": "2025-08-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/679697989/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/657847734/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Mathieu, some rights reserved (CC BY-NC)",
-   "obs": 371987216,
+   "attribution": "(c) tombrien, some rights reserved (CC BY-NC)",
+   "obs": 360516952,
    "place": null,
-   "date": "2026-06-15"
+   "date": "2026-05-11"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/631046252/{size}.jpg",
@@ -72,12 +64,20 @@
    "obs": 346207855,
    "place": null,
    "date": "2026-03-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/679697989/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Mathieu, some rights reserved (CC BY-NC)",
+   "obs": 371987216,
+   "place": null,
+   "date": "2026-06-15"
   }
  ],
  "wiki": {
   "title": "Mayotte drongo",
   "url": "https://en.wikipedia.org/wiki/Mayotte_drongo",
-  "revision": 1377460850,
+  "revision": 1380704946,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Ninox leventisi",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 339614,
   "name": "Ninox leventisi",
-  "observations": 5,
+  "observations": 7,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Camiguin_hawk-owl",
   "common": "Camiguin Boobook"
  },
@@ -24,12 +24,20 @@
    "obs": 39435777,
    "place": "Philippines",
    "date": "2020-02-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/763084991/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Francis, some rights reserved (CC BY-NC)",
+   "obs": 414506544,
+   "place": "Philippines",
+   "date": "2026-11-06"
   }
  ],
  "wiki": {
   "title": "Camiguin boobook",
   "url": "https://en.wikipedia.org/wiki/Camiguin_boobook",
-  "revision": 1376352994,
+  "revision": 1388335527,
   "sections": [
    {
     "h": null,
@@ -71,24 +79,5 @@
    "attribution": "(c) jasmeren, some rights reserved (CC BY-NC)",
    "photo": 62567369
   }
- ],
- "commons": [
-  {
-   "src": "commons",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Camiguin_Hawk-owl.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Camiguin_Hawk-owl.jpg",
-   "license": "CC BY-SA 4.0",
-   "artist": "Jasmin Meren",
-   "title": "Camiguin Hawk-owl.jpg"
-  },
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Camiguin_Boobook.jpg/960px-Camiguin_Boobook.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Camiguin_Boobook.jpg",
-   "license": "CC BY-SA 4.0",
-   "artist": "Chetatata",
-   "title": "Camiguin Boobook.jpg"
-  }
- ],
- "commons_checked": "2026-11-16"
+ ]
 }

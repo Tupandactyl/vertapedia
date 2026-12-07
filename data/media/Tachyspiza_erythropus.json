@@ -1,10 +1,10 @@
 {
  "sci": "Tachyspiza erythropus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 1581891,
   "name": "Tachyspiza erythropus",
-  "observations": 31,
+  "observations": 33,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Red-thighed_sparrowhawk",
   "common": "Red-thighed Sparrowhawk"
  },
@@ -50,14 +50,6 @@
    "date": "2013-02-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/439135470/{size}.png",
-   "license": "cc-by-nc",
-   "attribution": "(c) helpcongopaul, some rights reserved (CC BY-NC)",
-   "obs": 246030905,
-   "place": "Conkouati-Douli National Park",
-   "date": "2024-09-13"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/128386292/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) koenbetjes, some rights reserved (CC BY-NC)",
@@ -66,9 +58,17 @@
    "date": "2021-04-22"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/439135470/{size}.png",
+   "license": "cc-by-nc",
+   "attribution": "(c) helpcongopaul, some rights reserved (CC BY-NC)",
+   "obs": 246030905,
+   "place": "Conkouati-Douli National Park",
+   "date": "2024-09-13"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/590799851/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) kenny_well, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Martin Kennewell, some rights reserved (CC BY-NC)",
    "obs": 326232183,
    "place": "Ngové (river), Loango National Park, Ogooué-Maritime, Gabon",
    "date": "2025-10-05"
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Red-thighed sparrowhawk",
   "url": "https://en.wikipedia.org/wiki/Red-thighed_sparrowhawk",
-  "revision": 1345013615,
+  "revision": 1379847771,
   "sections": [
    {
     "h": null,

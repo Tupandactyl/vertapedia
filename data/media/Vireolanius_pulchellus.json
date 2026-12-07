@@ -1,10 +1,10 @@
 {
  "sci": "Vireolanius pulchellus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 17417,
   "name": "Vireolanius pulchellus",
-  "observations": 223,
+  "observations": 232,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Green_shrike-vireo",
   "common": "Green Shrike-Vireo"
  },
@@ -26,6 +26,14 @@
    "date": "2022-03-01"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/753982654/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) bzimmerbirds, some rights reserved (CC BY-NC)",
+   "obs": 410006557,
+   "place": "Soberanía National Park, Panamá, PA",
+   "date": "2026-10-21"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/473671248/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Sam Miller, some rights reserved (CC BY-NC)",
@@ -42,36 +50,28 @@
    "date": "2016-01-30"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764530397/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Alberto G. Nadal, some rights reserved (CC BY-NC)",
+   "obs": 415216216,
+   "place": "Parque Nacional Sierra Del Lacandón, La Libertad, Dipartimento di Petén, GT",
+   "date": "2025-06-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624744473/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 343016656,
+   "place": "Gamboa, Colón Province, Panama",
+   "date": "2026-02-20"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/639081002/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Anthony Batista, some rights reserved (CC BY)",
    "obs": 350276014,
    "place": "Colón District, Colón Province, Panama",
    "date": "2026-04-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624744473/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Dan Fitzgerald (Fitz), some rights reserved (CC BY-NC)",
-   "obs": 343016656,
-   "place": "Gamboa, Colón Province, Panama",
-   "date": "2026-02-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179193429/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Carmelo López Abad, some rights reserved (CC BY-NC)",
-   "obs": 106645938,
-   "place": "Colón, Panamá",
-   "date": "2021-11-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/258619523/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Melissa McMasters, some rights reserved (CC BY)",
-   "obs": 150027980,
-   "place": "Rainforest Discovery Center, Gamboa, Panama",
-   "date": "2023-02-14"
   }
  ],
  "wiki": {

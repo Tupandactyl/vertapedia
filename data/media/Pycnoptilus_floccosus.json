@@ -1,22 +1,14 @@
 {
  "sci": "Pycnoptilus floccosus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 13534,
   "name": "Pycnoptilus floccosus",
-  "observations": 183,
+  "observations": 188,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Pilotbird",
   "common": "Pilotbird"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/591534599/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Anneliese Mak, some rights reserved (CC BY-NC)",
-   "obs": 326596239,
-   "place": "Balook VIC 3971, Australia",
-   "date": "2025-11-15"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/467769288/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 260468606,
    "place": "Barren Grounds, Barren Grounds, NSW, AU",
    "date": "2025-02-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/591534599/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Anneliese Mak, some rights reserved (CC BY-NC)",
+   "obs": 326596239,
+   "place": "Balook VIC 3971, Australia",
+   "date": "2025-11-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469033164/{size}.jpeg",
@@ -58,26 +58,26 @@
    "date": "2022-08-17"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459988710/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) stuart inchley, some rights reserved (CC BY-NC)",
+   "obs": 256540340,
+   "place": "Turtons Creek VIC 3960, Australia",
+   "date": "2024-12-29"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339539325/{size}.jpg",
    "license": "cc0",
    "attribution": "no rights reserved",
    "obs": 193294098,
    "place": "Murrindindi, Victoria, Australia",
    "date": "2018-06-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/454268665/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David Akers, some rights reserved (CC BY-NC)",
-   "obs": 253678486,
-   "place": "Balook VIC 3971, Australia",
-   "date": "2014-07-04"
   }
  ],
  "wiki": {
   "title": "Pilotbird",
   "url": "https://en.wikipedia.org/wiki/Pilotbird",
-  "revision": 1362472456,
+  "revision": 1379734411,
   "sections": [
    {
     "h": null,

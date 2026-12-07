@@ -1,22 +1,14 @@
 {
  "sci": "Ptilotula penicillata",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 508976,
   "name": "Ptilotula penicillata",
-  "observations": 9632,
+  "observations": 10049,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-plumed_honeyeater",
   "common": "White-plumed Honeyeater"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338329551/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ian Melbourne, some rights reserved (CC BY-NC)",
-   "obs": 192693047,
-   "place": "Mangalore VIC 3663, Australia",
-   "date": "2023-08-26"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/278862873/{size}.jpeg",
    "license": "cc-by-nc",
@@ -24,14 +16,6 @@
    "obs": 161338941,
    "place": "Melbourne VIC, Australia",
    "date": "2023-05-13"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/266028105/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Matt Campbell, some rights reserved (CC BY-NC)",
-   "obs": 153995676,
-   "place": "Cornishtown VIC 3683, Australia",
-   "date": "2017-10-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/418001908/{size}.jpeg",
@@ -42,20 +26,12 @@
    "date": "2024-08-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/330635980/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/266028105/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) valerieng5, some rights reserved (CC BY-NC)",
-   "obs": 188841052,
-   "place": "Joseph Rd, Footscray, VIC, AU",
-   "date": "2023-10-25"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/404932875/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) caliginous, some rights reserved (CC BY-NC)",
-   "obs": 228219429,
-   "place": "Melbourne VIC, Australia",
-   "date": "2018-08-12"
+   "attribution": "(c) Matt Campbell, some rights reserved (CC BY-NC)",
+   "obs": 153995676,
+   "place": "Cornishtown VIC 3683, Australia",
+   "date": "2017-10-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/278865048/{size}.jpeg",
@@ -66,18 +42,42 @@
    "date": "2023-05-13"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/404932875/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) caliginous, some rights reserved (CC BY-NC)",
+   "obs": 228219429,
+   "place": "Melbourne VIC, Australia",
+   "date": "2018-08-12"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/439534364/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Pete Petinatos, some rights reserved (CC BY-NC)",
    "obs": 246232366,
    "place": "Melbourne - Remainder, Victoria, Australia",
    "date": "2024-10-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/301750351/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) wingspanner, some rights reserved (CC BY-NC)",
+   "obs": 173737120,
+   "place": "Noccundra QLD 4492, Australia",
+   "date": "2023-06-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/330635980/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) valerieng5, some rights reserved (CC BY-NC)",
+   "obs": 188841052,
+   "place": "Joseph Rd, Footscray, VIC, AU",
+   "date": "2023-10-25"
   }
  ],
  "wiki": {
   "title": "White-plumed honeyeater",
   "url": "https://en.wikipedia.org/wiki/White-plumed_honeyeater",
-  "revision": 1375913942,
+  "revision": 1387282207,
   "sections": [
    {
     "h": null,
@@ -189,7 +189,7 @@
     "paras": [
      "White-Plumed Honeyeaters mainly feed by gleaning leaf surfaces. The tongue contains brush-like filaments, consisting of about 60 bristles, which are capable of mopping up nectar. Arthropod prey is usually taken by gleaning, but some prey is taken on the wing. The species typically feeds in tree crowns, saplings or shrubs or from the foliage of flowers. Occasionally they will forage on the ground or glean insects from beneath tree bark.",
      "In urban areas, they are typically canopy foragers but foraging heights can vary, depending on the influence of other resident species. For example, in the presence of aggressive competitors, such as fuscous honeyeaters, white-plumed honeyeaters avoid conflict by modifying their foraging behaviour. In one location, where ranges of the two species overlapped, white-plumed honeyeaters fed at lower heights in the overlap zone than they did in the riparian zone, where fuscous honeyeaters were absent.",
-     "They have occasionally be known to feed in loose flocks but no published data is known.",
+     "They have occasionally been known to feed in loose flocks but no published data is known.",
      "Young are reportedly fed by both parents on a diet of aphids and coccid scales however, few detailed studies have occurred."
     ]
    },

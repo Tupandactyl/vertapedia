@@ -1,10 +1,10 @@
 {
  "sci": "Erythropitta arquata",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 367597,
   "name": "Erythropitta arquata",
-  "observations": 39,
+  "observations": 42,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Blue-banded_pitta",
   "common": "Blue-banded Pitta"
  },
@@ -12,10 +12,18 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465845686/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) richardchong0560, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Richard Chong, some rights reserved (CC BY-NC)",
    "obs": 259504026,
    "place": "Tabin Wildlife Reserve, Lahad Datu, Sabah, Malaysia",
    "date": "2022-06-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761514801/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Charley Hesse, some rights reserved (CC BY-NC)",
+   "obs": 413725815,
+   "place": "Ranau, Sabah, Malaysia",
+   "date": "2026-10-20"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/65424477/{size}.jpeg",
@@ -50,34 +58,26 @@
    "date": "2026-04-14"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/753242664/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Bob Steele, some rights reserved (CC BY-NC)",
+   "obs": 409642209,
+   "place": "Ranau, Sabah, MY",
+   "date": "2026-10-20"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354980138/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Mettalady Yeo, some rights reserved (CC BY-NC)",
    "obs": 201125044,
    "place": "Mount Andrassy, 91000 Tawau, Sabah, Malaysia",
    "date": "2024-02-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/268654607/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Tim Forrester, some rights reserved (CC BY-NC)",
-   "obs": 155419446,
-   "place": "89300 Ranau, Sabah, Malaysia",
-   "date": "2019-06-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449675755/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Marc Thibault, some rights reserved (CC BY-NC)",
-   "obs": 251330325,
-   "place": "Lahad Datu, Sabah, Malaisie",
-   "date": "2019-10-20"
   }
  ],
  "wiki": {
   "title": "Blue-banded pitta",
   "url": "https://en.wikipedia.org/wiki/Blue-banded_pitta",
-  "revision": 1363135144,
+  "revision": 1379733662,
   "sections": [
    {
     "h": null,

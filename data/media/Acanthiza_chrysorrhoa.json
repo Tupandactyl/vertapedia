@@ -1,10 +1,10 @@
 {
  "sci": "Acanthiza chrysorrhoa",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 13469,
   "name": "Acanthiza chrysorrhoa",
-  "observations": 6708,
+  "observations": 7018,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Yellow-rumped_thornbill",
   "common": "Yellow-rumped Thornbill"
  },
@@ -18,20 +18,20 @@
    "date": "2017-09-21"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727318633/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) kenja, some rights reserved (CC BY-NC)",
+   "obs": 396604640,
+   "place": "Wollert VIC 3750, Australia",
+   "date": "2026-09-02"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/614390532/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) whitece, some rights reserved (CC BY-NC)",
    "obs": 337911546,
    "place": "Tumut NSW 2720, Australia",
    "date": "2026-02-08"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/239841345/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) margot_oorebeek, some rights reserved (CC BY-NC)",
-   "obs": 140141572,
-   "place": "Belconnen, ACT, Australia",
-   "date": "2021-10-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/222421537/{size}.jpg",
@@ -42,6 +42,14 @@
    "date": "2020-07-09"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/239841345/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) margot_oorebeek, some rights reserved (CC BY-NC)",
+   "obs": 140141572,
+   "place": "Belconnen, ACT, Australia",
+   "date": "2021-10-15"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/307568457/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Lenny G, some rights reserved (CC BY-NC)",
@@ -50,28 +58,20 @@
    "date": "2021-05-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/173546273/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Brian Rosenberg, some rights reserved (CC BY-NC)",
-   "obs": 103661137,
-   "place": "Millthorpe NSW 2798, Australia",
-   "date": "2021-12-25"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345311530/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) davidsando, some rights reserved (CC BY-NC)",
-   "obs": 196175539,
-   "place": "Gum Lagoon SA 5267, Australia",
-   "date": "2024-01-09"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469861734/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) danielcapon, some rights reserved (CC BY-NC)",
    "obs": 261532235,
    "place": "Melbourne VIC, Australia",
    "date": "2025-02-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237472845/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Ashley Anderson, some rights reserved (CC BY-NC-SA)",
+   "obs": 138905085,
+   "place": "Hobsons Bay - Williamstown, Victoria, Australia",
+   "date": "2022-05-28"
   }
  ],
  "wiki": {

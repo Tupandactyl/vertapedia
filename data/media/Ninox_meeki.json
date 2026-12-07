@@ -1,10 +1,10 @@
 {
  "sci": "Ninox meeki",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 20153,
   "name": "Ninox meeki",
-  "observations": 1,
+  "observations": 2,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Manus_boobook",
   "common": "Manus Boobook"
  },
@@ -12,7 +12,7 @@
  "wiki": {
   "title": "Manus boobook",
   "url": "https://en.wikipedia.org/wiki/Manus_boobook",
-  "revision": 1337212538,
+  "revision": 1385822486,
   "sections": [
    {
     "h": null,
@@ -25,7 +25,14 @@
    }
   ]
  },
- "curated": [],
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/753854875/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) \nBarry Reed, some rights reserved (CC BY)",
+   "photo": 753854875
+  }
+ ],
  "commons": [
   {
    "src": "commons",

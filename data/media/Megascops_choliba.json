@@ -1,14 +1,22 @@
 {
  "sci": "Megascops choliba",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 19788,
   "name": "Megascops choliba",
-  "observations": 5789,
+  "observations": 6059,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Tropical_screech_owl",
   "common": "Tropical Screech-Owl"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252681319/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Eduardo Kraemer Goes, some rights reserved (CC BY-NC)",
+   "obs": 146906380,
+   "place": "Vila Castelo, Nova Lima - MG, Brasil",
+   "date": "2021-12-04"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/696137726/{size}.jpg",
    "license": "cc-by",
@@ -26,20 +34,20 @@
    "date": "2005-09-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54070773/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 34362068,
-   "place": "LA GRANJA, Victoria, Caldas, Colombia",
-   "date": "2019-10-05"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/588259151/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Laura Guajardo, some rights reserved (CC BY-NC)",
    "obs": 324952177,
    "place": "4102 Directorio Av., C1407 Cdad. Autónoma de Buenos Aires, Argentina",
    "date": "2025-10-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54070773/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 34362068,
+   "place": "LA GRANJA, Victoria, Caldas, Colombia",
+   "date": "2019-10-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/460430074/{size}.jpg",
@@ -58,20 +66,12 @@
    "date": "2026-09-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253364166/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/763253607/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) ignacio_hernandez, some rights reserved (CC BY-NC)",
-   "obs": 147260154,
-   "place": "San Alberto, Córdoba, Argentina",
-   "date": "2023-01-09"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/113386662/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
-   "obs": 69822005,
-   "place": "Pumarinri Lodge, Tarapoto",
-   "date": "2021-01-11"
+   "attribution": "(c) Mauricio Cardozo, some rights reserved (CC BY-NC)",
+   "obs": 414569465,
+   "place": "Calle 28 Y Calle 474, B1902 City Bell, Provincia de Buenos Aires, Argentina",
+   "date": "2026-11-13"
   }
  ],
  "wiki": {

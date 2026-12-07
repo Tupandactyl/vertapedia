@@ -1,10 +1,10 @@
 {
  "sci": "Cyanolyca pumilo",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 8173,
   "name": "Cyanolyca pumilo",
-  "observations": 91,
+  "observations": 92,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black-throated_jay",
   "common": "Black-throated Jay"
  },
@@ -16,6 +16,14 @@
    "obs": 17699498,
    "place": "Chiapas, México",
    "date": "2018-09-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/664247826/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) rulyfernando, some rights reserved (CC BY-NC)",
+   "obs": 363873698,
+   "place": "29656 Chis., México",
+   "date": "2026-04-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/461021718/{size}.jpeg",
@@ -34,20 +42,20 @@
    "date": "2019-05-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/664247826/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) rulyfernando, some rights reserved (CC BY-NC)",
-   "obs": 363873698,
-   "place": "29656 Chis., México",
-   "date": "2026-04-09"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605839711/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Rajan Rao, some rights reserved (CC BY)",
    "obs": 333703817,
    "place": "Guatemala",
    "date": "2025-12-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/552120484/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 306175179,
+   "place": "Volcán San Pedro, Guatemala",
+   "date": "2025-03-11"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/615820810/{size}.jpg",
@@ -64,20 +72,12 @@
    "obs": 96770302,
    "place": "La Trinitaria, Chis., Mexique",
    "date": "2012-04-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446965128/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Alberto G. Nadal, some rights reserved (CC BY-NC)",
-   "obs": 249974833,
-   "place": "Magdalena, Tapalapa, Chis., MX",
-   "date": "2024-09-30"
   }
  ],
  "wiki": {
   "title": "Black-throated jay",
   "url": "https://en.wikipedia.org/wiki/Black-throated_jay",
-  "revision": 1327238129,
+  "revision": 1380728426,
   "sections": [
    {
     "h": null,

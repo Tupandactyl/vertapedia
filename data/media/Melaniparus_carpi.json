@@ -1,14 +1,22 @@
 {
  "sci": "Melaniparus carpi",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 144835,
   "name": "Melaniparus carpi",
-  "observations": 84,
+  "observations": 94,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Carp's_tit",
   "common": "Carp's Tit"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/332486161/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) shenzitheexplorer, some rights reserved (CC BY-NC)",
+   "obs": 189747862,
+   "place": "Okonjima Game Reserve 200 square kilometres amongst Omboroko Mountains, Namibia",
+   "date": "2023-11-02"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339725983/{size}.jpeg",
    "license": "cc-by",
@@ -18,12 +26,12 @@
    "date": "2023-11-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/332486161/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/755681744/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) shenzitheexplorer, some rights reserved (CC BY-NC)",
-   "obs": 189747862,
-   "place": "Okonjima Game Reserve 200 square kilometres amongst Omboroko Mountains, Namibia",
-   "date": "2023-11-02"
+   "attribution": "(c) cmmteixeira, some rights reserved (CC BY-NC)",
+   "obs": 410854263,
+   "place": "Erongo Region, Namibia",
+   "date": "2026-07-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/337323276/{size}.jpg",
@@ -34,12 +42,20 @@
    "date": "2023-11-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7005901/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764625887/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Jenny Donald, some rights reserved (CC BY-NC)",
-   "obs": 5658101,
-   "place": "Ongava Lodge, Kunene Region, Namibia",
-   "date": "2015-07-27"
+   "attribution": "(c) Marc Cronje, some rights reserved (CC BY-NC)",
+   "obs": 415265050,
+   "place": "Erongo, NA",
+   "date": "2026-11-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/747912138/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) roger_e_n_smith, some rights reserved (CC BY-NC)",
+   "obs": 407032486,
+   "place": "C35, Kamanjab, Namibia",
+   "date": "2025-11-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/535329114/{size}.jpg",
@@ -50,28 +66,12 @@
    "date": "2025-06-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27700111/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7005901/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Russ Hoverman, some rights reserved (CC BY-NC)",
-   "obs": 18116211,
-   "place": "Erongo Region, Namibia",
-   "date": "2018-08-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/516219290/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) docsharpe, some rights reserved (CC BY-NC)",
-   "obs": 287111243,
-   "place": "Oshikoto, NA",
-   "date": "2025-06-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/419174726/{size}.jpeg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Noeleen du Toit, some rights reserved (CC BY-SA)",
-   "obs": 235678199,
-   "place": "XF7C+XGJ, Halali, Namibia",
-   "date": "2024-07-27"
+   "attribution": "(c) Jenny Donald, some rights reserved (CC BY-NC)",
+   "obs": 5658101,
+   "place": "Ongava Lodge, Kunene Region, Namibia",
+   "date": "2015-07-27"
   }
  ],
  "wiki": {

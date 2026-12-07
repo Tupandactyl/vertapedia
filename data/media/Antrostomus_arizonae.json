@@ -1,10 +1,10 @@
 {
  "sci": "Antrostomus arizonae",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 199831,
   "name": "Antrostomus arizonae",
-  "observations": 901,
+  "observations": 915,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Mexican_whip-poor-will",
   "common": "Mexican Whip-poor-will"
  },
@@ -43,19 +43,11 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/40195214/{size}.jpeg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Diana Fuentes, some rights reserved (CC BY-SA)",
+   "license": "cc-by-nc",
+   "attribution": "(c) Diana Fuentes, some rights reserved (CC BY-NC)",
    "obs": 25916581,
    "place": "Cd. de México, México",
    "date": "2019-05-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/531466689/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Carlos Chantico, some rights reserved (CC BY-NC)",
-   "obs": 295235406,
-   "place": "Texcoco, Méx., México",
-   "date": "2025-07-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112586258/{size}.jpg",
@@ -66,12 +58,20 @@
    "date": "2021-02-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/38535689/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/531466689/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) patrick van thull, some rights reserved (CC BY-NC)",
-   "obs": 24911172,
-   "place": "Monterrey, Nuevo Leon, Mexico",
-   "date": "2017-06-17"
+   "attribution": "(c) Carlos Chantico, some rights reserved (CC BY-NC)",
+   "obs": 295235406,
+   "place": "Texcoco, Méx., México",
+   "date": "2025-07-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64559014/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Miguel Angel Casales, some rights reserved (CC BY-NC)",
+   "obs": 40724695,
+   "place": "Ixtapaluca, Méx., México",
+   "date": "2017-03-16"
   }
  ],
  "wiki": {

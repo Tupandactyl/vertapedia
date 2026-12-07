@@ -1,10 +1,10 @@
 {
  "sci": "Stephanoaetus coronatus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 5323,
   "name": "Stephanoaetus coronatus",
-  "observations": 1419,
+  "observations": 1469,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Crowned_eagle",
   "common": "Crowned Eagle"
  },
@@ -42,14 +42,6 @@
    "date": "2025-10-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/92569447/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Paolo Candotti, some rights reserved (CC BY-NC)",
-   "obs": 58003531,
-   "place": "Ronaldskloof Ext, Kloof, KZN, ZA",
-   "date": "2020-07-31"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/561789586/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Mahomed Desai, some rights reserved (CC BY)",
@@ -58,12 +50,12 @@
    "date": "2025-08-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174382074/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/92569447/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) mlanguy, some rights reserved (CC BY-NC)",
-   "obs": 104096489,
-   "place": "Liberia",
-   "date": "2021-12-29"
+   "attribution": "(c) Paolo Candotti, some rights reserved (CC BY-NC)",
+   "obs": 58003531,
+   "place": "Ronaldskloof Ext, Kloof, KZN, ZA",
+   "date": "2020-07-31"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/551227323/{size}.jpg",
@@ -72,12 +64,20 @@
    "obs": 305706599,
    "place": "Scottburgh, 4180, South Africa",
    "date": "2025-08-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174382074/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) mlanguy, some rights reserved (CC BY-NC)",
+   "obs": 104096489,
+   "place": "Liberia",
+   "date": "2021-12-29"
   }
  ],
  "wiki": {
   "title": "Crowned eagle",
   "url": "https://en.wikipedia.org/wiki/Crowned_eagle",
-  "revision": 1371327099,
+  "revision": 1387167294,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Buteogallus coronatus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 201039,
   "name": "Buteogallus coronatus",
-  "observations": 560,
+  "observations": 585,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Chaco_eagle",
   "common": "Chaco Eagle"
  },
@@ -34,12 +34,12 @@
    "date": "2017-01-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451797168/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/698387283/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) DIEGO NICOLAS DOMINGUEZ, some rights reserved (CC BY-NC)",
-   "obs": 252386583,
-   "place": "La Pampa, AR",
-   "date": "2024-10-31"
+   "attribution": "(c) Leonardo Breder Passalacqua, some rights reserved (CC BY-NC)",
+   "obs": 381667267,
+   "place": "Minas Gerais, BR",
+   "date": "2026-07-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/103150287/{size}.jpeg",
@@ -48,6 +48,14 @@
    "obs": 64185750,
    "place": "Lavalle, AR-MZ, AR",
    "date": "2014-09-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451797168/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) DIEGO NICOLAS DOMINGUEZ, some rights reserved (CC BY-NC)",
+   "obs": 252386583,
+   "place": "La Pampa, AR",
+   "date": "2024-10-31"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/306029302/{size}.jpg",
@@ -64,14 +72,6 @@
    "obs": 190626464,
    "place": "Nueve de Julio, AR-SF, AR",
    "date": "2023-10-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72979356/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) gra-moll, some rights reserved (CC BY-NC)",
-   "obs": 46013426,
-   "place": "Córdoba, AR",
-   "date": "2019-12-14"
   }
  ],
  "wiki": {
@@ -158,10 +158,10 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/356970638/{size}.jpeg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Lucas, some rights reserved (CC BY-NC-SA), uploaded by Lucas",
-   "photo": 356970638
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27997355/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Ronald Péret, some rights reserved (CC BY), uploaded by Ronald Péret",
+   "photo": 27997355
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/116689848/{size}.jpg",
@@ -170,10 +170,10 @@
    "photo": 116689848
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72979356/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) gra-moll, some rights reserved (CC BY-NC)",
-   "photo": 72979356
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/356970638/{size}.jpeg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Lucas, some rights reserved (CC BY-NC-SA), uploaded by Lucas",
+   "photo": 356970638
   }
  ]
 }

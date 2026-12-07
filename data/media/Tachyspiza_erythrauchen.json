@@ -1,6 +1,6 @@
 {
  "sci": "Tachyspiza erythrauchen",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 1581894,
   "name": "Tachyspiza erythrauchen",
@@ -9,6 +9,14 @@
   "common": "Rufous-necked Sparrowhawk"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/464141965/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) leekelai, some rights reserved (CC BY-NC)",
+   "obs": 258667905,
+   "place": "Halmahera Timur, ID-MU, ID",
+   "date": "2024-05-18"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/416866142/{size}.jpg",
    "license": "cc0",
@@ -34,14 +42,6 @@
    "date": "2011-01-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/464141965/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) leekelai, some rights reserved (CC BY-NC)",
-   "obs": 258667905,
-   "place": "Halmahera Timur, ID-MU, ID",
-   "date": "2024-05-18"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/718304444/{size}.jpg",
    "license": "cc0",
    "attribution": "no rights reserved",
@@ -53,20 +53,50 @@
  "wiki": {
   "title": "Rufous-necked sparrowhawk",
   "url": "https://en.wikipedia.org/wiki/Rufous-necked_sparrowhawk",
-  "revision": 1340391269,
+  "revision": 1386327240,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The rufous-necked sparrowhawk (Tachyspiza erythrauchen) is a species of bird of prey in the family Accipitridae. It is endemic to the Maluku Islands of Indonesia. Its natural habitats are subtropical or tropical moist lowland forest and subtropical or tropical moist montane forest. This species was formerly placed in the genus Accipiter."
+     "The 'rufous-necked sparrowhawk' (Tachyspiza erythrauchen) is a species of bird of prey belonging to the family Accipitridae, which includes the hawks, buzzards, Old World vultures, eagles, kites, harriers and related taxa. This sparrowhawk is endemic to Indonesia."
+    ]
+   },
+   {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
+     "The rufous-necked sparrowhawk was first formally described in 1861 as  Accipiter erythrauchen by the British ornithologist and curator George Robert Gray with its type locality given as Gilolo. This species is classified in the genus Tachyspiza which was described in 1844 by Johann Jakob Kaup with the Chinese sparrowhawk (Falco soloensis) as its type species. Tachyspiza was formery considered to be a junior synonym of Accipiter but molecular phylogenetic studies found that Accipiter was polyphyletic and in the subsequent rearrangement to create monophyletic genera, the genus Tachyspiza was resurrected to contain 27 species that were previously placed in Accipiter. Thise genus Tachyspiza is classified in the subfamily Accipitrinae, the \"true\" hawks, in the family Accipitridae."
+    ]
+   },
+   {
+    "h": "Subspecies",
+    "level": 3,
+    "paras": [
+     "The rufous-necked sparrowhawk has the following subspecies:",
+     "Tachyspiza erythrauchen erythrauchen (G. R. Gray, 1861): northern Moluccas (Morotai, Halmahera, Bacan, and Obi)",
+     "Tachyspiza erythrauchen ceramensis (Schlegel, 1862): southern Moluccas (Buru, Ambon, and Seram)"
+    ]
+   },
+   {
+    "h": "Etymology",
+    "level": 2,
+    "paras": [
+     "The rufous-necked sparrowhawk is classified in the genus Tachyspiza, this name combines the Ancient Greek ταχυς (takhus) meaning \"fast\" with σπιζιας (spizias) meaning \"hawk\". The specific name erythrauchen means \"red neck\"."
     ]
    },
    {
     "h": "Description",
     "level": 2,
     "paras": [
-     "It is mostly grey with a rufous neck with yellow feet and yellow black-tipped bill. The juvenile is brown."
+     "The rufous-necked sparrowhawk is a small, slender hawk with a yellow bill cere, yellow legs, and orange-yellow eyes. The adults have slate-grey upperparts with a rufous collar and a dark pink breast that fades towards the belly to pale pink in birds from the north Moluccas and to white in birds from the south Moluccas. Immatures are brown with heavy streaking on the underparts. The rufous collar of the adults distinguishes this species from adult Chinese sparrowhawk, Moluccan goshawk and the central Moluccan subspecies of variable goshawk. Unlike Chinese sparrowhawk the underwings of the rufous-thraoed sparrowhawk are not white with black wingtips.The call is a series of shtill “ki-ki-ki-ki…” notes."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "The rufous-necked sparrowhaw is found in the Moluccas where it has been recorded on the islands of Morotai, Halmahera, Bacan and Obi in the northern Moluccas and Buru, Ambon, Haruku, Saparua, Nusa and Seram in the southern Moluccas. It is found up to 1,450 m (4,760 ft) above sea level in primary lowland forest and hills, and it may also occur in tree plantations and selectively logged lowland forest."
     ]
    }
   ]

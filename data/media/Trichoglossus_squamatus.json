@@ -1,10 +1,10 @@
 {
  "sci": "Trichoglossus squamatus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 1584118,
   "name": "Trichoglossus squamatus",
-  "observations": 86,
+  "observations": 88,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Violet-necked_lory",
   "common": "Violet-necked Lory"
  },
@@ -42,22 +42,6 @@
    "date": "2015-08-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/665554676/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Rafi Nugraha, some rights reserved (CC BY-NC)",
-   "obs": 364570643,
-   "place": "Raja Ampat, ID-IB, ID",
-   "date": "2026-05-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/675187731/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) james1011010, some rights reserved (CC BY-NC)",
-   "obs": 369623836,
-   "place": "Raja Ampat, ID-IB, ID",
-   "date": "2026-06-08"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59444892/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Leoš Smutný a Antonín Horáček, some rights reserved (CC BY-NC)",
@@ -72,36 +56,103 @@
    "obs": 404912099,
    "place": "Raja Ampat, ID-IB, ID",
    "date": "2026-09-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/665554676/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Rafi Nugraha, some rights reserved (CC BY-NC)",
+   "obs": 364570643,
+   "place": "Raja Ampat, ID-IB, ID",
+   "date": "2026-05-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/675187731/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) james1011010, some rights reserved (CC BY-NC)",
+   "obs": 369623836,
+   "place": "Raja Ampat, ID-IB, ID",
+   "date": "2026-06-08"
   }
  ],
  "wiki": {
   "title": "Violet-necked lory",
   "url": "https://en.wikipedia.org/wiki/Violet-necked_lory",
-  "revision": 1378897267,
+  "revision": 1389674694,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The violet-necked lory (Trichoglossus squamatus) is a species of parrot in the family Psittaculidae. It is endemic to Indonesia, where it is found in the northern Maluku Islands and west Papuan islands. Its natural habitats are tropical moist lowland forests and tropical mangrove forests."
+     "The Violet-necked lory (Trichoglossus squamatus) is a parrot species in the Psittaculidae family. It is endemic to eastern Indonesia, and classified as “Least Concern” by the IUCN."
     ]
    },
    {
     "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "The violet-necked lory was described by the French polymath Georges-Louis Leclerc, Comte de Buffon in 1780 in his Histoire Naturelle des Oiseaux from a specimen obtained from the island of Gebe in the Maluku Islands of eastern Indonesia. The bird was also illustrated in a hand-coloured plate engraved by François-Nicolas Martinet in the Planches Enluminées D'Histoire Naturelle which was produced under the supervision of Edme-Louis Daubenton to accompany Buffon's text.  Neither the plate caption nor Buffon's description included a scientific name but in 1783 the Dutch naturalist Pieter Boddaert coined the binomial name Psittacus squamatus in his catalogue of the Planches Enluminées. The violet-necked lory is now placed in the genus Trichoglossus that was introduced by the English naturalist James Francis Stephens in 1826. The specific epithet squamatus is from the Latin squamatus meaning \"scaled\".",
-     "Three subspecies are recognised:",
-     "T. s. riciniata (Bechstein, 1811) – north Moluccas",
-     "T. s. obiensis Rothschild, 1899 – Obi and Bisa Islands (north central Moluccas)",
-     "T. s. squamatus (Boddaert, 1783) – west Papuan islands"
+     "The violet-necked lory (Trichoglossus squamatus), historically classified as Eos squamata, belongs to the Old World parrot family Psittaculidae and sits within the tribe Loriini, which holds the nectivorous lories and lorikeets. Following recent molecular phylogenetic analyses, the violet-necked lory’s genus shifted from Eos to Trichoglossus, so Eos squamata may still appear in older literature. The six red lory species that formally made up the Eos genus form a monophyletic group whose sister clade is the Wallacean and Philippine lorikeets.",
+     "The violet-necked lory has three recognized subspecies within its eastern Indonesia range, separated primarily by geographic isolation:",
+     "Trichoglossus squamatus riciniata (Bechstein, 1811) – north Moluccas",
+     "Trichoglossus squamatus obiensis Rothschild, 1899 – Obi and Bisa Islands (north central Moluccas)",
+     "Trichoglossus squamatus squamatus (Boddaert, 1783) – west Papuan islands",
+     "The violet-necked lory was described by the French polymath Georges-Louis Leclerc, Comte de Buffon in 1780 in his Histoire Naturelle des Oiseaux from a specimen obtained from the island of Gebe in the Maluku Islands of eastern Indonesia. The bird was also illustrated in a hand-coloured plate engraved by François-Nicolas Martinet in the Planches Enluminées D'Histoire Naturelle which was produced under the supervision of Edme-Louis Daubenton to accompany Buffon's text.  Neither the plate caption nor Buffon's description included a scientific name but in 1783 the Dutch naturalist Pieter Boddaert coined the binomial name Psittacus squamatus in his catalogue of the Planches Enluminées. The violet-necked lory is now placed in the genus Trichoglossus that was introduced by the English naturalist James Francis Stephens in 1826. The specific epithet squamatus is from the Latin squamatus meaning \"scaled\"."
     ]
    },
    {
     "h": "Description",
     "level": 2,
     "paras": [
-     "The violet-necked lory is 27 cm (11 in) long. It bears a strong resemblance to the female eclectus parrot except it has an orange-yellow beak. It is mostly red and blue with a blue abdomen. its extent of blue neck collar depends on subspecies. It has red and black in wings and a purple-red tail."
+     "Measuring approximately 27 cm in length, the violet-necked lory is a medium-sized parrot with striking red and violet-blue plumage. Its body is predominantly red, with dark purple-blue extending from its belly to undertail coverts. Depending on the subspecies, its dark blue collar ranges from broad and well defined, to narrow and incomplete, or almost absent. Their scapular feathers are purple with black tips, while the greater wing coverts and flight feathers are red with black edges, and their underwings are mostly red. The lory’s tail has a purple-red colouration and its underside is brownish-red. They have a bright orange bill, a red-orange iris, and grey legs.",
+     "In flight violet-necked lories appear dark red and slim bodied with long narrow wings.",
+     "There is no sexual dimorphism in the violet-necked lory, as males and females have identical colouration and are similar in size. The juveniles have a much duller plumage colouration, with underparts and mantle margins being darker and slightly barred. Unlike the red-orange iris in adults, the juveniles have a brown iris. They also sometimes exhibit blue plumage on their ear-coverts and crown.",
+     "The violet-necked lory bears a strong resemblance to the female eclectus parrot except it has an orange-yellow beak."
+    ]
+   },
+   {
+    "h": "Habitat and distribution",
+    "level": 2,
+    "paras": [
+     "The violet-necked lory is endemic to eastern Indonesia, distributed throughout the islands of northern Moluccas and western New Guinea year-round, and uses a wide range of habitats within their small distribution. They are found in lowland forests, along the forest edges, mangroves, disturbed forest, and along the scrubby secondary growth near cultivation and coconut plantations. They can also be found in montane primary forests up to an elevation of 1220 m."
+    ]
+   },
+   {
+    "h": "Behaviour",
+    "level": 2,
+    "paras": []
+   },
+   {
+    "h": "Vocalizations",
+    "level": 3,
+    "paras": [
+     "Violet-necked loris have a large vocalization repertoire. When perched, they make short metallic notes, high pitched hissing notes, short flat-pitched whistles, nasal screeches, and shrill notes. In addition, they make a series of repeated single short notes, either well-spaced or in a fast sequence. In flight, lories make short ksi-leet! calls  similar to those of the Rainbow Lorikeet, but more musical and less harsh."
+    ]
+   },
+   {
+    "h": "Social structure and movement",
+    "level": 3,
+    "paras": [
+     "Violet-necked lories are often observed in mated pairs, trios or small foraging groups of up to ten individuals but will occasionally aggregate in larger flocks of ~25 individuals. They are nectivorous and locally nomadic, moving within their range to follow seasonally fluctuating nectar and pollen resources. While searching for food, they often undertake daily flights across open sea channels between main islands and smaller offshore inlets to forage and roost communally."
+    ]
+   },
+   {
+    "h": "Diet",
+    "level": 2,
+    "paras": [
+     "They are nectivorous, and their diets primarily consist of liquid floral nectar and pollen grains, such as flowering sago palm, unripe figs, and the nectar of Erythrina flowers."
+    ]
+   },
+   {
+    "h": "Feeding physiology",
+    "level": 3,
+    "paras": [
+     "The violet-necked lory has key digestive track adaptations as a nectarivore. They have a specialized muscular tongue with brush tips that enables them to easily harvest nectar and pollen. With no need to mechanically grind their food they have a reduced gizzard size, wall thickness, and muscle mass compared to those of seed-eating parrots. The esophagus is adapted to a soft and liquid diet, and they have a longer digestive storage zone between the proventriculus and gizzard to increase the retention time and facilitate the amino acid and protein extraction from the pollen grains they swallow."
+    ]
+   },
+   {
+    "h": "Reproduction",
+    "level": 2,
+    "paras": [
+     "There is no information about the breeding ecology of violet-necked lories in the wild. However, in captivity they have been observed laying two eggs, with egg incubation lasting 27 days, and chicks fledging after about 80 days."
     ]
    },
    {

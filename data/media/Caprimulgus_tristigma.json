@@ -1,10 +1,10 @@
 {
  "sci": "Caprimulgus tristigma",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 19519,
   "name": "Caprimulgus tristigma",
-  "observations": 194,
+  "observations": 205,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Freckled_nightjar",
   "common": "Freckled Nightjar"
  },
@@ -32,6 +32,14 @@
    "obs": 19090749,
    "place": "Matobo NP, Zimbabwe",
    "date": "2007-04-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/753277920/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) cmmteixeira, some rights reserved (CC BY-NC)",
+   "obs": 409786507,
+   "place": "Brandberg White Lady Lodge, XMJM+55 Gae-Aos, Namibia",
+   "date": "2026-06-30"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/149024447/{size}.jpeg",
@@ -64,20 +72,12 @@
    "obs": 70837509,
    "place": "Rafai, Zentralafrikanische Republik",
    "date": "2017-04-15"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/297986089/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Heinrich Human, some rights reserved (CC BY-NC)",
-   "obs": 171706195,
-   "place": "Ehlanzeni District Municipality, South Africa",
-   "date": "2022-11-03"
   }
  ],
  "wiki": {
   "title": "Freckled nightjar",
   "url": "https://en.wikipedia.org/wiki/Freckled_nightjar",
-  "revision": 1330451057,
+  "revision": 1380702998,
   "sections": [
    {
     "h": null,
@@ -147,19 +147,19 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12616061/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Mikael Bauer, some rights reserved (CC BY-NC), uploaded by Mikael Bauer",
+   "attribution": "(c) Mikael Bauer, bazı hakları saklıdır (CC BY-NC), yükleyen: Mikael Bauer",
    "photo": 12616061
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/732483/{size}.jpg",
    "license": "cc-by",
-   "attribution": "(c) 2013 Simon J. Tonge, some rights reserved (CC BY)",
+   "attribution": "(c) 2013 Simon J. Tonge, bazı hakları saklıdır (CC BY)",
    "photo": 732483
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/732484/{size}.jpg",
    "license": "cc-by",
-   "attribution": "(c) 2013 Simon J. Tonge, some rights reserved (CC BY)",
+   "attribution": "(c) 2013 Simon J. Tonge, bazı hakları saklıdır (CC BY)",
    "photo": 732484
   }
  ]

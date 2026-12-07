@@ -1,10 +1,10 @@
 {
  "sci": "Myiagra albiventris",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 8058,
   "name": "Myiagra albiventris",
-  "observations": 11,
+  "observations": 12,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Samoan_flycatcher",
   "common": "Samoan Flycatcher"
  },
@@ -42,6 +42,14 @@
    "date": "2026-07-14"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/753657337/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Rosie B, some rights reserved (CC BY-NC)",
+   "obs": 409846003,
+   "place": null,
+   "date": "2026-10-21"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/106379893/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Bird Explorers, some rights reserved (CC BY-NC)",
@@ -64,34 +72,40 @@
    "obs": 202625623,
    "place": null,
    "date": "2024-03-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/561600570/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jackson McQueeney, some rights reserved (CC BY-NC)",
-   "obs": 311122954,
-   "place": null,
-   "date": "2025-09-03"
   }
  ],
  "wiki": {
   "title": "Samoan flycatcher",
   "url": "https://en.wikipedia.org/wiki/Samoan_flycatcher",
-  "revision": 1347770210,
+  "revision": 1386553409,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The Samoan flycatcher (Myiagra albiventris) is a species of bird in the family Monarchidae.",
-     "It is endemic to Samoa. Its natural habitats are subtropical or tropical moist lowland forests, subtropical or tropical moist montane forests, and rural gardens and is threatened by habitat loss."
+     "The Samoan flycatcher (Myiagra albiventris) (Tolaifatu) is a species of bird in the family Monarchidae. It is endemic to Samoa. Its natural habitats are subtropical or tropical moist lowland forests, subtropical or tropical moist montane forests, and rural gardens. The bird is insectiverous, and snatches its prey in mid-flight.",
+     "It is sometimes known as the Samoan broadbill."
     ]
    },
    {
-    "h": "Taxonomy and systematics",
+    "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "The Samoan flycatcher was originally described in the genus Platyrhynchus. Alternate names include Samoan broadbill, Samoan Myiagra, Samoan Myiagra flycatcher and white-vented flycatcher."
+     "The Samoan starling was formally described in 1848 or 1849 by American naturalist Titian Peale in volume VIII of the report of the United States Exploring Expedition. He placed it with the new world flycatchers in the genus Platyrhynchus and coined the binomial name Platyrhynchus albiventris. He based his description on samples and observations taken during the expedition. The Samoan flycatcher is now placed in the genus Myiagra which was introduced in 1827 by the naturalists Nicholas Vigors and Thomas Horsfield."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "The Samoan flycatcher is a small passerine, 17 - 19 cm long with a wing-span of 26-30cm. It has a blue-black head, tail, and neck, a rusty-brown breast, and a white belly. Females are slightly lighter in colour than males, with less rusty colouring on the throat."
+    ]
+   },
+   {
+    "h": "Conservation status",
+    "level": 2,
+    "paras": [
+     "The Samoan flycatcher was previously classified as vulnerable on the basis of a rapid population decline in the 1990's caused by two cyclones which devastated its forest habitats. In 2011 it was upgraded to near-threatened following evidence it had recovered somewhat, but that it was still under threat from habitat loss. In 2024 it was upgraded again to least concern as its population and range appeared stable."
     ]
    }
   ]
@@ -110,10 +124,10 @@
    "photo": 106379893
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31022128/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/726628335/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Casey Weissburg, some rights reserved (CC BY-NC), uploaded by Casey Weissburg",
-   "photo": 31022128
+   "attribution": "(c) Charley Hesse, some rights reserved (CC BY-NC), uploaded by Charley Hesse",
+   "photo": 726628335
   }
  ]
 }

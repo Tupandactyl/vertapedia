@@ -1,10 +1,10 @@
 {
  "sci": "Pharomachrus auriceps",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 20853,
   "name": "Pharomachrus auriceps",
-  "observations": 1273,
+  "observations": 1336,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Golden-headed_quetzal",
   "common": "Golden-headed Quetzal"
  },
@@ -19,8 +19,8 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/334465291/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) manimiranda, some rights reserved (CC BY-NC)",
+   "license": "cc-by",
+   "attribution": "(c) Manuel Vicente Miranda del Solar, some rights reserved (CC BY)",
    "obs": 190751050,
    "place": "Parque Nacional del Manu, Departamento de Madre de Dios, PE",
    "date": "2021-07-11"
@@ -42,14 +42,6 @@
    "date": "2025-09-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/82332244/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David Ángel-Vasco, some rights reserved (CC BY-NC)",
-   "obs": 51807505,
-   "place": "Amalfi, Antioquia, Colombia",
-   "date": "2008-01-26"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/637628562/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Ferney de Jesús Saez Solano, some rights reserved (CC BY-NC)",
@@ -58,12 +50,12 @@
    "date": "2026-03-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/619122195/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/82332244/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Pablo Leautaud, some rights reserved (CC BY-NC)",
-   "obs": 340237229,
-   "place": "Los Bancos Canton, Ecuador",
-   "date": "2017-08-19"
+   "attribution": "(c) David Ángel-Vasco, some rights reserved (CC BY-NC)",
+   "obs": 51807505,
+   "place": "Amalfi, Antioquia, Colombia",
+   "date": "2008-01-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530127208/{size}.jpg",
@@ -72,12 +64,20 @@
    "obs": 294518730,
    "place": "El Cairo, Valle del Cauca, Colombia",
    "date": "2025-05-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/697853151/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 381393129,
+   "place": "Dagua, Valle del Cauca, CO",
+   "date": "2024-12-02"
   }
  ],
  "wiki": {
   "title": "Golden-headed quetzal",
   "url": "https://en.wikipedia.org/wiki/Golden-headed_quetzal",
-  "revision": 1371424803,
+  "revision": 1379734042,
   "sections": [
    {
     "h": null,

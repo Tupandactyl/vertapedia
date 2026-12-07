@@ -1,10 +1,10 @@
 {
  "sci": "Poecilodryas superciliosa",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 14178,
   "name": "Poecilodryas superciliosa",
-  "observations": 173,
+  "observations": 182,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-browed_robin",
   "common": "White-browed Robin"
  },
@@ -34,6 +34,22 @@
    "date": "1979-09-15"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/409523629/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) cirolana, some rights reserved (CC BY-NC)",
+   "obs": 230628546,
+   "place": "Douglas, Townsville QLD, Australia",
+   "date": "2017-03-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102250282/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) sbarton16, some rights reserved (CC BY-NC)",
+   "obs": 63683991,
+   "place": "Toomulla QLD 4816, Australia",
+   "date": "2020-10-27"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530695925/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) nature-lover2, some rights reserved (CC BY-NC)",
@@ -50,22 +66,6 @@
    "date": "2018-01-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102250282/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) sbarton16, some rights reserved (CC BY-NC)",
-   "obs": 63683991,
-   "place": "Toomulla QLD 4816, Australia",
-   "date": "2020-10-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/409523629/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) cirolana, some rights reserved (CC BY-NC)",
-   "obs": 230628546,
-   "place": "Douglas, Townsville QLD, Australia",
-   "date": "2017-03-12"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/202375500/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Geoff Walker, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "White-browed robin",
   "url": "https://en.wikipedia.org/wiki/White-browed_robin",
-  "revision": 1319877149,
+  "revision": 1379735002,
   "sections": [
    {
     "h": null,

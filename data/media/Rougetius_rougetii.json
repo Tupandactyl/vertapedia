@@ -1,10 +1,10 @@
 {
  "sci": "Rougetius rougetii",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 563,
   "name": "Rougetius rougetii",
-  "observations": 98,
+  "observations": 102,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Rouget's_rail",
   "common": "Rouget's Rail"
  },
@@ -26,12 +26,36 @@
    "date": "2007-08-04"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53899817/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) desertnaturalist, some rights reserved (CC BY)",
+   "obs": 34262721,
+   "place": "Oromia, ET",
+   "date": "2008-02-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609621722/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) avocat, some rights reserved (CC BY)",
+   "obs": 335561563,
+   "place": "Bale, ET-OR, ET",
+   "date": "2025-12-05"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/628536125/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Jens Thalund, some rights reserved (CC BY-NC)",
    "obs": 344933559,
    "place": "Bale, ET-OR, ET",
    "date": "2011-03-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/207305301/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Manuel Schwarz, some rights reserved (CC BY)",
+   "obs": 122439405,
+   "place": "Bale, ET-OR, ET",
+   "date": "2022-06-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/567236359/{size}.jpg",
@@ -48,30 +72,6 @@
    "obs": 320240113,
    "place": "Bale, ET-OR, ET",
    "date": "2025-09-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28058162/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Mikael Bauer, some rights reserved (CC BY-NC)",
-   "obs": 18358680,
-   "place": "Bale, ET-OR, ET",
-   "date": "2014-12-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/97184866/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) cabrochu, some rights reserved (CC BY-NC)",
-   "obs": 60765228,
-   "place": "Oromia, ET",
-   "date": "2019-06-15"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53899817/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) desertnaturalist, some rights reserved (CC BY)",
-   "obs": 34262721,
-   "place": "Oromia, ET",
-   "date": "2008-02-24"
   }
  ],
  "wiki": {

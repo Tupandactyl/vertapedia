@@ -1,10 +1,10 @@
 {
  "sci": "Antrostomus saturatus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 201069,
   "name": "Antrostomus saturatus",
-  "observations": 75,
+  "observations": 79,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Dusky_nightjar",
   "common": "Dusky Nightjar"
  },
@@ -16,6 +16,14 @@
    "obs": 51005142,
    "place": "Villa Mills",
    "date": "2016-03-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/758077519/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nick Glover, some rights reserved (CC BY-NC)",
+   "obs": 412031490,
+   "place": "San José Province, Copey District, Costa Rica",
+   "date": "2026-10-20"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/362783494/{size}.jpeg",
@@ -42,14 +50,6 @@
    "date": "2022-02-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/195123978/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Trevor Van Loon, some rights reserved (CC BY)",
-   "obs": 115617843,
-   "place": "San José, CR",
-   "date": "2022-01-15"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/420616979/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) David Garrigues, some rights reserved (CC BY-NC)",
@@ -58,20 +58,20 @@
    "date": "2024-03-25"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/195123978/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Trevor Van Loon, some rights reserved (CC BY)",
+   "obs": 115617843,
+   "place": "San José, CR",
+   "date": "2022-01-15"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/279943706/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Jean Carlo Barrantes Rodríguez, some rights reserved (CC BY-NC)",
    "obs": 161930831,
    "place": "Provincia de Alajuela, Valverde Vega, Costa Rica",
    "date": "2023-05-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/628983197/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) samstrich, some rights reserved (CC BY-NC)",
-   "obs": 345160918,
-   "place": "Calle Los Quetzales, El Guarco, Cartago, CR",
-   "date": "2026-03-17"
   }
  ],
  "wiki": {

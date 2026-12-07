@@ -1,10 +1,10 @@
 {
  "sci": "Spizaetus isidori",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 73432,
   "name": "Spizaetus isidori",
-  "observations": 407,
+  "observations": 421,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black-and-chestnut_eagle",
   "common": "Black-and-chestnut Eagle"
  },
@@ -66,18 +66,18 @@
    "date": "2024-11-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/562490406/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Juan Agustín, some rights reserved (CC BY-NC)",
-   "obs": 311588247,
-   "place": "Argentina",
-   "date": "2025-08-05"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/97020072/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "obs": 60665287,
+   "place": "Oxapampa, PE-PA, PE",
+   "date": "2020-07-20"
   }
  ],
  "wiki": {
   "title": "Black-and-chestnut eagle",
   "url": "https://en.wikipedia.org/wiki/Black-and-chestnut_eagle",
-  "revision": 1366980003,
+  "revision": 1382365666,
   "sections": [
    {
     "h": null,
@@ -121,6 +121,12 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/422440970/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Luciano Massa, some rights reserved (CC BY), uploaded by Luciano Massa",
+   "photo": 422440970
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/128878360/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Christian Thaller, some rights reserved (CC BY-NC), uploaded by Christian Thaller",
@@ -131,12 +137,6 @@
    "license": "cc-by-nc",
    "attribution": "(c) Oswaldo Martinez, some rights reserved (CC BY-NC), uploaded by Oswaldo Martinez",
    "photo": 611357393
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/136438483/{size}.jpeg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Mateo Hernandez Schmidt, some rights reserved (CC BY-NC-SA), uploaded by Mateo Hernandez Schmidt",
-   "photo": 136438483
   }
  ]
 }

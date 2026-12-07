@@ -1,10 +1,10 @@
 {
  "sci": "Acanthiza inornata",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 13466,
   "name": "Acanthiza inornata",
-  "observations": 378,
+  "observations": 395,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Western_thornbill",
   "common": "Western Thornbill"
  },
@@ -50,6 +50,14 @@
    "date": "2022-03-02"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/596040597/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jonathan Mills-Anderson, some rights reserved (CC BY-NC)",
+   "obs": 328883345,
+   "place": "Jarrahdale WA 6124, Australia",
+   "date": "2025-11-27"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174486500/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Dustyn and Catherine, some rights reserved (CC BY-NC)",
@@ -58,41 +66,66 @@
    "date": "2022-01-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/561326624/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/364372804/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Callan, some rights reserved (CC BY-NC)",
-   "obs": 310992606,
-   "place": "Mount Cooke WA 6390, Australia",
-   "date": "2025-09-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/596040597/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jonathan Mills-Anderson, some rights reserved (CC BY-NC)",
-   "obs": 328883345,
-   "place": "Jarrahdale WA 6124, Australia",
-   "date": "2025-11-27"
+   "attribution": "(c) Kerry + Darren, some rights reserved (CC BY-NC)",
+   "obs": 206033173,
+   "place": "Narrikup WA 6326, Australia",
+   "date": "2024-04-07"
   }
  ],
  "wiki": {
   "title": "Western thornbill",
   "url": "https://en.wikipedia.org/wiki/Western_thornbill",
-  "revision": 1332697043,
+  "revision": 1383712267,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The western thornbill (Acanthiza inornata) is a species of bird in the family Acanthizidae.",
-     "It is endemic to southwestern Australia.",
-     "Its natural habitat is Mediterranean-type shrubby vegetation."
+     "The western thornbill (Acanthiza inornata) is a species of bird in the family Acanthizidae. They are classified as monotypic, with no recognized subspecies. It is endemic to Southwestern Australia."
     ]
    },
    {
     "h": "Description",
     "level": 2,
     "paras": [
-     "The western thornbill generally measures around 8-10cm in length, with a weight of 6-8 grams. It has a grayish-brown cap and back, a creamy pale underbelly and a generally more brownish tint compared to other similar thornbills."
+     "The western thornbill measures around 8–10 centimetres (3.1–3.9 in) in length, with a weight of 6–8 grams (0.21–0.28 oz). It has a grayish-brown cap and back, and a creamy-white pale underbelly with a generally more brownish tint compared to other similar thornbills. It is most similar in appearance to the buff-rumped thornbill of Eastern Australia, but lacks the buff rump."
+    ]
+   },
+   {
+    "h": "Habitat and range",
+    "level": 2,
+    "paras": [
+     "The western thornbill's preferred habitat is open woodlands, such as karri and jarrah forests, gardens, and coastal scrub, although it can also occasionally be found in paperbark swamps and banksia woodlands. The population is concentrated towards the south-west corner of Western Australia in and around Perth and further inland. Their range overlaps with several other thornbill species, including the slender-billed and inland thornbills. It is quite common throughout most of its range."
+    ]
+   },
+   {
+    "h": "Nesting",
+    "level": 2,
+    "paras": [
+     "Dome-shaped nests are made from grass and bark, hidden down behind loose bark or under the skirts of grass trees. They lay a clutch of two to three freckled white eggs measuring 16 x 12 mm, with dots and blotches of reddish-brown."
+    ]
+   },
+   {
+    "h": "Breeding",
+    "level": 2,
+    "paras": [
+     "Breeding takes place in the spring and summer between August and February."
+    ]
+   },
+   {
+    "h": "Diet",
+    "level": 2,
+    "paras": [
+     "The western thornbill forages in trees, on the ground, and in low shrub foliage for insects. They occasionally join mixed-species flocks for feeding."
+    ]
+   },
+   {
+    "h": "Behaviour",
+    "level": 2,
+    "paras": [
+     "They are normally found in pairs or in small flocks of 3-5 birds, and occasionally larger groups, although they can also be observed individually."
     ]
    }
   ]
@@ -105,16 +138,16 @@
    "photo": 181279791
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/35692054/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/411712966/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Clark Edmeades, some rights reserved (CC BY-NC), uploaded by Clark Edmeades",
-   "photo": 35692054
+   "attribution": "(c) Tinship, some rights reserved (CC BY-NC), uploaded by Tinship",
+   "photo": 411712966
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248090643/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Ruth Clark, some rights reserved (CC BY), uploaded by Ruth Clark",
-   "photo": 248090643
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/161211847/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Morgan Lythe, some rights reserved (CC BY-NC), uploaded by Morgan Lythe",
+   "photo": 161211847
   }
  ]
 }

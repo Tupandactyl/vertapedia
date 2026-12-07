@@ -1,10 +1,10 @@
 {
  "sci": "Chaetura vauxi",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 6557,
   "name": "Chaetura vauxi",
-  "observations": 3859,
+  "observations": 3950,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Vaux's_swift",
   "common": "Vaux's Swift"
  },
@@ -26,14 +26,6 @@
    "date": "2025-09-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111765348/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Rafael Rodríguez Brito, some rights reserved (CC BY-NC)",
-   "obs": 68945900,
-   "place": "Cuernavaca, Mor., México",
-   "date": "2021-02-01"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/538644300/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Darío Cantú, some rights reserved (CC BY-NC)",
@@ -48,6 +40,14 @@
    "obs": 49689190,
    "place": "Walnut Grove, WA, USA",
    "date": "2019-06-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111765348/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Rafael Rodríguez Brito, some rights reserved (CC BY-NC)",
+   "obs": 68945900,
+   "place": "Cuernavaca, Mor., México",
+   "date": "2021-02-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/131866307/{size}.jpg",
@@ -177,19 +177,19 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/438477143/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Caleb Villar, einige Rechte vorbehalten (CC BY-NC), hochgeladen von Caleb Villar",
+   "attribution": "(c) Caleb Villar, some rights reserved (CC BY-NC), uploaded by Caleb Villar",
    "photo": 438477143
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111765351/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Rafael Rodríguez Brito, einige Rechte vorbehalten (CC BY-NC), hochgeladen von Rafael Rodríguez Brito",
+   "attribution": "(c) Rafael Rodríguez Brito, some rights reserved (CC BY-NC), uploaded by Rafael Rodríguez Brito",
    "photo": 111765351
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/432905522/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Davis Provan, einige Rechte vorbehalten (CC BY-NC), hochgeladen von Davis Provan",
+   "attribution": "(c) Davis Provan, some rights reserved (CC BY-NC), uploaded by Davis Provan",
    "photo": 432905522
   }
  ]

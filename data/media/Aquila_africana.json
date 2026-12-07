@@ -1,10 +1,10 @@
 {
  "sci": "Aquila africana",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 144466,
   "name": "Aquila africana",
-  "observations": 52,
+  "observations": 57,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Cassin's_hawk-eagle",
   "common": "Cassin's Hawk-Eagle"
  },
@@ -58,26 +58,26 @@
    "date": "2011-04-13"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/742841892/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) augustofaustino, some rights reserved (CC BY-NC)",
+   "obs": 404502502,
+   "place": "Rubanda, Uganda",
+   "date": "2009-08-14"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/453486902/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) bchag, some rights reserved (CC BY-NC)",
    "obs": 253284218,
    "place": "Komo-Mondah, Gabon",
    "date": "2024-07-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568489708/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Simon Bradfield, some rights reserved (CC BY-NC)",
-   "obs": 314736281,
-   "place": "Kakum National Park, R82, Ghana",
-   "date": "2022-11-22"
   }
  ],
  "wiki": {
   "title": "Cassin's hawk-eagle",
   "url": "https://en.wikipedia.org/wiki/Cassin%27s_hawk-eagle",
-  "revision": 1322270385,
+  "revision": 1379673908,
   "sections": [
    {
     "h": null,
@@ -135,16 +135,16 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462682593/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Lionel CASSET, some rights reserved (CC BY-NC), uploaded by Lionel CASSET",
-   "photo": 462682593
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/508677381/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Morane Barthère, some rights reserved (CC BY-NC), uploaded by Morane Barthère",
    "photo": 508677381
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462682593/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Lionel CASSET, some rights reserved (CC BY-NC), uploaded by Lionel CASSET",
+   "photo": 462682593
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/453486902/{size}.jpg",

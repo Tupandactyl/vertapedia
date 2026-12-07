@@ -1,14 +1,22 @@
 {
  "sci": "Otus brookii",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 20254,
   "name": "Otus brookii",
-  "observations": 9,
+  "observations": 10,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Rajah_scops_owl",
   "common": "Rajah Scops Owl"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/760744961/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Laurent Barthe, some rights reserved (CC BY-NC)",
+   "obs": 413347344,
+   "place": "Sumatera Utara, ID",
+   "date": "2026-11-07"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/438926168/{size}.jpeg",
    "license": "cc-by-nc",
@@ -29,7 +37,7 @@
  "wiki": {
   "title": "Rajah scops owl",
   "url": "https://en.wikipedia.org/wiki/Rajah_scops_owl",
-  "revision": 1330203318,
+  "revision": 1385826359,
   "sections": [
    {
     "h": null,
@@ -82,48 +90,5 @@
    "attribution": "(c) Ryan Steiner, some rights reserved (CC BY-NC), uploaded by Ryan Steiner",
    "photo": 47749186
   }
- ],
- "commons": [
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Rajah_Scops-Owl_%28Otus_brookii%29_juvenile.jpg/960px-Rajah_Scops-Owl_%28Otus_brookii%29_juvenile.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Rajah_Scops-Owl_(Otus_brookii)_juvenile.jpg",
-   "license": "CC BY-SA 2.0",
-   "artist": "Lip Kee Yap",
-   "title": "Rajah Scops-Owl (Otus brookii) juvenile.jpg"
-  },
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/ScopsBrookiiKeulemans.jpg/960px-ScopsBrookiiKeulemans.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:ScopsBrookiiKeulemans.jpg",
-   "license": "Public domain",
-   "artist": "missing name",
-   "title": "ScopsBrookiiKeulemans.jpg"
-  },
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Rajah_Scops_Owl_%28cropped%29.jpg/960px-Rajah_Scops_Owl_%28cropped%29.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Rajah_Scops_Owl_(cropped).jpg",
-   "license": "CC BY-SA 4.0",
-   "artist": "Seshadri.K.S",
-   "title": "Rajah Scops Owl (cropped).jpg"
-  },
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Rajah_scops_owl_in_torchlight_juvenile_-_Flickr_-_Lip_Kee.jpg/960px-Rajah_scops_owl_in_torchlight_juvenile_-_Flickr_-_Lip_Kee.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Rajah_scops_owl_in_torchlight_juvenile_-_Flickr_-_Lip_Kee.jpg",
-   "license": "CC BY-SA 2.0",
-   "artist": "Lip Kee",
-   "title": "Rajah scops owl in torchlight juvenile - Flickr - Lip Kee.jpg"
-  },
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Rajah_Scops_Owl.jpg/960px-Rajah_Scops_Owl.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Rajah_Scops_Owl.jpg",
-   "license": "CC BY-SA 4.0",
-   "artist": "Seshadri.K.S",
-   "title": "Rajah Scops Owl.jpg"
-  }
- ],
- "commons_checked": "2026-11-16"
+ ]
 }

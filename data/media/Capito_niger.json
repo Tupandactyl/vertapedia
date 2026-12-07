@@ -1,10 +1,10 @@
 {
  "sci": "Capito niger",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 116852,
   "name": "Capito niger",
-  "observations": 120,
+  "observations": 126,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black-spotted_barbet",
   "common": "Black-spotted Barbet"
  },
@@ -34,14 +34,6 @@
    "date": "2024-04-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237002606/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) bryony_bee, some rights reserved (CC BY-NC)",
-   "obs": 138641947,
-   "place": "Kourou 97310, French Guiana",
-   "date": "2022-10-13"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605121764/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) radinis, some rights reserved (CC BY-NC)",
@@ -50,12 +42,12 @@
    "date": "2025-12-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/623503564/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237002606/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) peter maaskant, some rights reserved (CC BY-NC)",
-   "obs": 342390250,
-   "place": "Yakarinta - Wowetta, Surama, GY-UT, GY",
-   "date": "2026-02-24"
+   "attribution": "(c) bryony_bee, some rights reserved (CC BY-NC)",
+   "obs": 138641947,
+   "place": "Kourou 97310, French Guiana",
+   "date": "2022-10-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179381654/{size}.jpeg",
@@ -64,6 +56,14 @@
    "obs": 106743213,
    "place": "Tonate-Macouria, Guyane française",
    "date": "2022-02-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/623503564/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) peter maaskant, some rights reserved (CC BY-NC)",
+   "obs": 342390250,
+   "place": "Yakarinta - Wowetta, Surama, GY-UT, GY",
+   "date": "2026-02-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/479648279/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Black-spotted barbet",
   "url": "https://en.wikipedia.org/wiki/Black-spotted_barbet",
-  "revision": 1320607955,
+  "revision": 1380565724,
   "sections": [
    {
     "h": null,

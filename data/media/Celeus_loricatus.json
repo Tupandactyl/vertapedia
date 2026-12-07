@@ -1,10 +1,10 @@
 {
  "sci": "Celeus loricatus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 18088,
   "name": "Celeus loricatus",
-  "observations": 656,
+  "observations": 687,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Cinnamon_woodpecker",
   "common": "Cinnamon Woodpecker"
  },
@@ -50,6 +50,14 @@
    "date": "2016-05-14"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/221014161/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) stevedunbar, some rights reserved (CC BY-NC)",
+   "obs": 130004961,
+   "place": "Panama",
+   "date": "2022-07-18"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629320929/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Santi MD, some rights reserved (CC BY-NC)",
@@ -58,20 +66,12 @@
    "date": "2026-03-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/23542333/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/698636264/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Ken Chamberlain, some rights reserved (CC BY-NC)",
-   "obs": 15763659,
-   "place": "Pipeline Road approx Colon, Panama",
-   "date": "2015-02-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58253001/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ken Chamberlain, some rights reserved (CC BY-NC)",
-   "obs": 36812520,
-   "place": "Panama",
-   "date": "2019-12-15"
+   "attribution": "(c) pkondrashov, some rights reserved (CC BY-NC)",
+   "obs": 381798234,
+   "place": "Sendero La Chunga, Panama",
+   "date": "2017-03-26"
   }
  ],
  "wiki": {
@@ -161,16 +161,16 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7396783/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/23542333/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Peter Hollinger, some rights reserved (CC BY-NC), uploaded by Peter Hollinger",
-   "photo": 7396783
+   "attribution": "(c) Ken Chamberlain, some rights reserved (CC BY-NC), uploaded by Ken Chamberlain",
+   "photo": 23542333
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5970788/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/577099557/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) kha, some rights reserved (CC BY-NC), uploaded by kha",
-   "photo": 5970788
+   "attribution": "(c) Carlos Alejandro Rondon Camacho, some rights reserved (CC BY-NC), uploaded by Carlos Alejandro Rondon Camacho",
+   "photo": 577099557
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2638127/{size}.JPG",

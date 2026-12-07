@@ -1,10 +1,10 @@
 {
  "sci": "Pteruthius melanotis",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 15266,
   "name": "Pteruthius melanotis",
-  "observations": 198,
+  "observations": 209,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black-eared_shrike-babbler",
   "common": "Black-eared Shrike-Babbler"
  },
@@ -26,12 +26,20 @@
    "date": "2010-11-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/460701928/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/538369027/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) jervisy, some rights reserved (CC BY-NC)",
-   "obs": 256893134,
-   "place": null,
-   "date": "2024-12-12"
+   "attribution": "(c) Sohail Madan, some rights reserved (CC BY-NC)",
+   "obs": 298855115,
+   "place": "Roing 792110",
+   "date": "2023-05-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/287885872/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sourav Halder, some rights reserved (CC BY-NC)",
+   "obs": 166256536,
+   "place": "Mishmi Hills, 792110",
+   "date": "2023-05-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/321486945/{size}.jpeg",
@@ -42,22 +50,6 @@
    "date": "2023-09-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/538369027/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Sohail Madan, some rights reserved (CC BY-NC)",
-   "obs": 298855115,
-   "place": "Roing 792110",
-   "date": "2023-05-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/352704334/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) peterchristiaen, some rights reserved (CC BY-NC)",
-   "obs": 199960699,
-   "place": "Ban Luang, Chom Thong District, Chiang Mai, Thailand",
-   "date": "2024-02-19"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/480905922/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Ken Butler, some rights reserved (CC BY-NC)",
@@ -66,12 +58,20 @@
    "date": "2025-03-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/287885872/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/44930161/{size}.jpeg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "obs": 28807975,
+   "place": "Bukit Fraser, 49000 Bukit Fraser, Pahang, Malaysia",
+   "date": "2015-07-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/460701928/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Sourav Halder, some rights reserved (CC BY-NC)",
-   "obs": 166256536,
-   "place": "Mishmi Hills, 792110",
-   "date": "2023-05-23"
+   "attribution": "(c) jervisy, some rights reserved (CC BY-NC)",
+   "obs": 256893134,
+   "place": null,
+   "date": "2024-12-12"
   }
  ],
  "wiki": {

@@ -1,22 +1,14 @@
 {
  "sci": "Antrostomus carolinensis",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 199833,
   "name": "Antrostomus carolinensis",
-  "observations": 6017,
+  "observations": 6071,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Chuck-will's-widow",
   "common": "Chuck-will's-widow"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/217108557/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) John Serrao, some rights reserved (CC BY-NC)",
-   "obs": 127859526,
-   "place": "Victoria Gardens, DeLand, FL 32724, USA",
-   "date": "2021-06-05"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/660720857/{size}.jpg",
    "license": "cc-by",
@@ -24,6 +16,14 @@
    "obs": 362020379,
    "place": "Missouri, US",
    "date": "2026-05-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/217108557/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) John Serrao, some rights reserved (CC BY-NC)",
+   "obs": 127859526,
+   "place": "Victoria Gardens, DeLand, FL 32724, USA",
+   "date": "2021-06-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/313584795/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Chuck-will's-widow",
   "url": "https://en.wikipedia.org/wiki/Chuck-will%27s-widow",
-  "revision": 1360622342,
+  "revision": 1380714618,
   "sections": [
    {
     "h": null,

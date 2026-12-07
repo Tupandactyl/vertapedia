@@ -1,14 +1,22 @@
 {
  "sci": "Pachycephala melanura",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 7912,
   "name": "Pachycephala melanura",
-  "observations": 68,
+  "observations": 72,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Mangrove_golden_whistler",
   "common": "Black-tailed Whistler"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/755207491/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Peter de Jongh, some rights reserved (CC BY-NC)",
+   "obs": 410610051,
+   "place": "East Point, NT, AU",
+   "date": "2026-08-23"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348357219/{size}.jpeg",
    "license": "cc-by-nc",
@@ -34,14 +42,6 @@
    "date": "2010-09-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/603242959/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Keith Morris, some rights reserved (CC BY-NC)",
-   "obs": 332404509,
-   "place": "Roebuck WA 6725, Australia",
-   "date": "2019-09-02"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/85061181/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
@@ -50,20 +50,20 @@
    "date": "2012-08-18"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/603242959/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Keith Morris, some rights reserved (CC BY-NC)",
+   "obs": 332404509,
+   "place": "Roebuck WA 6725, Australia",
+   "date": "2019-09-02"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/231844310/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Mark Clarke, some rights reserved (CC BY-NC)",
    "obs": 135889949,
    "place": "Torres, QLD, Australia",
    "date": "2019-12-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/443914998/{size}.png",
-   "license": "cc-by-nc",
-   "attribution": "(c) jakeh2022, some rights reserved (CC BY-NC)",
-   "obs": 248444302,
-   "place": "Dampier Creek, Western Australia 6725, Australia",
-   "date": "2022-01-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/236680170/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Mangrove golden whistler",
   "url": "https://en.wikipedia.org/wiki/Mangrove_golden_whistler",
-  "revision": 1371171892,
+  "revision": 1388847194,
   "sections": [
    {
     "h": null,

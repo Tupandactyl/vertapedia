@@ -1,6 +1,6 @@
 {
  "sci": "Myzomela irianawidodoae",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 786002,
   "name": "Myzomela irianawidodoae",
@@ -42,6 +42,14 @@
    "date": "2025-06-16"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/739345418/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) stevefirth, some rights reserved (CC BY)",
+   "obs": 402723231,
+   "place": "Rote Ndao Regency, East Nusa Tenggara, Indonesia",
+   "date": "2026-08-20"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446687656/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Scott Bowers, some rights reserved (CC BY-NC)",
@@ -66,16 +74,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/299747033/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Marsel Adu, some rights reserved (CC BY-NC), uploaded by Marsel Adu",
-   "photo": 299747033
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/739345418/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) stevefirth, some rights reserved (CC BY)",
+   "photo": 739345418
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/299747066/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Marsel Adu, some rights reserved (CC BY-NC), uploaded by Marsel Adu",
-   "photo": 299747066
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/577607055/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved, uploaded by James Eaton",
+   "photo": 577607055
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/424731730/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved, uploaded by James Eaton",
+   "photo": 424731730
   }
  ]
 }

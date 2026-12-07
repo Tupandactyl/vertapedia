@@ -1,22 +1,14 @@
 {
  "sci": "Melanerpes striatus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 18180,
   "name": "Melanerpes striatus",
-  "observations": 1332,
+  "observations": 1372,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Hispaniolan_woodpecker",
   "common": "Hispaniolan Woodpecker"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31031246/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) marcelo_allende, some rights reserved (CC BY-NC)",
-   "obs": 20099697,
-   "place": "Bávaro, 23000, República Dominicana",
-   "date": "2018-01-17"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/625478564/{size}.jpg",
    "license": "cc-by-nc",
@@ -34,6 +26,14 @@
    "date": "2024-05-11"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31031246/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) marcelo_allende, some rights reserved (CC BY-NC)",
+   "obs": 20099697,
+   "place": "Bávaro, 23000, República Dominicana",
+   "date": "2018-01-17"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/600119703/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) bob15noble, some rights reserved (CC BY-NC)",
@@ -42,12 +42,12 @@
    "date": "2015-02-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351055242/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Aitor, some rights reserved (CC BY)",
-   "obs": 199100418,
-   "place": "DYE FORE, Villa Hermosa, La Romana, DO",
-   "date": "2024-02-11"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761384801/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gonzalo Giribet, some rights reserved (CC BY-NC)",
+   "obs": 413662115,
+   "place": "El Callejon De La Loma, 57000 Cabarete, Dominican Republic",
+   "date": "2024-07-20"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/353991891/{size}.jpeg",
@@ -58,20 +58,20 @@
    "date": "2024-02-27"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351055242/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Aitor, some rights reserved (CC BY)",
+   "obs": 199100418,
+   "place": "DYE FORE, Villa Hermosa, La Romana, DO",
+   "date": "2024-02-11"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/287897062/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) thaven, some rights reserved (CC BY-NC)",
    "obs": 166259928,
    "place": "Punta Cana",
    "date": "2023-06-08"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45746403/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Franklin Howley-Dumit Serulle, some rights reserved (CC BY-NC)",
-   "obs": 29315310,
-   "place": "Las Terrenas, Las Terrenas, Samaná, DO",
-   "date": "2019-07-21"
   }
  ],
  "wiki": {

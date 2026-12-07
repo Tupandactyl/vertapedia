@@ -1,14 +1,22 @@
 {
  "sci": "Rhipidura albolimbata",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 8157,
   "name": "Rhipidura albolimbata",
-  "observations": 67,
+  "observations": 68,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Friendly_fantail",
   "common": "Friendly Fantail"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/739168057/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) leonid63, some rights reserved (CC BY-NC)",
+   "obs": 402633333,
+   "place": "Enga, PG",
+   "date": "2026-09-22"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/702594611/{size}.jpg",
    "license": "cc-by",
@@ -42,14 +50,6 @@
    "date": "2022-08-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701931692/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) avocat, some rights reserved (CC BY)",
-   "obs": 383509902,
-   "place": "Tambul District, Western Highlands Province, Papua New Guinea",
-   "date": "2026-06-13"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/400634382/{size}.jpeg",
    "license": "cc-by-sa",
    "attribution": "(c) Micha Baum, some rights reserved (CC BY-SA)",
@@ -66,18 +66,18 @@
    "date": "2012-08-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336445601/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701931692/{size}.jpg",
    "license": "cc-by",
-   "attribution": "(c) Jay Pruett, some rights reserved (CC BY)",
-   "obs": 191741124,
-   "place": "Kumul Lodge, Highlands Hwy, Papua New Guinea",
-   "date": "2017-07-19"
+   "attribution": "(c) avocat, some rights reserved (CC BY)",
+   "obs": 383509902,
+   "place": "Tambul District, Western Highlands Province, Papua New Guinea",
+   "date": "2026-06-13"
   }
  ],
  "wiki": {
   "title": "Friendly fantail",
   "url": "https://en.wikipedia.org/wiki/Friendly_fantail",
-  "revision": 1343649106,
+  "revision": 1380703429,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Loriculus exilis",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 18966,
   "name": "Loriculus exilis",
-  "observations": 33,
+  "observations": 37,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Pygmy_hanging_parrot",
   "common": "Pygmy Hanging-Parrot"
  },
@@ -50,6 +50,14 @@
    "date": "2025-05-18"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/750959014/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 408521330,
+   "place": "Sulawesi Utara, ID",
+   "date": "2026-10-02"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/171308195/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Phil Benstead, some rights reserved (CC BY-NC)",
@@ -64,20 +72,12 @@
    "obs": 368582272,
    "place": "Sulawesi Selatan, ID",
    "date": "2024-09-05"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/395560720/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Fadzrun, some rights reserved (CC BY-NC)",
-   "obs": 223258921,
-   "place": "Sulawesi Utara, ID",
-   "date": "2024-06-09"
   }
  ],
  "wiki": {
   "title": "Pygmy hanging parrot",
   "url": "https://en.wikipedia.org/wiki/Pygmy_hanging_parrot",
-  "revision": 1356117230,
+  "revision": 1381882290,
   "sections": [
    {
     "h": null,
@@ -166,7 +166,7 @@
      "However, Loriculus exilis has a suspected decreasing population trend due to habitat degradation and trapping. Newer data shows that Sulawesi, Buton and Kabaena Islands’ forests are becoming increasingly fragmented, which may cause important stressors in this birds population growth over time.",
      "The species is listed under Appendix II of CITES (Convention on International Trade in Endangered Species) meaning they are not in imminent danger but may be at risk of becoming so if its international trade is not strictly regulated.",
      "Due to their crypticity, rarity and small size, many population variables remain unknown, such as number of mature individuals versus reared young and number of subpopulations. Thus, conservation actions proposed include population surveys, monitoring at key sites, protection of primary lowland forest, and the use of remote sensing to track habitat loss. This can help update Loriculus exilis' conservation status, and increase local legislation and awareness programs.",
-     "Although more knowledge about this species is valuable, it is important to keep in mind challenges that are associated with conducting studies on it. In fact, in captivity, due to their high energetic lifestyle and specific dietary needs, they were found to refuse to eat food and hum themselves out within hours. Finding solutions to these hurdles, might be challenging but are crucial if we want to learn more about their physiological needs and responses."
+     "In captivity, due to their high energetic lifestyle and specific dietary needs, they were found to refuse to eat food and hum themselves out within hours."
     ]
    }
   ]

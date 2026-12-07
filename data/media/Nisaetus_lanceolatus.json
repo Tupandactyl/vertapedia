@@ -1,10 +1,10 @@
 {
  "sci": "Nisaetus lanceolatus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 73102,
   "name": "Nisaetus lanceolatus",
-  "observations": 84,
+  "observations": 90,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Sulawesi_hawk-eagle",
   "common": "Sulawesi Hawk-Eagle"
  },
@@ -26,14 +26,6 @@
    "date": "2017-03-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/419153437/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) abcdefgewing, some rights reserved (CC BY-NC)",
-   "obs": 235670882,
-   "place": "Bolaang Mongondow, ID-SW, ID",
-   "date": "2024-07-26"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/417986417/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
@@ -42,20 +34,12 @@
    "date": "2024-07-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/664163662/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/419153437/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Naturevolution, some rights reserved (CC BY-NC)",
-   "obs": 363831812,
-   "place": "Sombori",
-   "date": "2025-04-25"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568488994/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Charley Hesse, some rights reserved (CC BY-NC)",
-   "obs": 314735850,
-   "place": "Poso Regency, Central Sulawesi, Indonesia",
-   "date": "2025-09-14"
+   "attribution": "(c) abcdefgewing, some rights reserved (CC BY-NC)",
+   "obs": 235670882,
+   "place": "Bolaang Mongondow, ID-SW, ID",
+   "date": "2024-07-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345172505/{size}.jpg",
@@ -66,18 +50,34 @@
    "date": "2023-11-04"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568488994/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Charley Hesse, some rights reserved (CC BY-NC)",
+   "obs": 314735850,
+   "place": "Poso Regency, Central Sulawesi, Indonesia",
+   "date": "2025-09-14"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585182717/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Wich’yanan (Jay) Limparungpatthanakij, some rights reserved (CC BY-NC)",
    "obs": 323410315,
    "place": "Maros Regency, South Sulawesi, อินโดนีเซีย",
    "date": "2025-10-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/664163662/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Naturevolution, some rights reserved (CC BY-NC)",
+   "obs": 363831812,
+   "place": "Sombori",
+   "date": "2025-04-25"
   }
  ],
  "wiki": {
   "title": "Sulawesi hawk-eagle",
   "url": "https://en.wikipedia.org/wiki/Sulawesi_hawk-eagle",
-  "revision": 1315229127,
+  "revision": 1385827844,
   "sections": [
    {
     "h": null,

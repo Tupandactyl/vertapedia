@@ -1,10 +1,10 @@
 {
  "sci": "Eurostopodus argus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 19554,
   "name": "Eurostopodus argus",
-  "observations": 219,
+  "observations": 231,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Spotted_nightjar",
   "common": "Spotted Nightjar"
  },
@@ -26,20 +26,20 @@
    "date": "2023-09-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/262719885/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Daniel Markos, some rights reserved (CC BY-NC)",
-   "obs": 152202956,
-   "place": "South Australia, AU",
-   "date": "2023-03-25"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/108265325/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Snow Dennis, some rights reserved (CC BY-NC)",
    "obs": 67067704,
    "place": "Hartley SA 5255, Australia",
    "date": "2016-07-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/262719885/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Markos, some rights reserved (CC BY-NC)",
+   "obs": 152202956,
+   "place": "South Australia, AU",
+   "date": "2023-03-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/591513904/{size}.jpg",
@@ -50,14 +50,6 @@
    "date": "2022-05-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/293576352/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Dave Kuchel, some rights reserved (CC BY-NC)",
-   "obs": 169339944,
-   "place": "Monarto Farm SA 5254, Australia",
-   "date": "2023-06-25"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250765201/{size}.jpeg",
    "license": "cc0",
    "attribution": "no rights reserved",
@@ -66,18 +58,26 @@
    "date": "2023-01-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/266742619/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Sam Gordon, some rights reserved (CC BY-NC-SA)",
-   "obs": 154379008,
-   "place": "Billiatt SA 5311, Australia",
-   "date": "2022-05-11"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/293576352/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dave Kuchel, some rights reserved (CC BY-NC)",
+   "obs": 169339944,
+   "place": "Monarto Farm SA 5254, Australia",
+   "date": "2023-06-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/746762420/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Kjell Hensen, some rights reserved (CC BY-NC)",
+   "obs": 406454106,
+   "place": "Gulf, AU-NT, AU",
+   "date": "2024-11-15"
   }
  ],
  "wiki": {
   "title": "Spotted nightjar",
   "url": "https://en.wikipedia.org/wiki/Spotted_nightjar",
-  "revision": 1375668481,
+  "revision": 1379752572,
   "sections": [
    {
     "h": null,

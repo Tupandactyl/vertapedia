@@ -1,10 +1,10 @@
 {
  "sci": "Oriolus brachyrynchus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 558514,
   "name": "Oriolus brachyrynchus",
-  "observations": 163,
+  "observations": 166,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Western_oriole",
   "common": "Western Black-headed Oriole"
  },
@@ -16,6 +16,14 @@
    "obs": 139653469,
    "place": "Buhaguzi, Uganda ",
    "date": "2022-09-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/452059988/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) DavidLarson, some rights reserved (CC BY-NC)",
+   "obs": 252521076,
+   "place": "Kakum National Park, R82, Ghana",
+   "date": "2024-10-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/655587360/{size}.jpg",
@@ -34,30 +42,6 @@
    "date": "2025-02-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/452059988/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) DavidLarson, some rights reserved (CC BY-NC)",
-   "obs": 252521076,
-   "place": "Kakum National Park, R82, Ghana",
-   "date": "2024-10-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250422667/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) mlanguy, some rights reserved (CC BY-NC)",
-   "obs": 145752545,
-   "place": "Suakoko, Liberia",
-   "date": "2022-12-30"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335930742/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) thierry_aebischer_chinko, some rights reserved (CC BY-NC)",
-   "obs": 191484314,
-   "place": "Rafai, Central African Republic",
-   "date": "2015-05-16"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8761968/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Thomas Schreiter, some rights reserved (CC BY-NC)",
@@ -66,18 +50,34 @@
    "date": "2013-11-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/123859334/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/512952059/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) mlanguy, some rights reserved (CC BY-NC)",
-   "obs": 75690038,
-   "place": "Nimba, Liberia",
-   "date": "2021-04-10"
+   "attribution": "(c) augustofaustino, some rights reserved (CC BY-NC)",
+   "obs": 285380296,
+   "place": "Lola, Guiné",
+   "date": "2018-11-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/594326095/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) medgull, some rights reserved (CC BY-NC)",
+   "obs": 328026085,
+   "place": "Kakum National Park, R82, Ghana",
+   "date": "2024-03-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/148025076/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC)",
+   "obs": 89623956,
+   "place": "Kiruhura, Uganda",
+   "date": "2021-07-20"
   }
  ],
  "wiki": {
   "title": "Western oriole",
   "url": "https://en.wikipedia.org/wiki/Western_oriole",
-  "revision": 1315246748,
+  "revision": 1387249807,
   "sections": [
    {
     "h": null,

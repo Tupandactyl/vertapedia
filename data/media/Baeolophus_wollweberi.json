@@ -1,10 +1,10 @@
 {
  "sci": "Baeolophus wollweberi",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 13630,
   "name": "Baeolophus wollweberi",
-  "observations": 3440,
+  "observations": 3548,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Bridled_titmouse",
   "common": "Bridled Titmouse"
  },
@@ -42,6 +42,14 @@
    "date": "2019-07-28"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/433186262/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) uzun, some rights reserved (CC BY-NC)",
+   "obs": 242965139,
+   "place": "Madera Canyon, AZ, USA",
+   "date": "2024-09-17"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/648843980/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Kai Joaquin, some rights reserved (CC BY-NC)",
@@ -50,34 +58,26 @@
    "date": "2026-04-21"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30857298/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Secretaría de Medio Ambiente y Ordenamiento Territorial, some rights reserved (CC BY-NC)",
+   "obs": 19992619,
+   "place": "ANP Cuenca La Esperanza",
+   "date": "2016-11-30"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598584614/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Matt Felperin, some rights reserved (CC BY)",
    "obs": 330137724,
    "place": "Coronado National Forest, Nogales, AZ, US",
    "date": "2025-07-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205044923/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Cin-Ty Lee, some rights reserved (CC BY-NC)",
-   "obs": 121184837,
-   "place": "Coronado National Forest, Hereford, AZ, US",
-   "date": "2022-06-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/176811445/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) terence zahner, some rights reserved (CC BY-NC)",
-   "obs": 105386438,
-   "place": "Cornville, AZ 86325, USA",
-   "date": "2022-01-08"
   }
  ],
  "wiki": {
   "title": "Bridled titmouse",
   "url": "https://en.wikipedia.org/wiki/Bridled_titmouse",
-  "revision": 1366449373,
+  "revision": 1380449300,
   "sections": [
    {
     "h": null,
@@ -102,7 +102,7 @@
     "h": "Description",
     "level": 2,
     "paras": [
-     "The bridled titmouse is about 10 cm (3.9 in) long and weighs about 10 g (0.35 oz). It is a small bird with a distinct crest. The sexes have the same plumage. Adults of the nominate subspecies B. w. wollweberi have a black crown and crest with a large deep gray central patch. The have a black line through the eye that continues as an arc behind the ear coverts on an otherwise white face. The sides of their neck are white. Their chin and throat are black and just connect to the base of the black arc. Their upperparts, wings, and tail are deep olive gray with a thin black line separating the hindneck and upper back; the olive gray becomes more olive to the rear. Their breast is pale olive gray that becomes pale olive buffy on the belly and undertail coverts. They have a dark brown iris, a black bill, and bluish gray legs and feet. Juveniles have a grayish throat and a paler iris than adults.",
+     "The bridled titmouse is about 10 cm (3.9 in) long and weighs about 10 g (0.35 oz). It is a small bird with a distinct crest. The sexes have the same plumage. Adults of the nominate subspecies B. w. wollweberi have a black crown and crest with a large deep gray central patch. They have a black line through the eye that continues as an arc behind the ear coverts on an otherwise white face. The sides of their neck are white. Their chin and throat are black and just connect to the base of the black arc. Their upperparts, wings, and tail are deep olive gray with a thin black line separating the hindneck and upper back; the olive gray becomes more olive to the rear. Their breast is pale olive gray that becomes pale olive buffy on the belly and undertail coverts. They have a dark brown iris, a black bill, and bluish gray legs and feet. Juveniles have a grayish throat and a paler iris than adults.",
      "Subspecies B. w. vandevenderi has a grayish green rump, a wide wash of smoke gray across the breast and flanks, and a whiter belly than the nominate. B. w. phillipsi has a greenish yellow rump, a paler breast with less gray than vandevenderi, and a yellow wash on the belly. B. w. caliginosus is darker and has more olive upperparts than the nominate. The black stripes on its face are wider than the nominate's."
     ]
    },

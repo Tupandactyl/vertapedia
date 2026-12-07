@@ -1,10 +1,10 @@
 {
  "sci": "Melanerpes erythrocephalus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 18204,
   "name": "Melanerpes erythrocephalus",
-  "observations": 36297,
+  "observations": 37070,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Red-headed_woodpecker",
   "common": "Red-headed Woodpecker"
  },
@@ -42,6 +42,22 @@
    "date": "2009-07-15"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/108459054/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) VoxClara, some rights reserved (CC BY-NC)",
+   "obs": 67170838,
+   "place": "Ontario, CA",
+   "date": "2020-05-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/232641738/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Pierrette, some rights reserved (CC BY-NC)",
+   "obs": 136324881,
+   "place": "Comté de Gloucester, NB, Canada",
+   "date": "2022-09-23"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/152956497/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Andrew Harrington, some rights reserved (CC BY-NC)",
@@ -56,28 +72,12 @@
    "obs": 31050786,
    "place": "Virginia, US",
    "date": "2019-08-17"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/108459054/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) VoxClara, some rights reserved (CC BY-NC)",
-   "obs": 67170838,
-   "place": "Ontario, CA",
-   "date": "2020-05-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5530511/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Gordon Karre, some rights reserved (CC BY-NC)",
-   "obs": 4579237,
-   "place": "Santa Cruz County, AZ, USA",
-   "date": "2016-05-19"
   }
  ],
  "wiki": {
   "title": "Red-headed woodpecker",
   "url": "https://en.wikipedia.org/wiki/Red-headed_woodpecker",
-  "revision": 1374057288,
+  "revision": 1386483111,
   "sections": [
    {
     "h": null,
@@ -98,7 +98,7 @@
     "h": "Description",
     "level": 2,
     "paras": [
-     "Adults are distinctly tricolored, with a black back and tail, a white belly and rump, and a red head and neck. The wings are black with white secondary remiges. Adult males and females are identical in plumage. Juveniles have similar markings, but their heads are grey. Red-headed woodpeckers are entirely crimson above their shoulders.",
+     "Adults are distinctly tricolored, with a black back and tail, a white belly and rump, and a red head and neck. The wings are black with white secondary flight feathers. A triangular patch of white, sometimes called a \"saddle\" or \"backpack\", is visible on the lower back when perched with its wing folded. Adult males and females are identical in plumage. Juveniles have similar markings to adults, but their heads are grey. Red-headed woodpeckers are entirely crimson above their shoulders.",
      "These are mid-sized woodpeckers. Both sexes measure from 19 to 25 cm (7.5 to 9.8 in) in length, with a wingspan of 42.5 cm (16.7 in). They weigh from 56 to 97 g (2.0 to 3.4 oz), with an average of 76 g (2.7 oz). Each wing measures 12.7–15 cm (5.0–5.9 in); the tail measures 6.6–8.5 cm (2.6–3.3 in), the bill measures 2.1–3 cm (0.83–1.18 in) and the tarsus measures 1.9–2.5 cm (0.75–0.98 in). The maximum longevity in the wild is 9.9 years.",
      "This species gives a tchur-tchur call or a drum on its territory."
     ]
@@ -133,7 +133,7 @@
     "h": "Migration",
     "level": 3,
     "paras": [
-     "By late October, northern birds begin to migrate to the southern parts of the range to overwinter. Due to global warming, overwintering ranges have shifted further North. Some red-headed woodpeckers have recently been observed in northern parts of Wisconsin where they typically don't overwinter. Most will return to their breeding range by late April. Southern birds may not migrate."
+     "By late October, northern birds typically begin to migrate to the southern parts of the range to overwinter. The overwintering range of this species has expanded further north, likely a result of climate change. Red-headed woodpeckers have recently been observed in northern parts of Wisconsin during winter, despite this not being considered typical for the species. Migrating birds typically return to their breeding range by late April. Southern birds are less likely to migrate when compared to their northern counterparts."
     ]
    },
    {
@@ -156,16 +156,16 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593038831/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Pierrette, some rights reserved (CC BY-NC), uploaded by Pierrette",
-   "photo": 593038831
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/232699/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
    "photo": 232699
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593038831/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Pierrette, some rights reserved (CC BY-NC), uploaded by Pierrette",
+   "photo": 593038831
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/699810074/{size}.jpg",

@@ -1,10 +1,10 @@
 {
  "sci": "Gymnasio nudipes",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 1289585,
   "name": "Gymnasio nudipes",
-  "observations": 195,
+  "observations": 207,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Puerto_Rican_owl",
   "common": "Puerto Rican Owl"
  },
@@ -34,20 +34,20 @@
    "date": "2023-09-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345310443/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Luis Agosto, some rights reserved (CC BY-NC)",
-   "obs": 196174945,
-   "place": "Río Piedras, San Juan, Puerto Rico",
-   "date": "2023-12-27"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/399689067/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Stephen G Dowlan, some rights reserved (CC BY-NC)",
    "obs": 225435099,
    "place": "Caín Alto, San Germán 00683, Puerto Rico",
    "date": "2022-03-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345310443/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Luis Agosto, some rights reserved (CC BY-NC)",
+   "obs": 196174945,
+   "place": "Río Piedras, San Juan, Puerto Rico",
+   "date": "2023-12-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/457154842/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Puerto Rican owl",
   "url": "https://en.wikipedia.org/wiki/Puerto_Rican_owl",
-  "revision": 1316377812,
+  "revision": 1385813098,
   "sections": [
    {
     "h": null,
@@ -153,22 +153,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/123814092/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) kevin_ramos, some rights reserved (CC BY-NC)",
-   "photo": 123814092
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/457154842/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA), uploaded by Thibaud Aronson",
+   "photo": 457154842
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/129120039/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244315733/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) andres lesseur, some rights reserved (CC BY-NC), uploaded by andres lesseur",
-   "photo": 129120039
+   "attribution": "(c) guyincognito, some rights reserved (CC BY-NC), uploaded by guyincognito",
+   "photo": 244315733
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/131624063/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Wes Gapp, some rights reserved (CC BY), uploaded by Wes Gapp",
-   "photo": 131624063
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/437337579/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Giovanny Vargas, some rights reserved (CC BY-NC), uploaded by Giovanny Vargas",
+   "photo": 437337579
   }
  ]
 }

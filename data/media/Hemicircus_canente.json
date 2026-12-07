@@ -1,10 +1,10 @@
 {
  "sci": "Hemicircus canente",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 18481,
   "name": "Hemicircus canente",
-  "observations": 414,
+  "observations": 432,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Heart-spotted_woodpecker",
   "common": "Heart-spotted Woodpecker"
  },
@@ -26,6 +26,14 @@
    "date": "2025-01-04"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346130360/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Soumendra Mukhopadhyay, some rights reserved (CC BY-NC)",
+   "obs": 196639509,
+   "place": "Karnala Bird Sanctuary, NH 66, Karnala, Navi Mumbai, Maharashtra 410221, India",
+   "date": "2024-01-13"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170600320/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Avinash Bhagat, some rights reserved (CC BY-NC)",
@@ -42,20 +50,20 @@
    "date": "2022-03-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346130360/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Soumendra Mukhopadhyay, some rights reserved (CC BY-NC)",
-   "obs": 196639509,
-   "place": "Karnala Bird Sanctuary, NH 66, Karnala, Navi Mumbai, Maharashtra 410221, India",
-   "date": "2024-01-13"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/481746759/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Alen Alex Pathisseril, some rights reserved (CC BY-NC)",
+   "license": "cc-by",
+   "attribution": "(c) Alen Alex Pathisseril, some rights reserved (CC BY)",
    "obs": 268033495,
    "place": "Kerala, India",
    "date": "2025-04-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/672673399/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Alen Alex Pathisseril, some rights reserved (CC BY)",
+   "obs": 368300383,
+   "place": "6WWC+2X2 Adavi Eco Tourism Thannithodu, Konni - Thannithodu Road, Thannithodu, Kerala 689699, India",
+   "date": "2026-04-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469071387/{size}.jpeg",
@@ -64,20 +72,12 @@
    "obs": 261131509,
    "place": "Kerala, India",
    "date": "2025-02-09"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/362479154/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Renjith Jacob Mathews, some rights reserved (CC BY)",
-   "obs": 205033782,
-   "place": "XR4M+9HC, Idukki, Kerala 685581, India",
-   "date": "2024-03-28"
   }
  ],
  "wiki": {
   "title": "Heart-spotted woodpecker",
   "url": "https://en.wikipedia.org/wiki/Heart-spotted_woodpecker",
-  "revision": 1314924340,
+  "revision": 1384014089,
   "sections": [
    {
     "h": null,
@@ -112,14 +112,6 @@
     "level": 2,
     "paras": [
      "These woodpeckers forage in pairs, sometimes joining mixed-species foraging flocks. They fly from tree to tree in a sharply bounding flight giving a head-heavy appearance. They forage on thin branches and call often. They feed mainly on insects under bark but have been known to peck the pods of Cassia fistula to obtain insect larvae. The calls include a sharp twee-twee-twee (duet call) sometimes leading to a trill of several notes, a nasal ki-yeew and repeated su-sie calls. They drum infrequently during the breeding season, mainly during winter and before the Monsoons. The nest is bored in a dead branch with a narrow 3 to 4 cm diameter opening and the tunnel going down obliquely about 20 cm before widening into a chamber. Nests may sometimes be built in fence posts. The usual clutch is two or three eggs, which are unmarked white. Ticks of the species Haemaphysalis spinigera have been noted on these birds."
-    ]
-   },
-   {
-    "h": "Other sources",
-    "level": 2,
-    "paras": [
-     "Menon, G.K. (1985) On the source of 'resin' in the plumage of heart spotted woodpecker, Hemicircus canente. Pavo 23(1&2), 107–109.",
-     "Neelakantan, K.K. (1965) The nesting of the Heartspotted Woodpecker. Newsletter for Birdwatchers .   5(3), 6–8."
     ]
    }
   ]

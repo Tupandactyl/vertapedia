@@ -1,10 +1,10 @@
 {
  "sci": "Ninox scutulata",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 204550,
   "name": "Ninox scutulata",
-  "observations": 1550,
+  "observations": 1608,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Brown_hawk-owl",
   "common": "Brown Boobook"
  },
@@ -18,12 +18,28 @@
    "date": "2026-04-12"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346851751/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) rakshithgowdahn, some rights reserved (CC BY-NC)",
+   "obs": 196997142,
+   "place": "7XPF+FMX, Chandrabani, Mehu Wala Mafi, Dehradun, Uttarakhand 248007, India",
+   "date": "2023-01-22"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/634731836/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Michael and Nancy van der Poorten, some rights reserved (CC BY-NC)",
    "obs": 348063151,
    "place": "Bandarakoswatte, Sri Lanka",
    "date": "2017-06-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579285863/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Renhart Jemi, some rights reserved (CC BY-NC)",
+   "obs": 320399133,
+   "place": "Tumbang Manjul, Seruyan Hulu, Kabupaten Seruyan, Kalimantan Tengah, Indonesia",
+   "date": "2025-10-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/319582183/{size}.jpg",
@@ -42,14 +58,6 @@
    "date": "2020-04-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/367315398/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Tristan Jobin, some rights reserved (CC BY)",
-   "obs": 207649340,
-   "place": "Zhemgang District, Bhutan",
-   "date": "2024-03-25"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/626014623/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Sila Viriyautsahakul, some rights reserved (CC BY-NC)",
@@ -58,20 +66,12 @@
    "date": "2026-03-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/559273537/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Matthew Jeanes, some rights reserved (CC BY-NC)",
-   "obs": 309899054,
-   "place": "Bukit Batok, Singapore",
-   "date": "2025-08-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/359243494/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Niran Anurakpongsathorn, some rights reserved (CC BY-NC)",
-   "obs": 203335719,
-   "place": "137 หมู่ที่ 1 Tambon Pa Yup Nai, Amphoe Wang Chan, Chang Wat Rayong 21210, Thailand",
-   "date": "2024-03-21"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/367315398/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Tristan Jobin, some rights reserved (CC BY)",
+   "obs": 207649340,
+   "place": "Zhemgang District, Bhutan",
+   "date": "2024-03-25"
   }
  ],
  "wiki": {

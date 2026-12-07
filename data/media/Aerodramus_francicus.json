@@ -1,10 +1,10 @@
 {
  "sci": "Aerodramus francicus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 144608,
   "name": "Aerodramus francicus",
-  "observations": 190,
+  "observations": 200,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Mascarene_swiftlet",
   "common": "Mascarene Swiftlet"
  },
@@ -18,14 +18,6 @@
    "date": "2023-11-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/429220422/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) antoine_baglan, some rights reserved (CC BY-NC)",
-   "obs": 240879418,
-   "place": "Entre-Deux 97414, La Réunion",
-   "date": "2024-08-29"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/173209994/{size}.jpeg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) Nuno Veríssimo P., some rights reserved (CC BY-NC-SA)",
@@ -34,11 +26,11 @@
    "date": "2020-02-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/426450195/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Matteo Bellucci, some rights reserved (CC BY)",
-   "obs": 239458884,
-   "place": "Saint-Denis 97400, La Réunion",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/429220422/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) antoine_baglan, some rights reserved (CC BY-NC)",
+   "obs": 240879418,
+   "place": "Entre-Deux 97414, La Réunion",
    "date": "2024-08-29"
   },
   {
@@ -50,6 +42,14 @@
    "date": "2025-04-17"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/426450195/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Matteo Bellucci, some rights reserved (CC BY)",
+   "obs": 239458884,
+   "place": "Saint-Denis 97400, La Réunion",
+   "date": "2024-08-29"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/695908581/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) max_hof_mann, some rights reserved (CC BY-NC)",
@@ -58,20 +58,20 @@
    "date": "2026-06-23"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/409854076/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) mylenevitry, some rights reserved (CC BY-NC)",
+   "obs": 230808347,
+   "place": "Canton de Saint-Joseph, Saint-Joseph 97480, La Réunion",
+   "date": "2024-07-21"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/437001894/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Matteo Bellucci, some rights reserved (CC BY)",
    "obs": 244947683,
    "place": "La trinité, Saint-Denis 97400, La Réunion",
    "date": "2024-09-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444982097/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ry Beaver, some rights reserved (CC BY-NC)",
-   "obs": 248978159,
-   "place": "Mauritius",
-   "date": "2024-09-16"
   }
  ],
  "wiki": {

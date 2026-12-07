@@ -1,22 +1,14 @@
 {
  "sci": "Piculus callopterus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 17705,
   "name": "Piculus callopterus",
-  "observations": 60,
+  "observations": 66,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Stripe-cheeked_woodpecker",
   "common": "Stripe-cheeked Woodpecker"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/618535834/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Guy Babineau, some rights reserved (CC BY)",
-   "obs": 339954159,
-   "place": "Los Altos de Cerro Azul, Panamá, Provincia de Panamá, Panama",
-   "date": "2026-02-14"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/175542467/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 104725451,
    "place": "Chagres National Park, Panamá, PA",
    "date": "2021-12-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/618535834/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Guy Babineau, some rights reserved (CC BY)",
+   "obs": 339954159,
+   "place": "Los Altos de Cerro Azul, Panamá, Provincia de Panamá, Panama",
+   "date": "2026-02-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/695431382/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Stripe-cheeked woodpecker",
   "url": "https://en.wikipedia.org/wiki/Stripe-cheeked_woodpecker",
-  "revision": 1315213807,
+  "revision": 1379921259,
   "sections": [
    {
     "h": null,

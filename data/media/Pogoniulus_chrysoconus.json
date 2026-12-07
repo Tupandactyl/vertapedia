@@ -1,14 +1,22 @@
 {
  "sci": "Pogoniulus chrysoconus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 117062,
   "name": "Pogoniulus chrysoconus",
-  "observations": 717,
+  "observations": 745,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Yellow-fronted_tinkerbird",
   "common": "Yellow-fronted Tinkerbird"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767634266/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sam Schaack, some rights reserved (CC BY-NC)",
+   "obs": 416789055,
+   "place": "Kombo Central, The Gambia",
+   "date": "2026-11-15"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/744740687/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,14 +32,6 @@
    "obs": 192795028,
    "place": "Kruger National Park, MP, ZA",
    "date": "2023-11-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/51445294/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Andy Frank, some rights reserved (CC BY-NC)",
-   "obs": 32784944,
-   "place": "Hoima, UG",
-   "date": "2019-06-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/115082742/{size}.jpg",
@@ -50,6 +50,14 @@
    "date": "2025-04-20"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/51445294/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Andy Frank, some rights reserved (CC BY-NC)",
+   "obs": 32784944,
+   "place": "Hoima, UG",
+   "date": "2019-06-13"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/145431869/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) manatok, some rights reserved (CC BY-NC)",
@@ -64,20 +72,12 @@
    "obs": 200151784,
    "place": "Bojanala Platinum District Municipality, South Africa",
    "date": "2024-02-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/618982996/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Dale Kristensen, some rights reserved (CC BY-NC)",
-   "obs": 340169279,
-   "place": "Kruger National Park, South Africa",
-   "date": "2026-02-20"
   }
  ],
  "wiki": {
   "title": "Yellow-fronted tinkerbird",
   "url": "https://en.wikipedia.org/wiki/Yellow-fronted_tinkerbird",
-  "revision": 1377433158,
+  "revision": 1385828025,
   "sections": [
    {
     "h": null,

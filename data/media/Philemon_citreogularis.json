@@ -1,10 +1,10 @@
 {
  "sci": "Philemon citreogularis",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 603527,
   "name": "Philemon citreogularis",
-  "observations": 4065,
+  "observations": 4336,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Little_friarbird",
   "common": "Little Friarbird"
  },
@@ -16,6 +16,14 @@
    "obs": 151902791,
    "place": "Ferry St, Kangaroo Point, QLD, AU",
    "date": "2023-03-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/745937201/{size}.gif",
+   "license": "cc-by-nc",
+   "attribution": "(c) Martin Bennett, some rights reserved (CC BY-NC)",
+   "obs": 406044113,
+   "place": "Queensland, AU",
+   "date": "2026-10-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/314234317/{size}.jpeg",
@@ -34,14 +42,6 @@
    "date": "2022-04-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/745937201/{size}.gif",
-   "license": "cc-by-nc",
-   "attribution": "(c) Martin Bennett, some rights reserved (CC BY-NC)",
-   "obs": 406044113,
-   "place": "Queensland, AU",
-   "date": "2026-10-05"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/228310716/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) devil_uny, some rights reserved (CC BY-NC)",
@@ -50,20 +50,20 @@
    "date": "2022-09-07"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/706998223/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Kerry Cathro, some rights reserved (CC BY-NC)",
+   "obs": 386149516,
+   "place": "Read St After Gnangara Dr, Waikiki WA 6169, Australia",
+   "date": "2020-09-10"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/705914601/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Peter Bates, some rights reserved (CC BY-NC)",
    "obs": 385585870,
    "place": "Town Common QLD 4810, Australia",
    "date": "2026-07-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254207190/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) patrickc, some rights reserved (CC BY)",
-   "obs": 147704129,
-   "place": "Port Douglas QLD 4877, Australia",
-   "date": "2022-12-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/241389953/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Little friarbird",
   "url": "https://en.wikipedia.org/wiki/Little_friarbird",
-  "revision": 1314599992,
+  "revision": 1379734205,
   "sections": [
    {
     "h": null,

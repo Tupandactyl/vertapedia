@@ -1,10 +1,10 @@
 {
  "sci": "Elanus leucurus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 5277,
   "name": "Elanus leucurus",
-  "observations": 25153,
+  "observations": 26003,
   "wikipedia_url": "https://en.wikipedia.org/wiki/White-tailed_kite",
   "common": "White-tailed Kite"
  },
@@ -16,14 +16,6 @@
    "obs": 71036197,
    "place": "W Jesus T Avila Ave, Santa Rosa, TX, US",
    "date": "2021-03-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/618639294/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Brooke J., some rights reserved (CC BY)",
-   "obs": 340004440,
-   "place": "Prairie Willow Ct, Concord, CA, US",
-   "date": "2026-02-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/164853344/{size}.jpg",
@@ -40,6 +32,14 @@
    "obs": 105460786,
    "place": "Yolo Bypass Wildlife Area, Yolo, California, United States",
    "date": "2022-01-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/618639294/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Brooke J., some rights reserved (CC BY)",
+   "obs": 340004440,
+   "place": "Prairie Willow Ct, Concord, CA, US",
+   "date": "2026-02-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336785516/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "White-tailed kite",
   "url": "https://en.wikipedia.org/wiki/White-tailed_kite",
-  "revision": 1363179858,
+  "revision": 1387673768,
   "sections": [
    {
     "h": null,
@@ -91,7 +91,7 @@
     "level": 2,
     "paras": [
      "The white-tailed kite was described in 1818 by French ornithologist Louis Pierre Vieillot under the binomial name Milvus leucurus, with the type locality as Paraguay. It is now one of four species in the genus Elanus, which was introduced in 1809 by French zoologist Jules-César Savigny. The word Elanus is from Ancient Greek elanos for a \"kite\". The specific epithet leucurus is from the Ancient Greek leukouros for \"white-tailed\": leukos is \"white\" and oura is \"tail\".",
-     "For some recent decades, it was lumped with the black-winged kite of Europe and Africa as Elanus caeruleus and was collectively called black-shouldered kite.[4] However, the American Ornithologists' Union accepted a more recent argument that the white-tailed kite differed from the Old World species in size, shape, plumage, and behavior, and that these differences were sufficient to warrant full species status.[5] Thus, the white-tailed kite was returned to its original name. Meanwhile, the Old World E. caeruleus is once again called black-winged kite, while the name black-shouldered kite is now reserved for an Australian species, Elanus axillaris, which had also been lumped into E. caeruleus, but is now regarded as separate again."
+     "This species was grouped with the  black-winged kite of Europe and Africa as Elanus caeruleus,  which were collectively called black-shouldered kite.[4] However, the American Ornithologists' Union accepted a more recent argument that the white-tailed kite differed from the Old World species in size, shape, plumage, and behavior, and that these differences were sufficient to warrant full species status.[5] Thus, the white-tailed kite was returned to its original name. Meanwhile, the Old World E. caeruleus is once again called black-winged kite, while the name black-shouldered kite is now reserved for an Australian species, Elanus axillaris, which had also been lumped into E. caeruleus, but is now regarded as separate again."
     ]
    },
    {
@@ -105,7 +105,7 @@
     "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "The white-tailed kite was rendered almost extinct in California in the 1930s and 1940s due to shooting and egg-collecting, but they are now common again, but their distribution is patchy. They can be found in Central Valley and southern coastal areas, open land around Goleta including the Ellwood Mesa Open Space, marshes in Humboldt County, and also around the San Francisco Bay. Elsewhere in California, they are still rare or absent. Although they are not migratory birds, they are also found from southern Texas and eastern Mexico to the Baja California Peninsula and through Central and South America to central Argentina and Chile.",
+     "The white-tailed kite was rendered almost extinct in California in the 1930s and 1940s due to shooting and egg-collecting; its distribution is patchy. In North America, the species was considered rare and endangered as late as the 1940s, restricted to a few sites in California and Texas. Its population has since grown and its range has expanded into areas where it was not historically known. They can be found in Central Valley and southern coastal areas, open land around Goleta including the Ellwood Mesa Open Space, marshes in Humboldt County, and also around the San Francisco Bay. Elsewhere in California, they are still rare or absent. Although they are not migratory birds, they are also found from southern Texas and eastern Mexico to the Baja California Peninsula and through Central and South America to central Argentina and Chile.",
      "Globally, they are not considered threatened species by the IUCN. On rare occasions, the bird can be found far outside its usual range. At different times, two had been sighted in New England as of 2010.",
      "White-tailed kites typically nest at the top of trees, usually around 20 to 50 feet above ground level. These nests can be in open-country trees growing in isolation or at the edge of or within a forest. Their nests are built from medium-sized sticks and twigs, grasses, weeds, hay, and moss and are measured about 21 inches across with a cup that is around 7 in across and 4 in deep."
     ]

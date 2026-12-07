@@ -1,10 +1,10 @@
 {
  "sci": "Prioniturus platurus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 18961,
   "name": "Prioniturus platurus",
-  "observations": 50,
+  "observations": 53,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Golden-mantled_racket-tail",
   "common": "Golden-mantled Racquet-tail"
  },
@@ -34,6 +34,14 @@
    "date": "2021-08-20"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/738740212/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) lucapassalacqua, some rights reserved (CC BY-NC)",
+   "obs": 402413402,
+   "place": "Sulawesi Tengah, ID",
+   "date": "2026-08-30"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/312019385/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) avocat, some rights reserved (CC BY)",
@@ -48,14 +56,6 @@
    "obs": 87214774,
    "place": "Maluku Utara, ID",
    "date": "2013-12-15"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/738740212/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) lucapassalacqua, some rights reserved (CC BY-NC)",
-   "obs": 402413402,
-   "place": "Sulawesi Tengah, ID",
-   "date": "2026-08-30"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/377507805/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Golden-mantled racket-tail",
   "url": "https://en.wikipedia.org/wiki/Golden-mantled_racket-tail",
-  "revision": 1342770460,
+  "revision": 1381280560,
   "sections": [
    {
     "h": null,

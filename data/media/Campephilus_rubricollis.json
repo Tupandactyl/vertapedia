@@ -1,22 +1,14 @@
 {
  "sci": "Campephilus rubricollis",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 18295,
   "name": "Campephilus rubricollis",
-  "observations": 526,
+  "observations": 548,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Red-necked_woodpecker",
   "common": "Red-necked Woodpecker"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/221325193/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Edwin Múnera Chavarría, some rights reserved (CC BY-NC)",
-   "obs": 130169766,
-   "place": "Orito, Putumayo, Colombia",
-   "date": "2022-07-19"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/374076301/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 211608373,
    "place": "Sentier du Rorota, Remire-Montjoly, GF",
    "date": "2024-04-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/221325193/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Edwin Múnera Chavarría, some rights reserved (CC BY-NC)",
+   "obs": 130169766,
+   "place": "Orito, Putumayo, Colombia",
+   "date": "2022-07-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/113764213/{size}.jpg",
@@ -58,26 +58,26 @@
    "date": "2009-12-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/552114872/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/169029557/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) abcdefgewing, some rights reserved (CC BY-NC)",
-   "obs": 306175048,
-   "place": "Alta Floresta - State of Mato Grosso, 78580-000, Brazil",
-   "date": "2025-07-26"
+   "attribution": "(c) inkalawa, some rights reserved (CC BY-NC)",
+   "obs": 101229759,
+   "place": "Ipiales, Nariño, Colombia",
+   "date": "2021-10-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/292454875/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) eduardovieira17, some rights reserved (CC BY-NC)",
-   "obs": 168730094,
-   "place": "Taquaruçu, Palmas - TO, Brasil",
-   "date": "2023-05-26"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/511149255/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Josh Noseworthy, some rights reserved (CC BY)",
+   "obs": 284422440,
+   "place": "Iturralde, Bolivia",
+   "date": "2025-05-24"
   }
  ],
  "wiki": {
   "title": "Red-necked woodpecker",
   "url": "https://en.wikipedia.org/wiki/Red-necked_woodpecker",
-  "revision": 1315332795,
+  "revision": 1379250537,
   "sections": [
    {
     "h": null,

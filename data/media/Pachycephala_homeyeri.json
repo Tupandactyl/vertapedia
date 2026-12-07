@@ -1,14 +1,22 @@
 {
  "sci": "Pachycephala homeyeri",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 7926,
   "name": "Pachycephala homeyeri",
-  "observations": 35,
+  "observations": 36,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-vented_whistler",
   "common": "White-vented Whistler"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/679665202/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Boy Siloy, some rights reserved (CC BY-NC)",
+   "obs": 371971131,
+   "place": "Bayawan Nature Reserve, Nature Reserve, Sitio Danapa, Barangay Nangka, Bayawan City, 6221 Negros Oriental, Philippines",
+   "date": "2026-06-14"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/236183093/{size}.jpg",
    "license": "cc-by",
@@ -16,14 +24,6 @@
    "obs": 138235672,
    "place": "Sibalom, Antique, Philippines",
    "date": "2022-09-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/679665202/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) JD, some rights reserved (CC BY-NC)",
-   "obs": 371971131,
-   "place": "Bayawan Nature Reserve, Nature Reserve, Sitio Danapa, Barangay Nangka, Bayawan City, 6221 Negros Oriental, Philippines",
-   "date": "2026-06-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/235530626/{size}.jpg",
@@ -42,20 +42,20 @@
    "date": "2026-04-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/236187972/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Forest Botial-Jarvis, some rights reserved (CC BY)",
-   "obs": 138235806,
-   "place": "Sibalom, Antique, Philippines",
-   "date": "2022-09-06"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/236629109/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Robin Gwen Agarwal, some rights reserved (CC BY-NC)",
    "obs": 138446856,
    "place": "Sibulan, Negros Oriental, Philippines",
    "date": "2022-09-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/236187972/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Forest Botial-Jarvis, some rights reserved (CC BY)",
+   "obs": 138235806,
+   "place": "Sibalom, Antique, Philippines",
+   "date": "2022-09-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109663410/{size}.jpeg",

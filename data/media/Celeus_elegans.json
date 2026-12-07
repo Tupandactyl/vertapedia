@@ -1,14 +1,30 @@
 {
  "sci": "Celeus elegans",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 18081,
   "name": "Celeus elegans",
-  "observations": 412,
+  "observations": 444,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Chestnut_woodpecker",
   "common": "Chestnut Woodpecker"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/224834679/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) PJ, some rights reserved (CC BY-NC)",
+   "obs": 132061422,
+   "place": "Alto Amazonas Province, Peru",
+   "date": "2018-01-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/37644469/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jhon Velasquez, some rights reserved (CC BY-NC)",
+   "obs": 24344499,
+   "place": "Cumaribo, Vichada, Colombia",
+   "date": "2019-04-15"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/395210721/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,22 +40,6 @@
    "obs": 223196374,
    "place": "La Quebrada del Sucuzari, P3RJ+RXX, Sucusari 16100, Peru",
    "date": "2024-06-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/37644469/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jhon Velasquez, some rights reserved (CC BY-NC)",
-   "obs": 24344499,
-   "place": "Cumaribo, Vichada, Colombia",
-   "date": "2019-04-15"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/224834679/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) PJ, some rights reserved (CC BY-NC)",
-   "obs": 132061422,
-   "place": "Alto Amazonas Province, Peru",
-   "date": "2018-01-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/610040711/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Chestnut woodpecker",
   "url": "https://en.wikipedia.org/wiki/Chestnut_woodpecker",
-  "revision": 1314243940,
+  "revision": 1385058742,
   "sections": [
    {
     "h": null,

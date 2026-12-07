@@ -1,10 +1,10 @@
 {
  "sci": "Pardipicus nivosus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 1506334,
   "name": "Pardipicus nivosus",
-  "observations": 72,
+  "observations": 75,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Buff-spotted_woodpecker",
   "common": "Buff-spotted Woodpecker"
  },
@@ -42,6 +42,14 @@
    "date": "2021-10-02"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67046961/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dérozier Violette, some rights reserved (CC BY-NC)",
+   "obs": 42234442,
+   "place": "Mbomo, République du Congo",
+   "date": "2020-04-14"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253595800/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Tommy Andriollo, some rights reserved (CC BY)",
@@ -58,20 +66,12 @@
    "date": "2023-12-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67046961/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605151368/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Dérozier Violette, some rights reserved (CC BY-NC)",
-   "obs": 42234442,
-   "place": "Mbomo, République du Congo",
-   "date": "2020-04-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/145903425/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC)",
-   "obs": 88432106,
-   "place": "Kanungu, Uganda",
-   "date": "2021-07-24"
+   "attribution": "(c) Oliver Brockmann, some rights reserved (CC BY-NC)",
+   "obs": 333337904,
+   "place": "Kamwenge-Distrikt, Uganda",
+   "date": "2025-01-23"
   }
  ],
  "wiki": {
@@ -120,19 +120,19 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13634093/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Dérozier Violette, algunos derechos reservados (CC BY-NC), subido por Dérozier Violette",
+   "attribution": "(c) Dérozier Violette, some rights reserved (CC BY-NC), uploaded by Dérozier Violette",
    "photo": 13634093
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1981642/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Paul Cools, algunos derechos reservados (CC BY-NC), subido por Paul Cools",
+   "attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools",
    "photo": 1981642
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67046961/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Dérozier Violette, algunos derechos reservados (CC BY-NC), subido por Dérozier Violette",
+   "attribution": "(c) Dérozier Violette, some rights reserved (CC BY-NC), uploaded by Dérozier Violette",
    "photo": 67046961
   }
  ]

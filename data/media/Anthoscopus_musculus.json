@@ -1,10 +1,10 @@
 {
  "sci": "Anthoscopus musculus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 13672,
   "name": "Anthoscopus musculus",
-  "observations": 49,
+  "observations": 53,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Mouse-coloured_penduline_tit",
   "common": "Mouse-colored Penduline-Tit"
  },
@@ -12,7 +12,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/468556709/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) kenny_well, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Martin Kennewell, some rights reserved (CC BY-NC)",
    "obs": 260870203,
    "place": "Kifaru, Mwanga, Kilimanjaro, Tanzania",
    "date": "2024-09-05"
@@ -24,6 +24,14 @@
    "obs": 256789527,
    "place": "Central, Kenia",
    "date": "2024-11-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608736355/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Adrien Jailloux, some rights reserved (CC BY)",
+   "obs": 335126012,
+   "place": "Kabartonjo, Kenya",
+   "date": "2024-08-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/38405350/{size}.jpeg",
@@ -42,6 +50,14 @@
    "date": "2014-12-26"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/756852345/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Tomasz Wilk, some rights reserved (CC BY-NC)",
+   "obs": 411418508,
+   "place": "Kabartonjo, Kenia",
+   "date": "2026-09-14"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13860179/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
@@ -56,28 +72,12 @@
    "obs": 248061202,
    "place": "West Arsi, Ethiopia",
    "date": "2023-03-15"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/722537206/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Jono, some rights reserved (CC BY)",
-   "obs": 394146937,
-   "place": "Waso, Kenya",
-   "date": "2026-08-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/232058974/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC)",
-   "obs": 136007451,
-   "place": "Kaabong District, Uganda",
-   "date": "2022-07-30"
   }
  ],
  "wiki": {
   "title": "Mouse-coloured penduline tit",
   "url": "https://en.wikipedia.org/wiki/Mouse-coloured_penduline_tit",
-  "revision": 1344529695,
+  "revision": 1379847637,
   "sections": [
    {
     "h": null,
@@ -106,7 +106,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/468556729/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) kenny_well, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Martin Kennewell, some rights reserved (CC BY-NC), uploaded by Martin Kennewell",
    "photo": 468556729
   },
   {

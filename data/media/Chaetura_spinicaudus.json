@@ -1,22 +1,14 @@
 {
  "sci": "Chaetura spinicaudus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 6584,
   "name": "Chaetura spinicaudus",
-  "observations": 188,
+  "observations": 196,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Band-rumped_swift",
   "common": "Band-rumped Swift"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463612200/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY)",
-   "obs": 258406409,
-   "place": "Saul 97314, French Guiana",
-   "date": "2024-12-21"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/140691198/{size}.jpg",
    "license": "cc0",
@@ -24,6 +16,14 @@
    "obs": 85504482,
    "place": "Parauapebas - PA, 68515-000, Brasil",
    "date": "2019-12-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463612200/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY)",
+   "obs": 258406409,
+   "place": "Saul 97314, French Guiana",
+   "date": "2024-12-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/705977256/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Band-rumped swift",
   "url": "https://en.wikipedia.org/wiki/Band-rumped_swift",
-  "revision": 1314109280,
+  "revision": 1385826718,
   "sections": [
    {
     "h": null,

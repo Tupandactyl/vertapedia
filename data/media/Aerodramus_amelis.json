@@ -1,10 +1,10 @@
 {
  "sci": "Aerodramus amelis",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 367511,
   "name": "Aerodramus amelis",
-  "observations": 37,
+  "observations": 40,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Ameline_swiftlet",
   "common": "Ameline Swiftlet"
  },
@@ -24,12 +24,20 @@
    "obs": 19080111,
    "place": "Isulan, Sultan Kudarat, Philippines",
    "date": "2018-07-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761586899/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gideon Lam, some rights reserved (CC BY-NC)",
+   "obs": 413690268,
+   "place": "Puerto Princesa City, PH-PL, PH",
+   "date": "2026-11-09"
   }
  ],
  "wiki": {
   "title": "Ameline swiftlet",
   "url": "https://en.wikipedia.org/wiki/Ameline_swiftlet",
-  "revision": 1369522310,
+  "revision": 1380574657,
   "sections": [
    {
     "h": null,
@@ -74,19 +82,8 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29276458/{size}.jpg",
    "license": "cc-by",
-   "attribution": "(c) Forest Botial-Jarvis, einige Rechte vorbehalten (CC BY), hochgeladen von Forest Botial-Jarvis",
+   "attribution": "(c) Forest Botial-Jarvis, some rights reserved (CC BY), uploaded by Forest Botial-Jarvis",
    "photo": 29276458
   }
- ],
- "commons": [
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Palawan_swiftlet_%28Aerodramus_palawanensis%29_hunting_by_echolocation_%28cropped%29.JPG/960px-Palawan_swiftlet_%28Aerodramus_palawanensis%29_hunting_by_echolocation_%28cropped%29.JPG",
-   "page": "https://commons.wikimedia.org/wiki/File:Palawan_swiftlet_(Aerodramus_palawanensis)_hunting_by_echolocation_(cropped).JPG",
-   "license": "CC BY-SA 3.0",
-   "artist": "Andrea Giovanni Murachelli",
-   "title": "Palawan swiftlet (Aerodramus palawanensis) hunting by echolocation (cropped).JPG"
-  }
- ],
- "commons_checked": "2026-11-16"
+ ]
 }

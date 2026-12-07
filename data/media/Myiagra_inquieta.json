@@ -1,10 +1,10 @@
 {
  "sci": "Myiagra inquieta",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 204547,
   "name": "Myiagra inquieta",
-  "observations": 1963,
+  "observations": 2011,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Restless_flycatcher",
   "common": "Restless Flycatcher"
  },
@@ -26,20 +26,20 @@
    "date": "2021-06-06"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/266748311/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Sam Gordon, some rights reserved (CC BY-NC-SA)",
+   "obs": 154382149,
+   "place": "Lake Gilles SA 5600, Australia",
+   "date": "2022-09-11"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/271025995/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Kerry + Darren, some rights reserved (CC BY-NC)",
    "obs": 156719548,
    "place": "Narrikup WA 6326, Australia",
    "date": "2023-04-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/552596517/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Andrew Wallace, some rights reserved (CC BY-NC)",
-   "obs": 306455102,
-   "place": "Williams WA 6391, Australia",
-   "date": "2025-08-11"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348416027/{size}.jpg",
@@ -50,20 +50,12 @@
    "date": "2024-01-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/93976374/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/552596517/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) lancelot239, some rights reserved (CC BY-NC)",
-   "obs": 58845604,
-   "place": "Jelcobine WA 6306, Australia",
-   "date": "2020-07-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465307777/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) rangerjimmy, some rights reserved (CC BY-NC)",
-   "obs": 259234332,
-   "place": "Willalooka, SA, AU",
-   "date": "2024-07-10"
+   "attribution": "(c) Andrew Wallace, some rights reserved (CC BY-NC)",
+   "obs": 306455102,
+   "place": "Williams WA 6391, Australia",
+   "date": "2025-08-11"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/265894263/{size}.jpeg",
@@ -72,12 +64,20 @@
    "obs": 153915126,
    "place": "Enoggera Reservoir QLD 4520, Australia",
    "date": "2023-04-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465307777/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) rangerjimmy, some rights reserved (CC BY-NC)",
+   "obs": 259234332,
+   "place": "Willalooka, SA, AU",
+   "date": "2024-07-10"
   }
  ],
  "wiki": {
   "title": "Restless flycatcher",
   "url": "https://en.wikipedia.org/wiki/Restless_flycatcher",
-  "revision": 1375670418,
+  "revision": 1379919989,
   "sections": [
    {
     "h": null,

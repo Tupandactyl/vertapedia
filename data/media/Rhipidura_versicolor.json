@@ -1,10 +1,10 @@
 {
  "sci": "Rhipidura versicolor",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 1508332,
   "name": "Rhipidura versicolor",
-  "observations": 90,
+  "observations": 93,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Micronesian_rufous_fantail",
   "common": "Micronesian Rufous Fantail"
  },
@@ -42,14 +42,6 @@
    "date": "2026-03-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/476367962/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) gdewlap, some rights reserved (CC BY-NC)",
-   "obs": 265227145,
-   "place": "Rota, Northern Mariana Islands, MP",
-   "date": "2024-11-04"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/481364490/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) mnaturalistss, some rights reserved (CC BY-NC)",
@@ -66,6 +58,14 @@
    "date": "2024-10-12"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/476367962/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) gdewlap, some rights reserved (CC BY-NC)",
+   "obs": 265227145,
+   "place": "Rota, Northern Mariana Islands, MP",
+   "date": "2024-11-04"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484406422/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) mangoat1, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Micronesian rufous fantail",
   "url": "https://en.wikipedia.org/wiki/Micronesian_rufous_fantail",
-  "revision": 1313867258,
+  "revision": 1381830643,
   "sections": [
    {
     "h": null,
@@ -93,7 +93,7 @@
      "The Micronesian rufous fantail was formally described in 1872 by the German ornithologists Gustav Hartlaub and Otto Finsch based on specimens collected by the Polish naturalist John Stanislaw Kubary on the island of Yap in Micronesia. They placed it with the fantails in the genus Rhipidura  and coined the binomial name Rhipidura versicolor. The specific epithet is Latin meaning \"various colours\" (from vertere, \"to change\" and color \"colour\"). The Micronesian rufous fantail was formerly considered to be a subspecies of the rufous fantail (renamed the Australian rufous fantail) (Rhipidura rufifrons) but is now treated as a separate species mainly based on the genetic differences.",
      "Four subspecies are recognised:",
      "R. v. uraniae Oustalet, 1881 – Guam (south Mariana Islands, west Micronesia) this subspecies is Extinct",
-     "R. v. saipanensis Hartert, EJO, 1898 – Saipan, Tinian and Aguiguan (south Northern Mariana Islands, west Micronesia)",
+     "R. v. saipanensis Hartert, EJO, 1898 – Saipan, Tinian and Aguijan (south Northern Mariana Islands, west Micronesia)",
      "R. v. mariae Baker, RH, 1946 – Rota (south Northern Mariana Islands, west Micronesia)",
      "R. v. versicolor Hartlaub & Finsch, 1872 – Yap (west Caroline Islands)"
     ]

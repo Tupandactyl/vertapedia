@@ -1,22 +1,14 @@
 {
  "sci": "Veniliornis frontalis",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 18036,
   "name": "Veniliornis frontalis",
-  "observations": 139,
+  "observations": 143,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Dot-fronted_woodpecker",
   "common": "Dot-fronted Woodpecker"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/386869533/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) guagui, some rights reserved (CC BY-NC)",
-   "obs": 218615127,
-   "place": "Calilegua, AR-JY-LE, AR-JY, AR",
-   "date": "2024-04-19"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/419058/{size}.jpg",
    "license": "cc-by-nc",
@@ -34,28 +26,20 @@
    "date": "2024-08-13"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/386869533/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) guagui, some rights reserved (CC BY-NC)",
+   "obs": 218615127,
+   "place": "Calilegua, AR-JY-LE, AR-JY, AR",
+   "date": "2024-04-19"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/232659823/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Sebastián Fornés, some rights reserved (CC BY)",
    "obs": 136333766,
    "place": "Ledesma, Jujuy, Argentina",
    "date": "2022-09-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/381579700/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Susana Gómez, some rights reserved (CC BY-NC)",
-   "obs": 215802193,
-   "place": "Dr Manuel Belgrano, Jujuy, Argentina",
-   "date": "2024-04-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237990776/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Ben Costamagna, some rights reserved (CC BY)",
-   "obs": 139173108,
-   "place": "Valle Colorado, Jujuy, Argentina",
-   "date": "2022-10-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/165864540/{size}.jpg",
@@ -66,18 +50,34 @@
    "date": "2021-10-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/703056276/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237990776/{size}.jpeg",
    "license": "cc-by",
-   "attribution": "(c) Gabriel Reinoso Franchino, some rights reserved (CC BY)",
-   "obs": 384093613,
-   "place": "Capayán, Catamarca, Argentina",
-   "date": "2026-07-11"
+   "attribution": "(c) Ben Costamagna, some rights reserved (CC BY)",
+   "obs": 139173108,
+   "place": "Valle Colorado, Jujuy, Argentina",
+   "date": "2022-10-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/284666258/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 164524297,
+   "place": "Ruta provincial N:6, Villa Monte, Jujuy, Argentina, 4501 San Rafael, Jujuy, Argentina",
+   "date": "2023-05-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/383960844/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Edgar Romeo, some rights reserved (CC BY-NC)",
+   "obs": 217066383,
+   "place": "potrero de yala Dr Manuel Belgrano, Jujuy, Argentina",
+   "date": "2024-04-24"
   }
  ],
  "wiki": {
   "title": "Dot-fronted woodpecker",
   "url": "https://en.wikipedia.org/wiki/Dot-fronted_woodpecker",
-  "revision": 1341690580,
+  "revision": 1379257772,
   "sections": [
    {
     "h": null,

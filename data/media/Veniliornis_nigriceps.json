@@ -1,22 +1,14 @@
 {
  "sci": "Veniliornis nigriceps",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 18043,
   "name": "Veniliornis nigriceps",
-  "observations": 83,
+  "observations": 93,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Bar-bellied_woodpecker",
   "common": "Bar-bellied Woodpecker"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/167948145/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Eric Carpenter, some rights reserved (CC BY-NC)",
-   "obs": 100613463,
-   "place": "Palanda Canton, Ecuador",
-   "date": "2021-10-21"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179289499/{size}.jpeg",
    "license": "cc-by",
@@ -26,12 +18,12 @@
    "date": "2022-02-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/364783517/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Gary Leavens, some rights reserved (CC BY-NC-SA)",
-   "obs": 206255017,
-   "place": "Villa Claret, Departamento de Risaralda, Colombia",
-   "date": "2022-03-14"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/167948145/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Eric Carpenter, some rights reserved (CC BY-NC)",
+   "obs": 100613463,
+   "place": "Palanda Canton, Ecuador",
+   "date": "2021-10-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339192342/{size}.jpeg",
@@ -40,6 +32,14 @@
    "obs": 193121574,
    "place": "Manuel María Caballero, Bolivia",
    "date": "2023-11-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/364783517/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Gary Leavens, some rights reserved (CC BY-NC-SA)",
+   "obs": 206255017,
+   "place": "Villa Claret, Departamento de Risaralda, Colombia",
+   "date": "2022-03-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/704814565/{size}.jpg",
@@ -58,12 +58,12 @@
    "date": "2019-02-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7323190/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Matt Clark, some rights reserved (CC BY-NC)",
-   "obs": 5877137,
-   "place": "Parque Nacional de Yacuri, Amaluza-San Andrés, Ecuador",
-   "date": "2017-02-27"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/323104315/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Ryan F. Mandelbaum, some rights reserved (CC BY)",
+   "obs": 185046278,
+   "place": "Cantón palanda vía Valladolid, 190102, Ecuador",
+   "date": "2023-02-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/477613010/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Bar-bellied woodpecker",
   "url": "https://en.wikipedia.org/wiki/Bar-bellied_woodpecker",
-  "revision": 1314512548,
+  "revision": 1389038394,
   "sections": [
    {
     "h": null,
@@ -91,7 +91,7 @@
     "level": 2,
     "paras": [
      "The International Ornithological Committee and BirdLife International's Handbook of the Birds of the World place the bar-bellied woodpecker in genus Veniliornis. However, starting in 2018, the American Ornithological Society and the Clements taxonomy moved all species of genus Veniliornis into genus Dryobates.",
-     "The above taxonomic systems recognize three subspecies, the nominate nigriceps (D'Orbigny, 1840), equifasciatus (Chapman, 1912), and pectoralis (Berlepsch & Stolzmann, 1902)."
+     "The above taxonomic systems recognize three subspecies, the nominate nigriceps (D'Orbigny, 1841), equifasciatus (Chapman, 1912), and pectoralis (Berlepsch & Stolzmann, 1902)."
     ]
    },
    {

@@ -1,10 +1,10 @@
 {
  "sci": "Bubo capensis",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 20095,
   "name": "Bubo capensis",
-  "observations": 140,
+  "observations": 155,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Cape_eagle-owl",
   "common": "Cape Eagle-Owl"
  },
@@ -16,6 +16,14 @@
    "obs": 63572404,
    "place": "Sugarbird Pond",
    "date": "2016-12-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/207305364/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Manuel Schwarz, some rights reserved (CC BY)",
+   "obs": 122439409,
+   "place": "Bale-Zone, Äthiopien",
+   "date": "2022-06-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/269836637/{size}.jpg",
@@ -32,14 +40,6 @@
    "obs": 165158458,
    "place": "Central Karoo District Municipality, South Africa",
    "date": "2023-04-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/207305364/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Manuel Schwarz, some rights reserved (CC BY)",
-   "obs": 122439409,
-   "place": "Bale-Zone, Äthiopien",
-   "date": "2022-06-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/294422385/{size}.jpg",
@@ -140,5 +140,24 @@
    }
   ]
  },
- "curated": []
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/620640244/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Corrie du Toit, some rights reserved (CC BY-NC), uploaded by Corrie du Toit",
+   "photo": 620640244
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598222465/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Pieter la Grange, some rights reserved (CC BY-NC), uploaded by Pieter la Grange",
+   "photo": 598222465
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/560500690/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved, uploaded by Лариса Артемьева",
+   "photo": 560500690
+  }
+ ]
 }

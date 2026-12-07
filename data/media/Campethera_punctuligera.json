@@ -1,10 +1,10 @@
 {
  "sci": "Campethera punctuligera",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 17616,
   "name": "Campethera punctuligera",
-  "observations": 222,
+  "observations": 231,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Fine-spotted_woodpecker",
   "common": "Fine-spotted Woodpecker"
  },
@@ -26,12 +26,12 @@
    "date": "2024-02-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/415585355/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/633639859/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Luke Smith, some rights reserved (CC BY-NC)",
-   "obs": 233821193,
-   "place": "Gambia",
-   "date": "2024-08-01"
+   "attribution": "(c) Tom Lansley, some rights reserved (CC BY-NC)",
+   "obs": 347513099,
+   "place": "Nature trail, Kotu, Serrekunda, The Gambia",
+   "date": "2026-03-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347018641/{size}.jpg",
@@ -42,6 +42,14 @@
    "date": "2017-01-15"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/95579619/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+   "obs": 59802705,
+   "place": "Kombo South, Gambia",
+   "date": "2014-01-22"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/243939493/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Russ Hedley, some rights reserved (CC BY-NC)",
@@ -50,20 +58,12 @@
    "date": "2022-11-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/633639859/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/415585355/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Tom Lansley, some rights reserved (CC BY-NC)",
-   "obs": 347513099,
-   "place": "Nature trail, Kotu, Serrekunda, The Gambia",
-   "date": "2026-03-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/95579619/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
-   "obs": 59802705,
-   "place": "Kombo South, Gambia",
-   "date": "2014-01-22"
+   "attribution": "(c) Luke Smith, some rights reserved (CC BY-NC)",
+   "obs": 233821193,
+   "place": "Gambia",
+   "date": "2024-08-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/394457531/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Fine-spotted woodpecker",
   "url": "https://en.wikipedia.org/wiki/Fine-spotted_woodpecker",
-  "revision": 1313933042,
+  "revision": 1385818167,
   "sections": [
    {
     "h": null,
@@ -111,6 +111,18 @@
   ]
  },
  "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/376655482/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Luke Smith, some rights reserved (CC BY-NC), uploaded by Luke Smith",
+   "photo": 376655482
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/595286763/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Iggino, some rights reserved (CC BY-NC), uploaded by Iggino",
+   "photo": 595286763
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1939785/{size}.jpg",
    "license": "cc-by-nc",

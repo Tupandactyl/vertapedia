@@ -1,10 +1,10 @@
 {
  "sci": "Trichoglossus cyanogenius",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 1584117,
   "name": "Trichoglossus cyanogenius",
-  "observations": 11,
+  "observations": 17,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Black-winged_lory",
   "common": "Black-winged Lory"
  },
@@ -50,18 +50,26 @@
    "date": "2010-11-12"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/758248815/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) peter maaskant, some rights reserved (CC BY-NC)",
+   "obs": 412113999,
+   "place": "Papua, ID",
+   "date": "2026-08-31"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/758249134/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) peter maaskant, some rights reserved (CC BY-NC)",
+   "obs": 412114221,
+   "place": "Papua, ID",
+   "date": "2026-08-31"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449330654/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Marc Thibault, some rights reserved (CC BY-NC)",
    "obs": 251183216,
-   "place": "Papua, ID",
-   "date": "2017-10-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/117967202/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Benoît Segerer, some rights reserved (CC BY-NC)",
-   "obs": 72363958,
    "place": "Papua, ID",
    "date": "2017-10-06"
   }

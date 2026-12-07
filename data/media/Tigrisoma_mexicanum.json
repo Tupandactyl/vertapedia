@@ -1,22 +1,14 @@
 {
  "sci": "Tigrisoma mexicanum",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 5049,
   "name": "Tigrisoma mexicanum",
-  "observations": 12142,
+  "observations": 12512,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Bare-throated_tiger_heron",
   "common": "Bare-throated Tiger-Heron"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/70652006/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Sadot Ocon Morales, some rights reserved (CC BY-NC)",
-   "obs": 44561609,
-   "place": "Tampico, Tamps., México",
-   "date": "2019-11-14"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/140514830/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 85405401,
    "place": "Avenida Francisco I. Madero, Ciudad Victoria, TAMPS, MX",
    "date": "2021-07-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/70652006/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sadot Ocon Morales, some rights reserved (CC BY-NC)",
+   "obs": 44561609,
+   "place": "Tampico, Tamps., México",
+   "date": "2019-11-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/197047589/{size}.jpeg",
@@ -50,12 +50,12 @@
    "date": "2023-04-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/185586788/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) pep05, some rights reserved (CC BY-NC)",
-   "obs": 110051086,
-   "place": "Río Grande de Tárcoles, Garabito, Puntarenas, CR",
-   "date": "2022-03-23"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/256276616/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Federico Figueroa Cabezas, some rights reserved (CC BY)",
+   "obs": 148784360,
+   "place": "Alajuela Province, Los Chiles, Costa Rica",
+   "date": "2023-02-11"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/184034713/{size}.jpeg",
@@ -66,12 +66,12 @@
    "date": "2022-02-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/256276616/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Federico Figueroa Cabezas, some rights reserved (CC BY)",
-   "obs": 148784360,
-   "place": "Alajuela Province, Los Chiles, Costa Rica",
-   "date": "2023-02-11"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/185586788/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) pep05, some rights reserved (CC BY-NC)",
+   "obs": 110051086,
+   "place": "Río Grande de Tárcoles, Garabito, Puntarenas, CR",
+   "date": "2022-03-23"
   }
  ],
  "wiki": {

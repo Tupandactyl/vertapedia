@@ -1,10 +1,10 @@
 {
  "sci": "Megascops clarkii",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 19732,
   "name": "Megascops clarkii",
-  "observations": 153,
+  "observations": 161,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Bare-shanked_screech_owl",
   "common": "Bare-shanked Screech-Owl"
  },
@@ -58,20 +58,20 @@
    "date": "2022-04-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/306636887/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) campoalegre, some rights reserved (CC BY-NC)",
-   "obs": 176376775,
-   "place": "Paraíso, Cartago, CR",
-   "date": "2023-06-02"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245537493/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Rich Kostecke, some rights reserved (CC BY-NC)",
    "obs": 143184354,
    "place": "Puntarenas Province, Monteverde, Costa Rica",
    "date": "2022-11-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/582794552/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Anthony Ramírez Murillo, some rights reserved (CC BY-NC)",
+   "obs": 322185388,
+   "place": "Heredia, San Rafael, Costa Rica",
+   "date": "2025-10-19"
   }
  ],
  "wiki": {
@@ -111,6 +111,12 @@
   ]
  },
  "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769973509/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC), uploaded by Nik Borrow",
+   "photo": 769973509
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8488369/{size}.jpg",
    "license": "cc-by-nc",

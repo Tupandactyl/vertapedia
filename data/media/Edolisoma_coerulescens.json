@@ -1,10 +1,10 @@
 {
  "sci": "Edolisoma coerulescens",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 1585685,
   "name": "Edolisoma coerulescens",
-  "observations": 29,
+  "observations": 30,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Blackish_cuckooshrike",
   "common": "Blackish Cuckooshrike"
  },
@@ -42,12 +42,12 @@
    "date": "2019-09-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/261947803/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Forest Botial-Jarvis, some rights reserved (CC BY)",
-   "obs": 151789346,
-   "place": "Ilanin Forest West, Morong, Bataan, Philippines",
-   "date": "2023-02-06"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/562641060/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Martin Kennewell, some rights reserved (CC BY-NC)",
+   "obs": 311667865,
+   "place": "Mabayo, Morong, Bataan, Philippines",
+   "date": "2025-03-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604759847/{size}.jpg",
@@ -58,12 +58,12 @@
    "date": "2025-01-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/562641060/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) kenny_well, some rights reserved (CC BY-NC)",
-   "obs": 311667865,
-   "place": "Mabayo, Morong, Bataan, Philippines",
-   "date": "2025-03-18"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/261947803/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Forest Botial-Jarvis, some rights reserved (CC BY)",
+   "obs": 151789346,
+   "place": "Ilanin Forest West, Morong, Bataan, Philippines",
+   "date": "2023-02-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/634098259/{size}.jpg",
@@ -77,46 +77,54 @@
  "wiki": {
   "title": "Blackish cuckooshrike",
   "url": "https://en.wikipedia.org/wiki/Blackish_cuckooshrike",
-  "revision": 1349118249,
+  "revision": 1387560943,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The blackish cuckooshrike (Edolisoma coerulescens) or the blackish cicadabird or Luzon graybird, is a species of bird in the family Campephagidae.",
-     "It is endemic to the Philippines on the islands of Luzon, Catanduanes, Marinduque and Cebu where it is presumed extinct.  Some taxonomists place this species in the genus Analisoma.Its natural habitat is tropical moist lowland forest where it is believed to be declining due to habitat loss."
+     "The blackish cuckooshrike (Edolisoma coerulescens), also known as the blackish cicadabird or Luzon graybird, is a species of bird in the family Campephagidae. It is endemic to the Philippines on the islands of Luzon, Catanduanes, Marinduque, and Cebu where it is presumed extinct. Some taxonomists place this species in the genus Analisoma. Its natural habitat is tropical moist lowland forest where it is believed to be declining due to habitat loss."
     ]
    },
    {
-    "h": "Description",
+    "h": "Taxonomy and systematics",
     "level": 2,
-    "paras": []
-   },
-   {
-    "h": "Subspecies",
-    "level": 3,
     "paras": [
      "Three subspecies are recognized:",
-     "E. c. coerulescens —   Found on Luzon and Catanduanes",
-     "E. c. deschauenseei — Found on Marinduque; slightly less purple",
-     "E. c. altera †— Found on Cebu; now extinct"
+     "E. c. coerulescens—Found on Luzon and Catanduanes",
+     "E. c. deschauenseei—Found on Marinduque; slightly less purple",
+     "E. c. altera †—Found on Cebu; now extinct"
+    ]
+   },
+   {
+    "h": "Etymology",
+    "level": 2,
+    "paras": [
+     "The specific epithet, coerulescens, comes from the Latin caerulescens or caerulescentis, meaning \"bluish\". However, caerulescens and caerulescentis are not found in Classical Latin. Instead, their existence is inferred from a base word, caeruleus (azure-blue), and a pattern that similar words follow,  rufus (red or ruddy) to rufescens or rufescentis, (reddish). This makes its true origins disputable."
     ]
    },
    {
     "h": "Ecology and behavior",
     "level": 2,
     "paras": [
-     "Its diet has not yet been recorded but it is presumed to feed on insects. Occurs singly, in small groups or with mixed-species flocks of other medium-sized birds like Bar-bellied cuckooshrike,  Black-naped oriole and Black-bibbed cicadabird. Typically forages in the canopy.",
-     "There is no information about its breeding habits and nesting aside from a female collected in March contained an egg."
+     "It is an invertivore (invertebrate-eater). It is a non-migratory bird. There is no information about its breeding habits and nesting aside from a female collected in March that contained an egg.",
+     "It reaches reproductive age at 1.37 years, living to 4.1 years, on average, though some specimens have lived 10 years old."
     ]
    },
    {
     "h": "Habitat and conservation status",
     "level": 2,
     "paras": [
-     "Its natural habitat is tropical moist lowland forest up to 1,000 m where it forages in the canopy and upper story in mixed-species flocks.",
-     "The IUCN Redlist has classified this species as least-concern but is declining due to deforestation for lumber, mining and farmlands.  There are no known targeted conservation actions for this bird, but it will indirectly benefit from the conservation of other North Luzon species like the Critically Endangered Isabela oriole.",
-     "It occurs in protected areas like Northern Sierra Madre Natural Park, Bataan National Park, Aurora Memorial National Park, Quezon Protected Landscape but actual protection from deforestation and hunting are lax."
+     "Its natural habitat is tropical moist lowland forest in the Philippines up to 1,000 m (3,300 ft), where it forages in the canopy and upper story in mixed-species flocks. It has an extent of occurrence of 214,000 km2 (83,000 sq mi), 11,517 km2 (4,447 sq mi) of which is protected land, including in Northern Sierra Madre Natural Park, Bataan National Park, and Quezon Protected Landscape, among other places.",
+     "The IUCN Red list has classified this species as least-concern, but the mature population size, which is unknown, is declining due to deforestation. However, it is thought to be a common bird."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "The dominant colors are grey and black, and small amounts of white, blue, brown, and yellow are also present. A slender, medium-sized bird, it has a medium-length bill and tail. Males are black with a blue gloss on the back and crown. Females are slate-grey with a black face and tail.",
+     "The length of its bill is 1.6–1.69 cm (0.63–0.67 in), with width and height being 0.73–0.97 cm (0.29–0.38 in) and 0.73–0.87 cm (0.29–0.34 in), respectively. Its weight is 53–70 g (1.9–2.5 oz), with males being larger than females, on average. Its tail length is 8.5–11.8 cm (3.3–4.6 in). Its wingspan is 24.2–27.4 cm (9.5–10.8 in). The length of its legs is 2.25–2.58 cm (0.89–1.02 in)."
     ]
    }
   ]

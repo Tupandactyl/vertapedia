@@ -1,10 +1,10 @@
 {
  "sci": "Mycteria americana",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 4742,
   "name": "Mycteria americana",
-  "observations": 38006,
+  "observations": 39421,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Wood_stork",
   "common": "Wood Stork"
  },
@@ -18,12 +18,28 @@
    "date": "2019-08-06"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/305141842/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 175574754,
+   "place": "St James Township, MO, USA",
+   "date": "2023-07-28"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/337252554/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Grigory Heaton, some rights reserved (CC BY-NC)",
    "obs": 192149195,
    "place": "San Pasqual Valley, San Diego, CA, USA",
    "date": "2023-11-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767293320/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Diego Cipres, some rights reserved (CC BY-NC)",
+   "obs": 416616531,
+   "place": "Presa Rodriguez, 22124 Tijuana, B.C., México",
+   "date": "2026-11-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166154118/{size}.jpeg",
@@ -56,28 +72,12 @@
    "obs": 256091662,
    "place": "Lakeside, CA, USA",
    "date": "2024-12-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/305141842/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 175574754,
-   "place": "St James Township, MO, USA",
-   "date": "2023-07-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30063318/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) tleela, some rights reserved (CC BY-NC)",
-   "obs": 19533938,
-   "place": "Larry L. Schultz Park, 963 Bayward Ln, Rockledge, FL 32955, USA",
-   "date": "2019-01-09"
   }
  ],
  "wiki": {
   "title": "Wood stork",
   "url": "https://en.wikipedia.org/wiki/Wood_stork",
-  "revision": 1374988112,
+  "revision": 1387344153,
   "sections": [
    {
     "h": null,

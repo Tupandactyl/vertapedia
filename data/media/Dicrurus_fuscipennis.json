@@ -1,10 +1,10 @@
 {
  "sci": "Dicrurus fuscipennis",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 8282,
   "name": "Dicrurus fuscipennis",
-  "observations": 1,
+  "observations": 2,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Grand_Comoro_drongo",
   "common": "Grande Comore Drongo"
  },
@@ -16,12 +16,20 @@
    "obs": 39163776,
    "place": null,
    "date": "2008-11-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/763660584/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) alanbedfordshaw, some rights reserved (CC BY-SA)",
+   "obs": 414792304,
+   "place": null,
+   "date": "2026-11-13"
   }
  ],
  "wiki": {
   "title": "Grand Comore drongo",
   "url": "https://en.wikipedia.org/wiki/Grand_Comore_drongo",
-  "revision": 1368067230,
+  "revision": 1381776004,
   "sections": [
    {
     "h": null,
@@ -35,6 +43,12 @@
   ]
  },
  "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/763660584/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) alanbedfordshaw, some rights reserved (CC BY-SA)",
+   "photo": 763660584
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/62104073/{size}.jpg",
    "license": "cc-by",

@@ -1,10 +1,10 @@
 {
  "sci": "Leuconotopicus villosus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 1651487,
   "name": "Leuconotopicus villosus",
-  "observations": 82765,
+  "observations": 85173,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Hairy_woodpecker",
   "common": "Hairy Woodpecker"
  },
@@ -42,14 +42,6 @@
    "date": "2021-02-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/591813520/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) mhalsted, some rights reserved (CC BY-NC)",
-   "obs": 326741337,
-   "place": "Flinton, ON K0H 1P0, Canada",
-   "date": "2025-11-10"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/169734219/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Alain Maire, some rights reserved (CC BY-NC)",
@@ -58,26 +50,34 @@
    "date": "2010-11-14"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/591805886/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) mhalsted, some rights reserved (CC BY-NC)",
+   "obs": 326741322,
+   "place": "Flinton, ON K0H 1P0, Canada",
+   "date": "2025-11-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/591813520/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) mhalsted, some rights reserved (CC BY-NC)",
+   "obs": 326741337,
+   "place": "Flinton, ON K0H 1P0, Canada",
+   "date": "2025-11-10"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470110771/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) birdcite-ing, some rights reserved (CC BY-NC)",
    "obs": 261651167,
    "place": "Johnsburg, IL, US",
    "date": "2025-02-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/143269296/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David Martin, some rights reserved (CC BY-NC)",
-   "obs": 86920324,
-   "place": "Clear Creek County, CO, USA",
-   "date": "2021-07-13"
   }
  ],
  "wiki": {
   "title": "Hairy woodpecker",
   "url": "https://en.wikipedia.org/wiki/Hairy_woodpecker",
-  "revision": 1357303594,
+  "revision": 1386478170,
   "sections": [
    {
     "h": null,
@@ -116,7 +116,7 @@
     "level": 2,
     "paras": [
      "Adults are mainly black on the upper parts and wings, with a white or pale back and white spotting on the wings; the throat and belly vary from white to sooty brown, depending on subspecies. There is a white bar above and one below the eye. They have a black tail with white outer feathers. Adult males have a red patch or two side-by-side patches on the back of the head; juvenile males have red or rarely orange-red on the crown.",
-     "The hairy woodpecker measures from 18–26 cm (7.1–10.2 in) in length, 33–43 cm (13–17 in) in wingspan and 40–95 g (1.4–3.4 oz) in weight. It is virtually identical in plumage to the smaller downy woodpecker. The downy has a shorter bill relative to the size of its head, which is, other than size and voice, the best way to distinguish them in the field.  These two species are not closely related, however, and are likely to be separated in different genera. Another way to tell the two species apart is the lack of spots on its white tail feathers (present in the downy). Their outward similarity is a spectacular example of convergent evolution. As to the reason for this convergence, only tentative hypotheses have been advanced; in any case, because of the considerable size difference, ecological competition between the two species is slight."
+     "The hairy woodpecker measures from 18–26 cm (7.1–10.2 in) in length, 33–43 cm (13–17 in) in wingspan and 40–95 g (1.4–3.4 oz) in weight. It is virtually identical in plumage to the smaller downy woodpecker. The downy has a shorter bill relative to the size of its head, which is, other than size and voice, the best way to distinguish them in the field.  These two species are not closely related, however. Another way to tell the two species apart is the lack of spots on its white tail feathers (present in the downy). Their outward similarity is a spectacular example of convergent evolution. As to the reason for this convergence, only tentative hypotheses have been advanced; in any case, because of the considerable size difference, ecological competition between the two species is slight."
     ]
    },
    {
@@ -131,7 +131,7 @@
     "h": "Behavior and ecology",
     "level": 2,
     "paras": [
-     "These birds forage on trees, often turning over bark or excavating to uncover insects. They mainly eat insects, but also fruits, berries and nuts, as well as sometimes tree sap. They are a predator of the European corn borer, a moth that costs the US agriculture industry more than $1 billion annually in crop losses and population control."
+     "These birds forage on trees, often turning over bark or excavating to uncover insects. They mainly eat insects, but also fruits, berries and nuts, as well as sometimes tree sap. They are a predator of the European corn borer, an invasive moth that costs the US agriculture industry more than $1 billion annually in crop losses and population control."
     ]
    }
   ]

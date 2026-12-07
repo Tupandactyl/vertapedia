@@ -1,14 +1,22 @@
 {
  "sci": "Philemon buceroides",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 12345,
   "name": "Philemon buceroides",
-  "observations": 2200,
+  "observations": 2329,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Helmeted_friarbird",
   "common": "Helmeted Friarbird"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/468726460/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Lawrence Hylton, some rights reserved (CC BY-NC)",
+   "obs": 260963303,
+   "place": "Queensland, AU",
+   "date": "2025-01-25"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/394709545/{size}.jpg",
    "license": "cc-by-nc",
@@ -16,6 +24,14 @@
    "obs": 222801600,
    "place": "Darwin NT, Australia",
    "date": "2024-06-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/160635577/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) David de Groot, some rights reserved (CC BY-NC)",
+   "obs": 96670833,
+   "place": "Germantown QLD 4871, Australia",
+   "date": "2021-09-30"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/428895765/{size}.jpeg",
@@ -26,6 +42,22 @@
    "date": "2024-08-27"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30856764/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) James Bailey, some rights reserved (CC BY-NC)",
+   "obs": 19992360,
+   "place": "Cairns - Mt Whitfield, Queensland, Australia",
+   "date": "2018-11-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/139169326/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Michael Mcmaster, some rights reserved (CC BY-NC)",
+   "obs": 84659960,
+   "place": "Cairns QLD, Australia",
+   "date": "2021-04-22"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/518182615/{size}.jpg",
    "license": "cc0",
    "attribution": "no rights reserved",
@@ -34,50 +66,18 @@
    "date": "2025-05-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/329601364/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) anastol, some rights reserved (CC BY-NC)",
-   "obs": 188333944,
-   "place": "Beaver St, Clifton Beach, QLD, AU",
-   "date": "2023-10-13"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/292891779/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) azrisaparwan, some rights reserved (CC BY-NC)",
-   "obs": 168965532,
-   "place": "Orpheus (Goolboddi) Island, Palm Island QLD 4816, Australia",
-   "date": "2023-06-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/322794990/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/147685463/{size}.jpeg",
    "license": "cc-by",
-   "attribution": "(c) Donald Davesne, some rights reserved (CC BY)",
-   "obs": 184888024,
-   "place": "Cairns Queensland, Australie",
-   "date": "2023-07-30"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/139207813/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jens Sommer-Knudsen, some rights reserved (CC BY-NC)",
-   "obs": 84683943,
-   "place": "Port Douglas QLD 4877, Australia",
-   "date": "2021-06-22"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/490403918/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Daniel Joaquin Aguirre Howes, some rights reserved (CC BY-NC)",
-   "obs": 272584612,
-   "place": "Cape Cleveland Rd, Cape Cleveland, QLD, AU",
-   "date": "2025-04-23"
+   "attribution": "(c) Tim, some rights reserved (CC BY)",
+   "obs": 89435695,
+   "place": "Airlie Beach - Cannonvale QLD, Australia",
+   "date": "2021-06-26"
   }
  ],
  "wiki": {
   "title": "Helmeted friarbird",
   "url": "https://en.wikipedia.org/wiki/Helmeted_friarbird",
-  "revision": 1314900321,
+  "revision": 1379222646,
   "sections": [
    {
     "h": null,

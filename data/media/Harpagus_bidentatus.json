@@ -1,10 +1,10 @@
 {
  "sci": "Harpagus bidentatus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 5280,
   "name": "Harpagus bidentatus",
-  "observations": 1976,
+  "observations": 2048,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Double-toothed_kite",
   "common": "Double-toothed Kite"
  },
@@ -50,6 +50,14 @@
    "date": "2023-01-28"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/334850149/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dean Thompson, some rights reserved (CC BY-NC)",
+   "obs": 190945390,
+   "place": "Lagunas, Provincia de Puntarenas, Costa Rica",
+   "date": "2023-11-12"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363112413/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Jenny Donald, some rights reserved (CC BY-NC)",
@@ -64,20 +72,12 @@
    "obs": 22245763,
    "place": "Panamá Oeste, Panama",
    "date": "2019-03-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/334850149/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Dean Thompson, some rights reserved (CC BY-NC)",
-   "obs": 190945390,
-   "place": "Lagunas, Provincia de Puntarenas, Costa Rica",
-   "date": "2023-11-12"
   }
  ],
  "wiki": {
   "title": "Double-toothed kite",
   "url": "https://en.wikipedia.org/wiki/Double-toothed_kite",
-  "revision": 1341505744,
+  "revision": 1379919733,
   "sections": [
    {
     "h": null,

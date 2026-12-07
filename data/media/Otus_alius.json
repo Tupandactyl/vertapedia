@@ -1,10 +1,10 @@
 {
  "sci": "Otus alius",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 20252,
   "name": "Otus alius",
-  "observations": 3,
+  "observations": 4,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Nicobar_scops_owl",
   "common": "Nicobar Scops-Owl"
  },
@@ -18,6 +18,14 @@
    "date": "2018-01-08"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757530652/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Avinash Bhagat, some rights reserved (CC BY-NC)",
+   "obs": 411755456,
+   "place": "Andaman and Nicobar, IN",
+   "date": "2026-10-21"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/574241935/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) srinivasd, some rights reserved (CC BY-NC)",
@@ -29,15 +37,41 @@
  "wiki": {
   "title": "Nicobar scops owl",
   "url": "https://en.wikipedia.org/wiki/Nicobar_scops_owl",
-  "revision": 1365285549,
+  "revision": 1384275516,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The Nicobar scops owl (Otus alius) is a species of owl in the family Strigidae.",
-     "It is endemic to the Nicobar Islands, India, in particular Great Nicobar Island, but it may also occur on Little Nicobar island.",
-     "Its natural habitat consists of tropical moist lowland forests. The IUCN has assessed this species as Near Threatened. It was originally described by Pamela C. Rasmussen in 1998. Very little is known about this species, but individuals have been reported to consume spiders, beetles, and geckos."
+     "The Nicobar scops owl (Otus alius) is a species of bird belonging to the family Strigidae, the typical owls. This owl is endemic to the Nicobar Islands in India."
+    ]
+   },
+   {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
+     "The Nicobar scops owl was first formally described in 1998 by the American ornithologist Pamela C. Rasmussen with its type locality given as Campbell Bay on Great Nicobar Island. This species is included in the genus Otus which is the only genus in the tribe Otini in the subfamily Striginae of the typical owl family Strigidae in the order Strigiformes."
+    ]
+   },
+   {
+    "h": "Etymology",
+    "level": 2,
+    "paras": [
+     "The Nicobar scops owl is classified in the genus Otus, which is Latinised from the Greek otos, meaning a \"small, eared owl\". The specific name. alius, is Latin for \"other\" as this is another scops owl from the Nocobar Islands, it also \"encapsulates\" the family name of Humayun Abdulali, who collected the first specimens of this owl and who made many contributions to Indian ornithology, particularly that of the Andaman and Nicobar Islands."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "The Nicobar scops owl has warm brown upperparts with dense dusky barring and light anddark bars on the lower mantle and back. The crown and nape are similarly coloured and patterned by the bars there are finer. The \"eyebrow\" are pale, contrasting with the  mottled dark plumage of the face, which is paler than the rest of the underparts. It has medium sized, pale ear tufts which are rather rounded at the tips. The throat is cinnamon coloured darkening on the upper breast, the lower breast and belly are barred with very pale cinnamon and dusky brown. There is a row of white spots on the shoulder and the flight feathers are barred with brown. This species measures 22 to 25 cm (8.7 to 9.8 in) in length and weighs 115 to 135 g (4.1 to 4.8 oz). The most frequent calls of this species include a plaintive whistle, which rises in pitch and that may become an accelerating series that does not change pitch. There is also and lengthy series of stuttering barks that sound a little like a frog or a small dog."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "The Nicobar scops owl is endemic to the Nicobar Islands which are part of the Indian Union territory of the Andaman and Nicobar Islands. The paratype was found in coastal forest on Great Nicobar Island around 1 km (0.62 mi) from the sea."
     ]
    }
   ]
@@ -49,16 +83,5 @@
    "attribution": "(c) Milan Sojitra, some rights reserved (CC BY-NC), uploaded by Milan Sojitra",
    "photo": 48735890
   }
- ],
- "commons": [
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Nicobar_Scops_Owl_-_Shreeram_M_V.jpg/960px-Nicobar_Scops_Owl_-_Shreeram_M_V.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Nicobar_Scops_Owl_-_Shreeram_M_V.jpg",
-   "license": "CC BY-SA 4.0",
-   "artist": "Mvshreeram",
-   "title": "Nicobar Scops Owl - Shreeram M V.jpg"
-  }
- ],
- "commons_checked": "2026-11-16"
+ ]
 }

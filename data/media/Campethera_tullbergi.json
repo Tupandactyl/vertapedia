@@ -1,6 +1,6 @@
 {
  "sci": "Campethera tullbergi",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 17601,
   "name": "Campethera tullbergi",
@@ -42,12 +42,24 @@
    }
   ]
  },
- "curated": [
+ "curated": [],
+ "commons": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13402080/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Scott Bowers, some rights reserved (CC BY-NC), uploaded by Scott Bowers",
-   "photo": 13402080
+   "src": "commons",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Fine-banded_Woodpecker%2C_Uganda_H8O5627_%2816222878628%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fine-banded_Woodpecker,_Uganda_H8O5627_(16222878628).jpg",
+   "license": "CC BY-SA 2.0",
+   "artist": "Francesco Veronesi",
+   "title": "Fine-banded Woodpecker, Uganda H8O5627 (16222878628).jpg"
+  },
+  {
+   "src": "commons",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Campethera_tullbergi_-_avocat_-_657839449.jpeg/960px-Campethera_tullbergi_-_avocat_-_657839449.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Campethera_tullbergi_-_avocat_-_657839449.jpeg",
+   "license": "CC BY 4.0",
+   "artist": "avocat",
+   "title": "Campethera tullbergi - avocat - 657839449.jpeg"
   }
- ]
+ ],
+ "commons_checked": "2026-12-07"
 }

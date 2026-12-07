@@ -1,10 +1,10 @@
 {
  "sci": "Antrostomus ekmani",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 1429248,
   "name": "Antrostomus ekmani",
-  "observations": 20,
+  "observations": 23,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Hispaniolan_nightjar",
   "common": "Hispaniolan Nightjar"
  },
@@ -145,10 +145,22 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/206645571/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Pedro Genaro Rodriguez, some rights reserved (CC BY-NC), uploaded by Pedro Genaro Rodriguez",
+   "photo": 206645571
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/48277487/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Fredy Ruiz, osa oikeuksista pidätetään (CC BY-NC), lähettänyt Fredy Ruiz",
+   "attribution": "(c) Fredy Ruiz, some rights reserved (CC BY-NC), uploaded by Fredy Ruiz",
    "photo": 48277487
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59950477/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Pedro Genaro Rodriguez, some rights reserved (CC BY-NC), uploaded by Pedro Genaro Rodriguez",
+   "photo": 59950477
   }
  ]
 }

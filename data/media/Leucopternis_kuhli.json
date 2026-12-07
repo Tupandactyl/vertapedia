@@ -1,14 +1,22 @@
 {
  "sci": "Leucopternis kuhli",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 5249,
   "name": "Leucopternis kuhli",
-  "observations": 56,
+  "observations": 57,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-browed_hawk",
   "common": "White-browed Hawk"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/448264670/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Filho Manfredini, some rights reserved (CC BY-NC)",
+   "obs": 250620966,
+   "place": "Parauapebas - PA, 68515-000, Brasil",
+   "date": "2024-10-26"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/116531040/{size}.jpg",
    "license": "cc-by-nc",
@@ -16,6 +24,14 @@
    "obs": 71563032,
    "place": "Ramal Nabor jr. - Senador Guiomard - State of Acre, Brazil",
    "date": "2006-06-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727260183/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Miguel, some rights reserved (CC BY-SA)",
+   "obs": 396566236,
+   "place": "Mâncio Lima - AC, 69990-000, Brasil",
+   "date": "2026-08-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/355150147/{size}.jpeg",
@@ -26,12 +42,20 @@
    "date": "2023-09-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727260183/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Miguel, some rights reserved (CC BY-SA)",
-   "obs": 396566236,
-   "place": "Mâncio Lima - AC, 69990-000, Brasil",
-   "date": "2026-08-23"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/755980407/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Joao Quental, some rights reserved (CC BY)",
+   "obs": 410988582,
+   "place": "Itaituba, PA, BR",
+   "date": "2026-10-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/706177166/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) John Bruin, some rights reserved (CC BY-NC)",
+   "obs": 385740962,
+   "place": "Itaituba - State of Pará, Brazil",
+   "date": "2025-06-20"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/445478731/{size}.jpg",
@@ -48,30 +72,6 @@
    "obs": 371868599,
    "place": "Cristalino Lodge, Alta Floresta - State of Mato Grosso, 78580-000, Brazil",
    "date": "2017-07-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/706177166/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) John Bruin, some rights reserved (CC BY-NC)",
-   "obs": 385740962,
-   "place": "Itaituba - State of Pará, Brazil",
-   "date": "2025-06-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/448264670/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Filho Manfredini, some rights reserved (CC BY-NC)",
-   "obs": 250620966,
-   "place": "Parauapebas - PA, 68515-000, Brasil",
-   "date": "2024-10-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114734297/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Bradley Davis, some rights reserved (CC BY-NC)",
-   "obs": 70560752,
-   "place": "Rio Azul Jungle Lodge, Novo Progresso - PA, Brazil",
-   "date": "2019-06-09"
   }
  ],
  "wiki": {

@@ -1,10 +1,10 @@
 {
  "sci": "Aquila verreauxii",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 5077,
   "name": "Aquila verreauxii",
-  "observations": 1864,
+  "observations": 1943,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Verreaux's_eagle",
   "common": "Verreaux's Eagle"
  },
@@ -42,6 +42,14 @@
    "date": "2017-11-27"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/748896826/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gonzalo Giribet, some rights reserved (CC BY-NC)",
+   "obs": 407516098,
+   "place": "Central, Kenya",
+   "date": "2021-08-15"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15626471/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Ernest Porter, some rights reserved (CC BY-NC)",
@@ -64,20 +72,12 @@
    "obs": 251101693,
    "place": "Mokhotlong, Lesotho",
    "date": "2024-10-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/520842542/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) christine_scott, some rights reserved (CC BY-NC)",
-   "obs": 289574344,
-   "place": "Inxuba Yethemba Local Municipality, South Africa",
-   "date": "2025-06-14"
   }
  ],
  "wiki": {
   "title": "Verreaux's eagle",
   "url": "https://en.wikipedia.org/wiki/Verreaux%27s_eagle",
-  "revision": 1369478803,
+  "revision": 1384265295,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Buteogallus urubitinga",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 5238,
   "name": "Buteogallus urubitinga",
-  "observations": 4731,
+  "observations": 4918,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Great_black_hawk",
   "common": "Great Black Hawk"
  },
@@ -34,14 +34,6 @@
    "date": "2009-09-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/596865079/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Joel Erick Nava Doctor, some rights reserved (CC BY-NC)",
-   "obs": 329290298,
-   "place": "El Espinal, 94330 Orizaba, Ver., México",
-   "date": "2025-09-06"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/413656505/{size}.jpeg",
    "license": "cc0",
    "attribution": "no rights reserved",
@@ -50,12 +42,12 @@
    "date": "2024-07-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10123375/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/596865079/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Eduardo Quintero 🌵, some rights reserved (CC BY-NC)",
-   "obs": 7718279,
-   "place": "Badiraguato, Sin., México",
-   "date": "2017-08-27"
+   "attribution": "(c) Joel Erick Nava Doctor, some rights reserved (CC BY-NC)",
+   "obs": 329290298,
+   "place": "El Espinal, 94330 Orizaba, Ver., México",
+   "date": "2025-09-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/418729839/{size}.jpeg",
@@ -64,6 +56,14 @@
    "obs": 235447554,
    "place": "Mercedes, Corrientes, Argentina",
    "date": "2024-06-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10123375/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Eduardo Quintero 🌵, some rights reserved (CC BY-NC)",
+   "obs": 7718279,
+   "place": "Badiraguato, Sin., México",
+   "date": "2017-08-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344099534/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Great black hawk",
   "url": "https://en.wikipedia.org/wiki/Great_black_hawk",
-  "revision": 1313801267,
+  "revision": 1381600079,
   "sections": [
    {
     "h": null,

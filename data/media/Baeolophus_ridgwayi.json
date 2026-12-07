@@ -1,14 +1,22 @@
 {
  "sci": "Baeolophus ridgwayi",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 13634,
   "name": "Baeolophus ridgwayi",
-  "observations": 2491,
+  "observations": 2589,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Juniper_titmouse",
   "common": "Juniper Titmouse"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/750570511/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jennysweatt, some rights reserved (CC BY-NC)",
+   "obs": 408331597,
+   "place": "El Dorado County, CA, USA",
+   "date": "2026-10-14"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/268744237/{size}.jpeg",
    "license": "cc-by",
@@ -42,14 +50,6 @@
    "date": "2022-10-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/261224332/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jon Davenport, some rights reserved (CC BY-NC)",
-   "obs": 151400179,
-   "place": "Grand Canyon Village, AZ 86023, USA",
-   "date": "2023-03-17"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/272056943/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Tom Kennedy, some rights reserved (CC BY)",
@@ -58,12 +58,12 @@
    "date": "2023-04-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/616385027/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Daughter Dad, some rights reserved (CC BY)",
-   "obs": 338896234,
-   "place": "Canyonlands National Park, Utah, USA",
-   "date": "2026-02-15"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/261224332/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jon Davenport, some rights reserved (CC BY-NC)",
+   "obs": 151400179,
+   "place": "Grand Canyon Village, AZ 86023, USA",
+   "date": "2023-03-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/501439566/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Juniper titmouse",
   "url": "https://en.wikipedia.org/wiki/Juniper_titmouse",
-  "revision": 1314863480,
+  "revision": 1380689251,
   "sections": [
    {
     "h": null,

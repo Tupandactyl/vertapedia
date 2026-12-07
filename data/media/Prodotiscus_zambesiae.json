@@ -1,22 +1,14 @@
 {
  "sci": "Prodotiscus zambesiae",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 17588,
   "name": "Prodotiscus zambesiae",
-  "observations": 58,
+  "observations": 61,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Green-backed_honeybird",
   "common": "Green-backed Honeybird"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/88480794/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Doug Macdonald, some rights reserved (CC BY-NC)",
-   "obs": 55563279,
-   "place": "Thetford Estate",
-   "date": "2020-08-05"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53367565/{size}.jpeg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 33943845,
    "place": "Mukuvisi Woodlands, Harare, Zimbabwe",
    "date": "2019-10-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/88480794/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Doug Macdonald, some rights reserved (CC BY-NC)",
+   "obs": 55563279,
+   "place": "Thetford Estate",
+   "date": "2020-08-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/310418924/{size}.jpeg",
@@ -42,22 +42,6 @@
    "date": "2023-09-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/308520303/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Marc Henrion, some rights reserved (CC BY-NC)",
-   "obs": 177393731,
-   "place": "Nkhotakota, Malawi",
-   "date": "2023-08-05"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/352125231/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Duncan McKenzie, some rights reserved (CC BY-NC)",
-   "obs": 199651770,
-   "place": "Kipushi, Democratic Republic of the Congo",
-   "date": "2018-06-20"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/97472120/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) markusgmeiner, some rights reserved (CC BY-NC)",
@@ -72,12 +56,28 @@
    "obs": 7259669,
    "place": "Ngomakurira, Zimbabwe",
    "date": "2017-07-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/308520303/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Marc Henrion, some rights reserved (CC BY-NC)",
+   "obs": 177393731,
+   "place": "Nkhotakota, Malawi",
+   "date": "2023-08-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/352125231/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Duncan McKenzie, some rights reserved (CC BY-NC)",
+   "obs": 199651770,
+   "place": "Kipushi, Democratic Republic of the Congo",
+   "date": "2018-06-20"
   }
  ],
  "wiki": {
   "title": "Green-backed honeybird",
   "url": "https://en.wikipedia.org/wiki/Green-backed_honeybird",
-  "revision": 1348795808,
+  "revision": 1388249870,
   "sections": [
    {
     "h": null,
@@ -122,7 +122,7 @@
     "h": "Breeding",
     "level": 3,
     "paras": [
-     "Not much is known about the courtship display of this species. Observers have noticed that it possibly calls over the treetops. Two to four birds may fly about, fan their tail, hold their wings vertically as they reach for another, glide, and drop behind the potential mate. Otherwise, if it is perched, it may potentially bow to the other with its white patch on the tail feathers erected. During or after the rainy season, this honeybird starts laying eggs. In the North, the dates are from April to July, and in December and February. In the South, it’s from August to October.",
+     "Not much is known about the courtship display of this species. Observers have noticed that it possibly calls over the treetops. Two to four birds may fly about, fan their tail, hold their wings vertically as they reach for another, glide, and drop behind the potential mate. Otherwise, if it is perched, it may potentially bow to the other with its white patch on the tail feathers erected. During or after the rainy season, this honeybird starts laying eggs. In the North, the dates are from April to July, and in December and February. In the South, it's from August to October.",
      "This bird is a brood parasite, meaning it lays its eggs in other species’ nests and uses those species to care for its young. The green-backed honeybird itself does not provide parental care, nor does it build nests for its juveniles. Its primary hosts are mainly three species of white-eyes: the Abyssinian white-eye, the Ethiopian white-eye, and the Northern yellow white-eye. It also uses the amethyst sunbird, a few flycatchers, and the Southern black-tit. The black-tit does not nest in a cup-shaped nest like the other hosts, but in holes in trees. Females lay two or more small white or pale blue eggs per breeding season. The pale blue eggs are only recorded in the South. The eggs are about 15mm by 12mm. Most of the time, the female lays one egg per host nest, but occasionally, two may be found in the same nest. Only the juvenile honeybirds have been found in the host’s parasitised nest, implying that the other eggs were destroyed either by the mother or the young honeybird. The young birds have a tiny, hooked bill that they lose after 7 days. The host incubates the younglings for 13 days or less; the juveniles can fly after about 21 days but remain with the host for about another week. To beg for care, young green-backed honeybirds droop their wings and show their mouth opening to their host parents."
     ]
    },
@@ -131,7 +131,7 @@
     "level": 3,
     "paras": [
      "This bird mostly eats spiders and insects like scale insects, termites, beetles, true bugs, moths, caterpillars, and flying insects. Unlike other species in its family, the green-backed honeybird does not eat beeswax, as it lacks the thick skin that the other honeyguides have. Still, it consumes waxy insect shed skin. This species sometimes eats seeds, Loranthus berries, and other fruits, such as mistletoe. When available, it may drink from bird baths.",
-     "The green-backed honeybird perches as it waits for its next meal. Once it has found its prey, it charges at the insect and catches it mid-air. This is called flycatching. In the air, it spread its tail, showing off its entirely white outer tips. It doesn’t always return to its perch directly; sometimes circling, zig-zagging, or fluttering to one side before going to another perch. It also creeps along the bark and leaf clusters, and searches among the moss and lichens for scaly insects. It may forage with flocks of sylviid warblers, cuckooshrikes, bulbuls, white-eyes, and weaver finches. Two or rarely three green-backed honeybirds forage together in these flocks, sometimes alongside Brown-backed honeybirds."
+     "The green-backed honeybird perches as it waits for its next meal. Once it has found its prey, it charges at the insect and catches it mid-air. This is called flycatching. In the air, it spread its tail, showing off its entirely white outer tips. It doesn't always return to its perch directly; sometimes circling, zig-zagging, or fluttering to one side before going to another perch. It also creeps along the bark and leaf clusters, and searches among the moss and lichens for scaly insects. It may forage with flocks of sylviid warblers, cuckooshrikes, bulbuls, white-eyes, and weaver finches. Two or rarely three green-backed honeybirds forage together in these flocks, sometimes alongside Brown-backed honeybirds."
     ]
    },
    {
@@ -147,19 +147,19 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354516583/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) GLENN STOCKIL, algunos derechos reservados (CC BY-NC), subido por GLENN STOCKIL",
+   "attribution": "(c) GLENN STOCKIL, some rights reserved (CC BY-NC), uploaded by GLENN STOCKIL",
    "photo": 354516583
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/171918026/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) dbeadle, algunos derechos reservados (CC BY-NC), subido por dbeadle",
+   "attribution": "(c) dbeadle, some rights reserved (CC BY-NC), uploaded by dbeadle",
    "photo": 171918026
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/310418924/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Nancy McIntyre, algunos derechos reservados (CC BY-NC), subido por Nancy McIntyre",
+   "attribution": "(c) Nancy McIntyre, some rights reserved (CC BY-NC), uploaded by Nancy McIntyre",
    "photo": 310418924
   }
  ]

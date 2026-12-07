@@ -1,22 +1,14 @@
 {
  "sci": "Hamirostra melanosternon",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 5288,
   "name": "Hamirostra melanosternon",
-  "observations": 326,
+  "observations": 339,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black-breasted_buzzard",
   "common": "Black-breasted Kite"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/411346927/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Phil Barron, some rights reserved (CC BY-NC)",
-   "obs": 231589545,
-   "place": "Muloorina, SA, AU",
-   "date": "2024-07-25"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/73274017/{size}.jpg",
    "license": "cc-by",
@@ -24,6 +16,14 @@
    "obs": 46198439,
    "place": "Unincorp. Flinders Ranges, AU-SA, AU",
    "date": "2017-06-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/411346927/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Phil Barron, some rights reserved (CC BY-NC)",
+   "obs": 231589545,
+   "place": "Muloorina, SA, AU",
+   "date": "2024-07-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/141371031/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Black-breasted buzzard",
   "url": "https://en.wikipedia.org/wiki/Black-breasted_buzzard",
-  "revision": 1364771598,
+  "revision": 1379733605,
   "sections": [
    {
     "h": null,

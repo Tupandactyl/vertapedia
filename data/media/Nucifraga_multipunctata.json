@@ -1,10 +1,10 @@
 {
  "sci": "Nucifraga multipunctata",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 144756,
   "name": "Nucifraga multipunctata",
-  "observations": 25,
+  "observations": 23,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Large-spotted_nutcracker",
   "common": "Kashmir Nutcracker"
  },
@@ -42,20 +42,20 @@
    "date": "2022-07-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/745434209/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Maja Tukalska, some rights reserved (CC BY-NC)",
-   "obs": 405799066,
-   "place": "Stary Kamień 5, 82-550, Polska",
-   "date": "2026-10-04"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/355197347/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Uday Agashe, some rights reserved (CC BY-NC)",
    "obs": 201234873,
    "place": "Yusmarg, Kashmir",
    "date": "2024-02-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/689535199/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Uday Agashe, some rights reserved (CC BY-NC)",
+   "obs": 377088756,
+   "place": "Gulmarg 193403",
+   "date": "2026-06-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/394814034/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Kashmir nutcracker",
   "url": "https://en.wikipedia.org/wiki/Kashmir_nutcracker",
-  "revision": 1314763976,
+  "revision": 1379734177,
   "sections": [
    {
     "h": null,
@@ -156,6 +156,12 @@
    "license": "cc0",
    "attribution": "no rights reserved, uploaded by James Eaton",
    "photo": 336832751
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336832726/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved, uploaded by James Eaton",
+   "photo": 336832726
   }
  ]
 }

@@ -1,22 +1,14 @@
 {
  "sci": "Melanerpes chrysogenys",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 18206,
   "name": "Melanerpes chrysogenys",
-  "observations": 5904,
+  "observations": 6001,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Golden-cheeked_woodpecker",
   "common": "Golden-cheeked Woodpecker"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180381002/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Francisco Farriols Sarabia, some rights reserved (CC BY)",
-   "obs": 107269855,
-   "place": "Fderik, Mauritania",
-   "date": "2022-02-22"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/184001607/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 109198509,
    "place": "Cabo Corrientes, Jalisco, Mexico",
    "date": "2022-03-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180381002/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Francisco Farriols Sarabia, some rights reserved (CC BY)",
+   "obs": 107269855,
+   "place": "Fderik, Mauritania",
+   "date": "2022-02-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2945739/{size}.jpg",
@@ -50,14 +50,6 @@
    "date": "2022-03-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/482291374/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Noé Abraham Muñoz Padilla, some rights reserved (CC BY-NC)",
-   "obs": 268321822,
-   "place": "Cabo Corrientes, Jal., México",
-   "date": "2025-02-28"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608247369/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Harry Hill, some rights reserved (CC BY-NC)",
@@ -66,18 +58,26 @@
    "date": "2026-01-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/681245496/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/482291374/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) tanageraz, some rights reserved (CC BY-NC)",
-   "obs": 372794294,
-   "place": "48422 Yelapa, Jalisco, Mexico",
-   "date": "2017-04-18"
+   "attribution": "(c) Noé Abraham Muñoz Padilla, some rights reserved (CC BY-NC)",
+   "obs": 268321822,
+   "place": "Cabo Corrientes, Jal., México",
+   "date": "2025-02-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764725911/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) cheeseville, some rights reserved (CC BY-NC)",
+   "obs": 415315842,
+   "place": "Calle Francisco I Madero, Puerto Vallarta, Jal., MX",
+   "date": "2026-11-17"
   }
  ],
  "wiki": {
   "title": "Golden-cheeked woodpecker",
   "url": "https://en.wikipedia.org/wiki/Golden-cheeked_woodpecker",
-  "revision": 1313937079,
+  "revision": 1385823477,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Pteroglossus castanotis",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 18581,
   "name": "Pteroglossus castanotis",
-  "observations": 3692,
+  "observations": 3856,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Chestnut-eared_aracari",
   "common": "Chestnut-eared Aracari"
  },
@@ -34,14 +34,6 @@
    "date": "2011-08-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55334628/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Yantza Farm, Zamora-Chinchipe, Ecuador, some rights reserved (CC BY-NC)",
-   "obs": 35103587,
-   "place": "Yantzaza, Zamora Chinchipe, EC",
-   "date": "2019-10-30"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63281087/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Paul Steeves, some rights reserved (CC BY-NC)",
@@ -50,20 +42,28 @@
    "date": "2016-09-03"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/738832099/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) puffleg, some rights reserved (CC BY-NC)",
+   "obs": 402461725,
+   "place": "Estr. Transpantaneira, Km 10 - Zona Rural, Poconé - MT, 78175-000, Brazil",
+   "date": "2026-08-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55334628/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Yantza Farm, Zamora-Chinchipe, Ecuador, some rights reserved (CC BY-NC)",
+   "obs": 35103587,
+   "place": "Yantzaza, Zamora Chinchipe, EC",
+   "date": "2019-10-30"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/70997872/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Fernando, some rights reserved (CC BY-NC)",
    "obs": 44786214,
    "place": "Florencia, Caquetá, Colombia",
    "date": "2020-05-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/559798542/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Gustavo Fernando Durán, some rights reserved (CC BY-NC-SA)",
-   "obs": 290304996,
-   "place": "Puerto Iguazú, Misiones, Argentina",
-   "date": "2025-05-30"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/671066659/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Chestnut-eared aracari",
   "url": "https://en.wikipedia.org/wiki/Chestnut-eared_aracari",
-  "revision": 1377428568,
+  "revision": 1387605067,
   "sections": [
    {
     "h": null,
@@ -90,14 +90,14 @@
     "h": "Taxonomy and systematics",
     "level": 2,
     "paras": [
-     "Two subspecies of chestnut-eared aracari are recognized, the nominate P. c. castanotis (Gould, 1834) and P. c. australis (Cassin, 1867)."
+     "Two subspecies of chestnut-eared aracari are recognized: the nominate P. c. castanotis (Gould, 1834) and P. c. australis (Cassin, 1867)."
     ]
    },
    {
     "h": "Description",
     "level": 2,
     "paras": [
-     "The chestnut-eared aracari is 43 to 47 cm (17 to 19 in) long and weighs 220 to 310 g (7.8 to 11 oz). Males and females have the same bill coloration, though the female's bill is shorter. The bills of nominate subspecies adults have a yellow line at the base and a mostly black mandible. The maxilla has a black stripe on the culmen, a triangle of black narrowing toward the tip, orange-yellow between them, and black and ivory markings on the edge that look like teeth. Adult males have a black crown and upper nape, a chestnut lower nape, a dark green back, and a red rump. They have blue facial skin and the sides of their face and their upper throat are brown to chestnut. Their lower throat is black, their breast yellow, their lower breast red and chestnut-black, their belly yellow, and their thighs usually cinnamon. Adult females are browner than males on the crown, nape, and upper throat, and the black band on the lower throat is thinner. Juveniles are duller overall, with a muted bill pattern without the \"teeth\" and no yellow basal line.",
+     "The chestnut-eared aracari is 43 to 47 cm (17 to 19 in) long and weighs 220 to 310 g (7.8 to 11 oz). Males and females have the same bill coloration, though the female's bill is shorter. The bills of nominate subspecies adults have a yellow line at the base and a mostly black mandible. The maxilla has a black stripe on the culmen, a triangle of black narrowing toward the tip, orange-yellow between them, and black and ivory markings on the edge that look like teeth. Adult males have a black crown and upper nape, a chestnut lower nape, a dark green back, and a red rump. They have blue facial skin, and the sides of their face and their upper throat are brown to chestnut. Their lower throat is black, their breast yellow, their lower breast red and chestnut-black, their belly yellow, and their thighs usually cinnamon. Adult females are browner than males on the crown, nape, and upper throat, and the black band on the lower throat is thinner. Juveniles are duller overall, with a muted bill pattern without the \"teeth\" and no yellow basal line.",
      "Subspecies P. c. australis is paler overall than the nominate. Their cheeks and upper throat are rusty, their breast band red and rufous, and their thighs green and rusty. Their bill has a wider orange basal line than the nominate and has a red mark next to it."
     ]
    },
@@ -105,8 +105,8 @@
     "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "The chestnut-eared aracari is a bird of the western and southern Amazon Basin. The nominate subspecies is the more northerly. It is found from southern and eastern Colombia south through eastern Ecuador to southeastern Peru, east into Brazil along the Amazon to the Rio Negro and Acre and Amazonas states. P. c. australis is found from south of the Amazon in north central Brazil south through northern Bolivia, eastern Paraguay, and northeastern Argentina's Misiones Province into southeastern Brazil to Minas Gerais, São Paulo state, and Rio Grande do Sul.",
-     "The chestnut-eared aracari is found in a wide variety of landscapes, many of which are characterized by standing or flowing water. Examples include wet forest by lakes and rivers, várzea, forested river islands, and swamp and gallery forest. It also occurs at edges, clearings, and disturbed areas of drier forest, bamboo and canebrakes, cerrado, and coffee plantations. In elevation it is mostly found below 600 m (2,000 ft) but occurs up to about 1,300 m (4,300 ft) at some Andean locations and to more than 1,000 m (3,300 ft) in southeastern Brazil."
+     "The chestnut-eared aracari is a bird of the western and southern Amazon Basin. The nominate subspecies is the more northerly. It is found from southern and eastern Colombia south through eastern Ecuador to southeastern Peru, east into Brazil along the Amazon to the Rio Negro and Acre and Amazonas states. P. c. australis is found from south of the Amazon in north-central Brazil south through northern Bolivia, eastern Paraguay, and northeastern Argentina's Misiones Province into southeastern Brazil to Minas Gerais, São Paulo state, and Rio Grande do Sul.",
+     "The chestnut-eared aracari is found in a wide variety of landscapes, many of which are characterized by standing or flowing water. Examples include wet forest by lakes and rivers, várzea, forested river islands, and swamp and gallery forest. It also occurs at edges, clearings, and disturbed areas of drier forest, bamboo and cane brakes, cerrado, and coffee plantations. In elevation it is mostly found below 600 m (1,970 ft) but occurs up to about 1,300 m (4,270 ft) at some Andean locations and to more than 1,000 m (3,280 ft) in southeastern Brazil."
     ]
    },
    {
@@ -118,7 +118,7 @@
     "h": "Movement",
     "level": 3,
     "paras": [
-     "The chestnut-eared aracari does not make conventional migration but does gather in loose flocks and move for the austral winter into areas with much fruit such as plantations."
+     "The chestnut-eared aracari does not make conventional migration but does gather in loose flocks and move for the austral winter into areas with much fruit, such as plantations."
     ]
    },
    {
@@ -139,7 +139,7 @@
     "h": "Vocalization",
     "level": 3,
     "paras": [
-     "The chestnut-eared aracari's principal call is a \"piercing and high-pitched....'sneeep' to [a] longer 'psheee-eeep'\". It also makes a \"single 'tekk' call, low 'eeee-eee' call with 4 whistled 'weet' notes and a 'pyeee-tyee-tyee-tyee-tyet'.\""
+     "The chestnut-eared aracari's principal call is a \"piercing and high-pitched... 'sneeep' to [a] longer 'psheee-eeep '\"'. It also makes a \"single 'tekk' call, low 'eeee-eee' call with 4 whistled 'weet' notes and a 'pyeee-tyee-tyee-tyee-tyet'.\""
     ]
    },
    {
@@ -153,6 +153,12 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/739706520/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Matt Blue, some rights reserved (CC BY-NC), uploaded by Matt Blue",
+   "photo": 739706520
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66915535/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Carlos Sanchez, some rights reserved (CC BY-NC), uploaded by Carlos Sanchez",
@@ -163,12 +169,6 @@
    "license": "cc-by-nc",
    "attribution": "(c) Paul Steeves, some rights reserved (CC BY-NC), uploaded by Paul Steeves",
    "photo": 63281087
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9260488/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) augur, some rights reserved (CC BY-NC)",
-   "photo": 9260488
   }
  ]
 }

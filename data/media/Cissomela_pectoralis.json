@@ -1,22 +1,14 @@
 {
  "sci": "Cissomela pectoralis",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 144711,
   "name": "Cissomela pectoralis",
-  "observations": 180,
+  "observations": 191,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Banded_honeyeater",
   "common": "Banded Honeyeater"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54976387/{size}.jpeg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Graham Winterflood, some rights reserved (CC BY-SA)",
-   "obs": 34893749,
-   "place": "Gregory QLD 4830, Australia",
-   "date": "2018-06-11"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/176221979/{size}.jpeg",
    "license": "cc-by",
@@ -24,30 +16,6 @@
    "obs": 105078596,
    "place": "Katherine, Northern Territory, Australia",
    "date": "2022-01-09"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/209766817/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Marie Tarrant, some rights reserved (CC BY-NC)",
-   "obs": 123798974,
-   "place": "National Park Road, Lawn Hill QLD 4825, Australia",
-   "date": "2018-09-25"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/218784878/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Paul Whitington, some rights reserved (CC BY)",
-   "obs": 128786448,
-   "place": "Kakadu NT 0822, Australia",
-   "date": "2015-04-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/334893663/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) danicalockett, some rights reserved (CC BY-NC)",
-   "obs": 190966698,
-   "place": "Dinden National Park, Mareeba, QLD, AU",
-   "date": "2023-11-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605040831/{size}.jpg",
@@ -58,6 +26,22 @@
    "date": "2019-07-12"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/334893663/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) danicalockett, some rights reserved (CC BY-NC)",
+   "obs": 190966698,
+   "place": "Dinden National Park, Mareeba, QLD, AU",
+   "date": "2023-11-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54976387/{size}.jpeg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Graham Winterflood, some rights reserved (CC BY-SA)",
+   "obs": 34893749,
+   "place": "Gregory QLD 4830, Australia",
+   "date": "2018-06-11"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/718450887/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) wildren, some rights reserved (CC BY-NC)",
@@ -66,12 +50,28 @@
    "date": "2026-07-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338738800/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/218784878/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Paul Whitington, some rights reserved (CC BY)",
+   "obs": 128786448,
+   "place": "Kakadu NT 0822, Australia",
+   "date": "2015-04-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/209766817/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Eddy Smith, some rights reserved (CC BY-NC)",
-   "obs": 192898376,
-   "place": "Crinum QLD 4723, Australia",
-   "date": "2022-08-04"
+   "attribution": "(c) Marie Tarrant, some rights reserved (CC BY-NC)",
+   "obs": 123798974,
+   "place": "National Park Road, Lawn Hill QLD 4825, Australia",
+   "date": "2018-09-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456990281/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) David White, some rights reserved (CC BY-NC)",
+   "obs": 255053807,
+   "place": "Lakefield QLD, Australia",
+   "date": "2024-07-29"
   }
  ],
  "wiki": {

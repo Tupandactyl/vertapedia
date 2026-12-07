@@ -1,10 +1,10 @@
 {
  "sci": "Epthianura tricolor",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 12646,
   "name": "Epthianura tricolor",
-  "observations": 628,
+  "observations": 677,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Crimson_chat",
   "common": "Crimson Chat"
  },
@@ -32,6 +32,14 @@
    "obs": 84262129,
    "place": "Sturt, Unincorp. Far West, AU-NS, AU",
    "date": "2021-06-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768268373/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Trakka53, some rights reserved (CC BY-NC)",
+   "obs": 417101113,
+   "place": "Riverland Biosphere Reserve, Gluepot, SA, AU",
+   "date": "2026-11-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328604888/{size}.png",
@@ -64,20 +72,12 @@
    "obs": 329426090,
    "place": "Wilgena SA 5719, Australia",
    "date": "2025-11-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/416518147/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Phil Barron, some rights reserved (CC BY-NC)",
-   "obs": 234306960,
-   "place": "Stuarts Creek, SA, AU",
-   "date": "2024-08-06"
   }
  ],
  "wiki": {
   "title": "Crimson chat",
   "url": "https://en.wikipedia.org/wiki/Crimson_chat",
-  "revision": 1314203882,
+  "revision": 1379733845,
   "sections": [
    {
     "h": null,

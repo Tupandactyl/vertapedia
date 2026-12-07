@@ -1,10 +1,10 @@
 {
  "sci": "Geranospiza caerulescens",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 5411,
   "name": "Geranospiza caerulescens",
-  "observations": 2679,
+  "observations": 2809,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Crane_hawk",
   "common": "Crane Hawk"
  },
@@ -42,12 +42,20 @@
    "date": "2017-01-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/417927/{size}.JPG",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/309889451/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Rafael Paredes Montesinos, some rights reserved (CC BY-NC)",
-   "obs": 334913,
-   "place": "Mapastepec, Chiapas",
-   "date": "2006-09-06"
+   "attribution": "(c) Carla Morris, some rights reserved (CC BY-NC)",
+   "obs": 178119744,
+   "place": "800 meters west of Herradura entrance, Puntarenas Province, Playa Herradura, 60101, Costa Rica",
+   "date": "2023-08-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/355039983/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) David Ruíz Domínguez, some rights reserved (CC BY-NC)",
+   "obs": 201157067,
+   "place": "28350 Col., México",
+   "date": "2024-02-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/24255428/{size}.jpg",
@@ -64,20 +72,12 @@
    "obs": 19558903,
    "place": "Reserva Natural Privada La Escondida, San Fernando, Provincia de Buenos Aires, Argentina",
    "date": "2018-10-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/309889451/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Carla Morris, some rights reserved (CC BY-NC)",
-   "obs": 178119744,
-   "place": "800 meters west of Herradura entrance, Puntarenas Province, Playa Herradura, 60101, Costa Rica",
-   "date": "2023-08-04"
   }
  ],
  "wiki": {
   "title": "Crane hawk",
   "url": "https://en.wikipedia.org/wiki/Crane_hawk",
-  "revision": 1314473577,
+  "revision": 1384906776,
   "sections": [
    {
     "h": null,
@@ -92,12 +92,12 @@
     "paras": [
      "The crane hawk used to be many species that were recently lumped into one. Those species are now designated as subspecies. Color varies clinally, though, and it is now commonly accepted that they comprise one species. There are also two species of harrier-hawks in Africa of the genus Polyboroides that, while they are morphologically and behaviorally similar, are not very closely related. They serve as a good example of convergent evolution.",
      "Six subspecies are recognised:",
-     "G. c. livens Bangs & Penard, TE, 1921 – northwest Mexico",
-     "G. c. nigra (Du Bus de Gisignies, 1847) – Mexico to central Panama",
-     "G. c. balzarensis Sclater, WL, 1918 – east Panama to northwest Peru",
-     "G. c. caerulescens (Vieillot, 1817) – east Colombia to the Guianas to east Peru and Amazonian Brazil",
-     "G. c. gracilis (Temminck, 1821) – northeast Brazil",
-     "G. c. flexipes Peters, JL, 1935 – south Brazil to Paraguay, Bolivia, north Argentina and Uruguay"
+     "Geranospiza caerulescens livens Bangs & Penard, TE, 1921 – northwest Mexico",
+     "Geranospiza caerulescens nigra (Du Bus de Gisignies, 1847) – Mexico to central Panama",
+     "Geranospiza caerulescens balzarensis Sclater, WL, 1918 – east Panama to northwest Peru",
+     "Geranospiza caerulescens caerulescens (Vieillot, 1817) – east Colombia to the Guianas to east Peru and Amazonian Brazil",
+     "Geranospiza caerulescens gracilis (Temminck, 1821) – northeast Brazil",
+     "Geranospiza caerulescens flexipes Peters, JL, 1935 – south Brazil to Paraguay, Bolivia, north Argentina and Uruguay"
     ]
    },
    {
@@ -138,10 +138,10 @@
    "photo": 31307312
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/302908617/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/735330556/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) jtajax, some rights reserved (CC BY-NC)",
-   "photo": 302908617
+   "attribution": "(c) Matt Blue, some rights reserved (CC BY-NC), uploaded by Matt Blue",
+   "photo": 735330556
   }
  ]
 }

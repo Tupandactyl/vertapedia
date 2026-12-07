@@ -1,22 +1,14 @@
 {
  "sci": "Lybius rubrifacies",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 117164,
   "name": "Lybius rubrifacies",
-  "observations": 20,
+  "observations": 22,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Red-faced_barbet",
   "common": "Red-faced Barbet"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111219026/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Mikael Bauer, some rights reserved (CC BY-NC)",
-   "obs": 68652815,
-   "place": "Uganda",
-   "date": "2012-08-06"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246875161/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 143901861,
    "place": "Uganda",
    "date": "2022-11-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111219026/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Mikael Bauer, some rights reserved (CC BY-NC)",
+   "obs": 68652815,
+   "place": "Uganda",
+   "date": "2012-08-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45233422/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Red-faced barbet",
   "url": "https://en.wikipedia.org/wiki/Red-faced_barbet",
-  "revision": 1358422885,
+  "revision": 1380595467,
   "sections": [
    {
     "h": null,

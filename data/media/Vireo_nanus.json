@@ -1,22 +1,14 @@
 {
  "sci": "Vireo nanus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 17361,
   "name": "Vireo nanus",
-  "observations": 48,
+  "observations": 50,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Flat-billed_vireo",
   "common": "Flat-billed Vireo"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/386718398/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Juan Sangiovanni, some rights reserved (CC BY-NC)",
-   "obs": 218537230,
-   "place": "Dominicus, República Dominicana",
-   "date": "2024-05-25"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/286408736/{size}.png",
    "license": "cc-by-nc",
@@ -26,12 +18,28 @@
    "date": "2023-05-13"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/386718398/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Juan Sangiovanni, some rights reserved (CC BY-NC)",
+   "obs": 218537230,
+   "place": "Dominicus, República Dominicana",
+   "date": "2024-05-25"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252133541/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Lucas H. Fink, some rights reserved (CC BY-NC)",
    "obs": 146629575,
    "place": "La Española, Punta Cana, La Altagracia, DO",
    "date": "2023-01-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766466166/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jeffrey H. Skevington, some rights reserved (CC BY-NC)",
+   "obs": 416203827,
+   "place": "Bayahíbe, Yuma, DO",
+   "date": "2026-11-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/291035669/{size}.jpeg",
@@ -64,14 +72,6 @@
    "obs": 271038160,
    "place": "87HX+WXG, 84000, Dominican Republic",
    "date": "2025-04-09"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/366153771/{size}.png",
-   "license": "cc-by-nc",
-   "attribution": "(c) Pedro Genaro Rodriguez, some rights reserved (CC BY-NC)",
-   "obs": 207030500,
-   "place": "85JQ+X7Q Sendero Guaraguao, Unnamed Road, Dominicus 23000, Dominican Republic",
-   "date": "2024-03-28"
   }
  ],
  "wiki": {

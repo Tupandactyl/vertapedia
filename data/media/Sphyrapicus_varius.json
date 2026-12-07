@@ -1,10 +1,10 @@
 {
  "sci": "Sphyrapicus varius",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 18463,
   "name": "Sphyrapicus varius",
-  "observations": 62199,
+  "observations": 64598,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Yellow-bellied_sapsucker",
   "common": "Yellow-bellied Sapsucker"
  },
@@ -34,6 +34,22 @@
    "date": "2017-06-11"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/128018154/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Kyle Tansley, some rights reserved (CC BY-NC)",
+   "obs": 78239989,
+   "place": "Colchester Village, Winooski, VT, USA",
+   "date": "2021-05-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/516639160/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Martin Tremblay, some rights reserved (CC BY)",
+   "obs": 287336229,
+   "place": "Sainte-Julienne - Réserve Beauréal",
+   "date": "2025-06-05"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60408646/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) bwood708, some rights reserved (CC BY-NC)",
@@ -50,34 +66,18 @@
    "date": "2021-12-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/128018154/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Kyle Tansley, some rights reserved (CC BY-NC)",
-   "obs": 78239989,
-   "place": "Colchester Village, Winooski, VT, USA",
-   "date": "2021-05-08"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/497375783/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) larrymcdaniel, some rights reserved (CC BY-NC)",
    "obs": 276992177,
    "place": "Roan Mountain State Park, 527 TN-143, Roan Mountain, TN 37687, USA",
    "date": "2025-04-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/516639160/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Martin Tremblay, some rights reserved (CC BY)",
-   "obs": 287336229,
-   "place": "Sainte-Julienne - Réserve Beauréal",
-   "date": "2025-06-05"
   }
  ],
  "wiki": {
   "title": "Yellow-bellied sapsucker",
   "url": "https://en.wikipedia.org/wiki/Yellow-bellied_sapsucker",
-  "revision": 1368641490,
+  "revision": 1386485459,
   "sections": [
    {
     "h": null,
@@ -90,7 +90,7 @@
     "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "The yellow-bellied sapsucker was described and illustrated using a hand-coloured plate by the English naturalist Mark Catesby in his The Natural History of Carolina, Florida and the Bahama Islands which was published between 1729 and 1732. When in 1766 the Swedish naturalist Carl Linnaeus updated his Systema Naturae for the twelfth edition, he included the yellow-bellied sapsucker, coined the binomial name Picus varius and cited Catesby's book. The specific epithet varius is the Latin word meaning \"various\", \"diverse\" or \"variegated\". Linnaeus specified the type locality as America septentrionalis (North America) but the locality is now restricted to South Carolina. The yellow-bellied sapsucker is now placed in the genus Sphyrapicus that was erected in 1858 by the American naturalist Spencer Baird with the yellow-bellied sapsucker as the type species. Within the genus Sphyrapicus, the yellow-bellied sapsucker is sister to a clade containing the red-breasted sapsucker (Sphyrapicus ruber) and the red-naped sapsucker (Sphyrapicus nuchalis). The species is monotypic: no subspecies are recognised."
+     "The yellow-bellied sapsucker was described and illustrated using a hand-coloured plate by the English naturalist Mark Catesby in his The Natural History of Carolina, Florida and the Bahama Islands which was published between 1729 and 1732. When in 1766 the Swedish naturalist Carl Linnaeus updated his Systema Naturae for the twelfth edition, he included the yellow-bellied sapsucker, coined the binomial name Picus varius and cited Catesby's book. The specific epithet varius is the Latin word meaning \"various,\" \"diverse,\" or \"variegated.\" Linnaeus specified the type locality as America septentrionalis (North America) but the locality is now restricted to South Carolina. The yellow-bellied sapsucker is now placed in the genus Sphyrapicus that was erected in 1858 by the American naturalist Spencer Baird with the yellow-bellied sapsucker as the type species. Within the genus Sphyrapicus, the yellow-bellied sapsucker is sister to a clade containing the red-breasted sapsucker (Sphyrapicus ruber) and the red-naped sapsucker (Sphyrapicus nuchalis). The species is monotypic: no subspecies are recognised."
     ]
    },
    {

@@ -1,10 +1,10 @@
 {
  "sci": "Selenidera gouldii",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 18516,
   "name": "Selenidera gouldii",
-  "observations": 121,
+  "observations": 126,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Gould's_toucanet",
   "common": "Gould's Toucanet"
  },
@@ -26,6 +26,14 @@
    "date": "2022-09-19"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/497671325/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Chris Bell, some rights reserved (CC BY-NC)",
+   "obs": 277154734,
+   "place": "Guaramiranga, BR-CE, BR",
+   "date": "2024-08-29"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/455381346/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) eduardovieira17, some rights reserved (CC BY-NC)",
@@ -42,22 +50,6 @@
    "date": "2024-10-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/366539/{size}.JPG",
-   "license": "cc-by-nc",
-   "attribution": "(c) Carmelo López Abad, some rights reserved (CC BY-NC)",
-   "obs": 295929,
-   "place": "Cristalino Jungle Lodge, Alta Floresta, Mato Grosso, Brasil",
-   "date": "2011-11-18"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/497671325/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Chris Bell, some rights reserved (CC BY-NC)",
-   "obs": 277154734,
-   "place": "Guaramiranga, BR-CE, BR",
-   "date": "2024-08-29"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/524710102/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Laura Gaudette, some rights reserved (CC BY)",
@@ -72,6 +64,14 @@
    "obs": 311772280,
    "place": "Guaramiranga - Ceará, Brazil",
    "date": "2025-09-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/366539/{size}.JPG",
+   "license": "cc-by-nc",
+   "attribution": "(c) Carmelo López Abad, some rights reserved (CC BY-NC)",
+   "obs": 295929,
+   "place": "Cristalino Jungle Lodge, Alta Floresta, Mato Grosso, Brasil",
+   "date": "2011-11-18"
   }
  ],
  "wiki": {

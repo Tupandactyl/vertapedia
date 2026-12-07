@@ -1,14 +1,22 @@
 {
  "sci": "Hyliota australis",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 116925,
   "name": "Hyliota australis",
-  "observations": 39,
+  "observations": 40,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Southern_hyliota",
   "common": "Southern Hyliota"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/746588299/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) simonescrase, some rights reserved (CC BY-NC)",
+   "obs": 406369082,
+   "place": "WPW2+2G, Mutare, Zimbabwe",
+   "date": "2026-10-06"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444650589/{size}.jpg",
    "license": "cc-by",
@@ -34,12 +42,12 @@
    "date": "2021-10-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/746588299/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/228633522/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) simonescrase, some rights reserved (CC BY-NC)",
-   "obs": 406369082,
-   "place": "WPW2+2G, Mutare, Zimbabwe",
-   "date": "2026-10-06"
+   "attribution": "(c) Matthew Rea, some rights reserved (CC BY-NC)",
+   "obs": 134161173,
+   "place": "Marondera, Zimbabwe",
+   "date": "2022-09-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/78919535/{size}.jpg",
@@ -58,20 +66,12 @@
    "date": "2025-05-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/228633522/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Matthew Rea, some rights reserved (CC BY-NC)",
-   "obs": 134161173,
-   "place": "Marondera, Zimbabwe",
-   "date": "2022-09-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/337823669/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/264052865/{size}.jpeg",
    "license": "cc-by",
-   "attribution": "(c) i_c_riddell, some rights reserved (CC BY)",
-   "obs": 192440746,
-   "place": "Gosho Park, Marondera, Zimbabwe",
-   "date": "2023-11-27"
+   "attribution": "(c) scaup, some rights reserved (CC BY)",
+   "obs": 152924952,
+   "place": "Harare East, Harare, Zimbabwe",
+   "date": "2015-11-23"
   }
  ],
  "wiki": {

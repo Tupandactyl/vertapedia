@@ -1,14 +1,22 @@
 {
  "sci": "Campephaga flava",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 8313,
   "name": "Campephaga flava",
-  "observations": 907,
+  "observations": 950,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black_cuckooshrike",
   "common": "Black Cuckooshrike"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/756417502/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Lara Antoniades, some rights reserved (CC BY-NC)",
+   "obs": 411203616,
+   "place": "George Rex Drive, Knysna, Western Cape, ZA",
+   "date": "2026-10-27"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344063437/{size}.jpg",
    "license": "cc-by-nc",
@@ -64,14 +72,6 @@
    "obs": 11138618,
    "place": "Garden",
    "date": "2015-11-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/103321258/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) michael90976, some rights reserved (CC BY-NC)",
-   "obs": 64281902,
-   "place": "Prefecture de Kigali, RW",
-   "date": "2020-11-03"
   }
  ],
  "wiki": {

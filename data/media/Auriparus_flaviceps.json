@@ -1,10 +1,10 @@
 {
  "sci": "Auriparus flaviceps",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 7603,
   "name": "Auriparus flaviceps",
-  "observations": 21558,
+  "observations": 22158,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Verdin",
   "common": "Verdin"
  },
@@ -24,6 +24,14 @@
    "obs": 143797891,
    "place": "La Paz, B.C.S., México",
    "date": "2022-12-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/453733455/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 253409425,
+   "place": "Signal Ct, Palm Desert, CA, US",
+   "date": "2024-11-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/448499138/{size}.jpg",
@@ -64,20 +72,12 @@
    "obs": 300583877,
    "place": "El Paso, TX, USA",
    "date": "2025-07-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/658182010/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Joey Santore, some rights reserved (CC BY-NC)",
-   "obs": 360624300,
-   "place": "Texas, US",
-   "date": "2026-03-12"
   }
  ],
  "wiki": {
   "title": "Verdin",
   "url": "https://en.wikipedia.org/wiki/Verdin",
-  "revision": 1378902715,
+  "revision": 1379213422,
   "sections": [
    {
     "h": null,

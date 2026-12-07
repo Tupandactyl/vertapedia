@@ -1,10 +1,10 @@
 {
  "sci": "Lichmera flavicans",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 12538,
   "name": "Lichmera flavicans",
-  "observations": 38,
+  "observations": 37,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Flame-eared_honeyeater",
   "common": "Flame-eared Honeyeater"
  },
@@ -34,14 +34,6 @@
    "date": "2025-09-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/633585348/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 347487071,
-   "place": "Aileu, Timor-Leste",
-   "date": "2025-08-05"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/402285678/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) tom quinney, some rights reserved (CC BY-NC)",
@@ -50,9 +42,17 @@
    "date": "2024-03-30"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/633585348/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Andrew Holle, some rights reserved (CC BY)",
+   "obs": 347487071,
+   "place": "Aileu, Timor-Leste",
+   "date": "2025-08-05"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/633585315/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
+   "license": "cc-by",
+   "attribution": "(c) Andrew Holle, some rights reserved (CC BY)",
    "obs": 347487061,
    "place": "Aileu, Timor-Leste",
    "date": "2025-08-05"
@@ -77,13 +77,27 @@
  "wiki": {
   "title": "Flame-eared honeyeater",
   "url": "https://en.wikipedia.org/wiki/Flame-eared_honeyeater",
-  "revision": 1343286524,
+  "revision": 1389210013,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The flame-eared honeyeater (Lichmera flavicans), also known as the yellow-eared honeyeater, is a species of bird in the family Meliphagidae. It is found on Timor island. Its natural habitats are subtropical or tropical moist lowland forest and subtropical or tropical moist montane forest."
+     "The flame-eared honeyeater (Lichmera flavicans), also known as the yellow-eared honeyeater, is a species of bird in the family Meliphagidae. It is a medium-sized honeyeater that reaches an average length of 12.5–14 cm (4.9–5.5 in). It has deep olive-green upperparts, heavily streaked olive-yellow underparts, and a blackish face with a bluish-grey submoustachial stripe and a golden-yellow ear-patch. It is endemic to Timor and inhabits secondary growth, riverside vegetation, and other open areas such as eucalypt forests. It is most common at elevations of 500–1,000 m (1,600–3,300 ft) above sea level."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "The flame-eared honeyeater is a medium-sized honeyeater that reaches an average length of 12.5–14 cm (4.9–5.5 in). It has a fairly unique plumage. The upperparts are mostly deep olive-green, while the underparts are olive-yellow with heavy streaking from the throat down to the belly. The face is blackish with a contrasting bluish-grey submoustachial stripe and a prominent golden-yellow region on the ear. The vent is greyish-olive. Both sexes have similar plumages, but males are larger. The ear-covert patch is absent in juveniles, who also have fainter streaking along the underparts."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "The flame-eared honeyeater is endemic to Timor, one of the Lesser Sunda Islands in the east of the Indonesian archipelago. An inhabitant of monsoon forests, it prefers secondary growth, riverside vegetation, and other open areas such as eucalypt forests. It is most common at elevations of 500–1,000 m (1,600–3,300 ft) above sea level, but can be seen at elevations of up to 2,000 m (6,600 ft). It is largely non-migratory, but may migrate locally in some areas."
     ]
    }
   ]

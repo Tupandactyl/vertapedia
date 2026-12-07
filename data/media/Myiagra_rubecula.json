@@ -1,22 +1,14 @@
 {
  "sci": "Myiagra rubecula",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 8064,
   "name": "Myiagra rubecula",
-  "observations": 4272,
+  "observations": 4531,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Leaden_flycatcher",
   "common": "Leaden Flycatcher"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63426262/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Matteo Grilli, some rights reserved (CC BY-NC)",
-   "obs": 39944580,
-   "place": "Brisbane QLD, Australia",
-   "date": "2020-03-14"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/264464863/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 153142327,
    "place": "Deuchar QLD 4362, Australia",
    "date": "2023-04-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63426262/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Matteo Grilli, some rights reserved (CC BY-NC)",
+   "obs": 39944580,
+   "place": "Brisbane QLD, Australia",
+   "date": "2020-03-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244041495/{size}.jpeg",
@@ -58,26 +58,26 @@
    "date": "2020-12-31"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/326261933/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Simon Nicholas, some rights reserved (CC BY-NC)",
+   "obs": 186663565,
+   "place": "Gold Coast QLD, Australia",
+   "date": "2023-10-05"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363607781/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Grant Smith, some rights reserved (CC BY-NC)",
    "obs": 205624457,
    "place": "Cobbold Gorge Nature Refuge, Northhead, QLD, AU",
    "date": "2024-04-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446934967/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) jimchurches, some rights reserved (CC BY-NC-SA)",
-   "obs": 249960633,
-   "place": "Narooma NSW 2546, Australia",
-   "date": "2024-10-30"
   }
  ],
  "wiki": {
   "title": "Leaden flycatcher",
   "url": "https://en.wikipedia.org/wiki/Leaden_flycatcher",
-  "revision": 1315096416,
+  "revision": 1387261628,
   "sections": [
    {
     "h": null,

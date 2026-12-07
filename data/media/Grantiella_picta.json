@@ -1,10 +1,10 @@
 {
  "sci": "Grantiella picta",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 12664,
   "name": "Grantiella picta",
-  "observations": 214,
+  "observations": 243,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Painted_honeyeater",
   "common": "Painted Honeyeater"
  },
@@ -58,26 +58,26 @@
    "date": "2024-08-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/589596732/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Gavin Goodyear, some rights reserved (CC BY-NC)",
-   "obs": 325624723,
-   "place": "Narromine NSW 2821, Australia",
-   "date": "2025-10-27"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/566711641/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Marie Tarrant, some rights reserved (CC BY-NC)",
    "obs": 313797948,
    "place": "Eulo QLD 4491, Australia",
    "date": "2025-09-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/113522603/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gerrit van den Bergh, some rights reserved (CC BY-NC)",
+   "obs": 69894805,
+   "place": "Camooweal QLD 4828, Australia",
+   "date": "2017-12-22"
   }
  ],
  "wiki": {
   "title": "Painted honeyeater",
   "url": "https://en.wikipedia.org/wiki/Painted_honeyeater",
-  "revision": 1315123358,
+  "revision": 1380009117,
   "sections": [
    {
     "h": null,
@@ -246,16 +246,16 @@
    "photo": 151927138
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612311692/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Aaron Bean, some rights reserved (CC BY-NC), uploaded by Aaron Bean",
+   "photo": 612311692
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/151927139/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) David Cook, some rights reserved (CC BY-NC)",
    "photo": 151927139
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/182213/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Aviceda, some rights reserved (CC BY-SA)",
-   "photo": 182213
   }
  ]
 }

@@ -1,10 +1,10 @@
 {
  "sci": "Picumnus granadensis",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 17780,
   "name": "Picumnus granadensis",
-  "observations": 289,
+  "observations": 303,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Greyish_piculet",
   "common": "Grayish Piculet"
  },
@@ -26,12 +26,12 @@
    "date": "2022-08-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12820226/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254252906/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Sebas Arango, some rights reserved (CC BY-NC)",
-   "obs": 9431753,
-   "place": "Pereira, Risaralda, Colombia",
-   "date": "2017-09-30"
+   "attribution": "(c) dmehlman, some rights reserved (CC BY-NC)",
+   "obs": 147728168,
+   "place": "La Cabaña, Manizales, Caldas, CO",
+   "date": "2023-01-30"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252201215/{size}.jpeg",
@@ -42,14 +42,6 @@
    "date": "2023-01-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/82315494/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David Monroy R, some rights reserved (CC BY-NC)",
-   "obs": 51796409,
-   "place": "Bosque Reserva Cauquitá, Pereira, Risaralda, Colombia",
-   "date": "2020-06-22"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72296696/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) David Monroy R, some rights reserved (CC BY-NC)",
@@ -58,12 +50,20 @@
    "date": "2020-05-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254252906/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12820226/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) dmehlman, some rights reserved (CC BY-NC)",
-   "obs": 147728168,
-   "place": "La Cabaña, Manizales, Caldas, CO",
-   "date": "2023-01-30"
+   "attribution": "(c) Sebas Arango, some rights reserved (CC BY-NC)",
+   "obs": 9431753,
+   "place": "Pereira, Risaralda, Colombia",
+   "date": "2017-09-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/82315494/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) David Monroy R, some rights reserved (CC BY-NC)",
+   "obs": 51796409,
+   "place": "Bosque Reserva Cauquitá, Pereira, Risaralda, Colombia",
+   "date": "2020-06-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612892854/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Greyish piculet",
   "url": "https://en.wikipedia.org/wiki/Greyish_piculet",
-  "revision": 1314815639,
+  "revision": 1379908713,
   "sections": [
    {
     "h": null,

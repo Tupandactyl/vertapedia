@@ -1,10 +1,10 @@
 {
  "sci": "Metallura theresiae",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 5569,
   "name": "Metallura theresiae",
-  "observations": 48,
+  "observations": 51,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Coppery_metaltail",
   "common": "Coppery Metaltail"
  },
@@ -52,7 +52,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341787751/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) malu_b_p, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Malú Bautista, some rights reserved (CC BY-NC)",
    "obs": 194442144,
    "place": "Pataz, Perú",
    "date": "2023-09-13"
@@ -150,6 +150,12 @@
   ]
  },
  "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/273856008/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved, uploaded by Manuel Roncal",
+   "photo": 273856008
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13425259/{size}.jpeg",
    "license": "cc-by-nc",

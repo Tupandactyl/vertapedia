@@ -1,10 +1,10 @@
 {
  "sci": "Astur cooperii",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 1579017,
   "name": "Astur cooperii",
-  "observations": 160118,
+  "observations": 166656,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Cooper's_hawk",
   "common": "Cooper's Hawk"
  },
@@ -42,20 +42,20 @@
    "date": "2020-10-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29244480/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Alexander Viduetsky, some rights reserved (CC BY-NC)",
-   "obs": 19062691,
-   "place": "Los Angeles, California, United States",
-   "date": "2018-12-16"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/123517429/{size}.png",
    "license": "cc-by-nc",
    "attribution": "(c) mcraubet, some rights reserved (CC BY-NC)",
    "obs": 75494784,
    "place": "Bellevue, WA 98004, USA",
    "date": "2021-03-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29244480/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Alexander Viduetsky, some rights reserved (CC BY-NC)",
+   "obs": 19062691,
+   "place": "Los Angeles, California, United States",
+   "date": "2018-12-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/94034792/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Cooper's hawk",
   "url": "https://en.wikipedia.org/wiki/Cooper%27s_hawk",
-  "revision": 1377290796,
+  "revision": 1388875284,
   "sections": [
    {
     "h": null,
@@ -95,10 +95,12 @@
     "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "Cooper's hawk was formally described by the French naturalist Charles Lucien Bonaparte in 1828 from a specimen collected near Bordentown, New Jersey. He coined the binomial name Falco cooperii. The specific epithet and the common name were chosen to honor naturalist William Cooper, one of the founders of the New York Lyceum of Natural History (later the New York Academy of Sciences) in New York City. Other common names include big blue darter and chicken hawk. Cooper's hawk was formerly placed in the genus Accipiter. In 2024, a comprehensive molecular phylogenetic study of the Accipitridae confirmed earlier work that had shown that the genus was polyphyletic. To resolve the nonmonophyly, Accipiter was divided into six separate genera. The genus Astur had been introduced in 1828 by French naturalist Charles Lucien Bonaparte with the Eurasian goshawk  (Astur gentilis) later designated as the type species. The genus was resurrected to accommodate Cooper's hawk together with eight other species that had previously been placed in Accipiter.",
-     "Apparently, Cooper's hawk was the earliest Astur known to colonize North America with a well-defined fossil record dating back perhaps 0.5-1 million years (the goshawk came second). Despite the considerably wider range of the sharp-shinned hawk, still considered as  Accipiter, unlike the prior species, the ancestors of the sharp-shinned hawk came over the Bering Land Bridge last. Genetic testing has indicated that Cooper's hawk is quite closely related to the American goshawk, unlike the similar superficial characteristics of Cooper's to the sharp-shinned hawk, a close relative of the Eurasian sparrowhawk, which were likely obtained through convergent evolution. A natural hybrid of a Cooper's hawk and an American goshawk with intermediate physical characteristics was verified via genetic testing of a migrant juvenile in Cape May and was thought to indicate a northward expansion of Cooper's range into historic goshawk range.",
-     "No subspecies of Cooper's hawk is recognized. A previously described subspecies, A. c. mexicanus, was discounted due to being weakly differentiated. Genetic markers indicate that westerly birds such those in British Columbia are genetically different from those in the Upper Midwest, indicating that Cooper's hawks were restricted to at least two Pleistocene glacial refugia, with the Rocky Mountains acting as a natural barrier to gene flow between hawks on either side.",
-     "Several of the other similar, largish Astur species in the Americas appear to be closely related, possibly within a species complex, to Cooper's hawk, namely the bicolored hawk (A. bicolor), widely distributed from southern Mexico to Central and northern South America, and the Chilean hawk (A. chilensis). While some degree of obvious difference from these species is seen in appearance, distribution, and behavior,   Cooper's hawk is now often considered sister to Gundlach's hawk (A. gundlachi endemic to Cuba), and together these two are sister to the bicolored hawk.",
+     "Cooper's hawk was formally described by the French naturalist Charles Lucien Bonaparte in 1828 from a specimen collected near Bordentown, New Jersey. Bonaparte later coined the binomial name, Falco cooperii. The specific epithet and the common name were chosen to honor naturalist William Cooper, one of the founders of the New York Lyceum of Natural History (later the New York Academy of Sciences) in New York City. Other common names include Big Blue Darter, and the Chickenhawk.",
+     "Cooper's hawk was formerly placed in the genus Accipiter. In 2024, a comprehensive molecular phylogenetic study of the family Accipitridae confirmed that the genus was polyphyletic. To resolve the non-monophyly, Accipiter was divided into six separate genera. The genus, Astur, was introduced in 1828 by French naturalist Charles Lucien Bonaparte alongside the Eurasian goshawk (Astur gentilis), which was later designated as the type species. The genus was then resurrected to accommodate the Cooper's Hawk, alongside eight other species previously placed in Accipiter.",
+     "Apparently, Cooper's hawk was the earliest Astur known to colonize North America with a well-defined fossil record dating back perhaps 0.5-1 million years (the goshawk came second). Despite the considerably wider range of the Sharp-Shinned Hawk, still considered as Accipiter, the ancestors of the Sharp-Shinned Hawk was the last to arrive via the Bering Land Bridge. Further genetic testing has indicated the Cooper's Hawk is more closely related to the American Goshawk, despite the several superficial characteristics Cooper's Hawks may share with the Sharp-Shinned Hawks, the species of which finding a close relative in the Eurasian sparrowhawk. Any characterics shared by the two species were most likely obtained through convergent evolution.",
+     "In 2014, a naturally-occur hybrid between a Cooper's Hawk and an Northern Goshawk was captured in Cape May. Using data gathered from mitochondrial and nuclear genes, it was confirmed that the hybrids was the result of a cross between a male Cooper's Hawk, and female Northern Goshawk.  This may indicate a northward expansion of the Cooper's Hawk into the Northern Goshawk's historic range.",
+     "There are no currently recognized subspecies of Cooper's hawk. The previously described subspecies, A. c. mexicanus, was discounted due to being weakly differentiated. Genetic markers indicate that westerly birds, such those in British Columbia, are genetically different from those in the Upper Midwest, indicating that Cooper's Hawks were restricted to at least two Pleistocene glacial refugia, with the Rocky Mountains acting as a natural barrier to gene flow between the population of hawks on either side.",
+     "Several of the other similarly sized North American members within the genus Astur appear to be closely related, possibly within a species complex, to Cooper's Hawk. Namely, the bicolored hawk (A. bicolor), widely distributed from southern Mexico to Central South America, and the Chilean hawk (A. chilensis). While there is some degree of difference distinguishing these species (e.g. appearance, distribution, and behavior), the Cooper's hawk is now often considered a sister group to the Gundlach's hawk (A. gundlachi), a species of hawk endemic to Cuba.",
      "In general, the relationship between Cooper's and Gundlach's hawks is muddled and genetic testing indicated that Gundlach's possibly may be insufficiently distinct to separate the species. Almost certainly, Cooper's hawk would at least qualify as the paraspecies for Gundlach's hawk, and datum have indicated fairly recent colonization and hybridization between the two."
     ]
    },
@@ -106,7 +108,7 @@
     "h": "Description",
     "level": 2,
     "paras": [
-     "Cooper's hawk is a medium-sized hawk, but roughly average to small-sized for an Astur species. Compared to related species, it tends to have moderate-length wings, a long, often graduated or even wedge-shaped tail, and long though moderately thick legs and toes. Its eyes tend to be set well forward in the sides of the relatively large and squarish-looking head (though the head can look somewhat rounded if the feathers on the nape are held flush) and a relatively short but robust bill. It has a hooked bill well-adapted for tearing the flesh of prey, as is typical of raptors.",
+     "The Cooper's Hawk is a medium-sized hawk, though it errs on the smaller size compared to other species within Astur. Compared to related species, it tends to have moderate-length wings, a long, often graduated or even wedge-shaped tail, and long though moderately thick legs and toes. Its eyes tend to be set well forward in the sides of the relatively large and squarish-looking head (though the head can look somewhat rounded if the feathers on the nape are held flush) and a relatively short but robust bill. It has a hooked bill well-adapted for tearing the flesh of prey, as is typical of raptors.",
      "Generally, Cooper's hawks can be considered secretive, often perching within the canopy, but uses more open perches, especially in the western part of the range or in winter, when they may use leafless or isolated trees, utility poles, or exposed stumps. On perched hawks, the wing tips tend to appear to cover less than one-third of the tail, sometimes seeming to barely cover the covert feathers.",
      "As adults, they may be a solid blue-gray or brown-gray color above. Adults usually have a well-defined crown of blackish-brown feathers above a paler nape and hind neck offset against their streaked, rufous cheeks. Their tails are blue-gray on top and pale underneath, barred with three black bands in a rather even pattern and ending in a rather conspicuous white tip. The adult's underside shows a whitish base color overlaid heavily with coarse, irregular rufous to cinnamon bands, though these narrow into marginal shaft streaks around the throat. Against the rich color on the rest of the underside, the pure white crissum on adults is conspicuous. Adult females typically are slightly more brownish or grayish above, while some adult males can range rarely into almost a powder blue color.",
      "Although little regional variation is seen in the plumage, adult coloring in the Pacific Northwest typically is slightly darker overall. Aberrant pale plumage was recorded in at least four birds, all of which were almost completely white and lacked any underside streaking. These birds had faded back color and lacked strong barring on the tail. An aberrant dark female was also recorded. As a juvenile, she had a blackish-brown (rather than mid-brown) back and dark, inky feathers below with grayish ground color barely showing. Later, she produced an aberrant male with similar characteristics that successfully fledged. The latter two were possible cases of melanism; such dark variations are virtually unprecedented in any Astur or Accipiter species.",
@@ -120,7 +122,7 @@
     "h": "Size",
     "level": 3,
     "paras": [
-     "Cooper's hawks are fairly variable in size,  with females being considerably larger than males. She may be about 20% larger linearly and around 40% (though can be up to 125% ) heavier. More westerly Cooper's hawks (roughly west of the Rocky Mountains) show slightly less pronounced sexual dimorphism than elsewhere.",
+     "Cooper's hawks are fairly variable in size,  with females being considerably larger than males. Females may measure in at around 20% larger linearly and around 40% (though the upper limit may be 125% ) heavier. However, populations of Cooper's hawks west of the Rocky Mountains tend to show slightly less pronounced sexual dimorphism than their eastern counterparts.",
      "Sexual dimorphism in Cooper's hawks is most reliably measured by wing size, talon size, then body mass. Although some margin of error exists, within a given region, dimensions of the two sexes never overlap (except marginally in tarsal and tail lengths). In general, Astur and Accipiter species are among the most sexually dimorphic in size of all raptorial birds, which may be due to greater male efficiency through smaller size and resulting agility in food gathering for the family group. Meanwhile, the female may be better suited to the rigors of brooding (including perhaps most nest defense) due to her larger size, also allowing the sexes to compete less on the same food sources.",
      "In the American southwest, though, the species reportedly may reach its largest sizes, but little evidence shows that these birds are distinctly larger than the large-bodied individuals measured in the more northeasterly parts of the species' range in North America, from eastern North Dakota to New Jersey. The size variation evidenced in Cooper's hawks is apparently the most pronounced of any of the three North American species of Astur/Accipiter. Cooper's hawks, though, are one of an estimated 25% of studied bird species that do not appear to correspond to Bergmann's rule (i.e. being larger where living farther north) instead varying in size much more so by longitude.  Total length of full-grown birds can vary from 35 to 46 cm (14 to 18 in) in males and 42 to 50 cm (17 to 20 in) in females. Wingspan may range from 62 to 99 cm (24 to 39 in), with an average around 84 cm (33 in).",
      "Among standard measurements, the wing chord may vary from 214 to 252 mm (8.4 to 9.9 in) in males and from 247 to 278 mm (9.7 to 10.9 in) in females. Wing chord is generally commensurate with body mass, largest in the heavier hawks of eastern North Dakota, where males averaged 232.6 mm (9.16 in) and females 264.3 mm (10.41 in), and in Wisconsin, where males averaged 236.9 mm (9.33 in) and females 267.1 mm (10.52 in) (those from Cape May also being similar to those two samples)."
