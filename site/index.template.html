@@ -213,7 +213,7 @@ const $=id=>document.getElementById(id);
   const C=D.counts;
   $('stats').innerHTML=[[C.A,'조류','find.html'],[C.R,'파충류','find.html'],[C.named,'명칭 부여된 종','review.html'],[C.ko,'한국어 설명'],[C.photo,'사진이 있는 종'],[C.kr,'한국에서 기록된 종','region.html?r=KR']]
     .map(([v,l,h])=>h?`<a href="${h}"><b>${n(v)}</b><span>${l}</span></a>`:`<div><b>${n(v)}</b><span>${l}</span></div>`).join('');
-  const fam=g=>D.fams[g].map(f=>`<a class="oc" href="fam/${encodeURIComponent(f.sci)}.html"><div class="im"><img src="${esc(img(f.rep,'medium'))}" alt="" loading="lazy" onload="fitIm(this)"></div><b>${esc(f.name||f.sci)}</b><span>${esc(f.sci)} · ${n(f.n)}종</span></a>`).join('');
+  const fam=g=>D.fams[g].map(f=>`<a class="oc" href="fam/${encodeURIComponent(f.sci)}.html"><div class="im"><img src="${esc(img(f.rep,'medium'))}" alt="" loading="lazy"></div><b>${esc(f.name||f.sci)}</b><span>${esc(f.sci)} · ${n(f.n)}종</span></a>`).join('');
   // 과 카드: 처음엔 무작위 순서, 섞기 단추로 다시 섞고 종 수 순으로도 볼 수 있다
   const tb=$('ftabs'),rl=$('frail');let fg='A';
   const mix=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -231,7 +231,7 @@ const $=id=>document.getElementById(id);
   $('props').innerHTML=D.props.map(e=>row(e,'편집진 제안')).join('');
   $('krn').textContent=n(C.kr)+'종';
   showF(false);
-  const krDraw=()=>{$('kr').innerHTML=mix(D.kr).slice(0,24).map(k=>`<a class="kr" href="${sp(k.sci)}"><div class="im"><img src="${esc(img(k.ph,'small'))}" alt="" loading="lazy" onload="fitIm(this)"></div><b>${esc(k.name||k.sci)}</b></a>`).join('');$('kr').scrollLeft=0;edge($('kr'))};
+  const krDraw=()=>{$('kr').innerHTML=mix(D.kr).slice(0,24).map(k=>`<a class="kr" href="${sp(k.sci)}"><div class="im"><img src="${esc(img(k.ph,'small'))}" alt="" loading="lazy"></div><b>${esc(k.name||k.sci)}</b></a>`).join('');$('kr').scrollLeft=0;edge($('kr'))};
   krDraw();$('krshuf').onclick=krDraw;
   document.querySelectorAll('.rw').forEach(w=>{const r=w.querySelector('.rail');
     w.querySelector('.l').onclick=()=>r.scrollBy({left:-r.clientWidth*.9,behavior:'smooth'});
