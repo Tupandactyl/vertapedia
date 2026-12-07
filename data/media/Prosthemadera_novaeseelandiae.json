@@ -1,10 +1,10 @@
 {
  "sci": "Prosthemadera novaeseelandiae",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 12580,
   "name": "Prosthemadera novaeseelandiae",
-  "observations": 39987,
+  "observations": 40576,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Tui_(bird)",
   "common": "Tūī"
  },
@@ -150,6 +150,12 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/235268397/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nicola Baines, some rights reserved (CC BY-NC), uploaded by Nicola Baines",
+   "photo": 235268397
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463261137/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Samuel Amaris, some rights reserved (CC BY-NC), uploaded by Samuel Amaris",
@@ -160,12 +166,6 @@
    "license": "cc-by",
    "attribution": "(c) Jacqui Geux, some rights reserved (CC BY), uploaded by Jacqui Geux",
    "photo": 26140669
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26140672/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Jacqui Geux, some rights reserved (CC BY), uploaded by Jacqui Geux",
-   "photo": 26140672
   }
  ]
 }

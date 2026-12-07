@@ -1,10 +1,10 @@
 {
  "sci": "Saucerottia saucerottei",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 1289654,
   "name": "Saucerottia saucerottei",
-  "observations": 1914,
+  "observations": 1995,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Steely-vented_hummingbird",
   "common": "Steely-vented Hummingbird"
  },
@@ -24,22 +24,6 @@
    "obs": 13544326,
    "place": "Zona Colonial, Santa Fé de Antioquia, Antioquia, Colombia",
    "date": "2018-04-15"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29287061/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Santi MD, some rights reserved (CC BY-NC)",
-   "obs": 19086178,
-   "place": "#19, Carrera 10 #19 Sur 99, Medellín, Antioquia, Colombia",
-   "date": "2018-12-18"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29804173/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Oscar Marín, some rights reserved (CC BY-SA)",
-   "obs": 19379809,
-   "place": "Suaita, Santander, Colombia",
-   "date": "2014-06-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237346367/{size}.jpeg",
@@ -66,6 +50,22 @@
    "date": "2021-05-24"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29804173/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Oscar Marín, some rights reserved (CC BY-SA)",
+   "obs": 19379809,
+   "place": "Suaita, Santander, Colombia",
+   "date": "2014-06-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29287061/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Santi MD, some rights reserved (CC BY-NC)",
+   "obs": 19086178,
+   "place": "#19, Carrera 10 #19 Sur 99, Medellín, Antioquia, Colombia",
+   "date": "2018-12-18"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/513169552/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Pedro D. Yuit Mex, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Steely-vented hummingbird",
   "url": "https://en.wikipedia.org/wiki/Steely-vented_hummingbird",
-  "revision": 1375070985,
+  "revision": 1379678597,
   "sections": [
    {
     "h": null,

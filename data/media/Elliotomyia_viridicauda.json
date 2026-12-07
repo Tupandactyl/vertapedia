@@ -1,10 +1,10 @@
 {
  "sci": "Elliotomyia viridicauda",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 1289636,
   "name": "Elliotomyia viridicauda",
-  "observations": 172,
+  "observations": 176,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Green-and-white_hummingbird",
   "common": "Green-and-white Hummingbird"
  },
@@ -34,6 +34,14 @@
    "date": "2014-10-22"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/161293048/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) douglascook, some rights reserved (CC BY-NC)",
+   "obs": 97037959,
+   "place": "Oxapampa Province, Peru",
+   "date": "2021-09-27"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341803316/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Claude Kolwelter, some rights reserved (CC BY)",
@@ -42,12 +50,12 @@
    "date": "2023-08-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/161293048/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/146163934/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) douglascook, some rights reserved (CC BY-NC)",
-   "obs": 97037959,
-   "place": "Oxapampa Province, Peru",
-   "date": "2021-09-27"
+   "attribution": "(c) Paul Donahue, some rights reserved (CC BY-NC)",
+   "obs": 88583753,
+   "place": "Machu Picchu Pueblo Hotel, Agua Calientes, Dpto. Cuzco, Peru",
+   "date": "2007-05-30"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/49645691/{size}.jpeg",
@@ -64,20 +72,12 @@
    "obs": 37665821,
    "place": "Machu Picchu Pueblo (Aguas Calientes), Aguas Calientes 08681, Perú",
    "date": "2020-01-15"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/146163934/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Paul Donahue, some rights reserved (CC BY-NC)",
-   "obs": 88583753,
-   "place": "Machu Picchu Pueblo Hotel, Agua Calientes, Dpto. Cuzco, Peru",
-   "date": "2007-05-30"
   }
  ],
  "wiki": {
   "title": "Green-and-white hummingbird",
   "url": "https://en.wikipedia.org/wiki/Green-and-white_hummingbird",
-  "revision": 1375071478,
+  "revision": 1380467602,
   "sections": [
    {
     "h": null,
@@ -154,19 +154,19 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/113304717/{size}.jpg",
    "license": "cc-by",
-   "attribution": "(c) David F. Belmonte, osa oikeuksista pidätetään (CC BY), lähettänyt David F. Belmonte",
+   "attribution": "(c) David F. Belmonte, some rights reserved (CC BY), uploaded by David F. Belmonte",
    "photo": 113304717
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/224327/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Greg Lasley, osa oikeuksista pidätetään (CC BY-NC), lähettänyt Greg Lasley",
+   "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
    "photo": 224327
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12205099/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Arnold Wijker, osa oikeuksista pidätetään (CC BY-NC), lähettänyt Arnold Wijker",
+   "attribution": "(c) Arnold Wijker, some rights reserved (CC BY-NC), uploaded by Arnold Wijker",
    "photo": 12205099
   }
  ]

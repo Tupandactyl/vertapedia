@@ -1,14 +1,22 @@
 {
  "sci": "Polyonymus caroli",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 6333,
   "name": "Polyonymus caroli",
-  "observations": 50,
+  "observations": 53,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Bronze-tailed_comet",
   "common": "Bronze-tailed Comet"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/667201804/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 365440099,
+   "place": "Contumazá Province, Peru",
+   "date": "2026-05-24"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237522729/{size}.jpeg",
    "license": "cc-by",
@@ -64,14 +72,6 @@
    "obs": 247016633,
    "place": "Huarochirí Province, Peru",
    "date": "2024-09-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105838322/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
-   "obs": 65728225,
-   "place": "Tragadero, Jauja",
-   "date": "2020-11-21"
   }
  ],
  "wiki": {

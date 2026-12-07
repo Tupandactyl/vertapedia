@@ -1,10 +1,10 @@
 {
  "sci": "Aratinga solstitialis",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 202471,
   "name": "Aratinga solstitialis",
-  "observations": 1178,
+  "observations": 1250,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Sun_parakeet",
   "common": "Sun Parakeet"
  },
@@ -16,6 +16,14 @@
    "obs": 59650568,
    "place": "Boa Vista, BR-RR, BR",
    "date": "2019-10-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/749236228/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Emil Robles (Aswang), some rights reserved (CC BY-NC)",
+   "obs": 407683450,
+   "place": "Philippines",
+   "date": "2026-10-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/437725385/{size}.jpeg",
@@ -64,20 +72,12 @@
    "obs": 333654630,
    "place": "Upper Takutu-Upper Essequibo, GY",
    "date": "2025-12-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605725237/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) radinis, some rights reserved (CC BY-NC)",
-   "obs": 333654632,
-   "place": "Upper Takutu-Upper Essequibo, GY",
-   "date": "2025-12-12"
   }
  ],
  "wiki": {
   "title": "Sun conure",
   "url": "https://en.wikipedia.org/wiki/Sun_conure",
-  "revision": 1373081519,
+  "revision": 1387168238,
   "sections": [
    {
     "h": null,
@@ -122,8 +122,7 @@
     "h": "Diet",
     "level": 2,
     "paras": [
-     "In the wild, sun conures mainly feed on fruits, flowers, berries, blossoms, seeds, nuts, and insects. They feed on both ripe and half-ripe seeds of both fruits and berries. They also consume red cactus fruit, Malpighia berries, and legume pods. Sun conure flocks near Karasabai have commonly been observed feeding upon monkey brush plants, with their colourful plumage serving as camouflage against the red and yellow flowers while eating. At times, they forage from agricultural crops and may be considered pests. They require more protein intake during breeding season, more carbohydrates when rearing young, and more calcium during egg production.",
-     "In captivity, their diets may include grass seeds, beans, nuts, fruits (apples, papaya, bananas, oranges, grapefruits, strawberries, raspberries, blackberries, gooseberries, currants, rowans, elderberries, hawthorn berries, rose hips, cucumbers, and tomatoes), vegetables (spinach, Chinese cabbage, cress, roquette, kale, broccoli, carrots, alfalfa, peas, endive, and sweet potatoes), dandelions, chickweed, soaked corn, germinated sunflower seeds, and spray millet. They may also eat fruit tree buds (elderberry bushes, willows, hawthorn, and aspen), ant eggs, mealworms or their substitutes (hard-boiled eggs, bread, biscuits, hard cheese or low-fat cottage cheese). Cuttle bones, mineral blocks, and gravel or ground oyster shells may be given to aid in mechanical digestion."
+     "In the wild, sun conures mainly feed on fruits, flowers, berries, blossoms, seeds, nuts, and insects. They feed on both ripe and half-ripe seeds of both fruits and berries. They also consume red cactus fruit, Malpighia berries, and legume pods. Sun conure flocks near Karasabai have commonly been observed feeding upon monkey brush plants, with their colourful plumage serving as camouflage against the red and yellow flowers while eating. At times, they forage from agricultural crops and may be considered pests. They require more protein intake during breeding season, more carbohydrates when rearing young, and more calcium during egg production."
     ]
    },
    {
@@ -146,7 +145,9 @@
     "level": 2,
     "paras": [
      "The sun conure is noted for its very loud squawks and screams compared to its relatively small size, and have been recorded reaching over 120 decibels. It is capable of mimicking humans, but not as well as some larger parrots. It is popular as a pet because of its bright coloration and curious nature. Due to its inquisitive temperament, it demands a great deal of attention from owners, with whom it can be loving and cuddly. Hand-reared pets can be very friendly towards people with whom they are familiar, but they may be aggressive with strangers and even territorial with visitors. Sun conures are capable of learning many tricks and can even perform in front of a live audience. They enjoy listening to music, to which they occasionally sing and dance. Like many parrots, they are determined chewers and require toys and treats on which to chew. Other activities enjoyed by sun conures include taking baths and preening feathers. Many owners clip their conures' wings, but this is not necessary if the proper precautions are put in place. Due to environmental hazards, conures should not be allowed to fly unsupervised. Sun conures are great candidates for outdoor flight when well trained, as they are loyal, but risk potential must be minimized. In captivity, their lifespans range from 15 to 30 years.",
-     "A red-factor colour mutation has been produced in aviculture. Originating in Hawaii in the early 2000s, this mutation results in the parakeet's normal yellowish plumage being replaced by a deep reddish-orange, the intensity of which varies from individual to individual. The genetics and inheritance mode of the mutation are poorly understood at present and some red-factor birds that exhibit extremely reddish color fail to thrive, display health problems, and die within months of hatching, with brain and spleen abnormalities apparent upon autopsy."
+     "Other colour mutations of the Sun Conure have been produced in aviculture.",
+     "A red-factor colour mutation has been produced in aviculture. Originating in Hawaii in the early 2000s, this mutation results in the parakeet's normal yellowish plumage being replaced by a deep reddish-orange, the intensity of which varies from individual to individual. The genetics and inheritance mode of the mutation are poorly understood at present and some red-factor birds that exhibit extremely reddish color fail to thrive, display health problems, and die within months of hatching, with brain and spleen abnormalities apparent upon autopsy.",
+     "Another colour mutation that has been produced in aviculture is referred to in bird communities as the \"Pied\" or \"High Yellow\" sun conure. This mutation results in the green and blue feathers usually present on the sun conure (wings & tail) to be reduced (or entirely missing) and replaced by yellow (sometimes near white) plumage."
     ]
    }
   ]

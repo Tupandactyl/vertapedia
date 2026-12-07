@@ -1,14 +1,30 @@
 {
  "sci": "Nannopterum harrisi",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 1289603,
   "name": "Nannopterum harrisi",
-  "observations": 818,
+  "observations": 875,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Flightless_cormorant",
   "common": "Flightless Cormorant"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458080355/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) leekelai, some rights reserved (CC BY-NC)",
+   "obs": 255599958,
+   "place": "Isabela, EC-GA, EC",
+   "date": "2024-12-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248475661/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Royle Safaris, some rights reserved (CC BY-NC)",
+   "obs": 144735340,
+   "place": "Isabela, Ecuador",
+   "date": "2018-07-12"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/461541476/{size}.jpg",
    "license": "cc-by-nc",
@@ -18,12 +34,12 @@
    "date": "2024-11-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248475661/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109355271/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Royle Safaris, some rights reserved (CC BY-NC)",
-   "obs": 144735340,
-   "place": "Isabela, Ecuador",
-   "date": "2018-07-12"
+   "attribution": "(c) Andrejs Medenis, some rights reserved (CC BY-NC)",
+   "obs": 67651716,
+   "place": "Galapagos Islands, Ecuador",
+   "date": "2009-10-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/143140590/{size}.jpg",
@@ -50,34 +66,18 @@
    "date": "2021-11-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109355271/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346740792/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Andrejs Medenis, some rights reserved (CC BY-NC)",
-   "obs": 67651716,
-   "place": "Galapagos Islands, Ecuador",
-   "date": "2009-10-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458080355/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) leekelai, some rights reserved (CC BY-NC)",
-   "obs": 255599958,
-   "place": "Isabela, EC-GA, EC",
-   "date": "2024-12-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/637986323/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) cressgil, some rights reserved (CC BY-NC)",
-   "obs": 349712256,
-   "place": "Isabela, Galapagos, EC",
-   "date": "2025-06-26"
+   "attribution": "(c) robertgbrown, some rights reserved (CC BY-NC)",
+   "obs": 196944299,
+   "place": "Isabela, Ecuador",
+   "date": "2008-04-29"
   }
  ],
  "wiki": {
   "title": "Flightless cormorant",
   "url": "https://en.wikipedia.org/wiki/Flightless_cormorant",
-  "revision": 1366370505,
+  "revision": 1385870447,
   "sections": [
    {
     "h": null,
@@ -91,7 +91,7 @@
     "level": 2,
     "paras": [
      "The flightless cormorant is the largest extant member of its family, measuring 89–100 cm (35–39.5 in) in length and weighing 2.5–5.0 kg (5.5–11.0 lb), and its wings are about one-third the size that would be required for a bird of its proportions to fly. The keel on the breastbone, where birds attach the large muscles needed for flight, is also significantly reduced.",
-     "Like all cormorants, this bird has webbed feet and sturdy legs that propel it through the water as it seeks its prey of fish, small octopuses, and other little marine creatures. The species feeds near the sea floor and no more than 200 metres offshore. The flightless cormorant has a long neck and short, reduced wings. Its upperparts are blackish and its underparts are brown. Its long beak is hooked at the tip, and its eyes are turquoise. Like all members of the cormorant family, all four toes are joined by webbed skin. Males and females are similar in appearance, although males are larger and ca. 35% heavier. Juveniles generally resemble adults but differ in that they are glossy black in colour with a dark eye. Adults produce low growling vocalizations.",
+     "Like all cormorants, this bird has webbed feet and sturdy legs that propel it through the water as it seeks its prey of fish, small octopuses, and other little marine creatures. The species feeds near the sea floor and no more than 200 metres (660 ft) offshore. The flightless cormorant has a long neck and short, reduced wings. Its upperparts are blackish and its underparts are brown. Its long beak is hooked at the tip, and its eyes are turquoise. Like all members of the cormorant family, all four toes are joined by webbed skin. Males and females are similar in appearance, although males are larger and ca. 35% heavier. Juveniles generally resemble adults but differ in that they are glossy black in colour with a dark eye. Adults produce low growling vocalizations.",
      "Like other cormorants, this bird's feathers are not waterproof, and they spend time after each dive drying their small wings in the sunlight. Their flight and contour feathers are much like those of other cormorants, but their body feathers are much thicker, softer, denser, and more hair-like. They produce very little oil from their preen gland; it is the air trapped in the dense plumage that prevents them from becoming waterlogged."
     ]
    },
@@ -99,7 +99,7 @@
     "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "This unique cormorant is endemic to the Galápagos Islands, Ecuador, where it has a very restricted range. It is found on just two islands; Fernandina, and the northern and western coasts of Isabela. Distribution associates with the seasonal upwelling of the eastward flowing Equatorial Undercurrent (or Cromwell Current) which provides cold nutrient rich water to these western islands of the archipelago.   The population has undergone severe fluctuations; in 1983 an El Niño-Southern Oscillation (ENSO) event resulted in a 50% reduction of the population to just 400 individuals. The population recovered quickly, however, and was estimated to number 900 individuals by 1999.",
+     "This unique cormorant is endemic to the Galápagos Islands, Ecuador, where it has a very restricted range. It is found on just two islands; Fernandina, and the northern and western coasts of Isabela. Distribution associates with the seasonal upwelling of the eastward flowing Equatorial Undercurrent (or Cromwell Current) which provides cold nutrient rich water to these western islands of the archipelago.  The population has undergone severe fluctuations; in 1983 an El Niño-Southern Oscillation (ENSO) event resulted in a 50% reduction of the population to just 400 individuals. The population recovered quickly, however, and was estimated to number 900 individuals by 1999.",
      "This species inhabits the rocky shores of the volcanic islands on which it occurs. It forages in shallow coastal waters, including bays and straits. Flightless cormorants are extremely sedentary, remaining most or all of their lives, and breeding, on local stretches of coast-line several hundred metres long. Their sedentary nature is reflected in a genetic differentiation between the main colonies, and particularly between Fernandina and Isabela Island."
     ]
    },

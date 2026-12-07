@@ -1,21 +1,21 @@
 {
  "sci": "Eupsittula canicularis",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 367558,
   "name": "Eupsittula canicularis",
-  "observations": 6565,
+  "observations": 6738,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Orange-fronted_parakeet",
   "common": "Orange-fronted Parakeet"
  },
  "photos": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53171749/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Antonio Robles, some rights reserved (CC BY-NC-SA)",
-   "obs": 33827231,
-   "place": "Nayarit, MX",
-   "date": "2019-10-02"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/221014867/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) huizar77, some rights reserved (CC BY-NC)",
+   "obs": 130002637,
+   "place": "Mexico",
+   "date": "2022-08-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/229530325/{size}.jpg",
@@ -26,20 +26,20 @@
    "date": "2022-09-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/221014867/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) huizar77, some rights reserved (CC BY-NC)",
-   "obs": 130002637,
-   "place": "Mexico",
-   "date": "2022-08-02"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53171749/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Antonio Robles, some rights reserved (CC BY-NC-SA)",
+   "obs": 33827231,
+   "place": "Nayarit, MX",
+   "date": "2019-10-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/242664153/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177304760/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Diego Rivera, some rights reserved (CC BY-NC)",
-   "obs": 141622140,
-   "place": "Chiapas, MX",
-   "date": "2022-10-11"
+   "attribution": "(c) Nestor Herrera, some rights reserved (CC BY-NC)",
+   "obs": 105646311,
+   "place": "Quetzaltepeque, El Salvador",
+   "date": "2022-01-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/147196192/{size}.jpg",
@@ -58,12 +58,12 @@
    "date": "2017-07-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177304760/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/242664153/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Nestor Herrera, some rights reserved (CC BY-NC)",
-   "obs": 105646311,
-   "place": "Quetzaltepeque, El Salvador",
-   "date": "2022-01-22"
+   "attribution": "(c) Diego Rivera, some rights reserved (CC BY-NC)",
+   "obs": 141622140,
+   "place": "Chiapas, MX",
+   "date": "2022-10-11"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599922271/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Eupsittula canicularis",
   "url": "https://en.wikipedia.org/wiki/Eupsittula_canicularis",
-  "revision": 1313831040,
+  "revision": 1387173238,
   "sections": [
    {
     "h": null,
@@ -167,6 +167,12 @@
   "found_by": "Eupsittula canicularis"
  },
  "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458559792/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Mike Melton, some rights reserved (CC BY-NC), uploaded by Mike Melton",
+   "photo": 458559792
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66853469/{size}.jpg",
    "license": "cc-by-nc",

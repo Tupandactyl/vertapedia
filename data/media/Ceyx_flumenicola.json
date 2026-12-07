@@ -1,10 +1,10 @@
 {
  "sci": "Ceyx flumenicola",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 979645,
   "name": "Ceyx flumenicola",
-  "observations": 42,
+  "observations": 48,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Northern_silvery_kingfisher",
   "common": "Northern Silvery Kingfisher"
  },
@@ -24,6 +24,14 @@
    "obs": 375160932,
    "place": "Philippines",
    "date": "2026-06-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767713986/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) soho_fr, some rights reserved (CC BY-NC)",
+   "obs": 416827342,
+   "place": "Philippines",
+   "date": "2026-11-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/424356164/{size}.jpg",
@@ -64,20 +72,12 @@
    "obs": 160576017,
    "place": "Philippines",
    "date": "2010-05-30"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339891325/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Sebastian Ow, some rights reserved (CC BY-NC)",
-   "obs": 193483668,
-   "place": "Philippines",
-   "date": "2023-12-02"
   }
  ],
  "wiki": {
   "title": "Northern silvery kingfisher",
   "url": "https://en.wikipedia.org/wiki/Northern_silvery_kingfisher",
-  "revision": 1349704390,
+  "revision": 1384644724,
   "sections": [
    {
     "h": null,
@@ -90,6 +90,7 @@
     "h": "Description and taxonomy",
     "level": 2,
     "paras": [
+     "This species is described as a small and dashing kingfisher that is primarily dark blue with purplish underparts. It has a bright siilvery-white belly  and back with white spots on its wings and head, It has a cream or buffy throat and chin, ear and lores. It has an all black bill and red feet.",
      "It is differentiated from its southern counterpart by its cream colored throat, cheek and belly versus the bluish-white parts of the Southern silvery kingfisher. It also is rich royal blue on breast and flanks and is slightly smaller. This species is monotypic and has no subspecies."
     ]
    },
@@ -117,19 +118,19 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/211591491/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Stefanie De Win, osa oikeuksista pidätetään (CC BY-NC), lähettänyt Stefanie De Win",
+   "attribution": "(c) Stefanie De Win, some rights reserved (CC BY-NC), uploaded by Stefanie De Win",
    "photo": 211591491
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/697323/{size}.JPG",
    "license": "cc-by-nc",
-   "attribution": "(c) Carmelo López Abad, osa oikeuksista pidätetään (CC BY-NC), lähettänyt Carmelo López Abad",
+   "attribution": "(c) Carmelo López Abad, some rights reserved (CC BY-NC), uploaded by Carmelo López Abad",
    "photo": 697323
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/697324/{size}.JPG",
    "license": "cc-by-nc",
-   "attribution": "(c) Carmelo López Abad, osa oikeuksista pidätetään (CC BY-NC), lähettänyt Carmelo López Abad",
+   "attribution": "(c) Carmelo López Abad, some rights reserved (CC BY-NC), uploaded by Carmelo López Abad",
    "photo": 697324
   }
  ]

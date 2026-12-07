@@ -1,10 +1,10 @@
 {
  "sci": "Anthocephala berlepschi",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 513978,
   "name": "Anthocephala berlepschi",
-  "observations": 68,
+  "observations": 71,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Andean_blossomcrown",
   "common": "Tolima Blossomcrown"
  },
@@ -18,20 +18,20 @@
    "date": "2026-03-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/353085544/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 200156419,
-   "place": "Tolima, CO",
-   "date": "2024-02-17"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611978480/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) scaup, some rights reserved (CC BY)",
    "obs": 336734118,
    "place": "Colombia",
    "date": "2025-11-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/353085544/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 200156419,
+   "place": "Tolima, CO",
+   "date": "2024-02-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/539831852/{size}.jpg",
@@ -50,14 +50,6 @@
    "date": "2025-01-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/691382005/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) rekursiv, some rights reserved (CC BY-NC)",
-   "obs": 378045697,
-   "place": "Tolima, CO",
-   "date": "2026-05-16"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/454314871/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Justin Walker, some rights reserved (CC BY-NC)",
@@ -66,12 +58,20 @@
    "date": "2024-11-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/230657719/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
-   "obs": 135252653,
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/691382005/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) rekursiv, some rights reserved (CC BY-NC)",
+   "obs": 378045697,
    "place": "Tolima, CO",
-   "date": "2022-09-01"
+   "date": "2026-05-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/502966278/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) cello caruso-turiello, some rights reserved (CC BY)",
+   "obs": 280066037,
+   "place": "Tolima, CO",
+   "date": "2025-02-16"
   }
  ],
  "wiki": {
@@ -153,19 +153,19 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/196915743/{size}.jpg",
    "license": "cc-by",
-   "attribution": "(c) Hugo Bernal Hernández, osa oikeuksista pidätetään (CC BY), lähettänyt Hugo Bernal Hernández",
+   "attribution": "(c) Hugo Bernal Hernández, some rights reserved (CC BY), uploaded by Hugo Bernal Hernández",
    "photo": 196915743
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/230657818/{size}.jpeg",
    "license": "cc-by",
-   "attribution": "(c) Christoph Moning, osa oikeuksista pidätetään (CC BY), lähettänyt Christoph Moning",
+   "attribution": "(c) Christoph Moning, some rights reserved (CC BY), uploaded by Christoph Moning",
    "photo": 230657818
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/219541399/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Santi MD, osa oikeuksista pidätetään (CC BY-NC), lähettänyt Santi MD",
+   "attribution": "(c) Santi MD, some rights reserved (CC BY-NC), uploaded by Santi MD",
    "photo": 219541399
   }
  ]

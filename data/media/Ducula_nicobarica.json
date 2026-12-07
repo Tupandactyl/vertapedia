@@ -1,10 +1,10 @@
 {
  "sci": "Ducula nicobarica",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 339599,
   "name": "Ducula nicobarica",
-  "observations": 3,
+  "observations": 5,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Nicobar_imperial_pigeon",
   "common": "Nicobar Imperial Pigeon"
  },
@@ -18,12 +18,28 @@
    "date": "2025-09-11"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757526118/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Avinash Bhagat, some rights reserved (CC BY-NC)",
+   "obs": 411753225,
+   "place": "Andaman and Nicobar, IN",
+   "date": "2026-10-28"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/574300044/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) srinivasd, some rights reserved (CC BY-NC)",
    "obs": 317801779,
    "place": null,
    "date": "2025-09-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766083910/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Rama Narayanan, some rights reserved (CC BY)",
+   "obs": 416013932,
+   "place": "Andaman and Nicobar, IN",
+   "date": "2019-04-01"
   }
  ],
  "wiki": {
@@ -45,87 +61,20 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/574233535/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) srinivasd, osa oikeuksista pidätetään (CC BY-NC)",
+   "attribution": "(c) srinivasd, some rights reserved (CC BY-NC)",
    "photo": 574233535
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13276256/{size}.jpg",
    "license": "cc-by-sa",
-   "attribution": "(c) Gunnar Creutz, osa oikeuksista pidätetään (CC BY-SA)",
+   "attribution": "(c) Gunnar Creutz, some rights reserved (CC BY-SA)",
    "photo": 13276256
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/574300044/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) srinivasd, osa oikeuksista pidätetään (CC BY-NC)",
+   "attribution": "(c) srinivasd, some rights reserved (CC BY-NC)",
    "photo": 574300044
   }
- ],
- "commons": [
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Ducula_nicobarica_%28taxidermied%29_at_G%C3%B6teborgs_Naturhistoriska_Museum_8055.jpg/960px-Ducula_nicobarica_%28taxidermied%29_at_G%C3%B6teborgs_Naturhistoriska_Museum_8055.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Ducula_nicobarica_(taxidermied)_at_G%C3%B6teborgs_Naturhistoriska_Museum_8055.jpg",
-   "license": "CC BY-SA 4.0",
-   "artist": "Gunnar Creutz",
-   "title": "Ducula nicobarica (taxidermied) at Göteborgs Naturhistoriska Museum 8055.jpg"
-  },
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Nicobar_Imperial-Pigeon_Ducula_nicobarica_in_Great_Nicobar_Island%2C_Nicobars_01.png/960px-Nicobar_Imperial-Pigeon_Ducula_nicobarica_in_Great_Nicobar_Island%2C_Nicobars_01.png",
-   "page": "https://commons.wikimedia.org/wiki/File:Nicobar_Imperial-Pigeon_Ducula_nicobarica_in_Great_Nicobar_Island,_Nicobars_01.png",
-   "license": "CC BY 4.0",
-   "artist": "Pankaj Gupta",
-   "title": "Nicobar Imperial-Pigeon Ducula nicobarica in Great Nicobar Island, Nicobars 01.png"
-  },
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Nicobar_Imperial-Pigeon_Ducula_nicobarica_in_Great_Nicobar_Island%2C_Nicobars_02.png/960px-Nicobar_Imperial-Pigeon_Ducula_nicobarica_in_Great_Nicobar_Island%2C_Nicobars_02.png",
-   "page": "https://commons.wikimedia.org/wiki/File:Nicobar_Imperial-Pigeon_Ducula_nicobarica_in_Great_Nicobar_Island,_Nicobars_02.png",
-   "license": "CC BY 4.0",
-   "artist": "Pankaj Gupta",
-   "title": "Nicobar Imperial-Pigeon Ducula nicobarica in Great Nicobar Island, Nicobars 02.png"
-  },
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Nicobar_Imperial-Pigeon_Ducula_nicobarica_in_Great_Nicobar_Island%2C_Nicobars_03.png/960px-Nicobar_Imperial-Pigeon_Ducula_nicobarica_in_Great_Nicobar_Island%2C_Nicobars_03.png",
-   "page": "https://commons.wikimedia.org/wiki/File:Nicobar_Imperial-Pigeon_Ducula_nicobarica_in_Great_Nicobar_Island,_Nicobars_03.png",
-   "license": "CC BY 4.0",
-   "artist": "Pankaj Gupta",
-   "title": "Nicobar Imperial-Pigeon Ducula nicobarica in Great Nicobar Island, Nicobars 03.png"
-  },
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Nicobar_Imperial-Pigeon_Ducula_nicobarica_in_Great_Nicobar_Island%2C_Nicobars_04.png/960px-Nicobar_Imperial-Pigeon_Ducula_nicobarica_in_Great_Nicobar_Island%2C_Nicobars_04.png",
-   "page": "https://commons.wikimedia.org/wiki/File:Nicobar_Imperial-Pigeon_Ducula_nicobarica_in_Great_Nicobar_Island,_Nicobars_04.png",
-   "license": "CC BY 4.0",
-   "artist": "Pankaj Gupta",
-   "title": "Nicobar Imperial-Pigeon Ducula nicobarica in Great Nicobar Island, Nicobars 04.png"
-  },
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Nicobar_Imperial-Pigeon_Ducula_nicobarica_in_Great_Nicobar_Island%2C_Nicobars_05.png/960px-Nicobar_Imperial-Pigeon_Ducula_nicobarica_in_Great_Nicobar_Island%2C_Nicobars_05.png",
-   "page": "https://commons.wikimedia.org/wiki/File:Nicobar_Imperial-Pigeon_Ducula_nicobarica_in_Great_Nicobar_Island,_Nicobars_05.png",
-   "license": "CC BY 4.0",
-   "artist": "Pankaj Gupta",
-   "title": "Nicobar Imperial-Pigeon Ducula nicobarica in Great Nicobar Island, Nicobars 05.png"
-  },
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Nicobar_Imperial-Pigeon_Ducula_nicobarica_in_Great_Nicobar_Island%2C_Nicobars_06.png/960px-Nicobar_Imperial-Pigeon_Ducula_nicobarica_in_Great_Nicobar_Island%2C_Nicobars_06.png",
-   "page": "https://commons.wikimedia.org/wiki/File:Nicobar_Imperial-Pigeon_Ducula_nicobarica_in_Great_Nicobar_Island,_Nicobars_06.png",
-   "license": "CC BY 4.0",
-   "artist": "Pankaj Gupta",
-   "title": "Nicobar Imperial-Pigeon Ducula nicobarica in Great Nicobar Island, Nicobars 06.png"
-  },
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Nicobar_Imperial-Pigeon_Ducula_nicobarica_in_Great_Nicobar_Island%2C_Nicobars_07.png/960px-Nicobar_Imperial-Pigeon_Ducula_nicobarica_in_Great_Nicobar_Island%2C_Nicobars_07.png",
-   "page": "https://commons.wikimedia.org/wiki/File:Nicobar_Imperial-Pigeon_Ducula_nicobarica_in_Great_Nicobar_Island,_Nicobars_07.png",
-   "license": "CC BY 4.0",
-   "artist": "Pankaj Gupta",
-   "title": "Nicobar Imperial-Pigeon Ducula nicobarica in Great Nicobar Island, Nicobars 07.png"
-  }
- ],
- "commons_checked": "2026-11-16"
+ ]
 }

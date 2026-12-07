@@ -1,14 +1,22 @@
 {
  "sci": "Amazona auropalliata",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 18984,
   "name": "Amazona auropalliata",
-  "observations": 1522,
+  "observations": 1588,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Yellow-naped_amazon",
   "common": "Yellow-naped Amazon"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250599511/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Simon Kiacz, some rights reserved (CC BY-NC)",
+   "obs": 145843224,
+   "place": "Guanacaste, CR",
+   "date": "2022-06-15"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/92205280/{size}.jpeg",
    "license": "cc-by-nc",
@@ -26,20 +34,20 @@
    "date": "2020-04-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250599511/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Simon Kiacz, some rights reserved (CC BY-NC)",
-   "obs": 145843224,
-   "place": "Guanacaste, CR",
-   "date": "2022-06-15"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174627913/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Patricia Hernández, some rights reserved (CC BY-NC)",
    "obs": 104235599,
    "place": "Chiapas, MX",
    "date": "2021-12-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/188106433/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) jennyort, some rights reserved (CC BY-NC)",
+   "obs": 111430135,
+   "place": "Guatemala",
+   "date": "2022-01-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350953140/{size}.jpeg",
@@ -64,14 +72,6 @@
    "obs": 156992589,
    "place": "El Salvador",
    "date": "2023-04-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/188106433/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) jennyort, some rights reserved (CC BY-NC)",
-   "obs": 111430135,
-   "place": "Guatemala",
-   "date": "2022-01-22"
   }
  ],
  "wiki": {

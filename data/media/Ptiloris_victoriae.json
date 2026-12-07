@@ -1,10 +1,10 @@
 {
  "sci": "Ptiloris victoriae",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 8248,
   "name": "Ptiloris victoriae",
-  "observations": 963,
+  "observations": 1016,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Victoria's_riflebird",
   "common": "Victoria's Riflebird"
  },
@@ -42,14 +42,6 @@
    "date": "2025-10-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112119993/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) leahdrummomd, some rights reserved (CC BY-NC)",
-   "obs": 69137869,
-   "place": "Webster Road, Wondecla, QLD, AU",
-   "date": "2021-02-03"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/219359586/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) danicalockett, some rights reserved (CC BY-NC)",
@@ -58,12 +50,12 @@
    "date": "2022-07-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/447472915/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112119993/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Nick Kowalske, some rights reserved (CC BY-NC)",
-   "obs": 250228409,
-   "place": "Lake Eacham QLD, Australia",
-   "date": "2024-05-23"
+   "attribution": "(c) leahdrummomd, some rights reserved (CC BY-NC)",
+   "obs": 69137869,
+   "place": "Webster Road, Wondecla, QLD, AU",
+   "date": "2021-02-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246869632/{size}.jpg",
@@ -72,6 +64,14 @@
    "obs": 143898789,
    "place": "Crystal Creek QLD 4816, Australia",
    "date": "2022-08-31"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/447472915/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nick Kowalske, some rights reserved (CC BY-NC)",
+   "obs": 250228409,
+   "place": "Lake Eacham QLD, Australia",
+   "date": "2024-05-23"
   }
  ],
  "wiki": {

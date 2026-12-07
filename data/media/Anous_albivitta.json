@@ -1,10 +1,10 @@
 {
  "sci": "Anous albivitta",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 558449,
   "name": "Anous albivitta",
-  "observations": 187,
+  "observations": 196,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Grey_noddy",
   "common": "Grey Noddy"
  },
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Grey noddy",
   "url": "https://en.wikipedia.org/wiki/Grey_noddy",
-  "revision": 1362501833,
+  "revision": 1380009089,
   "sections": [
    {
     "h": null,
@@ -126,22 +126,22 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/173273219/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Mike Letnic, some rights reserved (CC BY-NC), uploaded by Mike Letnic",
+   "photo": 173273219
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/602421389/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC), uploaded by Niall Perrins",
+   "photo": 602421389
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13775246/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Oscar Thomas, some rights reserved (CC BY-NC), uploaded by Oscar Thomas",
    "photo": 13775246
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2873954/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Tony Morris, some rights reserved (CC BY-NC)",
-   "photo": 2873954
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2873955/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Tony Morris, some rights reserved (CC BY-NC)",
-   "photo": 2873955
   }
  ]
 }

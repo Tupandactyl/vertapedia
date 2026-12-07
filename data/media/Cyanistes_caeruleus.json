@@ -1,10 +1,10 @@
 {
  "sci": "Cyanistes caeruleus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 144849,
   "name": "Cyanistes caeruleus",
-  "observations": 168056,
+  "observations": 174315,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Eurasian_blue_tit",
   "common": "Eurasian Blue Tit"
  },
@@ -42,6 +42,14 @@
    "date": "2019-01-20"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41677354/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) rorygardner79, some rights reserved (CC BY-NC)",
+   "obs": 26825857,
+   "place": "Lisburn",
+   "date": "2019-06-11"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254815917/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Mikhail Ezdakov, some rights reserved (CC BY-NC)",
@@ -64,20 +72,12 @@
    "obs": 151474040,
    "place": "Восточный административный округ, Москва, Россия",
    "date": "2023-03-18"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41677354/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) rorygardner79, some rights reserved (CC BY-NC)",
-   "obs": 26825857,
-   "place": "Lisburn",
-   "date": "2019-06-11"
   }
  ],
  "wiki": {
   "title": "Eurasian blue tit",
   "url": "https://en.wikipedia.org/wiki/Eurasian_blue_tit",
-  "revision": 1378668830,
+  "revision": 1389150088,
   "sections": [
    {
     "h": null,
@@ -211,22 +211,22 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/771905499/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Viktor SWA, some rights reserved (CC BY-NC), uploaded by Viktor SWA",
+   "photo": 771905499
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/771905942/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Viktor SWA, some rights reserved (CC BY-NC), uploaded by Viktor SWA",
+   "photo": 771905942
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41677354/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) rorygardner79, some rights reserved (CC BY-NC)",
    "photo": 41677354
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32558473/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Марина Горбунова-Ëлкина, some rights reserved (CC BY-NC), uploaded by Марина Горбунова-Ëлкина",
-   "photo": 32558473
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/405357242/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Bengt Nyman, some rights reserved (CC BY)",
-   "photo": 405357242
   }
  ]
 }

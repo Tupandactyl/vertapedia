@@ -1,10 +1,10 @@
 {
  "sci": "Ketupa coromanda",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 1441747,
   "name": "Ketupa coromanda",
-  "observations": 245,
+  "observations": 254,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Dusky_eagle-owl",
   "common": "Dusky Eagle-Owl"
  },
@@ -19,8 +19,8 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/426697944/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) lunarjade, some rights reserved (CC BY-NC)",
+   "license": "cc-by",
+   "attribution": "(c) lunarjade, some rights reserved (CC BY)",
    "obs": 239566368,
    "place": "Selangor, MY",
    "date": "2024-08-31"
@@ -32,6 +32,14 @@
    "obs": 321033,
    "place": "Keoladeo National Park, Bharatpur, Rajastán, India.",
    "date": "2010-05-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766616879/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Burak Doğansoysal, some rights reserved (CC BY-NC)",
+   "obs": 416278829,
+   "place": "Kampung Ulu Tiram Buruk, 45500 Tanjung Karang, Selangor, Malaysia",
+   "date": "2026-11-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354703221/{size}.jpg",
@@ -58,14 +66,6 @@
    "date": "2023-12-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/343620143/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) chinotto_chena, some rights reserved (CC BY-NC)",
-   "obs": 195341783,
-   "place": "Kuala Labua Ulu Muda Forest Reserve, 08210 Gubir, Kedah, Malaysia",
-   "date": "2023-12-25"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/337380398/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Pak Jebat, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Dusky eagle-owl",
   "url": "https://en.wikipedia.org/wiki/Dusky_eagle-owl",
-  "revision": 1364430423,
+  "revision": 1379919745,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Starnoenas cyanocephala",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 3656,
   "name": "Starnoenas cyanocephala",
-  "observations": 126,
+  "observations": 128,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Blue-headed_quail-dove",
   "common": "Blue-headed Quail-Dove"
  },
@@ -24,6 +24,14 @@
    "obs": 204087240,
    "place": "Cuba",
    "date": "2024-03-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348147245/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Sergio Rivero Beneitez, some rights reserved (CC BY-NC-SA)",
+   "obs": 197638744,
+   "place": null,
+   "date": "2023-12-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336603082/{size}.jpg",
@@ -50,34 +58,26 @@
    "date": "2025-03-23"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/636428865/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 348918565,
+   "place": "Ciénaga de Zapata, CU-MA, CU",
+   "date": "2026-03-24"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/382589537/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Cheryl Rosenfeld, some rights reserved (CC BY-NC)",
    "obs": 216250470,
    "place": "Cuba",
    "date": "2024-03-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348147245/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Sergio Rivero Beneitez, some rights reserved (CC BY-NC-SA)",
-   "obs": 197638744,
-   "place": null,
-   "date": "2023-12-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/581930646/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) kindjay, some rights reserved (CC BY-NC)",
-   "obs": 321752560,
-   "place": "Ciénaga de Zapata, CU-MA, CU",
-   "date": "2016-02-03"
   }
  ],
  "wiki": {
   "title": "Blue-headed quail-dove",
   "url": "https://en.wikipedia.org/wiki/Blue-headed_quail-dove",
-  "revision": 1373358961,
+  "revision": 1387170521,
   "sections": [
    {
     "h": null,
@@ -120,7 +120,7 @@
     "h": "Conservation",
     "level": 2,
     "paras": [
-     "The species was once common and widespread throughout Cuba. Today, it is very rare or virtually extinct in most of its range. As of 2012, the population size is estimated to be between 1,000 and 2,499 individuals and there are three populations with good numbers near the Zapata Swamp and in the Pinar del Río Province. However, the density of this species may be greater than previously estimated, and as such there may be more individuals than previously expected. The population is suspected to have a slow or moderate declining trend. The major threats to the species continue to be hunting and habitat destruction. Its meat tastes good and thus the animal is still illegally trapped. Large hurricanes are also a threat to the species due to the damage caused to large areas of forest.",
+     "The species was once common and widespread throughout Cuba. Today, it is very rare or virtually extinct in most of its range. As of 2012, the population size is estimated to be between 1,000 and 2,500 individuals and there are three populations with good numbers near the Zapata Swamp and in the Pinar del Río Province. However, the density of this species may be greater than previously estimated, and as such there may be more individuals than previously expected. The population is suspected to have a slow or moderate declining trend. The major threats to the species continue to be hunting and habitat destruction. Its meat tastes good and thus the animal is still illegally trapped. Large hurricanes are also a threat to the species due to the damage caused to large areas of forest.",
      "It is protected under national law, though this is not enforced and hunting continues. The only known highland population is protected in the La Güira National Park."
     ]
    }

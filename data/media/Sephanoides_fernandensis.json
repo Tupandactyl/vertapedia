@@ -1,10 +1,10 @@
 {
  "sci": "Sephanoides fernandensis",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 6410,
   "name": "Sephanoides fernandensis",
-  "observations": 49,
+  "observations": 51,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Juan_Fernández_firecrown",
   "common": "Juan Fernández Firecrown"
  },
@@ -42,42 +42,42 @@
    "date": "2025-11-25"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/697550525/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 381236285,
+   "place": "Valparaíso, CL",
+   "date": "2025-11-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28122476/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Camila Gallardo, some rights reserved (CC BY-NC)",
+   "obs": 18399177,
+   "place": "Valparaíso, CL",
+   "date": "2018-10-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/317517613/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Arón Cádiz Véliz, some rights reserved (CC BY-NC)",
+   "obs": 182139427,
+   "place": "Valparaíso, CL",
+   "date": "2023-08-03"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/596196960/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) William O'Mullane, some rights reserved (CC BY-NC)",
    "obs": 328956002,
    "place": "Valparaíso, CL",
    "date": "2025-11-25"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/164110502/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David Robichaud, some rights reserved (CC BY-NC)",
-   "obs": 98555489,
-   "place": "Valparaíso, CL",
-   "date": "2012-01-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/18950854/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Javier Sellanes Lopez, some rights reserved (CC BY-NC)",
-   "obs": 13023657,
-   "place": "Valparaíso, CL",
-   "date": "2017-12-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/369861577/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) nethamc, some rights reserved (CC BY-NC)",
-   "obs": 209015317,
-   "place": "Valparaíso, CL",
-   "date": "2024-03-28"
   }
  ],
  "wiki": {
   "title": "Juan Fernández firecrown",
   "url": "https://en.wikipedia.org/wiki/Juan_Fern%C3%A1ndez_firecrown",
-  "revision": 1361141802,
+  "revision": 1389882258,
   "sections": [
    {
     "h": null,
@@ -90,7 +90,7 @@
     "h": "Taxonomy and systematics",
     "level": 2,
     "paras": [
-     "The Juan Fernández firecrown shares genus Sephanoides with the green-backed firecrown (S. sephaniodes). It has one existing subspecies, the nominate S. f. fernandensis. Most worldwide taxonomic systems attribute a second subspecies to it, the extinct S. f. leyboldi. They list it as having occurred on another island in the Juan Fernández group, Alejandro Selkirk Island (also called Más Afuera). However, at least one author questions the two-subspecies treatment and whether a firecrown ever inhabited Selkirk."
+     "The Juan Fernández firecrown was formally described in 1831 by the Royal Navy officer Phillip Parker King under the binomial name Trochilus fernandensis based on a specimen collected on the Juan Fernández Islands. The journal is the predecessor of the Zoological Society of London It is now placed with the  green-backed firecrown (S. sephaniodes) in the genus Sephanoides. It has one existing subspecies, the nominate S. f. fernandensis. Most worldwide taxonomic systems attribute a second subspecies to it, the extinct S. f. leyboldi. They list it as having occurred on another island in the Juan Fernández group, Alejandro Selkirk Island (also called Más Afuera). However, at least one author questions the two-subspecies treatment and whether a firecrown ever inhabited Selkirk."
     ]
    },
    {
@@ -156,19 +156,19 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64734837/{size}.jpg",
    "license": "cc0",
-   "attribution": "keine Rechte vorbehalten, hochgeladen von Matias Adolfo González Tobar",
+   "attribution": "no rights reserved, uploaded by Matias Adolfo González Tobar",
    "photo": 64734837
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/376505438/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Benjamín Saucedo, einige Rechte vorbehalten (CC BY-NC), hochgeladen von Benjamín Saucedo",
+   "attribution": "(c) Benjamín Saucedo, some rights reserved (CC BY-NC), uploaded by Benjamín Saucedo",
    "photo": 376505438
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28122481/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Camila Gallardo, einige Rechte vorbehalten (CC BY-NC), hochgeladen von Camila Gallardo",
+   "attribution": "(c) Camila Gallardo, some rights reserved (CC BY-NC), uploaded by Camila Gallardo",
    "photo": 28122481
   }
  ]

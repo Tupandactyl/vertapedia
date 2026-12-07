@@ -1,10 +1,10 @@
 {
  "sci": "Pionus menstruus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 19096,
   "name": "Pionus menstruus",
-  "observations": 4722,
+  "observations": 4963,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Blue-headed_parrot",
   "common": "Blue-headed Parrot"
  },
@@ -26,14 +26,6 @@
    "date": "2010-02-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247400491/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David Torres, some rights reserved (CC BY-NC)",
-   "obs": 144197084,
-   "place": "Orellana, EC",
-   "date": "2022-11-24"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/360911644/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Clifford Hawley, some rights reserved (CC BY-NC)",
@@ -42,12 +34,12 @@
    "date": "2024-03-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/195070498/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247400491/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) David Monroy R, some rights reserved (CC BY-NC)",
-   "obs": 115584029,
-   "place": "Colombia",
-   "date": "2022-04-30"
+   "attribution": "(c) David Torres, some rights reserved (CC BY-NC)",
+   "obs": 144197084,
+   "place": "Orellana, EC",
+   "date": "2022-11-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344502050/{size}.jpg",
@@ -66,6 +58,14 @@
    "date": "2024-05-26"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/195070498/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) David Monroy R, some rights reserved (CC BY-NC)",
+   "obs": 115584029,
+   "place": "Colombia",
+   "date": "2022-04-30"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/400412507/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) cmmteixeira, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Blue-headed parrot",
   "url": "https://en.wikipedia.org/wiki/Blue-headed_parrot",
-  "revision": 1320594796,
+  "revision": 1389776817,
   "sections": [
    {
     "h": null,

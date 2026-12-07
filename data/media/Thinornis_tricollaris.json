@@ -1,10 +1,10 @@
 {
  "sci": "Thinornis tricollaris",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 1580335,
   "name": "Thinornis tricollaris",
-  "observations": 5361,
+  "observations": 5610,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Three-banded_plover",
   "common": "Three-banded Plover"
  },
@@ -42,20 +42,20 @@
    "date": "2022-07-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599853058/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Gigi Laidler, some rights reserved (CC BY-NC)",
-   "obs": 330757562,
-   "place": "Kruger National Park",
-   "date": "2025-10-17"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/324770044/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Richard Johnstone, some rights reserved (CC BY-NC)",
    "obs": 185910515,
    "place": "uMkhanyakude District Municipality, South Africa",
    "date": "2013-04-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599853058/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gigi Laidler, some rights reserved (CC BY-NC)",
+   "obs": 330757562,
+   "place": "Kruger National Park",
+   "date": "2025-10-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/270516305/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Three-banded plover",
   "url": "https://en.wikipedia.org/wiki/Three-banded_plover",
-  "revision": 1372457469,
+  "revision": 1389773849,
   "sections": [
    {
     "h": null,
@@ -112,16 +112,16 @@
    "photo": 579440579
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/165051301/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Bibi Octo, some rights reserved (CC BY-NC), uploaded by Bibi Octo",
-   "photo": 165051301
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/282557606/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Paul Tavares, some rights reserved (CC BY-NC), uploaded by Paul Tavares",
    "photo": 282557606
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109193051/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Wynand Uys, some rights reserved (CC BY), uploaded by Wynand Uys",
+   "photo": 109193051
   }
  ]
 }

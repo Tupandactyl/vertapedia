@@ -1,10 +1,10 @@
 {
  "sci": "Lophornis magnificus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 6351,
   "name": "Lophornis magnificus",
-  "observations": 529,
+  "observations": 570,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Frilled_coquette",
   "common": "Frilled Coquette"
  },
@@ -42,14 +42,6 @@
    "date": "2025-03-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29232555/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Karina Avila, some rights reserved (CC BY-NC)",
-   "obs": 19055930,
-   "place": "Resende - Estado de Río de Janeiro, Brasil",
-   "date": "2018-10-31"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/429823030/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Nil Rodrigues, some rights reserved (CC BY-NC)",
@@ -58,18 +50,34 @@
    "date": "2024-09-06"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29232555/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Karina Avila, some rights reserved (CC BY-NC)",
+   "obs": 19055930,
+   "place": "Resende - Estado de Río de Janeiro, Brasil",
+   "date": "2018-10-31"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/596780241/{size}.jpg",
    "license": "cc0",
    "attribution": "no rights reserved",
    "obs": 329069471,
    "place": "Itatiaia - RJ, 27580-000, Brasil",
    "date": "2025-11-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/317803231/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) David Bishop, some rights reserved (CC BY-NC)",
+   "obs": 182287343,
+   "place": "Tapiraí - State of São Paulo, 18180-000, Brazil",
+   "date": "2018-06-25"
   }
  ],
  "wiki": {
   "title": "Frilled coquette",
   "url": "https://en.wikipedia.org/wiki/Frilled_coquette",
-  "revision": 1314072530,
+  "revision": 1385198836,
   "sections": [
    {
     "h": null,
@@ -144,16 +152,16 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2813638/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Baraodorio, some rights reserved (CC BY-SA)",
-   "photo": 2813638
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/452091967/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Tristan Jobin, some rights reserved (CC BY), uploaded by Tristan Jobin",
    "photo": 452091967
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2813638/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Baraodorio, some rights reserved (CC BY-SA)",
+   "photo": 2813638
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/121588706/{size}.jpg",

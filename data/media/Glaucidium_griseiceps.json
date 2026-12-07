@@ -1,10 +1,10 @@
 {
  "sci": "Glaucidium griseiceps",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 19856,
   "name": "Glaucidium griseiceps",
-  "observations": 116,
+  "observations": 120,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Central_American_pygmy_owl",
   "common": "Central American Pygmy-Owl"
  },
@@ -26,20 +26,20 @@
    "date": "2021-06-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/670955139/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Luis Trinchan, some rights reserved (CC BY-NC)",
-   "obs": 367403688,
-   "place": "Ocosingo Municipality, Chis., Mexico",
-   "date": "2026-05-23"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/185445324/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) bzimmerbirds, some rights reserved (CC BY-NC)",
    "obs": 109973368,
    "place": "Chan Chich Lodge, Orange Walk, BZ",
    "date": "2022-03-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/670955139/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Luis Trinchan, some rights reserved (CC BY-NC)",
+   "obs": 367403688,
+   "place": "Ocosingo Municipality, Chis., Mexico",
+   "date": "2026-05-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458962138/{size}.jpeg",
@@ -50,14 +50,6 @@
    "date": "2021-12-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248113146/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jonas Konicek, some rights reserved (CC BY-NC)",
-   "obs": 144549367,
-   "place": "Limón Province, Costa Rica",
-   "date": "2022-05-07"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/135008213/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) David Garrigues, some rights reserved (CC BY-NC)",
@@ -66,18 +58,26 @@
    "date": "2021-04-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585372517/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248113146/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) dhamph, some rights reserved (CC BY-NC)",
-   "obs": 323506246,
-   "place": "Corredor Norte, San Carlos, Alajuela, CR",
-   "date": "2025-03-05"
+   "attribution": "(c) Jonas Konicek, some rights reserved (CC BY-NC)",
+   "obs": 144549367,
+   "place": "Limón Province, Costa Rica",
+   "date": "2022-05-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/391562546/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) CRISTINA RAPPA, some rights reserved (CC BY-NC)",
+   "obs": 221121277,
+   "place": "Alajuela Province, San Carlos, Costa Rica",
+   "date": "2024-05-09"
   }
  ],
  "wiki": {
   "title": "Central American pygmy owl",
   "url": "https://en.wikipedia.org/wiki/Central_American_pygmy_owl",
-  "revision": 1340199435,
+  "revision": 1385826288,
   "sections": [
    {
     "h": null,

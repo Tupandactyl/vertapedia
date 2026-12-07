@@ -1,10 +1,10 @@
 {
  "sci": "Cynanthus doubledayi",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 1286930,
   "name": "Cynanthus doubledayi",
-  "observations": 1086,
+  "observations": 1117,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Turquoise-crowned_hummingbird",
   "common": "Turquoise-crowned Hummingbird"
  },
@@ -16,14 +16,6 @@
    "obs": 138050597,
    "place": "Oaxaca, MX",
    "date": "2022-10-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26085973/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Esteban Munguia, some rights reserved (CC BY-NC)",
-   "obs": 17207496,
-   "place": "San Pedro Mixtepec Distrito 22, Oax., México",
-   "date": "2008-11-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64060612/{size}.jpeg",
@@ -40,6 +32,14 @@
    "obs": 39477063,
    "place": "Jardines, 71985 Puerto Escondido, Oax., México",
    "date": "2016-09-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26085973/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Esteban Munguia, some rights reserved (CC BY-NC)",
+   "obs": 17207496,
+   "place": "San Pedro Mixtepec Distrito 22, Oax., México",
+   "date": "2008-11-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/141580185/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Turquoise-crowned hummingbird",
   "url": "https://en.wikipedia.org/wiki/Turquoise-crowned_hummingbird",
-  "revision": 1372789638,
+  "revision": 1382400121,
   "sections": [
    {
     "h": null,

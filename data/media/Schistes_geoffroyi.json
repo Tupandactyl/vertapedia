@@ -1,10 +1,10 @@
 {
  "sci": "Schistes geoffroyi",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 850877,
   "name": "Schistes geoffroyi",
-  "observations": 64,
+  "observations": 68,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Geoffroy's_wedgebill",
   "common": "Geoffroy's Daggerbill"
  },
@@ -16,6 +16,14 @@
    "obs": 156686988,
    "place": "El carajo",
    "date": "2023-04-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/49715485/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) subhashc, some rights reserved (CC BY-NC)",
+   "obs": 31744814,
+   "place": "CockoftheRockLodge, Paucartambo Province, Peru",
+   "date": "2014-12-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/500534441/{size}.jpeg",
@@ -34,14 +42,6 @@
    "date": "2022-04-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/49715485/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) subhashc, some rights reserved (CC BY-NC)",
-   "obs": 31744814,
-   "place": "CockoftheRockLodge, Paucartambo Province, Peru",
-   "date": "2014-12-16"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456708195/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Manuel A. Pérez R., some rights reserved (CC BY-NC)",
@@ -50,12 +50,12 @@
    "date": "2024-12-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/413339396/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/644410041/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) David Torres, some rights reserved (CC BY-NC)",
-   "obs": 232642532,
-   "place": "Quijos, Ecuador",
-   "date": "2024-07-28"
+   "attribution": "(c) Fredy Ramón C., some rights reserved (CC BY-NC)",
+   "obs": 353149481,
+   "place": "Valladolid, Ecuador",
+   "date": "2026-04-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/330540009/{size}.jpeg",
@@ -66,18 +66,18 @@
    "date": "2023-10-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338119998/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/413339396/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Oswaldo Hernández, some rights reserved (CC BY-NC)",
-   "obs": 192589119,
-   "place": "88X8+R6W, El Limon 2105, Aragua, Venezuela",
-   "date": "2023-10-16"
+   "attribution": "(c) David Torres, some rights reserved (CC BY-NC)",
+   "obs": 232642532,
+   "place": "Quijos, Ecuador",
+   "date": "2024-07-28"
   }
  ],
  "wiki": {
   "title": "Geoffroy's daggerbill",
   "url": "https://en.wikipedia.org/wiki/Geoffroy%27s_daggerbill",
-  "revision": 1364041665,
+  "revision": 1388337741,
   "sections": [
    {
     "h": null,
@@ -98,7 +98,7 @@
     "h": "Description",
     "level": 2,
     "paras": [
-     "Geoffroy's daggerbill is 8.6 to 9.3 cm (3.4 to 3.7 in) long and weighs 3.5 to 4.1 g (0.12 to 0.14 oz). It gets its name from the tip of its bill, which is very narrow and sharply pointed, though this characteristic is not easily seen in the field. Males of the nominate subspecies have bronzy green upperparts with a coppery cast to the rump. They have glittery violet patches on the sides of the iridescent golden-green throat, white patches on either side of the upper chest, and an elongated white patch behind the eye. Their underpars are green. Females' throats are white with green speckles but they are otherwise like the male. S. g. chapmani is similar to the nominate but has no white patches on the throat."
+     "Geoffroy's daggerbill is 8.6 to 9.3 cm (3.4 to 3.7 in) long and weighs 3.5 to 4.1 g (0.12 to 0.14 oz). It gets its name from the tip of its bill, which is very narrow and sharply pointed, though this characteristic is not easily seen in the field. Males of the nominate subspecies have bronzy green upperparts with a coppery cast to the rump. They have violet patches on the sides of the iridescent golden-green throat, white patches on either side of the upper chest, and an elongated white patch behind the eye. Their underparts are green. Females' throats are white with green speckles, but they are otherwise like the male. S. g. chapmani is similar to the nominate but has no white patches on the throat."
     ]
    },
    {
@@ -145,7 +145,7 @@
     "h": "Status",
     "level": 2,
     "paras": [
-     "The IUCN has assessed Geoffroy's daggerbill as being of Least Concern. Though its population size is unknown it is believed to be stable. It is considered uncommon to locally common and occurs in several protected areas."
+     "The IUCN has assessed Geoffroy's daggerbill as being of Least Concern. Though its population size is unknown, it is believed to be stable. It is considered uncommon to locally common and occurs in several protected areas."
     ]
    }
   ]
@@ -154,7 +154,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/226985717/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Oswaldo Hernández, bazı hakları saklıdır (CC BY-NC), yükleyen: Oswaldo Hernández",
+   "attribution": "(c) Oswaldo Hernández, some rights reserved (CC BY-NC), uploaded by Oswaldo Hernández",
    "photo": 226985717
   }
  ]

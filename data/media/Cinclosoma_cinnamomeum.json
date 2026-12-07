@@ -1,10 +1,10 @@
 {
  "sci": "Cinclosoma cinnamomeum",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 204486,
   "name": "Cinclosoma cinnamomeum",
-  "observations": 140,
+  "observations": 145,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Cinnamon_quail-thrush",
   "common": "Cinnamon Quailthrush"
  },
@@ -50,28 +50,28 @@
    "date": "2024-09-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/539341480/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) JR Ferrer-Paris, some rights reserved (CC BY)",
-   "obs": 299376267,
-   "place": "Arcoona SA 5720, Australia",
-   "date": "2025-07-18"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/600954484/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Anaëlle FRANCIA, some rights reserved (CC BY-NC)",
+   "obs": 331288729,
+   "place": "Petermann-Simpson, AU-NT, AU",
+   "date": "2025-10-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/182611932/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/228584094/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Mike Letnic, some rights reserved (CC BY-NC)",
-   "obs": 108460501,
-   "place": "Unincorp. Flinders Ranges, AU-SA, AU",
-   "date": "2022-03-09"
+   "attribution": "(c) Wayne Martin, some rights reserved (CC BY-NC)",
+   "obs": 134132831,
+   "place": "Lake Eyre SA 5733, Australia",
+   "date": "2022-09-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55299255/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/235256485/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Karl Vernes, some rights reserved (CC BY-NC)",
-   "obs": 35082803,
-   "place": "Koonchera Dune",
-   "date": "2019-07-06"
+   "attribution": "(c) timrudman, some rights reserved (CC BY-NC)",
+   "obs": 137716055,
+   "place": "Muloorina SA 5733, Australia",
+   "date": "2022-08-16"
   }
  ],
  "wiki": {
@@ -151,6 +151,12 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/218461984/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Tom Hunt, some rights reserved (CC BY-NC), uploaded by Tom Hunt",
+   "photo": 218461984
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/193493434/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) rivendel, some rights reserved (CC BY-NC)",
@@ -161,12 +167,6 @@
    "license": "cc-by-nc",
    "attribution": "(c) rivendel, some rights reserved (CC BY-NC)",
    "photo": 193493418
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/218693305/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Tom Hunt, some rights reserved (CC BY-NC), uploaded by Tom Hunt",
-   "photo": 218693305
   }
  ]
 }

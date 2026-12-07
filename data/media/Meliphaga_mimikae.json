@@ -1,12 +1,12 @@
 {
  "sci": "Meliphaga mimikae",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 12296,
   "name": "Meliphaga mimikae",
   "observations": 1,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Mottle-breasted_honeyeater",
-  "common": "Mottled Honeyeater"
+  "common": "Mottle-breasted Honeyeater"
  },
  "photos": [
   {
@@ -21,13 +21,21 @@
  "wiki": {
   "title": "Mottle-breasted honeyeater",
   "url": "https://en.wikipedia.org/wiki/Mottle-breasted_honeyeater",
-  "revision": 1321617473,
+  "revision": 1386233187,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The mottle-breasted honeyeater (Meliphaga mimikae), also known as the spot-breasted meliphaga, is a species of bird in the family Meliphagidae. It is found throughout New Guinea. Its natural habitats are subtropical or tropical moist lowland forests and subtropical or tropical moist montane forests."
+     "The mottle-breasted honeyeater (Meliphaga mimikae), also known as the spot-breasted honeyeater, is a species of bird in the honeyeater family Meliphagidae. It is found in the interior of southern New Guinea in subtropical or tropical moist montane forest."
+    ]
+   },
+   {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
+     "The mottle-breasted honeyeater was formally described in 1911 by the Scottish ornithologist William Robert Ogilvie-Grant under the binomial name Ptilotis mimikae based on a specimen collected near the Mimika River in southwestern New Guinea. This species is now placed in the genus Meliphaga that was introduced in 1808 by the English artist John Lewin in 1808. The species in monotypic: no subspecies are recognised.",
+     "In 2019 molecular phylogenetic studies found that Meliphaga was paraphyletic with the monotypic genus Oreornis, containing the orange-cheeked honeyeater, embedded within it. To created monophyletic genera, the genus was split up and species moved into the resurrected genera Territornis and Microptilotis, leaving just three species in Meliphaga. The mottle-breasted honeyeater was placed in Microptilotis. In 2025 the AviList team instead adopted a broader Meliphaga that contained 17 species and included the orange-cheeked honeyeater and the mottle-breasted honeyeater."
     ]
    }
   ]
@@ -36,7 +44,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612968577/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Leandro Rezende, einige Rechte vorbehalten (CC BY-NC), hochgeladen von Leandro Rezende",
+   "attribution": "(c) Leandro Rezende, some rights reserved (CC BY-NC), uploaded by Leandro Rezende",
    "photo": 612968577
   }
  ],

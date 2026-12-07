@@ -1,10 +1,10 @@
 {
  "sci": "Halcyon chelicuti",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 2334,
   "name": "Halcyon chelicuti",
-  "observations": 1806,
+  "observations": 1902,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Striped_kingfisher",
   "common": "Striped Kingfisher"
  },
@@ -24,6 +24,14 @@
    "obs": 262929423,
    "place": "Mara, Kenya",
    "date": "2025-02-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/763550838/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) VeeLorelei, some rights reserved (CC BY-NC)",
+   "obs": 414746006,
+   "place": "Manyoni Private Game Reserve, North Gate, D240 Rd, South Africa",
+   "date": "2011-07-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339648071/{size}.jpg",
@@ -50,14 +58,6 @@
    "date": "2022-01-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/204131367/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Bart Wursten, some rights reserved (CC BY-NC)",
-   "obs": 120676440,
-   "place": "Nhascuvo ranger camp, Gorongosa National Park, ",
-   "date": "2007-07-21"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/155460892/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Bernd-J. Seitz, some rights reserved (CC BY-NC)",
@@ -66,18 +66,18 @@
    "date": "2021-08-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3692064/{size}.jpeg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Cédric de Foucault, some rights reserved (CC BY-NC-SA)",
-   "obs": 3190178,
-   "place": "Londolozi game reserve",
-   "date": "2016-05-09"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/204131367/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Bart Wursten, some rights reserved (CC BY-NC)",
+   "obs": 120676440,
+   "place": "Nhascuvo ranger camp, Gorongosa National Park, ",
+   "date": "2007-07-21"
   }
  ],
  "wiki": {
   "title": "Striped kingfisher",
   "url": "https://en.wikipedia.org/wiki/Striped_kingfisher",
-  "revision": 1315181604,
+  "revision": 1381938548,
   "sections": [
    {
     "h": null,
@@ -147,16 +147,16 @@
    "photo": 1958349
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15108898/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/258206461/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Gawie Malan, some rights reserved (CC BY-NC), uploaded by Gawie Malan",
-   "photo": 15108898
+   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC), uploaded by Nik Borrow",
+   "photo": 258206461
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15136164/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/327789/{size}.JPG",
    "license": "cc-by-nc",
-   "attribution": "(c) Gerhard Diedericks, some rights reserved (CC BY-NC), uploaded by Gerhard Diedericks",
-   "photo": 15136164
+   "attribution": "(c) Carmelo López Abad, some rights reserved (CC BY-NC), uploaded by Carmelo López Abad",
+   "photo": 327789
   }
  ]
 }

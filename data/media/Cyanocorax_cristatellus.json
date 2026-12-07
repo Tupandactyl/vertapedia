@@ -1,10 +1,10 @@
 {
  "sci": "Cyanocorax cristatellus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 8480,
   "name": "Cyanocorax cristatellus",
-  "observations": 1579,
+  "observations": 1648,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Curl-crested_jay",
   "common": "Curl-crested Jay"
  },
@@ -18,14 +18,6 @@
    "date": "2024-06-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338769827/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) irishees, some rights reserved (CC BY-NC)",
-   "obs": 191084119,
-   "place": "Alameda das Magnólias, Santana De Parnaíba, SP, BR",
-   "date": "2022-09-22"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/361364701/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Bruno Martins, some rights reserved (CC BY-NC)",
@@ -34,12 +26,12 @@
    "date": "2023-11-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/619298972/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338769827/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) lohannabock, some rights reserved (CC BY-NC)",
-   "obs": 340326275,
-   "place": "São Carlos, SP, Brasil",
-   "date": "2026-01-16"
+   "attribution": "(c) irishees, some rights reserved (CC BY-NC)",
+   "obs": 191084119,
+   "place": "Alameda das Magnólias, Santana De Parnaíba, SP, BR",
+   "date": "2022-09-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/317725306/{size}.jpeg",
@@ -48,6 +40,14 @@
    "obs": 182248991,
    "place": "Jardim Flamboyant, Campinas - SP, Brasil",
    "date": "2023-09-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/619298972/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) lohannabock, some rights reserved (CC BY-NC)",
+   "obs": 340326275,
+   "place": "São Carlos, SP, Brasil",
+   "date": "2026-01-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/398032147/{size}.jpeg",
@@ -64,12 +64,20 @@
    "obs": 323521050,
    "place": "Vila Adelaide, Areal - RJ, Brasil",
    "date": "2024-09-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/352743642/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) jhennif, some rights reserved (CC BY-NC)",
+   "obs": 199982544,
+   "place": "Pompéu, MG, BR",
+   "date": "2023-12-28"
   }
  ],
  "wiki": {
   "title": "Curl-crested jay",
   "url": "https://en.wikipedia.org/wiki/Curl-crested_jay",
-  "revision": 1314344242,
+  "revision": 1385826934,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Ptilopsis leucotis",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 144591,
   "name": "Ptilopsis leucotis",
-  "observations": 262,
+  "observations": 270,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Northern_white-faced_owl",
   "common": "Northern White-faced Owl"
  },
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Northern white-faced owl",
   "url": "https://en.wikipedia.org/wiki/Northern_white-faced_owl",
-  "revision": 1364796336,
+  "revision": 1385828250,
   "sections": [
    {
     "h": null,
@@ -112,16 +112,16 @@
    "photo": 257344194
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4302520/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
+   "photo": 4302520
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/626656/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Gip Gipukan, some rights reserved (CC BY-NC)",
    "photo": 626656
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/626659/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Peter Steward, some rights reserved (CC BY-NC)",
-   "photo": 626659
   }
  ]
 }

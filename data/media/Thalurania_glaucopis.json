@@ -1,14 +1,22 @@
 {
  "sci": "Thalurania glaucopis",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 5947,
   "name": "Thalurania glaucopis",
-  "observations": 4240,
+  "observations": 4451,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Violet-capped_woodnymph",
   "common": "Violet-capped Woodnymph"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/753862551/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Robin Gwen Agarwal, some rights reserved (CC BY-NC)",
+   "obs": 409958030,
+   "place": "Estr. do Barro Amarelo, 9km - Barro Amarelo, Salesópolis - SP, 08970-000, Brazil",
+   "date": "2026-09-30"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63712394/{size}.jpeg",
    "license": "cc-by-nc",
@@ -42,28 +50,12 @@
    "date": "2026-05-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/40243971/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) João Felipe Garbers, some rights reserved (CC BY-NC)",
-   "obs": 25945912,
-   "place": "Florianópolis, SC, Brasil",
-   "date": "2019-05-25"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601036637/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Gustavo C. M. Silva, some rights reserved (CC BY-NC)",
-   "obs": 331330001,
-   "place": "Monte Alegre do Sul, SP, 13820-000, Brasil",
-   "date": "2024-04-08"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/741088233/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 403617056,
-   "place": "Puerto Iguazú, Misiones, Argentina",
-   "date": "2026-09-18"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767608845/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Donald Davesne, some rights reserved (CC BY)",
+   "obs": 416776072,
+   "place": "Vila do Abraão, Angra dos Reis - Rio de Janeiro, Brazil",
+   "date": "2025-08-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/730099725/{size}.jpg",
@@ -72,6 +64,14 @@
    "obs": 398024403,
    "place": "Puerto Iguazú, Misiones Province, Argentina",
    "date": "2026-08-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/40243971/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) João Felipe Garbers, some rights reserved (CC BY-NC)",
+   "obs": 25945912,
+   "place": "Florianópolis, SC, Brasil",
+   "date": "2019-05-25"
   }
  ],
  "wiki": {

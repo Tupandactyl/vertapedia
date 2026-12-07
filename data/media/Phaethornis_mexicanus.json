@@ -1,10 +1,10 @@
 {
  "sci": "Phaethornis mexicanus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 367360,
   "name": "Phaethornis mexicanus",
-  "observations": 128,
+  "observations": 130,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Mexican_hermit",
   "common": "Mexican Hermit"
  },
@@ -66,18 +66,18 @@
    "date": "2019-05-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/390719759/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) francisco, some rights reserved (CC BY)",
-   "obs": 220670596,
-   "place": "70990 Oax., México",
-   "date": "2024-06-04"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/427515322/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Erik Atwell, some rights reserved (CC BY-NC)",
+   "obs": 240027480,
+   "place": "Pluma Hidalgo, Oax., Mexico",
+   "date": "2024-03-15"
   }
  ],
  "wiki": {
   "title": "Mexican hermit",
   "url": "https://en.wikipedia.org/wiki/Mexican_hermit",
-  "revision": 1315026453,
+  "revision": 1379751590,
   "sections": [
    {
     "h": null,
@@ -150,5 +150,24 @@
    }
   ]
  },
- "curated": []
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/392128284/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Brayan Artigas, some rights reserved (CC BY-NC), uploaded by Brayan Artigas",
+   "photo": 392128284
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/392128244/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Brayan Artigas, some rights reserved (CC BY-NC), uploaded by Brayan Artigas",
+   "photo": 392128244
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/392128236/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Brayan Artigas, some rights reserved (CC BY-NC), uploaded by Brayan Artigas",
+   "photo": 392128236
+  }
+ ]
 }

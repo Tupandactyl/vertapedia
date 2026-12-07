@@ -1,10 +1,10 @@
 {
  "sci": "Gallinula tenebrosa",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 357,
   "name": "Gallinula tenebrosa",
-  "observations": 24815,
+  "observations": 26111,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Dusky_moorhen",
   "common": "Dusky Moorhen"
  },
@@ -36,10 +36,18 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/43817279/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Melinda Thompson, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Melinda J. Thompson, some rights reserved (CC BY-NC)",
    "obs": 28123119,
    "place": "Sydney NSW, Australia",
    "date": "2012-08-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/765555677/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Julie Brodie, some rights reserved (CC BY-NC)",
+   "obs": 415731765,
+   "place": "Pokolbin NSW 2320, Australia",
+   "date": "2026-11-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/734857977/{size}.jpg",
@@ -50,12 +58,12 @@
    "date": "2026-09-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/241532384/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328884377/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Dean, some rights reserved (CC BY-NC)",
-   "obs": 141043117,
-   "place": "The Australian Botanic Garden Mount Annan, Mount Annan, NSW, AU",
-   "date": "2022-11-04"
+   "attribution": "(c) jamiesrj, some rights reserved (CC BY-NC)",
+   "obs": 187988324,
+   "place": "Brisbane QLD, Australia",
+   "date": "2023-10-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/181154220/{size}.jpg",
@@ -64,20 +72,12 @@
    "obs": 107680483,
    "place": "Lake Lorne Reserve",
    "date": "2021-12-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67828849/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) lou175, some rights reserved (CC BY-NC)",
-   "obs": 42711686,
-   "place": "Kedron Brook, Grange, QLD, AU",
-   "date": "2020-04-21"
   }
  ],
  "wiki": {
   "title": "Dusky moorhen",
   "url": "https://en.wikipedia.org/wiki/Dusky_moorhen",
-  "revision": 1355113816,
+  "revision": 1379733916,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Hylocharis chrysura",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 5979,
   "name": "Hylocharis chrysura",
-  "observations": 3824,
+  "observations": 4009,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Gilded_sapphire",
   "common": "Gilded Hummingbird"
  },
@@ -16,14 +16,6 @@
    "obs": 261385992,
    "place": "27202 Cabo Polonio, Departamento de Rocha, Uruguay",
    "date": "2025-02-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/404779818/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Leonardo Quintana, some rights reserved (CC BY-NC)",
-   "obs": 228124614,
-   "place": "Villa Elvira, Provincia de Buenos Aires, Argentina",
-   "date": "2024-07-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/131377345/{size}.jpeg",
@@ -50,6 +42,14 @@
    "date": "2026-08-20"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/404779818/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Leonardo Quintana, some rights reserved (CC BY-NC)",
+   "obs": 228124614,
+   "place": "Villa Elvira, Provincia de Buenos Aires, Argentina",
+   "date": "2024-07-08"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472640098/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Eduardo Luis Beltrocco, some rights reserved (CC BY)",
@@ -64,12 +64,20 @@
    "obs": 334727112,
    "place": "Departamento de Rocha, Uruguay",
    "date": "2026-01-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249252558/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Diego Trillo, some rights reserved (CC BY-NC)",
+   "obs": 145133871,
+   "place": "Dock Sud, Provincia de Buenos Aires, Argentina",
+   "date": "2022-12-03"
   }
  ],
  "wiki": {
   "title": "Gilded sapphire",
   "url": "https://en.wikipedia.org/wiki/Gilded_sapphire",
-  "revision": 1356619518,
+  "revision": 1380713501,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Petrophassa albipennis",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 3647,
   "name": "Petrophassa albipennis",
-  "observations": 212,
+  "observations": 221,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-quilled_rock_pigeon",
   "common": "White-quilled Rock Pigeon"
  },
@@ -26,28 +26,20 @@
    "date": "2015-08-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/437533098/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) greerdal, some rights reserved (CC BY-NC)",
-   "obs": 245212074,
-   "place": "Wyndham-East Kimberley, AU-WA, AU",
-   "date": "2024-10-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/91342653/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Anthony Katon, some rights reserved (CC BY-NC)",
-   "obs": 57275507,
-   "place": "Purnululu WA 6770, Australia",
-   "date": "2019-07-19"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/555013080/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Stella Fish, some rights reserved (CC BY)",
    "obs": 307683894,
    "place": "Mitchell Plateau WA 6740, Australia",
    "date": "2025-08-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/573772501/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) EcoNeighbour_, some rights reserved (CC BY-NC)",
+   "obs": 317523255,
+   "place": "Victoria, AU-NT, AU",
+   "date": "2024-08-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/531082039/{size}.jpg",
@@ -66,18 +58,26 @@
    "date": "2013-08-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/573772501/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/437533098/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) EcoNeighbour_, some rights reserved (CC BY-NC)",
-   "obs": 317523255,
-   "place": "Victoria, AU-NT, AU",
-   "date": "2024-08-29"
+   "attribution": "(c) greerdal, some rights reserved (CC BY-NC)",
+   "obs": 245212074,
+   "place": "Wyndham-East Kimberley, AU-WA, AU",
+   "date": "2024-10-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/91342653/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Anthony Katon, some rights reserved (CC BY-NC)",
+   "obs": 57275507,
+   "place": "Purnululu WA 6770, Australia",
+   "date": "2019-07-19"
   }
  ],
  "wiki": {
   "title": "White-quilled rock pigeon",
   "url": "https://en.wikipedia.org/wiki/White-quilled_rock_pigeon",
-  "revision": 1315182585,
+  "revision": 1379735029,
   "sections": [
    {
     "h": null,

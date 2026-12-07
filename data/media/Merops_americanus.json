@@ -1,10 +1,10 @@
 {
  "sci": "Merops americanus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 201077,
   "name": "Merops americanus",
-  "observations": 277,
+  "observations": 286,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Rufous-crowned_Bee-eater",
   "common": "Rufous-crowned Bee-eater"
  },
@@ -26,20 +26,20 @@
    "date": "2024-11-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463683991/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Wilhelm Joshua Tan, some rights reserved (CC BY-NC)",
-   "obs": 258440264,
-   "place": "Taytay",
-   "date": "2025-01-14"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/368070316/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) dbeeke, some rights reserved (CC BY-NC)",
    "obs": 208049922,
    "place": "Luzon, Olongapo, Zambales, PH",
    "date": "2024-03-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463683991/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Wilhelm Joshua Tan, some rights reserved (CC BY-NC)",
+   "obs": 258440264,
+   "place": "Taytay",
+   "date": "2025-01-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/654147626/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Rufous-crowned bee-eater",
   "url": "https://en.wikipedia.org/wiki/Rufous-crowned_bee-eater",
-  "revision": 1339390682,
+  "revision": 1380565864,
   "sections": [
    {
     "h": null,
@@ -114,19 +114,19 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/368070316/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) dbeeke, osa oikeuksista pidätetään (CC BY-NC)",
+   "attribution": "(c) dbeeke, some rights reserved (CC BY-NC)",
    "photo": 368070316
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/505966464/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Matt Vincent Leonoras, osa oikeuksista pidätetään (CC BY-NC), lähettänyt Matt Vincent Leonoras",
+   "attribution": "(c) Matt Vincent Leonoras, some rights reserved (CC BY-NC), uploaded by Matt Vincent Leonoras",
    "photo": 505966464
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/522336037/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Francis, osa oikeuksista pidätetään (CC BY-NC), lähettänyt Francis",
+   "attribution": "(c) Francis, some rights reserved (CC BY-NC), uploaded by Francis",
    "photo": 522336037
   }
  ]

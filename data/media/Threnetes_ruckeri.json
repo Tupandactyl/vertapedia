@@ -1,14 +1,22 @@
 {
  "sci": "Threnetes ruckeri",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 6032,
   "name": "Threnetes ruckeri",
-  "observations": 424,
+  "observations": 452,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Band-tailed_barbthroat",
   "common": "Band-tailed Barbthroat"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/759661107/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) John D Reynolds, some rights reserved (CC BY-NC)",
+   "obs": 412812638,
+   "place": "Canopy Camp, Darién Province, Panama",
+   "date": "2026-04-17"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336658680/{size}.jpg",
    "license": "cc-by-nc",
@@ -50,34 +58,26 @@
    "date": "2019-03-13"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/433536438/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jackson Frost, some rights reserved (CC BY-NC)",
+   "obs": 243156688,
+   "place": "Provincia de Puntarenas, Puerto Jiménez, Costa Rica",
+   "date": "2024-09-05"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/304893391/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Jack Cochran, some rights reserved (CC BY-NC)",
    "obs": 175440174,
    "place": "Heredia Province, Sarapiqui, Costa Rica",
    "date": "2023-07-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/266637882/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) saintsfc, some rights reserved (CC BY-NC)",
-   "obs": 154322989,
-   "place": "Puntarenas Province, Costa Rica",
-   "date": "2023-04-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328574234/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) scienceco_fn, some rights reserved (CC BY-NC)",
-   "obs": 187831927,
-   "place": "Puntarenas Province, Osa, Costa Rica",
-   "date": "2023-10-14"
   }
  ],
  "wiki": {
   "title": "Band-tailed barbthroat",
   "url": "https://en.wikipedia.org/wiki/Band-tailed_barbthroat",
-  "revision": 1363425836,
+  "revision": 1390005461,
   "sections": [
    {
     "h": null,
@@ -97,7 +97,7 @@
     "h": "Description",
     "level": 2,
     "paras": [
-     "The band-tailed barbthroat is 10 to 11 cm (3.9 to 4.3 in) long. Males weigh 5.5 to 7 g (0.19 to 0.25 oz) and females 5 to 7 g (0.18 to 0.25 oz).The adult male of the nominate subspecies has bronze-green upperparts, a dark ear patch and chin, and a dusky malar stripe. The tail is dark with white bases and tips to the feathers that create a black band near the end. The throat is ochraceous and the underparts are otherwise gray with some green feathers. It has a nearly straight bill. As with other hermit hummingbirds, the sexes are similar; the female's bill is somewhat more decurved than the male's and the plumage has less contrast among the throat, breast, and belly. Young birds resemble the adult but have ochraceous feather edges. T. r. venezuelensis has a somewhat larger ochraceous throat patch than the nominate. T. r. ventosus has a much larger and bright orange throat patch and an ochraceous tinge to the belly."
+     "The band-tailed barbthroat is 10 to 11 cm (3.9 to 4.3 in) long. Males weigh 5.5 to 7 g (0.19 to 0.25 oz) and females 5 to 7 g (0.18 to 0.25 oz). The adult male of the nominate subspecies has bronze-green upperparts, a dark ear patch and chin, and a dusky malar stripe. The tail is dark with white bases and tips to the feathers that create a black band near the end. The throat is ochraceous and the underparts are otherwise gray with some green feathers. It has a nearly straight bill. As with other hermit hummingbirds, the sexes are similar; the female's bill is somewhat more decurved than the male's and the plumage has less contrast among the throat, breast, and belly. Young birds resemble the adult but have ochraceous feather edges. T. r. venezuelensis has a somewhat larger ochraceous throat patch than the nominate. T. r. ventosus has a much larger and bright orange throat patch and an ochraceous tinge to the belly."
     ]
    },
    {
@@ -152,8 +152,8 @@
  "curated": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458802341/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David Rankin, some rights reserved (CC BY-NC), uploaded by David Rankin",
+   "license": "cc-by",
+   "attribution": "(c) David Rankin, some rights reserved (CC BY), uploaded by David Rankin",
    "photo": 458802341
   },
   {

@@ -1,10 +1,10 @@
 {
  "sci": "Aramides saracura",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 458,
   "name": "Aramides saracura",
-  "observations": 3010,
+  "observations": 3308,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Slaty-breasted_wood_rail",
   "common": "Slaty-breasted Wood-Rail"
  },
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Slaty-breasted wood rail",
   "url": "https://en.wikipedia.org/wiki/Slaty-breasted_wood_rail",
-  "revision": 1368432316,
+  "revision": 1380717243,
   "sections": [
    {
     "h": null,
@@ -151,22 +151,22 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110523596/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Morten Ross, some rights reserved (CC BY), uploaded by Morten Ross",
+   "photo": 110523596
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348821773/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Miguel Ortiz, some rights reserved (CC BY-NC), uploaded by Miguel Ortiz",
+   "photo": 348821773
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8460677/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Nelson Wisnik, some rights reserved (CC BY-NC), uploaded by Nelson Wisnik",
    "photo": 8460677
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/16232819/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) arthurjorgensenfilho, some rights reserved (CC BY-NC), uploaded by arthurjorgensenfilho",
-   "photo": 16232819
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11383887/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nelson Wisnik, some rights reserved (CC BY-NC), uploaded by Nelson Wisnik",
-   "photo": 11383887
   }
  ]
 }

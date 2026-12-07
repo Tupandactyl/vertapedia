@@ -1,10 +1,10 @@
 {
  "sci": "Ceratogymna atrata",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 5558,
   "name": "Ceratogymna atrata",
-  "observations": 343,
+  "observations": 355,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black-casqued_hornbill",
   "common": "Black-casqued Hornbill"
  },
@@ -26,12 +26,28 @@
    "date": "2016-01-01"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/712676538/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Stefaneakame, some rights reserved (CC BY-NC)",
+   "obs": 389094605,
+   "place": "Est, CM",
+   "date": "2026-08-01"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607236937/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Doren Burrell, some rights reserved (CC BY-NC)",
    "obs": 334389452,
    "place": null,
    "date": "2025-12-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/753370081/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Olivier Coste, some rights reserved (CC BY-NC)",
+   "obs": 409705325,
+   "place": "Côte d'Ivoire",
+   "date": "2026-09-30"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/123973048/{size}.jpeg",
@@ -56,28 +72,12 @@
    "obs": 267188529,
    "place": "Ogooué-Maritime, GA",
    "date": "2024-07-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/185315753/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) flint_jack, some rights reserved (CC BY-NC)",
-   "obs": 109901394,
-   "place": "Gabon",
-   "date": "2017-07-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617161675/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Maksymilian Wojtkiewicz, some rights reserved (CC BY-NC)",
-   "obs": 339277465,
-   "place": null,
-   "date": "2026-01-30"
   }
  ],
  "wiki": {
   "title": "Black-casqued hornbill",
   "url": "https://en.wikipedia.org/wiki/Black-casqued_hornbill",
-  "revision": 1341616668,
+  "revision": 1385826756,
   "sections": [
    {
     "h": null,

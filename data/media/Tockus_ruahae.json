@@ -1,10 +1,10 @@
 {
  "sci": "Tockus ruahae",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 144662,
   "name": "Tockus ruahae",
-  "observations": 179,
+  "observations": 191,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Tanzanian_red-billed_hornbill",
   "common": "Tanzanian Red-billed Hornbill"
  },
@@ -50,14 +50,6 @@
    "date": "2021-05-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8128598/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Alex, some rights reserved (CC BY-NC)",
-   "obs": 6435769,
-   "place": "Serengeti, Tanzania",
-   "date": "2013-07-29"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180857966/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Brooke Smith, some rights reserved (CC BY)",
@@ -72,6 +64,14 @@
    "obs": 34268904,
    "place": "Mbarali, Ruaha, Mbeya, Tanzania",
    "date": "2017-09-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/691253170/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Manuel Ruedi, some rights reserved (CC BY-NC)",
+   "obs": 377980186,
+   "place": "Mlele, Tanzania",
+   "date": "2021-11-21"
   }
  ],
  "wiki": {
@@ -106,19 +106,19 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5829431/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) mikeintyler, osa oikeuksista pidätetään (CC BY-NC), lähettänyt mikeintyler",
+   "attribution": "(c) mikeintyler, some rights reserved (CC BY-NC), uploaded by mikeintyler",
    "photo": 5829431
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/90495498/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Jon Erickson, osa oikeuksista pidätetään (CC BY-NC), lähettänyt Jon Erickson",
+   "attribution": "(c) Jon Erickson, some rights reserved (CC BY-NC), uploaded by Jon Erickson",
    "photo": 90495498
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244578708/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) cjacobs1950, osa oikeuksista pidätetään (CC BY-NC)",
+   "attribution": "(c) cjacobs1950, some rights reserved (CC BY-NC)",
    "photo": 244578708
   }
  ]

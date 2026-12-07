@@ -1,10 +1,10 @@
 {
  "sci": "Vireo hypochryseus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 17372,
   "name": "Vireo hypochryseus",
-  "observations": 749,
+  "observations": 770,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Golden_vireo",
   "common": "Golden Vireo"
  },
@@ -18,20 +18,20 @@
    "date": "2025-02-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11451977/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Gonzalo Zepeda Martínez, some rights reserved (CC BY-SA)",
-   "obs": 8572221,
-   "place": "Morelia, Michoacán, Mexico",
-   "date": "2017-10-24"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/184000624/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC)",
    "obs": 109198025,
    "place": "Cabo Corrientes, Jalisco, Mexico",
    "date": "2022-03-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11451977/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Gonzalo Zepeda Martínez, some rights reserved (CC BY-SA)",
+   "obs": 8572221,
+   "place": "Morelia, Michoacán, Mexico",
+   "date": "2017-10-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339622921/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Golden vireo",
   "url": "https://en.wikipedia.org/wiki/Golden_vireo",
-  "revision": 1362785998,
+  "revision": 1383305990,
   "sections": [
    {
     "h": null,

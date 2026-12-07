@@ -1,10 +1,10 @@
 {
  "sci": "Turacoena manadensis",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 509548,
   "name": "Turacoena manadensis",
-  "observations": 78,
+  "observations": 84,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-faced_cuckoo-dove",
   "common": "White-faced Cuckoo-Dove"
  },
@@ -34,14 +34,6 @@
    "date": "2017-07-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/265160106/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Tim Forrester, some rights reserved (CC BY-NC)",
-   "obs": 153518532,
-   "place": "Bolaang Mongondow Regency, North Sulawesi, Indonesia",
-   "date": "2018-07-10"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/464013718/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) leekelai, some rights reserved (CC BY-NC)",
@@ -50,12 +42,20 @@
    "date": "2024-05-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/186188776/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/265160106/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) mohamadnaliko, some rights reserved (CC BY-NC)",
-   "obs": 110376925,
-   "place": "Gunung Tumpa, North Sulawesi, Indonesia",
-   "date": "2022-04-04"
+   "attribution": "(c) Tim Forrester, some rights reserved (CC BY-NC)",
+   "obs": 153518532,
+   "place": "Bolaang Mongondow Regency, North Sulawesi, Indonesia",
+   "date": "2018-07-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/747308426/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 406722376,
+   "place": "Bitung City, North Sulawesi, Indonesia",
+   "date": "2026-09-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/683956451/{size}.jpg",
@@ -66,12 +66,12 @@
    "date": "2024-07-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339645088/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Seth Wollney, some rights reserved (CC BY)",
-   "obs": 193351257,
-   "place": "Bitung City, North Sulawesi, Indonesia",
-   "date": "2019-06-27"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/186188776/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) mohamadnaliko, some rights reserved (CC BY-NC)",
+   "obs": 110376925,
+   "place": "Gunung Tumpa, North Sulawesi, Indonesia",
+   "date": "2022-04-04"
   }
  ],
  "wiki": {
@@ -93,7 +93,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13409217/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Scott Bowers, einige Rechte vorbehalten (CC BY-NC), hochgeladen von Scott Bowers",
+   "attribution": "(c) Scott Bowers, some rights reserved (CC BY-NC), uploaded by Scott Bowers",
    "photo": 13409217
   }
  ]

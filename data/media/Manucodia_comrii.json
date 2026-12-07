@@ -1,14 +1,22 @@
 {
  "sci": "Manucodia comrii",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 8329,
   "name": "Manucodia comrii",
-  "observations": 7,
+  "observations": 11,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Curl-crested_manucode",
   "common": "Curl-crested Manucode"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761032183/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Oscar Thomas, some rights reserved (CC BY-NC)",
+   "obs": 413492114,
+   "place": "Kaileuna, Trobriand Islands, Milne Bay Province, Papua New Guinea",
+   "date": "2026-10-27"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/600966261/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,6 +34,14 @@
    "date": "2019-09-14"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761024816/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Oscar Thomas, some rights reserved (CC BY-NC)",
+   "obs": 413492057,
+   "place": "Fergusson Island, Papua New Guinea",
+   "date": "2026-10-26"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/393810263/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) peter maaskant, some rights reserved (CC BY-NC)",
@@ -37,7 +53,7 @@
  "wiki": {
   "title": "Curl-crested manucode",
   "url": "https://en.wikipedia.org/wiki/Curl-crested_manucode",
-  "revision": 1345696620,
+  "revision": 1380706017,
   "sections": [
    {
     "h": null,

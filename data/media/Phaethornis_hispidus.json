@@ -1,10 +1,10 @@
 {
  "sci": "Phaethornis hispidus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 5620,
   "name": "Phaethornis hispidus",
-  "observations": 216,
+  "observations": 227,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-bearded_hermit",
   "common": "White-bearded Hermit"
  },
@@ -26,20 +26,20 @@
    "date": "2021-02-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/169673979/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 101587339,
-   "place": "Rio Branco, AC, Brasil",
-   "date": "2021-09-20"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/216132168/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Alex Castelein, some rights reserved (CC BY-NC)",
    "obs": 127314664,
    "place": "Tambopata, PE-MD, PE",
    "date": "2022-07-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/716283366/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) raul_ortiz_rios, some rights reserved (CC BY-NC)",
+   "obs": 390946801,
+   "place": "Maynas Province, Peru",
+   "date": "2024-02-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/211478085/{size}.jpg",
@@ -50,12 +50,20 @@
    "date": "2022-06-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/707465466/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601350309/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Telúrico, some rights reserved (CC BY-NC)",
-   "obs": 386396115,
-   "place": "Horto Florestal, Rio Branco - AC, Brasil",
-   "date": "2026-06-11"
+   "attribution": "(c) Emily Hjalmarson, some rights reserved (CC BY-NC)",
+   "obs": 331480391,
+   "place": "Manu Biolodge, Paucartambo Province, Peru",
+   "date": "2025-10-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/169673979/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 101587339,
+   "place": "Rio Branco, AC, Brasil",
+   "date": "2021-09-20"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/499439951/{size}.jpeg",
@@ -64,20 +72,12 @@
    "obs": 278163136,
    "place": "Paucartambo Province, Peru",
    "date": "2024-07-05"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/716283366/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) raul_ortiz_rios, some rights reserved (CC BY-NC)",
-   "obs": 390946801,
-   "place": "Maynas Province, Peru",
-   "date": "2024-02-21"
   }
  ],
  "wiki": {
   "title": "White-bearded hermit",
   "url": "https://en.wikipedia.org/wiki/White-bearded_hermit",
-  "revision": 1315235281,
+  "revision": 1379734978,
   "sections": [
    {
     "h": null,

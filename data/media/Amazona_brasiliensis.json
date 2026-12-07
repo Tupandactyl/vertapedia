@@ -1,14 +1,22 @@
 {
  "sci": "Amazona brasiliensis",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 18980,
   "name": "Amazona brasiliensis",
-  "observations": 235,
+  "observations": 250,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Red-tailed_amazon",
   "common": "Red-tailed Amazon"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/736719214/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Karina Avila, some rights reserved (CC BY-NC)",
+   "obs": 401394470,
+   "place": "São Paulo, BR",
+   "date": "2015-03-17"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/145956943/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +32,14 @@
    "obs": 236969249,
    "place": "São Paulo, BR",
    "date": "2021-01-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/321306951/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 184100927,
+   "place": "Brazil",
+   "date": "2023-09-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/186817047/{size}.jpeg",
@@ -42,42 +58,26 @@
    "date": "2022-01-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/542315115/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) pkondrashov, some rights reserved (CC BY-NC)",
-   "obs": 300971354,
-   "place": "São Paulo, BR",
-   "date": "2019-02-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/93896795/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Edson e Lourdes Ventura, some rights reserved (CC BY-NC)",
-   "obs": 58804739,
-   "place": "São Paulo, BR",
-   "date": "2017-05-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/113877152/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Vitor Hugo de Campos Fonseca, some rights reserved (CC BY-NC)",
-   "obs": 70089093,
-   "place": "Brazil",
-   "date": "2021-01-09"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246223497/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Wagner d'Oliveira Alvim, some rights reserved (CC BY-NC)",
    "obs": 143561678,
    "place": "São Paulo, BR",
    "date": "2021-02-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607451426/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC)",
+   "obs": 334493155,
+   "place": "São Paulo, BR",
+   "date": "2024-08-01"
   }
  ],
  "wiki": {
   "title": "Red-tailed amazon",
   "url": "https://en.wikipedia.org/wiki/Red-tailed_amazon",
-  "revision": 1366307840,
+  "revision": 1386483251,
   "sections": [
    {
     "h": null,

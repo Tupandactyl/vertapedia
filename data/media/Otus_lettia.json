@@ -1,10 +1,10 @@
 {
  "sci": "Otus lettia",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 144586,
   "name": "Otus lettia",
-  "observations": 3609,
+  "observations": 3807,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Collared_scops_owl",
   "common": "Collared Scops-Owl"
  },
@@ -18,28 +18,12 @@
    "date": "2024-05-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/269422479/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Phuentsho, some rights reserved (CC BY-NC)",
-   "obs": 155839861,
-   "place": "College of Natural Resources, Lobesa, Bhutan",
-   "date": "2023-04-20"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/193440759/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) 張家瑜, some rights reserved (CC BY)",
    "obs": 114556486,
    "place": "阿里山公路, 番路鄉, TW",
    "date": "2022-04-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/622879636/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) 花蚀, some rights reserved (CC BY-NC-SA)",
-   "obs": 342083049,
-   "place": "Guangzhou, CN-GD, CN",
-   "date": "2026-03-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/620800831/{size}.jpg",
@@ -50,12 +34,12 @@
    "date": "2026-03-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/594945133/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Sebastian Ow, some rights reserved (CC BY-NC)",
-   "obs": 328335639,
-   "place": "1 Cluny Rd, Singapore Botanic Gardens, Singapore 259569",
-   "date": "2025-11-26"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/622879636/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) 花蚀, some rights reserved (CC BY-NC-SA)",
+   "obs": 342083049,
+   "place": "Guangzhou, CN-GD, CN",
+   "date": "2026-03-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/733736700/{size}.jpg",
@@ -66,12 +50,28 @@
    "date": "2026-09-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/572165469/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/269422479/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Lucy Yuan, some rights reserved (CC BY-NC)",
-   "obs": 316668875,
-   "place": null,
-   "date": "2025-09-26"
+   "attribution": "(c) Phuentsho, some rights reserved (CC BY-NC)",
+   "obs": 155839861,
+   "place": "College of Natural Resources, Lobesa, Bhutan",
+   "date": "2023-04-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/594945133/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sebastian Ow, some rights reserved (CC BY-NC)",
+   "obs": 328335639,
+   "place": "1 Cluny Rd, Singapore Botanic Gardens, Singapore 259569",
+   "date": "2025-11-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764570105/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Tyto tad, some rights reserved (CC BY-NC)",
+   "obs": 415235645,
+   "place": "403台灣臺中市西區忠明高中",
+   "date": "2026-11-17"
   }
  ],
  "wiki": {

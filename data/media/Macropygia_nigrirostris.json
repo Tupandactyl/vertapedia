@@ -1,22 +1,14 @@
 {
  "sci": "Macropygia nigrirostris",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 2916,
   "name": "Macropygia nigrirostris",
-  "observations": 34,
+  "observations": 35,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Bar-tailed_cuckoo-dove",
   "common": "Black-billed Cuckoo-Dove"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449603380/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Marc Thibault, some rights reserved (CC BY-NC)",
-   "obs": 251293651,
-   "place": "Kabupaten des monts Arfak, Papouasie occidentale, Indonésie",
-   "date": "2017-09-28"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727812980/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 396857221,
    "place": "Mount Hagen District, Western Highlands Province, Papua New Guinea",
    "date": "2026-03-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449603380/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Marc Thibault, some rights reserved (CC BY-NC)",
+   "obs": 251293651,
+   "place": "Kabupaten des monts Arfak, Papouasie occidentale, Indonésie",
+   "date": "2017-09-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335783132/{size}.jpg",
@@ -34,20 +34,20 @@
    "date": "2017-07-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601905494/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Seno Nur Rohman, some rights reserved (CC BY-SA)",
-   "obs": 331754401,
-   "place": "Bintuni, Teluk Bintuni Regency, West Papua, Indonesia",
-   "date": "2025-01-16"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449603849/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Marc Thibault, some rights reserved (CC BY-NC)",
    "obs": 251293670,
    "place": "Kabupaten de Manokwari, Papouasie occidentale, Indonésie",
    "date": "2017-10-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601905494/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Seno Nur Rohman, some rights reserved (CC BY-SA)",
+   "obs": 331754401,
+   "place": "Bintuni, Teluk Bintuni Regency, West Papua, Indonesia",
+   "date": "2025-01-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/574252002/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Bar-tailed cuckoo-dove",
   "url": "https://en.wikipedia.org/wiki/Bar-tailed_cuckoo-dove",
-  "revision": 1340000707,
+  "revision": 1380703256,
   "sections": [
    {
     "h": null,

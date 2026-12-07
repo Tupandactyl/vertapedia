@@ -1,10 +1,10 @@
 {
  "sci": "Pyrrhura molinae",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 19152,
   "name": "Pyrrhura molinae",
-  "observations": 1277,
+  "observations": 1381,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Green-cheeked_parakeet",
   "common": "Green-cheeked Parakeet"
  },
@@ -24,6 +24,14 @@
    "obs": 141911282,
    "place": "El Carmen Department, Jujuy, Argentina",
    "date": "2022-11-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/669767184/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Omar Miranda B., some rights reserved (CC BY-NC)",
+   "obs": 366793793,
+   "place": "Sud Yungas, Bolivia",
+   "date": "2026-05-30"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/669488850/{size}.jpg",
@@ -64,20 +72,12 @@
    "obs": 256986410,
    "place": "Département de Valle Grande, Province de Jujuy, Argentine",
    "date": "2015-06-15"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/76510651/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) eppsa, some rights reserved (CC BY-NC)",
-   "obs": 48226511,
-   "place": "Province de Narciso Campero, Bolivie",
-   "date": "2016-04-12"
   }
  ],
  "wiki": {
   "title": "Green-cheeked parakeet",
   "url": "https://en.wikipedia.org/wiki/Green-cheeked_parakeet",
-  "revision": 1378893117,
+  "revision": 1381040074,
   "sections": [
    {
     "h": null,
@@ -140,7 +140,7 @@
     "h": "Feeding",
     "level": 3,
     "paras": [
-     "The green-cheeked parakeet has a varied diet that, in the wild, consists of fruits, seeds, flowers and, to a lesser extent, nectar and leaves."
+     "The green-cheeked parakeet has a varied diet that, in the wild, consists of fruits, seeds, flowers, and to a rare time, nectar and leaves."
     ]
    },
    {
@@ -168,7 +168,7 @@
     "h": "In aviculture",
     "level": 2,
     "paras": [
-     "Green-cheeked parakeets are common in aviculture and are popular companion parrots. They are playful, affectionate and intelligent, known as having a \"big personality in a small body\". They can learn to talk, albeit with a limited vocabulary and a gravelly voice.  They like to be held (although some like it more than others) and can learn tricks such as lying on their backs, \"kissing\", shaking, hanging upside down, minor tool use, and even can be potty trained. Green-cheeked parrots are not very loud at most times, so even an apartment dweller can enjoy their companionship. They are the quietest of the conures and can learn tricks and have a limited vocabulary, with extensive training. They can be prone to biting, particularly when young, but an owner can cure this behavior with patience and time.",
+     "Green-cheeked parakeets are common in aviculture and are popular companion parrots. They are considered, affectionate and intelligent. They can learn to talk, albeit with a limited vocabulary and a gravelly voice. Green-cheeked parakeets are relatively quiet for a domestic bird species, making them suitable for prospective bird owners who share walls with neighbours; they are the quietest of the conures.",
      "When cared for properly, captive green-cheeked parakeets can live 25–30 years. However, their average lifespan in captivity is closer to 10 years, due to frequent neglect and/or an incorrect diet."
     ]
    },

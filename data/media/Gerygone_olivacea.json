@@ -1,10 +1,10 @@
 {
  "sci": "Gerygone olivacea",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 13490,
   "name": "Gerygone olivacea",
-  "observations": 958,
+  "observations": 1014,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-throated_gerygone",
   "common": "White-throated Gerygone"
  },
@@ -58,50 +58,100 @@
    "date": "2013-11-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/162052576/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/538863247/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) deborod, some rights reserved (CC BY-NC)",
-   "obs": 97439105,
-   "place": "Namadgi VC, National Park, ACT, Australia",
-   "date": "2021-10-07"
+   "attribution": "(c) Dan Bishop, some rights reserved (CC BY-NC)",
+   "obs": 299113463,
+   "place": "Oakey QLD 4401, Australia",
+   "date": "2025-01-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/580503349/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Graham Possingham, some rights reserved (CC BY-NC-SA)",
-   "obs": 321017302,
-   "place": "Wangaratta VIC 3677, Australia",
-   "date": "2025-10-10"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/175902716/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dan Bishop, some rights reserved (CC BY-NC)",
+   "obs": 104911896,
+   "place": "Dunmore, QLD, AU",
+   "date": "2022-01-14"
   }
  ],
  "wiki": {
   "title": "White-throated gerygone",
   "url": "https://en.wikipedia.org/wiki/White-throated_gerygone",
-  "revision": 1377163038,
+  "revision": 1384744328,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The white-throated gerygone (Gerygone olivacea) is a species of bird in the family Acanthizidae.",
-     "It is found in Australia and Papua New Guinea.",
-     "Its natural habitats are temperate forests and subtropical or tropical moist lowland forests. Its common names include white-throated warbler, white-throated flyeater, bush canary, and native canary."
+     "The white-throated gerygone (Gerygone olivacea) is a species of bird in the Australasian warbler family, Acanthizidae.",
+     "It is found in Australia and south-eastern Papua New Guinea.",
+     "Its natural habitats are temperate forests and subtropical or tropical moist lowland forests. Other common names include white-throated warbler, white-throated flyeater, bush canary, and native canary."
     ]
    },
    {
     "h": "Taxonomy and Systematics",
     "level": 2,
     "paras": [
-     "Gerygone comes from the Greek word \"gerugonos\" meaning \"echos\". The species name olivacea is latin for 'olive-green', given for its underbelly coloration.",
-     "There are three recognized subspecies of G. olivacea: Gerygone olivacea ssp. cinerascens, Gerygone olivacea ssp. rogersi, and Gerygone olivacea ssp. olivacea."
+     "Originally described as the type species for the genus Psilopus, it was moved into the newly erected Gerygone genus three years later. Gerygone comes from the Greek word \"gērugonos\" meaning \"echoes\". The species name olivacea is latin for 'olive-green', given for its underbelly coloration.",
+     "Its sister species is the plain gerygone (Gerygone inornata), as determined by DNA analysis.",
+     "There are three recognized subspecies of G. olivacea: Gerygone olivacea ssp. cinerascens, Gerygone olivacea ssp. rogersi, and Gerygone olivacea ssp. olivacea.",
+     "While Gerygone albogularis was historically the more widely used name, the ICZN has determined it to be a junior synonym of Gerygone olivacea."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "Adults have a red eye, a white spot on their forehead, and a white throat. The nominate subspecies upperparts are a greyish brown and underparts are bright yellow. The undertail coverts are white. The tail is dark, contrasted by white spotting and white tips. Males and females are alike. Juveniles have darkened eyes and a mostly yellow throat and underparts, with less defined white tones. It varies in size from 9-11.5cm and weights an average of 7g.",
+     "The subspecies differ in size and plumage:",
+     "G. o. cinerascens is grayer above, narrower tail spots and slightly smaller",
+     "G. o. rogersi is slightly paler above and brighter below, with less tail spots and overall smaller in size.",
+     "G. o. olivacea is as described above"
     ]
    },
    {
     "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "The species is distributed through south-eastern New Guinea and northern and eastern Australia. G. olivacea ssp. cinerascens is found in south-eastern New Guinea and the Cape York Peninsula of Australia. G. olivacea ssp. rogersi is found in north-western Australia. G. olivacea ssp.  olivacea is found primarily in New South Wales.",
-     "The white-throated gerygone is primarily found in open dry eucalyptus woodland and dense riparian vegetation. It occupies tropical, subtropical, and temperate zones. Less commonly, it may occur in remnant woods in farmland and gardens, and in open eucalypt savannah. In New Guinea, they may be found in Melaleuca (paperbark) forests from the coast to 650 m."
+     "It is found along the northern and eastern Australia, as well as the Port Moresby area and Gulf of Papua in Papua New Guinea. Each subspecies has a separate range with some overlap:",
+     "G. o. cinerascens inhabits Papua New Guinea in the Port Moresby area and Gulf of Papua, as well as the north and central portions of the Cape York Peninsula",
+     "G. o. rogersi inhabits north-western Australia from Roebuck Bay to south-eastern Gulf of Carpentaria",
+     "G. o. olivacea inhabits Eastern and southern Australia from the south of Cape York peninsula to the southern end of Victoria",
+     "The white throated gerygone is generally resident over much of its range, but many southern breeders will move north after the breeding season, returning in August-November. It has been recorded as a vagrant in Tasmania.",
+     "Within its Australian range, the white-throated gerygone is found in open dry eucalyptus woodland and dense riparian vegetation, from the coast until ~1500m. It occupies tropical, subtropical, and temperate zones. Less commonly, it may occur in remnant woods in farmland and gardens. In Papua New Guinea, they may be found in eucalyptus savannahs and Melaleuca (paperbark) forests from the coast to 650 m."
+    ]
+   },
+   {
+    "h": "Ecology and Behaviour",
+    "level": 2,
+    "paras": []
+   },
+   {
+    "h": "Diet and Foraging",
+    "level": 3,
+    "paras": [
+     "Like other gerygones, they are mainly insectivorous, consuming a variety of insect prey including moths, flies, beetles and wasps. They forage singly, in small groups, in mixed species feeding flocks. Foraging is done mainly in the canopy by sallying and hovering, but may also occur on the ground."
+    ]
+   },
+   {
+    "h": "Vocalizations",
+    "level": 3,
+    "paras": [
+     "The song functions as both a territorial and mating signal, given year round but more often in the spring. The song differs across populations. G. o. cinerascens in New Guinea has a high-pitched, descending trill. Birds of races olivacea and rogersi have an even-pitched whistle or a descending trill with an introductory double note. Their song may be confused with the western gerygone (Gerygone fusca) where they overlap, but is stronger. The call is a low pitched chirp."
+    ]
+   },
+   {
+    "h": "Breeding and Nesting",
+    "level": 3,
+    "paras": [
+     "Their nesting season spans from August to January, but may extend into March-May. They have one brood per season. Two to three pale pink eggs with reddish purple spots are layed and incubated for roughly 18 days. The nest is domed and oval shaped with a hooded, side-facing entrance. It is constructed using bark fragments held together using spider silk and lined with feathers and fibres. The young remain in the nest for 15-17 days."
+    ]
+   },
+   {
+    "h": "Conservation",
+    "level": 2,
+    "paras": [
+     "With a large range and relatively stable population, the white-throated gerygone has been evaluated as least concern but decreasing by the IUCN, last assesed on June 5, 2025. However, the Papua New Guinea population is restricted to a small region of savannah that may be at risk of clearing, fires and human encroachment."
     ]
    }
   ]

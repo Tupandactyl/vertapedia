@@ -1,10 +1,10 @@
 {
  "sci": "Eclectus roratus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 19225,
   "name": "Eclectus roratus",
-  "observations": 163,
+  "observations": 179,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Eclectus_parrot",
   "common": "Moluccan Eclectus"
  },
@@ -50,20 +50,20 @@
    "date": "2022-10-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/673921183/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) ytw, some rights reserved (CC BY-NC)",
-   "obs": 368957860,
-   "place": "Ternate, Ternate City, North Maluku, Indonesia",
-   "date": "2026-05-21"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/559900801/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) mfathni, some rights reserved (CC BY-NC)",
    "obs": 310239266,
    "place": "Indonesia",
    "date": "2025-08-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/673921183/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) ytw, some rights reserved (CC BY-NC)",
+   "obs": 368957860,
+   "place": "Ternate, Ternate City, North Maluku, Indonesia",
+   "date": "2026-05-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/652811583/{size}.jpg",
@@ -146,6 +146,12 @@
   "found_by": "Eclectus roratus"
  },
  "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/652811583/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Peter Ericsson, some rights reserved (CC BY-NC), uploaded by Peter Ericsson",
+   "photo": 652811583
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/366464195/{size}.jpg",
    "license": "cc-by-nc",

@@ -1,10 +1,10 @@
 {
  "sci": "Gallicolumba luzonica",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 3168,
   "name": "Gallicolumba luzonica",
-  "observations": 173,
+  "observations": 187,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Luzon_bleeding-heart",
   "common": "Luzon Bleeding-heart"
  },
@@ -24,6 +24,14 @@
    "obs": 175403489,
    "place": "Philippines",
    "date": "2023-05-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/771223446/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) JustPhloeomys, some rights reserved (CC BY-NC)",
+   "obs": 418577659,
+   "place": "Quezon, PH",
+   "date": "2026-11-13"
   }
  ],
  "wiki": {
@@ -90,16 +98,5 @@
    "attribution": "(c) Nico Hernandez, some rights reserved (CC BY), uploaded by Nico Hernandez",
    "photo": 85803428
   }
- ],
- "commons": [
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Luzon.bleeding.heart.dove.arp.jpg/960px-Luzon.bleeding.heart.dove.arp.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Luzon.bleeding.heart.dove.arp.jpg",
-   "license": "Public domain",
-   "artist": "Adrian Pingstone",
-   "title": "Luzon.bleeding.heart.dove.arp.jpg"
-  }
- ],
- "commons_checked": "2026-11-16"
+ ]
 }

@@ -1,10 +1,10 @@
 {
  "sci": "Chlorestes julie",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 1289629,
   "name": "Chlorestes julie",
-  "observations": 825,
+  "observations": 902,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Violet-bellied_hummingbird",
   "common": "Violet-bellied Hummingbird"
  },
@@ -50,20 +50,20 @@
    "date": "2024-06-29"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/754863166/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) John Turner Cambridge, some rights reserved (CC BY-NC)",
+   "obs": 410440430,
+   "place": "JVC6+G4F, Unnamed Rd, El Valle de Antón, Provincia de Coclé, Panama",
+   "date": "2023-02-16"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/123606818/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Andrés León-Reyes, some rights reserved (CC BY-NC)",
    "obs": 75545470,
    "place": "Piñas, Ecuador",
    "date": "2021-04-18"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/467044621/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC)",
-   "obs": 260106230,
-   "place": "Canopy Camp, Darién Province, Panama",
-   "date": "2025-01-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252251150/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Violet-bellied hummingbird",
   "url": "https://en.wikipedia.org/wiki/Violet-bellied_hummingbird",
-  "revision": 1315333603,
+  "revision": 1386219610,
   "sections": [
    {
     "h": null,
@@ -90,7 +90,7 @@
     "h": "Taxonomy and systematics",
     "level": 2,
     "paras": [
-     "The scientific name of this bird is currently Chlorestes julie, however, it was previously described as Juliamyia julie. Its genus being Chlorestes which is in the hummingbird family: Trochilidae. This family belongs to the order Apodiformes which includes hummingbirds and swifts. Within this species rank are three subspecies: panamensis, julie, and feliciana. Each are only separated by very minute features. Chlorestes julie panamensis occurs in Panama and has a head the same dull metallic green color as its back. Chlorestes julie julie and feliciana both have a brilliant green metallic back although julie has a shorter bill (14.5 mm) and a bluer belly whereas feliciana has a longer bill (15.1 mm) and a more violet belly. While julie occurs in Northern Columbia, feliciana occurs in western Ecuador and the extremely northwestern parts of Peru."
+     "The scientific name of this bird is currently Chlorestes julie, however, it was previously described as Juliamyia julie. Its genus being Chlorestes which is in the hummingbird family: Trochilidae. This family belongs to the order Apodiformes which includes hummingbirds and swifts. Within this species rank are three subspecies: panamensis, julie, and feliciana. Each are only separated by very minute features. Chlorestes julie panamensis occurs in Panama and has a head the same dull metallic green color as its back. Chlorestes julie julie and feliciana both have a brilliant green metallic back although julie has a shorter bill (14.5 mm) and a bluer belly whereas feliciana has a longer bill (15.1 mm) and a more violet belly. While julie occurs in Northern Colombia, feliciana occurs in western Ecuador and the extremely northwestern parts of Peru."
     ]
    },
    {
@@ -122,7 +122,7 @@
     "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "Violet-bellied hummingbirds are found in central Panama, through Columbia, extending to southwestern Ecuador and the extreme northwestern point of Peru. Different subspecies have different habitats within this range (see Taxonomy and Systematics section). None of which experience seasonal migration. This species is present in the understory of humid deciduous forests, forest edges, and regrowth forests."
+     "Violet-bellied hummingbirds are found in central Panama, through Colombia, extending to southwestern Ecuador and the extreme northwestern point of Peru. Different subspecies have different habitats within this range (see Taxonomy and Systematics section). None of which experience seasonal migration. This species is present in the understory of humid deciduous forests, forest edges, and regrowth forests."
     ]
    },
    {

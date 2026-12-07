@@ -1,10 +1,10 @@
 {
  "sci": "Merops nubicoides",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 67434,
   "name": "Merops nubicoides",
-  "observations": 1491,
+  "observations": 1562,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Southern_carmine_bee-eater",
   "common": "Southern Carmine Bee-eater"
  },
@@ -34,20 +34,20 @@
    "date": "2023-10-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/325738662/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) stefan hochreutener, some rights reserved (CC BY-NC)",
-   "obs": 186398136,
-   "place": "Kavango East Region, Namibia",
-   "date": "2023-09-24"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/242779395/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC)",
    "obs": 141682256,
    "place": "Kavango East Region, Namibia",
    "date": "2022-11-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/325738662/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) stefan hochreutener, some rights reserved (CC BY-NC)",
+   "obs": 186398136,
+   "place": "Kavango East Region, Namibia",
+   "date": "2023-09-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336391738/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Southern carmine bee-eater",
   "url": "https://en.wikipedia.org/wiki/Southern_carmine_bee-eater",
-  "revision": 1339390689,
+  "revision": 1379680654,
   "sections": [
    {
     "h": null,
@@ -118,16 +118,16 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/211685045/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) sitszasadam, some rights reserved (CC BY-NC), uploaded by sitszasadam",
+   "photo": 211685045
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/261324575/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Wayne and Pam Osborn, some rights reserved (CC BY-NC), uploaded by Wayne and Pam Osborn",
    "photo": 261324575
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/616891232/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Petr Dolejsek, some rights reserved (CC BY-NC), uploaded by Petr Dolejsek",
-   "photo": 616891232
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13114838/{size}.jpg",

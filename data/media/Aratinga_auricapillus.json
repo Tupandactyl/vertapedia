@@ -1,14 +1,30 @@
 {
  "sci": "Aratinga auricapillus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 72522,
   "name": "Aratinga auricapillus",
-  "observations": 738,
+  "observations": 790,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Golden-capped_parakeet",
   "common": "Golden-capped Parakeet"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757269805/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Robin Gwen Agarwal, some rights reserved (CC BY-NC)",
+   "obs": 411632305,
+   "place": "São Paulo, BR",
+   "date": "2026-10-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244991802/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jaydon, some rights reserved (CC BY-NC)",
+   "obs": 142860063,
+   "place": "Minas Gerais, BR",
+   "date": "2022-11-25"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/414408520/{size}.jpeg",
    "license": "cc-by-nc",
@@ -18,12 +34,12 @@
    "date": "2024-02-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244991802/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757615769/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Jaydon, some rights reserved (CC BY-NC)",
-   "obs": 142860063,
+   "attribution": "(c) Felipe de Paula Pádua, some rights reserved (CC BY-NC)",
+   "obs": 411800954,
    "place": "Minas Gerais, BR",
-   "date": "2022-11-25"
+   "date": "2026-08-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/486531574/{size}.jpg",
@@ -56,14 +72,6 @@
    "obs": 54750607,
    "place": "Bahia, BR",
    "date": "2012-08-05"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/196362438/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Cadu Amorim, some rights reserved (CC BY-NC)",
-   "obs": 116333714,
-   "place": "São Paulo, BR",
-   "date": "2022-04-28"
   }
  ],
  "wiki": {

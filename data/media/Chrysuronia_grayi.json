@@ -1,14 +1,22 @@
 {
  "sci": "Chrysuronia grayi",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 1289642,
   "name": "Chrysuronia grayi",
-  "observations": 71,
+  "observations": 73,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Blue-headed_sapphire",
   "common": "Blue-headed Sapphire"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/703741505/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) John Bruin, some rights reserved (CC BY-NC)",
+   "obs": 384535027,
+   "place": "Cali, Valle del Cauca, Colombia",
+   "date": "2021-11-01"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61747929/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,12 +34,12 @@
    "date": "2019-06-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/703741505/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) John Bruin, some rights reserved (CC BY-NC)",
-   "obs": 384535027,
-   "place": "Cali, Valle del Cauca, Colombia",
-   "date": "2021-11-01"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/104828515/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+   "obs": 65156236,
+   "place": "Ibarra Canton, Ecuador",
+   "date": "2019-09-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/96539035/{size}.jpg",
@@ -42,12 +50,12 @@
    "date": "2018-12-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/104828515/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
-   "obs": 65156236,
-   "place": "Ibarra Canton, Ecuador",
-   "date": "2019-09-02"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/69620157/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sebastián Pardo, some rights reserved (CC BY-NC)",
+   "obs": 43901610,
+   "place": "Santiago de Cali, Valle del Cauca, Colombia",
+   "date": "2020-03-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/239794282/{size}.jpg",
@@ -58,26 +66,18 @@
    "date": "2020-02-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/69620157/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335781719/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Sebastián Pardo, some rights reserved (CC BY-NC)",
-   "obs": 43901610,
-   "place": "Santiago de Cali, Valle del Cauca, Colombia",
-   "date": "2020-03-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/128895377/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Edwin Múnera Chavarría, some rights reserved (CC BY-NC)",
-   "obs": 78739306,
-   "place": "Cali, Valle del Cauca, Colombia",
-   "date": "2016-10-12"
+   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
+   "obs": 191410265,
+   "place": "Mira, Ecuador",
+   "date": "2023-06-06"
   }
  ],
  "wiki": {
   "title": "Blue-headed sapphire",
   "url": "https://en.wikipedia.org/wiki/Blue-headed_sapphire",
-  "revision": 1364041240,
+  "revision": 1379678563,
   "sections": [
    {
     "h": null,

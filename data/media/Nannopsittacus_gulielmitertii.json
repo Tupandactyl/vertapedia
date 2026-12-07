@@ -1,10 +1,10 @@
 {
  "sci": "Nannopsittacus gulielmitertii",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 1584080,
   "name": "Nannopsittacus gulielmitertii",
-  "observations": 14,
+  "observations": 16,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Blue-fronted_fig_parrot",
   "common": "Blue-fronted Fig Parrot"
  },
@@ -26,14 +26,6 @@
    "date": "2017-10-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/236998343/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Darrell Parsons, some rights reserved (CC BY-NC)",
-   "obs": 138640415,
-   "place": "Central Maluku Regency, Maluku, Indonesia",
-   "date": "2012-01-29"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/744355329/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) peter maaskant, some rights reserved (CC BY-NC)",
@@ -42,18 +34,34 @@
    "date": "2026-09-19"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/236998343/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Darrell Parsons, some rights reserved (CC BY-NC)",
+   "obs": 138640415,
+   "place": "Central Maluku Regency, Maluku, Indonesia",
+   "date": "2012-01-29"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/620741703/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Rafi Nugraha, some rights reserved (CC BY-NC)",
    "obs": 341038069,
    "place": "Sorong City, Southwest Papua, Indonesia",
    "date": "2026-03-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/747750419/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) peter maaskant, some rights reserved (CC BY-NC)",
+   "obs": 406945090,
+   "place": "Sorong Regency, Southwest Papua, Indonesia",
+   "date": "2026-09-19"
   }
  ],
  "wiki": {
   "title": "Blue-fronted fig parrot",
   "url": "https://en.wikipedia.org/wiki/Blue-fronted_fig_parrot",
-  "revision": 1321263873,
+  "revision": 1380704847,
   "sections": [
    {
     "h": null,

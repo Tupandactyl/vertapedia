@@ -1,10 +1,10 @@
 {
  "sci": "Psittacara mitratus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 367571,
   "name": "Psittacara mitratus",
-  "observations": 4081,
+  "observations": 4222,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Mitred_parakeet",
   "common": "Mitred Parakeet"
  },
@@ -42,20 +42,20 @@
    "date": "2026-04-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110257623/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Robin Gwen Agarwal, some rights reserved (CC BY-NC)",
-   "obs": 68139210,
-   "place": "Cherry Orchard, Sunnyvale, CA 94087, USA",
-   "date": "2021-01-15"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/97155095/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) yuliaescalante, some rights reserved (CC BY-NC)",
    "obs": 60747042,
    "place": "SW 72nd Ave, Miami, FL, US",
    "date": "2020-09-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110257623/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Robin Gwen Agarwal, some rights reserved (CC BY-NC)",
+   "obs": 68139210,
+   "place": "Cherry Orchard, Sunnyvale, CA 94087, USA",
+   "date": "2021-01-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/590836939/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Mitred parakeet",
   "url": "https://en.wikipedia.org/wiki/Mitred_parakeet",
-  "revision": 1322479126,
+  "revision": 1380737379,
   "sections": [
    {
     "h": null,

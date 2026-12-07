@@ -1,10 +1,10 @@
 {
  "sci": "Gallirallus woodfordi",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 792874,
   "name": "Gallirallus woodfordi",
-  "observations": 1,
+  "observations": 2,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Woodford's_rail",
   "common": "Woodford's Rail"
  },
@@ -16,12 +16,20 @@
    "obs": 372881188,
    "place": "Guadalcanal, SB",
    "date": "2018-07-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761085831/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Oscar Thomas, some rights reserved (CC BY-NC)",
+   "obs": 413513532,
+   "place": "Solomon Islands",
+   "date": "2026-11-02"
   }
  ],
  "wiki": {
   "title": "Woodford's rail",
   "url": "https://en.wikipedia.org/wiki/Woodford%27s_rail",
-  "revision": 1377238415,
+  "revision": 1389771513,
   "sections": [
    {
     "h": null,
@@ -35,7 +43,7 @@
     "level": 2,
     "paras": [
      "This species has been placed in various different genera, including Eulabeornis, Rallina, Rallus, Nesoclopeus, and Hypotaenidia.",
-     "There are three distinct subspecies, which may represent individual species:",
+     "There are three distinct subspecies, which may represent individual phylogenetic species:",
      "G. w. tertius (Bougainville Island)",
      "G. w. immaculatus (Santa Isabel Island)",
      "G. w. woodfordi (Guadalcanal Island)"

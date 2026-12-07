@@ -1,10 +1,10 @@
 {
  "sci": "Caridonax fulgidus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 2681,
   "name": "Caridonax fulgidus",
-  "observations": 44,
+  "observations": 45,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Glittering_kingfisher",
   "common": "White-rumped Kingfisher"
  },
@@ -26,20 +26,20 @@
    "date": "2018-04-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605189765/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) rjtizard, some rights reserved (CC BY)",
-   "obs": 333356435,
-   "place": "9H56+V4 Golo Loni, East Manggarai Regency, East Nusa Tenggara, Indonesia",
-   "date": "2025-10-07"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/448966378/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Scott Bowers, some rights reserved (CC BY-NC)",
    "obs": 250970716,
    "place": "Cunca Wulang Waterfall",
    "date": "2024-09-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605189765/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) rjtizard, some rights reserved (CC BY)",
+   "obs": 333356435,
+   "place": "9H56+V4 Golo Loni, East Manggarai Regency, East Nusa Tenggara, Indonesia",
+   "date": "2025-10-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/271004733/{size}.jpeg",
@@ -66,18 +66,18 @@
    "date": "2026-09-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/523852379/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/652713308/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Kim Tenggardjaja, some rights reserved (CC BY-NC)",
-   "obs": 291166095,
-   "place": "Wae Sano, Sano Nggoang, West Manggarai Regency, East Nusa Tenggara, Indonesia",
-   "date": "2025-06-19"
+   "attribution": "(c) Peter Ericsson, some rights reserved (CC BY-NC)",
+   "obs": 357839706,
+   "place": "West Manggarai Regency, East Nusa Tenggara, Indonesia",
+   "date": "2013-08-21"
   }
  ],
  "wiki": {
   "title": "White-rumped kingfisher",
   "url": "https://en.wikipedia.org/wiki/White-rumped_kingfisher",
-  "revision": 1369891135,
+  "revision": 1379735036,
   "sections": [
    {
     "h": null,
@@ -97,16 +97,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32920987/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/736880727/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Mark Schellekens, some rights reserved (CC BY-NC), uploaded by Mark Schellekens",
-   "photo": 32920987
+   "attribution": "(c) Bruce Wedderburn, algunos derechos reservados (CC BY-NC), subido por Bruce Wedderburn",
+   "photo": 736880727
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/21255522/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605189765/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) rjtizard, algunos derechos reservados (CC BY)",
+   "photo": 605189765
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449029364/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Yovie Jehabut, some rights reserved (CC BY-NC), uploaded by Yovie Jehabut",
-   "photo": 21255522
+   "attribution": "(c) Imam Taufiqurrahman, algunos derechos reservados (CC BY-NC), subido por Imam Taufiqurrahman",
+   "photo": 449029364
   }
  ]
 }

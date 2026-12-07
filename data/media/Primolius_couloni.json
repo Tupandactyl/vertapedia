@@ -1,14 +1,22 @@
 {
  "sci": "Primolius couloni",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 73273,
   "name": "Primolius couloni",
-  "observations": 133,
+  "observations": 138,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Blue-headed_macaw",
   "common": "Blue-headed Macaw"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/573693660/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 317482603,
+   "place": "Rio Branco, BR-AC, BR",
+   "date": "2021-09-21"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/169674408/{size}.jpg",
    "license": "cc0",
@@ -24,14 +32,6 @@
    "obs": 12143473,
    "place": "Tambopata, PE-MD, PE",
    "date": "2018-04-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/573555244/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 317412941,
-   "place": "Rio Branco, BR-AC, BR",
-   "date": "2021-09-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/432166697/{size}.jpeg",
@@ -64,19 +64,27 @@
    "obs": 220611629,
    "place": "Cusco, PE",
    "date": "2024-05-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252562534/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Kato V, some rights reserved (CC BY-NC)",
+   "obs": 146846307,
+   "place": "Tambopata, PE-MD, PE",
+   "date": "2022-12-22"
   }
  ],
  "wiki": {
   "title": "Blue-headed macaw",
   "url": "https://en.wikipedia.org/wiki/Blue-headed_macaw",
-  "revision": 1314214269,
+  "revision": 1382316883,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
      "The blue-headed macaw or Coulon's macaw (Primolius couloni) is a macaw native to eastern Peru, northwestern Bolivia (mainly in Pando), and far western Brazil (in Acre). It has a total length of about 41 cm (16 in), making it a member of the group of smaller macaws sometimes known as the mini-macaws, which includes any species of macaw with a total length of 50 cm (20 in) or less. As in all macaws, its tail is long and pointed and the bill is large and heavy.",
-     "The specific epithet couloni is in honor of Swiss naturalist Paul Louis Coulon (1804-1894)."
+     "The specific epithet couloni is in honor of Swiss naturalist Paul Louis Coulon (1804–1894)."
     ]
    },
    {
@@ -104,16 +112,16 @@
     "h": "Behavior",
     "level": 2,
     "paras": [
-     "Little is known about its reproductive behavior in the wild, but a possible nest has been recorded in a bamboo cavity and another in a tree cavity. In captivity, the reproductive cycle appears to be roughly annual with a clutch size of 2-4 being the norm. In the wild it is typically seen in groups of 2-4 individuals, with occasional records of groups up to c. 60 individuals. Its call is higher-pitched and softer than that of most other macaws."
+     "Little is known about its reproductive behavior in the wild, but a possible nest has been recorded in a bamboo cavity and another in a tree cavity. In captivity, the reproductive cycle appears to be roughly annual with a clutch size of 2–4 being the norm. In the wild it is typically seen in groups of 2–4 individuals, with occasional records of groups up to c. 60 individuals. Its call is higher-pitched and softer than that of most other macaws."
     ]
    },
    {
     "h": "Status",
     "level": 2,
     "paras": [
-     "Until recently it was considered fairly common, but a review in 2006 by BirdLife International suggested it was rare with a decreasing total population of 1000-2500 individuals. It has therefore been uplisted to endangered in the 2007 IUCN Red List. Parts of the range of this species remain poorly known, but Tobias & Brightsmith (2007) has suggested that previous estimates were too low, with actual number of 9200-46000 mature individuals more likely. It has therefore been suggested that vulnerable might be a more appropriate category for this species.",
+     "Until recently it was considered fairly common, but a review in 2006 by BirdLife International suggested it was rare with a decreasing total population of 1000–2500 individuals. It has therefore been uplisted to endangered in the 2007 IUCN Red List. Parts of the range of this species remain poorly known, but Tobias & Brightsmith (2007) has suggested that previous estimates were too low, with actual number of 9200–46,000 mature individuals more likely. It has therefore been suggested that vulnerable might be a more appropriate category for this species.",
      "Much of the forest within its range remains intact, but habitat loss could be a threat, at least locally. It occurs in several protected areas, e.g. Tambopata-Candamo and Manu.",
-     "The capture of individuals for the wild bird trade potentially presents a serious problem. It is rare in captivity and consequently prices are high (US$12,500 but the past few years have declined as low as $4,000 - 5,000 US in some EU countries). International trade in this species was virtually unknown in 1993, where CITES only registered three legally traded individuals, but this had risen to 55 individuals in 2000. As of August 2007, the International Species Information System listed only 26 individuals in zoos outside its native countries, and Loro Parque (not included on ISIS) has 35+ individuals. CITES reported that approx. 50 illegally held blue-headed macaws were seized throughout the World in 1993–2000, and an investigation in Germany in 2001 resulted in approx. 30 individuals being seized."
+     "The capture of individuals for the wild bird trade potentially presents a serious problem. It is rare in captivity and consequently prices are high (US$12,500 but the past few years have declined as low as US$4,000–5,000 in some EU countries). International trade in this species was virtually unknown in 1993, where CITES only registered three legally traded individuals, but this had risen to 55 individuals in 2000. As of August 2007, the International Species Information System listed only 26 individuals in zoos outside its native countries, and Loro Parque (not included on ISIS) has 35+ individuals. CITES reported that approx. 50 illegally held blue-headed macaws were seized throughout the World in 1993–2000, and an investigation in Germany in 2001 resulted in approx. 30 individuals being seized."
     ]
    }
   ]

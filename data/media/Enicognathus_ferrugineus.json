@@ -1,14 +1,22 @@
 {
  "sci": "Enicognathus ferrugineus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 19262,
   "name": "Enicognathus ferrugineus",
-  "observations": 1458,
+  "observations": 1539,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Austral_parakeet",
   "common": "Austral Parakeet"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761724845/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) fhornp, some rights reserved (CC BY-NC)",
+   "obs": 413865832,
+   "place": "Ushuaia, Tierra del Fuego, Argentina",
+   "date": "2026-10-27"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/306580864/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,20 +34,20 @@
    "date": "2021-10-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/78374223/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Nicolas Olejnik, some rights reserved (CC BY)",
-   "obs": 49371733,
-   "place": "Huiliches, Neuquén, Argentina",
-   "date": "2020-06-12"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/402674042/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Eduardo Fernández Reza, some rights reserved (CC BY-NC)",
    "obs": 227015653,
    "place": "Valdivia, Los Ríos, Chile",
    "date": "2024-06-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/78374223/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Nicolas Olejnik, some rights reserved (CC BY)",
+   "obs": 49371733,
+   "place": "Huiliches, Neuquén, Argentina",
+   "date": "2020-06-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/314191340/{size}.jpg",
@@ -50,12 +58,12 @@
    "date": "2023-08-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/200996175/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Jay Pruett, some rights reserved (CC BY)",
-   "obs": 118930670,
-   "place": "Magallanes Province, Magallanes and Chilean Antarctica, Chile",
-   "date": "2016-01-04"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/630292854/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ernesto Octavio Guzman Tapia, some rights reserved (CC BY-NC)",
+   "obs": 345824997,
+   "place": "Aysen, Aysén, Chile",
+   "date": "2026-03-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/199737077/{size}.jpg",
@@ -64,20 +72,12 @@
    "obs": 118234480,
    "place": "Pejerrey, Linares, Maule, Chile",
    "date": "2018-11-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/630292854/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ernesto Octavio Guzman Tapia, some rights reserved (CC BY-NC)",
-   "obs": 345824997,
-   "place": "Aysen, Aysén, Chile",
-   "date": "2026-03-22"
   }
  ],
  "wiki": {
   "title": "Austral parakeet",
   "url": "https://en.wikipedia.org/wiki/Austral_parakeet",
-  "revision": 1325795924,
+  "revision": 1380565707,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Glaucis dohrnii",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 6393,
   "name": "Glaucis dohrnii",
-  "observations": 39,
+  "observations": 42,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Hook-billed_hermit",
   "common": "Hook-billed Hermit"
  },
@@ -42,6 +42,14 @@
    "date": "2026-01-31"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/754964597/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Audrey Whitlock, some rights reserved (CC BY)",
+   "obs": 410500556,
+   "place": "Bahia, BR",
+   "date": "2026-02-22"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456210909/{size}.jpg",
    "license": "cc-by-sa",
    "attribution": "(c) Nancy Overholtz, some rights reserved (CC BY-SA)",
@@ -58,14 +66,6 @@
    "date": "2019-11-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/432048308/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Luiz Moschini, some rights reserved (CC BY-NC)",
-   "obs": 242350367,
-   "place": "Bahia, BR",
-   "date": "2021-07-17"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/414538312/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Yve Morrell, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Hook-billed hermit",
   "url": "https://en.wikipedia.org/wiki/Hook-billed_hermit",
-  "revision": 1314989668,
+  "revision": 1380567544,
   "sections": [
    {
     "h": null,

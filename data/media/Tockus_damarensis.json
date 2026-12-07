@@ -1,22 +1,14 @@
 {
  "sci": "Tockus damarensis",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 144664,
   "name": "Tockus damarensis",
-  "observations": 304,
+  "observations": 317,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Damara_red-billed_hornbill",
   "common": "Damara Red-billed Hornbill"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/352378900/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) scaup, some rights reserved (CC BY)",
-   "obs": 199793312,
-   "place": "Windhoek, Namibia",
-   "date": "2023-11-02"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/186426718/{size}.jpeg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 110510226,
    "place": "Aabadi Mountain Camp, Namibia",
    "date": "2014-06-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/352378900/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) scaup, some rights reserved (CC BY)",
+   "obs": 199793312,
+   "place": "Windhoek, Namibia",
+   "date": "2023-11-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/269021217/{size}.jpg",
@@ -42,20 +42,20 @@
    "date": "2017-12-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/193612815/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC)",
-   "obs": 114669350,
-   "place": "Omusati Region, Namibia",
-   "date": "2022-04-14"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/596715654/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) gerard1947, some rights reserved (CC BY-NC)",
    "obs": 329216441,
    "place": "Omusati, Namibie",
    "date": "2018-11-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/193612815/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC)",
+   "obs": 114669350,
+   "place": "Omusati Region, Namibia",
+   "date": "2022-04-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/642839119/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Damara red-billed hornbill",
   "url": "https://en.wikipedia.org/wiki/Damara_red-billed_hornbill",
-  "revision": 1364169275,
+  "revision": 1380713947,
   "sections": [
    {
     "h": null,

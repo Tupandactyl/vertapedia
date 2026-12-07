@@ -1,10 +1,10 @@
 {
  "sci": "Brotogeris pyrrhoptera",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 72570,
   "name": "Brotogeris pyrrhoptera",
-  "observations": 254,
+  "observations": 271,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Grey-cheeked_parakeet",
   "common": "Gray-cheeked Parakeet"
  },
@@ -18,20 +18,12 @@
    "date": "2025-02-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/376690123/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Carlos Mosquera, some rights reserved (CC BY-NC)",
-   "obs": 213152900,
-   "place": "Ecuador",
-   "date": "2024-05-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/519287867/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) humbertobonilla, some rights reserved (CC BY-NC)",
-   "obs": 288743410,
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9319659/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) bewambay, some rights reserved (CC BY)",
+   "obs": 7220636,
    "place": "Guayas, EC",
-   "date": "2025-06-06"
+   "date": "2012-11-30"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/308308711/{size}.jpg",
@@ -42,22 +34,6 @@
    "date": "2023-08-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9319659/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) bewambay, some rights reserved (CC BY-NC)",
-   "obs": 7220636,
-   "place": "Guayas, EC",
-   "date": "2012-11-30"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341524848/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) María Cristina Córdova, some rights reserved (CC BY-NC)",
-   "obs": 194312331,
-   "place": "Loja, EC",
-   "date": "2023-10-07"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59268130/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Francisco Prieto Albuja, some rights reserved (CC BY-NC)",
@@ -66,18 +42,42 @@
    "date": "2019-12-28"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/519287867/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) humbertobonilla, some rights reserved (CC BY-NC)",
+   "obs": 288743410,
+   "place": "Guayas, EC",
+   "date": "2025-06-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/376690123/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Carlos Mosquera, some rights reserved (CC BY-NC)",
+   "obs": 213152900,
+   "place": "Ecuador",
+   "date": "2024-05-03"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/460598925/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) anneepierce, some rights reserved (CC BY-NC)",
    "obs": 256843553,
    "place": "Loja, EC",
    "date": "2024-12-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341524848/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) María Cristina Córdova, some rights reserved (CC BY-NC)",
+   "obs": 194312331,
+   "place": "Loja, EC",
+   "date": "2023-10-07"
   }
  ],
  "wiki": {
   "title": "Grey-cheeked parakeet",
   "url": "https://en.wikipedia.org/wiki/Grey-cheeked_parakeet",
-  "revision": 1314718915,
+  "revision": 1384291017,
   "sections": [
    {
     "h": null,
@@ -151,7 +151,7 @@
     "h": "Status",
     "level": 2,
     "paras": [
-     "The IUCN originally assessed the grey-cheeked parakeet as Threatened, then in 2000 as Endangered, but since 2021 it has been downlisted as Vulnerable. It has a limited range and its estimated population of 10,000 mature individuals is believed to be decreasing. \"The illegal cage-bird trade and habitat loss are the principal threats.\" \"Natural habitats are being destroyed through agricultural conversion, logging and grazing by goats and cattle, which prevents forest regeneration, seriously threatens deciduous forests and possibly depletes suitable nesting sites.\" The export of grey-cheeked parrots is banned in both Ecuador and Peru, and the species occurs in at least four protected areas."
+     "The IUCN originally assessed the grey-cheeked parakeet as Threatened, then in 2000 as Endangered, but since 2021 it has been downlisted to Vulnerable. It has a limited range and its estimated population of 10,000 mature individuals is believed to be decreasing. \"The illegal cage-bird trade and habitat loss are the principal threats.\" \"Natural habitats are being destroyed through agricultural conversion, logging and grazing by goats and cattle, which prevents forest regeneration, seriously threatens deciduous forests and possibly depletes suitable nesting sites.\" The export of grey-cheeked parrots is banned in both Ecuador and Peru, and the species occurs in at least four protected areas."
     ]
    }
   ]

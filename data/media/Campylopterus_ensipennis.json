@@ -1,10 +1,10 @@
 {
  "sci": "Campylopterus ensipennis",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 6009,
   "name": "Campylopterus ensipennis",
-  "observations": 120,
+  "observations": 128,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-tailed_sabrewing",
   "common": "White-tailed Sabrewing"
  },
@@ -34,12 +34,20 @@
    "date": "2024-03-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/542383506/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30839563/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) nemoganguli, some rights reserved (CC BY-NC)",
-   "obs": 301005359,
+   "attribution": "(c) edwardrooks, some rights reserved (CC BY-NC)",
+   "obs": 19983179,
    "place": null,
-   "date": "2025-07-19"
+   "date": "2007-05-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63273733/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Martyn Obbard, some rights reserved (CC BY-NC)",
+   "obs": 39855187,
+   "place": null,
+   "date": "2020-03-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/685081096/{size}.jpg",
@@ -58,20 +66,12 @@
    "date": "2018-11-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/277126570/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/542383506/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) redeyedrana, some rights reserved (CC BY-NC)",
-   "obs": 160375918,
+   "attribution": "(c) nemoganguli, some rights reserved (CC BY-NC)",
+   "obs": 301005359,
    "place": null,
-   "date": "2022-11-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63273733/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Martyn Obbard, some rights reserved (CC BY-NC)",
-   "obs": 39855187,
-   "place": null,
-   "date": "2020-03-10"
+   "date": "2025-07-19"
   }
  ],
  "wiki": {
@@ -154,13 +154,13 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/232337257/{size}.jpg",
    "license": "cc-by",
-   "attribution": "(c) Pål A. Olsvik, some rights reserved (CC BY), uploaded by Pål A. Olsvik",
+   "attribution": "(c) Pål A. Olsvik, bazı hakları saklıdır (CC BY), yükleyen: Pål A. Olsvik",
    "photo": 232337257
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4435915/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
+   "attribution": "(c) Greg Lasley, bazı hakları saklıdır (CC BY-NC), yükleyen: Greg Lasley",
    "photo": 4435915
   }
  ]

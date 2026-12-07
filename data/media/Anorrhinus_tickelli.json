@@ -1,10 +1,10 @@
 {
  "sci": "Anorrhinus tickelli",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 5544,
   "name": "Anorrhinus tickelli",
-  "observations": 143,
+  "observations": 151,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Tickell's_brown_hornbill",
   "common": "Rusty-cheeked Hornbill"
  },
@@ -34,6 +34,14 @@
    "date": "2023-02-05"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/504294887/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) ou.wildlife, some rights reserved (CC BY-NC)",
+   "obs": 280763933,
+   "place": "Thailand",
+   "date": "2025-05-10"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254408402/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Sam Hambly, some rights reserved (CC BY-NC)",
@@ -50,28 +58,20 @@
    "date": "2021-06-05"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/226563677/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Walk A Long, some rights reserved (CC BY-NC)",
+   "obs": 133044776,
+   "place": "Kanchanaburi, TH",
+   "date": "2022-08-29"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/634965858/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) 吳冠穎, some rights reserved (CC BY-NC)",
    "obs": 348182913,
    "place": "Thailand",
    "date": "2026-04-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/633920797/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) kck83, some rights reserved (CC BY-NC)",
-   "obs": 347657619,
-   "place": "Thailand",
-   "date": "2026-03-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/504294887/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) ou.wildlife, some rights reserved (CC BY-NC)",
-   "obs": 280763933,
-   "place": "Thailand",
-   "date": "2025-05-10"
   }
  ],
  "wiki": {
@@ -109,7 +109,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/38848436/{size}.jpg",
    "license": "cc-by",
-   "attribution": "(c) Mike (NO captive birds) in Thailand, osa oikeuksista pidätetään (CC BY)",
+   "attribution": "(c) Mike (NO captive birds) in Thailand, some rights reserved (CC BY)",
    "photo": 38848436
   }
  ]

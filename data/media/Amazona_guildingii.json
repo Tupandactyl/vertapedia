@@ -1,14 +1,22 @@
 {
  "sci": "Amazona guildingii",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 19000,
   "name": "Amazona guildingii",
-  "observations": 43,
+  "observations": 44,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Saint_Vincent_amazon",
   "common": "St. Vincent Amazon"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347281185/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) viweedguy, some rights reserved (CC BY-NC)",
+   "obs": 197209579,
+   "place": null,
+   "date": "2018-05-22"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/256246154/{size}.jpeg",
    "license": "cc-by-nc",
@@ -18,12 +26,12 @@
    "date": "2023-02-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347281185/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/600528573/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) viweedguy, some rights reserved (CC BY-NC)",
-   "obs": 197209579,
+   "attribution": "(c) rthunen, some rights reserved (CC BY-NC)",
+   "obs": 331082721,
    "place": null,
-   "date": "2018-05-22"
+   "date": "2025-12-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/473174846/{size}.jpg",
@@ -58,26 +66,18 @@
    "date": "2025-02-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/600528573/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/760984018/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) rthunen, some rights reserved (CC BY-NC)",
-   "obs": 331082721,
+   "attribution": "(c) Gonzalo Giribet, some rights reserved (CC BY-NC)",
+   "obs": 413467026,
    "place": null,
-   "date": "2025-12-05"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607601272/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) tapirusindicus, some rights reserved (CC BY-NC)",
-   "obs": 334566362,
-   "place": null,
-   "date": "2026-01-12"
+   "date": "2024-01-11"
   }
  ],
  "wiki": {
   "title": "Saint Vincent amazon",
   "url": "https://en.wikipedia.org/wiki/Saint_Vincent_amazon",
-  "revision": 1370657310,
+  "revision": 1385823690,
   "sections": [
    {
     "h": null,

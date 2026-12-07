@@ -1,16 +1,16 @@
 {
  "sci": "Amazona barbadensis",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 19002,
   "name": "Amazona barbadensis",
-  "observations": 196,
+  "observations": 212,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Yellow-shouldered_amazon",
   "common": "Yellow-shouldered Amazon"
  },
  "photos": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/573473941/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/573473979/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Brice C., some rights reserved (CC BY-NC)",
    "obs": 317423812,
@@ -42,6 +42,22 @@
    "date": "2021-04-30"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/569518816/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Juan Yarza y Yaudimar Bermúdez, some rights reserved (CC BY-NC)",
+   "obs": 315271204,
+   "place": "Falcón, VE",
+   "date": "2025-05-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/770841613/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Mlchelle da Costa Gomez, some rights reserved (CC BY-NC)",
+   "obs": 418390112,
+   "place": null,
+   "date": "2026-07-31"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/358344046/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) desertnaturalist, some rights reserved (CC BY)",
@@ -56,22 +72,6 @@
    "obs": 271125346,
    "place": null,
    "date": "2025-04-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/412606723/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Michael Weisensee, some rights reserved (CC BY-NC)",
-   "obs": 232256394,
-   "place": null,
-   "date": "2024-07-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/206252836/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) sconk, some rights reserved (CC BY-NC)",
-   "obs": 121854719,
-   "place": null,
-   "date": "2022-06-14"
   }
  ],
  "wiki": {

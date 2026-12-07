@@ -1,10 +1,10 @@
 {
  "sci": "Pogonornis bidentatus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 1506317,
   "name": "Pogonornis bidentatus",
-  "observations": 467,
+  "observations": 484,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Double-toothed_barbet",
   "common": "Double-toothed Barbet"
  },
@@ -34,14 +34,6 @@
    "date": "2018-01-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/415230643/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Joe Zito, some rights reserved (CC BY-NC)",
-   "obs": 233632971,
-   "place": "Shinyalu, Kenya",
-   "date": "2024-08-03"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/473337185/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Tobin Sparling (he/him), some rights reserved (CC BY-NC)",
@@ -50,12 +42,12 @@
    "date": "2025-03-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/478119765/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/415230643/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Attila Steiner, some rights reserved (CC BY-NC)",
-   "obs": 266124777,
-   "place": "Kiruhura, Uganda",
-   "date": "2025-01-26"
+   "attribution": "(c) Joe Zito, some rights reserved (CC BY-NC)",
+   "obs": 233632971,
+   "place": "Shinyalu, Kenya",
+   "date": "2024-08-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346798198/{size}.jpg",
@@ -64,6 +56,14 @@
    "obs": 196970788,
    "place": "Kabarole, Uganda",
    "date": "2019-09-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/478119765/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Attila Steiner, some rights reserved (CC BY-NC)",
+   "obs": 266124777,
+   "place": "Kiruhura, Uganda",
+   "date": "2025-01-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/606190183/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Double-toothed barbet",
   "url": "https://en.wikipedia.org/wiki/Double-toothed_barbet",
-  "revision": 1358282059,
+  "revision": 1380713483,
   "sections": [
    {
     "h": null,

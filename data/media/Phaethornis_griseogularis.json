@@ -1,10 +1,10 @@
 {
  "sci": "Phaethornis griseogularis",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 5605,
   "name": "Phaethornis griseogularis",
-  "observations": 77,
+  "observations": 78,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Grey-chinned_hermit",
   "common": "Gray-chinned Hermit"
  },
@@ -16,6 +16,14 @@
    "obs": 204298897,
    "place": "Villavicencio, Meta, Colombia",
    "date": "2024-03-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/367196006/{size}.jpeg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Alejandro Lopez, some rights reserved (CC BY-NC-SA)",
+   "obs": 207582304,
+   "place": "Lejanias.Meta.COLOMBIA",
+   "date": "2024-04-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/504088504/{size}.jpg",
@@ -34,12 +42,12 @@
    "date": "2019-08-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/367196006/{size}.jpeg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Alejandro Lopez, some rights reserved (CC BY-NC-SA)",
-   "obs": 207582304,
-   "place": "Lejanias.Meta.COLOMBIA",
-   "date": "2024-04-09"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/642467880/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Clément panisse, some rights reserved (CC BY-NC)",
+   "obs": 352021268,
+   "place": "Mera, Province de Pastaza, EC",
+   "date": "2026-04-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57861053/{size}.jpeg",
@@ -64,20 +72,12 @@
    "obs": 351183530,
    "place": "32Q2+RG4, Colasay 06720, Perú",
    "date": "2026-02-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/264960689/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Arman Moreno, some rights reserved (CC BY-NC)",
-   "obs": 153410036,
-   "place": "Orito, Orito, Putumayo, CO",
-   "date": "2023-03-23"
   }
  ],
  "wiki": {
   "title": "Grey-chinned hermit",
   "url": "https://en.wikipedia.org/wiki/Grey-chinned_hermit",
-  "revision": 1375027764,
+  "revision": 1389762734,
   "sections": [
    {
     "h": null,

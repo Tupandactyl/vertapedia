@@ -1,10 +1,10 @@
 {
  "sci": "Orthopsittaca manilatus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 367563,
   "name": "Orthopsittaca manilatus",
-  "observations": 1314,
+  "observations": 1372,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Red-bellied_macaw",
   "common": "Red-bellied Macaw"
  },
@@ -16,6 +16,14 @@
    "obs": 43966764,
    "place": "Rio Branco, BR-AC, BR",
    "date": "2020-04-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/641079226/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Wildlife Tours Peru, Christoph Meyer, some rights reserved (CC BY-NC)",
+   "obs": 351312559,
+   "place": "Maynas, PE-LO, PE",
+   "date": "2026-04-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462070716/{size}.jpg",
@@ -42,14 +50,6 @@
    "date": "2020-04-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/271480090/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Joseph Ataíde, some rights reserved (CC BY-NC)",
-   "obs": 156975136,
-   "place": "Boa Vista, BR-RR, BR",
-   "date": "2019-04-02"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/141512934/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) gregory_nielsen, some rights reserved (CC BY-NC)",
@@ -58,26 +58,26 @@
    "date": "2016-08-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36397197/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/271480090/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Martin Acosta, some rights reserved (CC BY-NC)",
-   "obs": 34813635,
-   "place": "Amazonas, BR",
-   "date": "2015-07-07"
+   "attribution": "(c) Joseph Ataíde, some rights reserved (CC BY-NC)",
+   "obs": 156975136,
+   "place": "Boa Vista, BR-RR, BR",
+   "date": "2019-04-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/293551583/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/213896874/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) David Bishop, some rights reserved (CC BY-NC)",
-   "obs": 169325969,
-   "place": "Maués, BR-AM, BR",
-   "date": "2018-06-07"
+   "attribution": "(c) Delver Ramírez, some rights reserved (CC BY-NC)",
+   "obs": 126087906,
+   "place": "Colombia",
+   "date": "2015-01-16"
   }
  ],
  "wiki": {
   "title": "Red-bellied macaw",
   "url": "https://en.wikipedia.org/wiki/Red-bellied_macaw",
-  "revision": 1378896053,
+  "revision": 1382316557,
   "sections": [
    {
     "h": null,
@@ -144,8 +144,8 @@
     "paras": [
      "It is extremely difficult keep these birds alive in captivity, because of their high strung personality, and low fat and high carbohydrate diet. Export/Import for the pet trade often results in 100% mortality. Captive-bred chicks have a low survival rate.",
      "The only country to export these birds in recent years is Guyana.",
-     "Because of lack of commercial availability of moriche palm nuts, shelled unsalted peanuts have been used as a staple in the diet of captive birds. They should not be fed commercial bird seed, especially fatty seed like Sunflower.",
-     "The parrot breeder, Howard Voren, successfully devised feeding and housing methods which would keep wild-caught red-bellied macaws alive in captivity, after observing the parrots' wild behaviors in Guyana. However, he decided to keep his method a secret for many years, as he did not wish to be responsible for restarting the trade in wild-caught macaws from the area, which previous to this had significantly reduced due to the high mortality rates, and therefore lack of commercial viability of trade in the species."
+     "Because of lack of commercial availability of moriche palm nuts, shelled unsalted peanuts have been used as a staple in the diet of captive birds. They should not be fed commercial bird seed, especially fatty seed like sunflower.",
+     "The parrot breeder Howard Voren devised feeding and housing methods which would keep wild-caught red-bellied macaws alive in captivity, after observing the parrots' wild behaviors in Guyana. However, he decided to keep his method a secret for many years, as he did not wish to be responsible for restarting the trade in wild-caught macaws from the area, which previous to this had significantly reduced due to the high mortality rates, and therefore lack of commercial viability of trade in the species."
     ]
    },
    {

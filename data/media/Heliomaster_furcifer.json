@@ -1,10 +1,10 @@
 {
  "sci": "Heliomaster furcifer",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 5868,
   "name": "Heliomaster furcifer",
-  "observations": 1169,
+  "observations": 1216,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Blue-tufted_starthroat",
   "common": "Blue-tufted Starthroat"
  },
@@ -18,12 +18,36 @@
    "date": "2024-10-30"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/419072263/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Lindolfo Souto, some rights reserved (CC BY)",
+   "obs": 235626523,
+   "place": "Corrientes, Argentina",
+   "date": "2018-10-18"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172419222/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Adrian Braidotti, some rights reserved (CC BY-NC)",
    "obs": 103066646,
    "place": "Mirador del Lago, Córdoba, Argentina",
    "date": "2021-12-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/360814877/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 204156265,
+   "place": "Querandies, Rio Ceballos, Córdoba, Argentina",
+   "date": "2024-03-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174569023/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) guagui, some rights reserved (CC BY-NC)",
+   "obs": 104194082,
+   "place": "General Güemes, General Güemes, Chaco, AR",
+   "date": "2022-01-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/468642918/{size}.jpeg",
@@ -42,30 +66,6 @@
    "date": "2025-02-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174569023/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) guagui, some rights reserved (CC BY-NC)",
-   "obs": 104194082,
-   "place": "General Güemes, General Güemes, Chaco, AR",
-   "date": "2022-01-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/360814877/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 204156265,
-   "place": "Querandies, Rio Ceballos, Córdoba, Argentina",
-   "date": "2024-03-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/256619450/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 148964209,
-   "place": "Las Colonias, Santa Fe, Argentina",
-   "date": "2008-12-27"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59905384/{size}.jpeg",
    "license": "cc-by-sa",
    "attribution": "(c) Sol Quipildor, some rights reserved (CC BY-SA)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Blue-tufted starthroat",
   "url": "https://en.wikipedia.org/wiki/Blue-tufted_starthroat",
-  "revision": 1373188788,
+  "revision": 1380713454,
   "sections": [
    {
     "h": null,

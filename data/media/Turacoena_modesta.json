@@ -1,12 +1,12 @@
 {
  "sci": "Turacoena modesta",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 3661,
   "name": "Turacoena modesta",
-  "observations": 27,
+  "observations": 28,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black_cuckoo-dove",
-  "common": "Slaty Cuckoo-Dove"
+  "common": "Black Cuckoo-Dove"
  },
  "photos": [
   {
@@ -132,5 +132,12 @@
    }
   ]
  },
- "curated": []
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593578590/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) John Sterling, some rights reserved (CC BY-NC), uploaded by John Sterling",
+   "photo": 593578590
+  }
+ ]
 }

@@ -1,10 +1,10 @@
 {
  "sci": "Brotogeris jugularis",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 19211,
   "name": "Brotogeris jugularis",
-  "observations": 8174,
+  "observations": 8468,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Orange-chinned_parakeet",
   "common": "Orange-chinned Parakeet"
  },
@@ -26,20 +26,20 @@
    "date": "2019-01-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/209031402/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) cecostaballena, some rights reserved (CC BY-NC)",
-   "obs": 123394901,
-   "place": "Osa, Puntarenas, CR",
-   "date": "2022-06-25"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/457568217/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Anthony Batista, some rights reserved (CC BY)",
    "obs": 255339267,
    "place": "Panama, Panamá Province, Panama",
    "date": "2024-12-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/209031402/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) cecostaballena, some rights reserved (CC BY-NC)",
+   "obs": 123394901,
+   "place": "Osa, Puntarenas, CR",
+   "date": "2022-06-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387423550/{size}.jpeg",
@@ -50,20 +50,20 @@
    "date": "2024-01-10"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9331836/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 7227810,
+   "place": "Guanacaste Province Costa Rica",
+   "date": "2017-06-26"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/97995389/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) mario_trejo, some rights reserved (CC BY-NC)",
    "obs": 61252965,
    "place": "Colonia Flor Blanca, San Salvador, El Salvador",
    "date": "2013-11-15"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/445083603/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Carrie Seltzer, some rights reserved (CC BY)",
-   "obs": 249029866,
-   "place": "Carrera 26A, Yumbo, Valle del Cauca, CO",
-   "date": "2024-10-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12788744/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Orange-chinned parakeet",
   "url": "https://en.wikipedia.org/wiki/Orange-chinned_parakeet",
-  "revision": 1316003768,
+  "revision": 1380565833,
   "sections": [
    {
     "h": null,

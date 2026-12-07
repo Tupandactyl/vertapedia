@@ -1,14 +1,22 @@
 {
  "sci": "Plectorhyncha lanceolata",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 12657,
   "name": "Plectorhyncha lanceolata",
-  "observations": 1066,
+  "observations": 1127,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Striped_honeyeater",
   "common": "Striped Honeyeater"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59263270/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Charmaine Thomas, some rights reserved (CC BY-NC)",
+   "obs": 37388455,
+   "place": "Armour Close, North Lakes, QLD, AU",
+   "date": "2019-12-24"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/377093913/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,14 +32,6 @@
    "obs": 207346538,
    "place": "Brisbane QLD, Australia",
    "date": "2024-04-15"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59263270/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Charmaine Thomas, some rights reserved (CC BY-NC)",
-   "obs": 37388455,
-   "place": "Armour Close, North Lakes, QLD, AU",
-   "date": "2019-12-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/270062562/{size}.jpeg",
@@ -58,26 +58,26 @@
    "date": "2023-06-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/445169358/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) avocat, some rights reserved (CC BY)",
-   "obs": 249073867,
-   "place": "Brisbane QLD, Australia",
-   "date": "2024-09-22"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/443793043/{size}.jpg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) Keith Martin-Smith, some rights reserved (CC BY-NC-SA)",
    "obs": 248383416,
    "place": "Euabalong NSW 2877, Australia",
    "date": "2024-09-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/445169358/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) avocat, some rights reserved (CC BY)",
+   "obs": 249073867,
+   "place": "Brisbane QLD, Australia",
+   "date": "2024-09-22"
   }
  ],
  "wiki": {
   "title": "Striped honeyeater",
   "url": "https://en.wikipedia.org/wiki/Striped_honeyeater",
-  "revision": 1315331604,
+  "revision": 1379734756,
   "sections": [
    {
     "h": null,

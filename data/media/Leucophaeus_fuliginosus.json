@@ -1,10 +1,10 @@
 {
  "sci": "Leucophaeus fuliginosus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 144516,
   "name": "Leucophaeus fuliginosus",
-  "observations": 1558,
+  "observations": 1638,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Lava_gull",
   "common": "Lava Gull"
  },
@@ -58,20 +58,20 @@
    "date": "2026-05-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346861287/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) robertgbrown, some rights reserved (CC BY-NC)",
-   "obs": 197002111,
-   "place": "Galápagos, EC",
-   "date": "2008-04-28"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177590568/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) gelamothe, some rights reserved (CC BY-NC)",
    "obs": 105794343,
    "place": "Bahía Stephens, San Cristobal, Province des Galapagos, EC",
    "date": "2019-04-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346861287/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) robertgbrown, some rights reserved (CC BY-NC)",
+   "obs": 197002111,
+   "place": "Galápagos, EC",
+   "date": "2008-04-28"
   }
  ],
  "wiki": {
@@ -138,6 +138,12 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114750747/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) ajott, some rights reserved (CC BY), uploaded by ajott",
+   "photo": 114750747
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/417915943/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) David Martin, some rights reserved (CC BY-NC), uploaded by David Martin",
@@ -148,12 +154,6 @@
    "license": "cc-by-nc",
    "attribution": "(c) Emerson Harman, some rights reserved (CC BY-NC), uploaded by Emerson Harman",
    "photo": 277914555
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/303339830/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Erick Ariel Amaya Aguilar, some rights reserved (CC BY-NC), uploaded by Erick Ariel Amaya Aguilar",
-   "photo": 303339830
   }
  ]
 }

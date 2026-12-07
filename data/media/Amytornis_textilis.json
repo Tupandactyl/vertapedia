@@ -1,10 +1,10 @@
 {
  "sci": "Amytornis textilis",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 509110,
   "name": "Amytornis textilis",
-  "observations": 81,
+  "observations": 88,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Western_grasswren",
   "common": "Western Grasswren"
  },
@@ -34,14 +34,6 @@
    "date": "2016-05-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/269303830/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) chorthippus, some rights reserved (CC BY-NC)",
-   "obs": 155775127,
-   "place": "Shark Bay, AU-WA, AU",
-   "date": "2022-11-28"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/266817760/{size}.jpg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) Sam Gordon, some rights reserved (CC BY-NC-SA)",
@@ -50,12 +42,12 @@
    "date": "2018-09-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470898429/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Sam Gordon, some rights reserved (CC BY-NC-SA)",
-   "obs": 154400439,
-   "place": "South Australia, AU",
-   "date": "2020-09-13"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/269303830/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) chorthippus, some rights reserved (CC BY-NC)",
+   "obs": 155775127,
+   "place": "Shark Bay, AU-WA, AU",
+   "date": "2022-11-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57681987/{size}.jpeg",
@@ -72,12 +64,20 @@
    "obs": 111880198,
    "place": "Middleback Range SA 5600, Australia",
    "date": "2022-03-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470898429/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Sam Gordon, some rights reserved (CC BY-NC-SA)",
+   "obs": 154400439,
+   "place": "South Australia, AU",
+   "date": "2020-09-13"
   }
  ],
  "wiki": {
   "title": "Western grasswren",
   "url": "https://en.wikipedia.org/wiki/Western_grasswren",
-  "revision": 1315367083,
+  "revision": 1385814073,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Saucerottia edward",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 1289655,
   "name": "Saucerottia edward",
-  "observations": 1156,
+  "observations": 1196,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Snowy-bellied_hummingbird",
   "common": "Snowy-bellied Hummingbird"
  },
@@ -26,14 +26,6 @@
    "date": "2023-12-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/258742797/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Don Marsille, some rights reserved (CC BY-NC)",
-   "obs": 150097970,
-   "place": "Paraíso, Panamá",
-   "date": "2023-02-14"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484398877/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Ricardo Rodero Henández, some rights reserved (CC BY-NC)",
@@ -42,20 +34,12 @@
    "date": "2025-03-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462773282/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Jean H., some rights reserved (CC BY-NC-SA)",
-   "obs": 257966546,
-   "place": "Nueva Suiza, Provincia de Chiriquí, Panama",
-   "date": "2019-03-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/181593078/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/258742797/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Ruth Metterhausen, some rights reserved (CC BY-NC)",
-   "obs": 107922491,
-   "place": "Puntarenas Province, Costa Rica",
-   "date": "2022-02-25"
+   "attribution": "(c) Don Marsille, some rights reserved (CC BY-NC)",
+   "obs": 150097970,
+   "place": "Paraíso, Panamá",
+   "date": "2023-02-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/259233520/{size}.jpg",
@@ -66,18 +50,34 @@
    "date": "2023-02-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/270823845/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/181593078/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Janel Saydam, some rights reserved (CC BY-NC)",
-   "obs": 156609325,
-   "place": "San José Province, Rivas, Costa Rica",
-   "date": "2023-04-19"
+   "attribution": "(c) Ruth Metterhausen, some rights reserved (CC BY-NC)",
+   "obs": 107922491,
+   "place": "Puntarenas Province, Costa Rica",
+   "date": "2022-02-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462773282/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Jean H., some rights reserved (CC BY-NC-SA)",
+   "obs": 257966546,
+   "place": "Nueva Suiza, Provincia de Chiriquí, Panama",
+   "date": "2019-03-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624668357/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Paul Tavares, some rights reserved (CC BY-NC)",
+   "obs": 342977545,
+   "place": "Cerro Azul--Altos del Frente, Panamá, Panama",
+   "date": "2026-02-14"
   }
  ],
  "wiki": {
   "title": "Snowy-bellied hummingbird",
   "url": "https://en.wikipedia.org/wiki/Snowy-bellied_hummingbird",
-  "revision": 1375070902,
+  "revision": 1379678596,
   "sections": [
    {
     "h": null,

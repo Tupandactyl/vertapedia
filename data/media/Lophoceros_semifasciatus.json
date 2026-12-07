@@ -1,10 +1,10 @@
 {
  "sci": "Lophoceros semifasciatus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 1505274,
   "name": "Lophoceros semifasciatus",
-  "observations": 625,
+  "observations": 662,
   "wikipedia_url": "https://en.wikipedia.org/wiki/West_African_pied_hornbill",
   "common": "West African Pied Hornbill"
  },
@@ -18,20 +18,20 @@
    "date": "2021-11-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180597756/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Jay Pruett, some rights reserved (CC BY)",
-   "obs": 107385058,
-   "place": "Kakum National Park, Ghana",
-   "date": "2019-12-21"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/364517487/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Wolfgang Ahlmer, some rights reserved (CC BY)",
    "obs": 206113877,
    "place": "Kombo East, Gambia",
    "date": "2024-03-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180597756/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Jay Pruett, some rights reserved (CC BY)",
+   "obs": 107385058,
+   "place": "Kakum National Park, Ghana",
+   "date": "2019-12-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180745615/{size}.jpg",
@@ -50,6 +50,14 @@
    "date": "2024-11-30"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/765388451/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sam Schaack, some rights reserved (CC BY-NC)",
+   "obs": 415644948,
+   "place": "Kombo Central, Gambia",
+   "date": "2026-11-11"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/428376310/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Darrell Parsons, some rights reserved (CC BY-NC)",
@@ -64,14 +72,6 @@
    "obs": 266610687,
    "place": "Cape Coast Municipal District, Ghana",
    "date": "2025-02-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72934986/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
-   "obs": 45986092,
-   "place": "Mamou Prefecture, Guinea",
-   "date": "2011-10-22"
   }
  ],
  "wiki": {

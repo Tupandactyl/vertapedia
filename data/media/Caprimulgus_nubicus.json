@@ -1,10 +1,10 @@
 {
  "sci": "Caprimulgus nubicus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 19420,
   "name": "Caprimulgus nubicus",
-  "observations": 42,
+  "observations": 43,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Nubian_nightjar",
   "common": "Nubian Nightjar"
  },
@@ -52,7 +52,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/401049838/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) kenny_well, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Martin Kennewell, some rights reserved (CC BY-NC)",
    "obs": 226153424,
    "place": "Sabya, Saudi Arabia",
    "date": "2024-04-19"
@@ -77,27 +77,41 @@
  "wiki": {
   "title": "Nubian nightjar",
   "url": "https://en.wikipedia.org/wiki/Nubian_nightjar",
-  "revision": 1360713805,
+  "revision": 1388359522,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The Nubian nightjar (Caprimulgus nubicus) is a species of nightjar in the family Caprimulgidae. It is found in salt marshes of Djibouti, Egypt, Eritrea, Ethiopia, Israel, Kenya, Oman, Saudi Arabia, Somalia, Sudan, and Yemen."
+     "The Nubian nightjar (Caprimulgus nubicus) is a species of bird in the family Caprimulgidae. It inhabits salt marshes and lowland and foothill areas of arid to semi-arid shrubland across a disjunct range that includes East Africa, Socotra the southwest coast of the Arabian Peninsula, the Nile Valley in Sudan and the Dead Sea depression. A noctural species reaching 20–22 cm (7.9–8.7 in) in length, it is known for its large eyes and beak, which help it hunt at night."
     ]
    },
    {
-    "h": "Description",
+    "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "The Nubian nightjar is 20–22 cm (7.9–8.7 in) long. It is a nocturnal species, known for its large eyes and beak, which help it hunt at night. The bird resembles the Moorish nightjar, but is smaller, has a shorter tail and blunt wings compared to the Moorish nightjar. Another characteristic feature is a red-brown band over the neck. The white wing spots are not further away from the wing tips than other types of nightjars."
+     "The species was first described in 1823 by Hinrich Lichtenstein, with the type locality being \"Nubia\", hence the specific name nubicus (modern Latin for \"Nubian\").",
+     "Three subspecies are widely recognized with some taxonomic authorities recognizing a fourth:",
+     "C. n. nubicus Lichtenstein, 1823 – the nominotypical subspecies; central Sudan",
+     "C. n. tamaricis Tristram, 1864 – Israel to Jordan, Yemen and southwestern Saudi Arabia; tamaricis is in reference to Tamarix",
+     "C. n. torridus Lort Phillips, 1898 –  central Ethiopia to Somalia, Kenya and northeastern Uganda; torridus is taken from Latin, meaning 'schorched, torrid, burnt'",
+     "C. n. jonesi Ogilvie-Grant & Forbes, 1899 – Socotra; not recognized as a valid subspecies by many authorities, including AviList; jonesi is an eponym honouring Morris Paterson Jones"
     ]
    },
    {
-    "h": "Nesting",
+    "h": "Description and behaviour",
     "level": 2,
     "paras": [
+     "The Nubian nightjar is 20–22 cm (7.9–8.7 in) long. It is a nocturnal species, known for its large eyes and beak, which help it hunt at night. The bird resembles the Moorish nightjar, but is smaller, has a shorter tail and blunt wings compared to the Moorish nightjar. Another characteristic feature is a red-brown band over the neck. The white wing spots are not further away from the wing tips than other types of nightjars.",
      "Like other nightjars, the Nubian nightjar nests on the ground. Its nests are clustered in small groups of 1 to 3. It is hypothesized to prefer to nest near agricultural areas for greater access to food."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "The Nubian nightjar has a disjunct range, being found in East Africa, the Nile Valley in Sudan, on the island of Socotra in the Indian Ocean, on the coast of Arabian Peninsula along the southern Red Sea and the Gulf of Aden, and in the Dead Sea depression.",
+     "It inhabits salt marshes and lowland and foothill areas of arid to semi-arid shrubland. It was classified as a least-concern species by its most recent IUCN Red List assessment in 2025."
     ]
    }
   ]
@@ -106,7 +120,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177677681/{size}.jpeg",
    "license": "cc-by",
-   "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY), uploaded by Jan Ebr &amp; Ivana Ebrová",
+   "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, bazı hakları saklıdır (CC BY), yükleyen: Jan Ebr &amp; Ivana Ebrová",
    "photo": 177677681
   }
  ]

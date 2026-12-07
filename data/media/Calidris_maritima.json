@@ -1,10 +1,10 @@
 {
  "sci": "Calidris maritima",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 3856,
   "name": "Calidris maritima",
-  "observations": 7349,
+  "observations": 7680,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Purple_sandpiper",
   "common": "Purple Sandpiper"
  },
@@ -24,6 +24,14 @@
    "obs": 64205778,
    "place": "Shelburne Bay, Shelburne, VT, USA",
    "date": "2020-11-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761006618/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Philip Rößler, some rights reserved (CC BY-NC)",
+   "obs": 413477563,
+   "place": "South Riverdale, Toronto, ON, Canada",
+   "date": "2026-11-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174807356/{size}.jpeg",
@@ -64,14 +72,6 @@
    "obs": 149508366,
    "place": "Lyngen, Rotsund, Troms, NO",
    "date": "2023-02-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/615768536/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Tyler Ekholm, some rights reserved (CC BY)",
-   "obs": 338581699,
-   "place": "Bristol, RI 02809, USA",
-   "date": "2026-01-08"
   }
  ],
  "wiki": {

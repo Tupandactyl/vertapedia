@@ -1,10 +1,10 @@
 {
  "sci": "Lophoceros camurus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 512159,
   "name": "Lophoceros camurus",
-  "observations": 101,
+  "observations": 104,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Red-billed_dwarf_hornbill",
   "common": "Red-billed Dwarf Hornbill"
  },
@@ -50,14 +50,6 @@
    "date": "2009-08-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/656446539/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Manuel Ruedi, some rights reserved (CC BY-NC)",
-   "obs": 359772120,
-   "place": "San-Pédro, Bas-Sassandra, Côte d'Ivoire",
-   "date": "2026-03-20"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180716028/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Jay Pruett, some rights reserved (CC BY)",
@@ -72,12 +64,20 @@
    "obs": 102646909,
    "place": "Jomoro, Ghana",
    "date": "2021-11-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/740129160/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Martin Kennewell, some rights reserved (CC BY-NC)",
+   "obs": 403132276,
+   "place": "Ipassa Makokou Strict NR, Ivindo, Gabon",
+   "date": "2025-09-25"
   }
  ],
  "wiki": {
   "title": "Red-billed dwarf hornbill",
   "url": "https://en.wikipedia.org/wiki/Red-billed_dwarf_hornbill",
-  "revision": 1361995256,
+  "revision": 1379674035,
   "sections": [
    {
     "h": null,

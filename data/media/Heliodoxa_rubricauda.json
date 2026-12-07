@@ -1,10 +1,10 @@
 {
  "sci": "Heliodoxa rubricauda",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 1434991,
   "name": "Heliodoxa rubricauda",
-  "observations": 1115,
+  "observations": 1194,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Brazilian_ruby",
   "common": "Brazilian Ruby"
  },
@@ -42,14 +42,6 @@
    "date": "2021-03-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29232904/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Karina Avila, some rights reserved (CC BY-NC)",
-   "obs": 19056263,
-   "place": "Resende - Estado de Río de Janeiro, Brasil",
-   "date": "2018-10-30"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609321479/{size}.jpg",
    "license": "cc0",
    "attribution": "no rights reserved",
@@ -58,18 +50,34 @@
    "date": "2026-01-18"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29232904/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Karina Avila, some rights reserved (CC BY-NC)",
+   "obs": 19056263,
+   "place": "Resende - Estado de Río de Janeiro, Brasil",
+   "date": "2018-10-30"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/571900677/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Bruce Taylor, some rights reserved (CC BY-NC)",
    "obs": 316533686,
    "place": "Parque Nacional do Itatiaia - Estrada do Parque Nacional, Km 8,5, Itatiaia - RJ, 27580-000, Brazil",
    "date": "2025-09-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/751938978/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Cicinho Martins, some rights reserved (CC BY-NC)",
+   "obs": 409009022,
+   "place": "Ubatuba - SP, 11680-000, Brasil",
+   "date": "2025-06-14"
   }
  ],
  "wiki": {
   "title": "Brazilian ruby",
   "url": "https://en.wikipedia.org/wiki/Brazilian_ruby",
-  "revision": 1363866756,
+  "revision": 1379250380,
   "sections": [
    {
     "h": null,

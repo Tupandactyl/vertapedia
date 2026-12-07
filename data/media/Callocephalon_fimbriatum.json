@@ -1,10 +1,10 @@
 {
  "sci": "Callocephalon fimbriatum",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 116842,
   "name": "Callocephalon fimbriatum",
-  "observations": 9590,
+  "observations": 10021,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Gang-gang_cockatoo",
   "common": "Gang-gang Cockatoo"
  },
@@ -34,20 +34,20 @@
    "date": "2023-09-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350106449/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Sockrosma, some rights reserved (CC BY)",
-   "obs": 198617491,
-   "place": "Victoria, AU",
-   "date": "2019-12-15"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336809884/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Garry French, some rights reserved (CC BY-NC)",
    "obs": 191922512,
    "place": "Victoria, AU",
    "date": "2023-11-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350106449/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Sockrosma, some rights reserved (CC BY)",
+   "obs": 198617491,
+   "place": "Victoria, AU",
+   "date": "2019-12-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254281289/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Gang-gang cockatoo",
   "url": "https://en.wikipedia.org/wiki/Gang-gang_cockatoo",
-  "revision": 1362475684,
+  "revision": 1379926937,
   "sections": [
    {
     "h": null,
@@ -140,22 +140,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/259067709/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) rodgerp, some rights reserved (CC BY-NC)",
-   "photo": 259067709
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/331312900/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Scott Brierley, some rights reserved (CC BY-NC), uploaded by Scott Brierley",
-   "photo": 331312900
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/268065433/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/261340134/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) lrathbone, some rights reserved (CC BY-NC)",
-   "photo": 268065433
+   "photo": 261340134
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/268064886/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) lrathbone, some rights reserved (CC BY-NC)",
+   "photo": 268064886
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253343406/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) hone, some rights reserved (CC BY-NC), uploaded by hone",
+   "photo": 253343406
   }
  ]
 }

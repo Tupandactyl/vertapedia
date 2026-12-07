@@ -1,10 +1,10 @@
 {
  "sci": "Gygis alba",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 4566,
   "name": "Gygis alba",
-  "observations": 210,
+  "observations": 212,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White_tern",
   "common": "Atlantic White-Tern"
  },
@@ -26,20 +26,20 @@
    "date": "2026-02-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166327053/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) João D'Andretta, some rights reserved (CC BY)",
-   "obs": 99736409,
-   "place": "Trilha Capim-Açu, Fernando de Noronha - PE, 53990-000, Brasil",
-   "date": "2021-10-25"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/582338368/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Lindolfo Souto, some rights reserved (CC BY)",
    "obs": 321958061,
    "place": "Fernando de Noronha - PE, Brasil",
    "date": "2018-08-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166327053/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) João D'Andretta, some rights reserved (CC BY)",
+   "obs": 99736409,
+   "place": "Trilha Capim-Açu, Fernando de Noronha - PE, 53990-000, Brasil",
+   "date": "2021-10-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/314162256/{size}.jpeg",
@@ -68,7 +68,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/418971978/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Anaïs Duhamel, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Julien Joseph, some rights reserved (CC BY-NC)",
    "obs": 235573169,
    "place": "Jamestown STHL 1ZZ, Sainte-Hélène",
    "date": "2024-08-11"
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "White tern",
   "url": "https://en.wikipedia.org/wiki/White_tern",
-  "revision": 1357579766,
+  "revision": 1381405163,
   "sections": [
    {
     "h": null,
@@ -92,20 +92,20 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462848233/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Nick Leggatt, bazı hakları saklıdır (CC BY-NC), yükleyen: Nick Leggatt",
+   "attribution": "(c) Nick Leggatt, some rights reserved (CC BY-NC), uploaded by Nick Leggatt",
    "photo": 462848233
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/615575491/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Darrell Parsons, some rights reserved (CC BY-NC), uploaded by Darrell Parsons",
+   "photo": 615575491
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/414090778/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) photo_bug, bazı hakları saklıdır (CC BY-NC)",
+   "attribution": "(c) photo_bug, some rights reserved (CC BY-NC)",
    "photo": 414090778
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/187548144/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nick Leggatt, bazı hakları saklıdır (CC BY-NC), yükleyen: Nick Leggatt",
-   "photo": 187548144
   }
  ]
 }

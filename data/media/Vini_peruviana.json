@@ -1,6 +1,6 @@
 {
  "sci": "Vini peruviana",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 19130,
   "name": "Vini peruviana",
@@ -34,6 +34,14 @@
    "date": "2023-10-28"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/400587965/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) tarredandfeathered, some rights reserved (CC BY-NC)",
+   "obs": 225910963,
+   "place": "Aitutaki, Cook Islands, CK",
+   "date": "2022-10-17"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31487061/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Eric Cleveland, some rights reserved (CC BY-NC)",
@@ -50,14 +58,6 @@
    "date": "2025-04-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109891071/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) desertnaturalist, some rights reserved (CC BY)",
-   "obs": 67936505,
-   "place": "Aitutaki, Cook Islands",
-   "date": "2016-06-26"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/627942012/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Quentin Paynter, some rights reserved (CC BY-NC)",
@@ -66,18 +66,18 @@
    "date": "2026-03-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/400587965/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) tarredandfeathered, some rights reserved (CC BY-NC)",
-   "obs": 225910963,
-   "place": "Aitutaki, Cook Islands, CK",
-   "date": "2022-10-17"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109891071/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) desertnaturalist, some rights reserved (CC BY)",
+   "obs": 67936505,
+   "place": "Aitutaki, Cook Islands",
+   "date": "2016-06-26"
   }
  ],
  "wiki": {
   "title": "Blue lorikeet",
   "url": "https://en.wikipedia.org/wiki/Blue_lorikeet",
-  "revision": 1378891639,
+  "revision": 1389127269,
   "sections": [
    {
     "h": null,

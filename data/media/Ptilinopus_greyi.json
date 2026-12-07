@@ -1,10 +1,10 @@
 {
  "sci": "Ptilinopus greyi",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 367492,
   "name": "Ptilinopus greyi",
-  "observations": 90,
+  "observations": 95,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Red-bellied_fruit_dove",
   "common": "Red-bellied Fruit Dove"
  },
@@ -50,14 +50,6 @@
    "date": "2025-10-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114701909/{size}.png",
-   "license": "cc-by-nc",
-   "attribution": "(c) Pierre-Louis Stenger, some rights reserved (CC BY-NC)",
-   "obs": 70543405,
-   "place": "Koumac, Nouvelle-Calédonie",
-   "date": "2020-11-29"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/133283375/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Pierre-Louis Stenger, some rights reserved (CC BY-NC)",
@@ -66,12 +58,20 @@
    "date": "2020-12-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/455492226/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114701909/{size}.png",
    "license": "cc-by-nc",
-   "attribution": "(c) A Emmerson, some rights reserved (CC BY-NC)",
-   "obs": 254312374,
-   "place": "Port Vila, Vanuatu",
-   "date": "2024-11-13"
+   "attribution": "(c) Pierre-Louis Stenger, some rights reserved (CC BY-NC)",
+   "obs": 70543405,
+   "place": "Koumac, Nouvelle-Calédonie",
+   "date": "2020-11-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449626090/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Dominik Maximilián Ramík, some rights reserved (CC BY)",
+   "obs": 251304891,
+   "place": null,
+   "date": "2024-11-05"
   }
  ],
  "wiki": {

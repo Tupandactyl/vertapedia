@@ -1,10 +1,10 @@
 {
  "sci": "Glaucidium brasilianum",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 19822,
   "name": "Glaucidium brasilianum",
-  "observations": 14143,
+  "observations": 14519,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Ferruginous_pygmy_owl",
   "common": "Ferruginous Pygmy-Owl"
  },
@@ -26,6 +26,30 @@
    "date": "2020-12-20"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/117723068/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) pedrohenriquetunes, some rights reserved (CC BY-NC)",
+   "obs": 72227993,
+   "place": "Nova Vista, Belo Horizonte - MG, Brasil",
+   "date": "2019-11-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/378405056/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) gs-1985, some rights reserved (CC BY-NC)",
+   "obs": 214102055,
+   "place": "Calle 19x40, Cholul, 97305 Cholul, Yuc., México",
+   "date": "2024-05-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/770374564/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Laura Magallanes, some rights reserved (CC BY-NC)",
+   "obs": 418157582,
+   "place": "37000 Departamento de Cerro Largo, Uruguay",
+   "date": "2026-12-01"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/416822783/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Pedro D. Yuit Mex, some rights reserved (CC BY-NC)",
@@ -42,42 +66,18 @@
    "date": "2023-02-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/117723068/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) pedrohenriquetunes, some rights reserved (CC BY-NC)",
-   "obs": 72227993,
-   "place": "Nova Vista, Belo Horizonte - MG, Brasil",
-   "date": "2019-11-24"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/56779244/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) jesuspalomera48, some rights reserved (CC BY-NC)",
    "obs": 35962322,
    "place": "Guachinango, Jal., México",
    "date": "2019-11-22"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/262355695/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Faby Galleta, some rights reserved (CC BY-NC)",
-   "obs": 152003013,
-   "place": "Reserva de La Biosfera El Cielo",
-   "date": "2023-03-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/210951621/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) joseluisblazquez, some rights reserved (CC BY-NC)",
-   "obs": 124457887,
-   "place": "Islas del Ibicuy, Entre Ríos, Argentina",
-   "date": "2022-06-27"
   }
  ],
  "wiki": {
   "title": "Ferruginous pygmy owl",
   "url": "https://en.wikipedia.org/wiki/Ferruginous_pygmy_owl",
-  "revision": 1369638908,
+  "revision": 1385138062,
   "sections": [
    {
     "h": null,
@@ -91,7 +91,7 @@
     "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "The ferruginous pygmy owl was formally described in 1788 by the German naturalist Johann Friedrich Gmelin in his revised and expanded edition of Carl Linnaeus's Systema Naturae. The species was originally assigned the binomial name Strix brasiliana, grouping it with other owls under the genus Strix. Although Gmelin did not directly cite it, his original description ultimately derived from the \"Caburé\", a small owl documented in 1648 by German naturalist Georg Marcgrave in his work Historia Naturalis Brasiliae. The ferruginous pygmy owl is currently classified alongside 28 other small owls in the genus Glaucidium, introduced in 1826 by German zoologist Friedrich Boie. The genus name derives from the Ancient Greek glaukidion, meaning \"little owl\" or \"owlet\", a diminutive of glaux , the Greek word for \"owl\".",
+     "The ferruginous pygmy owl was formally described in 1788 by the German naturalist Johann Friedrich Gmelin in his revised and expanded edition of Carl Linnaeus's Systema Naturae. The species was originally assigned the binomial name Strix brasiliana, grouping it with other owls under the genus Strix. Although Gmelin did not directly cite it, his original description ultimately derived from the \"Caburé\", a small owl documented in 1648 by German naturalist Georg Marcgrave in his work Historia Naturalis Brasiliae. The ferruginous pygmy owl is currently classified alongside 28 other small owls in the genus Glaucidium, introduced in 1826 by German zoologist Friedrich Boie. The genus name derives from the Ancient Greek glaukidion, meaning \"little owl\" or \"owlet\", a diminutive of glaux, the Greek word for \"owl\".",
      "Thirteen subspecies are recognized:",
      "G. b. cactorum Van Rossem, 1937 – south Arizona (USA) to Sonora to north Nayarit (west Mexico)",
      "G. b. intermedium Phillips, AR, 1966 – south Nayarit to Oaxaca (west Mexico)",

@@ -1,14 +1,22 @@
 {
  "sci": "Nystalus chacuru",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 1616,
   "name": "Nystalus chacuru",
-  "observations": 996,
+  "observations": 1050,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-eared_puffbird",
   "common": "White-eared Puffbird"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764628180/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Francisco V. Bezerra Neto, some rights reserved (CC BY-SA)",
+   "obs": 415268795,
+   "place": "Arinos - MG, 38680-000, Brasil",
+   "date": "2026-06-04"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/550053434/{size}.jpg",
    "license": "cc-by",
@@ -64,14 +72,6 @@
    "obs": 369550025,
    "place": "Rio Paranaíba - State of Minas Gerais, 38810-000, Brazil",
    "date": "2017-06-13"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/567889266/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Donald Davesne, some rights reserved (CC BY)",
-   "obs": 314417419,
-   "place": "Nobres - State of Mato Grosso, Brazil",
-   "date": "2025-08-03"
   }
  ],
  "wiki": {
@@ -125,22 +125,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/664084/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Dario Sanches, some rights reserved (CC BY-SA)",
-   "photo": 664084
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54672447/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Diogo Luiz, some rights reserved (CC BY), uploaded by Diogo Luiz",
-   "photo": 54672447
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/560251953/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Juliano Marques, some rights reserved (CC BY-NC), uploaded by Juliano Marques",
    "photo": 560251953
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/264846351/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Pedro Arthur, some rights reserved (CC BY-NC), uploaded by Pedro Arthur",
+   "photo": 264846351
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/664084/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Dario Sanches, some rights reserved (CC BY-SA)",
+   "photo": 664084
   }
  ]
 }

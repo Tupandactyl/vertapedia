@@ -1,14 +1,30 @@
 {
  "sci": "Chlorestes notata",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 72661,
   "name": "Chlorestes notata",
-  "observations": 777,
+  "observations": 841,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Blue-chinned_sapphire",
   "common": "Blue-chinned Sapphire"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180215781/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) eduardovieira17, some rights reserved (CC BY-NC)",
+   "obs": 107180278,
+   "place": "Lagoa dos Gatos - PE, Brasil",
+   "date": "2019-02-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30609481/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) ColinDJones, some rights reserved (CC BY-NC)",
+   "obs": 19853462,
+   "place": "Tunapuna/Piarco Regional Corporation, Trinidad and Tobago",
+   "date": "2018-12-11"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/475409939/{size}.jpeg",
    "license": "cc-by",
@@ -16,6 +32,14 @@
    "obs": 264737930,
    "place": "RPPN Pedra D'Antas - Fazenda Pedra D'Antas S/N Zona Rural - Lagoa dos Gatos, PE, 55450-000, Brasil",
    "date": "2025-03-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/435305114/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 244066867,
+   "place": "Santa Bárbara do Pará - PA, 68798-000, Brasil",
+   "date": "2024-09-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351484388/{size}.jpg",
@@ -26,22 +50,6 @@
    "date": "2024-02-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180215781/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) eduardovieira17, some rights reserved (CC BY-NC)",
-   "obs": 107180278,
-   "place": "Lagoa dos Gatos - PE, Brasil",
-   "date": "2019-02-09"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/467938524/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David McCorquodale, some rights reserved (CC BY-NC)",
-   "obs": 260554844,
-   "place": "Grande Riviere, Trinidad and Tobago",
-   "date": "2024-11-23"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/741707255/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Adam Westhorpe, some rights reserved (CC BY-NC)",
@@ -50,28 +58,20 @@
    "date": "2026-09-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/610421386/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/77471643/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) David J Barton, some rights reserved (CC BY-NC)",
-   "obs": 335962896,
-   "place": "88 Valley View, Maracas, St Joseph, Trinidad and, Tobago, Trinidad and Tobago",
-   "date": "2026-01-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/507566634/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) jefferson_silva, some rights reserved (CC BY-NC)",
-   "obs": 282511333,
-   "place": "Quebrangulo, AL, 57750-000, Brasil",
-   "date": "2020-12-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30609481/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) ColinDJones, some rights reserved (CC BY-NC)",
-   "obs": 19853462,
+   "attribution": "(c) Filipe J Ribeiro, some rights reserved (CC BY-NC)",
+   "obs": 48817016,
    "place": "Tunapuna/Piarco Regional Corporation, Trinidad and Tobago",
-   "date": "2018-12-11"
+   "date": "2018-03-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/467938524/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) David McCorquodale, some rights reserved (CC BY-NC)",
+   "obs": 260554844,
+   "place": "Grande Riviere, Trinidad and Tobago",
+   "date": "2024-11-23"
   }
  ],
  "wiki": {

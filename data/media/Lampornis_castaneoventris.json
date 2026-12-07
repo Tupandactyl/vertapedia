@@ -1,14 +1,22 @@
 {
  "sci": "Lampornis castaneoventris",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 5831,
   "name": "Lampornis castaneoventris",
-  "observations": 1677,
+  "observations": 1759,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-throated_mountaingem",
   "common": "White-throated Mountain-gem"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/392933867/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Dean Hester, some rights reserved (CC BY)",
+   "obs": 221861085,
+   "place": "KM 70, Ruta 2 Sur, San José, San Gerardo de Dota, 11703, Costa Rica",
+   "date": "2024-05-13"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1988784/{size}.jpg",
    "license": "cc-by-nc",
@@ -18,20 +26,20 @@
    "date": "2015-03-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/364985315/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) heidyshapiro, some rights reserved (CC BY-NC)",
-   "obs": 206361009,
-   "place": "Av. Las Nubes, Chiriquí, PA",
-   "date": "2024-03-30"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177471164/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC)",
    "obs": 105732848,
    "place": "San José Province, San Gerardo de Dota, Costa Rica",
    "date": "2022-01-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/364985315/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) heidyshapiro, some rights reserved (CC BY-NC)",
+   "obs": 206361009,
+   "place": "Av. Las Nubes, Chiriquí, PA",
+   "date": "2024-03-30"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170532941/{size}.jpeg",
@@ -50,34 +58,26 @@
    "date": "2018-02-24"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/763335594/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Em De Blas, some rights reserved (CC BY-NC)",
+   "obs": 414633080,
+   "place": "San José, CR",
+   "date": "2026-08-15"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/294565577/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Anthony Batista, some rights reserved (CC BY)",
    "obs": 169882237,
    "place": "VC9M+P97, Cerro Punta, Panamá",
    "date": "2023-06-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67866341/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Maya, some rights reserved (CC BY-NC)",
-   "obs": 42733561,
-   "place": "San Gerardo de Dota, San José Province, San Gerardo de Dota, 11703, Costa Rica",
-   "date": "2018-06-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/183635412/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Croftylock, some rights reserved (CC BY-NC)",
-   "obs": 109003669,
-   "place": "H5GX+MRX, San José Province, San Gerardo de Dota, Costa Rica",
-   "date": "2022-03-18"
   }
  ],
  "wiki": {
   "title": "White-throated mountaingem",
   "url": "https://en.wikipedia.org/wiki/White-throated_mountaingem",
-  "revision": 1346942474,
+  "revision": 1389765264,
   "sections": [
    {
     "h": null,

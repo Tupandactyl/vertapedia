@@ -1,10 +1,10 @@
 {
  "sci": "Campylopterus largipennis",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 6011,
   "name": "Campylopterus largipennis",
-  "observations": 628,
+  "observations": 675,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Grey-breasted_sabrewing",
   "common": "Gray-breasted Sabrewing"
  },
@@ -50,20 +50,28 @@
    "date": "2022-07-28"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/323884798/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Roxanne Lazarus, some rights reserved (CC BY-NC)",
+   "obs": 185451686,
+   "place": "Santarém - State of Pará, Brazil",
+   "date": "2023-09-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/639178393/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Liam Pentangelo, some rights reserved (CC BY-NC)",
+   "obs": 350360960,
+   "place": "San Martin, Peru",
+   "date": "2025-10-04"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/235305121/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Benoît Segerer, some rights reserved (CC BY-NC)",
    "obs": 137742863,
    "place": "Anex Baños Termales de San Mateo, Moyobamba 22000, Pérou",
    "date": "2022-06-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/630502083/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) yohan_simon, some rights reserved (CC BY-NC)",
-   "obs": 345931528,
-   "place": "Saül 97314, Guyane française",
-   "date": "2025-12-21"
   }
  ],
  "wiki": {
@@ -151,13 +159,13 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/330283176/{size}.jpeg",
    "license": "cc-by",
-   "attribution": "(c) Christoph Moning, some rights reserved (CC BY), uploaded by Christoph Moning",
+   "attribution": "(c) Christoph Moning, bazı hakları saklıdır (CC BY), yükleyen: Christoph Moning",
    "photo": 330283176
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/461272517/{size}.jpg",
    "license": "cc-by",
-   "attribution": "(c) Frank Dietze, some rights reserved (CC BY), uploaded by Frank Dietze",
+   "attribution": "(c) Frank Dietze, bazı hakları saklıdır (CC BY), yükleyen: Frank Dietze",
    "photo": 461272517
   }
  ]

@@ -1,10 +1,10 @@
 {
  "sci": "Amazona farinosa",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 19005,
   "name": "Amazona farinosa",
-  "observations": 3569,
+  "observations": 3737,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Southern_mealy_amazon",
   "common": "Mealy Amazon"
  },
@@ -26,6 +26,14 @@
    "date": "2021-12-09"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451164402/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Antonio Amaral, some rights reserved (CC BY-NC)",
+   "obs": 252073893,
+   "place": "São Paulo, BR",
+   "date": "2024-10-05"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/542518967/{size}.jpg",
    "license": "cc0",
    "attribution": "no rights reserved",
@@ -42,14 +50,6 @@
    "date": "2026-03-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/299505156/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) fabrice82, some rights reserved (CC BY-NC)",
-   "obs": 172521771,
-   "place": "Jalisco, MX",
-   "date": "2023-07-11"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/167127810/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) joescience1, some rights reserved (CC BY-NC)",
@@ -58,20 +58,20 @@
    "date": "2002-04-16"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/299505156/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) fabrice82, some rights reserved (CC BY-NC)",
+   "obs": 172521771,
+   "place": "Jalisco, MX",
+   "date": "2023-07-11"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/487667790/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Vitor C. Dias Gonçalves, some rights reserved (CC BY-NC)",
    "obs": 271129253,
    "place": "Espírito Santo, BR",
    "date": "2024-10-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112724916/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) niwkar, some rights reserved (CC BY-NC)",
-   "obs": 69469395,
-   "place": "Esmeraldas, EC",
-   "date": "2019-08-30"
   }
  ],
  "wiki": {

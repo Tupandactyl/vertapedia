@@ -1,10 +1,10 @@
 {
  "sci": "Ptilopsis granti",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 144592,
   "name": "Ptilopsis granti",
-  "observations": 444,
+  "observations": 477,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Southern_white-faced_owl",
   "common": "Southern White-faced Owl"
  },
@@ -34,20 +34,20 @@
    "date": "2021-06-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/436198776/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Alex Rebelo, some rights reserved (CC BY-NC)",
-   "obs": 244532683,
-   "place": "near Soyo, Angola",
-   "date": "2024-06-28"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253817776/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Pete Woodall, some rights reserved (CC BY-NC)",
    "obs": 147498667,
    "place": "Etosha NP, Oshikoto Region, Namibia",
    "date": "2015-07-31"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/436198776/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Alex Rebelo, some rights reserved (CC BY-NC)",
+   "obs": 244532683,
+   "place": "near Soyo, Angola",
+   "date": "2024-06-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249623930/{size}.jpeg",
@@ -66,12 +66,12 @@
    "date": "2025-06-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/269722176/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/224942354/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) rjdup, some rights reserved (CC BY-NC)",
-   "obs": 156005150,
-   "place": "Vainona, Harare, Zimbabwe",
-   "date": "2023-04-21"
+   "attribution": "(c) bnchapple, some rights reserved (CC BY-NC)",
+   "obs": 132117631,
+   "place": "Magadi, Kenya",
+   "date": "2022-08-06"
   }
  ],
  "wiki": {
@@ -126,22 +126,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/281388797/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/762737793/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Sascha Schumann, some rights reserved (CC BY-NC), uploaded by Sascha Schumann",
-   "photo": 281388797
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/322528072/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Marc Henrion, some rights reserved (CC BY-NC), uploaded by Marc Henrion",
-   "photo": 322528072
+   "attribution": "(c) alanvannorman, some rights reserved (CC BY-NC)",
+   "photo": 762737793
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/208698/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
    "photo": 208698
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66187120/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Chris Butler, some rights reserved (CC BY-NC), uploaded by Chris Butler",
+   "photo": 66187120
   }
  ]
 }

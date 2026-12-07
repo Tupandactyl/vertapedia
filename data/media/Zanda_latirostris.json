@@ -1,14 +1,22 @@
 {
  "sci": "Zanda latirostris",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 1432694,
   "name": "Zanda latirostris",
-  "observations": 2507,
+  "observations": 2662,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Carnaby's_black_cockatoo",
   "common": "Carnaby's Black Cockatoo"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/753136416/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Wayne and Pam Osborn, some rights reserved (CC BY-NC)",
+   "obs": 409590845,
+   "place": "Western Australia, AU",
+   "date": "2026-10-18"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180277150/{size}.jpeg",
    "license": "cc-by",
@@ -34,6 +42,22 @@
    "date": "2026-07-16"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/742655637/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sarah, some rights reserved (CC BY-NC)",
+   "obs": 404402764,
+   "place": "Australia",
+   "date": "2026-09-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/753136386/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Wayne and Pam Osborn, some rights reserved (CC BY-NC)",
+   "obs": 409590842,
+   "place": "Western Australia, AU",
+   "date": "2026-10-18"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/315916152/{size}.jpeg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) Michael Keogh, some rights reserved (CC BY-NC-SA)",
@@ -48,36 +72,12 @@
    "obs": 353320061,
    "place": "Western Australia, AU",
    "date": "2026-04-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/307760145/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Laura Keene, some rights reserved (CC BY-NC)",
-   "obs": 176985328,
-   "place": "Albany, AU-WA, AU",
-   "date": "2023-06-30"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604454664/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Keith Morris, some rights reserved (CC BY-NC)",
-   "obs": 332994717,
-   "place": "Western Australia, AU",
-   "date": "2020-02-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298786296/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Keith Morris, some rights reserved (CC BY-NC)",
-   "obs": 172137692,
-   "place": "Australia",
-   "date": "2023-07-10"
   }
  ],
  "wiki": {
   "title": "Carnaby's black cockatoo",
   "url": "https://en.wikipedia.org/wiki/Carnaby%27s_black_cockatoo",
-  "revision": 1378891965,
+  "revision": 1380254316,
   "sections": [
    {
     "h": null,

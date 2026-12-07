@@ -1,6 +1,6 @@
 {
  "sci": "Jubula lettii",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 20402,
   "name": "Jubula lettii",
@@ -89,10 +89,22 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345210483/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) bureaubenjamin, algunos derechos reservados (CC BY)",
+   "photo": 345210483
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/168084509/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) johnhartdrc, some rights reserved (CC BY-NC)",
+   "attribution": "(c) johnhartdrc, algunos derechos reservados (CC BY-NC)",
    "photo": 168084509
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459929314/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) helpcongolucie, algunos derechos reservados (CC BY-NC)",
+   "photo": 459929314
   }
  ]
 }

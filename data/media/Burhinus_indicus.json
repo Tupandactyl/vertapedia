@@ -1,21 +1,21 @@
 {
  "sci": "Burhinus indicus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 144482,
   "name": "Burhinus indicus",
-  "observations": 1188,
+  "observations": 1241,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Indian_stone-curlew",
   "common": "Indian Stone-curlew"
  },
  "photos": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/224995662/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/616385782/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Uday Agashe, some rights reserved (CC BY-NC)",
-   "obs": 132148335,
-   "place": "Shokhaliya",
-   "date": "2022-08-12"
+   "attribution": "(c) Swara Chandorkar, some rights reserved (CC BY-NC)",
+   "obs": 338895670,
+   "place": "Datta Nagar, GRCC+CMC, Kothrud, Gokhalenagar, Pune, Maharashtra 411016, India",
+   "date": "2026-02-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605407542/{size}.jpg",
@@ -26,12 +26,12 @@
    "date": "2026-01-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/616385782/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/224995662/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Swara Chandorkar, some rights reserved (CC BY-NC)",
-   "obs": 338895670,
-   "place": "Datta Nagar, GRCC+CMC, Kothrud, Gokhalenagar, Pune, Maharashtra 411016, India",
-   "date": "2026-02-15"
+   "attribution": "(c) Uday Agashe, some rights reserved (CC BY-NC)",
+   "obs": 132148335,
+   "place": "Shokhaliya",
+   "date": "2022-08-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/87250156/{size}.jpeg",
@@ -133,22 +133,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9032581/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Saurabh Agrawal, some rights reserved (CC BY-NC), uploaded by Saurabh Agrawal",
-   "photo": 9032581
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1912869/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Sumeet Moghe, some rights reserved (CC BY)",
-   "photo": 1912869
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/289452404/{size}.jpg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) Sergio Rivero Beneitez, some rights reserved (CC BY-NC-SA), uploaded by Sergio Rivero Beneitez",
    "photo": 289452404
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/551662641/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Malhaar Dhandha, some rights reserved (CC BY-NC), uploaded by Malhaar Dhandha",
+   "photo": 551662641
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/213846729/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Md. Imrul Kayes, some rights reserved (CC BY-NC), uploaded by Md. Imrul Kayes",
+   "photo": 213846729
   }
  ]
 }

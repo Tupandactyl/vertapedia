@@ -1,10 +1,10 @@
 {
  "sci": "Phoeniculus damarensis",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 20945,
   "name": "Phoeniculus damarensis",
-  "observations": 108,
+  "observations": 118,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Violet_wood_hoopoe",
   "common": "Violet Woodhoopoe"
  },
@@ -34,6 +34,14 @@
    "date": "2023-10-14"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/34638777/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Kiko Janneman, some rights reserved (CC BY-NC)",
+   "obs": 22366684,
+   "place": "Kilome, KE-MK, KE",
+   "date": "2019-04-10"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/527815699/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Tom Field, some rights reserved (CC BY)",
@@ -42,12 +50,12 @@
    "date": "2023-11-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/34638777/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/743151289/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Kiko Janneman, some rights reserved (CC BY-NC)",
-   "obs": 22366684,
-   "place": "Kilome, KE-MK, KE",
-   "date": "2019-04-10"
+   "attribution": "(c) Marc Cronje, some rights reserved (CC BY-NC)",
+   "obs": 404653019,
+   "place": "Kunene, NA",
+   "date": "2026-09-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350206038/{size}.jpeg",
@@ -64,20 +72,12 @@
    "obs": 247601289,
    "place": "Halali, Namibia",
    "date": "2024-09-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/728540826/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Marc Cronje, some rights reserved (CC BY-NC)",
-   "obs": 397230623,
-   "place": "Etosha National Park, Oshikoto, NA",
-   "date": "2026-09-04"
   }
  ],
  "wiki": {
   "title": "Violet wood hoopoe",
   "url": "https://en.wikipedia.org/wiki/Violet_wood_hoopoe",
-  "revision": 1340404496,
+  "revision": 1380575306,
   "sections": [
    {
     "h": null,
@@ -114,10 +114,10 @@
    "photo": 457801685
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31127619/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30013384/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Peter Erb, some rights reserved (CC BY-NC), uploaded by Peter Erb",
-   "photo": 31127619
+   "attribution": "(c) Russ Hoverman, some rights reserved (CC BY-NC), uploaded by Russ Hoverman",
+   "photo": 30013384
   }
  ]
 }

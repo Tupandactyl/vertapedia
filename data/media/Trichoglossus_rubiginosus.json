@@ -1,6 +1,6 @@
 {
  "sci": "Trichoglossus rubiginosus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 19117,
   "name": "Trichoglossus rubiginosus",
@@ -16,6 +16,14 @@
    "obs": 25652313,
    "place": "Pohnpei, FM",
    "date": "2019-04-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/614256861/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) uwkwaj, some rights reserved (CC BY-NC)",
+   "obs": 337847357,
+   "place": "Pohnpei, FM",
+   "date": "2012-04-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/39734376/{size}.jpeg",
@@ -64,14 +72,6 @@
    "obs": 347166877,
    "place": "Pohnpei, FM",
    "date": "2026-04-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/564497354/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Pierre de Chabannes, some rights reserved (CC BY-NC)",
-   "obs": 312639378,
-   "place": "Pohnpei, FM",
-   "date": "2023-12-19"
   }
  ],
  "wiki": {
@@ -111,22 +111,22 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/614256861/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) uwkwaj, some rights reserved (CC BY-NC), uploaded by uwkwaj",
+   "photo": 614256861
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/564497571/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Pierre de Chabannes, some rights reserved (CC BY-NC), uploaded by Pierre de Chabannes",
+   "photo": 564497571
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/39755837/{size}.jpeg",
    "license": "cc-by-sa",
    "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA), uploaded by Thibaud Aronson",
    "photo": 39755837
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387862634/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Peter, some rights reserved (CC BY-SA)",
-   "photo": 387862634
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/39734376/{size}.jpeg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA), uploaded by Thibaud Aronson",
-   "photo": 39734376
   }
  ]
 }

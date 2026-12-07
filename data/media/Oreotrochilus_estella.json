@@ -1,10 +1,10 @@
 {
  "sci": "Oreotrochilus estella",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 979840,
   "name": "Oreotrochilus estella",
-  "observations": 311,
+  "observations": 324,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Andean_hillstar",
   "common": "Andean Hillstar"
  },
@@ -42,6 +42,14 @@
    "date": "2020-05-26"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/355998360/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Marisel Morales, some rights reserved (CC BY-NC)",
+   "obs": 201650850,
+   "place": "Santa Ana, Jujuy, Argentina",
+   "date": "2021-12-18"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/528004662/{size}.jpg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) Yerko Lloncon, some rights reserved (CC BY-NC-SA)",
@@ -58,14 +66,6 @@
    "date": "2023-04-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/355998360/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Marisel Morales, some rights reserved (CC BY-NC)",
-   "obs": 201650850,
-   "place": "Santa Ana, Jujuy, Argentina",
-   "date": "2021-12-18"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629421795/{size}.jpg",
    "license": "cc0",
    "attribution": "no rights reserved",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Andean hillstar",
   "url": "https://en.wikipedia.org/wiki/Andean_hillstar",
-  "revision": 1314498229,
+  "revision": 1388679573,
   "sections": [
    {
     "h": null,
@@ -87,10 +87,14 @@
     ]
    },
    {
-    "h": "Taxonomy and systematics",
+    "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "The Andean hillstar as known in 2022 has two subspecies, the nominate O. e. estella and O. e. bolivianus. Subspecies bolivianus has been variously treated as a separate species and as indistinguishable from the nominate and therefore not a subspecies; these treatments have not been accepted by current taxomomies. Until 2019 what is now the green-headed hillstar (O. stolzmanni) was considered a third subspecies of the Andean. The white-sided hillstar (O. leucopleurus) has been suggested as another subspecies of the Andean rather than a full species but that treatment has also not been accepted."
+     "The Andean hillstar was formally described in 1839 by the French naturalist Alcide d'Orbigny based on a specimens that he had collected in La Paz and Potosí, Bolivia. He coined the binomial name Trochilus estella where the specific epithet is thought to refer to Estelle-Marie Dessalines d’Orbigny (1800-1893), d’Orbigny's elder sister. The Andean hillstar is now one of seven species placed in the genus Oreotrochilus that was introduced in 1847 by the English ornithologist John Gould.",
+     "Two subspecies are recognised:",
+     "O. e. estella (d'Orbigny, 1839) – Andes of southwestern Peru to western Bolivia, northern Chile, and northwestern Argentina",
+     "O. e. bolivianus Boucard, 1893 – Andes of central Bolivia (Cochabamba)",
+     "Subspecies bolivianus has been variously treated as a separate species and as indistinguishable from the nominate and therefore not a subspecies; these treatments have not been accepted by current taxomomies. Until 2019 what is now the green-headed hillstar (O. stolzmanni) was considered a third subspecies of the Andean. The white-sided hillstar (O. leucopleurus) has been suggested as another subspecies of the Andean rather than a full species but that treatment has also not been accepted."
     ]
    },
    {
@@ -160,19 +164,19 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59629809/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Adrian Braidotti, einige Rechte vorbehalten (CC BY-NC), hochgeladen von Adrian Braidotti",
+   "attribution": "(c) Adrian Braidotti, some rights reserved (CC BY-NC), uploaded by Adrian Braidotti",
    "photo": 59629809
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/113726717/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) javatru, einige Rechte vorbehalten (CC BY-NC), hochgeladen von javatru",
+   "attribution": "(c) javatru, some rights reserved (CC BY-NC), uploaded by javatru",
    "photo": 113726717
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/467714102/{size}.jpg",
    "license": "cc-by",
-   "attribution": "(c) Gonzalo Martinez, einige Rechte vorbehalten (CC BY), hochgeladen von Gonzalo Martinez",
+   "attribution": "(c) Gonzalo Martinez, some rights reserved (CC BY), uploaded by Gonzalo Martinez",
    "photo": 467714102
   }
  ]

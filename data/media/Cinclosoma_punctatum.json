@@ -1,10 +1,10 @@
 {
  "sci": "Cinclosoma punctatum",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 8244,
   "name": "Cinclosoma punctatum",
-  "observations": 416,
+  "observations": 426,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Spotted_quail-thrush",
   "common": "Spotted Quailthrush"
  },
@@ -18,36 +18,20 @@
    "date": "2018-07-21"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/517120579/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Indra Bone, some rights reserved (CC BY-NC)",
+   "obs": 287593060,
+   "place": "Lake Eildon National Park, Jamieson, VIC, AU",
+   "date": "2025-06-06"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/545734152/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Chris Lindorff, some rights reserved (CC BY-NC)",
    "obs": 302806339,
    "place": "Brisbane Ranges and Steiglitz Area, VIC AU",
    "date": "2025-08-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/445535839/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Indra Bone, some rights reserved (CC BY-NC)",
-   "obs": 249258174,
-   "place": "Victoria, AU",
-   "date": "2024-10-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/188973068/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Sharon Pearson, some rights reserved (CC BY-NC)",
-   "obs": 111907844,
-   "place": "Wamban NSW 2537, Australia",
-   "date": "2022-04-18"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/413724085/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) matthewlh, some rights reserved (CC BY-NC)",
-   "obs": 232841653,
-   "place": "Wilsons Valley NSW, Australia",
-   "date": "2024-07-31"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/291393237/{size}.jpg",
@@ -58,6 +42,14 @@
    "date": "2015-02-27"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/188973068/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sharon Pearson, some rights reserved (CC BY-NC)",
+   "obs": 111907844,
+   "place": "Wamban NSW 2537, Australia",
+   "date": "2022-04-18"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568770102/{size}.jpg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) jimchurches, some rights reserved (CC BY-NC-SA)",
@@ -66,12 +58,20 @@
    "date": "2025-09-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/265159203/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/413724085/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Irene Proebsting, some rights reserved (CC BY-NC)",
-   "obs": 153518389,
-   "place": "Neerim East VIC 3831, Australia",
-   "date": "2023-04-04"
+   "attribution": "(c) matthewlh, some rights reserved (CC BY-NC)",
+   "obs": 232841653,
+   "place": "Wilsons Valley NSW, Australia",
+   "date": "2024-07-31"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/223342165/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Warren Tomlinson, some rights reserved (CC BY-NC)",
+   "obs": 131259252,
+   "place": "Victoria, AU",
+   "date": "2022-08-17"
   }
  ],
  "wiki": {

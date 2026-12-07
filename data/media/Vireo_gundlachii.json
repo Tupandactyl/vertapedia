@@ -1,10 +1,10 @@
 {
  "sci": "Vireo gundlachii",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 17390,
   "name": "Vireo gundlachii",
-  "observations": 193,
+  "observations": 197,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Cuban_vireo",
   "common": "Cuban Vireo"
  },
@@ -42,12 +42,12 @@
    "date": "2016-04-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/332252657/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/400887218/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Alexis Felipe, some rights reserved (CC BY-NC)",
-   "obs": 189632831,
-   "place": "Provincia de Santiago de Cuba, CU",
-   "date": "2023-10-28"
+   "attribution": "(c) david nelson, some rights reserved (CC BY-NC)",
+   "obs": 226068799,
+   "place": "Cienaga de Zapata, Cuba",
+   "date": "2023-01-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29917645/{size}.jpg",
@@ -66,12 +66,12 @@
    "date": "2020-09-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/400887218/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/332252657/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) david nelson, some rights reserved (CC BY-NC)",
-   "obs": 226068799,
-   "place": "Cienaga de Zapata, Cuba",
-   "date": "2023-01-25"
+   "attribution": "(c) Alexis Felipe, some rights reserved (CC BY-NC)",
+   "obs": 189632831,
+   "place": "Provincia de Santiago de Cuba, CU",
+   "date": "2023-10-28"
   }
  ],
  "wiki": {
@@ -162,5 +162,24 @@
    }
   ]
  },
- "curated": []
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249931610/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) rubenbc, some rights reserved (CC BY-NC)",
+   "photo": 249931610
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/631592904/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Tony Doty, some rights reserved (CC BY-NC), uploaded by Tony Doty",
+   "photo": 631592904
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/400887218/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) david nelson, some rights reserved (CC BY-NC), uploaded by david nelson",
+   "photo": 400887218
+  }
+ ]
 }

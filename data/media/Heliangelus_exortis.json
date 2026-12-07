@@ -1,10 +1,10 @@
 {
  "sci": "Heliangelus exortis",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 6199,
   "name": "Heliangelus exortis",
-  "observations": 1666,
+  "observations": 1743,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Tourmaline_sunangel",
   "common": "Tourmaline Sunangel"
  },
@@ -50,20 +50,20 @@
    "date": "2020-09-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/218247348/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) John Christensen, some rights reserved (CC BY-NC)",
-   "obs": 128490827,
-   "place": "Guango Lodge, Papallacta, Ecuador",
-   "date": "2021-09-18"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59238386/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Ben Tsai蔡維哲, some rights reserved (CC BY-NC)",
    "obs": 37374441,
    "place": "Guango lodge, Ecuador",
    "date": "2016-09-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/218247348/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) John Christensen, some rights reserved (CC BY-NC)",
+   "obs": 128490827,
+   "place": "Guango Lodge, Papallacta, Ecuador",
+   "date": "2021-09-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/192558761/{size}.jpeg",
@@ -164,8 +164,8 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/107864353/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Khristian Venegas Valencia, some rights reserved (CC BY-NC), uploaded by Khristian Venegas Valencia",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Khristian Venegas Valencia, some rights reserved (CC BY-NC-SA), uploaded by Khristian Venegas Valencia",
    "photo": 107864353
   }
  ]

@@ -1,10 +1,10 @@
 {
  "sci": "Aramides cajaneus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 513889,
   "name": "Aramides cajaneus",
-  "observations": 7601,
+  "observations": 7938,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Grey-necked_wood_rail",
   "common": "Gray-cowled Wood-Rail"
  },
@@ -26,20 +26,20 @@
    "date": "2025-07-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/664794983/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Maria Victória | Zootecnista, some rights reserved (CC BY-NC)",
-   "obs": 364166021,
-   "place": "Av. Central, 1111, Nossa Sra. do Socorro - SE, 49160-000, Brazil - Piabeta, Nossa Sra. do Socorro - SE, Brasil",
-   "date": "2026-05-23"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/525708855/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) thaven, some rights reserved (CC BY-NC)",
    "obs": 292122580,
    "place": "Tambopata, PE-MD, PE",
    "date": "2025-06-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/664794983/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Maria, some rights reserved (CC BY-NC)",
+   "obs": 364166021,
+   "place": "Av. Central, 1111, Nossa Sra. do Socorro - SE, 49160-000, Brazil - Piabeta, Nossa Sra. do Socorro - SE, Brasil",
+   "date": "2026-05-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/524171553/{size}.jpg",
@@ -50,14 +50,6 @@
    "date": "2025-06-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/230656770/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
-   "obs": 135252627,
-   "place": "Ibagué, Tolima, Kolumbien",
-   "date": "2022-09-01"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/534485293/{size}.jpg",
    "license": "cc0",
    "attribution": "no rights reserved",
@@ -66,18 +58,26 @@
    "date": "2025-07-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/217244295/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/230656770/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+   "obs": 135252627,
+   "place": "Ibagué, Tolima, Kolumbien",
+   "date": "2022-09-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767455927/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Nazareno, some rights reserved (CC BY-NC)",
-   "obs": 127929102,
-   "place": "San Lorenzo, Salta, Argentina",
-   "date": "2022-07-25"
+   "attribution": "(c) Marc Henrion, some rights reserved (CC BY-NC)",
+   "obs": 416696703,
+   "place": "Rua John Kennedy, Rio de Janeiro, RJ, BR",
+   "date": "2026-11-24"
   }
  ],
  "wiki": {
   "title": "Grey-cowled wood rail",
   "url": "https://en.wikipedia.org/wiki/Grey-cowled_wood_rail",
-  "revision": 1369232197,
+  "revision": 1380683106,
   "sections": [
    {
     "h": null,
@@ -179,6 +179,12 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/455464195/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) eduardovieira17, some rights reserved (CC BY-NC), uploaded by eduardovieira17",
+   "photo": 455464195
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9869836/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
@@ -189,12 +195,6 @@
    "license": "cc-by-nc",
    "attribution": "(c) Brian Henderson, some rights reserved (CC BY-NC)",
    "photo": 5425009
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/230656770/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Christoph Moning, some rights reserved (CC BY), uploaded by Christoph Moning",
-   "photo": 230656770
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "sci": "Macropygia timorlaoensis",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 509115,
   "name": "Macropygia timorlaoensis",
@@ -12,7 +12,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446725976/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) kenny_well, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Martin Kennewell, some rights reserved (CC BY-NC)",
    "obs": 249855579,
    "place": "Yamdena, Tanimbar Islands, Maluku, Indonesia",
    "date": "2024-10-07"
@@ -34,14 +34,6 @@
    "date": "2023-10-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/337787562/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 192423872,
-   "place": "Tanimbar Islands, Maluku, Indonesia",
-   "date": "2022-10-24"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/595513059/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) John Sterling, some rights reserved (CC BY-NC)",
@@ -50,9 +42,17 @@
    "date": "2025-11-27"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/337787562/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 192423872,
+   "place": "Tanimbar Islands, Maluku, Indonesia",
+   "date": "2022-10-24"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446725973/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) kenny_well, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Martin Kennewell, some rights reserved (CC BY-NC)",
    "obs": 249855578,
    "place": "Yamdena, Tanimbar Islands, Maluku, Indonesia",
    "date": "2024-10-07"
@@ -61,7 +61,7 @@
  "wiki": {
   "title": "Tanimbar cuckoo-dove",
   "url": "https://en.wikipedia.org/wiki/Tanimbar_cuckoo-dove",
-  "revision": 1335838850,
+  "revision": 1388789244,
   "sections": [
    {
     "h": null,
@@ -77,7 +77,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180766710/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Mehd Halaouate, osa oikeuksista pidätetään (CC BY-NC), lähettänyt Mehd Halaouate",
+   "attribution": "(c) Mehd Halaouate, some rights reserved (CC BY-NC), uploaded by Mehd Halaouate",
    "photo": 180766710
   }
  ]

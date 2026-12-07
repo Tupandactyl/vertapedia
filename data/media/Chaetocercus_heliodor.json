@@ -1,14 +1,22 @@
 {
  "sci": "Chaetocercus heliodor",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 6182,
   "name": "Chaetocercus heliodor",
-  "observations": 487,
+  "observations": 526,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Gorgeted_woodstar",
   "common": "Gorgeted Woodstar"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/747486886/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) sabinaphilippe, some rights reserved (CC BY-NC)",
+   "obs": 406815610,
+   "place": "G4JM+4Q9, Ruta Panamericana, Tena, Équateur",
+   "date": "2026-05-29"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/183247472/{size}.jpeg",
    "license": "cc-by-nc",
@@ -42,36 +50,28 @@
    "date": "2021-02-22"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/765004697/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Bob McCall, some rights reserved (CC BY-NC)",
+   "obs": 415460900,
+   "place": "La Vida Del Kinde; P765+W42, Díaz de Pineda, Ecuador",
+   "date": "2026-11-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/765014122/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Bob McCall, some rights reserved (CC BY-NC)",
+   "obs": 415460914,
+   "place": "La Vida Del Kinde; P765+W42, Díaz de Pineda, Ecuador",
+   "date": "2026-11-10"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/46330868/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Omar Javier López Gómez, some rights reserved (CC BY-NC)",
    "obs": 29679726,
    "place": "Unnamed Road,Mundonuevo, Mundo Nuevo, La Calera, Cundinamarca, Colombia",
    "date": "2019-07-13"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/78690982/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Roberto Chavarro Chávarro, some rights reserved (CC BY-NC)",
-   "obs": 49568636,
-   "place": "Arcabuco, Boyacá, Colombia",
-   "date": "2019-10-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/718760829/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Sergio Rivero Beneitez, some rights reserved (CC BY-NC-SA)",
-   "obs": 392219061,
-   "place": "Santo Domingo 5131, Mérida, Venezuela",
-   "date": "2026-07-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/228065528/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David Monroy R, some rights reserved (CC BY-NC)",
-   "obs": 133856693,
-   "place": "La Drymophila Nature Reserve, Acevedo, Huila, Colombia",
-   "date": "2022-04-10"
   }
  ],
  "wiki": {

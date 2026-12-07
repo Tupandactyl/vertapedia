@@ -1,10 +1,10 @@
 {
  "sci": "Campylopterus diamantinensis",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 1289206,
   "name": "Campylopterus diamantinensis",
-  "observations": 12,
+  "observations": 13,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Diamantina_sabrewing",
   "common": "Diamantina Sabrewing"
  },
@@ -32,6 +32,14 @@
    "obs": 365027987,
    "place": "Lapinha Da Serra - Santana do Riacho, MG, 35845-000, Brazil",
    "date": "2026-05-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/755082475/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Leandro Rezende, some rights reserved (CC BY-NC)",
+   "obs": 410548154,
+   "place": "Gouveia, MG, BR",
+   "date": "2026-10-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/503582513/{size}.jpg",
@@ -64,14 +72,6 @@
    "obs": 256043697,
    "place": "BZ - Catas Altas - State of Minas Gerais, Brazil",
    "date": "2024-09-30"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607655835/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC)",
-   "obs": 334593266,
-   "place": "Santana do Riacho - State of Minas Gerais, 35845-000, Brazil",
-   "date": "2024-08-09"
   }
  ],
  "wiki": {
@@ -153,13 +153,13 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458969149/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Chris G Earley, osa oikeuksista pidätetään (CC BY-NC), lähettänyt Chris G Earley",
+   "attribution": "(c) Chris G Earley, bazı hakları saklıdır (CC BY-NC), yükleyen: Chris G Earley",
    "photo": 458969149
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/233219885/{size}.jpeg",
    "license": "cc-by",
-   "attribution": "(c) Nathan Ruser, osa oikeuksista pidätetään (CC BY), lähettänyt Nathan Ruser",
+   "attribution": "(c) Nathan Ruser, bazı hakları saklıdır (CC BY), yükleyen: Nathan Ruser",
    "photo": 233219885
   }
  ]

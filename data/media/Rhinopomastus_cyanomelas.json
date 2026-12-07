@@ -1,10 +1,10 @@
 {
  "sci": "Rhinopomastus cyanomelas",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 20964,
   "name": "Rhinopomastus cyanomelas",
-  "observations": 1017,
+  "observations": 1064,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Common_scimitarbill",
   "common": "Common Scimitarbill"
  },
@@ -24,6 +24,14 @@
    "obs": 103600910,
    "place": "Benede Oranje, South Africa",
    "date": "2005-03-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766174779/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) linkie, some rights reserved (CC BY)",
+   "obs": 416061699,
+   "place": "ZF Mgcawu District Municipality, South Africa",
+   "date": "2026-08-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/152184301/{size}.jpg",
@@ -64,14 +72,6 @@
    "obs": 96754455,
    "place": "Namutoni, Namibia",
    "date": "2013-05-13"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/621450383/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) titi-uu, some rights reserved (CC BY-NC)",
-   "obs": 341378268,
-   "place": "Mida, Mida creek, Watamu, Kenia",
-   "date": "2026-02-26"
   }
  ],
  "wiki": {
@@ -98,10 +98,10 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15203941/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15203929/{size}.jpg",
    "license": "cc-by-sa",
    "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA), uploaded by Tony Rebelo",
-   "photo": 15203941
+   "photo": 15203929
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/34140169/{size}.jpeg",

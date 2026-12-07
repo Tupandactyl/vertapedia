@@ -1,10 +1,10 @@
 {
  "sci": "Anous tenuirostris",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 4538,
   "name": "Anous tenuirostris",
-  "observations": 337,
+  "observations": 364,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Lesser_noddy",
   "common": "Lesser Noddy"
  },
@@ -16,6 +16,14 @@
    "obs": 64795970,
    "place": "Frigate Island, Seychelles, SC",
    "date": "2020-11-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459282406/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) max_hof_mann, some rights reserved (CC BY-NC)",
+   "obs": 256196487,
+   "place": "Grand'Anse Praslin, SC",
+   "date": "2024-08-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347917015/{size}.jpeg",
@@ -50,51 +58,41 @@
    "date": "2022-07-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/653376316/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/322068959/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) whiffen31, some rights reserved (CC BY-NC)",
-   "obs": 358179922,
-   "place": "Seychelles, SC",
-   "date": "2026-05-04"
+   "attribution": "(c) Алексей Соломахов, some rights reserved (CC BY-NC)",
+   "obs": 184500323,
+   "place": "Cousin, Сейшельские Острова, SC",
+   "date": "2023-09-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/428753302/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180527764/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Tatiana Svidskaia, some rights reserved (CC BY-NC)",
-   "obs": 240641525,
-   "place": "Baa Atoll, Maldives",
-   "date": "2024-08-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20780442/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Selvaganesh K, some rights reserved (CC BY-NC)",
-   "obs": 14041766,
-   "place": "Pulicat, Tamil Nadu, India",
-   "date": "2018-06-16"
+   "attribution": "(c) kenbehrens, some rights reserved (CC BY-NC)",
+   "obs": 107224726,
+   "place": "Grand'Anse Praslin, SC",
+   "date": "2022-02-21"
   }
  ],
  "wiki": {
   "title": "Lesser noddy",
   "url": "https://en.wikipedia.org/wiki/Lesser_noddy",
-  "revision": 1314917547,
+  "revision": 1389673719,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The lesser noddy (Anous tenuirostris), also known as the sooty noddy, is a seabird in the family Laridae. It is found near the coastlines of Comoros, Kenya, India, Maldives, Mauritius, Seychelles, Somalia, Sri Lanka and United Arab Emirates.",
-     "The lesser noddy was at one time considered as a subspecies of the black noddy (Anous minutus). The close relationship between the two species was confirmed by a molecular phylogenetic study published in 2016."
+     "The lesser noddy (Anous tenuirostris), also known as the sooty noddy, is a species of seabird in the family Laridae that is found on and near coasts of the Indian Ocean. It is a brownish black and measuring at 30–34 cm (12–13 in) in length and 97–120 g (3.4–4.2 oz) in weight."
     ]
    },
    {
-    "h": "Taxonomy",
+    "h": "Systematics",
     "level": 2,
     "paras": [
-     "The first formal description of the lesser noddy was by the Dutch zoologist Coenraad Jacob Temminck in 1823 under the binomial name Sterna tenuirostris. The genus Anous was introduced by the English naturalist James Francis Stephens in 1826. Anous is Ancient Greek for \"stupid\" or \"foolish\". The specific name tenuirostris is from the Latin tenuis for \"slender\" and -rostris \"-billed\".",
-     "There are two subspecies:",
-     "A. t. tenuirostris (Temminck, 1823) - islands of the west & north Indian Ocean",
-     "A. t. melanops Gould, 1846 - Houtman Abrolhos Islands (Western Australia)"
+     "The lesser noddy was first described by the Dutch zoologist Coenraad Jacob Temminck in 1823, then as a member of the genus Sterna, having subsequently been moved to Anous. Temminck in error gave the type locality as Senegal; Gregory Mathews substituted this for the Seychelles in 1912. The specific name tenuirostris is from the Latin tenuis, tenue 'slender' and -rostris '-billed'.",
+     "There are two subspecies: the nominate A. t. tenuirostris and A. t. melanops, the latter first described by John Gould in 1846, with the type locality being the Houtman Abrolhos Islands of Western Australia; the specific name melanops is from the Greek melas, melanos 'black' and ōps, ōpos '-faced'.",
+     "The lesser noddy was at one time considered as a subspecies of the black noddy (Anous minutus). The close relationship between the two species was confirmed by a molecular phylogenetic study published in 2016."
     ]
    },
    {
@@ -109,6 +107,13 @@
     "level": 2,
     "paras": [
      "Giant tortoises have been observed to hunt the bird on Fregate Island in the Seychelles."
+    ]
+   },
+   {
+    "h": "Distribution",
+    "level": 2,
+    "paras": [
+     "It is found on and near coasts of the Indian Ocean, with breeding sites found in Mauritius, Réunion, the British Indian Ocean Territory, the Maldives and Houtman Abrolhos Islands of Western Australia and the Australian external territory of the Ashmore and Cartier Islands; A. t melanops standing for the Australian populations, and A. t. tenuirostris for the rest."
     ]
    }
   ]

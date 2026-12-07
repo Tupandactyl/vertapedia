@@ -1,14 +1,22 @@
 {
  "sci": "Chrysuronia leucogaster",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 1289640,
   "name": "Chrysuronia leucogaster",
-  "observations": 665,
+  "observations": 708,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Plain-bellied_emerald",
   "common": "Plain-bellied Emerald"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/62419640/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) eduardovieira17, some rights reserved (CC BY-NC)",
+   "obs": 39351620,
+   "place": "Riacho Doce, Maceió - AL, Brasil",
+   "date": "2020-02-28"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179163246/{size}.jpg",
    "license": "cc-by-nc",
@@ -18,20 +26,12 @@
    "date": "2017-08-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/521376577/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766119398/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) eduardovieira17, some rights reserved (CC BY-NC)",
-   "obs": 92413325,
-   "place": "Alto de São Marcos, Barra de São Miguel - AL, 57180-000, Brasil",
-   "date": "2019-09-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/411950052/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Lucas Tavares, some rights reserved (CC BY-NC)",
-   "obs": 231911329,
-   "place": "Lagoa Sapiranga (Coité), Fortaleza - CE, Brasil",
-   "date": "2020-06-21"
+   "attribution": "(c) Marlos Menêzes, some rights reserved (CC BY-NC)",
+   "obs": 416028722,
+   "place": "ESEC Caetés - PE-018, 24 - Caetés I, Abreu e Lima - PE, Brasil",
+   "date": "2023-04-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/100437278/{size}.jpeg",
@@ -42,12 +42,12 @@
    "date": "2014-09-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179607483/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/411950052/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Célio Moura Neto, some rights reserved (CC BY-NC)",
-   "obs": 106861180,
-   "place": "Av. Dr. Silas Munguba, 1700 - Itaperi, Fortaleza - CE, 60714-903, Brasil",
-   "date": "2021-09-17"
+   "attribution": "(c) Lucas Tavares, some rights reserved (CC BY-NC)",
+   "obs": 231911329,
+   "place": "Lagoa Sapiranga (Coité), Fortaleza - CE, Brasil",
+   "date": "2020-06-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/640829124/{size}.jpg",
@@ -58,26 +58,26 @@
    "date": "2012-02-17"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179607483/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Célio Moura Neto, some rights reserved (CC BY-NC)",
+   "obs": 106861180,
+   "place": "Av. Dr. Silas Munguba, 1700 - Itaperi, Fortaleza - CE, 60714-903, Brasil",
+   "date": "2021-09-17"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255524421/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Willianderson Lima, some rights reserved (CC BY-NC)",
    "obs": 148387935,
    "place": "Rio Grande do Norte, BR",
    "date": "2021-04-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/279506239/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Salomão Janderson Ferreira Bispo, some rights reserved (CC BY)",
-   "obs": 161696010,
-   "place": "Graça - CE, Brasil",
-   "date": "2023-05-13"
   }
  ],
  "wiki": {
   "title": "Plain-bellied emerald",
   "url": "https://en.wikipedia.org/wiki/Plain-bellied_emerald",
-  "revision": 1330796932,
+  "revision": 1379926222,
   "sections": [
    {
     "h": null,
@@ -157,10 +157,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/521376577/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766119398/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) eduardovieira17, some rights reserved (CC BY-NC), uploaded by eduardovieira17",
-   "photo": 521376577
+   "attribution": "(c) Marlos Menêzes, some rights reserved (CC BY-NC), uploaded by Marlos Menêzes",
+   "photo": 766119398
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/200671551/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) João Abraão, some rights reserved (CC BY-NC), uploaded by João Abraão",
+   "photo": 200671551
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/714633028/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) André Adeodato, some rights reserved (CC BY-NC), uploaded by André Adeodato",
+   "photo": 714633028
   }
  ]
 }

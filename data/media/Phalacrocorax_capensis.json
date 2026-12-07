@@ -1,22 +1,14 @@
 {
  "sci": "Phalacrocorax capensis",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 4287,
   "name": "Phalacrocorax capensis",
-  "observations": 3418,
+  "observations": 3581,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Cape_cormorant",
   "common": "Cape Cormorant"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/427735833/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Adele SL, some rights reserved (CC BY)",
-   "obs": 240113405,
-   "place": "West Coast, ZA-WC, ZA",
-   "date": "2024-08-26"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451550077/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,12 +18,12 @@
    "date": "2024-11-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/93091453/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/427735833/{size}.jpeg",
    "license": "cc-by",
-   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
-   "obs": 58314946,
-   "place": "Western Cape, ZA",
-   "date": "2011-11-06"
+   "attribution": "(c) Adele SL, some rights reserved (CC BY)",
+   "obs": 240113405,
+   "place": "West Coast, ZA-WC, ZA",
+   "date": "2024-08-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/553879466/{size}.jpg",
@@ -40,6 +32,14 @@
    "obs": 307104276,
    "place": "Кейп-Пойнт, Кейптаун, Южная Африка",
    "date": "2025-03-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/93091453/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+   "obs": 58314946,
+   "place": "Western Cape, ZA",
+   "date": "2011-11-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/620181918/{size}.gif",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Cape cormorant",
   "url": "https://en.wikipedia.org/wiki/Cape_cormorant",
-  "revision": 1374206672,
+  "revision": 1385804840,
   "sections": [
    {
     "h": null,
@@ -188,22 +188,22 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/680404267/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gigi Laidler, some rights reserved (CC BY-NC), uploaded by Gigi Laidler",
+   "photo": 680404267
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/37015309/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) lindseywesmbt, some rights reserved (CC BY-NC)",
+   "photo": 37015309
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605984485/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Steve Mayo, some rights reserved (CC BY-NC), uploaded by Steve Mayo",
    "photo": 605984485
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/22929245/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Paul Morrison, some rights reserved (CC BY-NC), uploaded by Paul Morrison",
-   "photo": 22929245
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/191776754/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) klaaslindasteyn, some rights reserved (CC BY-NC), uploaded by klaaslindasteyn",
-   "photo": 191776754
   }
  ]
 }

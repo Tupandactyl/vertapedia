@@ -1,10 +1,10 @@
 {
  "sci": "Certhilauda semitorquata",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 72639,
   "name": "Certhilauda semitorquata",
-  "observations": 121,
+  "observations": 124,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Eastern_long-billed_lark",
   "common": "Eastern Long-billed Lark"
  },
@@ -26,20 +26,20 @@
    "date": "2026-01-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/445748941/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Thomas Marchal, some rights reserved (CC BY-NC)",
-   "obs": 249366084,
-   "place": "Amajuba, Afrique du Sud",
-   "date": "2024-10-14"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/104239720/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) nature_with_krista, some rights reserved (CC BY-NC)",
    "obs": 64801012,
    "place": "Mount Zebra National Park, South Africa",
    "date": "2018-01-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/445748941/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Thomas Marchal, some rights reserved (CC BY-NC)",
+   "obs": 249366084,
+   "place": "Amajuba, Afrique du Sud",
+   "date": "2024-10-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593751491/{size}.jpg",
@@ -58,26 +58,26 @@
    "date": "2022-02-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/312675546/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Richard Johnstone, some rights reserved (CC BY-NC)",
-   "obs": 179588522,
-   "place": "Louwsburg, 3150, South Africa",
-   "date": "2021-01-27"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/442840126/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Pavel Shukov, some rights reserved (CC BY-NC)",
    "obs": 247907283,
    "place": "Седибенг, Южная Африка",
    "date": "2023-11-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/312675546/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Richard Johnstone, some rights reserved (CC BY-NC)",
+   "obs": 179588522,
+   "place": "Louwsburg, 3150, South Africa",
+   "date": "2021-01-27"
   }
  ],
  "wiki": {
   "title": "Eastern long-billed lark",
   "url": "https://en.wikipedia.org/wiki/Eastern_long-billed_lark",
-  "revision": 1369998514,
+  "revision": 1387241833,
   "sections": [
    {
     "h": null,
@@ -106,10 +106,22 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/733722826/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Rob Leslie, some rights reserved (CC BY-NC), uploaded by Rob Leslie",
+   "photo": 733722826
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15675712/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Michael McSweeney, some rights reserved (CC BY-NC), uploaded by Michael McSweeney",
    "photo": 15675712
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/715593029/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) John Turner Cambridge, some rights reserved (CC BY-NC), uploaded by John Turner Cambridge",
+   "photo": 715593029
   }
  ]
 }

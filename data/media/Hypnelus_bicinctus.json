@@ -1,21 +1,45 @@
 {
  "sci": "Hypnelus bicinctus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 1432273,
   "name": "Hypnelus bicinctus",
-  "observations": 155,
+  "observations": 160,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Two-banded_puffbird",
   "common": "Two-banded Puffbird"
  },
  "photos": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701734123/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/535348358/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Ann McKenzie, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Artem Taranenko, some rights reserved (CC BY-NC)",
+   "obs": 297265257,
+   "place": "Такаригуа, 6323, Нуэва-Эспарта, Венесуэла",
+   "date": "2025-07-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701734123/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
    "obs": 383425293,
    "place": "Girardot, Cojedes, Venezuela",
    "date": "1998-11-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/299263169/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Pedro D. Vernet P., some rights reserved (CC BY-NC)",
+   "obs": 172400470,
+   "place": "La Asunción 6311, Nueva Esparta, Venezuela",
+   "date": "2015-10-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/540477805/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Rosario Douglas, some rights reserved (CC BY)",
+   "obs": 299988877,
+   "place": "Hato El Frio main office area Munoz, Apure, Venezuela",
+   "date": "2005-03-31"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335342755/{size}.jpeg",
@@ -34,14 +58,6 @@
    "date": "2024-05-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/540477805/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Rosario Douglas, some rights reserved (CC BY)",
-   "obs": 299988877,
-   "place": "Hato El Frio main office area Munoz, Apure, Venezuela",
-   "date": "2005-03-31"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/562601971/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) carlosnovotorres, some rights reserved (CC BY-NC)",
@@ -56,28 +72,12 @@
    "obs": 137803331,
    "place": "Izcaragua,17-Torre1,Plaza, 1220, Miranda, Venezuela",
    "date": "2022-08-25"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/290448342/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Manuel A. Pérez R., some rights reserved (CC BY-NC)",
-   "obs": 167649081,
-   "place": "Ciénaga Marite, Monseñor Iturriza, Falcón, Venezuela",
-   "date": "2023-04-22"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/95252804/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) alcedo77, some rights reserved (CC BY-NC)",
-   "obs": 59609206,
-   "place": "Padre Pedro Chien, 8050, Bolívar, Venezuela",
-   "date": "2011-03-05"
   }
  ],
  "wiki": {
   "title": "Two-banded puffbird",
   "url": "https://en.wikipedia.org/wiki/Two-banded_puffbird",
-  "revision": 1377427520,
+  "revision": 1379734856,
   "sections": [
    {
     "h": null,

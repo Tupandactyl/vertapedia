@@ -1,22 +1,14 @@
 {
  "sci": "Acanthorhynchus tenuirostris",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 12238,
   "name": "Acanthorhynchus tenuirostris",
-  "observations": 11140,
+  "observations": 11655,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Eastern_spinebill",
   "common": "Eastern Spinebill"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253563364/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Neralie, some rights reserved (CC BY-NC)",
-   "obs": 147364908,
-   "place": "Kallara Rd, Warneet, VIC, AU",
-   "date": "2023-01-22"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/299150875/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 172330833,
    "place": "Anglesea VIC 3230, Australia",
    "date": "2023-07-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253563364/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Neralie, some rights reserved (CC BY-NC)",
+   "obs": 147364908,
+   "place": "Kallara Rd, Warneet, VIC, AU",
+   "date": "2023-01-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/309938890/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Eastern spinebill",
   "url": "https://en.wikipedia.org/wiki/Eastern_spinebill",
-  "revision": 1371239205,
+  "revision": 1379919755,
   "sections": [
    {
     "h": null,

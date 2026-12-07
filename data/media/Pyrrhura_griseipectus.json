@@ -1,10 +1,10 @@
 {
  "sci": "Pyrrhura griseipectus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 73329,
   "name": "Pyrrhura griseipectus",
-  "observations": 156,
+  "observations": 174,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Grey-breasted_parakeet",
   "common": "Gray-breasted Parakeet"
  },
@@ -42,14 +42,6 @@
    "date": "2024-01-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/413512988/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Yve Morrell, some rights reserved (CC BY-NC)",
-   "obs": 232734583,
-   "place": "Ceará, BR",
-   "date": "2024-01-19"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612720605/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) charlesavenengo, some rights reserved (CC BY-NC)",
@@ -72,12 +64,20 @@
    "obs": 401858822,
    "place": "Ceará, BR",
    "date": "2026-09-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/413512988/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Yve Morrell, some rights reserved (CC BY-NC)",
+   "obs": 232734583,
+   "place": "Ceará, BR",
+   "date": "2024-01-19"
   }
  ],
  "wiki": {
   "title": "Grey-breasted parakeet",
   "url": "https://en.wikipedia.org/wiki/Grey-breasted_parakeet",
-  "revision": 1314573753,
+  "revision": 1380703448,
   "sections": [
    {
     "h": null,

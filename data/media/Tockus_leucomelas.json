@@ -1,10 +1,10 @@
 {
  "sci": "Tockus leucomelas",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 5479,
   "name": "Tockus leucomelas",
-  "observations": 4982,
+  "observations": 5300,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Southern_yellow-billed_hornbill",
   "common": "Southern Yellow-billed Hornbill"
  },
@@ -34,20 +34,20 @@
    "date": "2019-08-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55837119/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Alan Horstmann, some rights reserved (CC BY-NC)",
-   "obs": 35412491,
-   "place": "Ehlanzeni, South Africa",
-   "date": "2019-08-06"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/65346373/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Paddy Kemner, some rights reserved (CC BY-NC)",
    "obs": 41206093,
    "place": "Botswana",
    "date": "2011-08-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55837119/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Alan Horstmann, some rights reserved (CC BY-NC)",
+   "obs": 35412491,
+   "place": "Ehlanzeni, South Africa",
+   "date": "2019-08-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/600118743/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Southern yellow-billed hornbill",
   "url": "https://en.wikipedia.org/wiki/Southern_yellow-billed_hornbill",
-  "revision": 1332633837,
+  "revision": 1385816727,
   "sections": [
    {
     "h": null,
@@ -165,16 +165,16 @@
    "photo": 687083936
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769350098/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Tim Punsch, some rights reserved (CC BY-NC), uploaded by Tim Punsch",
+   "photo": 769350098
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/201939126/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) entomor, some rights reserved (CC BY-NC)",
    "photo": 201939126
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/699452590/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) afivewave, some rights reserved (CC BY-NC)",
-   "photo": 699452590
   }
  ]
 }

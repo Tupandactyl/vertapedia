@@ -1,14 +1,22 @@
 {
  "sci": "Arses kaupi",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 8253,
   "name": "Arses kaupi",
-  "observations": 282,
+  "observations": 295,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Pied_monarch",
   "common": "Pied Monarch"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/594469903/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Dean Hester, some rights reserved (CC BY)",
+   "obs": 328098468,
+   "place": "Barron Gorge QLD 4870, Australia",
+   "date": "2025-11-09"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/287189416/{size}.jpg",
    "license": "cc-by-nc",
@@ -64,14 +72,6 @@
    "obs": 115643124,
    "place": "Butchers Creek QLD 4885, Australia",
    "date": "2009-09-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/620525146/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) setaphong, some rights reserved (CC BY-NC)",
-   "obs": 340935189,
-   "place": "Lake Eacham, QLD 4884, Australia",
-   "date": "2025-11-16"
   }
  ],
  "wiki": {

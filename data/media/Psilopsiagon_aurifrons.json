@@ -1,22 +1,14 @@
 {
  "sci": "Psilopsiagon aurifrons",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 73296,
   "name": "Psilopsiagon aurifrons",
-  "observations": 258,
+  "observations": 267,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Mountain_parakeet",
   "common": "Mountain Parakeet"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/361350981/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) SebaArosZ, some rights reserved (CC BY)",
-   "obs": 204438494,
-   "place": "Limarí, Coquimbo, Chile",
-   "date": "2024-03-27"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345512135/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 196275663,
    "place": "Lomas de Lachay, 15135, Peru",
    "date": "2023-12-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/361350981/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) SebaArosZ, some rights reserved (CC BY)",
+   "obs": 204438494,
+   "place": "Limarí, Coquimbo, Chile",
+   "date": "2024-03-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/355304693/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Mountain parakeet",
   "url": "https://en.wikipedia.org/wiki/Mountain_parakeet",
-  "revision": 1314557518,
+  "revision": 1380697371,
   "sections": [
    {
     "h": null,

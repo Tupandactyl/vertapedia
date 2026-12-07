@@ -1,22 +1,14 @@
 {
  "sci": "Baryphthengus ruficapillus",
- "fetched": "2026-10-07",
+ "fetched": "2026-12-07",
  "inat": {
   "id": 2166,
   "name": "Baryphthengus ruficapillus",
-  "observations": 757,
+  "observations": 797,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Rufous-capped_motmot",
   "common": "Rufous-capped Motmot"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/539904964/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Augusto Matheus dos Santos, some rights reserved (CC BY-NC)",
-   "obs": 299678338,
-   "place": "Salesópolis, SP, 08970-000, Brasil",
-   "date": "2025-07-20"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/118826878/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 72836127,
    "place": "R. do Poço das Antas, 244, Mongaguá - SP, 11730-000, Brasil",
    "date": "2018-12-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/539904964/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Augusto Matheus dos Santos, some rights reserved (CC BY-NC)",
+   "obs": 299678338,
+   "place": "Salesópolis, SP, 08970-000, Brasil",
+   "date": "2025-07-20"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240820700/{size}.jpg",
@@ -42,14 +42,6 @@
    "date": "2018-12-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/554784960/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Juan Francisco Piñanelli, some rights reserved (CC BY-NC)",
-   "obs": 307567671,
-   "place": "Parque Provincial Cruce Caballero, Misiones, Argentina",
-   "date": "2025-07-29"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252777418/{size}.jpeg",
    "license": "cc-by-sa",
    "attribution": "(c) Ericson Cernawsky Igual, some rights reserved (CC BY-SA)",
@@ -58,12 +50,28 @@
    "date": "2017-07-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/95293769/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/554784960/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Juliano Marques, some rights reserved (CC BY-NC)",
-   "obs": 59641228,
-   "place": "Pindamonhangaba - SP, Brasil",
-   "date": "2017-08-20"
+   "attribution": "(c) Juan Francisco Piñanelli, some rights reserved (CC BY-NC)",
+   "obs": 307567671,
+   "place": "Parque Provincial Cruce Caballero, Misiones, Argentina",
+   "date": "2025-07-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/168890315/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Maria Soledad, some rights reserved (CC BY-NC)",
+   "obs": 101153905,
+   "place": "Ilha Grande, RJ, BR",
+   "date": "2021-11-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/189598309/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ademir Carosia, some rights reserved (CC BY-NC)",
+   "obs": 112252157,
+   "place": "Arceburgo, MG, 37820-000, Brasil",
+   "date": "2017-03-25"
   }
  ],
  "wiki": {
