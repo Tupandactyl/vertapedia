@@ -1,10 +1,10 @@
 {
  "sci": "Phyllastrephus terrestris",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 14563,
   "name": "Phyllastrephus terrestris",
-  "observations": 889,
+  "observations": 936,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Terrestrial_brownbul",
   "common": "Terrestrial Brownbul"
  },
@@ -34,14 +34,6 @@
    "date": "2018-01-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/84853495/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Christiaan Viljoen, some rights reserved (CC BY)",
-   "obs": 53353237,
-   "place": "Western District, South Africa",
-   "date": "2019-05-21"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/104321250/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Colin Ralston, some rights reserved (CC BY-NC)",
@@ -66,12 +58,20 @@
    "date": "2021-07-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/229111137/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/84853495/{size}.jpeg",
    "license": "cc-by",
-   "attribution": "(c) Wynand Uys, some rights reserved (CC BY)",
-   "obs": 134419054,
-   "place": "Blyde River, near Hoedspruit, Limpopo, RSA",
-   "date": "2022-08-29"
+   "attribution": "(c) Christiaan Viljoen, some rights reserved (CC BY)",
+   "obs": 53353237,
+   "place": "Western District, South Africa",
+   "date": "2019-05-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456069737/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Peter Small, some rights reserved (CC BY-NC)",
+   "obs": 254600272,
+   "place": "Amanzimtoti Bird Sanctuary, 61 Umdoni Rd, eManzimtoti, 4126, South Africa",
+   "date": "2019-05-29"
   }
  ],
  "wiki": {

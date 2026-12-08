@@ -1,10 +1,10 @@
 {
  "sci": "Myrmoderus ruficauda",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 554108,
   "name": "Myrmoderus ruficauda",
-  "observations": 43,
+  "observations": 49,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Scalloped_antbird",
   "common": "Scalloped Antbird"
  },
@@ -26,6 +26,14 @@
    "date": "2025-12-28"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/726721129/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Audrey Whitlock, some rights reserved (CC BY)",
+   "obs": 396282355,
+   "place": "Bahia, BR",
+   "date": "2026-02-17"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/505663175/{size}.jpg",
    "license": "cc0",
    "attribution": "no rights reserved",
@@ -34,12 +42,12 @@
    "date": "2025-05-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/726721129/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Audrey Whitlock, some rights reserved (CC BY)",
-   "obs": 396282355,
-   "place": "Bahia, BR",
-   "date": "2026-02-17"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/771747084/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nick Moore, some rights reserved (CC BY-NC)",
+   "obs": 418839033,
+   "place": "Espírito Santo, BR",
+   "date": "2026-11-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/647338397/{size}.jpg",
@@ -50,28 +58,20 @@
    "date": "2025-10-29"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/754949622/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) John Bruin, some rights reserved (CC BY-NC)",
+   "obs": 410482504,
+   "place": "Bahia, BR",
+   "date": "2026-09-17"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/311399338/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) eduardovieira17, some rights reserved (CC BY-NC)",
    "obs": 178909536,
    "place": "Alagoas, BR",
    "date": "2023-07-31"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/310841698/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Gustavo Magnago, some rights reserved (CC BY-NC)",
-   "obs": 178617401,
-   "place": "Espírito Santo, BR",
-   "date": "2011-01-18"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/414301299/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Yve Morrell, some rights reserved (CC BY-NC)",
-   "obs": 233143158,
-   "place": "Bahia, BR",
-   "date": "2024-01-30"
   }
  ],
  "wiki": {

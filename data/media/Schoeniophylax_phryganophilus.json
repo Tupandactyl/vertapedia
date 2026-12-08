@@ -1,10 +1,10 @@
 {
  "sci": "Schoeniophylax phryganophilus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 11821,
   "name": "Schoeniophylax phryganophilus",
-  "observations": 1345,
+  "observations": 1395,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Chotoy_spinetail",
   "common": "Chotoy Spinetail"
  },
@@ -42,20 +42,20 @@
    "date": "2020-10-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/423124662/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Hugo, some rights reserved (CC BY-NC)",
-   "obs": 237729972,
-   "place": "Bermejo, Formosa, Argentina",
-   "date": "2024-08-13"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98562305/{size}.jpeg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) Gustavo Fernando Durán, some rights reserved (CC BY-NC-SA)",
    "obs": 61585718,
    "place": "Departamento Las Colonias, Santa Fe, Argentina",
    "date": "2020-07-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/423124662/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Hugo, some rights reserved (CC BY-NC)",
+   "obs": 237729972,
+   "place": "Bermejo, Formosa, Argentina",
+   "date": "2024-08-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/477411903/{size}.jpg",
@@ -152,10 +152,10 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/107004052/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/706595265/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Martín Ferrari, some rights reserved (CC BY-NC), uploaded by Martín Ferrari",
-   "photo": 107004052
+   "attribution": "(c) John Bruin, some rights reserved (CC BY-NC), uploaded by John Bruin",
+   "photo": 706595265
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/150836577/{size}.jpg",
@@ -164,10 +164,10 @@
    "photo": 150836577
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/147575087/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/107004052/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Paul Donahue, some rights reserved (CC BY-NC), uploaded by Paul Donahue",
-   "photo": 147575087
+   "attribution": "(c) Martín Ferrari, some rights reserved (CC BY-NC), uploaded by Martín Ferrari",
+   "photo": 107004052
   }
  ]
 }

@@ -1,14 +1,38 @@
 {
  "sci": "Formicivora acutirostris",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 1289556,
   "name": "Formicivora acutirostris",
-  "observations": 146,
+  "observations": 151,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Marsh_antwren",
   "common": "Marsh Antwren"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761402131/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Arthur Henrique Guarnieri Alonso, some rights reserved (CC BY-NC)",
+   "obs": 413670631,
+   "place": "Brazil",
+   "date": "2026-11-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/758498223/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) joannerusso, some rights reserved (CC BY-NC)",
+   "obs": 412237528,
+   "place": "São Paulo, BR",
+   "date": "2026-10-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/153492667/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Carlos Moura, some rights reserved (CC BY-NC)",
+   "obs": 92680546,
+   "place": "São Paulo, BR",
+   "date": "2019-12-28"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/62140090/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,14 +48,6 @@
    "obs": 72945145,
    "place": "Brazil",
    "date": "2019-03-05"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248426220/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Luiz Alberto Santos, some rights reserved (CC BY-NC)",
-   "obs": 144707493,
-   "place": "São Paulo, BR",
-   "date": "2022-09-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/577354095/{size}.jpg",
@@ -50,12 +66,12 @@
    "date": "2024-11-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/706306449/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248426220/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) John Bruin, some rights reserved (CC BY-NC)",
-   "obs": 385801411,
+   "attribution": "(c) Luiz Alberto Santos, some rights reserved (CC BY-NC)",
+   "obs": 144707493,
    "place": "São Paulo, BR",
-   "date": "2024-10-09"
+   "date": "2022-09-04"
   }
  ],
  "wiki": {

@@ -1,14 +1,22 @@
 {
  "sci": "Rhopias gularis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 339639,
   "name": "Rhopias gularis",
-  "observations": 294,
+  "observations": 311,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Star-throated_antwren",
   "common": "Star-throated Antwren"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/750958307/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Donald Davesne, some rights reserved (CC BY)",
+   "obs": 408524808,
+   "place": "Teresópolis - Rio de Janeiro, Brazil",
+   "date": "2025-08-14"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605130412/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,20 +34,20 @@
    "date": "2017-06-28"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54726637/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Eric Carpenter, some rights reserved (CC BY-NC)",
+   "obs": 34749629,
+   "place": "Intervales SP, Brazil",
+   "date": "2019-10-09"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/466821071/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) André Perez, some rights reserved (CC BY-NC)",
    "obs": 259993164,
    "place": "São Bernardo do Campo, SP, Brasil",
    "date": "2019-05-05"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/193970655/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) miguelmagro, some rights reserved (CC BY-NC)",
-   "obs": 114900877,
-   "place": "Pouso Alegre, Ribeirão Pires - SP, Brasil",
-   "date": "2022-05-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/358590095/{size}.jpg",
@@ -50,28 +58,20 @@
    "date": "2024-03-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/447960678/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/193970655/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Felipe Kenzo Aoyagui, some rights reserved (CC BY-NC)",
-   "obs": 250468644,
-   "place": "Rio Mogi, Santo André - SP, Brasil",
-   "date": "2024-06-29"
+   "attribution": "(c) miguelmagro, some rights reserved (CC BY-NC)",
+   "obs": 114900877,
+   "place": "Pouso Alegre, Ribeirão Pires - SP, Brasil",
+   "date": "2022-05-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54726637/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/734563181/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Eric Carpenter, some rights reserved (CC BY-NC)",
-   "obs": 34749629,
-   "place": "Intervales SP, Brazil",
-   "date": "2019-10-09"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/616244748/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Enéas V. Gouvêa Junior, some rights reserved (CC BY-SA)",
-   "obs": 338822552,
-   "place": "Parque das Neblinas - Rodovia SP 102, KM 85 - Rodovia Professor Francisco Ribeiro Nogueira - Zona Rural, Bertioga - Taiaçupeba, Mogi das Cruzes - SP, 11250-000, Brasil",
-   "date": "2026-02-14"
+   "attribution": "(c) Matías Almada, some rights reserved (CC BY-NC)",
+   "obs": 400307653,
+   "place": "Alto da Boa Vista, Rio de Janeiro - RJ, 20531, Brasil",
+   "date": "2026-07-25"
   }
  ],
  "wiki": {
@@ -156,6 +156,12 @@
    "license": "cc-by-nc",
    "attribution": "(c) Renato Machado de Sobral, some rights reserved (CC BY-NC), uploaded by Renato Machado de Sobral",
    "photo": 358590095
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/503287805/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) luizanjos, some rights reserved (CC BY-NC)",
+   "photo": 503287805
   }
  ]
 }

@@ -1,10 +1,10 @@
 {
  "sci": "Camptostoma imberbe",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 16968,
   "name": "Camptostoma imberbe",
-  "observations": 2538,
+  "observations": 2594,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Northern_beardless_tyrannulet",
   "common": "Northern Beardless-Tyrannulet"
  },
@@ -42,20 +42,20 @@
    "date": "2018-01-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/305958501/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) John Rosford, some rights reserved (CC BY)",
-   "obs": 176016665,
-   "place": "Hidalgo County, TX, USA",
-   "date": "2022-05-25"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341560410/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Gordon Karre, some rights reserved (CC BY-NC)",
    "obs": 194327934,
    "place": "Álamos Municipality, Sonora, Mexico",
    "date": "2023-12-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/305958501/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) John Rosford, some rights reserved (CC BY)",
+   "obs": 176016665,
+   "place": "Hidalgo County, TX, USA",
+   "date": "2022-05-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484050401/{size}.jpeg",
@@ -77,27 +77,66 @@
  "wiki": {
   "title": "Northern beardless tyrannulet",
   "url": "https://en.wikipedia.org/wiki/Northern_beardless_tyrannulet",
-  "revision": 1370160999,
+  "revision": 1383438245,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The northern beardless tyrannulet (Camptostoma imberbe) is a small passerine bird in the tyrant flycatcher family. It breeds from southeasternmost Arizona and Texas of the United States through Mexico and Central America to northwestern Costa Rica.",
-     "This species is found in light forests, cultivation and gardens with trees.  The domed nest is made of plant fibre or leaves with a side entrance. The nest is placed by a tree fork. The typical clutch is two white eggs, which are marked with rufous and lilac mostly at the larger end. Incubation by the female is 14–15 days to hatching, with another 17 days to fledging.",
-     "The northern beardless tyrannulet is 10.2 cm (4.0 in) long, and weighs 7.5 g (0.26 oz). The head is dark brown with an erectile crest and pale supercilium. The upperparts are grey-green becoming paler on the rump. The wings are brown with yellow feather-edging and two whitish wing bars. The tail is brown, the throat grey, the breast yellowish, and the abdomen yellow. The bill is pinkish.",
-     "Sexes are similar, and this species always appears not as bright, especially with regard to the wing bars, as the closely related southern beardless tyrannulet, C. obsoletum, with which it was once considered conspecific. However, the two forms overlap without interbreeding in Costa Rica.",
-     "Northern beardless tyrannulets are active birds, feeding in a vireo or warbler-like fashion on insects, spiders and berries. The call is a loud whistled Fleeeeeerrr, sometimes broken up as a fleeer-it, or a flee-flee-flee-flee.   In courtship, or when alarmed, the crests are raised, the tail flicked, and an excited call is made."
+     "The northern beardless tyrannulet (Camptostoma imberbe) is a small passerine bird in the tyrant flycatcher family. It breeds from southeasternmost Arizona and Texas of the United States through Mexico and Central America to northwestern Costa Rica."
+    ]
+   },
+   {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
+     "The northern beardless tyrannulet was formally described in 1857 by the English zoologist Philip Sclater based on a specimen collected near San Andrés Tuxtla in the Mexican state of Veracruz. Sclater coined the binomial name Camptostoma imberbe where the specific epithet is from Latin imberbis meaning \"beardless\". Sclater explained: \"The specific name imberbe refers to the entire absence of rictal bristles.\"",
+     "Two subspecies are recognised:",
+     "C. i. imberbe Sclater, 1857 – southeastern Arizona to southern Texas, western Mexico, and northern Costa Rica",
+     "C. i. thyellophilum Parkes & Phillips, 1999 – Yucatán Peninsula including the island of Cozumel"
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "The northern beardless tyrannulet is 10.2 cm (4.0 in) long, and weighs 7.5 g (0.26 oz). The head is dark brown with an erectile crest and pale supercilium. The upperparts are grey-green becoming paler on the rump. The wings are brown with yellow feather-edging and two whitish wing bars. The tail is brown, the throat grey, the breast yellowish, and the abdomen yellow. The bill is pinkish. Sexes are similar, and this species always appears not as bright, especially with regard to the wing bars, as the closely related Panama beardless tyrannulet, Camptostoma flaviventre, with which it was once considered conspecific. However, the two forms overlap without interbreeding in Costa Rica.",
+     "The call is a loud whistled Fleeeeeerrr, sometimes broken up as a fleeer-it, or a flee-flee-flee-flee.   In courtship, or when alarmed, the crests are raised, the tail flicked, and an excited call is made."
+    ]
+   },
+   {
+    "h": "Behaviour",
+    "level": 2,
+    "paras": []
+   },
+   {
+    "h": "Breeding",
+    "level": 3,
+    "paras": [
+     "This species is found in light forests, cultivation and gardens with trees.  The domed nest is made of plant fibre or leaves with a side entrance. The nest is placed by a tree fork. The typical clutch is two white eggs, which are marked with rufous and lilac mostly at the larger end. Incubation by the female is 14–15 days to hatching, with another 17 days to fledging."
+    ]
+   },
+   {
+    "h": "Food and feeding",
+    "level": 3,
+    "paras": [
+     "Northern beardless tyrannulets are active birds, feeding in a vireo or warbler-like fashion on insects, spiders and berries."
     ]
    }
   ]
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4619280/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484050401/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Jon McIntyre, some rights reserved (CC BY-NC), uploaded by Jon McIntyre",
-   "photo": 4619280
+   "attribution": "(c) Roberto González, some rights reserved (CC BY-NC), uploaded by Roberto González",
+   "photo": 484050401
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363109352/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) William Hull, some rights reserved (CC BY-NC), uploaded by William Hull",
+   "photo": 363109352
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/19701341/{size}.jpeg",

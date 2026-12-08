@@ -1,10 +1,10 @@
 {
  "sci": "Clytoctantes atrogularis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 15748,
   "name": "Clytoctantes atrogularis",
-  "observations": 13,
+  "observations": 15,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Rondônia_bushbird",
   "common": "Rondônia Bushbird"
  },
@@ -40,6 +40,14 @@
    "obs": 42541970,
    "place": "Rondônia, BR",
    "date": "2014-03-31"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757910534/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Kenny Uéslei, some rights reserved (CC BY-NC)",
+   "obs": 411946906,
+   "place": "Porto Velho, BR-RO, BR",
+   "date": "2026-10-22"
   }
  ],
  "wiki": {
@@ -121,14 +129,14 @@
  "curated": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/418047984/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) NINA WENÓLI, einige Rechte vorbehalten (CC BY-NC), hochgeladen von NINA WENÓLI",
+   "license": "cc0",
+   "attribution": "no rights reserved, uploaded by NINA WENÓLI",
    "photo": 418047984
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67541803/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Gustavo Gonsioroski, einige Rechte vorbehalten (CC BY-NC), hochgeladen von Gustavo Gonsioroski",
+   "attribution": "(c) Gustavo Gonsioroski, some rights reserved (CC BY-NC), uploaded by Gustavo Gonsioroski",
    "photo": 67541803
   }
  ]

@@ -1,22 +1,14 @@
 {
  "sci": "Grallaria milleri",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 116777,
   "name": "Grallaria milleri",
-  "observations": 132,
+  "observations": 134,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Brown-banded_antpitta",
   "common": "Brown-banded Antpitta"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/33062653/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Santi MD, some rights reserved (CC BY-NC)",
-   "obs": 21375144,
-   "place": "Colombia",
-   "date": "2019-03-09"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/70403980/{size}.jpg",
    "license": "cc-by",
@@ -34,20 +26,20 @@
    "date": "2014-03-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463471722/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/33062653/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) rjkrd1, some rights reserved (CC BY-NC)",
-   "obs": 258336885,
+   "attribution": "(c) Santi MD, some rights reserved (CC BY-NC)",
+   "obs": 21375144,
    "place": "Colombia",
-   "date": "2024-11-29"
+   "date": "2019-03-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177208930/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/263193082/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Carl Giometti, some rights reserved (CC BY-NC)",
-   "obs": 105595638,
+   "attribution": "(c) Tim Forrester, some rights reserved (CC BY-NC)",
+   "obs": 152459975,
    "place": "Colombia",
-   "date": "2018-09-06"
+   "date": "2015-09-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64558913/{size}.jpg",
@@ -58,12 +50,20 @@
    "date": "2019-11-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/263193082/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177208930/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Tim Forrester, some rights reserved (CC BY-NC)",
-   "obs": 152459975,
+   "attribution": "(c) Carl Giometti, some rights reserved (CC BY-NC)",
+   "obs": 105595638,
    "place": "Colombia",
-   "date": "2015-09-22"
+   "date": "2018-09-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463471722/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) rjkrd1, some rights reserved (CC BY-NC)",
+   "obs": 258336885,
+   "place": "Colombia",
+   "date": "2024-11-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/359838257/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Brown-banded antpitta",
   "url": "https://en.wikipedia.org/wiki/Brown-banded_antpitta",
-  "revision": 1313923452,
+  "revision": 1379675875,
   "sections": [
    {
     "h": null,

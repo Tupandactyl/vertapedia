@@ -1,10 +1,10 @@
 {
  "sci": "Aplonis cinerascens",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 14963,
   "name": "Aplonis cinerascens",
-  "observations": 20,
+  "observations": 29,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Rarotonga_starling",
   "common": "Rarotonga Starling"
  },
@@ -34,12 +34,36 @@
    "date": "2025-02-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109929360/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) desertnaturalist, some rights reserved (CC BY)",
-   "obs": 67957397,
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764580313/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Lisa Bezuidenhout, some rights reserved (CC BY-NC)",
+   "obs": 415241531,
    "place": "Cook Islands",
-   "date": "2016-06-21"
+   "date": "2026-11-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772371084/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) John D Reynolds, some rights reserved (CC BY-NC)",
+   "obs": 419178039,
+   "place": "Cook Islands",
+   "date": "2026-12-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/771168208/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) John D Reynolds, some rights reserved (CC BY-NC)",
+   "obs": 418582389,
+   "place": "Cook Islands",
+   "date": "2026-12-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772359394/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) imcote, some rights reserved (CC BY-NC)",
+   "obs": 419137218,
+   "place": "Cook Islands",
+   "date": "2026-12-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611764543/{size}.jpg",
@@ -48,43 +72,37 @@
    "obs": 336627185,
    "place": "Cook Islands",
    "date": "2026-01-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/580382340/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) cwlonie6626, some rights reserved (CC BY-NC)",
-   "obs": 320955862,
-   "place": "Cook Islands",
-   "date": "2023-05-25"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/260327903/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ria Vogels, some rights reserved (CC BY-NC)",
-   "obs": 150923287,
-   "place": "Cook Islands",
-   "date": "2008-11-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/22839369/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Tony Wood, some rights reserved (CC BY-NC)",
-   "obs": 15263092,
-   "place": "Cook Islands",
-   "date": "2018-07-30"
   }
  ],
  "wiki": {
   "title": "Rarotonga starling",
   "url": "https://en.wikipedia.org/wiki/Rarotonga_starling",
-  "revision": 1378648993,
+  "revision": 1383820530,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The Rarotonga starling (Aplonis cinerascens) is a species of starling in the family Sturnidae. It is endemic to Rarotonga in the Cook Islands.",
-     "Its natural habitat is subtropical or tropical moist montane forests. It is thought to have a varied diet, eating nectar, fruit and insects. It is threatened by habitat loss."
+     "The Rarotonga starling (Aplonis cinerascens) is a species of starling in the family Sturnidae. It is endemic to only Rarotonga in the Cook Islands, and was rated as Vulnerable from 2000 up until 2023, when its status was changed to Near Threatened on the International Union for Conservation of Nature's Red List."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "It is described as \"a medium-sized gray and grayish-brown starling with a thin dark eye mask and a pale yellow eye\" with a \"bright white undertail\".  Its length is 8 inches (20 cm) and it has a short tail and \"modest\" beak. It is shy.",
+     "It resides in tropical montane cloud forests in the interior of the island at elevations of 150 to 600 metres (490 to 1,970 ft), but has been seen down as low as 30 metres (98 ft).",
+     "It forages alone or in pairs and feeds on nectar, fruit and insects, particularly from the flowers of the Fitchia speciosa, which it pollinates. It seems to prefer nesting in trees such as the Bischofia javanica, Homalium acuminatum and Hernandia moerenhoutiana, with nests being reused in following years. The breeding season is from August to December, producing more than one egg per clutch.",
+     "Its lifespan is around four years.",
+     "Estimates of its population range under 100 in the 1980s to 500 in 1997 to 1200 in 2010 or 2350 adults in 2010.",
+     "Its vocalizations consist mainly of \"squeaks, whistles, and bell-like notes.\""
+    ]
+   },
+   {
+    "h": "Threats",
+    "level": 2,
+    "paras": [
+     "The common myna and black rat may pose a threat. Loss of habitat and \"exotic avian diseases\" to which the starling has no immunity are also considered dangers."
     ]
    }
   ]

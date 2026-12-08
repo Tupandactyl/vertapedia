@@ -1,10 +1,10 @@
 {
  "sci": "Monticola erythronotus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 1423850,
   "name": "Monticola erythronotus",
-  "observations": 50,
+  "observations": 53,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Amber_Mountain_rock_thrush",
   "common": "Amber Mountain Rock-Thrush"
  },
@@ -16,6 +16,14 @@
    "obs": 321426856,
    "place": "Diana, MG-AS, MG",
    "date": "2025-10-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701598562/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) manuel_ba, some rights reserved (CC BY-NC)",
+   "obs": 383340069,
+   "place": "Diana, MG-AS, MG",
+   "date": "2025-08-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55304352/{size}.jpeg",
@@ -32,14 +40,6 @@
    "obs": 80611198,
    "place": "Diana, MG-AS, MG",
    "date": "2015-05-30"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701598562/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) manuel_ba, some rights reserved (CC BY-NC)",
-   "obs": 383340069,
-   "place": "Diana, MG-AS, MG",
-   "date": "2025-08-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/51104345/{size}.jpg",
@@ -66,12 +66,12 @@
    "date": "2018-09-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/576821779/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701377156/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) dorolexploratrice, some rights reserved (CC BY-NC)",
-   "obs": 319118361,
+   "attribution": "(c) Andrianiaina Angelo, some rights reserved (CC BY-NC)",
+   "obs": 383222237,
    "place": "Diana, MG-AS, MG",
-   "date": "2025-10-05"
+   "date": "2026-07-14"
   }
  ],
  "wiki": {
@@ -125,22 +125,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/314360738/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) joanpessa, some rights reserved (CC BY-NC)",
-   "photo": 314360738
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/25123653/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/25123635/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Phil Boyle, some rights reserved (CC BY-NC), uploaded by Phil Boyle",
-   "photo": 25123653
+   "photo": 25123635
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5366071/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) dennis-mada, some rights reserved (CC BY-NC), uploaded by dennis-mada",
    "photo": 5366071
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/25123653/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Phil Boyle, some rights reserved (CC BY-NC), uploaded by Phil Boyle",
+   "photo": 25123653
   }
  ]
 }

@@ -1,10 +1,10 @@
 {
  "sci": "Eremopterix hova",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 558521,
   "name": "Eremopterix hova",
-  "observations": 170,
+  "observations": 186,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Madagascan_lark",
   "common": "Madagascar Lark"
  },
@@ -18,14 +18,6 @@
    "date": "2024-10-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339583069/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Attila Steiner, some rights reserved (CC BY-NC)",
-   "obs": 193318314,
-   "place": "Toliary-II, Madagascar",
-   "date": "2023-11-03"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/138154046/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) pierrickferret, some rights reserved (CC BY-NC)",
@@ -34,12 +26,36 @@
    "date": "2019-10-31"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339583069/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Attila Steiner, some rights reserved (CC BY-NC)",
+   "obs": 193318314,
+   "place": "Toliary-II, Madagascar",
+   "date": "2023-11-03"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/448693633/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Olivier Matton, some rights reserved (CC BY-NC)",
    "obs": 250834806,
    "place": "Ambalavao, Madagascar",
    "date": "2013-11-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/287442413/{size}.png",
+   "license": "cc-by-nc",
+   "attribution": "(c) croftpayne, some rights reserved (CC BY-NC)",
+   "obs": 166012957,
+   "place": "Fianarantsoa II, Madagascar",
+   "date": "2023-02-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/279964276/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) pierrickferret, some rights reserved (CC BY-NC)",
+   "obs": 161945854,
+   "place": "Antsiranana Urban, Madagascar",
+   "date": "2023-05-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114651193/{size}.jpg",
@@ -56,28 +72,12 @@
    "obs": 70515410,
    "place": "Атзимо-Андрфана, Мадагаскар",
    "date": "2019-10-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/279964276/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) pierrickferret, some rights reserved (CC BY-NC)",
-   "obs": 161945854,
-   "place": "Antsiranana Urban, Madagascar",
-   "date": "2023-05-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/287442413/{size}.png",
-   "license": "cc-by-nc",
-   "attribution": "(c) croftpayne, some rights reserved (CC BY-NC)",
-   "obs": 166012957,
-   "place": "Fianarantsoa II, Madagascar",
-   "date": "2023-02-06"
   }
  ],
  "wiki": {
   "title": "Madagascar lark",
   "url": "https://en.wikipedia.org/wiki/Madagascar_lark",
-  "revision": 1376618041,
+  "revision": 1379847579,
   "sections": [
    {
     "h": null,
@@ -119,22 +119,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114651193/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/662500800/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Andrey Vlasenko, some rights reserved (CC BY-NC), uploaded by Andrey Vlasenko",
-   "photo": 114651193
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13574710/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Damon Tighe, some rights reserved (CC BY-NC), uploaded by Damon Tighe",
-   "photo": 13574710
+   "attribution": "(c) James Bailey, some rights reserved (CC BY-NC), uploaded by James Bailey",
+   "photo": 662500800
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13412027/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Scott Bowers, some rights reserved (CC BY-NC), uploaded by Scott Bowers",
    "photo": 13412027
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114846506/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Andrey Vlasenko, some rights reserved (CC BY-NC), uploaded by Andrey Vlasenko",
+   "photo": 114846506
   }
  ]
 }

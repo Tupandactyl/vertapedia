@@ -1,10 +1,10 @@
 {
  "sci": "Turdoides sharpei",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 15063,
   "name": "Turdoides sharpei",
-  "observations": 490,
+  "observations": 507,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black-lored_babbler",
   "common": "Black-lored Babbler"
  },
@@ -12,7 +12,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/558919389/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Tony KM, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Tony, some rights reserved (CC BY-NC)",
    "obs": 309714604,
    "place": "Gasabo, RW-KV, RW",
    "date": "2025-08-26"
@@ -34,36 +34,12 @@
    "date": "2022-05-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/543547378/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jeff Chapman, some rights reserved (CC BY-NC)",
-   "obs": 301633836,
-   "place": "Masai Mara National Reserve, Kenya",
-   "date": "2025-07-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/704581770/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Bruno Boedts, some rights reserved (CC BY-NC)",
-   "obs": 384885450,
-   "place": "Nonko, Kigali, Rwanda",
-   "date": "2026-07-25"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/587736717/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Tobin Sparling (he/him), some rights reserved (CC BY-NC)",
-   "obs": 324694895,
-   "place": "Serengeti, Tanzania",
-   "date": "2025-10-22"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/559345762/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) emskakoon, some rights reserved (CC BY-NC)",
-   "obs": 309950106,
-   "place": "Sanga, Uganda",
-   "date": "2025-08-25"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/450908853/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Valentin Moser, some rights reserved (CC BY)",
+   "obs": 251950855,
+   "place": "Itilima, Tanzania",
+   "date": "2017-07-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/286275925/{size}.jpg",
@@ -72,12 +48,36 @@
    "obs": 165384536,
    "place": "Serengeti National Park, Tanzania",
    "date": "2023-04-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172850387/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC)",
+   "obs": 103297999,
+   "place": "Baruti East, Nakuru, Kenya",
+   "date": "2019-11-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/721154777/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Daniel Benák, some rights reserved (CC BY)",
+   "obs": 393441739,
+   "place": "Baruti East, Nakuru, Keňa",
+   "date": "2026-08-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/500618012/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Thomas Desloges, some rights reserved (CC BY-NC)",
+   "obs": 278802964,
+   "place": "Kiruhura, Uganda",
+   "date": "2025-04-15"
   }
  ],
  "wiki": {
   "title": "Black-lored babbler",
   "url": "https://en.wikipedia.org/wiki/Black-lored_babbler",
-  "revision": 1314175430,
+  "revision": 1384221619,
   "sections": [
    {
     "h": null,
@@ -94,10 +94,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1431019/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Francesco Veronesi, some rights reserved (CC BY-NC-SA)",
-   "photo": 1431019
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/397285314/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Duncan McKenzie, some rights reserved (CC BY-NC), uploaded by Duncan McKenzie",
+   "photo": 397285314
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/38405317/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) rjq, some rights reserved (CC BY-NC), uploaded by rjq",
+   "photo": 38405317
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/222978293/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC), uploaded by Nik Borrow",
+   "photo": 222978293
   }
  ]
 }

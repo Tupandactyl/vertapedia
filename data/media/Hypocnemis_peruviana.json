@@ -1,30 +1,14 @@
 {
  "sci": "Hypocnemis peruviana",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 72939,
   "name": "Hypocnemis peruviana",
-  "observations": 232,
+  "observations": 236,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Peruvian_warbling_antbird",
   "common": "Peruvian Warbling-Antbird"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342400276/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) hr_dragonfly, some rights reserved (CC BY)",
-   "obs": 194743216,
-   "place": "Maynas Province, Peru",
-   "date": "2015-08-05"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110496274/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nelson Apolo, some rights reserved (CC BY-NC)",
-   "obs": 68267481,
-   "place": "WildSumaco Lodge",
-   "date": "2021-01-11"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/142933298/{size}.jpg",
    "license": "cc-by-nc",
@@ -32,14 +16,6 @@
    "obs": 86739590,
    "place": "Ecuador",
    "date": "2020-11-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/713889333/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Blue Niu, some rights reserved (CC BY-NC)",
-   "obs": 389718189,
-   "place": "Autazes, AM, 69240-000, Brazil",
-   "date": "2026-08-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/545780754/{size}.jpg",
@@ -50,12 +26,36 @@
    "date": "2025-07-15"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342400276/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) hr_dragonfly, some rights reserved (CC BY)",
+   "obs": 194743216,
+   "place": "Maynas Province, Peru",
+   "date": "2015-08-05"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/704814425/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) John Bruin, some rights reserved (CC BY-NC)",
    "obs": 385027138,
    "place": "Moyobamba Province, Peru",
    "date": "2019-10-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/713889333/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Blue Niu, some rights reserved (CC BY-NC)",
+   "obs": 389718189,
+   "place": "Autazes, AM, 69240-000, Brazil",
+   "date": "2026-08-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110496274/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nelson Apolo, some rights reserved (CC BY-NC)",
+   "obs": 68267481,
+   "place": "WildSumaco Lodge",
+   "date": "2021-01-11"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/208879060/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Peruvian warbling antbird",
   "url": "https://en.wikipedia.org/wiki/Peruvian_warbling_antbird",
-  "revision": 1368765482,
+  "revision": 1380731447,
   "sections": [
    {
     "h": null,
@@ -157,6 +157,12 @@
    "license": "cc-by-nc",
    "attribution": "(c) Bruno Lima, some rights reserved (CC BY-NC), uploaded by Bruno Lima",
    "photo": 2501392
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/169490963/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) David Pedroza Guimarães, some rights reserved (CC BY-NC), uploaded by David Pedroza Guimarães",
+   "photo": 169490963
   }
  ]
 }

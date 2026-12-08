@@ -1,14 +1,22 @@
 {
  "sci": "Zoothera heinrichi",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 367673,
   "name": "Zoothera heinrichi",
-  "observations": 37,
+  "observations": 46,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Geomalia",
   "common": "Geomalia"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/739362790/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) lucapassalacqua, some rights reserved (CC BY-NC)",
+   "obs": 402732878,
+   "place": "Sulawesi Tengah, ID",
+   "date": "2026-09-02"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/419853241/{size}.jpeg",
    "license": "cc-by-nc",
@@ -32,14 +40,6 @@
    "obs": 358230114,
    "place": "Sulawesi Tengah, ID",
    "date": "2014-09-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/739362790/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) lucapassalacqua, some rights reserved (CC BY-NC)",
-   "obs": 402732878,
-   "place": "Sulawesi Tengah, ID",
-   "date": "2026-09-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444645215/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Geomalia",
   "url": "https://en.wikipedia.org/wiki/Geomalia",
-  "revision": 1328663391,
+  "revision": 1381202268,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Myrmotherula pacifica",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 62540,
   "name": "Myrmotherula pacifica",
-  "observations": 261,
+  "observations": 269,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Pacific_antwren",
   "common": "Pacific Antwren"
  },
@@ -26,36 +26,12 @@
    "date": "2023-06-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/442149090/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Felix Uribe, some rights reserved (CC BY-NC)",
-   "obs": 247550363,
-   "place": "Sonsón, Antioquia, Colombia",
-   "date": "2012-07-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/104819853/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
-   "obs": 65148518,
-   "place": "Reserva Privada Mashpi, Mashpi 150150, Ecuador",
-   "date": "2019-08-23"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/122213753/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Javier David Quiroga Nova, some rights reserved (CC BY-NC)",
    "obs": 74752380,
    "place": "El Carmen de Chucurí, CO-ST, CO",
    "date": "2021-04-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/82360558/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David Ángel-Vasco, some rights reserved (CC BY-NC)",
-   "obs": 51829774,
-   "place": "Cocorná, Antioquia, Colombia",
-   "date": "2020-02-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/76420277/{size}.jpeg",
@@ -66,12 +42,36 @@
    "date": "2020-02-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/589935577/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/82360558/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Santi MD, some rights reserved (CC BY-NC)",
-   "obs": 325794919,
-   "place": "San Luís, Antioquia, Colombia",
-   "date": "2025-11-08"
+   "attribution": "(c) David Ángel-Vasco, some rights reserved (CC BY-NC)",
+   "obs": 51829774,
+   "place": "Cocorná, Antioquia, Colombia",
+   "date": "2020-02-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/104819853/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+   "obs": 65148518,
+   "place": "Reserva Privada Mashpi, Mashpi 150150, Ecuador",
+   "date": "2019-08-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/442149090/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Felix Uribe, some rights reserved (CC BY-NC)",
+   "obs": 247550363,
+   "place": "Sonsón, Antioquia, Colombia",
+   "date": "2012-07-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/357341470/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Natassa Uehara, some rights reserved (CC BY-NC)",
+   "obs": 202355900,
+   "place": "Panamá Province, Panama",
+   "date": "2024-02-13"
   }
  ],
  "wiki": {

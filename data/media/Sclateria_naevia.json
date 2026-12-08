@@ -1,14 +1,38 @@
 {
  "sci": "Sclateria naevia",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 15949,
   "name": "Sclateria naevia",
-  "observations": 240,
+  "observations": 251,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Silvered_antbird",
   "common": "Silvered Antbird"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60165810/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Trevor Van Loon, some rights reserved (CC BY-NC)",
+   "obs": 37907742,
+   "place": "Shushufindi, Ecuador",
+   "date": "2020-01-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/735494108/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Paul Wolf, some rights reserved (CC BY-NC)",
+   "obs": 387553637,
+   "place": "Alta Floresta, BR-MT, BR",
+   "date": "2026-08-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60710831/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Eric Carpenter, some rights reserved (CC BY-NC)",
+   "obs": 38219556,
+   "place": "Meerzorg, Suriname",
+   "date": "2020-01-19"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/343532174/{size}.jpg",
    "license": "cc-by-nc",
@@ -34,22 +58,6 @@
    "date": "2022-08-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60165810/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Trevor Van Loon, some rights reserved (CC BY-NC)",
-   "obs": 37907742,
-   "place": "Shushufindi, Ecuador",
-   "date": "2020-01-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60710831/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Eric Carpenter, some rights reserved (CC BY-NC)",
-   "obs": 38219556,
-   "place": "Meerzorg, Suriname",
-   "date": "2020-01-19"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598745403/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) kcarrol2, some rights reserved (CC BY-NC)",
@@ -58,26 +66,18 @@
    "date": "2025-12-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/735494108/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/760104563/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Paul Wolf, some rights reserved (CC BY-NC)",
-   "obs": 387553637,
-   "place": "Alta Floresta, BR-MT, BR",
-   "date": "2026-08-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/666728460/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Uri Wolkowski, some rights reserved (CC BY-NC)",
-   "obs": 365332970,
-   "place": "Manú Province, Peru",
-   "date": "2025-08-08"
+   "attribution": "(c) Luiz Moschini, some rights reserved (CC BY-NC)",
+   "obs": 413032576,
+   "place": "Sinop - MT, Brasil",
+   "date": "2026-10-11"
   }
  ],
  "wiki": {
   "title": "Silvered antbird",
   "url": "https://en.wikipedia.org/wiki/Silvered_antbird",
-  "revision": 1360682844,
+  "revision": 1380735505,
   "sections": [
    {
     "h": null,
@@ -94,7 +94,7 @@
      "The silvered antbird has these four subspecies:",
      "S. n. naevia (Gmelin, JF, 1788)",
      "S. n. diaphora Todd, 1913",
-     "S. n. argentata (des Murs, 1856)",
+     "S. n. argentata (Des Murs, 1856)",
      "S. n. toddi Hellmayr, 1924"
     ]
    },

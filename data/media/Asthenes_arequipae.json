@@ -1,10 +1,10 @@
 {
  "sci": "Asthenes arequipae",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 1651837,
   "name": "Asthenes arequipae",
-  "observations": 65,
+  "observations": 66,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Dark-winged_canastero",
   "common": "Dark-winged Canastero"
  },
@@ -34,6 +34,14 @@
    "date": "2019-12-03"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/116531808/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY)",
+   "obs": 71565050,
+   "place": "Parinacota Province, Arica y Parinacota, Chile",
+   "date": "2018-07-23"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/187828261/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) capacoscar, some rights reserved (CC BY)",
@@ -48,14 +56,6 @@
    "obs": 28693931,
    "place": "Tronchaderos, Arequipa, Peru",
    "date": "2019-07-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/116531808/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY)",
-   "obs": 71565050,
-   "place": "Parinacota Province, Arica y Parinacota, Chile",
-   "date": "2018-07-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/563706874/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Dark-winged canastero",
   "url": "https://en.wikipedia.org/wiki/Dark-winged_canastero",
-  "revision": 1373276685,
+  "revision": 1380706022,
   "sections": [
    {
     "h": null,
@@ -154,19 +154,19 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/232993896/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) javatru, osa oikeuksista pidätetään (CC BY-NC), lähettänyt javatru",
+   "attribution": "(c) javatru, some rights reserved (CC BY-NC), uploaded by javatru",
    "photo": 232993896
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/116531493/{size}.jpg",
    "license": "cc-by",
-   "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, osa oikeuksista pidätetään (CC BY), lähettänyt Jan Ebr &amp; Ivana Ebrová",
+   "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY), uploaded by Jan Ebr &amp; Ivana Ebrová",
    "photo": 116531493
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/116531808/{size}.jpg",
    "license": "cc-by",
-   "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, osa oikeuksista pidätetään (CC BY), lähettänyt Jan Ebr &amp; Ivana Ebrová",
+   "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY), uploaded by Jan Ebr &amp; Ivana Ebrová",
    "photo": 116531808
   }
  ]

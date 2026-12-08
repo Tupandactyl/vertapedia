@@ -1,10 +1,10 @@
 {
  "sci": "Yuhina brunneiceps",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 15323,
   "name": "Yuhina brunneiceps",
-  "observations": 1735,
+  "observations": 1779,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Taiwan_yuhina",
   "common": "Taiwan Yuhina"
  },
@@ -12,10 +12,18 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/673121792/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) vasong, some rights reserved (CC BY-NC)",
+   "attribution": "(c) va_song, some rights reserved (CC BY-NC)",
    "obs": 368534844,
    "place": "Taiwan, TW",
    "date": "2026-06-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456145300/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 254637741,
+   "place": "FPH4+58, Zhuqi Township, Chiayi County, Taiwan 604",
+   "date": "2024-12-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/152449396/{size}.jpeg",
@@ -64,14 +72,6 @@
    "obs": 192925289,
    "place": "觀霧(Guanwu), Tai'an Township, Miaoli County, Taiwan",
    "date": "2023-12-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/422627702/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jeff Harding, some rights reserved (CC BY-NC)",
-   "obs": 237469901,
-   "place": "Ren’ai Township, Nantou County, Taiwan 546",
-   "date": "2009-03-11"
   }
  ],
  "wiki": {

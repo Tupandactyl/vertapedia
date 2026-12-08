@@ -1,10 +1,10 @@
 {
  "sci": "Turdus fumigatus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 12715,
   "name": "Turdus fumigatus",
-  "observations": 299,
+  "observations": 309,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Cocoa_thrush",
   "common": "Cocoa Thrush"
  },
@@ -34,14 +34,6 @@
    "date": "2024-03-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/233315663/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) max_hof_mann, some rights reserved (CC BY-NC)",
-   "obs": 136684251,
-   "place": "Manizales, Caldas, Kolumbien",
-   "date": "2022-08-30"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/531953069/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) louis_marsaud, some rights reserved (CC BY-NC)",
@@ -50,12 +42,20 @@
    "date": "2025-06-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449064020/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Luiz Moschini, some rights reserved (CC BY-NC)",
-   "obs": 251020531,
-   "place": "Serra do Apiau, Mucajaí - RR, 69340-000, Brasil",
-   "date": "2024-10-20"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60544235/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) William Stephens, some rights reserved (CC BY)",
+   "obs": 38122415,
+   "place": "St Augustine, Trinidad and Tobago",
+   "date": "2014-04-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/500098019/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Julien Renoult, some rights reserved (CC BY)",
+   "obs": 278529814,
+   "place": "Manizales, Caldas, Colombia",
+   "date": "2025-02-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26980365/{size}.jpg",
@@ -66,18 +66,18 @@
    "date": "2018-10-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/500098019/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Julien Renoult, some rights reserved (CC BY)",
-   "obs": 278529814,
-   "place": "Manizales, Caldas, Colombia",
-   "date": "2025-02-07"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449064020/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Luiz Moschini, some rights reserved (CC BY-NC)",
+   "obs": 251020531,
+   "place": "Serra do Apiau, Mucajaí - RR, 69340-000, Brasil",
+   "date": "2024-10-20"
   }
  ],
  "wiki": {
   "title": "Cocoa thrush",
   "url": "https://en.wikipedia.org/wiki/Cocoa_thrush",
-  "revision": 1351365840,
+  "revision": 1385816593,
   "sections": [
    {
     "h": null,

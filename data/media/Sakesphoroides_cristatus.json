@@ -1,10 +1,10 @@
 {
  "sci": "Sakesphoroides cristatus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 1435796,
   "name": "Sakesphoroides cristatus",
-  "observations": 223,
+  "observations": 239,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Silvery-cheeked_antshrike",
   "common": "Silvery-cheeked Antshrike"
  },
@@ -26,20 +26,20 @@
    "date": "2026-03-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/106638996/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) charlesavenengo, some rights reserved (CC BY-NC)",
-   "obs": 66182703,
-   "place": "Tupanatinga - PE, Brasil",
-   "date": "2020-08-30"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/402801697/{size}.jpeg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) José Vinícius de Medeiros, some rights reserved (CC BY-NC-SA)",
+   "obs": 227086285,
+   "place": "Araripina - PE, Brasil",
+   "date": "2024-06-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/532093237/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Thomaz de Carvalho Callado, some rights reserved (CC BY)",
-   "obs": 295564333,
-   "place": "São Bento do Norte - RN, Brasil",
-   "date": "2025-06-19"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/307001270/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Manequinho Correia, some rights reserved (CC BY-NC)",
+   "obs": 176574126,
+   "place": "Serra do Cipó, Santana do Riacho - MG, 35845-000",
+   "date": "2016-10-20"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/303550937/{size}.jpg",
@@ -50,14 +50,6 @@
    "date": "2023-07-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/402801697/{size}.jpeg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) José Vinícius de Medeiros, some rights reserved (CC BY-NC-SA)",
-   "obs": 227086285,
-   "place": "Araripina - PE, Brasil",
-   "date": "2024-06-29"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/161326143/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Frederico Acaz Sonntag, some rights reserved (CC BY-NC)",
@@ -66,18 +58,26 @@
    "date": "2018-10-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/307001270/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/532093237/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Thomaz de Carvalho Callado, some rights reserved (CC BY)",
+   "obs": 295564333,
+   "place": "São Bento do Norte - RN, Brasil",
+   "date": "2025-06-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/106638996/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Manequinho Correia, some rights reserved (CC BY-NC)",
-   "obs": 176574126,
-   "place": "Serra do Cipó, Santana do Riacho - MG, 35845-000",
-   "date": "2016-10-20"
+   "attribution": "(c) charlesavenengo, some rights reserved (CC BY-NC)",
+   "obs": 66182703,
+   "place": "Tupanatinga - PE, Brasil",
+   "date": "2020-08-30"
   }
  ],
  "wiki": {
   "title": "Silvery-cheeked antshrike",
   "url": "https://en.wikipedia.org/wiki/Silvery-cheeked_antshrike",
-  "revision": 1345694231,
+  "revision": 1385813735,
   "sections": [
    {
     "h": null,
@@ -151,5 +151,12 @@
    }
   ]
  },
- "curated": []
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/311522643/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved, uploaded by Ricardo Mitidieri",
+   "photo": 311522643
+  }
+ ]
 }

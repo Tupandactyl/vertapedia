@@ -1,10 +1,10 @@
 {
  "sci": "Alophoixus flaveolus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 14629,
   "name": "Alophoixus flaveolus",
-  "observations": 363,
+  "observations": 375,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-throated_bulbul",
   "common": "White-throated Bulbul"
  },
@@ -34,28 +34,20 @@
    "date": "2016-03-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/734494284/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) 云鸮, some rights reserved (CC BY-NC)",
-   "obs": 400273514,
-   "place": "中国德宏傣族景颇族自治州盈江县中国犀鸟谷 邮政编码: 679312",
-   "date": "2026-02-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/488140439/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Uday Agashe, some rights reserved (CC BY-NC)",
-   "obs": 271374882,
-   "place": "Buxa Forest, West Bengal, India",
-   "date": "2025-03-23"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/176661891/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Rejoice Gassah, some rights reserved (CC BY)",
    "obs": 105306086,
    "place": "Dosdewa Khasi Village, Katamoni,788728, Assam 788728, India",
    "date": "2021-12-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612163729/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) 李哲夫, some rights reserved (CC BY-NC)",
+   "obs": 336826539,
+   "place": "中国云南省德宏傣族景颇族自治州盈江县",
+   "date": "2026-01-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/590817086/{size}.jpg",
@@ -66,18 +58,26 @@
    "date": "2024-05-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612163729/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/488140439/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) 李哲夫, some rights reserved (CC BY-NC)",
-   "obs": 336826539,
-   "place": "中国云南省德宏傣族景颇族自治州盈江县",
-   "date": "2026-01-21"
+   "attribution": "(c) Uday Agashe, some rights reserved (CC BY-NC)",
+   "obs": 271374882,
+   "place": "Buxa Forest, West Bengal, India",
+   "date": "2025-03-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/734494284/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) 云鸮, some rights reserved (CC BY-NC)",
+   "obs": 400273514,
+   "place": "中国德宏傣族景颇族自治州盈江县中国犀鸟谷 邮政编码: 679312",
+   "date": "2026-02-01"
   }
  ],
  "wiki": {
   "title": "White-throated bulbul",
   "url": "https://en.wikipedia.org/wiki/White-throated_bulbul",
-  "revision": 1315372431,
+  "revision": 1388544941,
   "sections": [
    {
     "h": null,
@@ -95,7 +95,7 @@
    },
    {
     "h": "Subspecies",
-    "level": 3,
+    "level": 2,
     "paras": [
      "Two subspecies are recognized:",
      "A. f. flaveolus - (Gould, 1836): Found from eastern Himalayas to northern Myanmar",

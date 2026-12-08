@@ -1,10 +1,10 @@
 {
  "sci": "Cranioleuca berlepschi",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 1506344,
   "name": "Cranioleuca berlepschi",
-  "observations": 14,
+  "observations": 16,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Russet-mantled_softtail",
   "common": "Russet-mantled Softtail"
  },
@@ -53,7 +53,7 @@
  "wiki": {
   "title": "Russet-mantled softtail",
   "url": "https://en.wikipedia.org/wiki/Russet-mantled_softtail",
-  "revision": 1355308714,
+  "revision": 1379851605,
   "sections": [
    {
     "h": null,
@@ -128,10 +128,16 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13425745/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/433274224/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) lauriekoepke, some rights reserved (CC BY-NC)",
-   "photo": 13425745
+   "attribution": "(c) John Sterling, some rights reserved (CC BY-NC), uploaded by John Sterling",
+   "photo": 433274224
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/547755981/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA), uploaded by Thibaud Aronson",
+   "photo": 547755981
   }
  ]
 }

@@ -1,10 +1,10 @@
 {
  "sci": "Staphida castaniceps",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 1289461,
   "name": "Staphida castaniceps",
-  "observations": 197,
+  "observations": 209,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Striated_yuhina",
   "common": "Striated Yuhina"
  },
@@ -19,11 +19,35 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/664496821/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Alen Alex Pathisseril, some rights reserved (CC BY-NC)",
+   "license": "cc-by",
+   "attribution": "(c) Alen Alex Pathisseril, some rights reserved (CC BY)",
    "obs": 364011641,
    "place": "Mizoram, India",
    "date": "2026-05-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/282075636/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Thet Zaw Naing, some rights reserved (CC BY-NC)",
+   "obs": 163105594,
+   "place": "Hkamti, Myanmar (Burma)",
+   "date": "2010-02-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/243353505/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Avinash Bhagat, some rights reserved (CC BY-NC)",
+   "obs": 141988824,
+   "place": "Mishmi Hills, 792110",
+   "date": "2022-03-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/662482572/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) longarms, some rights reserved (CC BY-NC)",
+   "obs": 363081308,
+   "place": "中国云南省德宏傣族景颇族自治州瑞丽市",
+   "date": "2026-04-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/478871779/{size}.jpeg",
@@ -48,36 +72,12 @@
    "obs": 332583026,
    "place": "Namdapha National Park & Tiger Reserve, Miao Changlang, Arunachal Pradesh 792122, India",
    "date": "2025-12-22"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/282075636/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Thet Zaw Naing, some rights reserved (CC BY-NC)",
-   "obs": 163105594,
-   "place": "Hkamti, Myanmar (Burma)",
-   "date": "2010-02-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/662482572/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) longarms, some rights reserved (CC BY-NC)",
-   "obs": 363081308,
-   "place": "中国云南省德宏傣族景颇族自治州瑞丽市",
-   "date": "2026-04-18"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/243353505/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Avinash Bhagat, some rights reserved (CC BY-NC)",
-   "obs": 141988824,
-   "place": "Mishmi Hills, 792110",
-   "date": "2022-03-29"
   }
  ],
  "wiki": {
   "title": "Striated yuhina",
   "url": "https://en.wikipedia.org/wiki/Striated_yuhina",
-  "revision": 1354935827,
+  "revision": 1380563388,
   "sections": [
    {
     "h": null,

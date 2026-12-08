@@ -1,10 +1,10 @@
 {
  "sci": "Myiodynastes chrysocephalus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 16059,
   "name": "Myiodynastes chrysocephalus",
-  "observations": 275,
+  "observations": 286,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Golden-crowned_flycatcher",
   "common": "Golden-crowned Flycatcher"
  },
@@ -16,14 +16,6 @@
    "obs": 37744730,
    "place": "Aguas Calientes",
    "date": "2019-08-22"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444149139/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Leonel Roget, some rights reserved (CC BY)",
-   "obs": 248560897,
-   "place": "Urubamba, Perú",
-   "date": "2024-09-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344081785/{size}.jpeg",
@@ -50,20 +42,28 @@
    "date": "2025-10-30"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444149139/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Leonel Roget, some rights reserved (CC BY)",
+   "obs": 248560897,
+   "place": "Urubamba, Perú",
+   "date": "2024-09-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/203254626/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) mmccown, some rights reserved (CC BY-NC)",
+   "obs": 120191555,
+   "place": "Cuzco, PE",
+   "date": "2022-06-04"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/238748298/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) desertnaturalist, some rights reserved (CC BY)",
    "obs": 139572522,
    "place": "Manu Road Upper, Peru",
    "date": "2022-09-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339190447/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Kurt Hennige, some rights reserved (CC BY-NC)",
-   "obs": 193121564,
-   "place": "Manuel María Caballero, Bolivia",
-   "date": "2023-11-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342402424/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Golden-crowned flycatcher",
   "url": "https://en.wikipedia.org/wiki/Golden-crowned_flycatcher",
-  "revision": 1313853916,
+  "revision": 1380737354,
   "sections": [
    {
     "h": null,

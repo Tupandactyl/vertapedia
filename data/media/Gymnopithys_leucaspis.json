@@ -1,22 +1,14 @@
 {
  "sci": "Gymnopithys leucaspis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 15731,
   "name": "Gymnopithys leucaspis",
-  "observations": 68,
+  "observations": 69,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-cheeked_antbird",
   "common": "White-cheeked Antbird"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60278431/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Trevor Van Loon, some rights reserved (CC BY-NC)",
-   "obs": 37971877,
-   "place": "Francisco de Orellana, Ecuador",
-   "date": "2020-01-03"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/600788406/{size}.jpg",
    "license": "cc-by",
@@ -24,6 +16,14 @@
    "obs": 331210515,
    "place": "Manacapuru - AM, 69400-000, Brasil",
    "date": "2014-07-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60278431/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Trevor Van Loon, some rights reserved (CC BY-NC)",
+   "obs": 37971877,
+   "place": "Francisco de Orellana, Ecuador",
+   "date": "2020-01-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/574577884/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "White-cheeked antbird",
   "url": "https://en.wikipedia.org/wiki/White-cheeked_antbird",
-  "revision": 1357957464,
+  "revision": 1380748052,
   "sections": [
    {
     "h": null,

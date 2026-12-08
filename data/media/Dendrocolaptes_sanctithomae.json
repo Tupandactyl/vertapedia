@@ -1,10 +1,10 @@
 {
  "sci": "Dendrocolaptes sanctithomae",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 11126,
   "name": "Dendrocolaptes sanctithomae",
-  "observations": 1295,
+  "observations": 1336,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Northern_barred_woodcreeper",
   "common": "Northern Barred-Woodcreeper"
  },
@@ -34,20 +34,20 @@
    "date": "2023-04-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/356276305/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ria Vogels, some rights reserved (CC BY-NC)",
-   "obs": 201798734,
-   "place": "La Selva Biological Station, 3 km al sur de Puerto Viejo de Sarapiquí, Heredia Province, Puerto Viejo de Sarapiqui, 41001, Costa Rica",
-   "date": "2011-11-08"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/268880319/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC)",
    "obs": 155543050,
    "place": "Colón District, Panama",
    "date": "2023-04-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/356276305/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ria Vogels, some rights reserved (CC BY-NC)",
+   "obs": 201798734,
+   "place": "La Selva Biological Station, 3 km al sur de Puerto Viejo de Sarapiquí, Heredia Province, Puerto Viejo de Sarapiqui, 41001, Costa Rica",
+   "date": "2011-11-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/291369741/{size}.jpg",
@@ -59,8 +59,8 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/481687130/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Dan Fitzgerald (Fitz), some rights reserved (CC BY-NC)",
+   "license": "cc0",
+   "attribution": "no rights reserved",
    "obs": 268003114,
    "place": "Tulum Municipality, Quintana Roo, Mexico",
    "date": "2025-03-30"
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Northern barred woodcreeper",
   "url": "https://en.wikipedia.org/wiki/Northern_barred_woodcreeper",
-  "revision": 1355307628,
+  "revision": 1379908796,
   "sections": [
    {
     "h": null,

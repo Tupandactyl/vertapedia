@@ -1,10 +1,10 @@
 {
  "sci": "Ochthoeca thoracica",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 1441725,
   "name": "Ochthoeca thoracica",
-  "observations": 82,
+  "observations": 90,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Maroon-belted_chat-tyrant",
   "common": "Maroon-belted Chat-Tyrant"
  },
@@ -16,6 +16,14 @@
    "obs": 66053793,
    "place": "Apalla - Andamarca Road",
    "date": "2020-12-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/103144225/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "obs": 64183059,
+   "place": "Cueva Blanca - Santa Bárbara",
+   "date": "2020-08-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/572751221/{size}.jpg",
@@ -34,20 +42,20 @@
    "date": "2014-08-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/103144225/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
-   "obs": 64183059,
-   "place": "Cueva Blanca - Santa Bárbara",
-   "date": "2020-08-06"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/188204811/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) ken_simonite, some rights reserved (CC BY-NC)",
    "obs": 111484037,
    "place": "Paucartambo Province, Peru",
    "date": "2014-10-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/753251070/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) wildlifereizen, some rights reserved (CC BY-NC)",
+   "obs": 409647514,
+   "place": "Paucartambo, Peru",
+   "date": "2026-06-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54911762/{size}.jpeg",
@@ -58,20 +66,12 @@
    "date": "2019-10-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/260982072/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/759344964/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Tim Forrester, some rights reserved (CC BY-NC)",
-   "obs": 151272963,
-   "place": "RCG7+24G, 08145, Peru",
-   "date": "2011-10-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/553510475/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Kenton, some rights reserved (CC BY-NC)",
-   "obs": 306908797,
+   "attribution": "(c) Rich Kostecke, some rights reserved (CC BY-NC)",
+   "obs": 412651747,
    "place": "Paucartambo Province, Peru",
-   "date": "2025-08-11"
+   "date": "2026-09-14"
   }
  ],
  "wiki": {
@@ -154,7 +154,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1176784/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Nicole LaRoche, osa oikeuksista pidätetään (CC BY-NC), lähettänyt Nicole LaRoche",
+   "attribution": "(c) Nicole LaRoche, some rights reserved (CC BY-NC), uploaded by Nicole LaRoche",
    "photo": 1176784
   }
  ]

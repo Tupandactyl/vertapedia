@@ -1,22 +1,14 @@
 {
  "sci": "Buteo rufinus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 5192,
   "name": "Buteo rufinus",
-  "observations": 8382,
+  "observations": 8794,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Long-legged_buzzard",
   "common": "Long-legged Buzzard"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253635564/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Matthieu Gauvain, some rights reserved (CC BY-NC)",
-   "obs": 147403048,
-   "place": "51510 Thibie, France",
-   "date": "2023-01-13"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/555032702/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 307693804,
    "place": "Κρητικό Πέλαγος, GR",
    "date": "2025-08-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253635564/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Matthieu Gauvain, some rights reserved (CC BY-NC)",
+   "obs": 147403048,
+   "place": "51510 Thibie, France",
+   "date": "2023-01-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179653980/{size}.jpg",
@@ -58,20 +58,20 @@
    "date": "2015-04-23"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/744409578/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Abdessamad Ennoury, some rights reserved (CC BY-NC)",
+   "obs": 405290230,
+   "place": "Benahmed, Morocco",
+   "date": "2026-10-02"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/306026196/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) nkanunnikov, some rights reserved (CC BY-NC)",
    "obs": 176051359,
    "place": "Илийский район, Казахстан",
    "date": "2023-07-30"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/723235048/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Artyom P., some rights reserved (CC BY-NC)",
-   "obs": 394504057,
-   "place": "Vyra, Leningrad Oblast, Russia, 188356",
-   "date": "2026-08-19"
   }
  ],
  "wiki": {

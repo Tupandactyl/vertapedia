@@ -1,14 +1,22 @@
 {
  "sci": "Zosterops conspicillatus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 17456,
   "name": "Zosterops conspicillatus",
-  "observations": 64,
+  "observations": 65,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Bridled_white-eye",
   "common": "Bridled White-eye"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/392308964/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) kaeliswift, some rights reserved (CC BY-NC)",
+   "obs": 221523695,
+   "place": "Aguijan, Tinian, CNMI",
+   "date": "2024-06-09"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/489620675/{size}.jpeg",
    "license": "cc-by-nc",
@@ -20,18 +28,10 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/509523159/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Alfred Daniel J, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Alfred Daniel Johnson, some rights reserved (CC BY-NC)",
    "obs": 283555983,
-   "place": "Commonwealth of the Northern Mariana Islands",
+   "place": "Saipan",
    "date": "2025-05-22"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/392308964/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) kaeliswift, some rights reserved (CC BY-NC)",
-   "obs": 221523695,
-   "place": "Commonwealth of the Northern Mariana Islands",
-   "date": "2024-06-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/121080339/{size}.jpg",
@@ -54,7 +54,7 @@
    "license": "cc-by-nc",
    "attribution": "(c) kaeliswift, some rights reserved (CC BY-NC)",
    "obs": 243562352,
-   "place": "Commonwealth of the Northern Mariana Islands",
+   "place": "Tinian Island, Northern Mariana Islands, MP",
    "date": "2024-09-23"
   },
   {
@@ -62,7 +62,7 @@
    "license": "cc-by-nc",
    "attribution": "(c) Kalin Antonio Ocaña, some rights reserved (CC BY-NC)",
    "obs": 252532891,
-   "place": "Commonwealth of the Northern Mariana Islands",
+   "place": "Saipan, Northern Mariana Islands, MP",
    "date": "2024-05-30"
   },
   {
@@ -70,7 +70,7 @@
    "license": "cc-by-nc",
    "attribution": "(c) forphitz, some rights reserved (CC BY-NC)",
    "obs": 200570740,
-   "place": "Commonwealth of the Northern Mariana Islands",
+   "place": "Saipan, Northern Mariana Islands, MP",
    "date": "2023-10-26"
   }
  ],

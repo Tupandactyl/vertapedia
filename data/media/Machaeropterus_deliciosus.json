@@ -1,14 +1,22 @@
 {
  "sci": "Machaeropterus deliciosus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 14347,
   "name": "Machaeropterus deliciosus",
-  "observations": 278,
+  "observations": 286,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Club-winged_manakin",
   "common": "Club-winged Manakin"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64587841/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) David Monroy R, some rights reserved (CC BY-NC)",
+   "obs": 40741564,
+   "place": "El Sutú--Camino Costa Rica, Mistrato, Risaralda, Colombia",
+   "date": "2018-05-20"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/681484369/{size}.jpg",
    "license": "cc-by-nc",
@@ -18,28 +26,20 @@
    "date": "2026-03-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/113284608/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172395817/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) David Monroy R, some rights reserved (CC BY-NC)",
-   "obs": 69768120,
-   "place": "El Sutú--Camino Costa Rica, Mistrato, Risaralda, Colombia",
-   "date": "2021-01-31"
+   "obs": 103054219,
+   "place": "El Sutú--Camino San Antonio, Mistrato, Risaralda, Colombia",
+   "date": "2021-10-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/123060228/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Khristian Venegas Valencia, some rights reserved (CC BY-NC)",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Khristian Venegas Valencia, some rights reserved (CC BY-NC-SA)",
    "obs": 75238680,
    "place": "Antioquia, CO",
    "date": "2021-02-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/258468412/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 149949267,
-   "place": "Amagusa Preserva, Pacto Aria Mashpi, Quito, Ecuador",
-   "date": "2023-02-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/263418254/{size}.jpg",
@@ -50,20 +50,20 @@
    "date": "2016-04-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/168880930/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Hector Caballero Ballesteros, some rights reserved (CC BY-NC)",
-   "obs": 101149132,
-   "place": "San Jorge-Tumaco, Barbacoas, Nariño, Colombia",
-   "date": "2021-10-03"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335177419/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
    "obs": 191107643,
    "place": "Metropolitan District of Quito, Ecuador",
    "date": "2023-06-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/168880930/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Hector Caballero Ballesteros, some rights reserved (CC BY-NC)",
+   "obs": 101149132,
+   "place": "San Jorge-Tumaco, Barbacoas, Nariño, Colombia",
+   "date": "2021-10-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/591738745/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Club-winged manakin",
   "url": "https://en.wikipedia.org/wiki/Club-winged_manakin",
-  "revision": 1317804096,
+  "revision": 1380659265,
   "sections": [
    {
     "h": null,

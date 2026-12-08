@@ -1,10 +1,10 @@
 {
  "sci": "Fraseria ocreata",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 13194,
   "name": "Fraseria ocreata",
-  "observations": 123,
+  "observations": 126,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Fraser's_forest_flycatcher",
   "common": "African Forest-Flycatcher"
  },
@@ -18,14 +18,6 @@
    "date": "2025-09-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/165765943/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) bureaubenjamin, some rights reserved (CC BY-NC)",
-   "obs": 99441194,
-   "place": "Lekoko, Gabon",
-   "date": "2021-09-01"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/332507152/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Tatiana Thomas, some rights reserved (CC BY-NC)",
@@ -34,12 +26,28 @@
    "date": "2023-06-17"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/165765943/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) bureaubenjamin, some rights reserved (CC BY-NC)",
+   "obs": 99441194,
+   "place": "Lekoko, Gabon",
+   "date": "2021-09-01"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/358701486/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Nick Moore, some rights reserved (CC BY-NC)",
    "obs": 203053528,
    "place": "Twifo Hemang Lower Denkyira, Ghana",
    "date": "2024-03-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/108253683/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) wimvz, some rights reserved (CC BY-NC)",
+   "obs": 67061121,
+   "place": "Abidjan, Ivoorkust",
+   "date": "2019-11-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177808946/{size}.jpeg",
@@ -58,14 +66,6 @@
    "date": "2020-03-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/108253683/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) wimvz, some rights reserved (CC BY-NC)",
-   "obs": 67061121,
-   "place": "Abidjan, Ivoorkust",
-   "date": "2019-11-08"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/603803926/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Audrey Whitlock, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Fraser's forest flycatcher",
   "url": "https://en.wikipedia.org/wiki/Fraser%27s_forest_flycatcher",
-  "revision": 1313974675,
+  "revision": 1380728444,
   "sections": [
    {
     "h": null,

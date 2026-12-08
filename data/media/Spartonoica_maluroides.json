@@ -1,10 +1,10 @@
 {
  "sci": "Spartonoica maluroides",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 11810,
   "name": "Spartonoica maluroides",
-  "observations": 318,
+  "observations": 326,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Bay-capped_wren-spinetail",
   "common": "Bay-capped Wren-Spinetail"
  },
@@ -26,14 +26,6 @@
    "date": "2023-12-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/453085894/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Gonzalo González Mora, some rights reserved (CC BY)",
-   "obs": 253078913,
-   "place": "Buenos Aires, AR",
-   "date": "2024-09-26"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/358599990/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Juan M. Atencio, some rights reserved (CC BY-NC)",
@@ -42,12 +34,12 @@
    "date": "2024-03-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339489408/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 193270197,
-   "place": "San Justo, AR-CB, AR",
-   "date": "2023-09-30"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/453085894/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Gonzalo González Mora, some rights reserved (CC BY)",
+   "obs": 253078913,
+   "place": "Buenos Aires, AR",
+   "date": "2024-09-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/202594597/{size}.jpg",
@@ -56,6 +48,14 @@
    "obs": 119820200,
    "place": "Uruguay",
    "date": "2015-11-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339489408/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 193270197,
+   "place": "San Justo, AR-CB, AR",
+   "date": "2023-09-30"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/477344917/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Bay-capped wren-spinetail",
   "url": "https://en.wikipedia.org/wiki/Bay-capped_wren-spinetail",
-  "revision": 1355308526,
+  "revision": 1385820471,
   "sections": [
    {
     "h": null,

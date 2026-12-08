@@ -1,10 +1,10 @@
 {
  "sci": "Formicivora intermedia",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 1507128,
   "name": "Formicivora intermedia",
-  "observations": 386,
+  "observations": 395,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Northern_white-fringed_antwren",
   "common": "Northern White-fringed Antwren"
  },
@@ -58,26 +58,26 @@
    "date": "2021-01-06"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/666175306/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Luis Felipe Polania, some rights reserved (CC BY-NC)",
+   "obs": 364900563,
+   "place": "Neiva, Huila, Colombia",
+   "date": "2026-05-24"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/695740007/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) tomas_kay, some rights reserved (CC BY)",
    "obs": 380297963,
    "place": "Santa Marta, Magdalena, CO",
    "date": "2026-07-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/71821743/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Oswaldo Hernández, some rights reserved (CC BY-NC)",
-   "obs": 45296729,
-   "place": "Concha Acústica, Caracas, Miranda, Venezuela",
-   "date": "2020-05-08"
   }
  ],
  "wiki": {
   "title": "Northern white-fringed antwren",
   "url": "https://en.wikipedia.org/wiki/Northern_white-fringed_antwren",
-  "revision": 1315107412,
+  "revision": 1379257993,
   "sections": [
    {
     "h": null,
@@ -171,10 +171,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255337559/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/366914685/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) David F. Belmonte, some rights reserved (CC BY), uploaded by David F. Belmonte",
+   "photo": 366914685
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/706015484/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Jerson Marín, some rights reserved (CC BY-NC), uploaded by Jerson Marín",
-   "photo": 255337559
+   "attribution": "(c) Oswaldo Hernández, some rights reserved (CC BY-NC), uploaded by Oswaldo Hernández",
+   "photo": 706015484
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/717454497/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Oswaldo Hernández, some rights reserved (CC BY-NC), uploaded by Oswaldo Hernández",
+   "photo": 717454497
   }
  ]
 }

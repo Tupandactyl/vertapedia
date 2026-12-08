@@ -1,14 +1,22 @@
 {
  "sci": "Agriornis albicauda",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 72475,
   "name": "Agriornis albicauda",
-  "observations": 63,
+  "observations": 64,
   "wikipedia_url": "https://en.wikipedia.org/wiki/White-tailed_shrike-tyrant",
   "common": "White-tailed Shrike-Tyrant"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757402562/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Juan Carlos Figueroa, some rights reserved (CC BY-NC)",
+   "obs": 411690824,
+   "place": "Ecuador",
+   "date": "2026-10-25"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246278094/{size}.jpg",
    "license": "cc-by-nc",
@@ -34,6 +42,14 @@
    "date": "2016-02-14"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/582647726/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Pancho Sornoza, some rights reserved (CC BY-NC)",
+   "obs": 322113009,
+   "place": "Ecuador",
+   "date": "2025-10-20"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246316598/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Brandon Ortiz Arenas, some rights reserved (CC BY-NC)",
@@ -56,28 +72,12 @@
    "obs": 278125655,
    "place": "Cajamarca, PE",
    "date": "2025-04-15"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598677291/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 330182960,
-   "place": "Cajamarca, PE",
-   "date": "2025-11-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/535430842/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Daniel Martínez-Piña, some rights reserved (CC BY-NC)",
-   "obs": 297311157,
-   "place": "Parinacota, CL-AP, CL",
-   "date": "2021-07-29"
   }
  ],
  "wiki": {
   "title": "White-tailed shrike-tyrant",
   "url": "https://en.wikipedia.org/wiki/White-tailed_shrike-tyrant",
-  "revision": 1363744799,
+  "revision": 1380591922,
   "sections": [
    {
     "h": null,

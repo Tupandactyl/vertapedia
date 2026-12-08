@@ -1,22 +1,14 @@
 {
  "sci": "Myrmotherula menetriesii",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 15848,
   "name": "Myrmotherula menetriesii",
-  "observations": 111,
+  "observations": 116,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Grey_antwren",
   "common": "Gray Antwren"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250874306/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Anderson Sandro, some rights reserved (CC BY-NC)",
-   "obs": 145981801,
-   "place": "Parauapebas - PA, 68515-000, Brasil",
-   "date": "2018-06-24"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/495952384/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 276126737,
    "place": "Roura, GF-CY, GF",
    "date": "2025-04-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250874306/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Anderson Sandro, some rights reserved (CC BY-NC)",
+   "obs": 145981801,
+   "place": "Parauapebas - PA, 68515-000, Brasil",
+   "date": "2018-06-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11147265/{size}.jpg",
@@ -50,20 +50,20 @@
    "date": "2025-08-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/549370224/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ariel R., some rights reserved (CC BY-NC)",
-   "obs": 304728799,
-   "place": "Tambopata, Peru",
-   "date": "2025-08-01"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60165778/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Trevor Van Loon, some rights reserved (CC BY-NC)",
    "obs": 37907739,
    "place": "Shushufindi, Ecuador",
    "date": "2020-01-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/549370224/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ariel R., some rights reserved (CC BY-NC)",
+   "obs": 304728799,
+   "place": "Tambopata, Peru",
+   "date": "2025-08-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/441956039/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Grey antwren",
   "url": "https://en.wikipedia.org/wiki/Grey_antwren",
-  "revision": 1314602824,
+  "revision": 1389040688,
   "sections": [
    {
     "h": null,
@@ -93,7 +93,7 @@
      "The grey-throated antwren has these five subspecies:",
      "M. m. pallida Berlepsch & Hartert, EJO, 1902",
      "M. m. cinereiventris Sclater, PL & Salvin, 1868",
-     "M. m. menetriesii (d'Orbigny, 1837)",
+     "M. m. menetriesii (d'Orbigny, 1838)",
      "M. m. berlepschi Hellmayr, 1903",
      "M. m. omissa Todd, 1927"
     ]

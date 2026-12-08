@@ -1,10 +1,10 @@
 {
  "sci": "Myrmelastes hyperythrus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 554135,
   "name": "Myrmelastes hyperythrus",
-  "observations": 212,
+  "observations": 217,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Plumbeous_antbird",
   "common": "Plumbeous Antbird"
  },
@@ -58,20 +58,20 @@
    "date": "2025-10-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607311551/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Liam Pentangelo, some rights reserved (CC BY-NC)",
-   "obs": 334437343,
-   "place": "Maynas Province, Peru",
-   "date": "2025-09-15"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/161078706/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
    "obs": 96918396,
    "place": "Shushufindi, Ecuador",
    "date": "2021-09-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607311551/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Liam Pentangelo, some rights reserved (CC BY-NC)",
+   "obs": 334437343,
+   "place": "Maynas Province, Peru",
+   "date": "2025-09-15"
   }
  ],
  "wiki": {
@@ -156,6 +156,12 @@
    "license": "cc-by-nc",
    "attribution": "(c) Carmelo López Abad, some rights reserved (CC BY-NC), uploaded by Carmelo López Abad",
    "photo": 1355935
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/204027131/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Arman Moreno, some rights reserved (CC BY-NC), uploaded by Arman Moreno",
+   "photo": 204027131
   }
  ]
 }

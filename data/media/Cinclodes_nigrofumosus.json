@@ -1,10 +1,10 @@
 {
  "sci": "Cinclodes nigrofumosus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 11377,
   "name": "Cinclodes nigrofumosus",
-  "observations": 772,
+  "observations": 798,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Chilean_seaside_cinclodes",
   "common": "Seaside Cinclodes"
  },
@@ -32,6 +32,14 @@
    "obs": 61570067,
    "place": "Algarrobo, Valparaíso, Chile",
    "date": "2020-10-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/614467725/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Burak Doğansoysal, some rights reserved (CC BY-NC)",
+   "obs": 337948772,
+   "place": "CG8V+FMJ Cachagua, Zapallar, Chile",
+   "date": "2026-02-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/290654011/{size}.jpg",
@@ -64,20 +72,12 @@
    "obs": 284963368,
    "place": "Viña del Mar, Valparaíso, Chile",
    "date": "2025-05-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2010886/{size}.JPG",
-   "license": "cc-by-nc",
-   "attribution": "(c) Bastian Riveros Flores, some rights reserved (CC BY-NC)",
-   "obs": 1639429,
-   "place": "Punta choros, Chile",
-   "date": "2015-02-13"
   }
  ],
  "wiki": {
   "title": "Chilean seaside cinclodes",
   "url": "https://en.wikipedia.org/wiki/Chilean_seaside_cinclodes",
-  "revision": 1355307393,
+  "revision": 1389051537,
   "sections": [
    {
     "h": null,

@@ -1,14 +1,22 @@
 {
  "sci": "Myrmornis torquata",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 15963,
   "name": "Myrmornis torquata",
-  "observations": 37,
+  "observations": 38,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Wing-banded_antbird",
   "common": "Wing-banded Antbird"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/334885946/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) David Scott, some rights reserved (CC BY-NC)",
+   "obs": 190963522,
+   "place": "Panamá Province, Panama",
+   "date": "2023-11-10"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444836791/{size}.jpeg",
    "license": "cc-by",
@@ -26,12 +34,12 @@
    "date": "2021-04-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/334885946/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David Scott, some rights reserved (CC BY-NC)",
-   "obs": 190963522,
-   "place": "Panamá Province, Panama",
-   "date": "2023-11-10"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254486141/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Kai Squires, some rights reserved (CC BY)",
+   "obs": 147849584,
+   "place": "Guna Yala, Panama",
+   "date": "2023-02-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58679589/{size}.jpeg",
@@ -40,14 +48,6 @@
    "obs": 37055731,
    "place": "Cana, Darién Province, Panama",
    "date": "2019-12-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254486141/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Kai Squires, some rights reserved (CC BY)",
-   "obs": 147849584,
-   "place": "Guna Yala, Panama",
-   "date": "2023-02-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/264369812/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Wing-banded antbird",
   "url": "https://en.wikipedia.org/wiki/Wing-banded_antbird",
-  "revision": 1315313387,
+  "revision": 1389784845,
   "sections": [
    {
     "h": null,

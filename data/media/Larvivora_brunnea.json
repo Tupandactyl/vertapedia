@@ -1,14 +1,22 @@
 {
  "sci": "Larvivora brunnea",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 145059,
   "name": "Larvivora brunnea",
-  "observations": 403,
+  "observations": 428,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Indian_blue_robin",
   "common": "Indian Blue Robin"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/752290105/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dhruva Punde, some rights reserved (CC BY-NC)",
+   "obs": 409178546,
+   "place": "Shivalaya Society, Pashan, Pune, Maharashtra 411021, India",
+   "date": "2026-10-18"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/622495971/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,12 +34,28 @@
    "date": "2022-12-29"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/299704813/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Avinash Bhagat, some rights reserved (CC BY-NC)",
+   "obs": 172644962,
+   "place": "Old Dandeli, Dandeli, Karnataka 581325, India",
+   "date": "2013-12-28"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/286764474/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Jagdish Singh Negi, some rights reserved (CC BY)",
    "obs": 165649793,
    "place": "Chitgal Gaon, Uttarakhand 262551, India",
    "date": "2023-05-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/590337199/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nachikethan VM, some rights reserved (CC BY-NC)",
+   "obs": 325995045,
+   "place": "Vakkiel Thotum, Muligur Village, Emerald Post, Ooty, Tamil Nadu 643209, India",
+   "date": "2025-11-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/289589946/{size}.jpeg",
@@ -42,36 +66,12 @@
    "date": "2023-02-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/297757989/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Avinash Bhagat, some rights reserved (CC BY-NC)",
-   "obs": 171585895,
-   "place": "Matheran, Maharashtra, India",
-   "date": "2016-02-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/299704813/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Avinash Bhagat, some rights reserved (CC BY-NC)",
-   "obs": 172644962,
-   "place": "Old Dandeli, Dandeli, Karnataka 581325, India",
-   "date": "2013-12-28"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61569052/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) John Brew, some rights reserved (CC BY)",
    "obs": 38711980,
    "place": "Attadi, Coonoor, Tamil Nadu, IN",
    "date": "2020-02-09"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/590337199/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nachikethan VM, some rights reserved (CC BY-NC)",
-   "obs": 325995045,
-   "place": "Vakkiel Thotum, Muligur Village, Emerald Post, Ooty, Tamil Nadu 643209, India",
-   "date": "2025-11-06"
   }
  ],
  "wiki": {

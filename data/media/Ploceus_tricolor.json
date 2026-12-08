@@ -1,10 +1,10 @@
 {
  "sci": "Ploceus tricolor",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 13819,
   "name": "Ploceus tricolor",
-  "observations": 73,
+  "observations": 74,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Yellow-mantled_weaver",
   "common": "Yellow-mantled Weaver"
  },
@@ -42,6 +42,14 @@
    "date": "2026-06-26"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/447574687/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) DavidLarson, some rights reserved (CC BY-NC)",
+   "obs": 250276288,
+   "place": "Adansi South, Ghana",
+   "date": "2024-10-15"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/190525657/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) David Bishop, some rights reserved (CC BY-NC)",
@@ -58,14 +66,6 @@
    "date": "2015-03-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/447574687/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) DavidLarson, some rights reserved (CC BY-NC)",
-   "obs": 250276288,
-   "place": "Adansi South, Ghana",
-   "date": "2024-10-15"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/164873552/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) bureaubenjamin, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Yellow-mantled weaver",
   "url": "https://en.wikipedia.org/wiki/Yellow-mantled_weaver",
-  "revision": 1315188714,
+  "revision": 1379847947,
   "sections": [
    {
     "h": null,
@@ -93,13 +93,13 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/68411611/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC), uploaded by Nik Borrow",
+   "attribution": "(c) Nik Borrow, alguns direitos reservados (CC BY-NC), carregado por Nik Borrow",
    "photo": 68411611
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/190525712/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) David Bishop, some rights reserved (CC BY-NC), uploaded by David Bishop",
+   "attribution": "(c) David Bishop, alguns direitos reservados (CC BY-NC), carregado por David Bishop",
    "photo": 190525712
   }
  ]

@@ -1,10 +1,10 @@
 {
  "sci": "Hemitriccus orbitatus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 16314,
   "name": "Hemitriccus orbitatus",
-  "observations": 195,
+  "observations": 204,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Eye-ringed_tody-tyrant",
   "common": "Eye-ringed Tody-Tyrant"
  },
@@ -42,6 +42,14 @@
    "date": "2025-06-26"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/762794782/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Carsten Sekula, some rights reserved (CC BY-NC)",
+   "obs": 414364183,
+   "place": "Rio de Janeiro, BR",
+   "date": "2026-06-08"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/257809620/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Miguel P. Biasoli, some rights reserved (CC BY-NC)",
@@ -50,12 +58,12 @@
    "date": "2023-01-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/545049305/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Bruno Luka de Souza Bambirra Silveira, some rights reserved (CC BY)",
-   "obs": 302440887,
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/471817006/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 262717336,
    "place": "Rio de Janeiro, BR",
-   "date": "2025-05-03"
+   "date": "2025-02-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624968230/{size}.jpg",
@@ -64,20 +72,12 @@
    "obs": 343127585,
    "place": "Rio de Janeiro, BR",
    "date": "2026-03-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/471817006/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 262717336,
-   "place": "Rio de Janeiro, BR",
-   "date": "2025-02-22"
   }
  ],
  "wiki": {
   "title": "Eye-ringed tody-tyrant",
   "url": "https://en.wikipedia.org/wiki/Eye-ringed_tody-tyrant",
-  "revision": 1313753141,
+  "revision": 1385813677,
   "sections": [
    {
     "h": null,
@@ -152,10 +152,22 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/188481954/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) eduardovieira17, some rights reserved (CC BY-NC), uploaded by eduardovieira17",
+   "photo": 188481954
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/153116/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Tim Hirsch, some rights reserved (CC BY)",
    "photo": 153116
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/322543448/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved, uploaded by Paulo Mascaretti",
+   "photo": 322543448
   }
  ]
 }

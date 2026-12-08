@@ -1,14 +1,22 @@
 {
  "sci": "Pogonotriccus ophthalmicus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 1440091,
   "name": "Pogonotriccus ophthalmicus",
-  "observations": 192,
+  "observations": 208,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Marble-faced_bristle_tyrant",
   "common": "Marble-faced Bristle-Tyrant"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/690849552/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Kevin Metcalf, some rights reserved (CC BY-NC)",
+   "obs": 377768673,
+   "place": "Archidona Canton, Ecuador",
+   "date": "2026-03-31"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/271250446/{size}.jpg",
    "license": "cc-by-nc",
@@ -18,12 +26,20 @@
    "date": "2022-10-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/690849552/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/755119742/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Kevin Metcalf, some rights reserved (CC BY-NC)",
-   "obs": 377768673,
-   "place": "Archidona Canton, Ecuador",
-   "date": "2026-03-31"
+   "attribution": "(c) Alejandro Williams Viveros, some rights reserved (CC BY-NC)",
+   "obs": 410566387,
+   "place": "Bremen, Circasia, Quindío, CO",
+   "date": "2026-10-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757232679/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) tomas_kay, some rights reserved (CC BY)",
+   "obs": 411606507,
+   "place": "Tapir Trail, Quijos, Napo, EC",
+   "date": "2026-10-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/489395285/{size}.jpg",
@@ -42,14 +58,6 @@
    "date": "2023-04-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60694104/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) John G. Phillips, some rights reserved (CC BY)",
-   "obs": 38211038,
-   "place": "Quijos, Ecuador",
-   "date": "2020-01-12"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/365390294/{size}.jpg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) Gary Leavens, some rights reserved (CC BY-NC-SA)",
@@ -58,20 +66,12 @@
    "date": "2018-12-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/258315199/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Emily Hjalmarson, some rights reserved (CC BY-NC)",
-   "obs": 149870538,
-   "place": "WildSumaco, Ecuador",
-   "date": "2022-10-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64789338/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David Monroy R, some rights reserved (CC BY-NC)",
-   "obs": 40867713,
-   "place": "Victoria-Samaná, Victoria, Caldas, Colombia",
-   "date": "2019-12-06"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60694104/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) John G. Phillips, some rights reserved (CC BY)",
+   "obs": 38211038,
+   "place": "Quijos, Ecuador",
+   "date": "2020-01-12"
   }
  ],
  "wiki": {

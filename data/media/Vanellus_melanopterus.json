@@ -1,10 +1,10 @@
 {
  "sci": "Vanellus melanopterus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 4864,
   "name": "Vanellus melanopterus",
-  "observations": 562,
+  "observations": 592,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black-winged_lapwing",
   "common": "Black-winged Lapwing"
  },
@@ -34,28 +34,12 @@
    "date": "2017-10-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/471628554/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761185812/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Szymon Bzoma, some rights reserved (CC BY-NC)",
-   "obs": 262597164,
-   "place": "Willowton, Pietermaritzburg, 3201, Republika Południowej Afryki",
-   "date": "2025-01-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/466321157/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Henry de Lange, some rights reserved (CC BY)",
-   "obs": 259738849,
-   "place": "Cacadu, ZA-EC, ZA",
-   "date": "2024-11-30"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/443347111/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) olwensands, some rights reserved (CC BY-NC)",
-   "obs": 248160316,
-   "place": "Sarah Baartman District Municipality, South Africa",
-   "date": "2024-01-06"
+   "attribution": "(c) markusgmeiner, some rights reserved (CC BY-NC)",
+   "obs": 413563060,
+   "place": "Ol Pejeta Conservancy, Central, Kenya",
+   "date": "2015-01-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/632615966/{size}.jpg",
@@ -72,6 +56,22 @@
    "obs": 19955735,
    "place": "Ngorongoro, Tanzania",
    "date": "2016-07-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/466321157/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Henry de Lange, some rights reserved (CC BY)",
+   "obs": 259738849,
+   "place": "Cacadu, ZA-EC, ZA",
+   "date": "2024-11-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/471628554/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Szymon Bzoma, some rights reserved (CC BY-NC)",
+   "obs": 262597164,
+   "place": "Willowton, Pietermaritzburg, 3201, Republika Południowej Afryki",
+   "date": "2025-01-24"
   }
  ],
  "wiki": {
@@ -120,22 +120,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/633512/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Steve Garvie, some rights reserved (CC BY-NC-SA)",
-   "photo": 633512
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/315781268/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) RAFAEL, some rights reserved (CC BY-NC), uploaded by RAFAEL",
+   "photo": 315781268
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30790566/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764551784/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) David Bygott, some rights reserved (CC BY-NC), uploaded by David Bygott",
-   "photo": 30790566
+   "attribution": "(c) John Turner Cambridge, some rights reserved (CC BY-NC), uploaded by John Turner Cambridge",
+   "photo": 764551784
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604024923/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/435385553/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) leekelai, some rights reserved (CC BY-NC), uploaded by leekelai",
-   "photo": 604024923
+   "attribution": "(c) jean hirons, some rights reserved (CC BY-NC), uploaded by jean hirons",
+   "photo": 435385553
   }
  ]
 }

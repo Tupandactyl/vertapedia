@@ -1,14 +1,38 @@
 {
  "sci": "Oenanthe seebohmi",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 1423852,
   "name": "Oenanthe seebohmi",
-  "observations": 590,
+  "observations": 597,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Atlas_wheatear",
   "common": "Seebohm's Wheatear"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/270216122/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) mmissoum, some rights reserved (CC BY-NC)",
+   "obs": 156281035,
+   "place": "Aït Boumahdi, Algeria",
+   "date": "2023-04-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/184333071/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Bouazza Abdellah, some rights reserved (CC BY-NC)",
+   "obs": 109377010,
+   "place": "Oukaïmeden, Maroc",
+   "date": "2012-05-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252760870/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Mourad Harzallah, some rights reserved (CC BY)",
+   "obs": 146952604,
+   "place": "Tikjda, Algérie",
+   "date": "2019-08-16"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/257257853/{size}.jpeg",
    "license": "cc-by",
@@ -16,14 +40,6 @@
    "obs": 149306797,
    "place": "Tikjda, Algérie",
    "date": "2020-05-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/257100331/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Mourad Harzallah, some rights reserved (CC BY)",
-   "obs": 149222074,
-   "place": "Tikjda, Algérie",
-   "date": "2019-06-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/633580286/{size}.jpg",
@@ -34,28 +50,12 @@
    "date": "2026-03-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/270216122/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) mmissoum, some rights reserved (CC BY-NC)",
-   "obs": 156281035,
-   "place": "Aït Boumahdi, Algeria",
-   "date": "2023-04-01"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/666799852/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Karim Haddad, some rights reserved (CC BY)",
    "obs": 365235191,
    "place": "Algeria",
    "date": "2026-04-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/184333071/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Bouazza Abdellah, some rights reserved (CC BY-NC)",
-   "obs": 109377010,
-   "place": "Oukaïmeden, Maroc",
-   "date": "2012-05-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/592338636/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Atlas wheatear",
   "url": "https://en.wikipedia.org/wiki/Atlas_wheatear",
-  "revision": 1314230428,
+  "revision": 1387004883,
   "sections": [
    {
     "h": null,
@@ -118,7 +118,7 @@
     "h": "Habitat",
     "level": 2,
     "paras": [
-     "The Atlas wheatear breeds in mountains on stony plataeux and sparsely vegetated slopes with scattered boulders between 1,700 and 2,300m, although may breed as low as 150m in Algeria. It nests in holes in the ground or between boulders. It winters in open areas of semi-arid savanna although it favours the more humid Guinea savanna with scattered trees such as acacia, Balanites and Salvadora over more arid regions nearer the edge of the desert."
+     "The Atlas wheatear breeds in mountains on stony plateaux and sparsely vegetated slopes with scattered boulders between 1,700 and 2,300m, although may breed as low as 150m in Algeria. It nests in holes in the ground or between boulders. It winters in open areas of semi-arid savanna although it favours the more humid Guinea savanna with scattered trees such as acacia, Balanites and Salvadora over more arid regions nearer the edge of the desert."
     ]
    }
   ]
@@ -127,19 +127,19 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/443901386/{size}.jpg",
    "license": "cc-by",
-   "attribution": "(c) Karim Haddad, some rights reserved (CC BY), uploaded by Karim Haddad",
+   "attribution": "(c) Karim Haddad,  זכויות יוצרים חלקיות (CC BY), הועלה על ידי Karim Haddad",
    "photo": 443901386
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/86235491/{size}.jpg",
    "license": "cc0",
-   "attribution": "no rights reserved, uploaded by karim Attouche",
+   "attribution": "ללא זכויות יוצרים, הועלה על ידי karim Attouche",
    "photo": 86235491
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/207421605/{size}.jpeg",
    "license": "cc-by",
-   "attribution": "(c) Mourad Harzallah, some rights reserved (CC BY), uploaded by Mourad Harzallah",
+   "attribution": "(c) Mourad Harzallah,  זכויות יוצרים חלקיות (CC BY), הועלה על ידי Mourad Harzallah",
    "photo": 207421605
   }
  ]

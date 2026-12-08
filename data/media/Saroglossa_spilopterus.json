@@ -1,10 +1,10 @@
 {
  "sci": "Saroglossa spilopterus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 793271,
   "name": "Saroglossa spilopterus",
-  "observations": 116,
+  "observations": 119,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Spot-winged_starling",
   "common": "Spot-winged Starling"
  },
@@ -34,14 +34,6 @@
    "date": "2025-01-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601820981/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Gannu03, some rights reserved (CC BY-SA)",
-   "obs": 331713738,
-   "place": "Parashar Road, Tehsil Sadar, Near Kataula, Kamand Campus, Kamand, Suran, Himachal Pradesh 175005, India",
-   "date": "2025-04-27"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/689062164/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) William Narzary, some rights reserved (CC BY-NC)",
@@ -50,12 +42,12 @@
    "date": "2026-06-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/231354563/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Jagdish Singh Negi, some rights reserved (CC BY)",
-   "obs": 135627480,
-   "place": "Kathgodam",
-   "date": "2022-09-09"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601820981/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Gannu03, some rights reserved (CC BY-SA)",
+   "obs": 331713738,
+   "place": "Parashar Road, Tehsil Sadar, Near Kataula, Kamand Campus, Kamand, Suran, Himachal Pradesh 175005, India",
+   "date": "2025-04-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59209485/{size}.jpg",
@@ -64,6 +56,14 @@
    "obs": 37358372,
    "place": "Sairu Hill Resort",
    "date": "2020-01-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/231354563/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Jagdish Singh Negi, some rights reserved (CC BY)",
+   "obs": 135627480,
+   "place": "Kathgodam",
+   "date": "2022-09-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/214097404/{size}.jpg",
@@ -77,14 +77,29 @@
  "wiki": {
   "title": "Spot-winged starling",
   "url": "https://en.wikipedia.org/wiki/Spot-winged_starling",
-  "revision": 1371056983,
+  "revision": 1383349057,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The spot-winged starling (Saroglossa spilopterus) is a species of starling in the family Sturnidae. It breeds in northern India and western Nepal; it winters in Northeast India, north-eastern Bangladesh and Myanmar. Its natural habitats are subtropical or tropical moist lowland forest and subtropical or tropical moist montane forest. This species was first bred in the UK by Mrs K.M. Scamell in 1969. A detailed account of the breeding can be found in the January/February 1970 edition of Foreign Birds, the journal of the Foreign Bird League.",
+     "The spot-winged starling (Saroglossa spilopterus) is a species of starling in the family Sturnidae. It breeds in northern India and western Nepal; it winters in Northeast India, north-eastern Bangladesh and Myanmar. Its natural habitats are subtropical or tropical moist lowland forest and subtropical or tropical moist montane forest.",
      "It eats insects and fruit. It also feeds on nectar from Erythrina, Bombax, and Grevillea trees."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "The spot-winged starling is a small starling with light yellow or whitish eyes. It has an average length of 19 cm (7.5 in) and an average mass of 47.5 g (1.68 oz). Adult males have dark-edged grey feathers on the upperparts and reddish-brown rumps. The underparts are largely chestnut-brown, with pale areas along the breast and belly. The wings are blackish with an olive-green gloss and a white blotch on the primaries. The tail is rufous-brown. The chin and throat are reddish-brown, while the rest of the head is greyish-black. The legs are dark brown and the beaks are black. Females are much more brown, with greyish-brown upperparts. The underparts down to the throat are dark-streaked light brown, while the flanks and belly are whitish. Juveniles are similar to females, but lack the pale eyes of the adults."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "Spot-winged starlings are native to the Indian subcontinent, breeding in the foothills of the Himalayas from Himachal Pradesh east through Uttarakhand to Nepal and northern Uttar Pradesh. They are migratory, spending the winter in Northeast India, Bangladesh, Myanmar, and northwestern Thailand. They can be seen as passage migrants in West Bengal and Sikkim.",
+     "These starlings prefer open montane forests at elevations of 700–1,000 m (2,300–3,300 ft), although they can be found as high as 2,000 m (6,600 ft) in some locations. During the non-breeding season, they are sometimes seen in lowlands."
     ]
    }
   ]

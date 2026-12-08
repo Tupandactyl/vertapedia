@@ -1,10 +1,10 @@
 {
  "sci": "Ixos mcclellandii",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 144917,
   "name": "Ixos mcclellandii",
-  "observations": 2283,
+  "observations": 2421,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Mountain_bulbul",
   "common": "Mountain Bulbul"
  },
@@ -50,6 +50,14 @@
    "date": "2026-06-06"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/771259064/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) LightningCreeper, some rights reserved (CC BY-NC)",
+   "obs": 418602218,
+   "place": "Nanjing Tech University, Jiangsu, China",
+   "date": "2025-09-21"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/256087731/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Stargazer, some rights reserved (CC BY-NC)",
@@ -64,20 +72,12 @@
    "obs": 351605576,
    "place": "Changsha, Hunan, CN",
    "date": "2026-04-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26554578/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Alan Kwok (King Lun), Ada Tai (Ah Heung) / 阿達蘭 AdAlan, some rights reserved (CC BY-NC)",
-   "obs": 17464047,
-   "place": "香港沙田",
-   "date": "2018-10-13"
   }
  ],
  "wiki": {
   "title": "Mountain bulbul",
   "url": "https://en.wikipedia.org/wiki/Mountain_bulbul",
-  "revision": 1354834981,
+  "revision": 1379852320,
   "sections": [
    {
     "h": null,

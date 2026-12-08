@@ -1,10 +1,10 @@
 {
  "sci": "Leptocoma brasiliana",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 145148,
   "name": "Leptocoma brasiliana",
-  "observations": 829,
+  "observations": 847,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Van_Hasselt's_sunbird",
   "common": "Van Hasselt's Sunbird"
  },
@@ -16,6 +16,14 @@
    "obs": 207363042,
    "place": "Cnr Bukit Batok East Avenue 2, Bukit Batok East Ave 6, Bukit Batok Nature Park, and, Singapore 659761",
    "date": "2024-04-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/755492266/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Saran Pluemjit, some rights reserved (CC BY-NC)",
+   "obs": 410746187,
+   "place": "V4P6+38C, Takien Tong, Khao Khitchakut District, Chanthaburi 22210, Thailand",
+   "date": "2026-10-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/536357392/{size}.jpg",
@@ -50,14 +58,6 @@
    "date": "2025-02-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/704484/{size}.JPG",
-   "license": "cc-by-nc",
-   "attribution": "(c) Carmelo López Abad, some rights reserved (CC BY-NC)",
-   "obs": 552250,
-   "place": "Ko Tarutao National Park, Satun province, Thailand",
-   "date": "2008-12-07"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/625905611/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Vijay Anand Ismavel, some rights reserved (CC BY-NC)",
@@ -66,18 +66,18 @@
    "date": "2026-03-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/448461752/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/704484/{size}.JPG",
    "license": "cc-by-nc",
-   "attribution": "(c) Olli Pihlajamaa, some rights reserved (CC BY-NC)",
-   "obs": 250717355,
-   "place": "Tân Phú District, Dong Nai, Vietnam",
-   "date": "2024-10-31"
+   "attribution": "(c) Carmelo López Abad, some rights reserved (CC BY-NC)",
+   "obs": 552250,
+   "place": "Ko Tarutao National Park, Satun province, Thailand",
+   "date": "2008-12-07"
   }
  ],
  "wiki": {
   "title": "Van Hasselt's sunbird",
   "url": "https://en.wikipedia.org/wiki/Van_Hasselt%27s_sunbird",
-  "revision": 1379223229,
+  "revision": 1379728163,
   "sections": [
    {
     "h": null,

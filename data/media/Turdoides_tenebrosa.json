@@ -1,10 +1,10 @@
 {
  "sci": "Turdoides tenebrosa",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 73540,
   "name": "Turdoides tenebrosa",
-  "observations": 15,
+  "observations": 17,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Dusky_babbler",
   "common": "Dusky Babbler"
  },
@@ -45,7 +45,7 @@
  "wiki": {
   "title": "Dusky babbler",
   "url": "https://en.wikipedia.org/wiki/Dusky_babbler",
-  "revision": 1348759411,
+  "revision": 1379847459,
   "sections": [
    {
     "h": null,
@@ -62,8 +62,14 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/82337926/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC), uploaded by Nik Borrow",
+   "attribution": "(c) Nik Borrow, algunos derechos reservados (CC BY-NC), subido por Nik Borrow",
    "photo": 82337926
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249173048/{size}.png",
+   "license": "cc-by-nc",
+   "attribution": "(c) thierry_aebischer_chinko, algunos derechos reservados (CC BY-NC), subido por thierry_aebischer_chinko",
+   "photo": 249173048
   }
  ]
 }

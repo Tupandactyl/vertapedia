@@ -1,10 +1,10 @@
 {
  "sci": "Pipreola formosa",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 8772,
   "name": "Pipreola formosa",
-  "observations": 25,
+  "observations": 26,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Handsome_fruiteater",
   "common": "Handsome Fruiteater"
  },
@@ -27,19 +27,11 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469701829/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Juan Yarza y Yaudimar Bermúdez, some rights reserved (CC BY-NC)",
+   "license": "cc-by",
+   "attribution": "(c) Juan Yarza y Yaudimar Bermúdez, some rights reserved (CC BY)",
    "obs": 261446220,
    "place": "58CH+65V, Curimagua 4162, Falcón, Venezuela",
    "date": "2025-01-25"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/104823270/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jhonathan Miranda, some rights reserved (CC BY-NC)",
-   "obs": 65152809,
-   "place": "Palmicha 2040, Carabobo, Venezuela",
-   "date": "2020-10-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30930163/{size}.jpeg",
@@ -48,12 +40,20 @@
    "obs": 20035218,
    "place": "Aragua, Venezuela",
    "date": "2008-01-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/104823270/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jhonathan Miranda, some rights reserved (CC BY-NC)",
+   "obs": 65152809,
+   "place": "Palmicha 2040, Carabobo, Venezuela",
+   "date": "2020-10-24"
   }
  ],
  "wiki": {
   "title": "Handsome fruiteater",
   "url": "https://en.wikipedia.org/wiki/Handsome_fruiteater",
-  "revision": 1322648943,
+  "revision": 1381595652,
   "sections": [
    {
     "h": null,
@@ -94,7 +94,7 @@
     "h": "Movement",
     "level": 3,
     "paras": [
-     "The handsome fruiteater is a year-round resident."
+     "The handsome fruiteater is a year-round resident of its native habitat, making it a sedentary species."
     ]
    },
    {

@@ -1,10 +1,10 @@
 {
  "sci": "Copsychus sechellarum",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 13166,
   "name": "Copsychus sechellarum",
-  "observations": 85,
+  "observations": 91,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Seychelles_magpie-robin",
   "common": "Seychelles Magpie-Robin"
  },
@@ -34,14 +34,6 @@
    "date": "2012-10-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/488826919/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) vyh3, some rights reserved (CC BY)",
-   "obs": 271742782,
-   "place": null,
-   "date": "2025-03-31"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/486278878/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Lorenzo Vinciguerra, some rights reserved (CC BY-NC)",
@@ -50,12 +42,12 @@
    "date": "2025-04-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/707967224/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/488826919/{size}.jpg",
    "license": "cc-by",
-   "attribution": "(c) Rafael Würtemberger, some rights reserved (CC BY)",
-   "obs": 386663386,
-   "place": "Seychelles",
-   "date": "2026-06-09"
+   "attribution": "(c) vyh3, some rights reserved (CC BY)",
+   "obs": 271742782,
+   "place": null,
+   "date": "2025-03-31"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/292466761/{size}.jpg",
@@ -64,6 +56,14 @@
    "obs": 168737092,
    "place": "Seychelles",
    "date": "2023-05-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/707967224/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Rafael Würtemberger, some rights reserved (CC BY)",
+   "obs": 386663386,
+   "place": "Seychelles",
+   "date": "2026-06-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/734864698/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Seychelles magpie-robin",
   "url": "https://en.wikipedia.org/wiki/Seychelles_magpie-robin",
-  "revision": 1357051993,
+  "revision": 1380573811,
   "sections": [
    {
     "h": null,

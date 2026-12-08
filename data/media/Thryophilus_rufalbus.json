@@ -1,10 +1,10 @@
 {
  "sci": "Thryophilus rufalbus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 144870,
   "name": "Thryophilus rufalbus",
-  "observations": 723,
+  "observations": 750,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Rufous-and-white_wren",
   "common": "Rufous-and-white Wren"
  },
@@ -58,20 +58,20 @@
    "date": "2025-06-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/289427135/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Liam Pentangelo, some rights reserved (CC BY-NC)",
-   "obs": 167116478,
-   "place": "Puntarenas Province, Monteverde, Costa Rica",
-   "date": "2023-01-02"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/343203038/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Alex Castelein, some rights reserved (CC BY-NC)",
    "obs": 195132269,
    "place": "Vía 620, Puntarenas, CR",
    "date": "2023-12-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/289427135/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Liam Pentangelo, some rights reserved (CC BY-NC)",
+   "obs": 167116478,
+   "place": "Puntarenas Province, Monteverde, Costa Rica",
+   "date": "2023-01-02"
   }
  ],
  "wiki": {
@@ -99,12 +99,6 @@
    "license": "cc-by",
    "attribution": "(c) Aitor, some rights reserved (CC BY), uploaded by Aitor",
    "photo": 39065705
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/113890082/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Lester Fonseca, some rights reserved (CC BY-NC), uploaded by Lester Fonseca",
-   "photo": 113890082
   }
  ]
 }

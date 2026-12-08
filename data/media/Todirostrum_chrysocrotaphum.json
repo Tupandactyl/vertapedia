@@ -1,10 +1,10 @@
 {
  "sci": "Todirostrum chrysocrotaphum",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 17158,
   "name": "Todirostrum chrysocrotaphum",
-  "observations": 321,
+  "observations": 327,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Yellow-browed_tody-flycatcher",
   "common": "Yellow-browed Tody-Flycatcher"
  },
@@ -34,14 +34,6 @@
    "date": "2026-03-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8848574/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Vincent A. Vos, some rights reserved (CC BY)",
-   "obs": 6927664,
-   "place": "Manuripi, Bolivia",
-   "date": "2013-09-24"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245394976/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) David Torres, some rights reserved (CC BY-NC)",
@@ -50,20 +42,28 @@
    "date": "2022-10-31"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/620711945/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ted Goshulak, some rights reserved (CC BY-NC)",
-   "obs": 341023277,
-   "place": "Loreto, Orellana, EC",
-   "date": "2026-03-02"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/239228198/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Vincent A. Vos, some rights reserved (CC BY)",
    "obs": 139829437,
    "place": "Vaca Diez, Bolivia",
    "date": "2022-10-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8848574/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Vincent A. Vos, some rights reserved (CC BY)",
+   "obs": 6927664,
+   "place": "Manuripi, Bolivia",
+   "date": "2013-09-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/620711945/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ted Goshulak, some rights reserved (CC BY-NC)",
+   "obs": 341023277,
+   "place": "Loreto, Orellana, EC",
+   "date": "2026-03-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251423603/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Yellow-browed tody-flycatcher",
   "url": "https://en.wikipedia.org/wiki/Yellow-browed_tody-flycatcher",
-  "revision": 1315245339,
+  "revision": 1380728537,
   "sections": [
    {
     "h": null,

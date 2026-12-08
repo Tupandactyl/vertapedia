@@ -1,10 +1,10 @@
 {
  "sci": "Thamnophilus nigriceps",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 15772,
   "name": "Thamnophilus nigriceps",
-  "observations": 115,
+  "observations": 124,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black_antshrike",
   "common": "Black Antshrike"
  },
@@ -16,38 +16,6 @@
    "obs": 288898860,
    "place": "Cémaco District, Emberá-Wounaan Comarca, Panama",
    "date": "2025-03-17"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/638145578/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) mhkershaw, some rights reserved (CC BY-NC)",
-   "obs": 349805501,
-   "place": "Darién Province, Panama",
-   "date": "2026-03-25"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/473660239/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Eric Carpenter, some rights reserved (CC BY-NC)",
-   "obs": 263640605,
-   "place": "Darién Province, Panama",
-   "date": "2025-02-22"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/441552661/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Anthony Batista, some rights reserved (CC BY)",
-   "obs": 247248929,
-   "place": "Panamá Province, Panama",
-   "date": "2024-10-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/577641960/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Jo Roberts, some rights reserved (CC BY)",
-   "obs": 319548546,
-   "place": "Darién Province, Panama",
-   "date": "2025-09-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/545029699/{size}.jpg",
@@ -66,6 +34,38 @@
    "date": "2019-01-19"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/577641960/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Jo Roberts, some rights reserved (CC BY)",
+   "obs": 319548546,
+   "place": "Darién Province, Panama",
+   "date": "2025-09-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/473660239/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Eric Carpenter, some rights reserved (CC BY-NC)",
+   "obs": 263640605,
+   "place": "Darién Province, Panama",
+   "date": "2025-02-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/441552661/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Anthony Batista, some rights reserved (CC BY)",
+   "obs": 247248929,
+   "place": "Panamá Province, Panama",
+   "date": "2024-10-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/638145578/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) mhkershaw, some rights reserved (CC BY-NC)",
+   "obs": 349805501,
+   "place": "Darién Province, Panama",
+   "date": "2026-03-25"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/745656591/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Gak Stonn, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Black antshrike",
   "url": "https://en.wikipedia.org/wiki/Black_antshrike",
-  "revision": 1313913560,
+  "revision": 1380010528,
   "sections": [
    {
     "h": null,

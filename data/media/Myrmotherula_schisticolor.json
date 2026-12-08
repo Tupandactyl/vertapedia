@@ -1,10 +1,10 @@
 {
  "sci": "Myrmotherula schisticolor",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 15827,
   "name": "Myrmotherula schisticolor",
-  "observations": 283,
+  "observations": 292,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Slaty_antwren",
   "common": "Slaty Antwren"
  },
@@ -42,14 +42,6 @@
    "date": "2023-07-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342885841/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
-   "obs": 194977192,
-   "place": "Provincia de Cartago, Paraíso, Costa Rica",
-   "date": "2023-11-01"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/361355389/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Daniel Marín Zuluaga, some rights reserved (CC BY-NC)",
@@ -58,20 +50,28 @@
    "date": "2023-09-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/309067028/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David Vander Pluym, some rights reserved (CC BY-NC)",
-   "obs": 177683288,
-   "place": "Pucayacu, Peru",
-   "date": "2023-06-15"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/309708141/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Candida Caicedo Moreno, some rights reserved (CC BY-NC)",
    "obs": 178026088,
    "place": "Chámeza, Casanare, Colombia",
    "date": "2023-07-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342885841/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
+   "obs": 194977192,
+   "place": "Provincia de Cartago, Paraíso, Costa Rica",
+   "date": "2023-11-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/703741638/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) John Bruin, some rights reserved (CC BY-NC)",
+   "obs": 384535044,
+   "place": "Cali, Valle del Cauca, Colombia",
+   "date": "2021-11-01"
   }
  ],
  "wiki": {

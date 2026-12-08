@@ -1,22 +1,14 @@
 {
  "sci": "Contopus caribaeus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 16085,
   "name": "Contopus caribaeus",
-  "observations": 615,
+  "observations": 636,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Cuban_pewee",
   "common": "Cuban Pewee"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/260716467/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David M. Gascoigne, some rights reserved (CC BY-NC)",
-   "obs": 151129792,
-   "place": "Cienaga de Zapata, Cuba",
-   "date": "2023-02-12"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/185072300/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 109772497,
    "place": "Cayo Coco, Cuba",
    "date": "2022-03-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/260716467/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) David M. Gascoigne, some rights reserved (CC BY-NC)",
+   "obs": 151129792,
+   "place": "Cienaga de Zapata, Cuba",
+   "date": "2023-02-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60462526/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Cuban pewee",
   "url": "https://en.wikipedia.org/wiki/Cuban_pewee",
-  "revision": 1314439871,
+  "revision": 1385820602,
   "sections": [
    {
     "h": null,

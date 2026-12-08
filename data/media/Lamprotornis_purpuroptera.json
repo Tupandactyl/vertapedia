@@ -1,14 +1,22 @@
 {
  "sci": "Lamprotornis purpuroptera",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 72967,
   "name": "Lamprotornis purpuroptera",
-  "observations": 1880,
+  "observations": 1949,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Rüppell's_starling",
   "common": "Rüppell's Starling"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/543281229/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) lance_robinson, some rights reserved (CC BY-NC)",
+   "obs": 301488166,
+   "place": "Serengeti, Tanzania",
+   "date": "2025-05-14"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/99327878/{size}.jpeg",
    "license": "cc-by-nc",
@@ -58,14 +66,6 @@
    "date": "2019-06-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/441656357/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Tommy Andriollo, some rights reserved (CC BY)",
-   "obs": 247300854,
-   "place": "Ziway, Ethiopia",
-   "date": "2023-03-14"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170671508/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) John D Reynolds, some rights reserved (CC BY-NC)",
@@ -77,13 +77,62 @@
  "wiki": {
   "title": "Rüppell's starling",
   "url": "https://en.wikipedia.org/wiki/R%C3%BCppell%27s_starling",
-  "revision": 1373474239,
+  "revision": 1390097040,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
      "Rüppell's starling (Lamprotornis purpuroptera), also known as Rueppell's glossy-starling or Rueppell's long-tailed starling, is a species of starling in the family Sturnidae. It is found in the African countries of Burundi, Chad, the Democratic Republic of the Congo, Eritrea, Ethiopia, Kenya, Rwanda, Somalia, South Sudan, Sudan, Tanzania, and Uganda."
+    ]
+   },
+   {
+    "h": "Taxonomy and systematics",
+    "level": 2,
+    "paras": [
+     "Rüppell's starling was first named Lamprotornis purpuropterus by the German naturalist and explorer Eduard Rüppell in 1845.  Subsequently, the name was changed to Lamprotornis purpuroptera and two subspecies were identified.  The nominate subspecies is L. p. purpuroptera.  The other is L. p. aeneocephalus, named by the German explorer and ornithologist Theodor von Heuglin in 1863."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "About 33–36 cm (13–14 in) in size, the Rüppell's starling is a large starling.  It has a long, graduated tail.  The plumage is iridiscent dark purple-blue; the breast is blue-green; the head and neck are lighter, some times with a bronze sheen.  The eyes are creamy white; the bill and legs are black.  The sexes are similar; immatures are brownish black with a shorter tail.",
+     "The subspecies L. p. aeneocephalus is significantly larger than the nominate L. p. purpuroptera.  It has a longer and more graduated tail.  The mantle, back and upper breast are more violet.  The tail has more blue and less green."
+    ]
+   },
+   {
+    "h": "Behaviour and ecology",
+    "level": 2,
+    "paras": []
+   },
+   {
+    "h": "Feeding",
+    "level": 3,
+    "paras": [
+     "The Rüppell's starling is omnivorous.  It forages mostly on the ground.  It is found in pairs or small groups."
+    ]
+   },
+   {
+    "h": "Nesting",
+    "level": 3,
+    "paras": [
+     "Nests are made in tree hole 2.5–25 m (8.2–82.0 ft) above ground, lined with cow dung and twigs."
+    ]
+   },
+   {
+    "h": "Breeding",
+    "level": 3,
+    "paras": [
+     "The breeding season varies across regions of its distribution.  In Sudan in the north, the breeding is October to December. In the central part of the range, breeding is from March to July in Ethiopia and Eritrea, and March to May in West Kenya and Uganda.  In the south, breeding is from August to November in Rwanda, and October to November in East Kenya and Tanzania."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "The Rüppell's Starling is common across Northeast and East Africa.  The nominate subspecies L. p. purpuroptera is found in central and south Ethiopia, northeast Democratic Republic of the Congo, Uganda, Rwanda, Burundi, west and south Kenya, south Somalia, and northwest and northeast Tanzania.  The subspecies L. p. aeneocephalus is found in southeast Sudan and South Sudan, northwest Eritrea and west Ethiopia.",
+     "The preferred habitat is grassland with scattered vegetation, such as acacia woodland and savannahs.  The species is found at elevations up to 2,000 m (6,600 ft).  In arid areas, it is found near water sources."
     ]
    }
   ]

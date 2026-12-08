@@ -1,10 +1,10 @@
 {
  "sci": "Oenanthe monacha",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 12841,
   "name": "Oenanthe monacha",
-  "observations": 197,
+  "observations": 207,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Hooded_wheatear",
   "common": "Hooded Wheatear"
  },
@@ -12,7 +12,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/243826305/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Alfred Daniel J, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Alfred Daniel Johnson, some rights reserved (CC BY-NC)",
    "obs": 142239028,
    "place": "HaDarom, IL",
    "date": "2021-12-04"
@@ -42,14 +42,6 @@
    "date": "2025-10-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/592897633/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Simon Plat, some rights reserved (CC BY-NC)",
-   "obs": 327282659,
-   "place": null,
-   "date": "1996-03-25"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/83316564/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Neil Dursley, some rights reserved (CC BY-NC)",
@@ -58,26 +50,34 @@
    "date": "2011-12-31"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328496440/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Salman Baloch, some rights reserved (CC BY-NC)",
-   "obs": 187792646,
-   "place": "Awaran, Balochistan, Pakistan",
-   "date": "2022-02-12"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61014054/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Houman Doroudi, some rights reserved (CC BY-NC)",
    "obs": 38394920,
    "place": "Hormozgan Province, Iran",
    "date": "2017-03-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612119735/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Kamyar Fakoor, some rights reserved (CC BY-NC)",
+   "obs": 336802781,
+   "place": "Qeshm, Hormozgan Province, Iran",
+   "date": "2025-01-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328496440/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Salman Baloch, some rights reserved (CC BY-NC)",
+   "obs": 187792646,
+   "place": "Awaran, Balochistan, Pakistan",
+   "date": "2022-02-12"
   }
  ],
  "wiki": {
   "title": "Hooded wheatear",
   "url": "https://en.wikipedia.org/wiki/Hooded_wheatear",
-  "revision": 1315093655,
+  "revision": 1388113680,
   "sections": [
    {
     "h": null,

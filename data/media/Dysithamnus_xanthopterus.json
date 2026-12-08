@@ -1,10 +1,10 @@
 {
  "sci": "Dysithamnus xanthopterus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 15913,
   "name": "Dysithamnus xanthopterus",
-  "observations": 121,
+  "observations": 127,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Rufous-backed_antvireo",
   "common": "Rufous-backed Antvireo"
  },
@@ -26,6 +26,14 @@
    "date": "2023-02-22"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/758181163/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Laura Gaudette, some rights reserved (CC BY)",
+   "obs": 412083564,
+   "place": "Cascatinha, Nova Friburgo - RJ, Brazil",
+   "date": "2026-10-09"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/377830702/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) miguelmagro, some rights reserved (CC BY-NC)",
@@ -43,19 +51,11 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/150119236/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David Rankin, some rights reserved (CC BY-NC)",
+   "license": "cc-by",
+   "attribution": "(c) David Rankin, some rights reserved (CC BY)",
    "obs": 90813425,
    "place": "Itamonte - State of Minas Gerais, 37466-000, Brazil",
    "date": "2018-08-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/651145891/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Leonardo Breder Passalacqua, some rights reserved (CC BY-NC)",
-   "obs": 357034964,
-   "place": "Joanópolis - SP, 12980-000, Brasil",
-   "date": "2026-04-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/729998852/{size}.jpg",
@@ -64,6 +64,14 @@
    "obs": 397974629,
    "place": "Itamonte - Minas Gerais, 37466-000, Brazil",
    "date": "2026-08-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/651145891/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Leonardo Breder Passalacqua, some rights reserved (CC BY-NC)",
+   "obs": 357034964,
+   "place": "Joanópolis - SP, 12980-000, Brasil",
+   "date": "2026-04-29"
   }
  ],
  "wiki": {

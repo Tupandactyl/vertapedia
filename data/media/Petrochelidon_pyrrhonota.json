@@ -1,14 +1,22 @@
 {
  "sci": "Petrochelidon pyrrhonota",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 11858,
   "name": "Petrochelidon pyrrhonota",
-  "observations": 37587,
+  "observations": 37934,
   "wikipedia_url": "http://en.wikipedia.org/wiki/American_cliff_swallow",
   "common": "Cliff Swallow"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27372454/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Dean Hester, some rights reserved (CC BY)",
+   "obs": 17919337,
+   "place": "Hills, IA, USA",
+   "date": "2017-05-03"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/532764914/{size}.jpg",
    "license": "cc-by-nc",
@@ -42,14 +50,6 @@
    "date": "2022-05-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/76267469/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) mitchm44, some rights reserved (CC BY-NC)",
-   "obs": 48078544,
-   "place": "Yolo Bypass Wildlife Area, Yolo, California, United States",
-   "date": "2020-05-30"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/626373149/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Mirko Ramos Leiva, some rights reserved (CC BY-NC)",
@@ -58,33 +58,33 @@
    "date": "2026-01-25"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/76267469/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) mitchm44, some rights reserved (CC BY-NC)",
+   "obs": 48078544,
+   "place": "Yolo Bypass Wildlife Area, Yolo, California, United States",
+   "date": "2020-05-30"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/202040186/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Kent Ross, some rights reserved (CC BY-NC)",
    "obs": 119515328,
    "place": "Old Toronto, Toronto, ON, Canada",
    "date": "2022-05-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/259610952/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) jim22lawrence, some rights reserved (CC BY-NC)",
-   "obs": 150544380,
-   "place": "Harney County, OR, USA",
-   "date": "2011-04-30"
   }
  ],
  "wiki": {
   "title": "Cliff swallow",
   "url": "https://en.wikipedia.org/wiki/Cliff_swallow",
-  "revision": 1358671406,
+  "revision": 1381295754,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
      "The cliff swallow or  American cliff swallow (Petrochelidon pyrrhonota) is a member of the passerine bird family Hirundinidae, the swallows and martins. The generic name Petrochelidon is derived from the Ancient Greek petros meaning \"stone\" and khelidon (χελιδών) \"swallow\", and the specific name pyrrhonota comes from purrhos meaning \"flame-coloured\" and -notos \"-backed\".",
-     "Cliff swallows are extremely social songbirds that can be found in large nesting colonies reaching over 2,000 nests. They are frequently seen flying overhead in large flocks during migration, gracefully foraging over fields for flying insects or perching tightly together on a wire preening under the sun.",
+     "Cliff swallows are extremely social songbirds that can be found in large nesting colonies reaching over 2,000 nests. They are frequently seen flying overhead in large flocks during migration, foraging over fields for flying insects or perching tightly together on a wire preening under the sun.",
      "Cliff swallows build gourd-shaped nests made from mud with small entrance holes. They build their nests tightly together, on top of one another, under bridges or alongside mountain cliffs. Living in large populations, these aerial insectivores use extensive vocalizations to communicate warnings or food availability to the other individuals."
     ]
    },
@@ -160,6 +160,12 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27372454/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Dean Hester, some rights reserved (CC BY), uploaded by Dean Hester",
+   "photo": 27372454
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/202040186/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Kent Ross, some rights reserved (CC BY-NC), uploaded by Kent Ross",
@@ -170,12 +176,6 @@
    "license": "cc-by-nc",
    "attribution": "(c) brodiaea_max, some rights reserved (CC BY-NC), uploaded by brodiaea_max",
    "photo": 21420613
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4045987/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
-   "photo": 4045987
   }
  ]
 }

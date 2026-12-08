@@ -1,14 +1,22 @@
 {
  "sci": "Hellmayrea gularis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 11739,
   "name": "Hellmayrea gularis",
-  "observations": 92,
+  "observations": 103,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-browed_spinetail",
   "common": "White-browed Spinetail"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/637039327/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Donald Fraser, some rights reserved (CC BY-NC)",
+   "obs": 349235226,
+   "place": "Manizales, Caldas, Colombia",
+   "date": "2026-03-15"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/699822724/{size}.jpg",
    "license": "cc-by-nc",
@@ -42,6 +50,14 @@
    "date": "2026-01-26"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/749275009/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Justin Walker, some rights reserved (CC BY-NC)",
+   "obs": 407700695,
+   "place": "Manizales, Caldas, Colombia",
+   "date": "2026-10-11"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338592154/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Daniel Higuita Tamayo, some rights reserved (CC BY-NC)",
@@ -56,28 +72,12 @@
    "obs": 388267236,
    "place": "Manizales, Caldas, Colombia",
    "date": "2026-02-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/548118577/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
-   "obs": 304070811,
-   "place": "Camino a la laguna de los condores, San Martín ",
-   "date": "2025-07-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351825442/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Eric Carpenter, some rights reserved (CC BY-NC)",
-   "obs": 199496790,
-   "place": "La Calera, Cundinamarca, Colombia",
-   "date": "2024-01-17"
   }
  ],
  "wiki": {
   "title": "White-browed spinetail",
   "url": "https://en.wikipedia.org/wiki/White-browed_spinetail",
-  "revision": 1355307873,
+  "revision": 1379909086,
   "sections": [
    {
     "h": null,
@@ -172,6 +172,12 @@
    "license": "cc-by-sa",
    "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA), uploaded by Thibaud Aronson",
    "photo": 100040115
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/567002045/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Paul Prappas, some rights reserved (CC BY-NC), uploaded by Paul Prappas",
+   "photo": 567002045
   }
  ]
 }

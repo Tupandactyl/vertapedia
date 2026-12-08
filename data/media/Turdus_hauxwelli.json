@@ -1,10 +1,10 @@
 {
  "sci": "Turdus hauxwelli",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 203817,
   "name": "Turdus hauxwelli",
-  "observations": 115,
+  "observations": 118,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Hauxwell's_thrush",
   "common": "Hauxwell's Thrush"
  },
@@ -34,6 +34,22 @@
    "date": "2024-12-11"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/104766414/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Manuel F. Abella, some rights reserved (CC BY-NC)",
+   "obs": 65114391,
+   "place": "Villavicencio",
+   "date": "2019-04-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/223229297/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Edson Guilherme, some rights reserved (CC BY-NC)",
+   "obs": 131196086,
+   "place": "Campus da Universidade Federal do Acre, Rio Branco - AC, 69911, Brazil",
+   "date": "2022-08-12"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/424586720/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Rajan Rao, some rights reserved (CC BY)",
@@ -50,22 +66,6 @@
    "date": "2017-08-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/223229297/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Edson Guilherme, some rights reserved (CC BY-NC)",
-   "obs": 131196086,
-   "place": "Campus da Universidade Federal do Acre, Rio Branco - AC, 69911, Brazil",
-   "date": "2022-08-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/104766414/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Manuel F. Abella, some rights reserved (CC BY-NC)",
-   "obs": 65114391,
-   "place": "Villavicencio",
-   "date": "2019-04-16"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/499398717/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Toby Holmes, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Hauxwell's thrush",
   "url": "https://en.wikipedia.org/wiki/Hauxwell%27s_thrush",
-  "revision": 1358441076,
+  "revision": 1379921119,
   "sections": [
    {
     "h": null,

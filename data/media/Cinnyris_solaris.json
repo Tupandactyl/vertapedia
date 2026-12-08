@@ -1,10 +1,10 @@
 {
  "sci": "Cinnyris solaris",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 145196,
   "name": "Cinnyris solaris",
-  "observations": 124,
+  "observations": 125,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Flame-breasted_sunbird",
   "common": "Flame-breasted Sunbird"
  },
@@ -26,14 +26,6 @@
    "date": "2023-08-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701749314/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) John Bruin, some rights reserved (CC BY-NC)",
-   "obs": 383424859,
-   "place": "West Manggarai Regency, East Nusa Tenggara, Indonesia",
-   "date": "2023-08-11"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/630905105/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Jurga Motiejūnaitė, some rights reserved (CC BY-NC)",
@@ -42,12 +34,12 @@
    "date": "2026-03-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109107887/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701749314/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Manuel Ruedi, some rights reserved (CC BY-NC)",
-   "obs": 67523041,
+   "attribution": "(c) John Bruin, some rights reserved (CC BY-NC)",
+   "obs": 383424859,
    "place": "West Manggarai Regency, East Nusa Tenggara, Indonesia",
-   "date": "2010-07-13"
+   "date": "2023-08-11"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237938759/{size}.jpeg",
@@ -56,6 +48,14 @@
    "obs": 139146402,
    "place": "Komodo National Park",
    "date": "2022-08-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109107887/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Manuel Ruedi, some rights reserved (CC BY-NC)",
+   "obs": 67523041,
+   "place": "West Manggarai Regency, East Nusa Tenggara, Indonesia",
+   "date": "2010-07-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/634139208/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Flame-breasted sunbird",
   "url": "https://en.wikipedia.org/wiki/Flame-breasted_sunbird",
-  "revision": 1314346242,
+  "revision": 1385827029,
   "sections": [
    {
     "h": null,

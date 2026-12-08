@@ -1,14 +1,22 @@
 {
  "sci": "Pipreola intermedia",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 8769,
   "name": "Pipreola intermedia",
-  "observations": 71,
+  "observations": 84,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Band-tailed_fruiteater",
   "common": "Band-tailed Fruiteater"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/752543270/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Don Marsille, some rights reserved (CC BY-NC)",
+   "obs": 409312391,
+   "place": "Paucartambo, Manu, Cusco, Peru",
+   "date": "2026-09-22"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/186471223/{size}.jpg",
    "license": "cc-by-nc",
@@ -34,6 +42,14 @@
    "date": "2024-08-18"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764862941/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Rich Kostecke, some rights reserved (CC BY-NC)",
+   "obs": 415381629,
+   "place": "Paucartambo Province, Peru",
+   "date": "2026-09-15"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/186471200/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) douglascook, some rights reserved (CC BY-NC)",
@@ -56,22 +72,6 @@
    "obs": 133044420,
    "place": "Chapare, Cochabamba, Bolivia",
    "date": "2022-06-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/551354946/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Kenton, some rights reserved (CC BY-NC)",
-   "obs": 305775702,
-   "place": "Paucartambo Province, Peru",
-   "date": "2025-08-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613223954/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Simon Plat, some rights reserved (CC BY-NC)",
-   "obs": 337346157,
-   "place": "Paucartambo, Peru",
-   "date": "2007-05-07"
   }
  ],
  "wiki": {

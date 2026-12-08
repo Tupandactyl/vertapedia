@@ -1,22 +1,14 @@
 {
  "sci": "Corypha hypermetra",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 1573649,
   "name": "Corypha hypermetra",
-  "observations": 117,
+  "observations": 136,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Red-winged_lark",
   "common": "Red-winged Lark"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472925684/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Wasini Tour Guide, some rights reserved (CC BY-NC)",
-   "obs": 263266501,
-   "place": "Tsavo East, Kenya",
-   "date": "2025-02-18"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/51230318/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,12 +18,12 @@
    "date": "2008-11-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469380953/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Thomas Galewski, some rights reserved (CC BY)",
-   "obs": 261283686,
-   "place": "Tsavo N. Park, Kenya",
-   "date": "2024-09-02"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472925684/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Wasini Tour Guide, some rights reserved (CC BY-NC)",
+   "obs": 263266501,
+   "place": "Tsavo East, Kenya",
+   "date": "2025-02-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/43051573/{size}.jpg",
@@ -50,6 +42,14 @@
    "date": "2009-08-14"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469380953/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Thomas Galewski, some rights reserved (CC BY)",
+   "obs": 261283686,
+   "place": "Tsavo N. Park, Kenya",
+   "date": "2024-09-02"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350621234/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Franco Colnago, some rights reserved (CC BY-NC)",
@@ -58,26 +58,26 @@
    "date": "2024-01-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249094573/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Alex, some rights reserved (CC BY-NC)",
-   "obs": 145053682,
-   "place": "Mkomazi",
-   "date": "2022-12-17"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28754918/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Mikael Bauer, some rights reserved (CC BY-NC)",
    "obs": 18775845,
    "place": "Taita-Taveta, Kenya",
    "date": "2013-11-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249094573/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Alex, some rights reserved (CC BY-NC)",
+   "obs": 145053682,
+   "place": "Mkomazi",
+   "date": "2022-12-17"
   }
  ],
  "wiki": {
   "title": "Red-winged lark",
   "url": "https://en.wikipedia.org/wiki/Red-winged_lark",
-  "revision": 1314799505,
+  "revision": 1380595486,
   "sections": [
    {
     "h": null,

@@ -1,22 +1,14 @@
 {
  "sci": "Turdus rufopalliatus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 12714,
   "name": "Turdus rufopalliatus",
-  "observations": 15143,
+  "observations": 15387,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Rufous-backed_thrush",
   "common": "Rufous-backed Robin"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350511823/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) moonglow, some rights reserved (CC BY-NC)",
-   "obs": 198820690,
-   "place": "San Diego County, US-CA, US",
-   "date": "2024-02-09"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/184000036/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 109197828,
    "place": "Cabo Corrientes, Jalisco, Mexico",
    "date": "2022-03-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350511823/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) moonglow, some rights reserved (CC BY-NC)",
+   "obs": 198820690,
+   "place": "San Diego County, US-CA, US",
+   "date": "2024-02-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/389992379/{size}.jpeg",
@@ -34,12 +34,20 @@
    "date": "2024-05-31"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/169667920/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/311547293/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Jorge A. Pérez Torres, some rights reserved (CC BY-NC)",
-   "obs": 101584650,
+   "obs": 178986659,
+   "place": "Bosques de Aragon, Nezahualcóyotl, Méx., México",
+   "date": "2023-07-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180120404/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jorge A. Pérez Torres, some rights reserved (CC BY-NC)",
+   "obs": 107139715,
    "place": "Bosques de Aragon, Nezahualcóyotl, Méx., Mexico",
-   "date": "2021-10-28"
+   "date": "2022-01-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13665823/{size}.jpeg",
@@ -50,20 +58,12 @@
    "date": "2018-02-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/311547293/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/185581943/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Jorge A. Pérez Torres, some rights reserved (CC BY-NC)",
-   "obs": 178986659,
-   "place": "Bosques de Aragon, Nezahualcóyotl, Méx., México",
-   "date": "2023-07-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1731360/{size}.JPG",
-   "license": "cc-by-nc",
-   "attribution": "(c) Gilberto Ponce Tejeda, some rights reserved (CC BY-NC)",
-   "obs": 1399756,
-   "place": "Leon,Gto",
-   "date": "2014-05-14"
+   "attribution": "(c) bobc, some rights reserved (CC BY-NC)",
+   "obs": 110048417,
+   "place": "Clark County, NV, USA",
+   "date": "2022-03-31"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179142330/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Rufous-backed thrush",
   "url": "https://en.wikipedia.org/wiki/Rufous-backed_thrush",
-  "revision": 1341483611,
+  "revision": 1379908920,
   "sections": [
    {
     "h": null,

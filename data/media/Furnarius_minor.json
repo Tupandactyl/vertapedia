@@ -1,14 +1,22 @@
 {
  "sci": "Furnarius minor",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 11289,
   "name": "Furnarius minor",
-  "observations": 209,
+  "observations": 210,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Lesser_hornero",
   "common": "Lesser Hornero"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/133012690/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nelson Wisnik, some rights reserved (CC BY-NC)",
+   "obs": 81115755,
+   "place": "Aldeia, Santarém - PA, Brasil",
+   "date": "2021-05-31"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/633293197/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,14 +32,6 @@
    "obs": 343531775,
    "place": "Iquitos, Peru",
    "date": "2025-09-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/133012690/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nelson Wisnik, some rights reserved (CC BY-NC)",
-   "obs": 81115755,
-   "place": "Aldeia, Santarém - PA, Brasil",
-   "date": "2021-05-31"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/97834861/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Lesser hornero",
   "url": "https://en.wikipedia.org/wiki/Lesser_hornero",
-  "revision": 1314772998,
+  "revision": 1380580449,
   "sections": [
    {
     "h": null,

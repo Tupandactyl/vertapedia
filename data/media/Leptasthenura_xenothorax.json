@@ -1,10 +1,10 @@
 {
  "sci": "Leptasthenura xenothorax",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 11681,
   "name": "Leptasthenura xenothorax",
-  "observations": 33,
+  "observations": 35,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-browed_tit-spinetail",
   "common": "White-browed Tit-Spinetail"
  },
@@ -34,14 +34,6 @@
    "date": "2022-06-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/542459776/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Mathieu Sannier, some rights reserved (CC BY-NC)",
-   "obs": 301045800,
-   "place": "Cusco, PE",
-   "date": "2025-07-24"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/160134020/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) javatru, some rights reserved (CC BY-NC)",
@@ -56,6 +48,14 @@
    "obs": 396237510,
    "place": "Cusco, PE",
    "date": "2025-08-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/542459776/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Mathieu Sannier, some rights reserved (CC BY-NC)",
+   "obs": 301045800,
+   "place": "Cusco, PE",
+   "date": "2025-07-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/709607063/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "White-browed tit-spinetail",
   "url": "https://en.wikipedia.org/wiki/White-browed_tit-spinetail",
-  "revision": 1355308045,
+  "revision": 1379676154,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Poecile lugubris",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 144808,
   "name": "Poecile lugubris",
-  "observations": 362,
+  "observations": 380,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Sombre_tit",
   "common": "Sombre Tit"
  },
@@ -42,6 +42,14 @@
    "date": "2025-02-05"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768123762/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Valia Pavlou, some rights reserved (CC BY-NC)",
+   "obs": 417029461,
+   "place": "Χιονοδρομικό Κέντρο Καλαβρύτων, Περιστέρα, Δυτική Ελλάδα, GR",
+   "date": "2026-10-19"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/709872066/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) dimitris kaliakoudas, some rights reserved (CC BY-NC)",
@@ -64,20 +72,12 @@
    "obs": 260792644,
    "place": "Sliven municipality, Bulgaria",
    "date": "2025-02-05"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/468274988/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Росица Делчева ППМГ Сливен, some rights reserved (CC BY-NC)",
-   "obs": 260727885,
-   "place": "8802 Сливен, България",
-   "date": "2025-02-05"
   }
  ],
  "wiki": {
   "title": "Sombre tit",
   "url": "https://en.wikipedia.org/wiki/Sombre_tit",
-  "revision": 1361770597,
+  "revision": 1385827728,
   "sections": [
    {
     "h": null,
@@ -94,25 +94,37 @@
     ]
    },
    {
+    "h": "Subspecies",
+    "level": 3,
+    "paras": [
+     "Five subspecies are accepted:",
+     "Poecile lugubris lugubris (Temminck, CJ, 1820) — southeastern Europe, southward to northern Greece; Crete",
+     "Poecile lugubris lugens (Brehm, CL, 1855) — central and southern Greece",
+     "Poecile lugubris anatoliae (Hartert, EJO, 1905) — Turkey to southwestern Georgia eastward to northwestern Iran, and south to Lebanon",
+     "Poecile lugubris dubius (Hellmayr, CE, 1901) — western Iran (Zagros Mountains); winters to northeastern Iraq",
+     "Poecile lugubris kirmanensis (Koelz, WN, 1950) — southern Iran (mountains of Kerman region)"
+    ]
+   },
+   {
     "h": "Description",
     "level": 2,
     "paras": [
-     "The sombre tit is slightly smaller than a great tit (Parus major) with similar proportions, although in plumage it most resembles a willow tit (Poecile montanus) but it has a brownish to grey-black cap which extends further into the sides of the head with the off-white cheek patch being restricted to a narrow triangle by the larger bib. The head is often peaked when the bird is in an upright stance, unlike the willow tit. Compared to the sympatric marsh tit (P. palustris) the sombre tit has a proportionately longer tail. The juveniles are duller and tinged with brown than the adults."
+     "The sombre tit is 13–15 cm long and weighs 16–19 g, slightly smaller than a great tit (Parus major) and with similar proportions, although in plumage it more resembles a willow tit (Poecile montanus) or marsh tit (P. palustris) but it has a brownish to grey-black cap which extends further into the sides of the head with the off-white cheek patch being restricted to a narrow triangle by the larger bib. The head is often peaked when the bird is in an upright stance, unlike the willow tit. Compared to the partly sympatric marsh tit, the sombre tit is larger and has a proportionately longer tail. The juveniles are duller and tinged with brown than the adults."
     ]
    },
    {
     "h": "Distribution",
     "level": 2,
     "paras": [
-     "The sombre tit is found in southeastern Europe, in the Balkans, and Western Asia. Its range extends from Slovenia and Romania, south as far as Crete and to East Thrace, in Turkey. In Asia its extends across Anatolia, from the Greek island of Lesbos, into the southern Caucasus in Armenia, Georgia and Azerbaijan, east into Iraq and Iran and south to Israel and Lebanon."
+     "The sombre tit is found in southeastern Europe, in the Balkans, and Western Asia. Its range extends from Slovenia and Romania, south as far as Crete and to East Thrace, in Turkey. In Asia its extends across Anatolia, from the Greek island of Lesbos, into the southern Caucasus in Armenia, Georgia and Azerbaijan, east into Iraq and Iran and south to Israel and Lebanon. It is a vagrant in northeastern Italy. Despite the citation by Temminck of Hungary in its protologue, it has not been recorded there."
     ]
    },
    {
     "h": "Habitat and behaviour",
     "level": 2,
     "paras": [
-     "Sombre tits occur in low density in thin woodlands at the elevation range between 1000 and 1600 metres above sea level. These birds are associated with mosaic landscapes where there is moderate shrub and tree cover and which receive a relatively high amount of insolation. They will forage in tree and bushes as well as on the ground.",
-     "Similar to the other tit species, the sombre tit is a cavity-nesting species, which nests in holes in juniper, willow, poplar, and other relevant tree species. In some cases they nest in iron pipes (e.g. the ones used for orchard fencing), and in artificial nest-boxes.",
+     "Sombre tits occur in low density in thin woodlands from sea level to 1,600 metres, rarely 2,800 m, above sea level. These birds are associated with mosaic landscapes where there is moderate shrub and tree cover and which receive a relatively high amount of insolation. They will forage in tree and bushes as well as on the ground.",
+     "Similar to the other tit species, the sombre tit is a cavity-nesting species, which nests in holes in juniper, willow, poplar, and other relevant tree species. In some cases they nest in iron pipes (e.g. those used for orchard fencing), and in artificial nest-boxes.",
      "The clutch usually consists of 4 to 9 eggs, having two clutches per year. They breed on mountain slopes, in open deciduous forest, lower down on in trees and bushes in rocky terrain, and in fruit orchards. The breeding season lasts from early April until the beginning of August.",
      "Their diet mainly consists of insects, especially caterpillars and other larvae. It forages on the ground and in lower branches."
     ]

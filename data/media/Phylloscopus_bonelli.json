@@ -1,14 +1,30 @@
 {
  "sci": "Phylloscopus bonelli",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 117007,
   "name": "Phylloscopus bonelli",
-  "observations": 3813,
+  "observations": 3834,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Western_Bonelli's_warbler",
   "common": "Western Bonelli's Warbler"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/136942817/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+   "obs": 83384439,
+   "place": "Provinz Cádiz, Spanien",
+   "date": "2021-05-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/369610101/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) euqirneto, some rights reserved (CC BY)",
+   "obs": 208877414,
+   "place": "Castrillo del Val, Burgos, España",
+   "date": "2024-04-21"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612988141/{size}.jpg",
    "license": "cc-by-nc",
@@ -18,20 +34,20 @@
    "date": "2026-01-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/217109051/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Luigi Andena, some rights reserved (CC BY-NC)",
-   "obs": 127856594,
-   "place": "Provincia di Pavia, Italia",
-   "date": "2022-07-21"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/429675497/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Luigi Andena, some rights reserved (CC BY-NC)",
    "obs": 241113678,
    "place": "Provincia di Pavia, Italia",
    "date": "2024-09-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/217109051/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Luigi Andena, some rights reserved (CC BY-NC)",
+   "obs": 127856594,
+   "place": "Provincia di Pavia, Italia",
+   "date": "2022-07-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629398987/{size}.jpg",
@@ -50,34 +66,18 @@
    "date": "2014-06-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/377148355/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Claudia Fernández Bagan, some rights reserved (CC BY-NC)",
-   "obs": 213406532,
-   "place": "Barcelona, Spain",
-   "date": "2024-05-04"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/230746697/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Andrea Battisti, some rights reserved (CC BY-NC)",
+   "license": "cc-by",
+   "attribution": "(c) Andrea Battisti, some rights reserved (CC BY)",
    "obs": 135301003,
    "place": "Provincia del Verbano-Cusio-Ossola, Italia",
    "date": "2013-07-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/427084878/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Valia Pavlou, some rights reserved (CC BY-NC)",
-   "obs": 239769458,
-   "place": "Γαύδος, Γαύδος, M, GR",
-   "date": "2024-04-26"
   }
  ],
  "wiki": {
   "title": "Western Bonelli's warbler",
   "url": "https://en.wikipedia.org/wiki/Western_Bonelli%27s_warbler",
-  "revision": 1315219577,
+  "revision": 1382754341,
   "sections": [
    {
     "h": null,
@@ -86,7 +86,7 @@
      "The western Bonelli's warbler (Phylloscopus bonelli) is a warbler in the leaf warbler genus Phylloscopus. It was formerly regarded as the western subspecies of a wider \"Bonelli's warbler\" species, but as a result of modern taxonomic developments, they are now usually considered to be two species:",
      "Western Bonelli's warbler, Phylloscopus bonelli, which breeds in southwest Europe and north Africa",
      "Eastern Bonelli's warbler, Phylloscopus orientalis, which breeds in southeast Europe and Asia Minor",
-     "The breeding ranges of the two species do not overlap; while their appearance and songs are very similar, the calls are completely different (see below). They also show marked difference in mtDNA sequence.",
+     "The breeding ranges of the two species do not overlap; while their appearance and songs are very similar, the calls are completely different (see below). They also show marked differences in mtDNA sequence.",
      "The species is migratory, wintering in sub-Saharan Africa. It is a rare vagrant in Northern Europe.",
      "The genus name Phylloscopus is from Ancient Greek phullon, \"leaf\", and skopos, \"seeker\" (from skopeo, \"to watch\"). The English name and the specific bonelli are for the Italian ornithologist Franco Andrea Bonelli."
     ]

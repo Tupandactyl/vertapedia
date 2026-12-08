@@ -1,10 +1,10 @@
 {
  "sci": "Turdoides melanops",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 15072,
   "name": "Turdoides melanops",
-  "observations": 56,
+  "observations": 57,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black-faced_babbler",
   "common": "Black-faced Babbler"
  },
@@ -26,6 +26,14 @@
    "date": "2024-09-23"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59840180/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dr. Ryne D. Rutherford, some rights reserved (CC BY-NC)",
+   "obs": 37711242,
+   "place": "Otjozondjupa Region, Namibia",
+   "date": "2017-02-28"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350049612/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) scaup, some rights reserved (CC BY)",
@@ -40,14 +48,6 @@
    "obs": 193752049,
    "place": "Mokuti Lodge, Namibia",
    "date": "2023-11-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59840180/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Dr. Ryne D. Rutherford, some rights reserved (CC BY-NC)",
-   "obs": 37711242,
-   "place": "Otjozondjupa Region, Namibia",
-   "date": "2017-02-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/442225500/{size}.jpeg",
@@ -106,22 +106,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/311241258/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Joseph Morlan, some rights reserved (CC BY-SA), uploaded by Joseph Morlan",
-   "photo": 311241258
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251643953/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Pete Woodall, some rights reserved (CC BY-NC), uploaded by Pete Woodall",
-   "photo": 251643953
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3086818/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Ron Knight, some rights reserved (CC BY)",
    "photo": 3086818
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/619523445/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Corrie du Toit, some rights reserved (CC BY-NC), uploaded by Corrie du Toit",
+   "photo": 619523445
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/619523447/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Corrie du Toit, some rights reserved (CC BY-NC), uploaded by Corrie du Toit",
+   "photo": 619523447
   }
  ]
 }

@@ -1,14 +1,22 @@
 {
  "sci": "Turdus fuscater",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 12781,
   "name": "Turdus fuscater",
-  "observations": 13025,
+  "observations": 14169,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Great_thrush",
   "common": "Great Thrush"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/187341589/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Marcelo F. Amores-Palma, some rights reserved (CC BY-NC)",
+   "obs": 111111111,
+   "place": "Latacunga, Cotopaxi, Ecuador",
+   "date": "2022-04-07"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/62911433/{size}.jpg",
    "license": "cc-by-nc",
@@ -18,12 +26,20 @@
    "date": "2018-04-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/187341589/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114974087/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Esteban Poveda, some rights reserved (CC BY)",
+   "obs": 70695086,
+   "place": "Mulalo, Ecuador",
+   "date": "2021-03-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/448722375/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Marcelo F. Amores-Palma, some rights reserved (CC BY-NC)",
-   "obs": 111111111,
-   "place": "Latacunga, Cotopaxi, Ecuador",
-   "date": "2022-04-07"
+   "attribution": "(c) Fundación Dodo Colombia, some rights reserved (CC BY-NC)",
+   "obs": 250849937,
+   "place": "Parque Metropolitano Simón Bolívar, Av. Calle 53 Avenida La Esmeralda #s/n y, Teusaquillo, Bogotá, Cundinamarca, Colombia",
+   "date": "2023-10-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/589743721/{size}.jpg",
@@ -42,22 +58,6 @@
    "date": "2018-04-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114974087/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Esteban Poveda, some rights reserved (CC BY)",
-   "obs": 70695086,
-   "place": "Mulalo, Ecuador",
-   "date": "2021-03-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111513229/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Esteban Poveda, some rights reserved (CC BY)",
-   "obs": 68810718,
-   "place": "Pasochoa Forest Reserve",
-   "date": "2019-04-14"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/635194492/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Luxo B., some rights reserved (CC BY-NC)",
@@ -66,18 +66,18 @@
    "date": "2026-04-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/726164547/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Gonzalo Giribet, some rights reserved (CC BY-NC)",
-   "obs": 395999268,
-   "place": "University City of Bogotá, Teusaquillo, Bogotá, Bogota, Colombia",
-   "date": "2023-08-12"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/171345118/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Esteban Poveda, some rights reserved (CC BY)",
+   "obs": 102494099,
+   "place": "Isla San Cristóbal",
+   "date": "2021-12-03"
   }
  ],
  "wiki": {
   "title": "Great thrush",
   "url": "https://en.wikipedia.org/wiki/Great_thrush",
-  "revision": 1344640290,
+  "revision": 1385820651,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Scytalopus argentifrons",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 14757,
   "name": "Scytalopus argentifrons",
-  "observations": 68,
+  "observations": 71,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Silvery-fronted_tapaculo",
   "common": "Silvery-fronted Tapaculo"
  },
@@ -34,20 +34,20 @@
    "date": "2016-02-16"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/752709198/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) David Garrigues, some rights reserved (CC BY-NC)",
+   "obs": 409382069,
+   "place": "Los Chespiritos, Provincia de Cartago, El Guarco, Costa Rica",
+   "date": "2026-10-18"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/573959996/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) hchavez, some rights reserved (CC BY-NC)",
    "obs": 317623304,
    "place": "Los Naranjos, Provincia de Chiriquí, Panamá",
    "date": "2025-08-09"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/680393516/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Anthony Batista, some rights reserved (CC BY)",
-   "obs": 372356869,
-   "place": "Los Naranjos, Chiriquí Province, Panama",
-   "date": "2026-06-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/572129725/{size}.jpg",
@@ -58,20 +58,20 @@
    "date": "2025-09-25"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/680393516/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Anthony Batista, some rights reserved (CC BY)",
+   "obs": 372356869,
+   "place": "Los Naranjos, Chiriquí Province, Panama",
+   "date": "2026-06-12"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/454616379/{size}.jpg",
    "license": "cc0",
    "attribution": "no rights reserved",
    "obs": 253854261,
    "place": "La Reserva Bosque Nuboso Santa Elena, Provincia de Guanacaste, Tilarán, Costa Rica",
    "date": "2021-12-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/44733342/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ryan Andrews, some rights reserved (CC BY-NC)",
-   "obs": 28687145,
-   "place": "San José Province, Rivas, Costa Rica",
-   "date": "2019-06-20"
   }
  ],
  "wiki": {
@@ -151,8 +151,8 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458475721/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David Rankin, some rights reserved (CC BY-NC), uploaded by David Rankin",
+   "license": "cc-by",
+   "attribution": "(c) David Rankin, some rights reserved (CC BY), uploaded by David Rankin",
    "photo": 458475721
   },
   {

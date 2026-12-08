@@ -1,10 +1,10 @@
 {
  "sci": "Turdoides jardineii",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 15052,
   "name": "Turdoides jardineii",
-  "observations": 2501,
+  "observations": 2641,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Arrow-marked_babbler",
   "common": "Arrow-marked Babbler"
  },
@@ -26,20 +26,20 @@
    "date": "2022-03-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347421710/{size}.png",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 197280040,
-   "place": "Ngamiland South District, Botswana",
-   "date": "2023-11-09"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/326360160/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Piet du Preez, some rights reserved (CC BY-NC)",
    "obs": 186724450,
    "place": "Pilanesberg National Park, South Africa",
    "date": "2021-05-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347421710/{size}.png",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 197280040,
+   "place": "Ngamiland South District, Botswana",
+   "date": "2023-11-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609255651/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Arrow-marked babbler",
   "url": "https://en.wikipedia.org/wiki/Arrow-marked_babbler",
-  "revision": 1357423384,
+  "revision": 1386018976,
   "sections": [
    {
     "h": null,
@@ -112,6 +112,12 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/425388733/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+   "photo": 425388733
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/447881591/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Alan Manson, some rights reserved (CC BY), uploaded by Alan Manson",
@@ -122,12 +128,6 @@
    "license": "cc-by-nc",
    "attribution": "(c) Torsten Sonne Petersen, some rights reserved (CC BY-NC), uploaded by Torsten Sonne Petersen",
    "photo": 29341431
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/47270/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Alan Manson, some rights reserved (CC BY-SA)",
-   "photo": 47270
   }
  ]
 }

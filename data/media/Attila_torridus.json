@@ -1,22 +1,14 @@
 {
  "sci": "Attila torridus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 16745,
   "name": "Attila torridus",
-  "observations": 39,
+  "observations": 40,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Ochraceous_attila",
   "common": "Ochraceous Attila"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456124142/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Holger Sanchez, some rights reserved (CC BY-NC)",
-   "obs": 254626477,
-   "place": "Ecuador",
-   "date": "2024-12-08"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/71813131/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 45296172,
    "place": "Ecuador",
    "date": "2016-01-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456124142/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Holger Sanchez, some rights reserved (CC BY-NC)",
+   "obs": 254626477,
+   "place": "Ecuador",
+   "date": "2024-12-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/115823152/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Ochraceous attila",
   "url": "https://en.wikipedia.org/wiki/Ochraceous_attila",
-  "revision": 1322757810,
+  "revision": 1380708589,
   "sections": [
    {
     "h": null,
@@ -155,13 +155,13 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/260427504/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) bbompart, some rights reserved (CC BY-NC)",
+   "attribution": "(c) bbompart, bazı hakları saklıdır (CC BY-NC)",
    "photo": 260427504
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/117502876/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) csledge, some rights reserved (CC BY-NC), uploaded by csledge",
+   "attribution": "(c) csledge, bazı hakları saklıdır (CC BY-NC), yükleyen: csledge",
    "photo": 117502876
   }
  ]

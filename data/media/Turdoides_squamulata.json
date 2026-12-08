@@ -1,14 +1,22 @@
 {
  "sci": "Turdoides squamulata",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 73537,
   "name": "Turdoides squamulata",
-  "observations": 7,
+  "observations": 8,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Scaly_babbler",
   "common": "Scaly Babbler"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/763087684/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) titi-uu, some rights reserved (CC BY-NC)",
+   "obs": 414507892,
+   "place": "Kenia",
+   "date": "2026-11-13"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/324308290/{size}.jpeg",
    "license": "cc-by-nc",
@@ -37,7 +45,7 @@
  "wiki": {
   "title": "Scaly babbler",
   "url": "https://en.wikipedia.org/wiki/Scaly_babbler",
-  "revision": 1366172722,
+  "revision": 1380714030,
   "sections": [
    {
     "h": null,
@@ -62,6 +70,12 @@
    "license": "cc-by-sa",
    "attribution": "(c) Steve Garvie, some rights reserved (CC BY-SA)",
    "photo": 648216
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/763087684/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) titi-uu, some rights reserved (CC BY-NC), uploaded by titi-uu",
+   "photo": 763087684
   }
  ]
 }

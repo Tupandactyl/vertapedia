@@ -1,22 +1,14 @@
 {
  "sci": "Monticola rupestris",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 13147,
   "name": "Monticola rupestris",
-  "observations": 1838,
+  "observations": 1909,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Cape_rock_thrush",
   "common": "Cape Rock-Thrush"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/277415685/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) petermcintyre, some rights reserved (CC BY-NC)",
-   "obs": 160538953,
-   "place": "Giant's Castle, South Africa",
-   "date": "2020-11-20"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/732904394/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,20 +18,20 @@
    "date": "2026-09-09"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/277415685/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) petermcintyre, some rights reserved (CC BY-NC)",
+   "obs": 160538953,
+   "place": "Giant's Castle, South Africa",
+   "date": "2020-11-20"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/410146299/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Richard Johnstone, some rights reserved (CC BY-NC)",
    "obs": 230963124,
    "place": "Harry Gwala District Municipality, South Africa",
    "date": "2024-07-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/438996585/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) hugobarnard, some rights reserved (CC BY-NC)",
-   "obs": 245958759,
-   "place": "Betty's Bay, 7141, South Africa",
-   "date": "2024-10-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102058988/{size}.jpeg",
@@ -56,6 +48,14 @@
    "obs": 394173452,
    "place": "Betty's Bay, 7141, South Africa",
    "date": "2026-08-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/438996585/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) hugobarnard, some rights reserved (CC BY-NC)",
+   "obs": 245958759,
+   "place": "Betty's Bay, 7141, South Africa",
+   "date": "2024-10-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14646834/{size}.jpg",
@@ -94,10 +94,10 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3085714/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Derek Keats, some rights reserved (CC BY)",
-   "photo": 3085714
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/414056266/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Andre Harmse, some rights reserved (CC BY-NC), uploaded by Andre Harmse",
+   "photo": 414056266
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3085715/{size}.jpg",
@@ -106,10 +106,10 @@
    "photo": 3085715
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/369178072/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/277415685/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Felix Riegel, some rights reserved (CC BY-NC), uploaded by Felix Riegel",
-   "photo": 369178072
+   "attribution": "(c) petermcintyre, some rights reserved (CC BY-NC)",
+   "photo": 277415685
   }
  ]
 }

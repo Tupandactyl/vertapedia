@@ -1,10 +1,10 @@
 {
  "sci": "Pseudotriccus ruficeps",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 17223,
   "name": "Pseudotriccus ruficeps",
-  "observations": 94,
+  "observations": 98,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Rufous-headed_pygmy_tyrant",
   "common": "Rufous-headed Pygmy-Tyrant"
  },
@@ -50,14 +50,6 @@
    "date": "2025-08-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/621952454/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Caleb Villar, some rights reserved (CC BY-NC)",
-   "obs": 342141816,
-   "place": "Archidona Canton, Ecuador",
-   "date": "2026-01-21"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/630724521/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Mateusz Ciechanowski, some rights reserved (CC BY-NC)",
@@ -66,12 +58,20 @@
    "date": "2020-02-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/128227999/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/621952454/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Edwin Múnera Chavarría, some rights reserved (CC BY-NC)",
-   "obs": 78359130,
-   "place": "Jardín, Antioquia, Colombia",
-   "date": "2021-05-07"
+   "attribution": "(c) Caleb Villar, some rights reserved (CC BY-NC)",
+   "obs": 342141816,
+   "place": "Archidona Canton, Ecuador",
+   "date": "2026-01-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/222754129/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Bioexploradores Farallones, some rights reserved (CC BY-NC)",
+   "obs": 130959878,
+   "place": "Cd Bolívar, Antioquia, Colombia",
+   "date": "2018-01-27"
   }
  ],
  "wiki": {

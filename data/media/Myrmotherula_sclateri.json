@@ -1,10 +1,10 @@
 {
  "sci": "Myrmotherula sclateri",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 15821,
   "name": "Myrmotherula sclateri",
-  "observations": 21,
+  "observations": 22,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Sclater's_antwren",
   "common": "Sclater's Antwren"
  },
@@ -26,14 +26,6 @@
    "date": "2023-06-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/461874966/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Franco Palandri, some rights reserved (CC BY-NC)",
-   "obs": 257467941,
-   "place": "Departamento de Madre de Dios, PE",
-   "date": "2025-01-05"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/584303309/{size}.jpg",
    "license": "cc-by-sa",
    "attribution": "(c) Miguel, some rights reserved (CC BY-SA)",
@@ -42,12 +34,12 @@
    "date": "2025-10-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254253166/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/461874966/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Anderson Sandro, some rights reserved (CC BY-NC)",
-   "obs": 147729181,
-   "place": "São Félix do Xingu - PA, 68380-000, Brasil",
-   "date": "2020-05-03"
+   "attribution": "(c) Franco Palandri, some rights reserved (CC BY-NC)",
+   "obs": 257467941,
+   "place": "Departamento de Madre de Dios, PE",
+   "date": "2025-01-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/602135712/{size}.jpg",
@@ -56,6 +48,14 @@
    "obs": 331866531,
    "place": "Alta Floresta, MT, 78580-000, Brasil",
    "date": "2015-07-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254253166/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Anderson Sandro, some rights reserved (CC BY-NC)",
+   "obs": 147729181,
+   "place": "São Félix do Xingu - PA, 68380-000, Brasil",
+   "date": "2020-05-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/534456676/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Sclater's antwren",
   "url": "https://en.wikipedia.org/wiki/Sclater%27s_antwren",
-  "revision": 1329790180,
+  "revision": 1380716358,
   "sections": [
    {
     "h": null,

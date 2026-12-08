@@ -1,10 +1,10 @@
 {
  "sci": "Ploceus capensis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 13801,
   "name": "Ploceus capensis",
-  "observations": 7855,
+  "observations": 8231,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Cape_weaver",
   "common": "Cape Weaver"
  },
@@ -26,20 +26,20 @@
    "date": "2026-08-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32005308/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Colin Ralston, some rights reserved (CC BY-NC)",
-   "obs": 20756098,
-   "place": "Garden Route Botanical Garden",
-   "date": "2016-07-31"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/371715643/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Gerald Wingate, some rights reserved (CC BY-NC)",
    "obs": 210125041,
    "place": "Tygerberg Nature Reserve, 27 Totius St, Welgemoed, Cape Town, 7530, South Africa",
    "date": "2024-04-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32005308/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Colin Ralston, some rights reserved (CC BY-NC)",
+   "obs": 20756098,
+   "place": "Garden Route Botanical Garden",
+   "date": "2016-07-31"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15885669/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Cape weaver",
   "url": "https://en.wikipedia.org/wiki/Cape_weaver",
-  "revision": 1313904327,
+  "revision": 1387171292,
   "sections": [
    {
     "h": null,

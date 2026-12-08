@@ -1,14 +1,22 @@
 {
  "sci": "Herpsilochmus longirostris",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 15783,
   "name": "Herpsilochmus longirostris",
-  "observations": 334,
+  "observations": 344,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Large-billed_antwren",
   "common": "Large-billed Antwren"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/288288771/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY)",
+   "obs": 166476662,
+   "place": "Barão de Melgaço - State of Mato Grosso, Brazil",
+   "date": "2023-05-20"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31395880/{size}.jpeg",
    "license": "cc-by",
@@ -16,6 +24,14 @@
    "obs": 20333605,
    "place": "Shin Ql 5 Conjunto 2 - St. de Habitações Individuais Norte QL 5 Conj. 2 - Lago Norte, Brasília - DF, 71505-725, Brasil",
    "date": "2019-02-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/178332727/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) abelardomendesjr, some rights reserved (CC BY-NC)",
+   "obs": 106184526,
+   "place": "St. de Habitações Individuais Norte - Lago Norte, Brasília - DF, 70297-400, Brasil",
+   "date": "2022-02-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/223565220/{size}.jpg",
@@ -26,12 +42,12 @@
    "date": "2022-06-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/631822607/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/208985533/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) KENNEDY BORGES, some rights reserved (CC BY-NC)",
-   "obs": 346598887,
-   "place": "Serranópolis - GO, 75820-000, Brasil",
-   "date": "2026-03-29"
+   "attribution": "(c) Andreza Mancuso, some rights reserved (CC BY-NC)",
+   "obs": 123374361,
+   "place": "Serra Azul, SP, 14230-000, Brasil",
+   "date": "2022-05-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/369103259/{size}.jpg",
@@ -50,34 +66,18 @@
    "date": "2024-09-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/288288771/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY)",
-   "obs": 166476662,
-   "place": "Barão de Melgaço - State of Mato Grosso, Brazil",
-   "date": "2023-05-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/178332727/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/631822607/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) abelardomendesjr, some rights reserved (CC BY-NC)",
-   "obs": 106184526,
-   "place": "St. de Habitações Individuais Norte - Lago Norte, Brasília - DF, 70297-400, Brasil",
-   "date": "2022-02-05"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/208985533/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Andreza Mancuso, some rights reserved (CC BY-NC)",
-   "obs": 123374361,
-   "place": "Serra Azul, SP, 14230-000, Brasil",
-   "date": "2022-05-14"
+   "attribution": "(c) KENNEDY BORGES, some rights reserved (CC BY-NC)",
+   "obs": 346598887,
+   "place": "Serranópolis - GO, 75820-000, Brasil",
+   "date": "2026-03-29"
   }
  ],
  "wiki": {
   "title": "Large-billed antwren",
   "url": "https://en.wikipedia.org/wiki/Large-billed_antwren",
-  "revision": 1314633418,
+  "revision": 1380580441,
   "sections": [
    {
     "h": null,

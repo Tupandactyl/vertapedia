@@ -1,6 +1,6 @@
 {
  "sci": "Leptasthenura striolata",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 11690,
   "name": "Leptasthenura striolata",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Striolated tit-spinetail",
   "url": "https://en.wikipedia.org/wiki/Striolated_tit-spinetail",
-  "revision": 1355308034,
+  "revision": 1380580536,
   "sections": [
    {
     "h": null,
@@ -150,5 +150,24 @@
    }
   ]
  },
- "curated": []
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/506752849/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) jefferson_silva, certains droits réservés (CC BY-NC), publiées par jefferson_silva",
+   "photo": 506752849
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/258124991/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) sobania, certains droits réservés (CC BY-NC)",
+   "photo": 258124991
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/507520217/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Norton Santos, certains droits réservés (CC BY-NC), publiées par Norton Santos",
+   "photo": 507520217
+  }
+ ]
 }

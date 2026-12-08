@@ -1,10 +1,10 @@
 {
  "sci": "Leptopogon amaurocephalus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 16371,
   "name": "Leptopogon amaurocephalus",
-  "observations": 1522,
+  "observations": 1570,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Sepia-capped_flycatcher",
   "common": "Sepia-capped Flycatcher"
  },
@@ -26,6 +26,14 @@
    "date": "2021-02-09"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11112561/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Instituto Últimos Refúgios, some rights reserved (CC BY-NC)",
+   "obs": 8360662,
+   "place": "Viana, ES, Brasil",
+   "date": "2008-09-08"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/393005647/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) floris_heemskerk, some rights reserved (CC BY-NC)",
@@ -34,12 +42,12 @@
    "date": "2024-06-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11112561/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Instituto Últimos Refúgios, some rights reserved (CC BY-NC)",
-   "obs": 8360662,
-   "place": "Viana, ES, Brasil",
-   "date": "2008-09-08"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/763904283/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Donald Davesne, some rights reserved (CC BY)",
+   "obs": 414910368,
+   "place": "Angra dos Reis - Rio de Janeiro, Brazil",
+   "date": "2025-08-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13229339/{size}.jpeg",
@@ -64,20 +72,12 @@
    "obs": 302449115,
    "place": "São João del Rei, MG, Brasil",
    "date": "2018-05-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/262916815/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Andrew Newmark, some rights reserved (CC BY-NC)",
-   "obs": 152312383,
-   "place": "Anton Valley, Panama",
-   "date": "2023-03-14"
   }
  ],
  "wiki": {
   "title": "Sepia-capped flycatcher",
   "url": "https://en.wikipedia.org/wiki/Sepia-capped_flycatcher",
-  "revision": 1322850409,
+  "revision": 1379258164,
   "sections": [
    {
     "h": null,
@@ -182,6 +182,12 @@
    "license": "cc-by",
    "attribution": "(c) Nicolas Olejnik, some rights reserved (CC BY), uploaded by Nicolas Olejnik",
    "photo": 2025411
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/719746414/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) JULIO CESAR GONZALEZ FILIPINO, some rights reserved (CC BY-NC), uploaded by JULIO CESAR GONZALEZ FILIPINO",
+   "photo": 719746414
   }
  ]
 }

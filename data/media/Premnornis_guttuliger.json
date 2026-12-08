@@ -1,22 +1,14 @@
 {
  "sci": "Premnornis guttuliger",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 144284,
   "name": "Premnornis guttuliger",
-  "observations": 34,
+  "observations": 36,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Rusty-winged_barbtail",
   "common": "Rusty-winged Barbtail"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339616943/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 193336244,
-   "place": "Quito, EC-PI, EC",
-   "date": "2022-02-09"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/94263841/{size}.jpeg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 59016333,
    "place": "Bellavista Cloud Forest Reserve & Lodge",
    "date": "2016-12-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339616943/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 193336244,
+   "place": "Quito, EC-PI, EC",
+   "date": "2022-02-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255878737/{size}.jpeg",
@@ -154,19 +154,19 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255878737/{size}.jpeg",
    "license": "cc-by",
-   "attribution": "(c) Guy Babineau, osa oikeuksista pidätetään (CC BY), lähettänyt Guy Babineau",
+   "attribution": "(c) Guy Babineau, some rights reserved (CC BY), uploaded by Guy Babineau",
    "photo": 255878737
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/21098512/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Brian Starzomski, osa oikeuksista pidätetään (CC BY-NC), lähettänyt Brian Starzomski",
+   "attribution": "(c) Brian Starzomski, some rights reserved (CC BY-NC), uploaded by Brian Starzomski",
    "photo": 21098512
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/94263841/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Nelson Apolo, osa oikeuksista pidätetään (CC BY-NC), lähettänyt Nelson Apolo",
+   "attribution": "(c) Nelson Apolo, some rights reserved (CC BY-NC), uploaded by Nelson Apolo",
    "photo": 94263841
   }
  ]

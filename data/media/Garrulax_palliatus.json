@@ -1,10 +1,10 @@
 {
  "sci": "Garrulax palliatus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 15152,
   "name": "Garrulax palliatus",
-  "observations": 246,
+  "observations": 265,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Sunda_laughingthrush",
   "common": "Sunda Laughingthrush"
  },
@@ -16,6 +16,14 @@
    "obs": 249104438,
    "place": "Sabah, MY",
    "date": "2024-07-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462619726/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) David F. Fraser, some rights reserved (CC BY-NC)",
+   "obs": 257882867,
+   "place": "Sabah, MY",
+   "date": "2019-09-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/679548297/{size}.jpg",
@@ -34,50 +42,42 @@
    "date": "2019-05-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462619726/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767777676/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) David F. Fraser, some rights reserved (CC BY-NC)",
-   "obs": 257882867,
+   "attribution": "(c) emskakoon, some rights reserved (CC BY-NC)",
+   "obs": 416859068,
    "place": "Sabah, MY",
-   "date": "2019-09-21"
+   "date": "2026-08-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/306400673/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Pierre-Louis Stenger, some rights reserved (CC BY-NC)",
+   "obs": 176250619,
+   "place": "Sabah, MY",
+   "date": "2023-07-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336269992/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) lunarjade, some rights reserved (CC BY-NC)",
+   "license": "cc-by",
+   "attribution": "(c) lunarjade, some rights reserved (CC BY)",
    "obs": 191653908,
    "place": "Sabah, MY",
    "date": "2023-08-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599699591/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764463067/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Premala Arulampalam, some rights reserved (CC BY-NC)",
-   "obs": 330684936,
+   "attribution": "(c) Маргарита Левинских, some rights reserved (CC BY-NC)",
+   "obs": 415184623,
    "place": "Sabah, MY",
-   "date": "2025-11-17"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114146768/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Jiro Iguchi, some rights reserved (CC BY)",
-   "obs": 70241064,
-   "place": "Sabah, MY",
-   "date": "2021-02-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/277157060/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Scott Bowers, some rights reserved (CC BY-NC)",
-   "obs": 160393238,
-   "place": null,
-   "date": "2023-03-16"
+   "date": "2026-11-17"
   }
  ],
  "wiki": {
   "title": "Sunda laughingthrush",
   "url": "https://en.wikipedia.org/wiki/Sunda_laughingthrush",
-  "revision": 1315264134,
+  "revision": 1380675589,
   "sections": [
    {
     "h": null,
@@ -91,7 +91,7 @@
     "h": "Description",
     "level": 2,
     "paras": [
-     "The length of its body is characterized as medium-sized, about 24–25cm."
+     "The length of its body is characterized as medium-sized, about 24–25 cm (9.4–9.8 in)."
     ]
    },
    {
@@ -106,18 +106,30 @@
     "level": 2,
     "paras": [
      "Two subspecies are recognized:",
-     "Garrulax palliatus palliatus is native to the island of Sumatra, mostly in montane rain forests from 850 to 2,200 meters elevation.",
-     "Garrulax palliatus schistochlamys is native to Borneo (Indonesia, Malaysia and Brunei), mostly in montane rain forest, and sometimes in submontane hill forest, from 300 to 2,010 meters elevation."
+     "Garrulax palliatus palliatus is native to the island of Sumatra, mostly in montane rain forests from 850 to 2,200 meters (2,790 to 7,220 ft) elevation.",
+     "Garrulax palliatus schistochlamys is native to Borneo (Indonesia, Malaysia and Brunei), mostly in montane rain forest, and sometimes in submontane hill forest, from 300 to 2,010 meters (980 to 6,590 ft) elevation."
     ]
    }
   ]
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/19790775/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/515942180/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Tan Kok Hui, some rights reserved (CC BY-NC), uploaded by Tan Kok Hui",
-   "photo": 19790775
+   "attribution": "(c) Wich’yanan (Jay) Limparungpatthanakij, some rights reserved (CC BY-NC), uploaded by Wich’yanan (Jay) Limparungpatthanakij",
+   "photo": 515942180
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/590083744/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Marc Thibault, some rights reserved (CC BY-NC), uploaded by Marc Thibault",
+   "photo": 590083744
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593043332/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Chee Koi Jun, some rights reserved (CC BY-NC), uploaded by Chee Koi Jun",
+   "photo": 593043332
   }
  ]
 }

@@ -1,14 +1,22 @@
 {
  "sci": "Myiarchus tuberculifer",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 15990,
   "name": "Myiarchus tuberculifer",
-  "observations": 7090,
+  "observations": 7251,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Dusky-capped_flycatcher",
   "common": "Dusky-capped Flycatcher"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727900324/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC)",
+   "obs": 396904779,
+   "place": "Provincia de Cartago, Jiménez, Costa Rica",
+   "date": "2026-02-20"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/480246372/{size}.jpg",
    "license": "cc-by-nc",
@@ -16,14 +24,6 @@
    "obs": 267249174,
    "place": "Toledo District, Belize",
    "date": "2025-03-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/397003228/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ken Butler, some rights reserved (CC BY-NC)",
-   "obs": 224028135,
-   "place": "Sierra Vista Southeast, AZ, USA",
-   "date": "2024-05-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/309987979/{size}.jpg",
@@ -34,12 +34,28 @@
    "date": "2023-08-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727900324/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/397003228/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC)",
-   "obs": 396904779,
-   "place": "Provincia de Cartago, Jiménez, Costa Rica",
-   "date": "2026-02-20"
+   "attribution": "(c) Ken Butler, some rights reserved (CC BY-NC)",
+   "obs": 224028135,
+   "place": "Sierra Vista Southeast, AZ, USA",
+   "date": "2024-05-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26300729/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) David Bygott, some rights reserved (CC BY-NC)",
+   "obs": 17325638,
+   "place": "Santa Cruz County, AZ, USA",
+   "date": "2017-05-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/719955235/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Eduardo Gómez Chávez, some rights reserved (CC BY-NC)",
+   "obs": 392829880,
+   "place": "Zona de Conservación Ecológica, Ciudad de México, CDMX, México",
+   "date": "2026-08-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/385799831/{size}.jpeg",
@@ -56,28 +72,12 @@
    "obs": 193627017,
    "place": "Zona Universitaria, Xalapa-Enríquez, Ver., México",
    "date": "2023-12-09"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26300729/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David Bygott, some rights reserved (CC BY-NC)",
-   "obs": 17325638,
-   "place": "Santa Cruz County, AZ, USA",
-   "date": "2017-05-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/719955235/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Eduardo, some rights reserved (CC BY-NC)",
-   "obs": 392829880,
-   "place": "Zona de Conservación Ecológica, Ciudad de México, CDMX, México",
-   "date": "2026-08-19"
   }
  ],
  "wiki": {
   "title": "Dusky-capped flycatcher",
   "url": "https://en.wikipedia.org/wiki/Dusky-capped_flycatcher",
-  "revision": 1322438921,
+  "revision": 1388227392,
   "sections": [
    {
     "h": null,
@@ -90,7 +90,7 @@
     "h": "Taxonomy and systematics",
     "level": 2,
     "paras": [
-     "The dusky-capped flycatcher was originally described in 1837 as Tyrannus tuberculifer. Its further taxonomic history is complex. At various times at least what are now seven separate species were included as subspecies of Myiarchus tuberculifer. It currently is assigned these 13 subspecies:",
+     "The dusky-capped flycatcher was originally described in 1837 as Tyrannus tuberculifer. At various times at least what are now seven separate species were included as subspecies of Myiarchus tuberculifer. It currently is assigned these 13 subspecies:",
      "M. t. olivascens Ridgway, 1884",
      "M. t. lawrenceii (Jacob Giraud Jr, 1841)",
      "M. t. querulous Nelson, 1904",
@@ -106,7 +106,7 @@
      "M. t. atriceps Cabanis, 1883",
      "Plumage and vocalization similarities sort the subspecies into groups within the species. The North American Classification Committee of the American Ornithological Society recognizes two. The tuberculifer group (\"dusky-capped flycatcher\") includes all the subspecies except M. t. atriceps, which it calls the \"dark-capped flycatcher\". The Clements taxonomy recognizes these four groups:",
      "Dusky-capped flycatcher (olivascens): M. t. olivascens",
-     "Dusky-capped Flycatcher (lawrenceii group): M. t. lawrenceii, M. t. querulous, M. t. platyrhynchus, M. t. manens, M. t. connectens, M. t. littoralis, M. t. nigricapillus, and M. t. brunneiceps",
+     "Dusky-capped flycatcher (lawrenceii group): M. t. lawrenceii, M. t. querulous, M. t. platyrhynchus, M. t. manens, M. t. connectens, M. t. littoralis, M. t. nigricapillus, and M. t. brunneiceps",
      "Dusky-capped flycatcher (tuberculifer/pallidus): M. t. tuberculifer and M. t. pallidus",
      "Dusky-capped flycatcher (nigriceps/atriceps): M. t. nigriceps and M. t. atriceps",
      "The Cornell Lab of Ornithology's Birds of the World treats each of M. t. olivascens, M. t. nigricapillus, M. t. nigriceps, and M. t. atriceps separately. It treats M. t. brunneiceps, M. t. tuberculifer, and M. t. pallidus as a group and the remaining six subspecies as another group.",
@@ -156,7 +156,7 @@
      "M. t. atriceps: east side of the Andes from southern Ecuador south through eastern Peru and Bolivia into northern Argentina",
      "Subspecies M. t. olivascens has also occurred further north and west in Arizona, a few times in California, and a few times in western Texas.",
      "The dusky-capped flycatcher inhabits a very wide variety of landscapes across its extremely large range. During the breeding season in Arizona and New Mexico, subspecies M. t. olivascens is found in riparian areas with deciduous trees, pines, and live oak. In northern Mexico it also occurs in riparian woodlands, pine-oak woodlands, and tropical thorn scrub and deciduous forest. In the non-breeding season it inhabits similar landscapes and also semi-deciduous forest and both humid and dry pine-oak forest. In elevation it is found as high as 2,250 m (7,400 ft).",
-     "From eastern Mexico to Nicaragua the several subspecies inhabit tropical evergreen, semi-deciduous, and decidous forest; cloudforest; coastal scrublands and swamp forest; thorn forest; both humid and semi-arid pine-oak forest; riparian zones in arid pine-oak forest and scrublands; and plantations. In elevation here the species ranges from sea level to at least 2,950 m (9,700 ft). In Costa Rica and western Panama it tends to favor somewhat open landscapes such as the edges and openings in forest, mature secondary forest, plantations, mangroves, and gardens. There it reaches about 1,800 m (5,900 ft).",
+     "From eastern Mexico to Nicaragua the several subspecies inhabit tropical evergreen, semi-deciduous, and deciduous forest; cloudforest; coastal scrublands and swamp forest; thorn forest; both humid and semi-arid pine-oak forest; riparian zones in arid pine-oak forest and scrublands; and plantations. In elevation here the species ranges from sea level to at least 2,950 m (9,700 ft). In Costa Rica and western Panama it tends to favor somewhat open landscapes such as the edges and openings in forest, mature secondary forest, plantations, mangroves, and gardens. There it reaches about 1,800 m (5,900 ft).",
      "In the Amazon Basin from Colombia south to Bolivia and east to the Atlantic, subspecies M. t. tuberculifer primarily inhabits várzea and terra firme forest and the transitional forest between them. It also occurs in secondary forest, riparian forest, and plantations. In Brazil it ranges from sea level to 1,300 m (4,300 ft). In Ecuador it mostly is found below 1,500 m (4,900 ft), in Peru below 1,200 m (3,900 ft), and in Venezuela below 1,300 m (4,300 ft).",
      "The primarily Andean subspecies M. t. atriceps inhabits the subtropical and temperate zones between 700 and 3,400 m (2,300 and 11,200 ft). There it occurs in evergreen, semideciduous, and deciduous montane forest where it typically prefers the canopy and edges.",
      "The other subspecies of the dusky-capped flycatcher, found from Panama south through Colombia and western Ecuador and Peru, inhabit landscapes that include tropical and subtropical evergreen and deciduous forest, riparian zones, secondary forest, and plantations. They too favor the edges and openings in forest. They reach 3,000 m (9,800 ft) in some areas but only 1,800 m (5,900 ft) in Colombia and 2,500 m (8,200 ft) in Ecuador."
@@ -171,7 +171,7 @@
     "h": "Movement",
     "level": 3,
     "paras": [
-     "The dusky-capped flycatcher is a partial migrant. Subspecies M. t. olivascens departs from the United States and northwestern Mexico in August to September and returns to the U. S. in April. It winters further south in Mexico. M. t. platyrhynchus leaves Cozumel Island in November and returns perhaps in January but certainly by mid-April. Its wintering range is not known. The other subspecies are primarily year-round residents. However, after the breeding season the population in the Yucatán Peninsula mostly goes further inland and the population in southern South America apparently withdraws from higher to lower elevations or moves somewhat further north."
+     "The dusky-capped flycatcher is a partial migrant. Subspecies M. t. olivascens departs from the United States and northwestern Mexico in August to September and returns to the U.S. in April. It winters further south in Mexico. M. t. platyrhynchus leaves Cozumel Island in November and returns perhaps in January but certainly by mid-April. Its wintering range is not known. The other subspecies are primarily year-round residents. However, after the breeding season the population in the Yucatán Peninsula mostly goes further inland and the population in southern South America apparently withdraws from higher to lower elevations or moves somewhat further north."
     ]
    },
    {

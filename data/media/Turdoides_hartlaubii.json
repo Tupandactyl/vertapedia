@@ -1,10 +1,10 @@
 {
  "sci": "Turdoides hartlaubii",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 15069,
   "name": "Turdoides hartlaubii",
-  "observations": 383,
+  "observations": 399,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Hartlaub's_babbler",
   "common": "Hartlaub's Babbler"
  },
@@ -42,12 +42,20 @@
    "date": "2026-09-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/266580472/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/412313129/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Jonas Kraft, some rights reserved (CC BY)",
+   "obs": 232106675,
+   "place": "Sambesi, Namibia",
+   "date": "2024-07-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/461421397/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Szymon Bzoma, some rights reserved (CC BY-NC)",
-   "obs": 154291782,
-   "place": "Ngamiland East, North-West, Botswana",
-   "date": "2012-09-13"
+   "attribution": "(c) wicus leeuwner, some rights reserved (CC BY-NC)",
+   "obs": 257244760,
+   "place": "Borolong Ward, Maun, Botswana",
+   "date": "2024-08-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12958745/{size}.jpg",
@@ -58,26 +66,18 @@
    "date": "2018-01-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/536422824/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/571881019/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Bryce Williamson, some rights reserved (CC BY-NC)",
-   "obs": 297847471,
-   "place": "Ngamiland South District, Botswana",
-   "date": "2024-09-22"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/461421397/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) wicus leeuwner, some rights reserved (CC BY-NC)",
-   "obs": 257244760,
-   "place": "Borolong Ward, Maun, Botswana",
-   "date": "2024-08-01"
+   "attribution": "(c) o815idiot, some rights reserved (CC BY-NC)",
+   "obs": 316527616,
+   "place": "Sambesi, Namibia",
+   "date": "2025-09-20"
   }
  ],
  "wiki": {
   "title": "Hartlaub's babbler",
   "url": "https://en.wikipedia.org/wiki/Hartlaub%27s_babbler",
-  "revision": 1314543618,
+  "revision": 1385806198,
   "sections": [
    {
     "h": null,
@@ -97,6 +97,12 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769344496/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Tim Punsch, some rights reserved (CC BY-NC), uploaded by Tim Punsch",
+   "photo": 769344496
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54871432/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) maritzasouthafrica, some rights reserved (CC BY-NC), uploaded by maritzasouthafrica",
@@ -107,12 +113,6 @@
    "license": "cc-by-nc",
    "attribution": "(c) Don Lipmanson, some rights reserved (CC BY-NC), uploaded by Don Lipmanson",
    "photo": 8136218
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/153193479/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Christian Nunes, some rights reserved (CC BY-NC), uploaded by Christian Nunes",
-   "photo": 153193479
   }
  ]
 }

@@ -1,14 +1,22 @@
 {
  "sci": "Hemitriccus diops",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 16324,
   "name": "Hemitriccus diops",
-  "observations": 268,
+  "observations": 276,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Drab-breasted_bamboo_tyrant",
   "common": "Drab-breasted Pygmy-Tyrant"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/752968644/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 409511464,
+   "place": "Nova Friburgo - Rio de Janeiro, Brazil",
+   "date": "2026-10-17"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/546366608/{size}.jpg",
    "license": "cc-by-nc",
@@ -16,14 +24,6 @@
    "obs": 303144772,
    "place": "Alto Verá, Itapúa, Paraguay",
    "date": "2025-07-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/657455384/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) rogeriotruglio, some rights reserved (CC BY-NC)",
-   "obs": 360311650,
-   "place": "Espírito Santo, BR",
-   "date": "2026-05-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/716880234/{size}.jpg",
@@ -34,36 +34,20 @@
    "date": "2026-07-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/573532799/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/657455384/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) luizanjos, some rights reserved (CC BY-NC)",
-   "obs": 317400561,
-   "place": "Dos Estados, Timbó - SC, 89120-000, Brasil",
-   "date": "2022-11-15"
+   "attribution": "(c) rogeriotruglio, some rights reserved (CC BY-NC)",
+   "obs": 360311650,
+   "place": "Espírito Santo, BR",
+   "date": "2026-05-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/580173237/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/763430266/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Miguel P. Biasoli, some rights reserved (CC BY-NC)",
-   "obs": 320861828,
-   "place": "Castelo - ES, Brasil",
-   "date": "2025-10-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/694898504/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Volpe, some rights reserved (CC BY-NC)",
-   "obs": 379866305,
-   "place": "Lot. Palomar, Juquitiba - SP, 06950-000, Brasil",
-   "date": "2026-07-09"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/610236336/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) matthias2t, some rights reserved (CC BY-NC)",
-   "obs": 335867033,
-   "place": "Estrada do - Estr. Parque Nacional, s/n - Km 9,5, Itatiaia - RJ, 27580-000, Brésil",
-   "date": "2022-08-15"
+   "attribution": "(c) Paul Wolf, some rights reserved (CC BY-NC)",
+   "obs": 414681032,
+   "place": "Catas Altas - Minas Gerais, Brasilien",
+   "date": "2026-08-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237885700/{size}.jpeg",
@@ -72,12 +56,28 @@
    "obs": 139119591,
    "place": "Vargem Alta - ES, Brasil",
    "date": "2015-11-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/573532799/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) luizanjos, some rights reserved (CC BY-NC)",
+   "obs": 317400561,
+   "place": "Dos Estados, Timbó - SC, 89120-000, Brasil",
+   "date": "2022-11-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/694898504/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Volpe, some rights reserved (CC BY-NC)",
+   "obs": 379866305,
+   "place": "Lot. Palomar, Juquitiba - SP, 06950-000, Brasil",
+   "date": "2026-07-09"
   }
  ],
  "wiki": {
   "title": "Drab-breasted bamboo tyrant",
   "url": "https://en.wikipedia.org/wiki/Drab-breasted_bamboo_tyrant",
-  "revision": 1314139733,
+  "revision": 1385826966,
   "sections": [
    {
     "h": null,

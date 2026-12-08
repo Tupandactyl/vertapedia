@@ -1,10 +1,10 @@
 {
  "sci": "Campylorhamphus falcularius",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 11216,
   "name": "Campylorhamphus falcularius",
-  "observations": 183,
+  "observations": 190,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Black-billed_scythebill",
   "common": "Black-billed Scythebill"
  },
@@ -26,6 +26,14 @@
    "date": "2022-06-03"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172504247/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Reinaldo de Oliveira Elias, some rights reserved (CC BY)",
+   "obs": 103112024,
+   "place": "Timburi - SP, 18860-000, Brasil",
+   "date": "2014-10-05"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/580173291/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Miguel P. Biasoli, some rights reserved (CC BY-NC)",
@@ -42,28 +50,20 @@
    "date": "2022-07-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598899261/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Miguel, some rights reserved (CC BY-SA)",
-   "obs": 330293117,
-   "place": "Gonçalves, MG, 37680-000, Brasil",
-   "date": "2025-12-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172504247/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Reinaldo de Oliveira Elias, some rights reserved (CC BY)",
-   "obs": 103112024,
-   "place": "Timburi - SP, 18860-000, Brasil",
-   "date": "2014-10-05"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/184209357/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Peter Taylor, some rights reserved (CC BY-NC)",
    "obs": 109310869,
    "place": "Reserva Ecológica de Guapiaçu - State of Rio de Janeiro, Brazil",
    "date": "2013-09-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598899261/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Miguel, some rights reserved (CC BY-SA)",
+   "obs": 330293117,
+   "place": "Gonçalves, MG, 37680-000, Brasil",
+   "date": "2025-12-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/196522969/{size}.jpg",
@@ -147,7 +147,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6737384/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Douglas Bete, some rights reserved (CC BY-NC), uploaded by Douglas Bete",
+   "attribution": "(c) Douglas Bete, bazı hakları saklıdır (CC BY-NC), yükleyen: Douglas Bete",
    "photo": 6737384
   }
  ]

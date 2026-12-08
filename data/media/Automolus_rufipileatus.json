@@ -1,14 +1,30 @@
 {
  "sci": "Automolus rufipileatus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 10825,
   "name": "Automolus rufipileatus",
-  "observations": 60,
+  "observations": 65,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Chestnut-crowned_foliage-gleaner",
   "common": "Chestnut-crowned Foliage-gleaner"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761851822/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jailson Freitas machado, some rights reserved (CC BY-NC)",
+   "obs": 413897727,
+   "place": "Alta Floresta, MT, BR",
+   "date": "2026-11-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/756473707/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Don Marsille, some rights reserved (CC BY-NC)",
+   "obs": 411241517,
+   "place": "Paucartambo Province, Peru",
+   "date": "2026-09-25"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54651172/{size}.jpeg",
    "license": "cc-by-nc",
@@ -56,14 +72,6 @@
    "obs": 147729146,
    "place": "São Félix do Xingu - PA, 68380-000, Brasil",
    "date": "2020-05-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/428082381/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 240287779,
-   "place": "Parauapebas - PA, 68515-000, Brasil",
-   "date": "2019-12-02"
   }
  ],
  "wiki": {

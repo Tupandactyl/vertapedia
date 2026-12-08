@@ -1,10 +1,10 @@
 {
  "sci": "Phylloscopus soror",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 793201,
   "name": "Phylloscopus soror",
-  "observations": 127,
+  "observations": 132,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Alström's_warbler",
   "common": "Alström's Warbler"
  },
@@ -15,6 +15,14 @@
    "attribution": "(c) 管牧山, some rights reserved (CC BY-NC)",
    "obs": 360531781,
    "place": "中国北京市门头沟区",
+   "date": "2026-05-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/723127256/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) beilan, some rights reserved (CC BY-NC)",
+   "obs": 394445560,
+   "place": "Beijing, Beijing, CN",
    "date": "2026-05-10"
   },
   {
@@ -32,14 +40,6 @@
    "obs": 323989803,
    "place": "Khlong Toei, Bangkok, Thailand",
    "date": "2025-10-30"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/723127256/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) beilan, some rights reserved (CC BY-NC)",
-   "obs": 394445560,
-   "place": "Beijing, Beijing, CN",
-   "date": "2026-05-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/515649046/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Alström's warbler",
   "url": "https://en.wikipedia.org/wiki/Alstr%C3%B6m%27s_warbler",
-  "revision": 1363051964,
+  "revision": 1388236097,
   "sections": [
    {
     "h": null,

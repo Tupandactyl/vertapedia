@@ -1,10 +1,10 @@
 {
  "sci": "Argya squamiceps",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 1289415,
   "name": "Argya squamiceps",
-  "observations": 480,
+  "observations": 504,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Arabian_babbler",
   "common": "Arabian Babbler"
  },
@@ -18,20 +18,20 @@
    "date": "2025-07-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/687241539/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Mahomed Desai, some rights reserved (CC BY)",
-   "obs": 375901808,
-   "place": "Al Ula Saudi Arabia",
-   "date": "2026-05-12"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98698825/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) pelagicgraf, some rights reserved (CC BY-NC)",
    "obs": 61665403,
    "place": "Be'er Sheva, Israel",
    "date": "2013-03-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/687241539/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Mahomed Desai, some rights reserved (CC BY)",
+   "obs": 375901808,
+   "place": "Al Ula Saudi Arabia",
+   "date": "2026-05-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/660502523/{size}.jpg",
@@ -50,14 +50,6 @@
    "date": "2012-04-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/259099008/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jamila J Hakam, some rights reserved (CC BY-NC)",
-   "obs": 150280875,
-   "place": "H5M6+2HX, Seeb, Oman",
-   "date": "2023-03-05"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/117205869/{size}.jpeg",
    "license": "cc-by-sa",
    "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
@@ -66,18 +58,26 @@
    "date": "2015-03-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/120662458/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/87082437/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Graeme Baxter, some rights reserved (CC BY-NC)",
+   "obs": 54717259,
+   "place": "Aqaba, Jordan",
+   "date": "2018-04-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/261879739/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY)",
-   "obs": 73874632,
-   "place": "Be'er Sheva, Israel",
-   "date": "2016-03-21"
+   "obs": 151751306,
+   "place": "Jizan, Saudi Arabia",
+   "date": "2023-03-02"
   }
  ],
  "wiki": {
   "title": "Arabian babbler",
   "url": "https://en.wikipedia.org/wiki/Arabian_babbler",
-  "revision": 1378767716,
+  "revision": 1382280602,
   "sections": [
    {
     "h": null,
@@ -124,8 +124,8 @@
      "Arabian babblers are cooperative breeders that live in groups and defend territories year round. Group size varies from two to 10 individuals. Their territories vary with the group size as well as the presence of neighboring groups. Groups consist of a reproductive pair and other non-breeding members who may or may not be direct offspring or close relatives. Helpers usually do not reproduce, but they participate in rearing the offspring, that is, in providing food, as well as other parental behaviour like incubation, territory defence and defence against predators.",
      "Groups are labelled according to the relatedness of helpers to the reproductive pair:",
      "Simple group: where all helpers are direct offspring of the breeding pairs.",
-     "Polyandrous group: where helpers include potential male breeder",
-     "Polygynous group: where helpers include potential female breeders",
+     "Polyandrous group: where helpers include potential male breeders.",
+     "Polygynous group: where helpers include potential female breeders.",
      "Complex group: which has non-related helpers of both sexes."
     ]
    },

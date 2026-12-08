@@ -1,10 +1,10 @@
 {
  "sci": "Corypha apiata",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 1583737,
   "name": "Corypha apiata",
-  "observations": 181,
+  "observations": 191,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Cape_clapper_lark",
   "common": "Cape Clapper Lark"
  },
@@ -42,6 +42,22 @@
    "date": "2026-03-29"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15501830/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gawie Malan, some rights reserved (CC BY-NC)",
+   "obs": 11001187,
+   "place": "De Hoop Nature Reserve",
+   "date": "2014-04-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/732980856/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Jacobus Retief, some rights reserved (CC BY)",
+   "obs": 399505233,
+   "place": "West Coast District Municipality, South Africa",
+   "date": "2026-09-12"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/268188892/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Gareth Bain, some rights reserved (CC BY-NC)",
@@ -56,22 +72,6 @@
    "obs": 190393301,
    "place": "Swellendam, 6740, South Africa",
    "date": "2023-11-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15501830/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Gawie Malan, some rights reserved (CC BY-NC)",
-   "obs": 11001187,
-   "place": "De Hoop Nature Reserve",
-   "date": "2014-04-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/732980856/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jacobus Retief, some rights reserved (CC BY-NC)",
-   "obs": 399505233,
-   "place": "West Coast District Municipality, South Africa",
-   "date": "2026-09-12"
   }
  ],
  "wiki": {

@@ -1,38 +1,14 @@
 {
  "sci": "Corypha athi",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 1572871,
   "name": "Corypha athi",
-  "observations": 300,
+  "observations": 314,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Sentinel_lark",
   "common": "Sentinel Lark"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/504303002/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) koenbetjes, some rights reserved (CC BY-NC)",
-   "obs": 280768339,
-   "place": "Mugumoini, Nairobi, Kenia",
-   "date": "2025-04-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354920877/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) seliger, some rights reserved (CC BY-NC)",
-   "obs": 201094250,
-   "place": "Mugumoini, Nairobi, Kenya",
-   "date": "2024-02-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247956092/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ernest, some rights reserved (CC BY-NC)",
-   "obs": 144467760,
-   "place": "National Park, Nairobi, Kenya",
-   "date": "2022-11-07"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174285100/{size}.jpeg",
    "license": "cc-by-nc",
@@ -50,12 +26,28 @@
    "date": "2025-07-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/700167725/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 382592911,
-   "place": "Lake Nakuru, Kenya",
-   "date": "2026-02-21"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/504303002/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) koenbetjes, some rights reserved (CC BY-NC)",
+   "obs": 280768339,
+   "place": "Mugumoini, Nairobi, Kenia",
+   "date": "2025-04-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/657961372/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Martin Fichtler, some rights reserved (CC BY-NC)",
+   "obs": 360579320,
+   "place": "Mugumoini, Nairobi, Kenia",
+   "date": "2007-01-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354920877/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) seliger, some rights reserved (CC BY-NC)",
+   "obs": 201094250,
+   "place": "Mugumoini, Nairobi, Kenya",
+   "date": "2024-02-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/704154807/{size}.jpg",
@@ -66,18 +58,26 @@
    "date": "2026-07-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/657961372/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247956092/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Martin Fichtler, some rights reserved (CC BY-NC)",
-   "obs": 360579320,
-   "place": "Mugumoini, Nairobi, Kenia",
-   "date": "2007-01-19"
+   "attribution": "(c) Ernest, some rights reserved (CC BY-NC)",
+   "obs": 144467760,
+   "place": "National Park, Nairobi, Kenya",
+   "date": "2022-11-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/700167725/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 382592911,
+   "place": "Lake Nakuru, Kenya",
+   "date": "2026-02-21"
   }
  ],
  "wiki": {
   "title": "Sentinel lark",
   "url": "https://en.wikipedia.org/wiki/Sentinel_lark",
-  "revision": 1337401999,
+  "revision": 1379752520,
   "sections": [
    {
     "h": null,

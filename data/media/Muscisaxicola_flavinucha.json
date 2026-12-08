@@ -1,10 +1,10 @@
 {
  "sci": "Muscisaxicola flavinucha",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 16160,
   "name": "Muscisaxicola flavinucha",
-  "observations": 463,
+  "observations": 480,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Ochre-naped_ground_tyrant",
   "common": "Ochre-naped Ground-Tyrant"
  },
@@ -34,30 +34,6 @@
    "date": "2021-12-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/357624156/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 202489207,
-   "place": "Santiago Province, Santiago Metropolitan Region, Chile",
-   "date": "2024-03-13"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/340566960/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 193837022,
-   "place": "Ushuaia, Tierra del Fuego, Argentina",
-   "date": "2023-12-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341683183/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Matias Cabezas, some rights reserved (CC BY)",
-   "obs": 194389828,
-   "place": "Lago Buenos Aires, Santa Cruz, Argentina ",
-   "date": "2023-12-10"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/563114109/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) oliver_wu, some rights reserved (CC BY-NC)",
@@ -66,18 +42,42 @@
    "date": "2025-08-10"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/602548425/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Quentin Vandemoortele, some rights reserved (CC BY-NC)",
+   "obs": 332069374,
+   "place": "Calingasta, San Juan, Argentina",
+   "date": "2025-12-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170370458/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Tomás Aguirre Vallés, some rights reserved (CC BY-NC)",
+   "obs": 101972695,
+   "place": "Los Andes, Valparaíso, Chile",
+   "date": "2017-01-14"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57101778/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Nicolas Olejnik, some rights reserved (CC BY)",
    "obs": 36146109,
    "place": "Osorno, Los Lagos, Chile",
    "date": "2019-11-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/165619419/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Pablo, some rights reserved (CC BY)",
+   "obs": 99356639,
+   "place": "ÁREA AEROPORTUARIA, Unnamed Road, Tierra del Fuego, Argentina",
+   "date": "2021-10-25"
   }
  ],
  "wiki": {
   "title": "Ochre-naped ground tyrant",
   "url": "https://en.wikipedia.org/wiki/Ochre-naped_ground_tyrant",
-  "revision": 1314899197,
+  "revision": 1379908815,
   "sections": [
    {
     "h": null,
@@ -162,6 +162,12 @@
    "license": "cc-by",
    "attribution": "(c) Norma Malinowski, some rights reserved (CC BY), uploaded by Norma Malinowski",
    "photo": 55243084
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/326514763/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) SebaArosZ, some rights reserved (CC BY), uploaded by SebaArosZ",
+   "photo": 326514763
   }
  ]
 }

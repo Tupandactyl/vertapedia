@@ -1,22 +1,14 @@
 {
  "sci": "Xiphorhynchus flavigaster",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 11051,
   "name": "Xiphorhynchus flavigaster",
-  "observations": 2457,
+  "observations": 2511,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Ivory-billed_woodcreeper",
   "common": "Ivory-billed Woodcreeper"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/325768520/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Flor Jaramillo, some rights reserved (CC BY-NC)",
-   "obs": 186413622,
-   "place": "95807 Ver., México",
-   "date": "2023-10-04"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/182726771/{size}.jpeg",
    "license": "cc-by",
@@ -24,6 +16,14 @@
    "obs": 108521060,
    "place": "Flores, Guatemala",
    "date": "2022-02-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/325768520/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Flor Jaramillo, some rights reserved (CC BY-NC)",
+   "obs": 186413622,
+   "place": "95807 Ver., México",
+   "date": "2023-10-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/25556550/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Ivory-billed woodcreeper",
   "url": "https://en.wikipedia.org/wiki/Ivory-billed_woodcreeper",
-  "revision": 1378901656,
+  "revision": 1379678970,
   "sections": [
    {
     "h": null,
@@ -97,7 +97,7 @@
      "X. f. saltuarius Wetmore, 1942",
      "X. f. yucatanensis Ridgway, 1909",
      "X. f. ascensor Wetmore & Parkes, 1962",
-     "X. f. eburneirostris (des Murs, 1847)",
+     "X. f. eburneirostris (Des Murs, 1847)",
      "X. f. ultimus Bangs & Griscom, 1932"
     ]
    },

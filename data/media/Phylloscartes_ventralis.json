@@ -1,10 +1,10 @@
 {
  "sci": "Phylloscartes ventralis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 16948,
   "name": "Phylloscartes ventralis",
-  "observations": 1167,
+  "observations": 1207,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Mottle-cheeked_tyrannulet",
   "common": "Mottle-cheeked Tyrannulet"
  },
@@ -42,20 +42,20 @@
    "date": "2025-05-31"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/546521242/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Pablo Edgardo Lucconi Grisolia, some rights reserved (CC BY-NC)",
-   "obs": 303230824,
-   "place": "Campana, Provincia de Buenos Aires, Argentina",
-   "date": "2025-07-29"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/195768445/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Karina Viera, some rights reserved (CC BY)",
    "obs": 115993653,
    "place": "80000 San José, Departamento de San José, Uruguay",
    "date": "2022-05-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/546521242/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Pablo Edgardo Lucconi Grisolia, some rights reserved (CC BY-NC)",
+   "obs": 303230824,
+   "place": "Campana, Provincia de Buenos Aires, Argentina",
+   "date": "2025-07-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/539305927/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Mottle-cheeked tyrannulet",
   "url": "https://en.wikipedia.org/wiki/Mottle-cheeked_tyrannulet",
-  "revision": 1314553407,
+  "revision": 1385827437,
   "sections": [
    {
     "h": null,
@@ -153,6 +153,12 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/752851857/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved, uploaded by Ricardo Mitidieri",
+   "photo": 752851857
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11319747/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Arnold Wijker, some rights reserved (CC BY-NC), uploaded by Arnold Wijker",
@@ -163,12 +169,6 @@
    "license": "cc-by-nc",
    "attribution": "(c) Rob Van Epps, some rights reserved (CC BY-NC), uploaded by Rob Van Epps",
    "photo": 27858355
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/195768445/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Karina Viera, some rights reserved (CC BY), uploaded by Karina Viera",
-   "photo": 195768445
   }
  ]
 }

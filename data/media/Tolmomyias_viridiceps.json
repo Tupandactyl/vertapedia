@@ -1,22 +1,14 @@
 {
  "sci": "Tolmomyias viridiceps",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 1437173,
   "name": "Tolmomyias viridiceps",
-  "observations": 186,
+  "observations": 195,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Olive-faced_flatbill",
   "common": "Olive-faced Flatbill"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/96517504/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
-   "obs": 60365505,
-   "place": "PNYC - Huampal",
-   "date": "2020-07-22"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54651241/{size}.jpeg",
    "license": "cc-by-nc",
@@ -26,20 +18,28 @@
    "date": "2017-06-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/595626940/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Emily Hjalmarson, some rights reserved (CC BY-NC)",
-   "obs": 328673002,
-   "place": "Carretera a Manu, Paucartambo Province, Peru",
-   "date": "2025-10-09"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/704815849/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) John Bruin, some rights reserved (CC BY-NC)",
    "obs": 385027390,
    "place": "La Banda de Shilcayo District, Tarapoto, Peru",
    "date": "2019-09-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/96517504/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "obs": 60365505,
+   "place": "PNYC - Huampal",
+   "date": "2020-07-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/595626940/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Emily Hjalmarson, some rights reserved (CC BY-NC)",
+   "obs": 328673002,
+   "place": "Carretera a Manu, Paucartambo Province, Peru",
+   "date": "2025-10-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/630739476/{size}.jpg",
@@ -52,18 +52,10 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/477587533/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) onnid04, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Onni Döller, some rights reserved (CC BY-NC)",
    "obs": 265851714,
    "place": "Shushufindi, Ecuador",
    "date": "2025-02-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/364204176/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Don Marsille, some rights reserved (CC BY-NC)",
-   "obs": 205963143,
-   "place": "Vía Podocarpus KM. 3, Ecuador",
-   "date": "2024-01-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/540560666/{size}.jpg",
@@ -72,6 +64,14 @@
    "obs": 300031045,
    "place": "Rio VIllalobos -- Via Descanse, Santa Rosa, Cauca, Colombia",
    "date": "2024-06-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/364204176/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Don Marsille, some rights reserved (CC BY-NC)",
+   "obs": 205963143,
+   "place": "Vía Podocarpus KM. 3, Ecuador",
+   "date": "2024-01-06"
   }
  ],
  "wiki": {
@@ -154,7 +154,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/62832319/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Yantza Farm, Zamora-Chinchipe, Ecuador, osa oikeuksista pidätetään (CC BY-NC), lähettänyt Yantza Farm, Zamora-Chinchipe, Ecuador",
+   "attribution": "(c) Yantza Farm, Zamora-Chinchipe, Ecuador, some rights reserved (CC BY-NC), uploaded by Yantza Farm, Zamora-Chinchipe, Ecuador",
    "photo": 62832319
   }
  ]

@@ -1,10 +1,10 @@
 {
  "sci": "Lochmias nematura",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 11114,
   "name": "Lochmias nematura",
-  "observations": 821,
+  "observations": 859,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Sharp-tailed_streamcreeper",
   "common": "Sharp-tailed Streamcreeper"
  },
@@ -34,20 +34,20 @@
    "date": "2018-03-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/488576470/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Luis Vescia da Rosa, some rights reserved (CC BY-NC)",
-   "obs": 271606852,
-   "place": "Acegua, Departamento de Cerro Largo, Uruguay",
-   "date": "2025-04-17"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446377319/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) David F. Belmonte, some rights reserved (CC BY)",
    "obs": 249682354,
    "place": "San Sebastian de la Selva, Misiones, Argentina",
    "date": "2024-10-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/488576470/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Luis Vescia da Rosa, some rights reserved (CC BY-NC)",
+   "obs": 271606852,
+   "place": "Acegua, Departamento de Cerro Largo, Uruguay",
+   "date": "2025-04-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27796976/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Sharp-tailed streamcreeper",
   "url": "https://en.wikipedia.org/wiki/Sharp-tailed_streamcreeper",
-  "revision": 1355306849,
+  "revision": 1385816712,
   "sections": [
    {
     "h": null,
@@ -172,22 +172,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/35800662/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446377319/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) David F. Belmonte, some rights reserved (CC BY), uploaded by David F. Belmonte",
+   "photo": 446377319
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/762796721/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Guillermo Menéndez, some rights reserved (CC BY-NC), uploaded by Guillermo Menéndez",
-   "photo": 35800662
+   "attribution": "(c) Carsten Sekula, some rights reserved (CC BY-NC), uploaded by Carsten Sekula",
+   "photo": 762796721
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29796380/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Gabriel Leite, some rights reserved (CC BY-NC), uploaded by Gabriel Leite",
    "photo": 29796380
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26689851/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) guyincognito, some rights reserved (CC BY-NC), uploaded by guyincognito",
-   "photo": 26689851
   }
  ]
 }

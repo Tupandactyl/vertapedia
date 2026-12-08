@@ -1,10 +1,10 @@
 {
  "sci": "Cercotrichas galactotes",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 145026,
   "name": "Cercotrichas galactotes",
-  "observations": 1350,
+  "observations": 1367,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Rufous-tailed_scrub_robin",
   "common": "Rufous-tailed Scrub-Robin"
  },
@@ -12,7 +12,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/311493382/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Геннадий, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Геннадий Колотин, some rights reserved (CC BY-NC)",
    "obs": 178956129,
    "place": "Dagestan, RU",
    "date": "2023-05-12"
@@ -34,14 +34,6 @@
    "date": "2016-08-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/278411864/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Nathan Mesnildrey, some rights reserved (CC BY)",
-   "obs": 161086783,
-   "place": "Menara, Marrakesh, Morocco",
-   "date": "2023-05-11"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/207383753/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) b3ugaz, some rights reserved (CC BY-NC)",
@@ -50,12 +42,12 @@
    "date": "2022-06-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/79019876/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Bouldjemar Moussa, some rights reserved (CC BY-NC)",
-   "obs": 49772352,
-   "place": "Megarine, DZ-OG, DZ",
-   "date": "2020-06-15"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/278411864/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Nathan Mesnildrey, some rights reserved (CC BY)",
+   "obs": 161086783,
+   "place": "Menara, Marrakesh, Morocco",
+   "date": "2023-05-11"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/152748209/{size}.jpg",
@@ -64,6 +56,14 @@
    "obs": 92268652,
    "place": "Cornwall, UK",
    "date": "2021-08-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/79019876/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Bouldjemar Moussa, some rights reserved (CC BY-NC)",
+   "obs": 49772352,
+   "place": "Megarine, DZ-OG, DZ",
+   "date": "2020-06-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41877426/{size}.jpeg",
@@ -124,22 +124,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/107265607/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Xavier Rufray, some rights reserved (CC BY-NC), uploaded by Xavier Rufray",
-   "photo": 107265607
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29402865/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Agustín Povedano, some rights reserved (CC BY-NC-SA)",
-   "photo": 29402865
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29402866/{size}.jpg",
    "license": "cc-by-sa",
    "attribution": "(c) El Golli Mohamed, some rights reserved (CC BY-SA)",
    "photo": 29402866
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/464283151/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Vasco Valadares, some rights reserved (CC BY-NC), uploaded by Vasco Valadares",
+   "photo": 464283151
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298015152/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Avinash Bhagat, some rights reserved (CC BY-NC), uploaded by Avinash Bhagat",
+   "photo": 298015152
   }
  ]
 }

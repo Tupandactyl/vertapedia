@@ -1,10 +1,10 @@
 {
  "sci": "Phelpsia inornata",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 144702,
   "name": "Phelpsia inornata",
-  "observations": 78,
+  "observations": 79,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-bearded_flycatcher",
   "common": "White-bearded Flycatcher"
  },
@@ -26,14 +26,6 @@
    "date": "2022-03-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/259060741/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Oswaldo Hernández, some rights reserved (CC BY-NC)",
-   "obs": 150262476,
-   "place": "Hato Masaguaral, Guárico, Venezuela",
-   "date": "2023-02-25"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/200962442/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) witzara, some rights reserved (CC BY-NC)",
@@ -42,12 +34,12 @@
    "date": "2022-05-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/457919565/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/259060741/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Oswaldo Hernández, some rights reserved (CC BY-NC)",
-   "obs": 255521231,
-   "place": "La Primavera, Capanaparo, Romulo Gallegos, 7011, Apure, Venezuela",
-   "date": "2024-11-30"
+   "obs": 150262476,
+   "place": "Hato Masaguaral, Guárico, Venezuela",
+   "date": "2023-02-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/104721334/{size}.jpeg",
@@ -56,6 +48,14 @@
    "obs": 65077911,
    "place": "Trinidad, Casanare, Colombia",
    "date": "2019-04-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/457919565/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Oswaldo Hernández, some rights reserved (CC BY-NC)",
+   "obs": 255521231,
+   "place": "La Primavera, Capanaparo, Romulo Gallegos, 7011, Apure, Venezuela",
+   "date": "2024-11-30"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/488615534/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "White-bearded flycatcher",
   "url": "https://en.wikipedia.org/wiki/White-bearded_flycatcher",
-  "revision": 1315260442,
+  "revision": 1379921297,
   "sections": [
    {
     "h": null,

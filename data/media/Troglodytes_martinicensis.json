@@ -1,6 +1,6 @@
 {
  "sci": "Troglodytes martinicensis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 1578444,
   "name": "Troglodytes martinicensis",
@@ -26,14 +26,6 @@
    "date": "2014-03-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/259356661/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Suhei Castro, some rights reserved (CC BY-NC)",
-   "obs": 150413264,
-   "place": "Dominica, Dominica, DM",
-   "date": "2022-12-16"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/477161855/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) oregonjuncos, some rights reserved (CC BY-NC)",
@@ -42,12 +34,12 @@
    "date": "2025-03-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470971043/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) alcedo77, some rights reserved (CC BY-NC)",
-   "obs": 262116015,
-   "place": "Syndicate, Dominica",
-   "date": "2025-02-07"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/259356661/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Suhei Castro, some rights reserved (CC BY)",
+   "obs": 150413264,
+   "place": "Dominica, Dominica, DM",
+   "date": "2022-12-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/374131026/{size}.jpeg",
@@ -56,6 +48,14 @@
    "obs": 211662561,
    "place": "Syndicate, Dominica",
    "date": "2024-04-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470971043/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) alcedo77, some rights reserved (CC BY-NC)",
+   "obs": 262116015,
+   "place": "Syndicate, Dominica",
+   "date": "2025-02-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251624824/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Kalinago wren",
   "url": "https://en.wikipedia.org/wiki/Kalinago_wren",
-  "revision": 1355393715,
+  "revision": 1390067631,
   "sections": [
    {
     "h": null,
@@ -103,19 +103,19 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15658647/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) ColinDJones, osa oikeuksista pidätetään (CC BY-NC), lähettänyt ColinDJones",
+   "attribution": "(c) ColinDJones, some rights reserved (CC BY-NC), uploaded by ColinDJones",
    "photo": 15658647
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612760030/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) snicolai, osa oikeuksista pidätetään (CC BY-NC)",
+   "attribution": "(c) snicolai, some rights reserved (CC BY-NC)",
    "photo": 612760030
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237117998/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) jmass, osa oikeuksista pidätetään (CC BY-NC), lähettänyt jmass",
+   "attribution": "(c) jmass, some rights reserved (CC BY-NC), uploaded by jmass",
    "photo": 237117998
   }
  ]

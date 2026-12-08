@@ -1,22 +1,14 @@
 {
  "sci": "Cinnyris erythrocercus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 145173,
   "name": "Cinnyris erythrocercus",
-  "observations": 506,
+  "observations": 517,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Red-chested_sunbird",
   "common": "Red-chested Sunbird"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/257354827/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Thijs Valkenburg, some rights reserved (CC BY-NC)",
-   "obs": 149359803,
-   "place": "Manyago, Entebbe, Uganda",
-   "date": "2023-01-16"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/189061321/{size}.jpeg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 111957084,
    "place": "Jinja",
    "date": "2022-04-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/257354827/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Thijs Valkenburg, some rights reserved (CC BY-NC)",
+   "obs": 149359803,
+   "place": "Manyago, Entebbe, Uganda",
+   "date": "2023-01-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/47564593/{size}.jpg",
@@ -34,14 +34,6 @@
    "date": "2019-07-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14614659/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) congonaturalist, some rights reserved (CC BY-NC)",
-   "obs": 10504849,
-   "place": "Church Road, Entebbe, Central Region, UG",
-   "date": "2018-03-29"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/259283518/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Doug Macdonald, some rights reserved (CC BY-NC)",
@@ -50,12 +42,28 @@
    "date": "2023-03-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341784083/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14614659/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) max_hof_mann, some rights reserved (CC BY-NC)",
-   "obs": 194440795,
-   "place": "Kamatamu, Kigali, Ruanda",
-   "date": "2023-12-02"
+   "attribution": "(c) congonaturalist, some rights reserved (CC BY-NC)",
+   "obs": 10504849,
+   "place": "Church Road, Entebbe, Central Region, UG",
+   "date": "2018-03-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/333474981/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Steve Mayo, some rights reserved (CC BY-NC)",
+   "obs": 190258966,
+   "place": "Manyago, Entebbe, Uganda",
+   "date": "2023-09-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/724333874/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Sara Navarro, some rights reserved (CC BY)",
+   "obs": 392060635,
+   "place": "V26R+WJW, Katunguru, Uganda",
+   "date": "2026-08-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/645107364/{size}.jpg",
@@ -64,20 +72,12 @@
    "obs": 353592466,
    "place": "Катаби, Энтеббе, Уганда",
    "date": "2025-12-05"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111300665/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Mikael Bauer, some rights reserved (CC BY-NC)",
-   "obs": 68696029,
-   "place": "Kabale dirstriktet, Uganda",
-   "date": "2012-08-08"
   }
  ],
  "wiki": {
   "title": "Red-chested sunbird",
   "url": "https://en.wikipedia.org/wiki/Red-chested_sunbird",
-  "revision": 1315348137,
+  "revision": 1379847747,
   "sections": [
    {
     "h": null,

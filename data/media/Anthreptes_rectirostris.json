@@ -1,10 +1,10 @@
 {
  "sci": "Anthreptes rectirostris",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 13361,
   "name": "Anthreptes rectirostris",
-  "observations": 31,
+  "observations": 32,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Grey-chinned_sunbird",
   "common": "Yellow-chinned Sunbird"
  },
@@ -34,14 +34,6 @@
    "date": "2011-04-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/478128379/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Markus Merl, some rights reserved (CC BY-NC)",
-   "obs": 266135801,
-   "place": "Twifo Hemang Lower Denkyira, Ghana",
-   "date": "2025-02-25"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/171730089/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC)",
@@ -56,6 +48,14 @@
    "obs": 265663218,
    "place": "Atiwa West, Ghana",
    "date": "2025-02-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/478128379/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Markus Merl, some rights reserved (CC BY-NC)",
+   "obs": 266135801,
+   "place": "Twifo Hemang Lower Denkyira, Ghana",
+   "date": "2025-02-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/93977612/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Grey-chinned sunbird",
   "url": "https://en.wikipedia.org/wiki/Grey-chinned_sunbird",
-  "revision": 1251656215,
+  "revision": 1380745747,
   "sections": [
    {
     "h": null,

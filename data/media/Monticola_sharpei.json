@@ -1,10 +1,10 @@
 {
  "sci": "Monticola sharpei",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 73066,
   "name": "Monticola sharpei",
-  "observations": 274,
+  "observations": 299,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Forest_rock_thrush",
   "common": "Forest Rock-Thrush"
  },
@@ -58,20 +58,20 @@
    "date": "2019-08-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/627938891/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) John Sterling, some rights reserved (CC BY-NC)",
-   "obs": 344750634,
-   "place": "PCV7+H3 Ranomafana, Madagascar",
-   "date": "2024-11-02"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57397384/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Sheelagh Halsey, some rights reserved (CC BY)",
    "obs": 36318579,
    "place": "Ifanadiana, Madagascar",
    "date": "2019-11-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/627938891/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) John Sterling, some rights reserved (CC BY-NC)",
+   "obs": 344750634,
+   "place": "PCV7+H3 Ranomafana, Madagascar",
+   "date": "2024-11-02"
   }
  ],
  "wiki": {
@@ -92,22 +92,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5366071/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) dennis-mada, some rights reserved (CC BY-NC), uploaded by dennis-mada",
-   "photo": 5366071
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/479819454/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Matteo Bellucci, some rights reserved (CC BY), uploaded by Matteo Bellucci",
+   "photo": 479819454
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1940858/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55399968/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) David Cook, some rights reserved (CC BY-NC)",
-   "photo": 1940858
+   "attribution": "(c) Robin Gwen Agarwal, some rights reserved (CC BY-NC), uploaded by Robin Gwen Agarwal",
+   "photo": 55399968
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1940859/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David Cook, some rights reserved (CC BY-NC)",
-   "photo": 1940859
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244751010/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) avocat, some rights reserved (CC BY), uploaded by avocat",
+   "photo": 244751010
   }
  ]
 }

@@ -1,22 +1,14 @@
 {
  "sci": "Polystictus pectoralis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 17119,
   "name": "Polystictus pectoralis",
-  "observations": 513,
+  "observations": 568,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Bearded_tachuri",
   "common": "Bearded Tachurí"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/135412233/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Diego Caballero, some rights reserved (CC BY-NC)",
-   "obs": 82500963,
-   "place": "Paysandú, UY",
-   "date": "2016-11-29"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/610316291/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 335905430,
    "place": "Coronel Pringles, AR-BA, AR",
    "date": "2026-01-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/135412233/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Diego Caballero, some rights reserved (CC BY-NC)",
+   "obs": 82500963,
+   "place": "Paysandú, UY",
+   "date": "2016-11-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601621914/{size}.jpg",
@@ -42,14 +42,6 @@
    "date": "2021-02-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/578943970/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Emilio Maillo, some rights reserved (CC BY)",
-   "obs": 320225291,
-   "place": "Argentina",
-   "date": "2025-10-10"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/56925921/{size}.jpeg",
    "license": "cc0",
    "attribution": "no rights reserved",
@@ -58,12 +50,12 @@
    "date": "2019-11-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/234790864/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 137477102,
-   "place": "Entre Ríos, AR",
-   "date": "2022-10-02"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/578943970/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Emilio Maillo, some rights reserved (CC BY)",
+   "obs": 320225291,
+   "place": "Argentina",
+   "date": "2025-10-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597423568/{size}.jpg",
@@ -72,6 +64,14 @@
    "obs": 329565496,
    "place": "n.a44, UY-TA, UY",
    "date": "2025-11-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/234790864/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 137477102,
+   "place": "Entre Ríos, AR",
+   "date": "2022-10-02"
   }
  ],
  "wiki": {

@@ -1,14 +1,22 @@
 {
  "sci": "Geokichla cinerea",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 201205,
   "name": "Geokichla cinerea",
-  "observations": 48,
+  "observations": 52,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Ashy_thrush",
   "common": "Ashy Thrush"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/763864564/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Yui Hong Chiu, some rights reserved (CC BY-NC)",
+   "obs": 414893603,
+   "place": "Philippines",
+   "date": "2026-11-15"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/734768562/{size}.jpg",
    "license": "cc-by-nc",
@@ -34,20 +42,20 @@
    "date": "2019-01-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/567317985/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Peter Quakenbush, some rights reserved (CC BY)",
-   "obs": 314130721,
-   "place": "Philippines",
-   "date": "2016-04-01"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/284850485/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Wat Wongpan, some rights reserved (CC BY-NC)",
    "obs": 164618252,
    "place": "Philippines",
    "date": "2023-05-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/567317985/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Peter Quakenbush, some rights reserved (CC BY)",
+   "obs": 314130721,
+   "place": "Philippines",
+   "date": "2016-04-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/697623166/{size}.jpg",
@@ -64,20 +72,12 @@
    "obs": 373777607,
    "place": "Philippines",
    "date": "2026-06-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30023465/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) kdonbo, some rights reserved (CC BY-NC)",
-   "obs": 19509935,
-   "place": "Philippines",
-   "date": "2019-01-06"
   }
  ],
  "wiki": {
   "title": "Ashy thrush",
   "url": "https://en.wikipedia.org/wiki/Ashy_thrush",
-  "revision": 1377203895,
+  "revision": 1383379141,
   "sections": [
    {
     "h": null,

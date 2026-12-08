@@ -1,22 +1,14 @@
 {
  "sci": "Criniger calurus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 14647,
   "name": "Criniger calurus",
-  "observations": 103,
+  "observations": 104,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Red-tailed_greenbul",
   "common": "Red-tailed Greenbul"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/426676510/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Pete Woodall, some rights reserved (CC BY-NC)",
-   "obs": 239556310,
-   "place": "Bwindi Impenetrable Forest, Kanungu, Uganda",
-   "date": "2024-07-24"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601408190/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 331509325,
    "place": "Бундибугио, Уганда",
    "date": "2022-01-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/426676510/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Pete Woodall, some rights reserved (CC BY-NC)",
+   "obs": 239556310,
+   "place": "Bwindi Impenetrable Forest, Kanungu, Uganda",
+   "date": "2024-07-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53876183/{size}.jpg",
@@ -50,6 +50,14 @@
    "date": "2022-10-08"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/756474299/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Marc Thibault, some rights reserved (CC BY-NC)",
+   "obs": 411233209,
+   "place": "Bundibugyo, Ouganda",
+   "date": "2026-07-06"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10818891/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
@@ -64,20 +72,12 @@
    "obs": 66918453,
    "place": "Unnamed Road, Sérédou, Guinee",
    "date": "2020-01-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/287645366/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) mlanguy, some rights reserved (CC BY-NC)",
-   "obs": 166124901,
-   "place": "Kenema, Sierra Leone",
-   "date": "2022-11-16"
   }
  ],
  "wiki": {
   "title": "Red-tailed greenbul",
   "url": "https://en.wikipedia.org/wiki/Red-tailed_greenbul",
-  "revision": 1315271393,
+  "revision": 1379674041,
   "sections": [
    {
     "h": null,

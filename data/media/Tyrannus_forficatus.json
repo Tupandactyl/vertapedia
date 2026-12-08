@@ -1,10 +1,10 @@
 {
  "sci": "Tyrannus forficatus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 16783,
   "name": "Tyrannus forficatus",
-  "observations": 31147,
+  "observations": 31849,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Scissor-tailed_flycatcher",
   "common": "Scissor-tailed Flycatcher"
  },
@@ -34,6 +34,14 @@
    "date": "2018-06-15"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/84650733/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jon McIntyre, some rights reserved (CC BY-NC)",
+   "obs": 53229487,
+   "place": "Nueces County, TX, USA",
+   "date": "2020-07-15"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/71481821/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC)",
@@ -48,14 +56,6 @@
    "obs": 8593266,
    "place": "Coeneo, Mich., México",
    "date": "2017-10-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/84650733/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jon McIntyre, some rights reserved (CC BY-NC)",
-   "obs": 53229487,
-   "place": "Nueces County, TX, USA",
-   "date": "2020-07-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/103190176/{size}.jpg",
@@ -77,13 +77,13 @@
  "wiki": {
   "title": "Scissor-tailed flycatcher",
   "url": "https://en.wikipedia.org/wiki/Scissor-tailed_flycatcher",
-  "revision": 1372756830,
+  "revision": 1385885319,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The scissor-tailed flycatcher (Tyrannus forficatus), known as swallow-tailed flycatcher or scissorstail, is a long-tailed insectivorous bird of the genus Tyrannus, whose members are collectively referred to as kingbirds. It is found in North and Central America, and is Oklahoma's State Bird."
+     "The scissor-tailed flycatcher (Tyrannus forficatus), known as swallow-tailed flycatcher or scissorstail, is a long-tailed insectivorous bird of the genus Tyrannus, whose members are collectively referred to as kingbirds. It is found in North and Central America, and is the state bird of Oklahoma."
     ]
    },
    {
@@ -141,7 +141,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/371800739/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) jbpeters, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Jarron Peters, some rights reserved (CC BY-NC), uploaded by Jarron Peters",
    "photo": 371800739
   },
   {

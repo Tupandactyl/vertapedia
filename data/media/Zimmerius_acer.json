@@ -1,14 +1,22 @@
 {
  "sci": "Zimmerius acer",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 73566,
   "name": "Zimmerius acer",
-  "observations": 210,
+  "observations": 223,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Guianan_tyrannulet",
   "common": "Guianan Tyrannulet"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/233311254/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gustavo Sandres, some rights reserved (CC BY-NC)",
+   "obs": 136680272,
+   "place": "Parque Arraial do Bom Jesus",
+   "date": "2021-09-06"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/555266383/{size}.jpg",
    "license": "cc-by",
@@ -26,28 +34,12 @@
    "date": "2022-08-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/233311254/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/313323307/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Gustavo Sandres, some rights reserved (CC BY-NC)",
-   "obs": 136680272,
-   "place": "Parque Arraial do Bom Jesus",
-   "date": "2021-09-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/706267160/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) John Bruin, some rights reserved (CC BY-NC)",
-   "obs": 385788911,
-   "place": "Manaus - State of Amazonas, Brazil",
-   "date": "2025-06-15"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/650448608/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) luizanjos, some rights reserved (CC BY-NC)",
-   "obs": 356670159,
-   "place": "Pres. Figueiredo - AM, 69735-000, Brasil",
-   "date": "2022-07-21"
+   "attribution": "(c) Alex Ennis, some rights reserved (CC BY-NC)",
+   "obs": 179923688,
+   "place": "Saül 97314, Guyane française",
+   "date": "2023-08-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/229318701/{size}.jpeg",
@@ -66,18 +58,26 @@
    "date": "2023-04-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/313323307/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/706267160/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Alex Ennis, some rights reserved (CC BY-NC)",
-   "obs": 179923688,
-   "place": "Saül 97314, Guyane française",
-   "date": "2023-08-16"
+   "attribution": "(c) John Bruin, some rights reserved (CC BY-NC)",
+   "obs": 385788911,
+   "place": "Manaus - State of Amazonas, Brazil",
+   "date": "2025-06-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/650448608/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) luizanjos, some rights reserved (CC BY-NC)",
+   "obs": 356670159,
+   "place": "Pres. Figueiredo - AM, 69735-000, Brasil",
+   "date": "2022-07-21"
   }
  ],
  "wiki": {
   "title": "Guianan tyrannulet",
   "url": "https://en.wikipedia.org/wiki/Guianan_tyrannulet",
-  "revision": 1314941569,
+  "revision": 1380766124,
   "sections": [
    {
     "h": null,

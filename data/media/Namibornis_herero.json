@@ -1,14 +1,22 @@
 {
  "sci": "Namibornis herero",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 13237,
   "name": "Namibornis herero",
-  "observations": 41,
+  "observations": 44,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Herero_chat",
   "common": "Herero Chat"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613152240/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) ugqira52-, some rights reserved (CC BY-NC)",
+   "obs": 337308651,
+   "place": "Kunene Region, Namibia",
+   "date": "2021-04-11"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114215821/{size}.jpeg",
    "license": "cc-by-nc",
@@ -26,12 +34,12 @@
    "date": "2016-04-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613152240/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/755682128/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) ugqira52-, some rights reserved (CC BY-NC)",
-   "obs": 337308651,
-   "place": "Kunene Region, Namibia",
-   "date": "2021-04-11"
+   "attribution": "(c) cmmteixeira, some rights reserved (CC BY-NC)",
+   "obs": 410854358,
+   "place": "Daures, NA-ER, NA",
+   "date": "2026-07-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/619478922/{size}.jpg",
@@ -40,6 +48,14 @@
    "obs": 340413683,
    "place": "Karibib, Namibia",
    "date": "2011-11-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/755682101/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) cmmteixeira, some rights reserved (CC BY-NC)",
+   "obs": 410854353,
+   "place": "Daures, NA-ER, NA",
+   "date": "2026-07-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611056936/{size}.jpg",
@@ -56,22 +72,6 @@
    "obs": 177690927,
    "place": "Khomas Region, Namibia",
    "date": "2023-07-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/204663676/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Greg de Klerk, some rights reserved (CC BY-NC)",
-   "obs": 120972734,
-   "place": "Erongo, NA",
-   "date": "2022-06-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/580928192/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Marc Cronje, some rights reserved (CC BY-NC)",
-   "obs": 321235303,
-   "place": "Erongo Region, Namibia",
-   "date": "2025-09-29"
   }
  ],
  "wiki": {

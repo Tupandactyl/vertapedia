@@ -1,10 +1,10 @@
 {
  "sci": "Zosterops anderssoni",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 1286815,
   "name": "Zosterops anderssoni",
-  "observations": 410,
+  "observations": 427,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Southern_yellow_white-eye",
   "common": "Southern Yellow White-eye"
  },
@@ -26,20 +26,20 @@
    "date": "2014-06-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105266978/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) nature_with_krista, some rights reserved (CC BY-NC)",
-   "obs": 65406217,
-   "place": "Panda, Mozambique",
-   "date": "2019-04-05"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32472949/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Carol McDougall, some rights reserved (CC BY-NC)",
    "obs": 21022894,
    "place": "Zambia",
    "date": "2019-03-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105266978/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) nature_with_krista, some rights reserved (CC BY-NC)",
+   "obs": 65406217,
+   "place": "Panda, Mozambique",
+   "date": "2019-04-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244539710/{size}.jpg",
@@ -58,26 +58,26 @@
    "date": "2023-05-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/650720749/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/362276836/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Adel Liebenberg, some rights reserved (CC BY-NC)",
-   "obs": 356812089,
-   "place": "KwaMazambane, South Africa",
-   "date": "2024-07-05"
+   "attribution": "(c) Rémi Cardinael, some rights reserved (CC BY-NC)",
+   "obs": 204927270,
+   "place": "Mavuradonha, Zimbabwe",
+   "date": "2024-03-31"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/48082195/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/35393800/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) magdastlucia, some rights reserved (CC BY-NC)",
-   "obs": 30767323,
-   "place": "Kosi Bay, South Africa",
-   "date": "2019-08-11"
+   "attribution": "(c) Dérozier Violette, some rights reserved (CC BY-NC)",
+   "obs": 22837134,
+   "place": "District de Mkushi, Zambie",
+   "date": "2019-01-29"
   }
  ],
  "wiki": {
   "title": "Southern yellow white-eye",
   "url": "https://en.wikipedia.org/wiki/Southern_yellow_white-eye",
-  "revision": 1367460997,
+  "revision": 1380714055,
   "sections": [
    {
     "h": null,
@@ -96,22 +96,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/694764433/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) John Bruin, some rights reserved (CC BY-NC), uploaded by John Bruin",
-   "photo": 694764433
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/571349840/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387317438/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) GLENN STOCKIL, some rights reserved (CC BY-NC), uploaded by GLENN STOCKIL",
-   "photo": 571349840
+   "photo": 387317438
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32472949/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/398535995/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Carol McDougall, some rights reserved (CC BY-NC), uploaded by Carol McDougall",
-   "photo": 32472949
+   "attribution": "(c) Duncan McKenzie, some rights reserved (CC BY-NC), uploaded by Duncan McKenzie",
+   "photo": 398535995
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244539710/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Marc Henrion, some rights reserved (CC BY-NC), uploaded by Marc Henrion",
+   "photo": 244539710
   }
  ]
 }

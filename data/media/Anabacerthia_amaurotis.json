@@ -1,30 +1,14 @@
 {
  "sci": "Anabacerthia amaurotis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 11735,
   "name": "Anabacerthia amaurotis",
-  "observations": 97,
+  "observations": 105,
   "wikipedia_url": "https://en.wikipedia.org/wiki/White-browed_foliage-gleaner",
   "common": "White-browed Foliage-gleaner"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/563902837/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 312336493,
-   "place": "São Paulo, BR",
-   "date": "2025-09-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/477357168/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Marcelo Schmidt Roberti, some rights reserved (CC BY)",
-   "obs": 265731243,
-   "place": "Santa Catarina, BR",
-   "date": "2025-03-16"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609754899/{size}.jpg",
    "license": "cc-by-nc",
@@ -42,12 +26,20 @@
    "date": "2024-07-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345602271/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/477357168/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Marcelo Schmidt Roberti, some rights reserved (CC BY)",
+   "obs": 265731243,
+   "place": "Santa Catarina, BR",
+   "date": "2025-03-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/563902837/{size}.jpg",
    "license": "cc0",
    "attribution": "no rights reserved",
-   "obs": 196320544,
+   "obs": 312336493,
    "place": "São Paulo, BR",
-   "date": "2024-01-08"
+   "date": "2025-09-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344276964/{size}.jpeg",
@@ -58,20 +50,28 @@
    "date": "2022-10-29"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345602271/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 196320544,
+   "place": "São Paulo, BR",
+   "date": "2024-01-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470093307/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 261642519,
+   "place": "Rio de Janeiro, BR",
+   "date": "2025-02-14"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27513569/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) guyincognito, some rights reserved (CC BY-NC)",
    "obs": 17998811,
    "place": "São Paulo, BR",
    "date": "2018-10-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27919744/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Rob Van Epps, some rights reserved (CC BY-NC)",
-   "obs": 18275592,
-   "place": "Rio de Janeiro, BR",
-   "date": "2018-10-10"
   }
  ],
  "wiki": {
@@ -162,6 +162,12 @@
    "license": "cc-by-nc",
    "attribution": "(c) guyincognito, some rights reserved (CC BY-NC), uploaded by guyincognito",
    "photo": 27513569
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/548227501/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Augusto Matheus dos Santos, some rights reserved (CC BY-NC), uploaded by Augusto Matheus dos Santos",
+   "photo": 548227501
   }
  ]
 }

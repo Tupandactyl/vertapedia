@@ -1,10 +1,10 @@
 {
  "sci": "Turdoides rufocinctus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 1289412,
   "name": "Turdoides rufocinctus",
-  "observations": 10,
+  "observations": 11,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Red-collared_babbler",
   "common": "Red-collared Babbler"
  },
@@ -69,7 +69,7 @@
  "wiki": {
   "title": "Red-collared babbler",
   "url": "https://en.wikipedia.org/wiki/Red-collared_babbler",
-  "revision": 1315177173,
+  "revision": 1385822263,
   "sections": [
    {
     "h": null,
@@ -83,16 +83,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/306083892/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462105591/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) nature_with_krista, some rights reserved (CC BY-NC), uploaded by nature_with_krista",
-   "photo": 306083892
+   "attribution": "(c) Stephen John Davies, algunos derechos reservados (CC BY-NC), subido por Stephen John Davies",
+   "photo": 462105591
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/306083890/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/554472978/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Gary T. Leavens, algunos derechos reservados (CC BY-NC-SA), subido por Gary T. Leavens",
+   "photo": 554472978
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462105612/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) nature_with_krista, some rights reserved (CC BY-NC), uploaded by nature_with_krista",
-   "photo": 306083890
+   "attribution": "(c) Stephen John Davies, algunos derechos reservados (CC BY-NC), subido por Stephen John Davies",
+   "photo": 462105612
   }
  ]
 }

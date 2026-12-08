@@ -1,10 +1,10 @@
 {
  "sci": "Cinnyris chloropygius",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 145154,
   "name": "Cinnyris chloropygius",
-  "observations": 602,
+  "observations": 620,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Olive-bellied_sunbird",
   "common": "Olive-bellied Sunbird"
  },
@@ -50,20 +50,20 @@
    "date": "2024-02-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54095588/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Steven Schulting, some rights reserved (CC BY-NC)",
-   "obs": 34377223,
-   "place": "Kakum National Park, Central, GH",
-   "date": "2019-10-14"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/47134491/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
    "obs": 30179593,
    "place": "Kabarole, Uganda",
    "date": "2019-07-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54095588/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Steven Schulting, some rights reserved (CC BY-NC)",
+   "obs": 34377223,
+   "place": "Kakum National Park, Central, GH",
+   "date": "2019-10-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/423062325/{size}.jpeg",
@@ -110,6 +110,12 @@
   ]
  },
  "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/752117/{size}.JPG",
+   "license": "cc-by",
+   "attribution": "(c) 116916927065934112165, some rights reserved (CC BY), uploaded by 116916927065934112165",
+   "photo": 752117
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/108307174/{size}.jpg",
    "license": "cc-by-nc",

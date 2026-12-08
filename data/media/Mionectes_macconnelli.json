@@ -1,22 +1,14 @@
 {
  "sci": "Mionectes macconnelli",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 16537,
   "name": "Mionectes macconnelli",
-  "observations": 49,
+  "observations": 51,
   "wikipedia_url": "http://en.wikipedia.org/wiki/McConnell's_flycatcher",
   "common": "McConnell's Flycatcher"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/440320319/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Claudio Martins de Souza, some rights reserved (CC BY-NC)",
-   "obs": 246625368,
-   "place": "Manaus, AM, Brasil",
-   "date": "2024-09-07"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/402195993/{size}.jpg",
    "license": "cc0",
@@ -26,12 +18,28 @@
    "date": "2024-06-19"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/440320319/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Claudio Martins de Souza, some rights reserved (CC BY-NC)",
+   "obs": 246625368,
+   "place": "Manaus, AM, Brasil",
+   "date": "2024-09-07"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177636891/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Paul Prior, some rights reserved (CC BY)",
    "obs": 105818366,
    "place": "Potaro-Siparuni, Guyana",
    "date": "2022-01-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/754519051/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Chelbie Gilkes, some rights reserved (CC BY-NC)",
+   "obs": 410272405,
+   "place": "Rest of Region 7, GY-CU, GY",
+   "date": "2026-10-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/188098148/{size}.jpg",
@@ -64,14 +72,6 @@
    "obs": 260338848,
    "place": "Upper Demerara-Berbice, Guyana",
    "date": "2025-01-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/290405951/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Alex Ennis, some rights reserved (CC BY-NC)",
-   "obs": 167628403,
-   "place": "Papaichton, French Guiana",
-   "date": "2023-05-26"
   }
  ],
  "wiki": {

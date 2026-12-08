@@ -1,22 +1,14 @@
 {
  "sci": "Contopus latirostris",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 16102,
   "name": "Contopus latirostris",
-  "observations": 349,
+  "observations": 356,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Lesser_Antillean_pewee",
   "common": "Lesser Antillean Pewee"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170346948/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) terence zahner, some rights reserved (CC BY-NC)",
-   "obs": 101961946,
-   "place": "Soufriere, St Lucia",
-   "date": "2021-07-22"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/317656116/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,22 +16,6 @@
    "obs": 182215052,
    "place": "Hato Viejo, Arecibo 00612, Puerto Rico",
    "date": "2022-02-13"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/379519294/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) mammaquail, some rights reserved (CC BY-NC)",
-   "obs": 214700567,
-   "place": "Llanos Costa, Cabo Rojo 00622, Puerto Rico",
-   "date": "2024-04-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/626190836/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) campc, some rights reserved (CC BY-NC)",
-   "obs": 343726232,
-   "place": "Arecibo, PR, US",
-   "date": "2026-03-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13403707/{size}.jpg",
@@ -50,6 +26,14 @@
    "date": "2016-01-04"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/379519294/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) mammaquail, some rights reserved (CC BY-NC)",
+   "obs": 214700567,
+   "place": "Llanos Costa, Cabo Rojo 00622, Puerto Rico",
+   "date": "2024-04-03"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484058558/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Kaitlin Mahar, some rights reserved (CC BY-NC)",
@@ -58,12 +42,28 @@
    "date": "2025-03-04"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170346948/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) terence zahner, some rights reserved (CC BY-NC)",
+   "obs": 101961946,
+   "place": "Soufriere, St Lucia",
+   "date": "2021-07-22"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/592418547/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) annathn, some rights reserved (CC BY-NC)",
    "obs": 327041283,
    "place": "Montoso, Maricao 00606, Puerto Rico",
    "date": "2025-11-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604564480/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Stephen John Davies, some rights reserved (CC BY-NC)",
+   "obs": 333049885,
+   "place": "Río Arriba, Arecibo 00612, Puerto Rico",
+   "date": "2025-09-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/602113689/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Lesser Antillean pewee",
   "url": "https://en.wikipedia.org/wiki/Lesser_Antillean_pewee",
-  "revision": 1315015664,
+  "revision": 1380740128,
   "sections": [
    {
     "h": null,

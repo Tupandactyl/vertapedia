@@ -1,6 +1,6 @@
 {
  "sci": "Myrmoborus melanurus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 15877,
   "name": "Myrmoborus melanurus",
@@ -58,20 +58,20 @@
    "date": "2019-08-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/324155066/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
-   "obs": 185593051,
-   "place": "Coronel Portillo, PE-UC, PE",
-   "date": "2023-08-16"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608685174/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) max_hof_mann, some rights reserved (CC BY-NC)",
    "obs": 335101416,
    "place": "Amazonas, CO",
    "date": "2025-07-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/324155066/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "obs": 185593051,
+   "place": "Coronel Portillo, PE-UC, PE",
+   "date": "2023-08-16"
   }
  ],
  "wiki": {
@@ -152,10 +152,22 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608685148/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) max_hof_mann, certains droits réservés (CC BY-NC), publiées par max_hof_mann",
+   "photo": 608685148
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3809724/{size}.JPG",
    "license": "cc-by-nc",
-   "attribution": "(c) David J Barton, some rights reserved (CC BY-NC), uploaded by David J Barton",
+   "attribution": "(c) David J Barton, certains droits réservés (CC BY-NC), publiées par David J Barton",
    "photo": 3809724
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/313268209/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) David F. Belmonte, certains droits réservés (CC BY), publiées par David F. Belmonte",
+   "photo": 313268209
   }
  ]
 }

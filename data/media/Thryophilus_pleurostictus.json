@@ -1,10 +1,10 @@
 {
  "sci": "Thryophilus pleurostictus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 144869,
   "name": "Thryophilus pleurostictus",
-  "observations": 902,
+  "observations": 922,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Banded_wren",
   "common": "Banded Wren"
  },
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Banded wren",
   "url": "https://en.wikipedia.org/wiki/Banded_wren",
-  "revision": 1306696810,
+  "revision": 1380654062,
   "sections": [
    {
     "h": null,
@@ -94,22 +94,22 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/455817915/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) pkondrashov, some rights reserved (CC BY-NC)",
+   "photo": 455817915
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/455819864/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) pkondrashov, some rights reserved (CC BY-NC)",
+   "photo": 455819864
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2029330/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Nigel Voaden, some rights reserved (CC BY)",
    "photo": 2029330
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5810368/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Gordon Karre, some rights reserved (CC BY-NC), uploaded by Gordon Karre",
-   "photo": 5810368
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7394717/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Erick Noe Tapia Banda, some rights reserved (CC BY-NC), uploaded by Erick Noe Tapia Banda",
-   "photo": 7394717
   }
  ]
 }

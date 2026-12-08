@@ -1,10 +1,10 @@
 {
  "sci": "Ploceus sakalava",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 13808,
   "name": "Ploceus sakalava",
-  "observations": 423,
+  "observations": 470,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Sakalava_weaver",
   "common": "Sakalava Weaver"
  },
@@ -18,20 +18,20 @@
    "date": "2024-01-30"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/487899499/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) gauvain_saucy, some rights reserved (CC BY-NC)",
+   "obs": 271254609,
+   "place": "Morondava, Madagascar",
+   "date": "2025-01-11"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/576975452/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) kratzra, some rights reserved (CC BY-NC)",
    "obs": 319200468,
    "place": "Morondava, Madagascar",
    "date": "2025-09-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/178264735/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) quiltedquetzal, some rights reserved (CC BY-NC)",
-   "obs": 106149491,
-   "place": "Ifaty, Madagascar",
-   "date": "2019-11-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15178308/{size}.jpeg",
@@ -42,12 +42,28 @@
    "date": "2016-11-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/644141941/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) amantedarmanin, some rights reserved (CC BY)",
-   "obs": 352999721,
-   "place": "Anakao, Madagascar",
-   "date": "2026-02-10"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767152608/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Hoiman, some rights reserved (CC BY-NC)",
+   "obs": 416546585,
+   "place": "Boeny, Mahajanga, Madagascar",
+   "date": "2026-10-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767639029/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Hoiman, some rights reserved (CC BY-NC)",
+   "obs": 416791908,
+   "place": "Toliary-II, Madagascar",
+   "date": "2026-10-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/178264735/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) quiltedquetzal, some rights reserved (CC BY-NC)",
+   "obs": 106149491,
+   "place": "Ifaty, Madagascar",
+   "date": "2019-11-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/362055827/{size}.jpg",
@@ -56,28 +72,12 @@
    "obs": 204815860,
    "place": "Tsarasaotra, Antananarivo, Madagaskar",
    "date": "2013-12-08"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/582836498/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Jean Jacques Godon, some rights reserved (CC BY)",
-   "obs": 322206167,
-   "place": "99H5+69J, Majunga 401, Madagascar",
-   "date": "2025-10-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/621765278/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) zoebl, some rights reserved (CC BY-NC)",
-   "obs": 341534368,
-   "place": "District de Toliara II, Madagascar",
-   "date": "2016-06-16"
   }
  ],
  "wiki": {
   "title": "Sakalava weaver",
   "url": "https://en.wikipedia.org/wiki/Sakalava_weaver",
-  "revision": 1315299098,
+  "revision": 1389319267,
   "sections": [
    {
     "h": null,
@@ -92,7 +92,7 @@
     "paras": [
      "The Sakalava weaver was first described by Gustav Hartlaub in 1861, based on a specimen collected by Victor Sganzin during an expedition in 1831–32 on Madagascar. The species epithet sakalava is derived from the Sakalava, whose name means \"people of the long valleys\". The first English name was given to the bird only in 1891 by James Sibree, who named it Sakalava Weaver-bird. Sakalava weaver has been designated the official name by the International Ornithological Committee (IOC). Another English name that is sometimes used is Sakalava Fody. Local names in the Malagasy language include fodibeotse, fodisahy, tsiaka, draky and zaky.",
      "Based on recent DNA-analysis, the genus Ploceus is almost certainly polyphyletic. If all species currently included in the genus would remain and the genus would be made monophyletic, it would have to encompass the entire subfamily Ploceinae. The Ploceinae can be divided into two groups. In the first group, the widowbirds and bishops (genus Euplectes) are sister to a clade in which the genera Foudia and Quelea are closest relatives and which further includes the Asiatic species of Ploceus, i.e. P. manyar, P. philippinus, P. benghalensis, P. megarhynchus, (and P. hypoxanthus, although untested). Since Georges Cuvier picked P. philippinus as the type species, these five species would logically remain assigned to the genus Ploceus.",
-     "Basic to the second group is a clade consisting of both species sofar included in Ploceus that live on Madagascar, P. nelicourvi and P. sakalava, and these are morphologically very distinctive from the remaining species. These two species could in future be assigned to the genus Nelicurvius that was erected by Charles Lucien Bonaparte in 1850, but which was merged with Ploceus later on. This second group further contains the genera Malimbus and Anaplectes, and all remaining Ploceus species."
+     "Basic to the second group is a clade consisting of both species so far included in Ploceus that live on Madagascar, P. nelicourvi and P. sakalava, and these are morphologically very distinctive from the remaining species. These two species could in future be assigned to the genus Nelicurvius that was erected by Charles Lucien Bonaparte in 1850, but which was merged with Ploceus later on. This second group further contains the genera Malimbus and Anaplectes, and all remaining Ploceus species."
     ]
    },
    {
@@ -123,19 +123,19 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/441693853/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) 昆虫学liuye, some rights reserved (CC BY-NC), uploaded by 昆虫学liuye",
+   "attribution": "(c) 昆虫学liuye, alguns direitos reservados (CC BY-NC), carregado por 昆虫学liuye",
    "photo": 441693853
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2898859/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) David Cook, some rights reserved (CC BY-NC)",
+   "attribution": "(c) David Cook, alguns direitos reservados (CC BY-NC)",
    "photo": 2898859
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2898860/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Werner Witte, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Werner Witte, alguns direitos reservados (CC BY-NC)",
    "photo": 2898860
   }
  ]

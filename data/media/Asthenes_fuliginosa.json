@@ -1,10 +1,10 @@
 {
  "sci": "Asthenes fuliginosa",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 72538,
   "name": "Asthenes fuliginosa",
-  "observations": 149,
+  "observations": 152,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-chinned_thistletail",
   "common": "White-chinned Thistletail"
  },
@@ -18,14 +18,6 @@
    "date": "2024-07-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177979078/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) My-Lan Le, some rights reserved (CC BY)",
-   "obs": 105999395,
-   "place": "La Calera, Cundinamarca, Colombia",
-   "date": "2022-02-01"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345757868/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Don Marsille, some rights reserved (CC BY-NC)",
@@ -34,20 +26,20 @@
    "date": "2023-12-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/602181611/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Justyn Stahl, some rights reserved (CC BY-NC)",
-   "obs": 331888575,
-   "place": "Metropolitan District of Quito, Ecuador",
-   "date": "2025-02-10"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/70266414/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Eli Gross, some rights reserved (CC BY-NC)",
    "obs": 44320203,
    "place": "Via San Juan del Sumapaz, Santafe De Bogota, Cundinamarca, CO",
    "date": "2019-12-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177979078/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) My-Lan Le, some rights reserved (CC BY)",
+   "obs": 105999395,
+   "place": "La Calera, Cundinamarca, Colombia",
+   "date": "2022-02-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29472964/{size}.jpeg",
@@ -66,18 +58,26 @@
    "date": "2018-11-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31492352/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/602181611/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Mark Dorriesfield, some rights reserved (CC BY-NC)",
-   "obs": 20395397,
-   "place": "Provincia de Napo, Ecuador",
-   "date": "2019-02-08"
+   "attribution": "(c) Justyn Stahl, some rights reserved (CC BY-NC)",
+   "obs": 331888575,
+   "place": "Metropolitan District of Quito, Ecuador",
+   "date": "2025-02-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/567414112/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Attila Steiner, some rights reserved (CC BY-NC)",
+   "obs": 314168111,
+   "place": "Metropolitan District of Quito, Ecuador",
+   "date": "2024-12-06"
   }
  ],
  "wiki": {
   "title": "White-chinned thistletail",
   "url": "https://en.wikipedia.org/wiki/White-chinned_thistletail",
-  "revision": 1360652272,
+  "revision": 1379909095,
   "sections": [
    {
     "h": null,

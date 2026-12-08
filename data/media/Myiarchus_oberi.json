@@ -1,10 +1,10 @@
 {
  "sci": "Myiarchus oberi",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 16049,
   "name": "Myiarchus oberi",
-  "observations": 210,
+  "observations": 215,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Lesser_Antillean_flycatcher",
   "common": "Lesser Antillean Flycatcher"
  },
@@ -26,6 +26,38 @@
    "date": "2026-03-17"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/144455132/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) wherenextnyc, some rights reserved (CC BY-NC)",
+   "obs": 87606144,
+   "place": "Syndicate, Dominica",
+   "date": "2021-07-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14395694/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Steven Mlodinow, some rights reserved (CC BY-NC)",
+   "obs": 10373969,
+   "place": "Saint Anne Sandy Point Parish, St Kitts & Nevis",
+   "date": "2018-03-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/130916724/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Phil Benstead, some rights reserved (CC BY-NC)",
+   "obs": 79904654,
+   "place": "St Lucia",
+   "date": "2009-04-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/389387968/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dwight Baker, some rights reserved (CC BY-NC)",
+   "obs": 219961661,
+   "place": "Saint Thomas Middle Island Parish, St Kitts & Nevis",
+   "date": "2024-05-28"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/448519981/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Josh Noseworthy, some rights reserved (CC BY)",
@@ -40,44 +72,12 @@
    "obs": 249623640,
    "place": "Dauphin, St Lucia",
    "date": "2024-10-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/130916724/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Phil Benstead, some rights reserved (CC BY-NC)",
-   "obs": 79904654,
-   "place": "St Lucia",
-   "date": "2009-04-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14395694/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Steven Mlodinow, some rights reserved (CC BY-NC)",
-   "obs": 10373969,
-   "place": "Saint Anne Sandy Point Parish, St Kitts & Nevis",
-   "date": "2018-03-09"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/144455132/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) wherenextnyc, some rights reserved (CC BY-NC)",
-   "obs": 87606144,
-   "place": "Syndicate, Dominica",
-   "date": "2021-07-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/389387968/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Dwight Baker, some rights reserved (CC BY-NC)",
-   "obs": 219961661,
-   "place": "Saint Thomas Middle Island Parish, St Kitts & Nevis",
-   "date": "2024-05-28"
   }
  ],
  "wiki": {
   "title": "Lesser Antillean flycatcher",
   "url": "https://en.wikipedia.org/wiki/Lesser_Antillean_flycatcher",
-  "revision": 1314916451,
+  "revision": 1379921129,
   "sections": [
    {
     "h": null,

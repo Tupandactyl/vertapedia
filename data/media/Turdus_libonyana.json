@@ -1,14 +1,22 @@
 {
  "sci": "Turdus libonyana",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 201216,
   "name": "Turdus libonyana",
-  "observations": 2260,
+  "observations": 2387,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Kurrichane_thrush",
   "common": "Kurrichane Thrush"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768939234/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Thomas Menut, some rights reserved (CC BY-NC)",
+   "obs": 417439790,
+   "place": "Ehlanzeni District Municipality, Afrique du Sud",
+   "date": "2007-11-22"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/523026643/{size}.jpg",
    "license": "cc-by-nc",
@@ -42,14 +50,6 @@
    "date": "2025-01-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/379260369/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) dominiquev, some rights reserved (CC BY-NC)",
-   "obs": 214559607,
-   "place": "Central, BW",
-   "date": "2024-05-09"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/454143450/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) linz67, some rights reserved (CC BY-NC)",
@@ -58,26 +58,26 @@
    "date": "2024-10-16"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/379260369/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) dominiquev, some rights reserved (CC BY-NC)",
+   "obs": 214559607,
+   "place": "Central, BW",
+   "date": "2024-05-09"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/24939269/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Peter Archdale, some rights reserved (CC BY)",
    "obs": 16561028,
    "place": "Botswana",
    "date": "2018-08-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240111121/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Paolo Candotti, some rights reserved (CC BY-NC)",
-   "obs": 140284065,
-   "place": "Klooflands Road, Kloof, KZN, ZA",
-   "date": "2022-10-28"
   }
  ],
  "wiki": {
   "title": "Kurrichane thrush",
   "url": "https://en.wikipedia.org/wiki/Kurrichane_thrush",
-  "revision": 1377830104,
+  "revision": 1380715712,
   "sections": [
    {
     "h": null,

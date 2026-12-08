@@ -1,22 +1,14 @@
 {
  "sci": "Lessonia oreas",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 17309,
   "name": "Lessonia oreas",
-  "observations": 421,
+  "observations": 450,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Andean_negrito",
   "common": "Andean Negrito"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166857646/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) David F. Belmonte, some rights reserved (CC BY)",
-   "obs": 100012582,
-   "place": "Laguna Huarmicocha, Huancavelica, Peru",
-   "date": "2021-10-29"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61513747/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,36 +18,36 @@
    "date": "2020-02-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/426552223/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Sira Ricoy Cid, some rights reserved (CC BY-NC)",
-   "obs": 239496734,
-   "place": "04800, Perú",
-   "date": "2024-07-22"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/421183660/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) danielblanco521, some rights reserved (CC BY-NC)",
-   "obs": 236732435,
-   "place": "Huacarpay, Perú",
-   "date": "2006-10-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172781250/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) ken_simonite, some rights reserved (CC BY-NC)",
-   "obs": 103261650,
-   "place": "Quispicanchi Province, Peru",
-   "date": "2014-10-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112656386/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166857646/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) David F. Belmonte, some rights reserved (CC BY)",
-   "obs": 69433996,
-   "place": "Corredor víal de Lliullita, Apurimac",
-   "date": "2020-11-13"
+   "obs": 100012582,
+   "place": "Laguna Huarmicocha, Huancavelica, Peru",
+   "date": "2021-10-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/203015511/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 120057047,
+   "place": "Humahuaca, Jujuy, Argentina",
+   "date": "2015-05-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237244581/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gonzalo Diaz, some rights reserved (CC BY-NC)",
+   "obs": 138775869,
+   "place": "Cochinoca Department, Jujuy, Argentina",
+   "date": "2022-09-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469823514/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Tom Field, some rights reserved (CC BY)",
+   "obs": 261507381,
+   "place": "Los Andes Department, Salta Province, Argentina",
+   "date": "2024-12-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/477019566/{size}.jpg",
@@ -66,12 +58,20 @@
    "date": "2025-02-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469823514/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112656386/{size}.jpg",
    "license": "cc-by",
-   "attribution": "(c) Tom Field, some rights reserved (CC BY)",
-   "obs": 261507381,
-   "place": "Los Andes Department, Salta Province, Argentina",
-   "date": "2024-12-25"
+   "attribution": "(c) David F. Belmonte, some rights reserved (CC BY)",
+   "obs": 69433996,
+   "place": "Corredor víal de Lliullita, Apurimac",
+   "date": "2020-11-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/426552223/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sira Ricoy Cid, some rights reserved (CC BY-NC)",
+   "obs": 239496734,
+   "place": "04800, Perú",
+   "date": "2024-07-22"
   }
  ],
  "wiki": {

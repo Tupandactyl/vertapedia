@@ -1,10 +1,10 @@
 {
  "sci": "Dicaeum cambodianum",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 1506961,
   "name": "Dicaeum cambodianum",
-  "observations": 79,
+  "observations": 81,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Cambodian_flowerpecker",
   "common": "Cambodian Flowerpecker"
  },
@@ -24,14 +24,6 @@
    "obs": 341236200,
    "place": "Hin Tung, Mueang Nakhon Nayok District, Nakhon Nayok 26000, Thailand",
    "date": "2026-01-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465638993/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Mickey Wu, some rights reserved (CC BY)",
-   "obs": 259407438,
-   "place": "Mu Si, Pak Chong District, Nakhon Ratchasima 30130泰國",
-   "date": "2018-12-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/308975199/{size}.jpg",
@@ -58,6 +50,14 @@
    "date": "2022-12-18"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465638993/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Mickey Wu, some rights reserved (CC BY)",
+   "obs": 259407438,
+   "place": "Mu Si, Pak Chong District, Nakhon Ratchasima 30130泰國",
+   "date": "2018-12-21"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/529649426/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) pahk, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Cambodian flowerpecker",
   "url": "https://en.wikipedia.org/wiki/Cambodian_flowerpecker",
-  "revision": 1379219603,
+  "revision": 1379678366,
   "sections": [
    {
     "h": null,

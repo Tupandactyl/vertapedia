@@ -1,10 +1,10 @@
 {
  "sci": "Curruca mystacea",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 1289475,
   "name": "Curruca mystacea",
-  "observations": 509,
+  "observations": 512,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Menetries's_warbler",
   "common": "Ménétries's Warbler"
  },
@@ -20,7 +20,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/210126889/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Геннадий, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Геннадий Колотин, some rights reserved (CC BY-NC)",
    "obs": 123997854,
    "place": "Каякентский р-н, Респ. Дагестан, Россия",
    "date": "2022-05-13"
@@ -129,22 +129,22 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/508806067/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Axel Gosseries, some rights reserved (CC BY-NC), uploaded by Axel Gosseries",
+   "photo": 508806067
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/704217409/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Alena Fionina / Алёна Фионина, some rights reserved (CC BY-NC), uploaded by Alena Fionina / Алёна Фионина",
+   "photo": 704217409
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1769864/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Ani Sarkisyan, some rights reserved (CC BY), uploaded by Ani Sarkisyan",
    "photo": 1769864
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/116077241/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) sssuresh, some rights reserved (CC BY-NC)",
-   "photo": 116077241
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/117209052/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY), uploaded by Jan Ebr &amp; Ivana Ebrová",
-   "photo": 117209052
   }
  ]
 }

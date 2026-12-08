@@ -1,10 +1,10 @@
 {
  "sci": "Aplonis zelandica",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 14951,
   "name": "Aplonis zelandica",
-  "observations": 0,
+  "observations": 3,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Rusty-winged_starling",
   "common": "Rusty-winged Starling"
  },
@@ -12,7 +12,7 @@
  "wiki": {
   "title": "Rusty-winged starling",
   "url": "https://en.wikipedia.org/wiki/Rusty-winged_starling",
-  "revision": 1315285633,
+  "revision": 1385814062,
   "sections": [
    {
     "h": null,
@@ -25,7 +25,26 @@
    }
   ]
  },
- "curated": [],
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761506484/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Oscar Thomas, bazı hakları saklıdır (CC BY-NC), yükleyen: Oscar Thomas",
+   "photo": 761506484
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761506498/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Oscar Thomas, bazı hakları saklıdır (CC BY-NC), yükleyen: Oscar Thomas",
+   "photo": 761506498
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761506522/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Oscar Thomas, bazı hakları saklıdır (CC BY-NC), yükleyen: Oscar Thomas",
+   "photo": 761506522
+  }
+ ],
  "commons": [
   {
    "src": "commons",

@@ -1,6 +1,6 @@
 {
  "sci": "Pyriglena similis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 1286893,
   "name": "Pyriglena similis",
@@ -24,12 +24,20 @@
    "obs": 154729538,
    "place": "Santarém - PA, Brasil",
    "date": "2020-06-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/736222454/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 401134727,
+   "place": "Novo Mundo - MT, 78528-000, Brasil",
+   "date": "2026-08-27"
   }
  ],
  "wiki": {
   "title": "Tapajos fire-eye",
   "url": "https://en.wikipedia.org/wiki/Tapajos_fire-eye",
-  "revision": 1373108312,
+  "revision": 1384347166,
   "sections": [
    {
     "h": null,
@@ -42,7 +50,7 @@
     "h": "Taxonomy and systematics",
     "level": 2,
     "paras": [
-     "The Tapajos fire-eye's taxonomy is unsettled. The International Ornithological Congress, the Clements taxonomy, and the South American Classification Committee of the American Ornithological Society treat it as a monotypic species. However, BirdLife International's Handbook of the Birds of the World (HBW) treats it as a subspecies of what it calls the white-backed fire-eye (Pyriglena leuconata). Starting in 2020 the other three systems split the white-backed into the Tapajos, western, and East Amazonian fire-eyes."
+     "The Tapajos fire-eye's taxonomy is unsettled. The International Ornithological Congress, the Clements taxonomy, and the South American Classification Committee of the American Ornithological Society treat it as a monotypic species. However, BirdLife International's Handbook of the Birds of the World (HBW) treats it as a subspecies of what it calls the white-backed fire-eye (Pyriglena leuconota). Starting in 2020 the other three systems split the white-backed into the Tapajos, western, and East Amazonian fire-eyes."
     ]
    },
    {
@@ -108,24 +116,5 @@
    "attribution": "(c) Anderson Sandro, osa oikeuksista pidätetään (CC BY-NC), lähettänyt Anderson Sandro",
    "photo": 254255103
   }
- ],
- "commons": [
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Pyriglena_similis_-_Cristalino_Lodge_-_Alta_Floresta_-_MT_-_Brazil.jpg/960px-Pyriglena_similis_-_Cristalino_Lodge_-_Alta_Floresta_-_MT_-_Brazil.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Pyriglena_similis_-_Cristalino_Lodge_-_Alta_Floresta_-_MT_-_Brazil.jpg",
-   "license": "CC BY-SA 4.0",
-   "artist": "Rodrigo Conte",
-   "title": "Pyriglena similis - Cristalino Lodge - Alta Floresta - MT - Brazil.jpg"
-  },
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Pyriglena_similis_-_Rodrigo_Conte_-_736222454.jpeg/960px-Pyriglena_similis_-_Rodrigo_Conte_-_736222454.jpeg",
-   "page": "https://commons.wikimedia.org/wiki/File:Pyriglena_similis_-_Rodrigo_Conte_-_736222454.jpeg",
-   "license": "CC0",
-   "artist": "Rodrigo Conte",
-   "title": "Pyriglena similis - Rodrigo Conte - 736222454.jpeg"
-  }
- ],
- "commons_checked": "2026-11-16"
+ ]
 }

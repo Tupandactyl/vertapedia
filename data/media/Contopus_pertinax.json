@@ -1,10 +1,10 @@
 {
  "sci": "Contopus pertinax",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 16106,
   "name": "Contopus pertinax",
-  "observations": 6621,
+  "observations": 6850,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Greater_pewee",
   "common": "Greater Pewee"
  },
@@ -42,20 +42,20 @@
    "date": "2017-01-16"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/288999962/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Christopher Rustay, some rights reserved (CC BY-NC)",
+   "obs": 166867074,
+   "place": "Cibola National Forest, Tijeras, NM, US",
+   "date": "2023-06-11"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/257950823/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) ltbloomer, some rights reserved (CC BY-NC)",
    "obs": 149676788,
    "place": "Palisades, San Diego, CA 92101, USA",
    "date": "2022-12-25"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/633433401/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Matt Becker, some rights reserved (CC BY-NC)",
-   "obs": 347412603,
-   "place": "Yécora, Son., Mexico",
-   "date": "2026-03-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/68060855/{size}.png",
@@ -66,18 +66,18 @@
    "date": "2019-03-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/288999962/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/633433401/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Christopher Rustay, some rights reserved (CC BY-NC)",
-   "obs": 166867074,
-   "place": "Cibola National Forest, Tijeras, NM, US",
-   "date": "2023-06-11"
+   "attribution": "(c) Matt Becker, some rights reserved (CC BY-NC)",
+   "obs": 347412603,
+   "place": "Yécora, Son., Mexico",
+   "date": "2026-03-17"
   }
  ],
  "wiki": {
   "title": "Greater pewee",
   "url": "https://en.wikipedia.org/wiki/Greater_pewee",
-  "revision": 1322467836,
+  "revision": 1379849430,
   "sections": [
    {
     "h": null,

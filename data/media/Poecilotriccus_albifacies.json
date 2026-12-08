@@ -1,10 +1,10 @@
 {
  "sci": "Poecilotriccus albifacies",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 17040,
   "name": "Poecilotriccus albifacies",
-  "observations": 15,
+  "observations": 16,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-cheeked_tody-flycatcher",
   "common": "White-cheeked Tody-Flycatcher"
  },
@@ -24,6 +24,14 @@
    "obs": 278730199,
    "place": "Paucartambo Province, Peru",
    "date": "2024-07-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767637837/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nick Volpe, some rights reserved (CC BY-NC)",
+   "obs": 416792530,
+   "place": "Pillcopata 08145, Peru",
+   "date": "2026-09-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/567499565/{size}.jpg",
@@ -69,7 +77,7 @@
  "wiki": {
   "title": "White-cheeked tody-flycatcher",
   "url": "https://en.wikipedia.org/wiki/White-cheeked_tody-flycatcher",
-  "revision": 1315354619,
+  "revision": 1380711818,
   "sections": [
    {
     "h": null,
@@ -146,13 +154,13 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328985606/{size}.jpeg",
    "license": "cc-by",
-   "attribution": "(c) Christoph Moning, einige Rechte vorbehalten (CC BY), hochgeladen von Christoph Moning",
+   "attribution": "(c) Christoph Moning, some rights reserved (CC BY), uploaded by Christoph Moning",
    "photo": 328985606
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/239783240/{size}.jpeg",
    "license": "cc-by",
-   "attribution": "(c) desertnaturalist, einige Rechte vorbehalten (CC BY), hochgeladen von desertnaturalist",
+   "attribution": "(c) desertnaturalist, some rights reserved (CC BY), uploaded by desertnaturalist",
    "photo": 239783240
   }
  ]

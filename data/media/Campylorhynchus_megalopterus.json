@@ -1,10 +1,10 @@
 {
  "sci": "Campylorhynchus megalopterus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 7479,
   "name": "Campylorhynchus megalopterus",
-  "observations": 291,
+  "observations": 298,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Gray-barred_wren",
   "common": "Gray-barred Wren"
  },
@@ -34,20 +34,12 @@
    "date": "2016-11-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/95639677/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13690890/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Ricardo Arredondo T., some rights reserved (CC BY-NC)",
-   "obs": 59837018,
-   "place": "Charo, Mich., México",
-   "date": "2020-09-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346631531/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Paul Prappas, some rights reserved (CC BY-NC)",
-   "obs": 196890230,
-   "place": "Santa Catarina Ixtepeji, Oax., Mexico",
-   "date": "2024-01-16"
+   "attribution": "(c) Omar Lopez Samperio, some rights reserved (CC BY-NC)",
+   "obs": 9967619,
+   "place": "Pico de Tancitaro, Tancítaro, MX-MC, MX",
+   "date": "2018-02-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/183438487/{size}.jpeg",
@@ -58,12 +50,12 @@
    "date": "2022-03-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13690890/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346631531/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Omar Lopez Samperio, some rights reserved (CC BY-NC)",
-   "obs": 9967619,
-   "place": "Pico de Tancitaro, Tancítaro, MX-MC, MX",
-   "date": "2018-02-21"
+   "attribution": "(c) Paul Prappas, some rights reserved (CC BY-NC)",
+   "obs": 196890230,
+   "place": "Santa Catarina Ixtepeji, Oax., Mexico",
+   "date": "2024-01-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244280367/{size}.jpg",
@@ -72,12 +64,20 @@
    "obs": 142482702,
    "place": "Oaxaca, Mexico",
    "date": "2021-12-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/95639677/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ricardo Arredondo T., some rights reserved (CC BY-NC)",
+   "obs": 59837018,
+   "place": "Charo, Mich., México",
+   "date": "2020-09-14"
   }
  ],
  "wiki": {
   "title": "Gray-barred wren",
   "url": "https://en.wikipedia.org/wiki/Gray-barred_wren",
-  "revision": 1127393654,
+  "revision": 1381949505,
   "sections": [
    {
     "h": null,
@@ -130,7 +130,7 @@
     "h": "Vocalization",
     "level": 3,
     "paras": [
-     "The gray-barred wren's song is \"a rapid harsh chatter\" [1]; both sexes sing in duet. Its call is \"a harsh 'karrr'\" [2]."
+     "The gray-barred wren's song is \"a rapid harsh chatter\"; both sexes sing in duet. Its call is \"a harsh 'karrr'\"."
     ]
    },
    {

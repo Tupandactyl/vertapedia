@@ -1,10 +1,10 @@
 {
  "sci": "Phacellodomus ferrugineigula",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 73181,
   "name": "Phacellodomus ferrugineigula",
-  "observations": 180,
+  "observations": 191,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Orange-breasted_thornbird",
   "common": "Orange-breasted Thornbird"
  },
@@ -16,6 +16,14 @@
    "obs": 396097476,
    "place": "Rivera, UY",
    "date": "2026-08-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/637145305/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Bruno Luka de Souza Bambirra Silveira, some rights reserved (CC BY)",
+   "obs": 349292506,
+   "place": "Parelheiros, São Paulo - State of São Paulo, Brazil",
+   "date": "2026-04-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252531843/{size}.jpg",
@@ -34,20 +42,12 @@
    "date": "2010-09-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/637145305/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Bruno Luka de Souza Bambirra Silveira, some rights reserved (CC BY)",
-   "obs": 349292506,
-   "place": "Parelheiros, São Paulo - State of São Paulo, Brazil",
-   "date": "2026-04-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110395172/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/467050129/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) mauriciofreitas, some rights reserved (CC BY-NC)",
-   "obs": 68214508,
-   "place": "Natividade da Serra, SP, 12180-000, Brasil",
-   "date": "2020-12-25"
+   "attribution": "(c) Mauricio Silvera, some rights reserved (CC BY-NC)",
+   "obs": 260115135,
+   "place": "Rivera, UY",
+   "date": "2024-12-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328697690/{size}.jpg",
@@ -58,12 +58,20 @@
    "date": "2018-12-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/467050129/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/639372602/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Mauricio Silvera, some rights reserved (CC BY-NC)",
-   "obs": 260115135,
-   "place": "Rivera, UY",
-   "date": "2024-12-26"
+   "attribution": "(c) Leonardo Breder Passalacqua, some rights reserved (CC BY-NC)",
+   "obs": 350422707,
+   "place": "Parque Amazonas, São Paulo - SP, Brasil",
+   "date": "2026-04-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110395172/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) mauriciofreitas, some rights reserved (CC BY-NC)",
+   "obs": 68214508,
+   "place": "Natividade da Serra, SP, 12180-000, Brasil",
+   "date": "2020-12-25"
   }
  ],
  "wiki": {

@@ -1,10 +1,10 @@
 {
  "sci": "Cyornis rufigastra",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 72790,
   "name": "Cyornis rufigastra",
-  "observations": 457,
+  "observations": 474,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Mangrove_blue_flycatcher",
   "common": "Mangrove Blue Flycatcher"
  },
@@ -34,20 +34,20 @@
    "date": "2025-11-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/580491312/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) evilynlee, some rights reserved (CC BY-NC)",
-   "obs": 321010968,
-   "place": "Sungei Api Api, Singapore",
-   "date": "2025-10-15"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/457632523/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Steven Cheong, some rights reserved (CC BY-NC)",
    "obs": 255369798,
    "place": "Pasir Ris, Singapore",
    "date": "2022-03-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/580491312/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) evilynlee, some rights reserved (CC BY-NC)",
+   "obs": 321010968,
+   "place": "Sungei Api Api, Singapore",
+   "date": "2025-10-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/547429022/{size}.jpg",
@@ -66,26 +66,53 @@
    "date": "2025-10-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/680227942/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701380949/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) jet, some rights reserved (CC BY-NC)",
-   "obs": 372260906,
-   "place": "Dubduban, San Agustin, Romblon, Philippines",
-   "date": "2026-06-14"
+   "attribution": "(c) Omar Vela Wheen, some rights reserved (CC BY-NC)",
+   "obs": 383210789,
+   "place": "Bako National Park, Kuching, Sarawak, MY",
+   "date": "2026-07-20"
   }
  ],
  "wiki": {
   "title": "Mangrove blue flycatcher",
   "url": "https://en.wikipedia.org/wiki/Mangrove_blue_flycatcher",
-  "revision": 1315046416,
+  "revision": 1388836448,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The mangrove blue flycatcher (Cyornis rufigastra) is a species of bird in the family Muscicapidae.",
-     "It is native to Brunei, Indonesia, Malaysia, the Philippines, Sri Lanka, Singapore, and Thailand.",
-     "Its natural habitat is subtropical or tropical mangrove forests. Clements splits the Kalao blue flycatcher, Cyornis kalaoensis into a distinct species.  The IOC still lists it as a subspecies of the mangrove blue flycatcher."
+     "The mangrove blue flycatcher (Cyornis rufigastra) is a species of bird in the family Muscicapidae. It is native to Brunei, Indonesia, Malaysia, the Philippines, Sri Lanka, Singapore, and Thailand. Its natural habitat is subtropical or tropical mangrove forests. Adults reach an average length of 14–15 cm (5.5–5.9 in). They are rich blue above and mostly rufous-orange below, with blackish faces and whitish bellies. Females differ from males in their white forehead and lores."
+    ]
+   },
+   {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
+     "The mangrove blue flycatcher has eight subspecies. These subspecies are broadly split into two species groups, the mangrove blue flycatcher sensu stricto (comprising the Indonesian and mainland Malay populations) and the Philippine mangrove blue flycatcher.",
+     "C. r. rufigastra: Found on Sumatra, Borneo, and the Malay Peninsula.",
+     "C. r. longipennis: Found on Karimunjawa.",
+     "C. r. rhizophorae: Found on the islands of Bangka, Belitung, and Sebesi, alongside western Java.",
+     "C. r. karimatensis: Found on Karimata, a satellite island of Borneo.",
+     "C. r. blythi: Found in the northern Philippines, including the islands of Babuyan, Luzon, Polillo, Alabat, Fortune, and Catanduanes.",
+     "C. r. marinduquensis: Found on the island of Marinduque.",
+     "C. r. mindorensis: Found on the island of Mindoro.",
+     "C. r. philippinensis: Found across much of the Philippines, including the Palawan and Sulu archipelagos, and excluding the north."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "The mangrove blue flycatcher reaches an average length of 14–15 cm (5.5–5.9 in) and a weight of 12.5–18 g (0.44–0.63 oz), with Philippine birds being slightly heavier at 16.8–22 g (0.59–0.78 oz). Males have rich blue upperparts, slightly brighter on the forehead, and blackish faces. The underparts are largely rufous-orange down to the breast, with lighter orange flanks, a whitish belly, and buff vent. The tail is black. Females are very much like males, but differ noticeably in their white foreheads and lores."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "The mangrove blue flycatcher is widespread across the coastal regions of Southeast Asia, being found in Brunei, Indonesia, Malaysia, the Philippines, Sri Lanka, Singapore, and Thailand. It inhabits, as the name would suggest, coastal mangrove forests, nearby scrublands, and other coastal vegetation types like beach-forest, peatswamps, coconut groves, fern stands, palm thickets, and rubber plantations. It is non-migratory."
     ]
    }
   ]
@@ -100,7 +127,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465629056/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) richardchong0560, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Richard Chong, some rights reserved (CC BY-NC), uploaded by Richard Chong",
    "photo": 465629056
   },
   {

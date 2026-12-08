@@ -1,10 +1,10 @@
 {
  "sci": "Cyornis nicobaricus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 145038,
   "name": "Cyornis nicobaricus",
-  "observations": 1,
+  "observations": 2,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Nicobar_jungle_flycatcher",
   "common": "Nicobar Jungle Flycatcher"
  },
@@ -16,20 +16,47 @@
    "obs": 317770244,
    "place": "Andaman and Nicobar, IN",
    "date": "2025-09-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757530221/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Avinash Bhagat, some rights reserved (CC BY-NC)",
+   "obs": 411755266,
+   "place": "Andaman and Nicobar, IN",
+   "date": "2026-10-22"
   }
  ],
  "wiki": {
   "title": "Nicobar jungle flycatcher",
   "url": "https://en.wikipedia.org/wiki/Nicobar_jungle_flycatcher",
-  "revision": 1343492080,
+  "revision": 1388826782,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The Nicobar jungle flycatcher (Cyornis nicobaricus) is a species of bird in the Old World flycatcher family, Muscicapidae.",
-     "It is endemic to the Nicobar Islands, where its natural habitats are subtropical or tropical moist lowland forests and subtropical or tropical mangrove forests. It was once considered a subspecies of the brown-chested jungle flycatcher.",
-     "This species was previously placed in the genus Rhinomyias but was moved to Cyornis based on the results of a 2010 molecular phylogenetic study."
+     "The Nicobar jungle flycatcher (Cyornis nicobaricus) is a species of bird in the Old World flycatcher family, Muscicapidae. It is endemic to the Nicobar Islands, where its natural habitats are subtropical or tropical moist lowland forests and subtropical or tropical mangrove forests."
+    ]
+   },
+   {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
+     "It was once considered a subspecies of the brown-chested jungle flycatcher. This species was previously placed in the genus Rhinomyias but was moved to Cyornis based on the results of a 2010 molecular phylogenetic study."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "The Nicobar jungle flycatcher is a medium-large flycatcher that reaches an average length of 14–15 cm (5.5–5.9 in). Adults are largely brownish in colour, albeit with large amounts of white below. The breast and flanks are brown, while the rest of the underparts, including the chin and throat, are white. The eye is surrounded by a buff or tawny orbital ring. The wings are short and have rufous margins to the feathers. The undertail coverts are buff to peach. The bill is black and the legs are pink. Females are similar to males, but smaller in size, while juveniles can be distinguished from adults by their scaly-looking upperparts."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "The Nicobar jungle flycatcher is endemic to the southern Nicobar Islands in the Indian state of Andaman and Nicobar Islands. Found on the islands of Great and Little Nicobar, it is a non-migratory inhabitant of forests, thickets, and gardens. It forages in the understorey and low in the canopy, feeding largely on insects."
     ]
    }
   ]

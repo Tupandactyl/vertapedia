@@ -1,10 +1,10 @@
 {
  "sci": "Hypsipetes ganeesa",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 144909,
   "name": "Hypsipetes ganeesa",
-  "observations": 597,
+  "observations": 620,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Square-tailed_bulbul",
   "common": "Square-tailed Bulbul"
  },
@@ -26,6 +26,14 @@
    "date": "2024-02-04"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/556456846/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Victor HOYEAU, some rights reserved (CC BY-NC)",
+   "obs": 308440600,
+   "place": "Ratnapura, Sri Lanka",
+   "date": "2025-08-01"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/89247012/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Sriram Ranganathan, some rights reserved (CC BY-NC)",
@@ -34,28 +42,20 @@
    "date": "2020-01-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/343663915/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Sunandav, some rights reserved (CC BY-NC)",
-   "obs": 195360362,
-   "place": "Ratnapura, Sri Lanka",
-   "date": "2023-12-26"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63100995/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) William Stephens, some rights reserved (CC BY)",
+   "obs": 39755067,
+   "place": "Kalawana, Ratnapura, Sri Lanka",
+   "date": "2020-02-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/466749181/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/384731894/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Aleksey Levashkin, some rights reserved (CC BY-NC)",
-   "obs": 259958049,
-   "place": "Ратнапура, Шри-Ланка",
-   "date": "2024-01-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/340754105/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) ansel, some rights reserved (CC BY-NC)",
-   "obs": 193930516,
-   "place": "Hapugoda, Sri Lanka",
-   "date": "2023-12-13"
+   "attribution": "(c) Vijay Anand Ismavel, some rights reserved (CC BY-NC)",
+   "obs": 217472389,
+   "place": "Deshadan Mountain Resort",
+   "date": "2024-05-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/498649917/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Square-tailed bulbul",
   "url": "https://en.wikipedia.org/wiki/Square-tailed_bulbul",
-  "revision": 1315244872,
+  "revision": 1389226367,
   "sections": [
    {
     "h": null,
@@ -99,8 +99,8 @@
     "level": 3,
     "paras": [
      "Two subspecies are currently recognized:",
-     "Sri Lanka bulbul (H. g. humii) - (Whistler & Kinnear, 1932): The Sri Lankan race has a heavier bill than the Indian bulbul. Found in Sri Lanka",
-     "Indian bulbul (H. g. ganeesa) - Sykes, 1832: Found in south-western India"
+     "H. g. humii - (Whistler & Kinnear, 1932): The Sri Lankan race has a heavier bill than the Indian bulbul. Found in Sri Lanka",
+     "H. g. ganeesa - Sykes, 1832: Found in south-western India"
     ]
    },
    {

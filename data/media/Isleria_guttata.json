@@ -1,22 +1,14 @@
 {
  "sci": "Isleria guttata",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 201092,
   "name": "Isleria guttata",
-  "observations": 32,
+  "observations": 34,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Rufous-bellied_antwren",
   "common": "Rufous-bellied Antwren"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246840076/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Suhei Castro, some rights reserved (CC BY-NC)",
-   "obs": 143885601,
-   "place": "Yakarinta - Wowetta, Surama, GY-UT, GY",
-   "date": "2022-10-31"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/534990323/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 297081658,
    "place": "Rest of Region 8, Potaro-Siparuni, Guyana",
    "date": "2025-05-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246840076/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Suhei Castro, some rights reserved (CC BY)",
+   "obs": 143885601,
+   "place": "Yakarinta - Wowetta, Surama, GY-UT, GY",
+   "date": "2022-10-31"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/276069565/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Rufous-bellied antwren",
   "url": "https://en.wikipedia.org/wiki/Rufous-bellied_antwren",
-  "revision": 1315366883,
+  "revision": 1381696205,
   "sections": [
    {
     "h": null,
@@ -105,7 +105,7 @@
     "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "The rufous-bellied antwren is found in from southern Venezuela's Bolívar and Amazonas states east through the Guianas and Brazil north of the Amazon and east of the Negro rivers. It primarily inhabits terra firme evergreen forest. It favors areas with shady undergrowth and much leaf litter, especially near slow-moving streams and somewhat wet spots. In elevation it occurs from sea level to 600 m (2,000 ft)."
+     "The rufous-bellied antwren is found in southern Venezuela's Bolívar and Amazonas states east through the Guianas and Brazil north of the Amazon and east of the Negro rivers. It primarily inhabits terra firme evergreen forest. It favors areas with shady undergrowth and much leaf litter, especially near slow-moving streams and somewhat wet spots. In elevation it occurs from sea level to 600 m (2,000 ft)."
     ]
    },
    {

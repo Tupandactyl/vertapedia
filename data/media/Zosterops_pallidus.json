@@ -1,10 +1,10 @@
 {
  "sci": "Zosterops pallidus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 472771,
   "name": "Zosterops pallidus",
-  "observations": 493,
+  "observations": 511,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Orange_River_white-eye",
   "common": "Orange River White-eye"
  },
@@ -50,14 +50,6 @@
    "date": "2019-02-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250547780/{size}.png",
-   "license": "cc-by-nc",
-   "attribution": "(c) nampaamanyanga, some rights reserved (CC BY-NC)",
-   "obs": 145816600,
-   "place": "Gobabeb, Namibia",
-   "date": "2023-01-04"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/535921596/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Gustav, some rights reserved (CC BY-NC)",
@@ -66,12 +58,20 @@
    "date": "2025-07-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10617973/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/547499023/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Santie Bourquin, some rights reserved (CC BY-NC)",
-   "obs": 8021107,
-   "place": "Ritchie, Northern Cape, South Africa",
-   "date": "2017-09-11"
+   "attribution": "(c) Ryan Tippett, some rights reserved (CC BY-NC)",
+   "obs": 303747708,
+   "place": "Pixley ka Seme, ZA-NC, ZA",
+   "date": "2019-06-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250547780/{size}.png",
+   "license": "cc-by-nc",
+   "attribution": "(c) nampaamanyanga, some rights reserved (CC BY-NC)",
+   "obs": 145816600,
+   "place": "Gobabeb, Namibia",
+   "date": "2023-01-04"
   }
  ],
  "wiki": {
@@ -136,22 +136,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2996164/{size}.JPG",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/759279115/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) David Renoult, some rights reserved (CC BY-NC), uploaded by David Renoult",
-   "photo": 2996164
+   "attribution": "(c) Simon Kiacz, some rights reserved (CC BY-NC), uploaded by Simon Kiacz",
+   "photo": 759279115
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12550304/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12550348/{size}.jpeg",
    "license": "cc-by-sa",
    "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA), uploaded by Tony Rebelo",
-   "photo": 12550304
+   "photo": 12550348
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/51946974/{size}.jpeg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Tony Rebelo, some rights reserved (CC BY-SA), uploaded by Tony Rebelo",
-   "photo": 51946974
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/275851144/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Louise Creed, some rights reserved (CC BY-NC), uploaded by Louise Creed",
+   "photo": 275851144
   }
  ]
 }

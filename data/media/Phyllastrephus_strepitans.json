@@ -1,10 +1,10 @@
 {
  "sci": "Phyllastrephus strepitans",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 14574,
   "name": "Phyllastrephus strepitans",
-  "observations": 48,
+  "observations": 54,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Northern_brownbul",
   "common": "Northern Brownbul"
  },
@@ -16,6 +16,14 @@
    "obs": 8529447,
    "place": "Tsavo West, Voi, Taita Taveta, Kenya",
    "date": "2007-12-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/751860282/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) koenbetjes, some rights reserved (CC BY-NC)",
+   "obs": 408974686,
+   "place": "Igembe S/East, Kenya",
+   "date": "2026-08-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/408192343/{size}.jpg",
@@ -50,14 +58,6 @@
    "date": "2022-04-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347641693/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Bird Explorers, some rights reserved (CC BY-NC)",
-   "obs": 197388450,
-   "place": "Central, Kenya",
-   "date": "2005-04-03"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13890243/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
@@ -66,18 +66,18 @@
    "date": "2017-11-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13385599/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347641693/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Scott Bowers, some rights reserved (CC BY-NC)",
-   "obs": 9776922,
-   "place": "Nechisar National Park",
-   "date": "2011-01-07"
+   "attribution": "(c) Bird Explorers, some rights reserved (CC BY-NC)",
+   "obs": 197388450,
+   "place": "Central, Kenya",
+   "date": "2005-04-03"
   }
  ],
  "wiki": {
   "title": "Northern brownbul",
   "url": "https://en.wikipedia.org/wiki/Northern_brownbul",
-  "revision": 1314535243,
+  "revision": 1380595365,
   "sections": [
    {
     "h": null,

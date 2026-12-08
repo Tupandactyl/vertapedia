@@ -1,10 +1,10 @@
 {
  "sci": "Contopus virens",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 16100,
   "name": "Contopus virens",
-  "observations": 39956,
+  "observations": 40714,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Eastern_wood_pewee",
   "common": "Eastern Wood-Pewee"
  },
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Eastern wood pewee",
   "url": "https://en.wikipedia.org/wiki/Eastern_wood_pewee",
-  "revision": 1378832775,
+  "revision": 1387259888,
   "sections": [
    {
     "h": null,
@@ -140,6 +140,12 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10889773/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jeff Skrentny, some rights reserved (CC BY-NC), uploaded by Jeff Skrentny",
+   "photo": 10889773
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67966814/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Juan Carlos Caicedo Hernández, some rights reserved (CC BY), uploaded by Juan Carlos Caicedo Hernández",
@@ -150,12 +156,6 @@
    "license": "cc-by-sa",
    "attribution": "(c) Félix Uribe, some rights reserved (CC BY-SA)",
    "photo": 56031822
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/483737/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Syd Phillips, some rights reserved (CC BY-NC)",
-   "photo": 483737
   }
  ]
 }

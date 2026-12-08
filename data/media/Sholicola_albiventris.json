@@ -1,10 +1,10 @@
 {
  "sci": "Sholicola albiventris",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 558545,
   "name": "Sholicola albiventris",
-  "observations": 93,
+  "observations": 95,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-bellied_blue_robin",
   "common": "White-bellied Sholakili"
  },
@@ -42,14 +42,6 @@
    "date": "2026-07-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/215229946/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) gayathree, some rights reserved (CC BY-NC)",
-   "obs": 126823636,
-   "place": "Tamil Nadu, IN",
-   "date": "2022-07-17"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/163464982/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Rama Warrier, some rights reserved (CC BY-NC)",
@@ -58,20 +50,28 @@
    "date": "2012-01-31"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/215229946/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) gayathree, some rights reserved (CC BY-NC)",
+   "obs": 126823636,
+   "place": "Tamil Nadu, IN",
+   "date": "2022-07-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/673775063/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gyaan Teli, some rights reserved (CC BY-NC)",
+   "obs": 368877088,
+   "place": "Tamil Nadu, IN",
+   "date": "2026-06-06"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/131886029/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Nathan Ruser, some rights reserved (CC BY)",
    "obs": 80465340,
    "place": "Kerala, IN",
    "date": "2017-01-30"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/528792010/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jackie L. Childers, some rights reserved (CC BY-NC)",
-   "obs": 293818842,
-   "place": "Kerala, IN",
-   "date": "2017-01-09"
   }
  ],
  "wiki": {
@@ -127,16 +127,16 @@
    "photo": 5771408
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348808786/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) kalyanvarma, some rights reserved (CC BY)",
+   "photo": 348808786
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/349692784/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Sourav Halder, some rights reserved (CC BY-NC), uploaded by Sourav Halder",
    "photo": 349692784
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/116971957/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Udaya Kumar, some rights reserved (CC BY-NC), uploaded by Udaya Kumar",
-   "photo": 116971957
   }
  ]
 }

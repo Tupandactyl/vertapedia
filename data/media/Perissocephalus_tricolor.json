@@ -1,10 +1,10 @@
 {
  "sci": "Perissocephalus tricolor",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 8933,
   "name": "Perissocephalus tricolor",
-  "observations": 144,
+  "observations": 151,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Capuchinbird",
   "common": "Capuchinbird"
  },
@@ -24,6 +24,14 @@
    "obs": 59609224,
    "place": "Sifontes, 8057, Bolívar, Venezuela",
    "date": "2011-03-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/457900847/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) cmmteixeira, some rights reserved (CC BY-NC)",
+   "obs": 255486211,
+   "place": "Inírida, Guainia, Colombia",
+   "date": "2024-11-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/457892181/{size}.jpg",
@@ -58,14 +66,6 @@
    "date": "2024-08-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/721126622/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Joao Quental, some rights reserved (CC BY)",
-   "obs": 393424793,
-   "place": "Serra Do Navio, AP, BR",
-   "date": "2026-07-21"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/662525288/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) peter maaskant, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Capuchinbird",
   "url": "https://en.wikipedia.org/wiki/Capuchinbird",
-  "revision": 1314353145,
+  "revision": 1384190634,
   "sections": [
    {
     "h": null,

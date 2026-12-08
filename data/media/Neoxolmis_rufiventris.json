@@ -1,10 +1,10 @@
 {
  "sci": "Neoxolmis rufiventris",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 17353,
   "name": "Neoxolmis rufiventris",
-  "observations": 230,
+  "observations": 236,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Chocolate-vented_tyrant",
   "common": "Chocolate-vented Tyrant"
  },
@@ -24,6 +24,14 @@
    "obs": 292239751,
    "place": "Punta Indio, Provincia de Buenos Aires, Argentina",
    "date": "2025-06-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/460979373/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jürgen Schneider, some rights reserved (CC BY-NC)",
+   "obs": 257025072,
+   "place": "Provinz Magallanes, Magallanes y de la Antártica Chilena, Chile",
+   "date": "2024-11-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/525833942/{size}.jpg",
@@ -64,14 +72,6 @@
    "obs": 159662953,
    "place": "Florida, UY",
    "date": "2021-07-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350353672/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Andrés Müller, some rights reserved (CC BY-NC)",
-   "obs": 198743558,
-   "place": "Islas del Ibicuy, Entre Ríos, Argentina",
-   "date": "2023-07-30"
   }
  ],
  "wiki": {
@@ -152,22 +152,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613193337/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/460979373/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Maite Etchevarne, some rights reserved (CC BY-NC), uploaded by Maite Etchevarne",
-   "photo": 613193337
+   "attribution": "(c) Jürgen Schneider, some rights reserved (CC BY-NC), uploaded by Jürgen Schneider",
+   "photo": 460979373
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/78358140/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Carlos Schmidtutz, some rights reserved (CC BY-NC), uploaded by Carlos Schmidtutz",
-   "photo": 78358140
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/352451040/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Ezequiel Racker, some rights reserved (CC BY), uploaded by Ezequiel Racker",
+   "photo": 352451040
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/77195190/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Geir Drange, some rights reserved (CC BY-NC), uploaded by Geir Drange",
-   "photo": 77195190
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/733617118/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Duban Espinoza, some rights reserved (CC BY), uploaded by Duban Espinoza",
+   "photo": 733617118
   }
  ]
 }

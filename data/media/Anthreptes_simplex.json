@@ -1,10 +1,10 @@
 {
  "sci": "Anthreptes simplex",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 13362,
   "name": "Anthreptes simplex",
-  "observations": 453,
+  "observations": 496,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Plain_sunbird",
   "common": "Plain Sunbird"
  },
@@ -18,20 +18,20 @@
    "date": "2022-09-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/514554078/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Hiroki Shudo, some rights reserved (CC BY-NC)",
-   "obs": 286230824,
-   "place": "マレーシア 〒89300 Sabah, Ranau, Jalan Poring, キャノピー・ウォーク",
-   "date": "2025-03-10"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/455408731/{size}.jpeg",
    "license": "cc0",
    "attribution": "no rights reserved",
    "obs": 254273917,
    "place": "Danum Valley Borneo Rainforest Lodge - General Area, Lahad Datu, Sabah, Malaysia",
    "date": "2024-10-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/514554078/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Hiroki Shudo, some rights reserved (CC BY-NC)",
+   "obs": 286230824,
+   "place": "マレーシア 〒89300 Sabah, Ranau, Jalan Poring, キャノピー・ウォーク",
+   "date": "2025-03-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598078916/{size}.jpg",
@@ -50,12 +50,20 @@
    "date": "2013-11-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456339964/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/203507362/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Mickey Wu, some rights reserved (CC BY-NC)",
-   "obs": 254732301,
-   "place": "Sepilok, 90000 Sandakan, Sabah, 馬來西亞",
-   "date": "2024-10-26"
+   "attribution": "(c) Yingyod Lapwong, some rights reserved (CC BY-NC)",
+   "obs": 120333925,
+   "place": "Thailand",
+   "date": "2022-06-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/482098265/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) 何秋, some rights reserved (CC BY-NC)",
+   "obs": 268219121,
+   "place": "90715馬來西亞 Sabah, Sandakan, Sepilok, Jalan Fabia, 熱帶雨林探索中心",
+   "date": "2025-02-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469260350/{size}.jpg",
@@ -64,14 +72,6 @@
    "obs": 261224562,
    "place": "Lahad Datu, Sabah, Malaysia",
    "date": "2024-07-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/203507362/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Yingyod Lapwong, some rights reserved (CC BY-NC)",
-   "obs": 120333925,
-   "place": "Thailand",
-   "date": "2022-06-05"
   }
  ],
  "wiki": {

@@ -1,21 +1,21 @@
 {
  "sci": "Biatas nigropectus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 15902,
   "name": "Biatas nigropectus",
-  "observations": 103,
+  "observations": 106,
   "wikipedia_url": "https://en.wikipedia.org/wiki/White-bearded_antshrike",
   "common": "White-bearded Antshrike"
  },
  "photos": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/431210359/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Luiz Moschini, some rights reserved (CC BY-NC)",
-   "obs": 241920257,
-   "place": "São Paulo, BR",
-   "date": "2021-09-27"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/439450289/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Marcelo Schmidt Roberti, some rights reserved (CC BY)",
+   "obs": 246189432,
+   "place": "Santa Catarina, BR",
+   "date": "2024-10-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/437306958/{size}.jpg",
@@ -26,20 +26,12 @@
    "date": "2024-08-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/439450289/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Marcelo Schmidt Roberti, some rights reserved (CC BY)",
-   "obs": 246189432,
-   "place": "Santa Catarina, BR",
-   "date": "2024-10-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/478198177/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Daniel S. Katz, some rights reserved (CC BY)",
-   "obs": 266164963,
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/431210359/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Luiz Moschini, some rights reserved (CC BY-NC)",
+   "obs": 241920257,
    "place": "São Paulo, BR",
-   "date": "2025-03-11"
+   "date": "2021-09-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/175288602/{size}.jpg",
@@ -58,12 +50,28 @@
    "date": "2026-07-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/571223813/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/478198177/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Daniel S. Katz, some rights reserved (CC BY)",
+   "obs": 266164963,
+   "place": "São Paulo, BR",
+   "date": "2025-03-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111423589/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Gabi Astorga, some rights reserved (CC BY-NC)",
-   "obs": 316175564,
+   "attribution": "(c) Francisco González Táboas, some rights reserved (CC BY-NC)",
+   "obs": 68762904,
+   "place": "Argentina",
+   "date": "2021-01-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/740044368/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 403096680,
    "place": "Rio de Janeiro, BR",
-   "date": "2023-09-19"
+   "date": "2026-09-18"
   }
  ],
  "wiki": {
@@ -145,9 +153,21 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/703516030/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Eduardo Franco, bazı hakları saklıdır (CC BY-NC), yükleyen: Eduardo Franco",
+   "photo": 703516030
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/759267970/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) mario_campagnoli, bazı hakları saklıdır (CC BY-NC)",
+   "photo": 759267970
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27446778/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) João Paulo Rosa, some rights reserved (CC BY-NC), uploaded by João Paulo Rosa",
+   "attribution": "(c) João Paulo Rosa, bazı hakları saklıdır (CC BY-NC), yükleyen: João Paulo Rosa",
    "photo": 27446778
   }
  ]

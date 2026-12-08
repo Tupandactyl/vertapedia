@@ -1,14 +1,22 @@
 {
  "sci": "Hypocolius ampelinus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 116935,
   "name": "Hypocolius ampelinus",
-  "observations": 191,
+  "observations": 199,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Grey_hypocolius",
   "common": "Hypocolius"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170964570/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Avinash Bhagat, some rights reserved (CC BY-NC)",
+   "obs": 102300700,
+   "place": "Rann of Kutch, Gujarat",
+   "date": "2018-01-11"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/359061354/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,30 +32,6 @@
    "obs": 183364325,
    "place": "Sarakhs, Razavi Khorasan Province, Iran",
    "date": "2023-09-15"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/271795225/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Alvand Mohammadalizadegan, some rights reserved (CC BY-NC)",
-   "obs": 157176034,
-   "place": "Khuzestan Province, Iran",
-   "date": "2023-04-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249924918/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ismael Khalifa, some rights reserved (CC BY-NC)",
-   "obs": 145494751,
-   "place": "Aswan",
-   "date": "2022-03-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/358219276/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Attila Steiner, some rights reserved (CC BY-NC)",
-   "obs": 202800539,
-   "place": "Ar Rimal, Riyadh Saudi Arabia",
-   "date": "2024-03-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/563014414/{size}.jpg",
@@ -72,12 +56,28 @@
    "obs": 325156205,
    "place": "Nani Aral, Gujarat 370665, Indien",
    "date": "2025-11-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/358219276/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Attila Steiner, some rights reserved (CC BY-NC)",
+   "obs": 202800539,
+   "place": "Ar Rimal, Riyadh Saudi Arabia",
+   "date": "2024-03-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/271795225/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Alvand Mohammadalizadegan, some rights reserved (CC BY-NC)",
+   "obs": 157176034,
+   "place": "Khuzestan Province, Iran",
+   "date": "2023-04-20"
   }
  ],
  "wiki": {
   "title": "Grey hypocolius",
   "url": "https://en.wikipedia.org/wiki/Grey_hypocolius",
-  "revision": 1369727477,
+  "revision": 1379255345,
   "sections": [
    {
     "h": null,
@@ -149,19 +149,19 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32866324/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) bashiq, some rights reserved (CC BY-NC)",
+   "attribution": "(c) bashiq, bazı hakları saklıdır (CC BY-NC)",
    "photo": 32866324
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/47400086/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) subhashc, some rights reserved (CC BY-NC)",
+   "attribution": "(c) subhashc, bazı hakları saklıdır (CC BY-NC)",
    "photo": 47400086
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54128/{size}.jpg",
    "license": "cc-by-nc-sa",
-   "attribution": "(c) Tarique Sani, some rights reserved (CC BY-NC-SA)",
+   "attribution": "(c) Tarique Sani, bazı hakları saklıdır (CC BY-NC-SA)",
    "photo": 54128
   }
  ]

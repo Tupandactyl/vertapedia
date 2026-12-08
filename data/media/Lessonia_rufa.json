@@ -1,10 +1,10 @@
 {
  "sci": "Lessonia rufa",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 17310,
   "name": "Lessonia rufa",
-  "observations": 3865,
+  "observations": 4050,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Austral_negrito",
   "common": "Austral Negrito"
  },
@@ -42,20 +42,20 @@
    "date": "2023-04-16"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/581898601/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Max Guerrero, some rights reserved (CC BY-NC)",
+   "obs": 321737053,
+   "place": "Ushuaia, Tierra del Fuego, AR",
+   "date": "2025-10-18"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/692599023/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Gustavo Fernando Brahamian, some rights reserved (CC BY-NC)",
    "obs": 378676476,
    "place": "Puerto Madero, Cdad. Autónoma de Buenos Aires, Argentina",
    "date": "2026-07-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170650569/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Bryan Caro San Martin, some rights reserved (CC BY-NC)",
-   "obs": 102122369,
-   "place": "Talcahuano",
-   "date": "2021-10-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/603782442/{size}.jpg",
@@ -66,12 +66,12 @@
    "date": "2025-12-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/683014707/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170650569/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) By.Ulises, some rights reserved (CC BY-NC)",
-   "obs": 373724259,
-   "place": "Elqui, CL-CO, CL",
-   "date": "2026-06-06"
+   "attribution": "(c) Bryan Caro San Martin, some rights reserved (CC BY-NC)",
+   "obs": 102122369,
+   "place": "Talcahuano",
+   "date": "2021-10-15"
   }
  ],
  "wiki": {
@@ -165,10 +165,10 @@
    "photo": 170650569
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/71134/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Liam Quinn, some rights reserved (CC BY-SA)",
-   "photo": 71134
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/581898601/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Max Guerrero, some rights reserved (CC BY-NC), uploaded by Max Guerrero",
+   "photo": 581898601
   }
  ]
 }

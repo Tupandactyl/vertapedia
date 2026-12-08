@@ -1,10 +1,10 @@
 {
  "sci": "Zimmerius bolivianus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 16267,
   "name": "Zimmerius bolivianus",
-  "observations": 79,
+  "observations": 90,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Bolivian_tyrannulet",
   "common": "Bolivian Tyrannulet"
  },
@@ -34,12 +34,28 @@
    "date": "2017-07-15"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/749799277/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) David J Barton, some rights reserved (CC BY-NC)",
+   "obs": 407963126,
+   "place": "J2XG+54Q laguna esmeralda, La Senda, Bolivia",
+   "date": "2026-09-15"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/467917593/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) emeadows, some rights reserved (CC BY-NC)",
    "obs": 260547786,
    "place": "Cock of the Rock Lodge, Peru",
    "date": "2024-06-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/749785576/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Robert Gilson, some rights reserved (CC BY-NC)",
+   "obs": 407949492,
+   "place": "Paucartambo Province, Peru",
+   "date": "2025-11-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458192204/{size}.jpg",
@@ -56,28 +72,12 @@
    "obs": 227452269,
    "place": "Urubamba Province, Peru",
    "date": "2024-07-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/447026060/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
-   "obs": 250006861,
-   "place": "Alto Santa Rosa, Puno",
-   "date": "2024-08-22"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/82827918/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) abcdefgewing, some rights reserved (CC BY-NC)",
-   "obs": 52116693,
-   "place": "Chapare, Bolivia",
-   "date": "2018-10-03"
   }
  ],
  "wiki": {
   "title": "Bolivian tyrannulet",
   "url": "https://en.wikipedia.org/wiki/Bolivian_tyrannulet",
-  "revision": 1314464687,
+  "revision": 1385820524,
   "sections": [
    {
     "h": null,

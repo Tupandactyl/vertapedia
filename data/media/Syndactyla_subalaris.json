@@ -1,14 +1,22 @@
 {
  "sci": "Syndactyla subalaris",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 11458,
   "name": "Syndactyla subalaris",
-  "observations": 309,
+  "observations": 334,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Lineated_foliage-gleaner",
   "common": "Lineated Foliage-gleaner"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/640170170/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ferney de Jesús Saez Solano, some rights reserved (CC BY-NC)",
+   "obs": 350833343,
+   "place": "Santa Rosa de Osos, Antioquia, Colombia",
+   "date": "2026-04-18"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/44731850/{size}.jpg",
    "license": "cc-by-nc",
@@ -64,20 +72,12 @@
    "obs": 262336103,
    "place": "San José Province, Rivas, Costa Rica",
    "date": "2025-01-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617317327/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) jmole, some rights reserved (CC BY-NC)",
-   "obs": 339357008,
-   "place": "San José Province, Pérez Zeledón, Costa Rica",
-   "date": "2026-01-05"
   }
  ],
  "wiki": {
   "title": "Lineated foliage-gleaner",
   "url": "https://en.wikipedia.org/wiki/Lineated_foliage-gleaner",
-  "revision": 1355308682,
+  "revision": 1380213143,
   "sections": [
    {
     "h": null,
@@ -97,7 +97,7 @@
      "S. s. striolata (Todd, 1913)",
      "S. s. olivacea Phelps, WH & Phelps, WH Jr, 1956",
      "S. s. mentalis (Taczanowski & Berlepsch, 1885)",
-     "The Clements taxonomy does not recognize S. s. olivacea as separate from S. s. striolata. It adds two subspecies that the other systems include within S. s. mentalis: S. s. colligata (Zimmer, 1935) and S. s. ruficrissa (Carriker, 1930). Their apparent differences from mentalis are within its range of variabilty.",
+     "The Clements taxonomy does not recognize S. s. olivacea as separate from S. s. striolata. It adds two subspecies that the other systems include within S. s. mentalis: S. s. colligata (Zimmer, 1935) and S. s. ruficrissa (Carriker, 1930). Their apparent differences from mentalis are within its range of variability.",
      "The lineated and rufous-necked foliage-gleaner (S. ruficollis) are sister species.",
      "This article follows the six-subspecies model."
     ]

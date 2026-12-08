@@ -1,10 +1,10 @@
 {
  "sci": "Contopus sordidulus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 16079,
   "name": "Contopus sordidulus",
-  "observations": 22674,
+  "observations": 23018,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Western_wood_pewee",
   "common": "Western Wood-Pewee"
  },
@@ -26,14 +26,6 @@
    "date": "2025-05-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/382564752/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Allison Shock, some rights reserved (CC BY-NC)",
-   "obs": 216321721,
-   "place": "Sherwood Heights, Scottsdale, AZ, USA",
-   "date": "2024-05-14"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/312025384/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) David Scott, some rights reserved (CC BY-NC)",
@@ -50,20 +42,28 @@
    "date": "2023-08-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/23665593/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Roberto González, some rights reserved (CC BY-NC)",
-   "obs": 15830008,
-   "place": "Gral Zaragoza, N.L., México",
-   "date": "2018-08-21"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/454113844/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Jason Alexander, some rights reserved (CC BY)",
    "obs": 253603323,
    "place": "Tranquille, Kamloops, BC, Canada",
    "date": "2024-08-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/382564752/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Allison Shock, some rights reserved (CC BY-NC)",
+   "obs": 216321721,
+   "place": "Sherwood Heights, Scottsdale, AZ, USA",
+   "date": "2024-05-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/23665593/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Roberto González, some rights reserved (CC BY-NC)",
+   "obs": 15830008,
+   "place": "Gral Zaragoza, N.L., México",
+   "date": "2018-08-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/200073450/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Western wood pewee",
   "url": "https://en.wikipedia.org/wiki/Western_wood_pewee",
-  "revision": 1365335714,
+  "revision": 1380711701,
   "sections": [
    {
     "h": null,

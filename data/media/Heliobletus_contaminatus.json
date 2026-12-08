@@ -1,10 +1,10 @@
 {
  "sci": "Heliobletus contaminatus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 11780,
   "name": "Heliobletus contaminatus",
-  "observations": 222,
+  "observations": 230,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Sharp-billed_treehunter",
   "common": "Sharp-billed Treehunter"
  },
@@ -34,6 +34,14 @@
    "date": "2026-01-29"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/256447715/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) pedrohenriquetunes, some rights reserved (CC BY-NC)",
+   "obs": 148874663,
+   "place": "Campos do Jordão - SP, 12460-000, Brasil",
+   "date": "2023-02-02"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/178305347/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Laura Magallanes, some rights reserved (CC BY-NC)",
@@ -58,14 +66,6 @@
    "date": "2026-04-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/256447715/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) pedrohenriquetunes, some rights reserved (CC BY-NC)",
-   "obs": 148874663,
-   "place": "Campos do Jordão - SP, 12460-000, Brasil",
-   "date": "2023-02-02"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/176467618/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Laura Magallanes, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Sharp-billed treehunter",
   "url": "https://en.wikipedia.org/wiki/Sharp-billed_treehunter",
-  "revision": 1355307859,
+  "revision": 1379244777,
   "sections": [
    {
     "h": null,

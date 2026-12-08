@@ -1,10 +1,10 @@
 {
  "sci": "Myiobius villosus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 16666,
   "name": "Myiobius villosus",
-  "observations": 100,
+  "observations": 103,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Tawny-breasted_myiobius",
   "common": "Tawny-breasted Flycatcher"
  },
@@ -58,20 +58,20 @@
    "date": "2020-10-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/591907373/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) tomas_kay, some rights reserved (CC BY)",
-   "obs": 326783049,
-   "place": "Quito, Pichincha, EC",
-   "date": "2025-11-16"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/389993907/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Jessica Wu, some rights reserved (CC BY-NC)",
    "obs": 220284335,
    "place": "Orito, Orito, Departamemnto del Putumayo, CO",
    "date": "2022-08-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/591907373/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) tomas_kay, some rights reserved (CC BY)",
+   "obs": 326783049,
+   "place": "Quito, Pichincha, EC",
+   "date": "2025-11-16"
   }
  ],
  "wiki": {
@@ -117,5 +117,12 @@
    }
   ]
  },
- "curated": []
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/720276090/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) John Sterling, some rights reserved (CC BY-NC), uploaded by John Sterling",
+   "photo": 720276090
+  }
+ ]
 }

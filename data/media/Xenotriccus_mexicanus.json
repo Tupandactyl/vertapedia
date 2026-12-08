@@ -1,10 +1,10 @@
 {
  "sci": "Xenotriccus mexicanus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 17317,
   "name": "Xenotriccus mexicanus",
-  "observations": 81,
+  "observations": 83,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Pileated_flycatcher",
   "common": "Pileated Flycatcher"
  },
@@ -16,6 +16,22 @@
    "obs": 204567215,
    "place": "San Antonio de la Cal, Oax., MX",
    "date": "2024-02-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/771065982/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Mark Silverberg, some rights reserved (CC BY)",
+   "obs": 418498937,
+   "place": "Tepoztlán, MX-MR, MX",
+   "date": "2025-12-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/287672707/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Dean Hester, some rights reserved (CC BY)",
+   "obs": 166141298,
+   "place": "Santa Cruz Xoxocotlán, Oaxaca, Mexico",
+   "date": "2023-04-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/261720512/{size}.jpg",
@@ -56,28 +72,12 @@
    "obs": 90797331,
    "place": "68258 San Pablo Etla, État de Oaxaca, Mexique",
    "date": "2021-08-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/643062932/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 352331987,
-   "place": "26RJ+FP, 71233 Monte Albán, Oax., México",
-   "date": "2024-04-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/442902884/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ramón Trinchan, some rights reserved (CC BY-NC)",
-   "obs": 247930624,
-   "place": "Monte Albán, Oax., México",
-   "date": "2024-08-26"
   }
  ],
  "wiki": {
   "title": "Pileated flycatcher",
   "url": "https://en.wikipedia.org/wiki/Pileated_flycatcher",
-  "revision": 1314808022,
+  "revision": 1380747962,
   "sections": [
    {
     "h": null,

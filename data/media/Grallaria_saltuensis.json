@@ -1,10 +1,10 @@
 {
  "sci": "Grallaria saltuensis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 1286956,
   "name": "Grallaria saltuensis",
-  "observations": 8,
+  "observations": 10,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Perija_antpitta",
   "common": "Perija Antpitta"
  },
@@ -34,6 +34,22 @@
    "date": "2018-04-08"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/765129730/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Fundacion ProAves, some rights reserved (CC BY-NC)",
+   "obs": 415514574,
+   "place": "Colombia",
+   "date": "2026-11-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768019047/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Fundacion ProAves, some rights reserved (CC BY-NC)",
+   "obs": 416976956,
+   "place": "Colombia",
+   "date": "2026-11-25"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/261425117/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Ryan Shaw, some rights reserved (CC BY-NC)",
@@ -45,7 +61,7 @@
  "wiki": {
   "title": "Perija antpitta",
   "url": "https://en.wikipedia.org/wiki/Perija_antpitta",
-  "revision": 1355374695,
+  "revision": 1380742208,
   "sections": [
    {
     "h": null,
@@ -124,7 +140,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/261425117/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Ryan Shaw, osa oikeuksista pidätetään (CC BY-NC), lähettänyt Ryan Shaw",
+   "attribution": "(c) Ryan Shaw, some rights reserved (CC BY-NC), uploaded by Ryan Shaw",
    "photo": 261425117
   }
  ]

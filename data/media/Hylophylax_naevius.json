@@ -1,22 +1,14 @@
 {
  "sci": "Hylophylax naevius",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 72934,
   "name": "Hylophylax naevius",
-  "observations": 170,
+  "observations": 173,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Spot-backed_antbird",
   "common": "Spot-backed Antbird"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/334970392/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Jared Shorma, some rights reserved (CC BY)",
-   "obs": 191004429,
-   "place": "T9, Madre de Dios, PE",
-   "date": "2020-01-22"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/535187521/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,12 +18,12 @@
    "date": "2025-07-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/589354228/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) max_hof_mann, some rights reserved (CC BY-NC)",
-   "obs": 325502651,
-   "place": "Orito, Putumayo, Kolumbien",
-   "date": "2025-08-01"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/334970392/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Jared Shorma, some rights reserved (CC BY)",
+   "obs": 191004429,
+   "place": "T9, Madre de Dios, PE",
+   "date": "2020-01-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/721734456/{size}.jpg",
@@ -42,12 +34,20 @@
    "date": "2026-07-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/395085958/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Jared Shorma, some rights reserved (CC BY)",
-   "obs": 223020393,
-   "place": "Manú Province, Peru",
-   "date": "2020-02-19"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/589354228/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) max_hof_mann, some rights reserved (CC BY-NC)",
+   "obs": 325502651,
+   "place": "Orito, Putumayo, Kolumbien",
+   "date": "2025-08-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/415446718/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Donna, some rights reserved (CC BY-NC)",
+   "obs": 233749980,
+   "place": "Poconé - State of Mato Grosso, 78175-000, Brazil",
+   "date": "2024-06-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111039790/{size}.jpeg",
@@ -58,26 +58,26 @@
    "date": "2021-01-14"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/395085958/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Jared Shorma, some rights reserved (CC BY)",
+   "obs": 223020393,
+   "place": "Manú Province, Peru",
+   "date": "2020-02-19"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/473043405/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Nereston (Nelinho) Camargo, some rights reserved (CC BY-NC)",
    "obs": 263331224,
    "place": "Parauapebas - PA, 68515-000, Brasil",
    "date": "2025-02-22"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/415446718/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Donna, some rights reserved (CC BY-NC)",
-   "obs": 233749980,
-   "place": "Poconé - State of Mato Grosso, 78175-000, Brazil",
-   "date": "2024-06-14"
   }
  ],
  "wiki": {
   "title": "Spot-backed antbird",
   "url": "https://en.wikipedia.org/wiki/Spot-backed_antbird",
-  "revision": 1320601816,
+  "revision": 1379678995,
   "sections": [
    {
     "h": null,
@@ -92,7 +92,7 @@
     "paras": [
      "The spot-backed antbird was formally described in 1789 by the German naturalist Johann Friedrich Gmelin in his revised and expanded edition of Carl Linnaeus's Systema Naturae. He placed it with the manakins in the genus Pipra and coined the binomial name Pipra naevia. Gmelin based his description on the Fourmillier tacheté, de Cayenne that had been depicted in a hand-colored engraving by François-Nicolas Martinet that was published to accompany Comte de Buffon's Histoire Naturelle des Oiseaux. The specific epithet is from Latin naevius meaning \"spotted\". The spot-backed antbird is now placed with two other species in the genus Hylophylax that was introduced in 1909 by the American ornithologist Robert Ridgway.",
      "The International Ornithological Congress and the Clements taxonomy recognize these five subspecies of the spot-backed antbird:",
-     "H. n. theresae (des Murs, 1856)",
+     "H. n. theresae (Des Murs, 1856)",
      "H. n. peruvianus Carriker, 1932",
      "H. n. inexpectatus Carriker, 1932",
      "H. n. naevius (Gmelin, JF, 1789)",

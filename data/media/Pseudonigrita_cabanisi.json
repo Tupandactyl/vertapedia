@@ -1,10 +1,10 @@
 {
  "sci": "Pseudonigrita cabanisi",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 13873,
   "name": "Pseudonigrita cabanisi",
-  "observations": 149,
+  "observations": 157,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black-capped_social_weaver",
   "common": "Black-capped Social-Weaver"
  },
@@ -26,14 +26,6 @@
    "date": "2024-09-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/658987788/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nicola Marchioli, some rights reserved (CC BY-NC)",
-   "obs": 361101648,
-   "place": "Samburu National Reserve, Kenya",
-   "date": "2026-02-01"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/639490474/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) emeadows, some rights reserved (CC BY-NC)",
@@ -42,12 +34,12 @@
    "date": "2026-03-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/238808428/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/464215933/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Miguel A. Casado, some rights reserved (CC BY-NC)",
-   "obs": 139604070,
-   "place": "Waso, Kenia",
-   "date": "2022-09-27"
+   "attribution": "(c) prairieboy, some rights reserved (CC BY-NC)",
+   "obs": 258701970,
+   "place": "Simanjiro, Tanzania",
+   "date": "2024-11-20"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/355770855/{size}.jpeg",
@@ -58,12 +50,20 @@
    "date": "2024-01-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/464215933/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/238808428/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) prairieboy, some rights reserved (CC BY-NC)",
-   "obs": 258701970,
-   "place": "Simanjiro, Tanzania",
-   "date": "2024-11-20"
+   "attribution": "(c) Miguel A. Casado, some rights reserved (CC BY-NC)",
+   "obs": 139604070,
+   "place": "Waso, Kenia",
+   "date": "2022-09-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/658987788/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nicola Marchioli, some rights reserved (CC BY-NC)",
+   "obs": 361101648,
+   "place": "Samburu National Reserve, Kenya",
+   "date": "2026-02-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53860455/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Black-capped social weaver",
   "url": "https://en.wikipedia.org/wiki/Black-capped_social_weaver",
-  "revision": 1315247005,
+  "revision": 1380595016,
   "sections": [
    {
     "h": null,
@@ -143,19 +143,19 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/306479462/{size}.jpg",
    "license": "cc-by-sa",
-   "attribution": "(c) Steve Garvie, some rights reserved (CC BY-SA)",
+   "attribution": "(c) Steve Garvie, alguns direitos reservados (CC BY-SA)",
    "photo": 306479462
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/77277043/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC), uploaded by Nik Borrow",
+   "attribution": "(c) Nik Borrow, alguns direitos reservados (CC BY-NC), carregado por Nik Borrow",
    "photo": 77277043
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/75596817/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC), uploaded by Nik Borrow",
+   "attribution": "(c) Nik Borrow, alguns direitos reservados (CC BY-NC), carregado por Nik Borrow",
    "photo": 75596817
   }
  ]

@@ -1,10 +1,10 @@
 {
  "sci": "Myiarchus tyrannulus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 16016,
   "name": "Myiarchus tyrannulus",
-  "observations": 7994,
+  "observations": 8186,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Brown-crested_flycatcher",
   "common": "Brown-crested Flycatcher"
  },
@@ -19,19 +19,11 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/498239832/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Joey Santore, some rights reserved (CC BY-NC)",
+   "license": "cc-by",
+   "attribution": "(c) Joey Santore, some rights reserved (CC BY)",
    "obs": 277480289,
    "place": "Texas, US",
    "date": "2025-05-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/370028214/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Franco Palandri, some rights reserved (CC BY-NC)",
-   "obs": 209100437,
-   "place": "Punta del Quebracho, Rosario, Santa Fe, AR",
-   "date": "2024-04-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/318934589/{size}.jpg",
@@ -42,6 +34,14 @@
    "date": "2023-09-09"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/370028214/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Franco Palandri, some rights reserved (CC BY-NC)",
+   "obs": 209100437,
+   "place": "Punta del Quebracho, Rosario, Santa Fe, AR",
+   "date": "2024-04-24"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/708082123/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Weverton Cristovão, some rights reserved (CC BY-NC)",
@@ -50,20 +50,20 @@
    "date": "2026-07-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/653894918/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) toastysn, some rights reserved (CC BY-NC)",
-   "obs": 358446747,
-   "place": "Anza-Borrego Desert State Park, Julian, CA, US",
-   "date": "2026-05-04"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12296199/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) christian-coria, some rights reserved (CC BY-NC)",
    "obs": 9102474,
    "place": "Jalcomulco, Ver., México",
    "date": "2017-12-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/653894918/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) toastysn, some rights reserved (CC BY-NC)",
+   "obs": 358446747,
+   "place": "Anza-Borrego Desert State Park, Julian, CA, US",
+   "date": "2026-05-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/168552928/{size}.jpg",

@@ -1,10 +1,10 @@
 {
  "sci": "Tyrannus cubensis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 16801,
   "name": "Tyrannus cubensis",
-  "observations": 52,
+  "observations": 53,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Giant_kingbird",
   "common": "Giant Kingbird"
  },
@@ -18,20 +18,20 @@
    "date": "2023-04-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/78528959/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) docprt, some rights reserved (CC BY-NC)",
-   "obs": 49471301,
-   "place": "Pinar del Río, CU",
-   "date": "2014-01-14"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60080822/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Bob Hansen, some rights reserved (CC BY-NC)",
    "obs": 37848098,
    "place": "Pinar del Río, CU",
    "date": "2020-01-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/78528959/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) docprt, some rights reserved (CC BY-NC)",
+   "obs": 49471301,
+   "place": "Pinar del Río, CU",
+   "date": "2014-01-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350579467/{size}.jpg",
@@ -50,20 +50,20 @@
    "date": "2022-03-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11770936/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) ColinDJones, some rights reserved (CC BY-NC)",
-   "obs": 8767308,
-   "place": "Pinar del Río, CU",
-   "date": "2017-02-14"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7698657/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) carnifex, some rights reserved (CC BY)",
    "obs": 6143787,
    "place": "Cuba",
    "date": "2017-02-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11770936/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) ColinDJones, some rights reserved (CC BY-NC)",
+   "obs": 8767308,
+   "place": "Pinar del Río, CU",
+   "date": "2017-02-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/75909125/{size}.jpeg",
@@ -157,6 +157,18 @@
    "license": "cc-by",
    "attribution": "(c) Christoph Moning, some rights reserved (CC BY), uploaded by Christoph Moning",
    "photo": 104125251
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/269193059/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) blkvulture, some rights reserved (CC BY-NC), uploaded by blkvulture",
+   "photo": 269193059
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/75909125/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) ALAN SANKEY, some rights reserved (CC BY-NC), uploaded by ALAN SANKEY",
+   "photo": 75909125
   }
  ]
 }

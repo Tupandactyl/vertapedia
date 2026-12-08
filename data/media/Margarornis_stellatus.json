@@ -1,10 +1,10 @@
 {
  "sci": "Margarornis stellatus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 10905,
   "name": "Margarornis stellatus",
-  "observations": 37,
+  "observations": 39,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Star-chested_treerunner",
   "common": "Fulvous-dotted Treerunner"
  },
@@ -26,14 +26,6 @@
    "date": "2022-08-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/382708458/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Don Marsille, some rights reserved (CC BY-NC)",
-   "obs": 216402100,
-   "place": "Colombia",
-   "date": "2024-01-26"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/659099131/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Edwin Múnera Chavarría, some rights reserved (CC BY-NC)",
@@ -42,20 +34,12 @@
    "date": "2026-05-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/285567017/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/382708458/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Charlie Darmstadt, some rights reserved (CC BY-NC)",
-   "obs": 165010977,
+   "attribution": "(c) Don Marsille, some rights reserved (CC BY-NC)",
+   "obs": 216402100,
    "place": "Colombia",
-   "date": "2023-05-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/119393568/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David Monroy R, some rights reserved (CC BY-NC)",
-   "obs": 73153343,
-   "place": "Colombia",
-   "date": "2020-11-21"
+   "date": "2024-01-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/151810161/{size}.jpg",
@@ -66,12 +50,28 @@
    "date": "2021-08-06"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/285567017/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Charlie Darmstadt, some rights reserved (CC BY-NC)",
+   "obs": 165010977,
+   "place": "Colombia",
+   "date": "2023-05-20"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/129341073/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Edwin Múnera Chavarría, some rights reserved (CC BY-NC)",
    "obs": 78995571,
    "place": "Colombia",
    "date": "2017-08-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/119393568/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) David Monroy R, some rights reserved (CC BY-NC)",
+   "obs": 73153343,
+   "place": "Colombia",
+   "date": "2020-11-21"
   }
  ],
  "wiki": {

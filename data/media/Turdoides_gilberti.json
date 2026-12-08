@@ -1,6 +1,6 @@
 {
  "sci": "Turdoides gilberti",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 339822,
   "name": "Turdoides gilberti",
@@ -35,7 +35,14 @@
    }
   ]
  },
- "curated": [],
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67601743/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nik Borrow, algunos derechos reservados (CC BY-NC), subido por Nik Borrow",
+   "photo": 67601743
+  }
+ ],
  "commons": [
   {
    "src": "commons",

@@ -1,10 +1,10 @@
 {
  "sci": "Dysithamnus plumbeus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 15914,
   "name": "Dysithamnus plumbeus",
-  "observations": 49,
+  "observations": 51,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Plumbeous_antvireo",
   "common": "Plumbeous Antvireo"
  },
@@ -34,20 +34,20 @@
    "date": "2024-06-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/210732955/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Roberto De Oliveira Silva, some rights reserved (CC BY-NC)",
-   "obs": 124334178,
-   "place": "Espírito Santo, BR",
-   "date": "2019-09-02"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/188594463/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Eric Carpenter, some rights reserved (CC BY-NC)",
    "obs": 111702526,
    "place": "Bahia, BR",
    "date": "2022-04-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/210732955/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Roberto De Oliveira Silva, some rights reserved (CC BY-NC)",
+   "obs": 124334178,
+   "place": "Espírito Santo, BR",
+   "date": "2019-09-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/412593184/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Plumbeous antvireo",
   "url": "https://en.wikipedia.org/wiki/Plumbeous_antvireo",
-  "revision": 1314679320,
+  "revision": 1385813717,
   "sections": [
    {
     "h": null,
@@ -154,7 +154,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/17718848/{size}.jpg",
    "license": "cc-by-sa",
-   "attribution": "(c) Hector Bottai, osa oikeuksista pidätetään (CC BY-SA)",
+   "attribution": "(c) Hector Bottai, some rights reserved (CC BY-SA)",
    "photo": 17718848
   }
  ]

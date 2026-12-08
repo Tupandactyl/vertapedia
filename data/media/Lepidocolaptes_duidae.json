@@ -1,22 +1,14 @@
 {
  "sci": "Lepidocolaptes duidae",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 488484,
   "name": "Lepidocolaptes duidae",
-  "observations": 72,
+  "observations": 74,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Duida_woodcreeper",
   "common": "Duida Woodcreeper"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/158017658/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Abby Darrah, some rights reserved (CC BY)",
-   "obs": 95201669,
-   "place": "Francisco de Orellana, Ecuador",
-   "date": "2012-01-29"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/75413616/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,12 +18,12 @@
    "date": "2013-06-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/409085490/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/158017658/{size}.jpeg",
    "license": "cc-by",
-   "attribution": "(c) Kathy Richardson, some rights reserved (CC BY)",
-   "obs": 230481495,
-   "place": "Q32R+99, Huanana 16100, Peru",
-   "date": "2024-07-19"
+   "attribution": "(c) Abby Darrah, some rights reserved (CC BY)",
+   "obs": 95201669,
+   "place": "Francisco de Orellana, Ecuador",
+   "date": "2012-01-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/263411362/{size}.jpg",
@@ -40,6 +32,14 @@
    "obs": 152577992,
    "place": "Ecuador",
    "date": "2016-03-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/409085490/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Kathy Richardson, some rights reserved (CC BY)",
+   "obs": 230481495,
+   "place": "Q32R+99, Huanana 16100, Peru",
+   "date": "2024-07-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53350926/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Duida woodcreeper",
   "url": "https://en.wikipedia.org/wiki/Duida_woodcreeper",
-  "revision": 1355346850,
+  "revision": 1380747880,
   "sections": [
    {
     "h": null,

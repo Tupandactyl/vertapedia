@@ -1,14 +1,22 @@
 {
  "sci": "Lamprotornis australis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 14931,
   "name": "Lamprotornis australis",
-  "observations": 2084,
+  "observations": 2172,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Burchell's_starling",
   "common": "Burchell's Starling"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/544989114/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 302401684,
+   "place": "Ehlanzeni, ZA-MP, ZA",
+   "date": "2025-07-19"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52203273/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,14 +32,6 @@
    "obs": 178402565,
    "place": "Ehlanzeni District Municipality, South Africa",
    "date": "2023-07-31"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/544989114/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 302401684,
-   "place": "Ehlanzeni, ZA-MP, ZA",
-   "date": "2025-07-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/424224370/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Burchell's starling",
   "url": "https://en.wikipedia.org/wiki/Burchell%27s_starling",
-  "revision": 1330867526,
+  "revision": 1380715649,
   "sections": [
    {
     "h": null,
@@ -125,7 +125,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/464507771/{size}.jpg",
    "license": "cc-by",
-   "attribution": "(c) Johannes S., some rights reserved (CC BY), uploaded by Johannes S.",
+   "attribution": "(c) Johannes Anton Salcher, some rights reserved (CC BY), uploaded by Johannes Anton Salcher",
    "photo": 464507771
   }
  ]

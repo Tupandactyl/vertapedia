@@ -1,21 +1,45 @@
 {
  "sci": "Plocealauda erythrocephala",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 1583800,
   "name": "Plocealauda erythrocephala",
-  "observations": 405,
+  "observations": 424,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Indochinese_bush_lark",
   "common": "Indochinese Bushlark"
  },
  "photos": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/380072819/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/353048413/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Redbird Wu, some rights reserved (CC BY)",
+   "obs": 200137917,
+   "place": "Tha Ruea, Pak Phli District, Nakhon Nayok, 泰國",
+   "date": "2024-02-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456051369/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Utain Pummarin, some rights reserved (CC BY)",
+   "obs": 254591078,
+   "place": "Kluai Phae, Mueang Lampang District, Lampang, Thailand",
+   "date": "2024-12-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/714378358/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Patrick James, some rights reserved (CC BY-NC)",
-   "obs": 214996520,
-   "place": "Bang Phra, Si Racha District, Chon Buri, Thailand",
-   "date": "2024-05-11"
+   "attribution": "(c) julien CLAUDE, some rights reserved (CC BY-NC)",
+   "obs": 389965641,
+   "place": "R7G2+Q7X, Nong Lalok, Ban Khai District, Rayong 21120, Thaïlande",
+   "date": "2026-08-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/277471854/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gideon Lam, some rights reserved (CC BY-NC)",
+   "obs": 160568355,
+   "place": "Kaeng Krachan National Park",
+   "date": "2023-05-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/259117493/{size}.jpg",
@@ -34,36 +58,12 @@
    "date": "2025-05-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/353048413/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Redbird Wu, some rights reserved (CC BY)",
-   "obs": 200137917,
-   "place": "Tha Ruea, Pak Phli District, Nakhon Nayok, 泰國",
-   "date": "2024-02-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456051369/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Utain Pummarin, some rights reserved (CC BY)",
-   "obs": 254591078,
-   "place": "Kluai Phae, Mueang Lampang District, Lampang, Thailand",
-   "date": "2024-12-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/277471854/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/380072819/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Gideon Lam, some rights reserved (CC BY-NC)",
-   "obs": 160568355,
-   "place": "Kaeng Krachan National Park",
-   "date": "2023-05-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/714378358/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) julien CLAUDE, some rights reserved (CC BY-NC)",
-   "obs": 389965641,
-   "place": "R7G2+Q7X, Nong Lalok, Ban Khai District, Rayong 21120, Thaïlande",
-   "date": "2026-08-08"
+   "attribution": "(c) Patrick James, some rights reserved (CC BY-NC)",
+   "obs": 214996520,
+   "place": "Bang Phra, Si Racha District, Chon Buri, Thailand",
+   "date": "2024-05-11"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/590699866/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Indochinese bush lark",
   "url": "https://en.wikipedia.org/wiki/Indochinese_bush_lark",
-  "revision": 1332513164,
+  "revision": 1380703473,
   "sections": [
    {
     "h": null,

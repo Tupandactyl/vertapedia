@@ -1,22 +1,14 @@
 {
  "sci": "Lamprotornis mevesii",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 14941,
   "name": "Lamprotornis mevesii",
-  "observations": 1308,
+  "observations": 1373,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Meves's_starling",
   "common": "Meves's Starling"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/384050523/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Heather and Andrew Hodgson, some rights reserved (CC BY-NC)",
-   "obs": 217117368,
-   "place": "S63, Vhembe District, Kruger National Park, Limpopo, South Africa",
-   "date": "2020-02-07"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/133613313/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 81458683,
    "place": "Kavango, Namibië",
    "date": "2021-05-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/384050523/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Heather and Andrew Hodgson, some rights reserved (CC BY-NC)",
+   "obs": 217117368,
+   "place": "S63, Vhembe District, Kruger National Park, Limpopo, South Africa",
+   "date": "2020-02-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/223696577/{size}.jpeg",
@@ -77,14 +77,14 @@
  "wiki": {
   "title": "Meves's starling",
   "url": "https://en.wikipedia.org/wiki/Meves%27s_starling",
-  "revision": 1348794084,
+  "revision": 1389908653,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
      "Meves's starling (Lamprotornis mevesii), also Meves's glossy starling and Long-tailed starling, is a species of starling in the genus Lamprotornis. It is found in Angola, Botswana, Malawi, Mozambique, Namibia, South Africa, Zambia, and Zimbabwe.",
-     "Its English and Latin names commemorate the German ornithologist Friedrich Wilhelm Meves.",
+     "Its English and Latin names commemorate the Germany-based Swedish ornithologist Friedrich Wilhelm Meves.",
      "It is 30–36 cm long, with a very long tail; in dull light coloured black, but in bright light, with moderate to intensely strong iridescent gloss. It can be distinguished from the similar Burchell's starling by its longer tail with strongly graduated feathers (the central pair of tail feathers the longest, with subsequent pairs of feathers shorter to the outermost), and from other long-tailed species of Lamprotornis by its dark eyes.",
      "Three subspecies are accepted:",
      "Lamprotornis mevesii benguelensis Shelley, 1906 — southwestern Angola (Angola Escarpment). Duller and browner, less glossy on the body and tail than the other subspecies.",

@@ -1,10 +1,10 @@
 {
  "sci": "Monticola saxatilis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 13140,
   "name": "Monticola saxatilis",
-  "observations": 3045,
+  "observations": 3114,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Common_rock_thrush",
   "common": "Rufous-tailed Rock-Thrush"
  },
@@ -66,18 +66,18 @@
    "date": "2021-05-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205977952/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59829019/{size}.jpg",
    "license": "cc-by",
-   "attribution": "(c) Ben Costamagna, some rights reserved (CC BY)",
-   "obs": 121703253,
-   "place": "Senirkent, Isparta, Turkey",
-   "date": "2022-05-06"
+   "attribution": "(c) Алина Урусова, some rights reserved (CC BY)",
+   "obs": 37705570,
+   "place": "Комсомольский, Респ. Калмыкия, Россия, 359240",
+   "date": "2017-05-03"
   }
  ],
  "wiki": {
   "title": "Common rock thrush",
   "url": "https://en.wikipedia.org/wiki/Common_rock_thrush",
-  "revision": 1371962947,
+  "revision": 1390077062,
   "sections": [
    {
     "h": null,
@@ -104,12 +104,18 @@
     "h": "Behaviour and ecology",
     "level": 2,
     "paras": [
-     "This species breeds in open dry hilly areas, usually above 1500 m. It nests in rock cavities, laying 4–5 eggs. It is omnivorous, eating a wide range of insects, berries and small reptiles. The male common rock thrush has a clear and tuneful song."
+     "This species breeds in open dry hilly areas, usually above 1,500 m (4,920 ft). It nests in rock cavities, laying 4–5 eggs. It is omnivorous, eating a wide range of insects, berries and small reptiles. The male common rock thrush has a clear and tuneful song."
     ]
    }
   ]
  },
  "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/740387467/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Emanuele Santarelli, some rights reserved (CC BY-SA), uploaded by Emanuele Santarelli",
+   "photo": 740387467
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/370305039/{size}.jpg",
    "license": "cc-by-nc",
@@ -117,16 +123,10 @@
    "photo": 370305039
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/69426/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Francesco Veronesi, some rights reserved (CC BY-NC-SA)",
-   "photo": 69426
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1645738/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Sergey Pisarevskiy, some rights reserved (CC BY-NC-SA)",
-   "photo": 1645738
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/332499599/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Matthieu Gauvain, some rights reserved (CC BY-NC), uploaded by Matthieu Gauvain",
+   "photo": 332499599
   }
  ]
 }

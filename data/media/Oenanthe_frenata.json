@@ -1,10 +1,10 @@
 {
  "sci": "Oenanthe frenata",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 1437017,
   "name": "Oenanthe frenata",
-  "observations": 50,
+  "observations": 51,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Rusty-breasted_wheatear",
   "common": "Rusty-breasted Wheatear"
  },
@@ -50,20 +50,20 @@
    "date": "2025-10-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/628536322/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jens Thalund, some rights reserved (CC BY-NC)",
-   "obs": 344933580,
-   "place": "Bale, Etiopien",
-   "date": "2011-03-10"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298447766/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Hailu Tilahun Argaw, some rights reserved (CC BY-NC)",
    "obs": 171958265,
    "place": "Addis Ababa, Ethiopia",
    "date": "2023-07-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/628536322/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jens Thalund, some rights reserved (CC BY-NC)",
+   "obs": 344933580,
+   "place": "Bale, Etiopien",
+   "date": "2011-03-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/340717956/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Rusty-breasted wheatear",
   "url": "https://en.wikipedia.org/wiki/Rusty-breasted_wheatear",
-  "revision": 1338992888,
+  "revision": 1379851898,
   "sections": [
    {
     "h": null,
@@ -89,5 +89,24 @@
    }
   ]
  },
- "curated": []
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/445053337/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Carlo, some rights reserved (CC BY-NC), uploaded by Carlo",
+   "photo": 445053337
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/210268307/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Frédéric LEVIEZ, some rights reserved (CC BY-NC), uploaded by Frédéric LEVIEZ",
+   "photo": 210268307
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28011997/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Mikael Bauer, some rights reserved (CC BY-NC), uploaded by Mikael Bauer",
+   "photo": 28011997
+  }
+ ]
 }

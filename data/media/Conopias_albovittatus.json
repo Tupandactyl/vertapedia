@@ -1,10 +1,10 @@
 {
  "sci": "Conopias albovittatus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 17127,
   "name": "Conopias albovittatus",
-  "observations": 94,
+  "observations": 95,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-ringed_flycatcher",
   "common": "White-ringed Flycatcher"
  },
@@ -26,20 +26,20 @@
    "date": "2022-02-21"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/542495492/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) jimlep, some rights reserved (CC BY-NC)",
+   "obs": 301065227,
+   "place": "Heredia Province, Puerto Viejo de Sarapiqui, Costa Rica",
+   "date": "2024-02-05"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458992921/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Anthony Ramírez Murillo, some rights reserved (CC BY-NC)",
    "obs": 256053739,
    "place": "G4FG+9R, Heredia, Sarapiquí, Costa Rica",
    "date": "2024-06-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/734997429/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jamie Simmons, some rights reserved (CC BY-NC)",
-   "obs": 400521020,
-   "place": "Heredia Province, Sarapiquí, Costa Rica",
-   "date": "2026-07-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/123314299/{size}.jpg",
@@ -50,20 +50,12 @@
    "date": "2020-10-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/542495492/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/734997429/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) jimlep, some rights reserved (CC BY-NC)",
-   "obs": 301065227,
-   "place": "Heredia Province, Puerto Viejo de Sarapiqui, Costa Rica",
-   "date": "2024-02-05"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/107115470/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Andy Frank, some rights reserved (CC BY-NC)",
-   "obs": 66445640,
-   "place": "Unnamed Road, Ecuador",
-   "date": "2015-04-16"
+   "attribution": "(c) Jamie Simmons, some rights reserved (CC BY-NC)",
+   "obs": 400521020,
+   "place": "Heredia Province, Sarapiquí, Costa Rica",
+   "date": "2026-07-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166783955/{size}.jpg",
@@ -72,12 +64,20 @@
    "obs": 99920910,
    "place": "San Cipriano, Buenaventura, Valle del Cauca, Colombia",
    "date": "2021-09-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/107115470/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Andy Frank, some rights reserved (CC BY-NC)",
+   "obs": 66445640,
+   "place": "Unnamed Road, Ecuador",
+   "date": "2015-04-16"
   }
  ],
  "wiki": {
   "title": "White-ringed flycatcher",
   "url": "https://en.wikipedia.org/wiki/White-ringed_flycatcher",
-  "revision": 1315313017,
+  "revision": 1379921306,
   "sections": [
    {
     "h": null,

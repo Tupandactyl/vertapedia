@@ -1,10 +1,10 @@
 {
  "sci": "Turdus smithi",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 145083,
   "name": "Turdus smithi",
-  "observations": 1996,
+  "observations": 2098,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Karoo_thrush",
   "common": "Karoo Thrush"
  },
@@ -26,20 +26,20 @@
    "date": "2020-11-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/173099969/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Dewald du Plessis, some rights reserved (CC BY-NC)",
-   "obs": 103428620,
-   "place": "Mangaung, ZA-FS, ZA",
-   "date": "2007-01-02"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/173000741/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Gigi Laidler, some rights reserved (CC BY-NC)",
    "obs": 103378576,
    "place": "Steenbokkie Private Nature Reserve",
    "date": "2021-11-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/173099969/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dewald du Plessis, some rights reserved (CC BY-NC)",
+   "obs": 103428620,
+   "place": "Mangaung, ZA-FS, ZA",
+   "date": "2007-01-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/658969555/{size}.jpg",
@@ -104,16 +104,16 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/182693083/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Dewald du Plessis, some rights reserved (CC BY-NC), uploaded by Dewald du Plessis",
-   "photo": 182693083
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61504122/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Peter Lupton, some rights reserved (CC BY-NC), uploaded by Peter Lupton",
    "photo": 61504122
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/94449293/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Richard Gill, some rights reserved (CC BY-NC), uploaded by Richard Gill",
+   "photo": 94449293
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/46812214/{size}.jpeg",

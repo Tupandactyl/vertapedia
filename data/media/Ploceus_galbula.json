@@ -1,10 +1,10 @@
 {
  "sci": "Ploceus galbula",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 13785,
   "name": "Ploceus galbula",
-  "observations": 493,
+  "observations": 507,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Rüppell's_weaver",
   "common": "Rüppell's Weaver"
  },
@@ -26,20 +26,12 @@
    "date": "2023-03-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/704889761/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568657919/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Catherine De Castro, some rights reserved (CC BY-NC)",
-   "obs": 385046278,
-   "place": "Auditorium, King Abdullah University Of Science And Technology 23955, Saudi Arabia",
-   "date": "2023-07-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/542666235/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Luca Berardi, some rights reserved (CC BY-NC)",
-   "obs": 301156079,
-   "place": "Bishoftu, Ethiopia",
-   "date": "2025-04-14"
+   "attribution": "(c) Marc Henrion, some rights reserved (CC BY-NC)",
+   "obs": 314826293,
+   "place": "West Arsi, Ethiopia",
+   "date": "2025-09-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/682007987/{size}.jpg",
@@ -50,12 +42,28 @@
    "date": "2020-01-31"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568657919/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/542666235/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Marc Henrion, some rights reserved (CC BY-NC)",
-   "obs": 314826293,
-   "place": "West Arsi, Ethiopia",
-   "date": "2025-09-09"
+   "attribution": "(c) Luca Berardi, some rights reserved (CC BY-NC)",
+   "obs": 301156079,
+   "place": "Bishoftu, Ethiopia",
+   "date": "2025-04-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/316973862/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Irvin Sabastian, some rights reserved (CC BY-NC)",
+   "obs": 181858915,
+   "place": "Dhofar Governorate, Oman",
+   "date": "2022-10-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342921061/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) mimsa, some rights reserved (CC BY-NC)",
+   "obs": 194996169,
+   "place": "Al Qessar Saudi Arabia",
+   "date": "2023-12-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/427296749/{size}.jpeg",
@@ -64,40 +72,41 @@
    "obs": 239883707,
    "place": "Zone 3 (Gabi Rasu), Ethiopia",
    "date": "2024-01-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/157505899/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) dhfischer, some rights reserved (CC BY)",
-   "obs": 58404336,
-   "place": "Sink Hole, Oman",
-   "date": "2013-10-13"
   }
  ],
  "wiki": {
   "title": "Rüppell's weaver",
   "url": "https://en.wikipedia.org/wiki/R%C3%BCppell%27s_weaver",
-  "revision": 1325484811,
+  "revision": 1388095315,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "Rüppell's weaver (Ploceus galbula) is a species of bird in the family Ploceidae, which is native to the northern Afrotropics. The species is named after the German zoologist and explorer Eduard Rüppell (1794–1884)."
+     "Rüppell's weaver (Ploceus galbula) is a species of bird in the family Ploceidae. It is native to East Africa and the southwestern part of the Arabian Peninsula, primarily inhabiting open areas. Their diets consist solely of seeds."
     ]
    },
    {
-    "h": "Range",
+    "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "It is found from Sudan to Somalia and extreme northern Kenya. It is also found in the south-western Arabian Peninsula."
+     "The species was first described in 1840 by Eduard Rüppell. The type locality is \"Modat valley, Eritrea\". The specific name galbula is Latin, meaning 'small yellowish bird', derived from galbina 'small yellow bird', which is a diminutive of galbus 'oriole, yellow'."
     ]
    },
    {
-    "h": "Habitat",
+    "h": "Description",
     "level": 2,
     "paras": [
-     "In the mountains of Degua Tembien in north Ethiopia, it can be observed in bushy and shrubby areas."
+     "Males of the species weigh 20–29 g (0.71–1.02 oz), have 4.7–5.3 cm (1.9–2.1 in) long tails and 7.2–7.5 cm (2.8–3.0 in) long wings, making them slightly larger than females, who weigh 16–21 g (0.56–0.74 oz), have 4.3–4.7 cm (1.7–1.9 in) long tails and 6.8–6.9 cm (2.7–2.7 in) long wings.",
+     "They begin breeding in the second years of their lives, and do not form monagamous couples. They make globular nests, where they lay 2.14 g (0.075 oz) eggs in clutches of 2–3. The average generation length is 3.13 years according a 2024 estimation made by BirdLife International. They are known to be able to live for up to a little more than 8 years.",
+     "Their diets consist solely of seeds."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "Rüppell's weaver is found in far northern Kenya, Somalia, Ethiopia, Eritrea, eastern Sudan, and on the coast of the Arabian Peninsula in Saudi Arabia, Yemen and Oman. It mainly inhabits open areas in savannas, arid plains, wooded grasslands. In the mountains of Degua Tembien in north Ethiopia, it can be observed in bushy and shrubby areas."
     ]
    }
   ]
@@ -106,19 +115,19 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/23127792/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Andrew Cauldwell, some rights reserved (CC BY-NC), uploaded by Andrew Cauldwell",
+   "attribution": "(c) Andrew Cauldwell, alguns direitos reservados (CC BY-NC), carregado por Andrew Cauldwell",
    "photo": 23127792
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/442115219/{size}.jpeg",
    "license": "cc-by",
-   "attribution": "(c) Tommy Andriollo, some rights reserved (CC BY), uploaded by Tommy Andriollo",
+   "attribution": "(c) Tommy Andriollo, alguns direitos reservados (CC BY), carregado por Tommy Andriollo",
    "photo": 442115219
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/230113139/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) sssuresh, some rights reserved (CC BY-NC)",
+   "attribution": "(c) sssuresh, alguns direitos reservados (CC BY-NC)",
    "photo": 230113139
   }
  ]

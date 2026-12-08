@@ -1,10 +1,10 @@
 {
  "sci": "Cercotrichas paena",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 145028,
   "name": "Cercotrichas paena",
-  "observations": 1004,
+  "observations": 1041,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Kalahari_scrub_robin",
   "common": "Kalahari Scrub-Robin"
  },
@@ -50,12 +50,20 @@
    "date": "2019-10-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/216641007/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/305557387/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Andre Harmse, some rights reserved (CC BY-NC)",
-   "obs": 127599681,
-   "place": "Pilanesberg National Park, NW, South Africa",
-   "date": "2022-05-21"
+   "attribution": "(c) Roelof van der Breggen, some rights reserved (CC BY-NC)",
+   "obs": 175801864,
+   "place": "Samaria Road - s339, Boshof, 8340, South Africa",
+   "date": "2022-12-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/571856623/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) o815idiot, some rights reserved (CC BY-NC)",
+   "obs": 316510293,
+   "place": "Oshikoto, Namibia",
+   "date": "2025-09-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/512758249/{size}.jpg",
@@ -64,20 +72,12 @@
    "obs": 285272298,
    "place": "Pilanesberg National Park, South Africa",
    "date": "2011-06-22"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/483138205/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Phillip Nieuwoudt, some rights reserved (CC BY-NC)",
-   "obs": 268765351,
-   "place": "Pilanesberg National Park, South Africa",
-   "date": "2019-12-11"
   }
  ],
  "wiki": {
   "title": "Kalahari scrub robin",
   "url": "https://en.wikipedia.org/wiki/Kalahari_scrub_robin",
-  "revision": 1316070942,
+  "revision": 1382219148,
   "sections": [
    {
     "h": null,
@@ -104,12 +104,6 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/773864/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Alastair Rae, some rights reserved (CC BY-SA)",
-   "photo": 773864
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/229991025/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Andre Harmse, some rights reserved (CC BY-NC), uploaded by Andre Harmse",
@@ -120,6 +114,12 @@
    "license": "cc-by",
    "attribution": "(c) Justin Ponder, some rights reserved (CC BY), uploaded by Justin Ponder",
    "photo": 73111401
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/437862609/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) John Gale, some rights reserved (CC BY-NC), uploaded by John Gale",
+   "photo": 437862609
   }
  ]
 }

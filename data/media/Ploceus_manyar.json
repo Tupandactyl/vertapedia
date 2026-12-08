@@ -1,10 +1,10 @@
 {
  "sci": "Ploceus manyar",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 13790,
   "name": "Ploceus manyar",
-  "observations": 973,
+  "observations": 1005,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Streaked_weaver",
   "common": "Streaked Weaver"
  },
@@ -24,6 +24,14 @@
    "obs": 169136259,
    "place": "9HG2+VWM, Punagaya, Bangkala, Jeneponto Regency, South Sulawesi 92352, Indonesia",
    "date": "2023-05-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/504258903/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) yingbest, some rights reserved (CC BY-NC)",
+   "obs": 280743970,
+   "place": "CF4X+HXR ตำบล ไทรน้อย อำเภอ บางบาล จังหวัดพระนครศรีอยุธยา 13250 ประเทศไทย",
+   "date": "2025-05-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/439629150/{size}.jpg",
@@ -50,41 +58,60 @@
    "date": "2024-03-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/146318470/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/199292689/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) shivaprakash, some rights reserved (CC BY-NC)",
-   "obs": 88663669,
-   "place": "Chandagalu Kere, Mandya Dt",
-   "date": "2019-04-10"
+   "attribution": "(c) moovendankings, some rights reserved (CC BY-NC)",
+   "obs": 117979300,
+   "place": "Tamil Nadu 609107, India",
+   "date": "2022-05-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444264822/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/619551933/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) SP CHOUDHARY, some rights reserved (CC BY-NC)",
-   "obs": 248618034,
-   "place": "Thasrana, Uttar Pradesh, India",
-   "date": "2024-10-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248001728/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Aleksey Levashkin, some rights reserved (CC BY-NC)",
-   "obs": 144499192,
-   "place": "Yala (Ruhuna), Thissamaharama, Hambantota, Sri Lanka",
-   "date": "2022-02-08"
+   "attribution": "(c) Kelly Hu, some rights reserved (CC BY-NC)",
+   "obs": 340450718,
+   "place": "RAC Techo Sen Russey Treb Park",
+   "date": "2026-02-23"
   }
  ],
  "wiki": {
   "title": "Streaked weaver",
   "url": "https://en.wikipedia.org/wiki/Streaked_weaver",
-  "revision": 1315240312,
+  "revision": 1388278907,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The streaked weaver (Ploceus manyar) is a species of weaver bird found in South Asia and South-east Asia in the countries of Bangladesh, Bhutan, Cambodia, China, Egypt, India, Indonesia, Myanmar, Nepal, Pakistan, Singapore, Sri Lanka, Thailand, Vietnam and also introduced in Qatar and United Arab Emirates (UAE). These are not as common as the baya weaver but are similar looking but have streaked underparts.",
-     "They nest in small colonies often in reed beds near water bodies."
+     "The streaked weaver (Ploceus manyar) is a species of bird in the family Ploceidae (the weavers). It is native to South Asia and Southeast Asia, with a range spanning from eastern Pakistan to Indochina and the Indonesian islands of Java, Bali and Bawean. It has also been introduced to Qatar, the United Arab Emirates and the Nile Delta of Egypt. Its diet consists mostly of seeds, with invertebrates supplementing it."
+    ]
+   },
+   {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
+     "The streaked weaver was first described in 1821 by Thomas Horsfield, who assigned it to the genus Fringilla; it was subsequently reassigned to Ploceus. The type locality is Java. The specific name manyar is derived from the Tamil word manja, a name used for various weavers.",
+     "The species is divided into four subspecies:",
+     "P. m. manyar (Horsfield, 1821) – the nominotypical subspecies",
+     "P. m. flaviceps (Lesson, 1831) – type locality: \"Pondichery\"; originally described as its own species in the genus Loxia; flaviceps is from the Latin flavus 'yellow' and -ceps '-capped'",
+     "P. m. peguensis Stuart Baker, 1925 – type locality: \"Pegu\"; peguensis is a toponym derived from Pegu (today known as Bago), Myanmar",
+     "P. m. williamsoni B.P. Hall, 1957 – type locality: \"Samkok, central Siam\"  williamsoni is an eponym honoring Walter James Franklin Williamson"
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "Streaked warblers usually weigh about 17–18 g (0.60–0.63 oz), have about 4–5 cm (1.6–2.0 in) long tails and about 6.5–7 cm (2.6–2.8 in) long wings.",
+     "Their diets consist mostly of seeds, with invertebrates supplementing them."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "The subspecies of the streaked warbler are distributed across South and Southeast Asia, being natively found in Pakistan, Nepal, Bhutan, India, Sri Lanka, Myanmar, China, Vietnam, Cambodia, Thailand, Singapore and Indonesia; P. m manyar is found on the Indonesian islands of Java, Bali and Bawean, P. m williamsoni in Yunnan and Indochina, P. m peguensis in the northern and eastern parts of the Indian subcontinent, Bangladesh and northern Myanmar, and P. m flaviceps in Sri Lanka and the western parts of the Indian subcontinent. The species has also been introduced to Qatar, the United Arab Emirates and the Nile Delta of Egypt.",
+     "It is found in semi-open habitats, living in grass, reedbeds, shrublands and farmlands."
     ]
    }
   ]

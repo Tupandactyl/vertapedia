@@ -1,10 +1,10 @@
 {
  "sci": "Myrmeciza longipes",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 15807,
   "name": "Myrmeciza longipes",
-  "observations": 253,
+  "observations": 264,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-bellied_antbird",
   "common": "White-bellied Antbird"
  },
@@ -34,20 +34,12 @@
    "date": "2022-02-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/50858246/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98021136/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Jim Thompson, some rights reserved (CC BY-NC)",
-   "obs": 32430229,
-   "place": "Colón District, Panama",
-   "date": "2018-03-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/305084015/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Daniel S. Katz, some rights reserved (CC BY)",
-   "obs": 175542126,
-   "place": "Finca La Candelaria, Panama",
-   "date": "2023-06-11"
+   "attribution": "(c) Oswaldo Hernández, some rights reserved (CC BY-NC)",
+   "obs": 61267615,
+   "place": "Duarte,Sucre, Miranda, Venezuela",
+   "date": "2020-09-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/550456077/{size}.jpg",
@@ -58,20 +50,28 @@
    "date": "2025-08-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98021136/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Oswaldo Hernández, some rights reserved (CC BY-NC)",
-   "obs": 61267615,
-   "place": "Duarte,Sucre, Miranda, Venezuela",
-   "date": "2020-09-28"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/679009158/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Juan Antonio Alonso de Juan, some rights reserved (CC BY-NC)",
    "obs": 371628374,
    "place": "El Carbón, Pacho, Cundinamarca, CO",
    "date": "2026-06-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/305084015/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Daniel S. Katz, some rights reserved (CC BY)",
+   "obs": 175542126,
+   "place": "Finca La Candelaria, Panama",
+   "date": "2023-06-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/50858246/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jim Thompson, some rights reserved (CC BY-NC)",
+   "obs": 32430229,
+   "place": "Colón District, Panama",
+   "date": "2018-03-01"
   }
  ],
  "wiki": {

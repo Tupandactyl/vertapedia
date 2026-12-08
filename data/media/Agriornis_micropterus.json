@@ -1,10 +1,10 @@
 {
  "sci": "Agriornis micropterus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 16641,
   "name": "Agriornis micropterus",
-  "observations": 653,
+  "observations": 659,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Grey-bellied_shrike-tyrant",
   "common": "Gray-bellied Shrike-Tyrant"
  },
@@ -26,20 +26,20 @@
    "date": "2025-04-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/425283912/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Quentin Vandemoortele, some rights reserved (CC BY-NC)",
-   "obs": 238848182,
-   "place": "Parque San Martín, Capital, Mendoza, Argentina",
-   "date": "2024-08-27"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/221527739/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) argentas_aves, some rights reserved (CC BY-NC)",
    "obs": 130278139,
    "place": "Roque Sáenz Peña, Rosario, Santa Fe, Argentina",
    "date": "2022-07-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/425283912/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Quentin Vandemoortele, some rights reserved (CC BY-NC)",
+   "obs": 238848182,
+   "place": "Parque San Martín, Capital, Mendoza, Argentina",
+   "date": "2024-08-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/91343866/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Grey-bellied shrike-tyrant",
   "url": "https://en.wikipedia.org/wiki/Grey-bellied_shrike-tyrant",
-  "revision": 1315093207,
+  "revision": 1379734127,
   "sections": [
    {
     "h": null,

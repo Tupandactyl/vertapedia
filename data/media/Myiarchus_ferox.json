@@ -1,14 +1,22 @@
 {
  "sci": "Myiarchus ferox",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 16006,
   "name": "Myiarchus ferox",
-  "observations": 2538,
+  "observations": 2668,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Short-crested_flycatcher",
   "common": "Short-crested Flycatcher"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/630743874/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) uzun, some rights reserved (CC BY-NC)",
+   "obs": 346054772,
+   "place": "X86M+PHP 150155, Puerto Misahuallí, Ecuador",
+   "date": "2026-03-24"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26920999/{size}.jpeg",
    "license": "cc-by-nc",
@@ -16,14 +24,6 @@
    "obs": 17667258,
    "place": "Poconé, Mato Grosso, Brazil",
    "date": "2018-09-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4413398/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Phil Kahler, some rights reserved (CC BY-NC)",
-   "obs": 3783086,
-   "place": "Explornapo Lodge, Sucusari, Peru",
-   "date": "2016-07-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/442714967/{size}.jpg",
@@ -34,12 +34,12 @@
    "date": "2024-10-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/630743874/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4413398/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) uzun, some rights reserved (CC BY-NC)",
-   "obs": 346054772,
-   "place": "X86M+PHP 150155, Puerto Misahuallí, Ecuador",
-   "date": "2026-03-24"
+   "attribution": "(c) Phil Kahler, some rights reserved (CC BY-NC)",
+   "obs": 3783086,
+   "place": "Explornapo Lodge, Sucusari, Peru",
+   "date": "2016-07-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3816851/{size}.JPG",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Short-crested flycatcher",
   "url": "https://en.wikipedia.org/wiki/Short-crested_flycatcher",
-  "revision": 1354835295,
+  "revision": 1380748001,
   "sections": [
    {
     "h": null,

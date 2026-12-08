@@ -1,10 +1,10 @@
 {
  "sci": "Cranioleuca albicapilla",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 11251,
   "name": "Cranioleuca albicapilla",
-  "observations": 102,
+  "observations": 107,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Creamy-crested_spinetail",
   "common": "Creamy-crested Spinetail"
  },
@@ -26,20 +26,20 @@
    "date": "2020-12-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/536352816/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Mathieu Sannier, some rights reserved (CC BY-NC)",
-   "obs": 297798603,
-   "place": "Sacsayhuamán, Pérou",
-   "date": "2025-07-13"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/558262720/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) David F. Belmonte, some rights reserved (CC BY)",
    "obs": 309375206,
    "place": "San Isidro de Acobamba--Borde de carretera, Tayacaja, Perú",
    "date": "2025-08-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/536352816/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Mathieu Sannier, some rights reserved (CC BY-NC)",
+   "obs": 297798603,
+   "place": "Sacsayhuamán, Pérou",
+   "date": "2025-07-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/563738855/{size}.jpg",
@@ -50,12 +50,12 @@
    "date": "2025-08-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/714313163/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/616051739/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC)",
-   "obs": 389932962,
-   "place": "Urubamba Province, Peru",
-   "date": "2010-09-20"
+   "attribution": "(c) Sheldon Logan, some rights reserved (CC BY-NC)",
+   "obs": 338769153,
+   "place": "Cusco, Peru",
+   "date": "2026-02-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/476737377/{size}.jpg",
@@ -66,18 +66,18 @@
    "date": "2025-01-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/616051739/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/714313163/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Sheldon Logan, some rights reserved (CC BY-NC)",
-   "obs": 338769153,
-   "place": "Cusco, Peru",
-   "date": "2026-02-15"
+   "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC)",
+   "obs": 389932962,
+   "place": "Urubamba Province, Peru",
+   "date": "2010-09-20"
   }
  ],
  "wiki": {
   "title": "Creamy-crested spinetail",
   "url": "https://en.wikipedia.org/wiki/Creamy-crested_spinetail",
-  "revision": 1355307444,
+  "revision": 1379257742,
   "sections": [
    {
     "h": null,
@@ -151,22 +151,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9540678/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Cláudio Dias Timm, some rights reserved (CC BY-NC-SA)",
-   "photo": 9540678
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112655376/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) David F. Belmonte, some rights reserved (CC BY), uploaded by David F. Belmonte",
    "photo": 112655376
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/106427513/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA), uploaded by Thibaud Aronson",
-   "photo": 106427513
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/738603438/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Don Marsille, some rights reserved (CC BY-NC), uploaded by Don Marsille",
+   "photo": 738603438
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9540678/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Cláudio Dias Timm, some rights reserved (CC BY-NC-SA)",
+   "photo": 9540678
   }
  ]
 }

@@ -1,14 +1,22 @@
 {
  "sci": "Thamnophilus schistaceus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 15773,
   "name": "Thamnophilus schistaceus",
-  "observations": 172,
+  "observations": 178,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Plain-winged_antshrike",
   "common": "Plain-winged Antshrike"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767638649/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nick Volpe, some rights reserved (CC BY-NC)",
+   "obs": 416792594,
+   "place": "Pillcopata 08145, Peru",
+   "date": "2026-09-12"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60279725/{size}.jpg",
    "license": "cc-by-nc",
@@ -34,6 +42,14 @@
    "date": "2022-09-25"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/389521476/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jessica Wu, some rights reserved (CC BY-NC)",
+   "obs": 220032647,
+   "place": "Orito, Orito, Departamemnto del Putumayo, CO",
+   "date": "2022-08-04"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32032712/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Simon Kiacz, some rights reserved (CC BY-NC)",
@@ -50,34 +66,18 @@
    "date": "2018-03-31"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/389521476/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jessica Wu, some rights reserved (CC BY-NC)",
-   "obs": 220032647,
-   "place": "Orito, Orito, Departamemnto del Putumayo, CO",
-   "date": "2022-08-04"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/603375542/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Stephen John Davies, some rights reserved (CC BY-NC)",
    "obs": 332476090,
    "place": "Orito, Putumayo, Colombia",
    "date": "2025-10-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/79938754/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
-   "obs": 50353498,
-   "place": "PNYC - El Paujil",
-   "date": "2020-02-19"
   }
  ],
  "wiki": {
   "title": "Plain-winged antshrike",
   "url": "https://en.wikipedia.org/wiki/Plain-winged_antshrike",
-  "revision": 1315030622,
+  "revision": 1389040992,
   "sections": [
    {
     "h": null,
@@ -90,7 +90,7 @@
     "h": "Taxonomy and systematics",
     "level": 2,
     "paras": [
-     "The plain-winged antshrike has three subspecies, the nominate T. s. schistaceus (D'Orbigny, 1837), T. s. capitalis (Sclater, PL, 1858), and T. s. heterogynus (Hellmayr, 1907). Some authors have suggested that T. s. heterogynus might deserve full species status. The plain-winged antshrike and the mouse-colored antshrike (T. murinus) are sister species."
+     "The plain-winged antshrike has three subspecies, the nominate T. s. schistaceus (d'Orbigny, 1838), T. s. capitalis (Sclater, PL, 1858), and T. s. heterogynus (Hellmayr, 1907). Some authors have suggested that T. s. heterogynus might deserve full species status. The plain-winged antshrike and the mouse-colored antshrike (T. murinus) are sister species."
     ]
    },
    {

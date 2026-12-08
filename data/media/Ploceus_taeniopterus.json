@@ -1,10 +1,10 @@
 {
  "sci": "Ploceus taeniopterus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 13839,
   "name": "Ploceus taeniopterus",
-  "observations": 70,
+  "observations": 71,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Northern_masked_weaver",
   "common": "Northern Masked-Weaver"
  },
@@ -26,6 +26,14 @@
    "date": "2012-12-28"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/752357894/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Luis Thiem, some rights reserved (CC BY-NC)",
+   "obs": 409215361,
+   "place": "North Horr, Kenia",
+   "date": "2026-10-01"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/21708705/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Mathias D'haen, some rights reserved (CC BY-NC)",
@@ -42,12 +50,12 @@
    "date": "2012-11-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/73361741/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/664693776/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
-   "obs": 46257090,
-   "place": "Kabartonjo, Kenya",
-   "date": "2011-11-01"
+   "attribution": "(c) emeadows, some rights reserved (CC BY-NC)",
+   "obs": 364126944,
+   "place": "Lake Baringo, Kenya",
+   "date": "2026-03-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604054458/{size}.jpg",
@@ -58,20 +66,12 @@
    "date": "2025-10-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/664693776/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/73361741/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) emeadows, some rights reserved (CC BY-NC)",
-   "obs": 364126944,
-   "place": "Lake Baringo, Kenya",
-   "date": "2026-03-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26222485/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Mathias D'haen, some rights reserved (CC BY-NC)",
-   "obs": 17283801,
-   "place": "Nagero, Democratic Republic of the Congo",
-   "date": "2018-10-07"
+   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
+   "obs": 46257090,
+   "place": "Kabartonjo, Kenya",
+   "date": "2011-11-01"
   }
  ],
  "wiki": {
@@ -93,19 +93,19 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458102620/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Jens Thalund, some rights reserved (CC BY-NC), uploaded by Jens Thalund",
+   "attribution": "(c) Jens Thalund, alguns direitos reservados (CC BY-NC), carregado por Jens Thalund",
    "photo": 458102620
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/415315232/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Curtis Dowhaniuk, some rights reserved (CC BY-NC), uploaded by Curtis Dowhaniuk",
+   "attribution": "(c) Curtis Dowhaniuk, alguns direitos reservados (CC BY-NC), carregado por Curtis Dowhaniuk",
    "photo": 415315232
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1098537/{size}.jpg",
    "license": "cc-by-nc-sa",
-   "attribution": "(c) michaelandhelencox, some rights reserved (CC BY-NC-SA)",
+   "attribution": "(c) michaelandhelencox, alguns direitos reservados (CC BY-NC-SA)",
    "photo": 1098537
   }
  ]

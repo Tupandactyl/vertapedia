@@ -1,10 +1,10 @@
 {
  "sci": "Hylopezus whittakeri",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 201094,
   "name": "Hylopezus whittakeri",
-  "observations": 17,
+  "observations": 18,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Alta_Floresta_antpitta",
   "common": "Alta Floresta Antpitta"
  },
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Alta Floresta antpitta",
   "url": "https://en.wikipedia.org/wiki/Alta_Floresta_antpitta",
-  "revision": 1313945104,
+  "revision": 1389812996,
   "sections": [
    {
     "h": null,
@@ -150,5 +150,18 @@
    }
   ]
  },
- "curated": []
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/287673253/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) KENNEDY BORGES, some rights reserved (CC BY-NC), uploaded by KENNEDY BORGES",
+   "photo": 287673253
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598628988/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Miguel, some rights reserved (CC BY-SA), uploaded by Miguel",
+   "photo": 598628988
+  }
+ ]
 }

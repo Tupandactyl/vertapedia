@@ -1,10 +1,10 @@
 {
  "sci": "Turdoides hindei",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 15078,
   "name": "Turdoides hindei",
-  "observations": 20,
+  "observations": 23,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Hinde's_babbler",
   "common": "Hinde's Pied-Babbler"
  },
@@ -50,6 +50,14 @@
    "date": "2025-01-28"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/752973919/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC)",
+   "obs": 409515787,
+   "place": "Kenya",
+   "date": "2026-09-16"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/104316809/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Gabriel CAUCANAS, some rights reserved (CC BY-NC)",
@@ -64,20 +72,12 @@
    "obs": 329610042,
    "place": "Kenya",
    "date": "2025-11-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363169121/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Frédéric Bacuez, some rights reserved (CC BY-NC)",
-   "obs": 205394353,
-   "place": "Kenya",
-   "date": "2023-06-27"
   }
  ],
  "wiki": {
   "title": "Hinde's babbler",
   "url": "https://en.wikipedia.org/wiki/Hinde%27s_babbler",
-  "revision": 1344425407,
+  "revision": 1385825684,
   "sections": [
    {
     "h": null,
@@ -90,22 +90,22 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597513306/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) muthengimbuvi, algunos derechos reservados (CC BY-NC)",
+   "photo": 597513306
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/740998335/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Carlo, algunos derechos reservados (CC BY-NC), subido por Carlo",
+   "photo": 740998335
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/74720257/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC), uploaded by Nik Borrow",
+   "attribution": "(c) Nik Borrow, algunos derechos reservados (CC BY-NC), subido por Nik Borrow",
    "photo": 74720257
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1796652/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Peter Steward, some rights reserved (CC BY-NC)",
-   "photo": 1796652
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1796653/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Francesco Veronesi, some rights reserved (CC BY-NC-SA)",
-   "photo": 1796653
   }
  ]
 }

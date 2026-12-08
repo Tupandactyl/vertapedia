@@ -1,10 +1,10 @@
 {
  "sci": "Thryomanes bewickii",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 7576,
   "name": "Thryomanes bewickii",
-  "observations": 54134,
+  "observations": 55401,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Bewick's_wren",
   "common": "Bewick's Wren"
  },
@@ -34,6 +34,14 @@
    "date": "2017-12-08"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/759068070/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 412515811,
+   "place": "King County, US-WA, US",
+   "date": "2026-11-02"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/118344129/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) paulzc, some rights reserved (CC BY-NC)",
@@ -50,14 +58,6 @@
    "date": "2026-02-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/282708873/{size}.png",
-   "license": "cc-by-nc",
-   "attribution": "(c) Emily Banno, some rights reserved (CC BY-NC)",
-   "obs": 163452810,
-   "place": "Los Angeles County, US-CA, US",
-   "date": "2021-05-20"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/171796934/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Kathleen L. Ryan, some rights reserved (CC BY-NC)",
@@ -66,18 +66,18 @@
    "date": "2021-12-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246123472/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/282708873/{size}.png",
    "license": "cc-by-nc",
-   "attribution": "(c) Michael MacCaskey, some rights reserved (CC BY-NC)",
-   "obs": 143507083,
-   "place": "Rio Rico Southeast, Rio Rico, AZ, USA",
-   "date": "2022-11-29"
+   "attribution": "(c) Emily Banno, some rights reserved (CC BY-NC)",
+   "obs": 163452810,
+   "place": "Los Angeles County, US-CA, US",
+   "date": "2021-05-20"
   }
  ],
  "wiki": {
   "title": "Bewick's wren",
   "url": "https://en.wikipedia.org/wiki/Bewick%27s_wren",
-  "revision": 1361144398,
+  "revision": 1380705961,
   "sections": [
    {
     "h": null,

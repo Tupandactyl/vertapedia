@@ -1,10 +1,10 @@
 {
  "sci": "Leptasthenura platensis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 11688,
   "name": "Leptasthenura platensis",
-  "observations": 905,
+  "observations": 942,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Tufted_tit-spinetail",
   "common": "Tufted Tit-Spinetail"
  },
@@ -42,6 +42,14 @@
    "date": "2016-01-05"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/680033487/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Agustin Aga, some rights reserved (CC BY)",
+   "obs": 372159194,
+   "place": "Reserva Ecológica Costanera Norte, Buenos Aires, CABA, AR",
+   "date": "2026-06-15"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/293281109/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Agustina Medina, some rights reserved (CC BY)",
@@ -64,20 +72,12 @@
    "obs": 153398199,
    "place": "Calle 10 y 49, 20002, 20002 Balneario Buenos Aires, Departamento de Maldonado, Uruguay",
    "date": "2023-04-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1813430/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Nicolas Olejnik, some rights reserved (CC BY)",
-   "obs": 1462491,
-   "place": "Taninga, Cordoba",
-   "date": "2012-07-09"
   }
  ],
  "wiki": {
   "title": "Tufted tit-spinetail",
   "url": "https://en.wikipedia.org/wiki/Tufted_tit-spinetail",
-  "revision": 1355308007,
+  "revision": 1384086424,
   "sections": [
    {
     "h": null,
@@ -97,7 +97,7 @@
     "h": "Description",
     "level": 2,
     "paras": [
-     "The tufted tit-spinetail is 15 to 17 cm (5.9 to 6.7 in) long and weighs 10 to 12 g (0.35 to 0.42 oz). It is a small, slender, long-tailed furnariid with a short crest and a short bill. The sexes have the same plumage. Adults have a thin pale supercilium on an otherwise dull grayish brown face. Their crown and crest are dark brown with paler streaks, their back and rump dull grayish brown, and their uppertail coverts a paler grayish brown with a tawny tinge. Their wings are mostly grayish brown with some paler feather edges and tips. Their tail is mostly dark fuscous with some dull rufous at the ends of the outermost feathers; it is graduated and the feathers narrow at the tips giving a spiny appearance. Their throat and upper breast are whitish with faint brownish markings; the rest of their underparts are pale grayish brown with slightly darker flanks and undertail coverts. Their iris is brown, their bill black with a pale base to the mandible, and their legs and feet dark olive-green. Juveniles do not have a crest; they have a less distinctly marked crown and breast than adults and rounded tail feathers."
+     "The tufted tit-spinetail is 15 to 17 cm (5.9 to 6.7 in) long and weighs 10 to 12 g (0.35 to 0.42 oz). It is a small, slender, long-tailed furnariid with a short crest and a short bill. The sexes have the same plumage. Adults have a thin pale supercilium on an otherwise dull grayish-brown face. Their crown and crest are dark brown with paler streaks, their back and rump are dull grayish brown, and their uppertail coverts a paler grayish brown with a tawny tinge. Their wings are mostly grayish brown with some paler feather edges and tips. Their tail is mostly dark and fuscous with some dull rufous at the ends of the outermost feathers; it is graduated, and the feathers narrow at the tips, giving a spiny appearance. Their throat and upper breast are whitish with faint brownish markings; the rest of their underparts are pale grayish brown with slightly darker flanks and undertail coverts. Their iris is brown, their bill black with a pale base to the mandible, and their legs and feet dark olive-green. Juveniles do not have a crest; they have a less distinctly marked crown and breast than adults and rounded tail feathers."
     ]
    },
    {
@@ -130,21 +130,21 @@
     "h": "Breeding",
     "level": 3,
     "paras": [
-     "The tufted tit-spinetail breeds in the austral spring and summer. It is thought to be monogamous. It builds a cup nest of twigs, grass, feathers, and hair in a cavity. It uses natural cavities, woodpecker holes, and the previous season's nests of other furnariids including the \"mud ovens\" of horneros. The clutch size is two to four eggs and occasionally up to six. The incubation period is about 14 to 15 days and fledging occurs about 15 or 16 days after hatch. Both parents provision the young."
+     "The tufted tit-spinetail breeds in the austral spring and summer. It is thought to be monogamous. It builds a cup nest of twigs, grass, feathers, and hair in a cavity. It uses natural cavities, woodpecker holes, and the previous season's nests of other furnariids including the \"mud ovens\" of horneros. The clutch size is two to four eggs and occasionally up to six. The incubation period is about 14 to 15 days and fledging occurs about 15 or 16 days after hatching. Both parents provision the young."
     ]
    },
    {
     "h": "Vocalization",
     "level": 3,
     "paras": [
-     "The tufted tit-spinetail's song is \"an accelerating, descending trill introduced by distinct sharp notes, 'tsi, tsirrrrr' \". Its most common call is \"a series of short notes followed by sharp trill, e.g. 'pit-pit-pit … prrr' \". The call is also described as \"tswee tswee tswee tittle-tit ending in a rattle\"."
+     "The tufted tit-spinetail's song is \"an accelerating, descending trill introduced by distinct sharp notes, 'tsi, tsirrrrr' \". Its most common call is \"a series of short notes followed by a sharp trill, e.g. 'pit-pit-pit … prrr' \". The call is also described as \"tswee tswee tswee tittle-tit ending in a rattle\"."
     ]
    },
    {
     "h": "Status",
     "level": 2,
     "paras": [
-     "The IUCN has assessed the tufted tit-spinetail as being of Least Concern. It has a very large range, and though its population size is not known it is believed to be stable. No immediate threats have been identified. It is considered common in much of its range, though its status in Paraguay \"requires further investigation\"."
+     "The IUCN has assessed the tufted tit-spinetail as being of Least Concern. It has a very large range, and though its population size is not known, it is believed to be stable. No immediate threats have been identified. It is considered common in much of its range, though its status in Paraguay \"requires further investigation\"."
     ]
    }
   ]

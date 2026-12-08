@@ -1,22 +1,14 @@
 {
  "sci": "Upucerthia dumetaria",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 11484,
   "name": "Upucerthia dumetaria",
-  "observations": 648,
+  "observations": 677,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Scale-throated_earthcreeper",
   "common": "Scale-throated Earthcreeper"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179046044/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Francisco Riquelme Tapia, some rights reserved (CC BY-NC)",
-   "obs": 106568253,
-   "place": "Freirina, Atacama, Chile",
-   "date": "2022-02-08"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599002255/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 330344284,
    "place": "Lago Argentino Department, Santa Cruz Province, Argentina",
    "date": "2025-11-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179046044/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Francisco Riquelme Tapia, some rights reserved (CC BY-NC)",
+   "obs": 106568253,
+   "place": "Freirina, Atacama, Chile",
+   "date": "2022-02-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/71484371/{size}.jpeg",
@@ -34,20 +34,20 @@
    "date": "2020-05-06"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/615857512/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Tomás Tamagno, some rights reserved (CC BY)",
+   "obs": 338631947,
+   "place": "Lago Buenos Aires, Santa Cruz, Argentina",
+   "date": "2026-01-28"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/197358250/{size}.jpg",
    "license": "cc0",
    "attribution": "no rights reserved",
    "obs": 116895715,
    "place": "Corpen Aike, Santa Cruz, Argentina",
    "date": "2020-01-08"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/229286162/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Francisco Riquelme Tapia, some rights reserved (CC BY-NC)",
-   "obs": 134510348,
-   "place": "Coquimbo, Chile",
-   "date": "2022-08-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/87816542/{size}.jpg",
@@ -58,26 +58,26 @@
    "date": "2016-05-02"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/229286162/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Francisco Riquelme Tapia, some rights reserved (CC BY-NC)",
+   "obs": 134510348,
+   "place": "Coquimbo, Chile",
+   "date": "2022-08-13"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/17824607/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Michelle Delaloye, some rights reserved (CC BY-NC)",
    "obs": 12372201,
    "place": "Chos Malal, Neuquén, Argentina",
    "date": "2017-02-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/392644631/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 221708788,
-   "place": "La Capital, AR-SF, AR",
-   "date": "2024-06-09"
   }
  ],
  "wiki": {
   "title": "Scale-throated earthcreeper",
   "url": "https://en.wikipedia.org/wiki/Scale-throated_earthcreeper",
-  "revision": 1355308742,
+  "revision": 1379699347,
   "sections": [
    {
     "h": null,

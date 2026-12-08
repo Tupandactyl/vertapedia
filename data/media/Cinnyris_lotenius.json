@@ -1,10 +1,10 @@
 {
  "sci": "Cinnyris lotenius",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 145203,
   "name": "Cinnyris lotenius",
-  "observations": 2093,
+  "observations": 2152,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Loten's_sunbird",
   "common": "Loten's Sunbird"
  },
@@ -20,7 +20,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/187546704/{size}.jpeg",
    "license": "cc-by",
-   "attribution": "(c) sunnyjosef, some rights reserved (CC BY)",
+   "attribution": "(c) Sunny Joseph, some rights reserved (CC BY)",
    "obs": 111120937,
    "place": "Chengamanad, Kerala, India",
    "date": "2022-04-11"
@@ -36,7 +36,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/532203432/{size}.jpg",
    "license": "cc-by",
-   "attribution": "(c) sunnyjosef, some rights reserved (CC BY)",
+   "attribution": "(c) Sunny Joseph, some rights reserved (CC BY)",
    "obs": 295618589,
    "place": "Chengamanad, Kerala, India",
    "date": "2025-07-01"
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Loten's sunbird",
   "url": "https://en.wikipedia.org/wiki/Loten%27s_sunbird",
-  "revision": 1314963531,
+  "revision": 1387716785,
   "sections": [
    {
     "h": null,
@@ -126,6 +126,12 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/698898291/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Abhishek Nair, some rights reserved (CC BY-NC), uploaded by Abhishek Nair",
+   "photo": 698898291
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/89004403/{size}.jpeg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) VarmaX, some rights reserved (CC BY-NC-SA), uploaded by VarmaX",
@@ -136,12 +142,6 @@
    "license": "cc-by",
    "attribution": "(c) Sandeep, some rights reserved (CC BY)",
    "photo": 69907
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/89003967/{size}.jpeg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) VarmaX, some rights reserved (CC BY-NC-SA), uploaded by VarmaX",
-   "photo": 89003967
   }
  ]
 }

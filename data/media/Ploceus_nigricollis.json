@@ -1,10 +1,10 @@
 {
  "sci": "Ploceus nigricollis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 13825,
   "name": "Ploceus nigricollis",
-  "observations": 451,
+  "observations": 470,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black-necked_weaver",
   "common": "Black-necked Weaver"
  },
@@ -16,6 +16,22 @@
    "obs": 100021759,
    "place": "Babati Rural, Tanzania",
    "date": "2021-10-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/283757941/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jonathan Walz, some rights reserved (CC BY-NC)",
+   "obs": 164025470,
+   "place": "Babati Rural, Tanzania",
+   "date": "2023-05-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/571499895/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) wicus leeuwner, some rights reserved (CC BY-NC)",
+   "obs": 316324224,
+   "place": "Kanungu, Uganda",
+   "date": "2025-09-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/132958543/{size}.jpeg",
@@ -50,34 +66,18 @@
    "date": "2024-09-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/283757941/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/185649379/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Jonathan Walz, some rights reserved (CC BY-NC)",
-   "obs": 164025470,
-   "place": "Babati Rural, Tanzania",
-   "date": "2023-05-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/571499895/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) wicus leeuwner, some rights reserved (CC BY-NC)",
-   "obs": 316324224,
-   "place": "Kanungu, Uganda",
-   "date": "2025-09-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/82518088/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Joni Overbosch, some rights reserved (CC BY-NC)",
-   "obs": 51922256,
-   "place": "Unnamed Road, Kenya",
-   "date": "2020-01-27"
+   "attribution": "(c) Marc Henrion, some rights reserved (CC BY-NC)",
+   "obs": 110085488,
+   "place": "Kamwenge, Uganda",
+   "date": "2022-03-28"
   }
  ],
  "wiki": {
   "title": "Black-necked weaver",
   "url": "https://en.wikipedia.org/wiki/Black-necked_weaver",
-  "revision": 1313951001,
+  "revision": 1386256665,
   "sections": [
    {
     "h": null,
@@ -107,9 +107,8 @@
     "h": "Description",
     "level": 2,
     "paras": [
-     "The black-necked weaver is a stocky 16 cm bird with a strong conical bill. The adult male of the northern race has olive upper-parts and wings, and yellow underparts and head. It has a black eye-mask and bib, and a pale yellow iris. The non-breeding male has a yellow head with an olive crown, grey upper-parts and whitish. The wings remain yellow and black.",
-     "The adult female also has olive upper-parts and wings, and yellow underparts and head. It has a black eyemask but no bib.",
-     "The southern race found from Nigeria eastwards has a quite different appearance, with almost black upper-parts and tail.",
+     "The black-necked weaver is a stocky 16 cm bird with a strong conical bill. The adult male has black upper-parts and wings and tail, and yellow underparts and mostly yellow head. It has a black eye-mask, nape, and bib, and a reddish iris.",
+     "The adult female also has black upper-parts and wings, and yellow underparts. It has a black eye-line, a yellow throat with no black bib, and a black crown instead of the male's yellow.",
      "The black-necked weaver feeds on insects and vegetable matter. The calls of this bird include a wheezing dew-dew-twee ."
     ]
    },

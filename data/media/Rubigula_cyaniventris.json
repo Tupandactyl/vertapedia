@@ -1,10 +1,10 @@
 {
  "sci": "Rubigula cyaniventris",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 793162,
   "name": "Rubigula cyaniventris",
-  "observations": 401,
+  "observations": 416,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Grey-bellied_bulbul",
   "common": "Gray-bellied Bulbul"
  },
@@ -18,28 +18,12 @@
    "date": "2019-06-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10152436/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Cheongweei Gan, some rights reserved (CC BY-NC)",
-   "obs": 7736284,
-   "place": "Johor, MY",
-   "date": "2017-08-28"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/569837951/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Thanyarat Sukruan, some rights reserved (CC BY-NC)",
    "obs": 315442070,
    "place": null,
    "date": "2025-08-31"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568105107/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) 羅益旻, some rights reserved (CC BY-NC)",
-   "obs": 314535303,
-   "place": "Malaysia",
-   "date": "2025-09-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/625965722/{size}.jpg",
@@ -50,12 +34,28 @@
    "date": "2026-03-17"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/614247321/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Alexander Naumov, some rights reserved (CC BY-NC)",
+   "obs": 337843193,
+   "place": "Thailand",
+   "date": "2026-01-11"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/667510731/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) cirolana, some rights reserved (CC BY-NC)",
    "obs": 365598562,
    "place": "Malaysia",
    "date": "2026-05-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/232760117/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Andrew Pierce, some rights reserved (CC BY-NC)",
+   "obs": 136386472,
+   "place": "Chumphon, TH",
+   "date": "2019-10-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/552968046/{size}.jpg",
@@ -66,24 +66,24 @@
    "date": "2025-08-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/614247321/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Alexander Naumov, some rights reserved (CC BY-NC)",
-   "obs": 337843193,
-   "place": "Thailand",
-   "date": "2026-01-11"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/366366056/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) lunarjade, some rights reserved (CC BY)",
+   "obs": 207139971,
+   "place": "Malaysia",
+   "date": "2024-03-24"
   }
  ],
  "wiki": {
   "title": "Grey-bellied bulbul",
   "url": "https://en.wikipedia.org/wiki/Grey-bellied_bulbul",
-  "revision": 1315080252,
+  "revision": 1385809031,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The grey-bellied bulbul (Ixodia cyaniventris) is a species of songbird in the bulbul family.",
+     "The grey-bellied bulbul (Rubigula cyaniventris) is a species of songbird in the bulbul family.",
      "It is found on the Malay Peninsula, Sumatra and Borneo.",
      "Its natural habitat is subtropical or tropical moist lowland forests.",
      "It is threatened by habitat loss."
@@ -93,16 +93,16 @@
     "h": "Taxonomy and systematics",
     "level": 2,
     "paras": [
-     "This species was previously placed in the large bulbul genus Pycnonotus, which was found to be polyphyletic in molecular phylogenetic studies, resulting in three species, including the grey-bellied bulbul, being moved to Ixodia.  Some authorities use Ixidia for the genus name because Ixodia was thought to be  preoccupied."
+     "This species was previously placed in the large bulbul genus Pycnonotus, which was found to be polyphyletic in molecular phylogenetic studies, resulting in three species, including the grey-bellied bulbul, being moved to Ixodia.  In 2025 AviList merged Ixodia into a more broadly defined Rubigula."
     ]
    },
    {
     "h": "Subspecies",
     "level": 3,
     "paras": [
-     "Two subspecies are recognized:",
-     "I. c. cyaniventris - Blyth, 1842: Found on the Malay Peninsula and Sumatra",
-     "I. c. paroticalis - (Sharpe, 1878): Originally described as a separate species. Found on Borneo"
+     "Two subspecies are recognised:",
+     "R. c. cyaniventris (Blyth, 1842) – southern Myanmar to Thailand, Malayan Peninsula, Sumatra, and Sipura Island",
+     "R. c. paroticalis (Sharpe, 1878) – Borneo"
     ]
    }
   ]

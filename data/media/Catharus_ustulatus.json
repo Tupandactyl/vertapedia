@@ -1,10 +1,10 @@
 {
  "sci": "Catharus ustulatus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 12878,
   "name": "Catharus ustulatus",
-  "observations": 39211,
+  "observations": 40173,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Swainson's_thrush",
   "common": "Swainson's Thrush"
  },
@@ -26,20 +26,20 @@
    "date": "2022-05-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/576916711/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) seabirder, some rights reserved (CC BY-NC)",
-   "obs": 319169058,
-   "place": "Malin More, Radhairc Na Mhuirlin, Co. Donegal, Ireland",
-   "date": "2025-10-06"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/230705588/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Hank, some rights reserved (CC BY-NC)",
    "obs": 135278946,
    "place": "Hockessin, DE, USA",
    "date": "2022-09-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/576916711/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) seabirder, some rights reserved (CC BY-NC)",
+   "obs": 319169058,
+   "place": "Malin More, Radhairc Na Mhuirlin, Co. Donegal, Ireland",
+   "date": "2025-10-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/137845507/{size}.jpeg",
@@ -50,20 +50,20 @@
    "date": "2021-06-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/507114023/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) michaelkalisek, some rights reserved (CC BY-NC)",
-   "obs": 282265904,
-   "place": "Texas, US",
-   "date": "2025-05-12"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/73428141/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) William Van Hemessen, some rights reserved (CC BY-NC)",
    "obs": 46298829,
    "place": "Norfolk County, ON, Canada",
    "date": "2020-05-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/507114023/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) michaelkalisek, some rights reserved (CC BY-NC)",
+   "obs": 282265904,
+   "place": "Texas, US",
+   "date": "2025-05-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346472548/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Swainson's thrush",
   "url": "https://en.wikipedia.org/wiki/Swainson%27s_thrush",
-  "revision": 1377721162,
+  "revision": 1384979640,
   "sections": [
    {
     "h": null,
@@ -111,7 +111,8 @@
     "h": "Threats",
     "level": 2,
     "paras": [
-     "This species may be displaced by the hermit thrush where their ranges overlap. Possibly, the latter species adapts more readily to human encroachment upon its habitat. At least in the winter quarters, Swainson's thrush tends to keep away from areas of human construction and other activity."
+     "Though it is a species of \"least concern\" by the IUCN, the Swainson's thrush's population has decreased by about 38% between 1966 and 2014. This species is negatively impacted by habitat loss, climate change, and window collisions.",
+     "Moreover, this species may be displaced by the hermit thrush where their ranges overlap. Possibly, the latter species adapts more readily to human encroachment upon its habitat. Swainson's thrushes tend to keep away from areas of human construction and other activity, preferring densely vegetated habitat."
     ]
    },
    {

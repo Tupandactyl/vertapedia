@@ -1,6 +1,6 @@
 {
  "sci": "Hippolais languida",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 116919,
   "name": "Hippolais languida",
@@ -18,12 +18,12 @@
    "date": "2017-05-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/422713098/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180340936/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Levente Pribéli, some rights reserved (CC BY-NC)",
-   "obs": 237517762,
-   "place": "Ararat, Armenia",
-   "date": "2017-07-11"
+   "attribution": "(c) Carl Hughes, some rights reserved (CC BY-NC)",
+   "obs": 107248186,
+   "place": null,
+   "date": "2021-04-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/561324398/{size}.jpg",
@@ -34,28 +34,12 @@
    "date": "2025-05-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180340936/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/422713098/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Carl Hughes, some rights reserved (CC BY-NC)",
-   "obs": 107248186,
-   "place": null,
-   "date": "2021-04-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3894803/{size}.JPG",
-   "license": "cc-by",
-   "attribution": "(c) Ani Sarkisyan, some rights reserved (CC BY)",
-   "obs": 3373250,
-   "place": "Ararat, AM",
-   "date": "2016-05-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/121994978/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
-   "obs": 74628343,
-   "place": "Ararat Province, Armenia",
-   "date": "2006-05-21"
+   "attribution": "(c) Levente Pribéli, some rights reserved (CC BY-NC)",
+   "obs": 237517762,
+   "place": "Ararat, Armenia",
+   "date": "2017-07-11"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245322375/{size}.jpg",
@@ -66,28 +50,64 @@
    "date": "2017-08-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/557561221/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/121994978/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Илья Уколов, some rights reserved (CC BY-NC)",
-   "obs": 309008597,
-   "place": "Арарат, Армения",
-   "date": "2013-08-17"
+   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
+   "obs": 74628343,
+   "place": "Ararat Province, Armenia",
+   "date": "2006-05-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3894803/{size}.JPG",
+   "license": "cc-by",
+   "attribution": "(c) Ani Sarkisyan, some rights reserved (CC BY)",
+   "obs": 3373250,
+   "place": "Ararat, AM",
+   "date": "2016-05-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/575425644/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Milad Jamali, some rights reserved (CC BY-NC)",
+   "obs": 318388507,
+   "place": "Chadegan, IR-ES, IR",
+   "date": "2025-05-09"
   }
  ],
  "wiki": {
   "title": "Upcher's warbler",
   "url": "https://en.wikipedia.org/wiki/Upcher%27s_warbler",
-  "revision": 1359674916,
+  "revision": 1389677289,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "Upcher's warbler (Hippolais languida) is an Old World warbler in the tree warbler genus Hippolais. It breeds in an area from Turkey south and east to Pakistan. It is migratory, wintering in eastern Africa, from Eritrea and Somalia south to Tanzania.",
-     "This small passerine bird is a species found in semi-desert habitats, frequenting bushy scrub and thickets of tamarisk. Four or five eggs are laid in a nest in bushes and low trees.",
-     "This is a medium-sized warbler, similar in size to the icterine warbler, with a slightly longer bill and shorter wings and a longer tail. Its frequent tail movement is reminiscent of a Sylvia warbler or a chat. Its rather grey plumage is similar to the olivaceous warbler, but tail movements are diagnostic.",
-     "It feeds on invertebrates. Its song is similar to that of other Hippolais warblers, but distinctive and unmistakable, and entirely different from that of the olivaceous warbler.",
-     "Ehrenberg's original description of this bird was 'rather vague' and it was redescribed by Henry Baker Tristram in 1864, naming it Hippolais upcheri after his friend Henry Morris Upcher. This is the origin of the bird's common name."
+     "Upcher's warbler (Hippolais languida) is a species of tree warbler. It is a migratory species species, spending summers breeding in a range spanning western Turkey to the Pakistan–Iran border region and southern Kazakhstan and winters in East Africa, from the Red Sea coast of Sudan down to Tanzania. They have a preference for trees and tall bushes."
+    ]
+   },
+   {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
+     "Upcher's warbler was first described in 1833 by Wilhelm Hemprich and Christian Ehrenberg, who assigned it to the genus Curruca; it was later moved to its current genus Hippolais. They gave the type locality as \"Syria\". They gave it the specific name languida, taken from Latin, meaning 'weak, pale, listless', remarking that its stature and appearance was close to those of the eastern olivaceous warbler and the great reed warbler, but that it had a more ashen colour (\"magis cinerascens\")."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "Upcher's warblers usually weigh about 10–13 g (0.35–0.46 oz), have tails that are about 6 cm (2.4 in) long and wings that are about 7–7.5 cm (2.8–3.0 in) long.",
+     "They begin to breed around the age of one, building strong, cup-shaped nests on branch forks in trees, laying in them eggs in clutches of 3–5. They build the nests mostly out of grasses, plant stems and soft twigs – often covered with cobwebs — and line them with soft materials, such as fibres, plant down and fur. The species' average generation time is slightly more than 2 years. They are thought to have a maximum life span of about 8.5 years.",
+     "Their diets consist entirely of invertebrates."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "Upcher's warbler a migratory bird that is distributed very widely, having a breeding (summer) range stretching from western Turkey to the Iran–Pakistan border region and southern Kazakhstan and a non-breeding (winter) range covering East Africa, from the Red Sea coast of Sudan down into Tanzania.",
+     "They live in a wide variety of habitats, often being associated with regions of higher elevation, and have a preference for trees and tall bushes."
     ]
    }
   ]

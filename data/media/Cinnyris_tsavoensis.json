@@ -1,10 +1,10 @@
 {
  "sci": "Cinnyris tsavoensis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 145176,
   "name": "Cinnyris tsavoensis",
-  "observations": 31,
+  "observations": 35,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Tsavo_sunbird",
   "common": "Tsavo Sunbird"
  },
@@ -16,6 +16,14 @@
    "obs": 198040426,
    "place": "Central, Kenya",
    "date": "2024-01-31"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/589247019/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) avocat, some rights reserved (CC BY)",
+   "obs": 325446998,
+   "place": "Mwanga, Tanzania",
+   "date": "2025-10-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/432739255/{size}.jpeg",
@@ -32,14 +40,6 @@
    "obs": 105850991,
    "place": "Simanjiro, Tanzania",
    "date": "2019-10-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/589247019/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) avocat, some rights reserved (CC BY)",
-   "obs": 325446998,
-   "place": "Mwanga, Tanzania",
-   "date": "2025-10-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/610345383/{size}.jpg",
@@ -117,7 +117,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/17633495/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Peter Steward, algunos derechos reservados (CC BY-NC)",
+   "attribution": "(c) Peter Steward, some rights reserved (CC BY-NC)",
    "photo": 17633495
   }
  ]

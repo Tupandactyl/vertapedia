@@ -1,14 +1,30 @@
 {
  "sci": "Thamnophilus sticturus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 73495,
   "name": "Thamnophilus sticturus",
-  "observations": 74,
+  "observations": 80,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Bolivian_slaty_antshrike",
   "common": "Bolivian Slaty-Antshrike"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/730115484/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Alan Wight, some rights reserved (CC BY-NC)",
+   "obs": 398032248,
+   "place": "Andrés Ibáñez Province, Bolivia",
+   "date": "2025-10-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/214251298/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) johnmwr1, some rights reserved (CC BY-NC)",
+   "obs": 126282526,
+   "place": "Robore, Bolivia",
+   "date": "2022-07-14"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/673293453/{size}.jpg",
    "license": "cc-by",
@@ -26,20 +42,12 @@
    "date": "2022-06-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/214251298/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/372946740/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) johnmwr1, some rights reserved (CC BY-NC)",
-   "obs": 126282526,
-   "place": "Robore, Bolivia",
-   "date": "2022-07-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/730115484/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Alan Wight, some rights reserved (CC BY-NC)",
-   "obs": 398032248,
-   "place": "Andrés Ibáñez Province, Bolivia",
-   "date": "2025-10-06"
+   "attribution": "(c) luis_alejandro_galvez, some rights reserved (CC BY-NC)",
+   "obs": 210895291,
+   "place": "Camino Buen Retiro-Santa Rosa del Sara, Departamento de Santa Cruz, BO",
+   "date": "2024-04-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/467707870/{size}.jpg",
@@ -50,12 +58,12 @@
    "date": "2024-12-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/372946740/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66447322/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) luis_alejandro_galvez, some rights reserved (CC BY-NC)",
-   "obs": 210895291,
-   "place": "Camino Buen Retiro-Santa Rosa del Sara, Departamento de Santa Cruz, BO",
-   "date": "2024-04-28"
+   "attribution": "(c) Marcelo Calazans, some rights reserved (CC BY-NC)",
+   "obs": 41874783,
+   "place": "Corumbá, MS, Brasil",
+   "date": "2018-12-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/340306094/{size}.jpeg",
@@ -64,14 +72,6 @@
    "obs": 193707941,
    "place": "Andrés Ibáñez Province, Bolivia",
    "date": "2023-11-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66447322/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Marcelo Calazans, some rights reserved (CC BY-NC)",
-   "obs": 41874783,
-   "place": "Corumbá, MS, Brasil",
-   "date": "2018-12-02"
   }
  ],
  "wiki": {
@@ -162,6 +162,12 @@
    "license": "cc-by-sa",
    "attribution": "(c) Hector Bottai, some rights reserved (CC BY-SA)",
    "photo": 56032737
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66447322/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Marcelo Calazans, some rights reserved (CC BY-NC), uploaded by Marcelo Calazans",
+   "photo": 66447322
   }
  ]
 }

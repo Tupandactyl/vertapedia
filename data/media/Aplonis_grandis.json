@@ -1,10 +1,10 @@
 {
  "sci": "Aplonis grandis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 14955,
   "name": "Aplonis grandis",
-  "observations": 20,
+  "observations": 25,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Brown-winged_starling",
   "common": "Brown-winged Starling"
  },
@@ -16,6 +16,14 @@
    "obs": 27794501,
    "place": "Tetepare Island, , Solomon Islands, SB",
    "date": "2019-06-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/750810415/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Oscar Thomas, some rights reserved (CC BY-NC)",
+   "obs": 408448257,
+   "place": "Mount Austen, Solomon Islands",
+   "date": "2025-03-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/156857516/{size}.jpeg",
@@ -64,20 +72,12 @@
    "obs": 155973665,
    "place": "Mount Austen, Solomon Islands",
    "date": "2023-04-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/269651620/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David J Barton, some rights reserved (CC BY-NC)",
-   "obs": 155970383,
-   "place": "Mount Austen, Solomon Islands",
-   "date": "2023-04-01"
   }
  ],
  "wiki": {
   "title": "Brown-winged starling",
   "url": "https://en.wikipedia.org/wiki/Brown-winged_starling",
-  "revision": 1358740550,
+  "revision": 1380703336,
   "sections": [
    {
     "h": null,
@@ -92,19 +92,19 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/269651620/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) David J Barton, some rights reserved (CC BY-NC), uploaded by David J Barton",
+   "attribution": "(c) David J Barton, bazı hakları saklıdır (CC BY-NC), yükleyen: David J Barton",
    "photo": 269651620
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/269651579/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) David J Barton, some rights reserved (CC BY-NC), uploaded by David J Barton",
+   "attribution": "(c) David J Barton, bazı hakları saklıdır (CC BY-NC), yükleyen: David J Barton",
    "photo": 269651579
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/269655034/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) David J Barton, some rights reserved (CC BY-NC), uploaded by David J Barton",
+   "attribution": "(c) David J Barton, bazı hakları saklıdır (CC BY-NC), yükleyen: David J Barton",
    "photo": 269655034
   }
  ]

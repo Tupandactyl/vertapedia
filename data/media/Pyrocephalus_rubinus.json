@@ -1,10 +1,10 @@
 {
  "sci": "Pyrocephalus rubinus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 16447,
   "name": "Pyrocephalus rubinus",
-  "observations": 96120,
+  "observations": 99752,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Vermilion_flycatcher",
   "common": "Vermilion Flycatcher"
  },
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Vermilion flycatcher",
   "url": "https://en.wikipedia.org/wiki/Vermilion_flycatcher",
-  "revision": 1371443918,
+  "revision": 1384866180,
   "sections": [
    {
     "h": null,
@@ -191,22 +191,22 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13441277/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) davy, some rights reserved (CC BY-NC), uploaded by davy",
+   "photo": 13441277
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/735541838/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Matt Blue, some rights reserved (CC BY-NC), uploaded by Matt Blue",
+   "photo": 735541838
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255088514/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) photogo, some rights reserved (CC BY-NC)",
    "photo": 255088514
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/97234766/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) James Bailey, some rights reserved (CC BY-NC), uploaded by James Bailey",
-   "photo": 97234766
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/18709953/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Alexander Viduetsky, some rights reserved (CC BY-NC), uploaded by Alexander Viduetsky",
-   "photo": 18709953
   }
  ]
 }

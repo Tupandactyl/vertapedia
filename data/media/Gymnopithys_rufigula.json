@@ -1,14 +1,22 @@
 {
  "sci": "Gymnopithys rufigula",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 15732,
   "name": "Gymnopithys rufigula",
-  "observations": 33,
+  "observations": 35,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Rufous-throated_antbird",
   "common": "Rufous-throated Antbird"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757108295/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) martin-ed1964, some rights reserved (CC BY-NC)",
+   "obs": 411546511,
+   "place": "JHPJ+79, Wittikamba, Suriname",
+   "date": "2021-08-10"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/468384587/{size}.jpg",
    "license": "cc-by",
@@ -64,20 +72,12 @@
    "obs": 383732857,
    "place": "Rest of Region 8, Potaro-Siparuni, Guyana",
    "date": "2023-11-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354510216/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Alan Wight, some rights reserved (CC BY-NC)",
-   "obs": 200885591,
-   "place": "Zuid, Para, SR",
-   "date": "2024-01-17"
   }
  ],
  "wiki": {
   "title": "Rufous-throated antbird",
   "url": "https://en.wikipedia.org/wiki/Rufous-throated_antbird",
-  "revision": 1315286076,
+  "revision": 1379250561,
   "sections": [
    {
     "h": null,

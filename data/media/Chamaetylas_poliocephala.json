@@ -1,14 +1,22 @@
 {
  "sci": "Chamaetylas poliocephala",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 793244,
   "name": "Chamaetylas poliocephala",
-  "observations": 99,
+  "observations": 105,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Brown-chested_alethe",
   "common": "Brown-chested Alethe"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/230307479/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nick Ramsey, some rights reserved (CC BY-NC)",
+   "obs": 135077273,
+   "place": "Ciudad de la Paz, Equatorial Guinea",
+   "date": "2022-08-16"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/606653082/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,28 +34,20 @@
    "date": "2012-08-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/215126509/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) usavalli, some rights reserved (CC BY-NC)",
-   "obs": 126766103,
-   "place": "Shinyalu, Kenya",
-   "date": "1987-12-15"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/230307479/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nick Ramsey, some rights reserved (CC BY-NC)",
-   "obs": 135077273,
-   "place": "Ciudad de la Paz, Equatorial Guinea",
-   "date": "2022-08-16"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/714986616/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Rosalind Helfand, some rights reserved (CC BY-NC)",
    "obs": 390278508,
    "place": "Lari, KE-KB, KE",
    "date": "2026-08-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/215126509/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) usavalli, some rights reserved (CC BY-NC)",
+   "obs": 126766103,
+   "place": "Shinyalu, Kenya",
+   "date": "1987-12-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/230169548/{size}.jpg",
@@ -58,20 +58,20 @@
    "date": "2022-07-26"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/691415913/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) druidea, some rights reserved (CC BY-NC)",
+   "obs": 378086439,
+   "place": "Kakamega Forest Kenya",
+   "date": "2025-11-10"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/358517054/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Joe Zito, some rights reserved (CC BY-NC)",
    "obs": 202955473,
    "place": "Nairobi, Nairobi, KE",
    "date": "2024-03-18"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/742164200/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Carlo, some rights reserved (CC BY-NC)",
-   "obs": 404158797,
-   "place": "Mt. Kenya Forest, Kenya",
-   "date": "2026-08-13"
   }
  ],
  "wiki": {

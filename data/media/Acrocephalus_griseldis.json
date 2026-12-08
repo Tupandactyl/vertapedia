@@ -1,10 +1,10 @@
 {
  "sci": "Acrocephalus griseldis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 116768,
   "name": "Acrocephalus griseldis",
-  "observations": 30,
+  "observations": 26,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Basra_reed_warbler",
   "common": "Basra Reed Warbler"
  },
@@ -26,20 +26,20 @@
    "date": "2019-09-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11432287/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jeremy Barker, some rights reserved (CC BY-NC)",
-   "obs": 8554837,
-   "place": "Tsavo West, Voi, KE-TT, KE",
-   "date": "2007-12-05"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/171721517/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Lesiamon Leteipa, some rights reserved (CC BY-NC)",
    "obs": 102693062,
    "place": "Kenya",
    "date": "2021-12-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11432287/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jeremy Barker, some rights reserved (CC BY-NC)",
+   "obs": 8554837,
+   "place": "Tsavo West, Voi, KE-TT, KE",
+   "date": "2007-12-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240003268/{size}.jpg",
@@ -66,27 +66,40 @@
    "date": "2015-04-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98674849/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/425840609/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Berkan, some rights reserved (CC BY-NC)",
-   "obs": 61650709,
-   "place": "Turkey",
-   "date": "2018-05-24"
+   "attribution": "(c) Bruno Parisi, some rights reserved (CC BY-NC)",
+   "obs": 239131282,
+   "place": "Makkah, SA",
+   "date": "2024-08-26"
   }
  ],
  "wiki": {
   "title": "Basra reed warbler",
   "url": "https://en.wikipedia.org/wiki/Basra_reed_warbler",
-  "revision": 1351539333,
+  "revision": 1388093550,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The Basra reed warbler (Acrocephalus griseldis) is a \"warbler\" of the genus Acrocephalus. It is a near-endemic breeder in the Tigris–Euphrates river system in southwestern Iran, eastern and southern Iraq, and Kuwait, though it has also recently colonised wetlands in Israel. It breeds in extensive beds of papyrus and reeds. It is easily mistaken for the great reed warbler but is a bit smaller, has whiter underparts and has a narrower, longer and more pointed bill. It is migratory, wintering in East Africa. It is a very rare vagrant in Europe. The call is a gruff chaar, deeper than that of a common reed warbler.",
-     "It is found in aquatic vegetation in or around shallow, fresh or brackish water, still or flowing, mainly in dense reedbeds. It is found in thickets and bushland when migrating or wintering.",
-     "In 2007, the species was discovered as a breeding bird in northern Israel.",
-     "Due to the drainage of the Mesopotamian marshes throughout the 1980s and the 1990s, and the subsequent near destruction of its native habitat, the Basra reed warbler is considered an endangered species."
+     "The Basra reed warbler (Acrocephalus griseldis) is a species of warbler in the family Acrocephalidae. It is a migratory bird, with most of its population breeding in Mesopotamian Marshes and Hawizeh Marshes, in Typha reedbeds, during the summer and wintering in East Africa. It is endangered as a result of habitat loss from marshes being drained."
+    ]
+   },
+   {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
+     "The Basra reed warbler was first described by Gustav Hartlaub in 1891, then under the name Calamoherpe griseldis – Calamoherpe being a junior synonym of Acrocephalus. The type locality is \"Nguru, Kilosa district, Tanganyika\". According to James A. Jobling, the specific name griseldis probably refers to the Griselda of European folklore and literature, a figure renowned for her modesty, patience and obedience. Alternatively, it has been suggested it may be derived from the Latin griseum 'gray', in reference to the species' \"plain fuscous-grey plumage\"."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "The Basra reed warbler's breeding habitat is marshland, primarily the Mesopotamian Marshes and to a lesser extent in the Hawizeh Marshes, including breeding populations in Iraq, Iran and Kuwait; a few couples have also been reported breeding in the Hula Valley of Israel. It is a migratory species, wintering in East Africa.",
+     "It mainly breeds in or around shallow fresh or brackish water, in Typha reedbeds; however, it is known to forage extensively in nearby Phragmites austoralis beds.",
+     "Due to the drainage of the Mesopotamian Marshes throughout the 1980s and the 1990s, and the subsequent near destruction of its native habitat, the Basra reed warbler is considered an endangered species."
     ]
    }
   ]

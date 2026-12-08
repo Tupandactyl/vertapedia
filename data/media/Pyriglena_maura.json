@@ -1,30 +1,14 @@
 {
  "sci": "Pyriglena maura",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 1286886,
   "name": "Pyriglena maura",
-  "observations": 192,
+  "observations": 199,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Western_fire-eye",
   "common": "Western Fire-eye"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/418378917/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) osoandino, some rights reserved (CC BY-NC)",
-   "obs": 235266964,
-   "place": "Archidona Canton, Équateur",
-   "date": "2024-05-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/559072661/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Attila Steiner, some rights reserved (CC BY-NC)",
-   "obs": 309798407,
-   "place": "Archidona Canton, Ecuador",
-   "date": "2024-12-01"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58178854/{size}.jpg",
    "license": "cc-by-nc",
@@ -32,30 +16,6 @@
    "obs": 36771146,
    "place": "Florida, Bolivia",
    "date": "2019-10-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/487695322/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Karl Kroeker, some rights reserved (CC BY-NC)",
-   "obs": 271144602,
-   "place": "Archidona Canton, Ecuador",
-   "date": "2025-03-05"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/352318313/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Rob Foster, some rights reserved (CC BY)",
-   "obs": 199755550,
-   "place": "Wild Sumaco Lodge, Guamani, Ecuador",
-   "date": "2024-02-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/665880672/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Omar Miranda B., some rights reserved (CC BY-NC)",
-   "obs": 364769482,
-   "place": "GGR9+2F, Chicaloma, Bolivia",
-   "date": "2026-05-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/466813530/{size}.jpg",
@@ -66,18 +26,58 @@
    "date": "2025-01-09"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/487695322/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Karl Kroeker, some rights reserved (CC BY-NC)",
+   "obs": 271144602,
+   "place": "Archidona Canton, Ecuador",
+   "date": "2025-03-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/418378917/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) osoandino, some rights reserved (CC BY-NC)",
+   "obs": 235266964,
+   "place": "Archidona Canton, Équateur",
+   "date": "2024-05-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/352318313/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Rob Foster, some rights reserved (CC BY)",
+   "obs": 199755550,
+   "place": "Wild Sumaco Lodge, Guamani, Ecuador",
+   "date": "2024-02-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/559072661/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Attila Steiner, some rights reserved (CC BY-NC)",
+   "obs": 309798407,
+   "place": "Archidona Canton, Ecuador",
+   "date": "2024-12-01"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/570176924/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Holger Beck, some rights reserved (CC BY-NC)",
    "obs": 315624896,
    "place": "Metropolitan District of Quito, Ecuador",
    "date": "2025-09-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/665880672/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Omar Miranda B., some rights reserved (CC BY-NC)",
+   "obs": 364769482,
+   "place": "GGR9+2F, Chicaloma, Bolivia",
+   "date": "2026-05-23"
   }
  ],
  "wiki": {
   "title": "Western fire-eye",
   "url": "https://en.wikipedia.org/wiki/Western_fire-eye",
-  "revision": 1342246992,
+  "revision": 1384347027,
   "sections": [
    {
     "h": null,
@@ -97,7 +97,7 @@
      "P. m. marcapatensis Stolzmann & Domaniewski, 1918",
      "P. m. hellmayri Stolzmann & Domaniewski, 1918",
      "P. m. maura (Ménétries, 1835)",
-     "However, BirdLife International's Handbook of the Birds of the World (HBW) treats these taxa as six of ten subspecies of what it calls the white-backed fire-eye (Pyriglena leuconata). Starting in 2020 the other three systems split the white-backed into the western, East Amazonian, and Tapajos fire-eyes. The East Amazonian retains the binomial P. leuconata and has three of the former ten subspecies, and the Tapajos (P. similis) is last one.",
+     "However, BirdLife International's Handbook of the Birds of the World (HBW) treats these taxa as six of ten subspecies of what it calls the white-backed fire-eye (Pyriglena leuconota). Starting in 2020 the other three systems split the white-backed into the western, East Amazonian, and Tapajos fire-eyes. The East Amazonian retains the binomial P. leuconota and has three of the former ten subspecies, and the Tapajos (P. similis) is last one.",
      "This article follows the six-subspecies model."
     ]
    },

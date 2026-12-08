@@ -1,10 +1,10 @@
 {
  "sci": "Acrocephalus newtoni",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 116801,
   "name": "Acrocephalus newtoni",
-  "observations": 67,
+  "observations": 69,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Madagascan_swamp_warbler",
   "common": "Madagascar Swamp Warbler"
  },
@@ -18,20 +18,20 @@
    "date": "2024-07-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172659622/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) jbmada, some rights reserved (CC BY-NC)",
-   "obs": 103188706,
-   "place": "Madagascar, Province d'Antananarivo, MG",
-   "date": "2021-12-17"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240741147/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) avocat, some rights reserved (CC BY)",
    "obs": 140624257,
    "place": "Analamanga, Antananarivo, Madagascar",
    "date": "2022-09-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172659622/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) jbmada, some rights reserved (CC BY-NC)",
+   "obs": 103188706,
+   "place": "Madagascar, Province d'Antananarivo, MG",
+   "date": "2021-12-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608889134/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Madagascar swamp warbler",
   "url": "https://en.wikipedia.org/wiki/Madagascar_swamp_warbler",
-  "revision": 1314753392,
+  "revision": 1379847582,
   "sections": [
    {
     "h": null,

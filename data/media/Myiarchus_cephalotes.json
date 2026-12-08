@@ -1,10 +1,10 @@
 {
  "sci": "Myiarchus cephalotes",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 16054,
   "name": "Myiarchus cephalotes",
-  "observations": 995,
+  "observations": 1038,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Pale-edged_flycatcher",
   "common": "Pale-edged Flycatcher"
  },
@@ -16,6 +16,14 @@
    "obs": 215623655,
    "place": "Via Cosanga Caucheras Kilometro 3. Cosanga Napo, Cosanga 150751, Ecuador",
    "date": "2024-05-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/749163181/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Glenn Perelson, some rights reserved (CC BY-NC)",
+   "obs": 407649542,
+   "place": "Via Cosanga Caucheras Kilometro 3. Cosanga Napo, 150751 Cosanga, Ecuador",
+   "date": "2026-08-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59817680/{size}.jpeg",
@@ -42,22 +50,6 @@
    "date": "2017-10-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/62148141/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Richard Smith Chacon, some rights reserved (CC BY)",
-   "obs": 39193890,
-   "place": "Pereira, Risaralda, Colombia",
-   "date": "2020-02-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/194546244/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Justin Walker, some rights reserved (CC BY-NC)",
-   "obs": 115252955,
-   "place": "Reserva Rio Blanco",
-   "date": "2022-05-03"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/213685471/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Jerson Marín, some rights reserved (CC BY-NC)",
@@ -66,12 +58,20 @@
    "date": "2022-07-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/343788964/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/361099559/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Don Marsille, some rights reserved (CC BY-NC)",
-   "obs": 195424269,
-   "place": "Via Cosanga Caucheras Kilometro 3. Cosanga Napo, Cosanga 150751, Ecuador",
-   "date": "2023-12-20"
+   "attribution": "(c) craigjhowe, some rights reserved (CC BY-NC)",
+   "obs": 204304661,
+   "place": "Quijos, Ecuador",
+   "date": "2024-02-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354104675/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Holger Beck, some rights reserved (CC BY-NC)",
+   "obs": 200681596,
+   "place": "Quijos, Ecuador",
+   "date": "2024-02-20"
   }
  ],
  "wiki": {

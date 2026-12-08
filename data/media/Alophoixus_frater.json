@@ -1,14 +1,22 @@
 {
  "sci": "Alophoixus frater",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 144906,
   "name": "Alophoixus frater",
-  "observations": 63,
+  "observations": 69,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Palawan_bulbul",
   "common": "Gray-throated Bulbul"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761187805/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gideon Lam, some rights reserved (CC BY-NC)",
+   "obs": 413563795,
+   "place": "Luzviminda, Puerto Princesa City, Palawan, Philippines",
+   "date": "2026-11-08"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/461870723/{size}.jpeg",
    "license": "cc-by-nc",
@@ -24,6 +32,14 @@
    "obs": 329967589,
    "place": "Napsan, Puerto Princesa City, Palawan, Philippines",
    "date": "2025-11-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339660296/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Seth Wollney, some rights reserved (CC BY)",
+   "obs": 193358695,
+   "place": "Palawan, PH",
+   "date": "2019-07-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608868568/{size}.jpg",
@@ -50,22 +66,6 @@
    "date": "2022-10-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339660296/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Seth Wollney, some rights reserved (CC BY)",
-   "obs": 193358695,
-   "place": "Palawan, PH",
-   "date": "2019-07-25"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/504329363/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Sebastian Ow, some rights reserved (CC BY-NC)",
-   "obs": 280783631,
-   "place": "Napsan, Palawan, Philippines",
-   "date": "2025-05-01"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/657168195/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Pauline Carmel Joy Eje, some rights reserved (CC BY)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Palawan bulbul",
   "url": "https://en.wikipedia.org/wiki/Palawan_bulbul",
-  "revision": 1349133278,
+  "revision": 1385825886,
   "sections": [
    {
     "h": null,

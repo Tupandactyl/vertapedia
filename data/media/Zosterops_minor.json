@@ -1,22 +1,14 @@
 {
  "sci": "Zosterops minor",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 17490,
   "name": "Zosterops minor",
-  "observations": 18,
+  "observations": 19,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black-fronted_white-eye",
   "common": "Black-fronted White-eye"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/118806823/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Benoît Segerer, some rights reserved (CC BY-NC)",
-   "obs": 72825024,
-   "place": "Kabupaten des monts Arfak, Papouasie occidentale, Indonésie",
-   "date": "2015-03-26"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/575613569/{size}.jpg",
    "license": "cc0",
@@ -24,6 +16,14 @@
    "obs": 318490421,
    "place": "Kairuku-Hiri District, Central Province, Papua New Guinea",
    "date": "2025-08-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/118806823/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Benoît Segerer, some rights reserved (CC BY-NC)",
+   "obs": 72825024,
+   "place": "Kabupaten des monts Arfak, Papouasie occidentale, Indonésie",
+   "date": "2015-03-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/635103293/{size}.jpg",
@@ -69,7 +69,7 @@
  "wiki": {
   "title": "Black-fronted white-eye",
   "url": "https://en.wikipedia.org/wiki/Black-fronted_white-eye",
-  "revision": 1355147162,
+  "revision": 1379910268,
   "sections": [
    {
     "h": null,

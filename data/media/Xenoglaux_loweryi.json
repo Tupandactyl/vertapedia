@@ -1,10 +1,10 @@
 {
  "sci": "Xenoglaux loweryi",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 20377,
   "name": "Xenoglaux loweryi",
-  "observations": 38,
+  "observations": 40,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Long-whiskered_owlet",
   "common": "Long-whiskered Owlet"
  },
@@ -42,12 +42,12 @@
    "date": "2013-08-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/433230612/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/565430957/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) John Sterling, some rights reserved (CC BY-NC)",
-   "obs": 242987686,
-   "place": "Amazonas, PE",
-   "date": "2024-03-18"
+   "attribution": "(c) Émilien Vadam, some rights reserved (CC BY-NC)",
+   "obs": 313126780,
+   "place": null,
+   "date": "2025-06-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/561028213/{size}.jpg",
@@ -58,12 +58,12 @@
    "date": "2019-09-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/565430957/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/433230612/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Émilien Vadam, some rights reserved (CC BY-NC)",
-   "obs": 313126780,
-   "place": null,
-   "date": "2025-06-15"
+   "attribution": "(c) John Sterling, some rights reserved (CC BY-NC)",
+   "obs": 242987686,
+   "place": "Amazonas, PE",
+   "date": "2024-03-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/539697021/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Long-whiskered owlet",
   "url": "https://en.wikipedia.org/wiki/Long-whiskered_owlet",
-  "revision": 1376995257,
+  "revision": 1384038465,
   "sections": [
    {
     "h": null,
@@ -153,22 +153,22 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/231260979/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) shachar_alterman, some rights reserved (CC BY-NC)",
+   "photo": 231260979
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/466306704/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Andrés Paniagua, some rights reserved (CC BY-NC), uploaded by Andrés Paniagua",
    "photo": 466306704
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/49502153/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/673258682/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Eric Carpenter, some rights reserved (CC BY-NC), uploaded by Eric Carpenter",
-   "photo": 49502153
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114619287/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA), uploaded by Thibaud Aronson",
-   "photo": 114619287
+   "attribution": "(c) alanvannorman, some rights reserved (CC BY-NC)",
+   "photo": 673258682
   }
  ]
 }

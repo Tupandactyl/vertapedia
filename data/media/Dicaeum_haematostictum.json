@@ -1,22 +1,14 @@
 {
  "sci": "Dicaeum haematostictum",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 72807,
   "name": "Dicaeum haematostictum",
-  "observations": 48,
+  "observations": 61,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black-belted_flowerpecker",
   "common": "Black-belted Flowerpecker"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/685021845/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) seahawk85, some rights reserved (CC BY-NC)",
-   "obs": 374758563,
-   "place": "Philippines",
-   "date": "2026-06-23"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/368111913/{size}.jpeg",
    "license": "cc-by-nc",
@@ -26,12 +18,12 @@
    "date": "2024-04-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/712583640/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/685021845/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Richard Ropero Cahilig, some rights reserved (CC BY-NC)",
-   "obs": 389048497,
+   "attribution": "(c) seahawk85, some rights reserved (CC BY-NC)",
+   "obs": 374758563,
    "place": "Philippines",
-   "date": "2025-05-11"
+   "date": "2026-06-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/679750746/{size}.jpg",
@@ -40,6 +32,14 @@
    "obs": 372018919,
    "place": "Aklan, PH",
    "date": "2024-10-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/712583640/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Richard Ropero Cahilig, some rights reserved (CC BY-NC)",
+   "obs": 389048497,
+   "place": "Philippines",
+   "date": "2025-05-11"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/235529592/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Black-belted flowerpecker",
   "url": "https://en.wikipedia.org/wiki/Black-belted_flowerpecker",
-  "revision": 1349134081,
+  "revision": 1388098620,
   "sections": [
    {
     "h": null,

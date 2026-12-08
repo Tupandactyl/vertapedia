@@ -1,10 +1,10 @@
 {
  "sci": "Thamnophilus cryptoleucus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 15765,
   "name": "Thamnophilus cryptoleucus",
-  "observations": 49,
+  "observations": 51,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Castelnau's_antshrike",
   "common": "Castelnau's Antshrike"
  },
@@ -16,6 +16,14 @@
    "obs": 20853385,
    "place": "Amazonas, CO",
    "date": "2019-01-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/754410212/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) David F. Belmonte, some rights reserved (CC BY)",
+   "obs": 410218449,
+   "place": "Loreto, PE",
+   "date": "2026-10-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/426783480/{size}.jpg",
@@ -64,20 +72,12 @@
    "obs": 130302060,
    "place": "Maynas, PE-LO, PE",
    "date": "2022-07-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246375675/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
-   "obs": 143640229,
-   "place": null,
-   "date": "2022-11-11"
   }
  ],
  "wiki": {
   "title": "Castelnau's antshrike",
   "url": "https://en.wikipedia.org/wiki/Castelnau%27s_antshrike",
-  "revision": 1314202772,
+  "revision": 1379851490,
   "sections": [
    {
     "h": null,

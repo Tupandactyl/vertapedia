@@ -1,6 +1,6 @@
 {
  "sci": "Upucerthia saturatior",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 73546,
   "name": "Upucerthia saturatior",
@@ -16,6 +16,14 @@
    "obs": 192015761,
    "place": "Malleco Province, Araucania, Chile",
    "date": "2022-03-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/203070359/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nicolás Arcos, some rights reserved (CC BY-NC)",
+   "obs": 120086687,
+   "place": "Elqui, Coquimbo, Chile",
+   "date": "2022-05-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/197360569/{size}.jpg",
@@ -58,20 +66,12 @@
    "date": "2014-03-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/139733413/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Rigoberto Yáñez, some rights reserved (CC BY-NC)",
-   "obs": 84974707,
-   "place": "San Antonio, Valparaíso, Chile",
-   "date": "2021-06-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613779039/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Mitolo Tl, some rights reserved (CC BY-NC)",
-   "obs": 337618426,
-   "place": "Valparaiso, Valparaíso, Chile",
-   "date": "2025-07-06"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/44639301/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Steven Bodzin, some rights reserved (CC BY)",
+   "obs": 28628543,
+   "place": "Santiago, Santiago Metropolitan Region, Chile",
+   "date": "2019-07-11"
   }
  ],
  "wiki": {
@@ -156,6 +156,12 @@
    "license": "cc-by-nc",
    "attribution": "(c) Carlos Schmidtutz, some rights reserved (CC BY-NC), uploaded by Carlos Schmidtutz",
    "photo": 94789680
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/44639301/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Steven Bodzin, some rights reserved (CC BY), uploaded by Steven Bodzin",
+   "photo": 44639301
   }
  ]
 }

@@ -1,10 +1,10 @@
 {
  "sci": "Thripadectes virgaticeps",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 10781,
   "name": "Thripadectes virgaticeps",
-  "observations": 115,
+  "observations": 116,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Streak-capped_treehunter",
   "common": "Streak-capped Treehunter"
  },
@@ -18,28 +18,20 @@
    "date": "2023-12-27"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/650741607/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Paulo B R, some rights reserved (CC BY-NC)",
+   "obs": 356823350,
+   "place": "Quito, Equador",
+   "date": "2026-03-07"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/175492526/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) David Monroy R, some rights reserved (CC BY-NC)",
    "obs": 104698907,
    "place": "Santuario de Fauna y Flora Otún Quimbaya, La Suiza, Pereira, Risaralda, Colombia",
    "date": "2022-01-08"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328002942/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Cheryl Rosenfeld, some rights reserved (CC BY-NC)",
-   "obs": 187546065,
-   "place": "Pueblo Rico - Santa Cecilia, Pueblo Rico, Risaralda, CO",
-   "date": "2023-09-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27309410/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) henryd2054, some rights reserved (CC BY-NC)",
-   "obs": 17884450,
-   "place": "Pichincha, Ecuador",
-   "date": "2018-10-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114014641/{size}.jpg",
@@ -50,12 +42,20 @@
    "date": "2020-11-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/258308406/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27309410/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Ricardo Sánchez, some rights reserved (CC BY-NC)",
-   "obs": 149865922,
-   "place": "Cocorná, Antioquia, Colombia",
-   "date": "2023-02-26"
+   "attribution": "(c) henryd2054, some rights reserved (CC BY-NC)",
+   "obs": 17884450,
+   "place": "Pichincha, Ecuador",
+   "date": "2018-10-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328002942/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Cheryl Rosenfeld, some rights reserved (CC BY-NC)",
+   "obs": 187546065,
+   "place": "Pueblo Rico - Santa Cecilia, Pueblo Rico, Risaralda, CO",
+   "date": "2023-09-11"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/313575224/{size}.jpeg",
@@ -66,18 +66,18 @@
    "date": "2023-08-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28747875/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Oscar Marín, some rights reserved (CC BY-SA)",
-   "obs": 18771271,
-   "place": "Filandia, Quindío, Colombia",
-   "date": "2007-11-10"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/258308406/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ricardo Sánchez, some rights reserved (CC BY-NC)",
+   "obs": 149865922,
+   "place": "Cocorná, Antioquia, Colombia",
+   "date": "2023-02-26"
   }
  ],
  "wiki": {
   "title": "Streak-capped treehunter",
   "url": "https://en.wikipedia.org/wiki/Streak-capped_treehunter",
-  "revision": 1355308710,
+  "revision": 1379921239,
   "sections": [
    {
     "h": null,

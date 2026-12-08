@@ -1,10 +1,10 @@
 {
  "sci": "Pteroptochos megapodius",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 14779,
   "name": "Pteroptochos megapodius",
-  "observations": 668,
+  "observations": 703,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Moustached_turca",
   "common": "Moustached Turca"
  },
@@ -26,14 +26,6 @@
    "date": "2021-09-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/312202807/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Francisco Riquelme Tapia, some rights reserved (CC BY-NC)",
-   "obs": 179338535,
-   "place": "Ovalle, Coquimbo, Chile",
-   "date": "2023-08-19"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/284851072/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Alejandro Polanco Campos, some rights reserved (CC BY-NC)",
@@ -42,12 +34,20 @@
    "date": "2023-05-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/492719240/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/312202807/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Joaquín Israel, some rights reserved (CC BY-NC)",
-   "obs": 274033672,
-   "place": "Parque San Carlos de Apoquindo, Región Metropolitana, Chile",
-   "date": "2025-04-24"
+   "attribution": "(c) Francisco Riquelme Tapia, some rights reserved (CC BY-NC)",
+   "obs": 179338535,
+   "place": "Ovalle, Coquimbo, Chile",
+   "date": "2023-08-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/754932179/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Miguel, some rights reserved (CC BY-SA)",
+   "obs": 410473649,
+   "place": "San José de Maipo, Santiago Metropolitan Region, Chile",
+   "date": "2026-10-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446620369/{size}.png",
@@ -66,18 +66,18 @@
    "date": "2023-09-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/229425544/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/492719240/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Francisco Riquelme Tapia, some rights reserved (CC BY-NC)",
-   "obs": 134583930,
-   "place": "Ovalle, Coquimbo, Chile",
-   "date": "2022-08-28"
+   "attribution": "(c) Joaquín Israel, some rights reserved (CC BY-NC)",
+   "obs": 274033672,
+   "place": "Parque San Carlos de Apoquindo, Región Metropolitana, Chile",
+   "date": "2025-04-24"
   }
  ],
  "wiki": {
   "title": "Moustached turca",
   "url": "https://en.wikipedia.org/wiki/Moustached_turca",
-  "revision": 1314976961,
+  "revision": 1387243466,
   "sections": [
    {
     "h": null,
@@ -149,7 +149,7 @@
     "h": "Status of conservation",
     "level": 2,
     "paras": [
-     "This species has been assessed by the IUCN Red List of Threatened Species in 2022 and categorized as Least Concern (LC). Although the population size has not be quantified, researchers believe that the population is not vulnerable due to their stable range, maintaining itself above 20 000 km2, and a population trend/size that is also stable. There is no on going monitoring of this population nor are there any special measures in place, yet conservation sites have been identified within their home range. These sites actively protect its habitat and include the Llanos de Challe National Park, Las Chinchillas National Reserve, La Campana National Park, Yerba Loca Nature Sanctuary, Parque Andino Juncal, Rio Clarillo National Park and Rio Cipreses National Reserve.",
+     "This species has been assessed by the IUCN Red List of Threatened Species in 2022 and categorized as Least Concern (LC). Although the population size has not been quantified, researchers believe that the population is not vulnerable due to their stable range, maintaining itself above 20 000 km2, and a population trend/size that is also stable. There is no on going monitoring of this population nor are there any special measures in place, yet conservation sites have been identified within their home range. These sites actively protect its habitat and include the Llanos de Challe National Park, Las Chinchillas National Reserve, La Campana National Park, Yerba Loca Nature Sanctuary, Parque Andino Juncal, Rio Clarillo National Park and Rio Cipreses National Reserve.",
      "Something to consider is that up until 2004, this species had been categorized under Unknown on the IUCN Red List of Threatened Species. Additionally, information regarding population size, breeding, predators, sexual behaviour, and more are still limited or unknown to this day. Therefore, a fair assessment of the status of the moustached turca in these circumstances is difficult.",
      "It is not classified under the Chilean Endangered Species Act, although it is illegal to hunt it in Chile."
     ]

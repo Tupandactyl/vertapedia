@@ -1,14 +1,22 @@
 {
  "sci": "Hirundo angolensis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 11909,
   "name": "Hirundo angolensis",
-  "observations": 266,
+  "observations": 275,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Angolan_swallow",
   "common": "Angola Swallow"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63247800/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) William Stephens, some rights reserved (CC BY)",
+   "obs": 39839930,
+   "place": "Mweya, Uganda",
+   "date": "2012-09-20"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246139160/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,20 +34,12 @@
    "date": "2025-07-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/78202859/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) James Kuria NDUNG’U, some rights reserved (CC BY-NC)",
-   "obs": 49265188,
-   "place": "Siaya, Siaya, Nyanza, KE",
-   "date": "2018-12-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63247800/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593449775/{size}.jpg",
    "license": "cc-by",
-   "attribution": "(c) William Stephens, some rights reserved (CC BY)",
-   "obs": 39839930,
-   "place": "Mweya, Uganda",
-   "date": "2012-09-20"
+   "attribution": "(c) avocat, some rights reserved (CC BY)",
+   "obs": 327558993,
+   "place": "Rubirizi, Uganda",
+   "date": "2025-08-20"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601828240/{size}.jpg",
@@ -50,20 +50,20 @@
    "date": "2025-08-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593449775/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) avocat, some rights reserved (CC BY)",
-   "obs": 327558993,
-   "place": "Rubirizi, Uganda",
-   "date": "2025-08-20"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/78202859/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) James Kuria NDUNG’U, some rights reserved (CC BY-NC)",
+   "obs": 49265188,
+   "place": "Siaya, Siaya, Nyanza, KE",
+   "date": "2018-12-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/404954170/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/756644730/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Gabi Rusu, some rights reserved (CC BY-NC)",
-   "obs": 228215594,
-   "place": "Mara, Kenya",
-   "date": "2024-06-27"
+   "attribution": "(c) koenbetjes, some rights reserved (CC BY-NC)",
+   "obs": 411316534,
+   "place": "Kabras, Kenya",
+   "date": "2026-10-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/243636988/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Angola swallow",
   "url": "https://en.wikipedia.org/wiki/Angola_swallow",
-  "revision": 1313795786,
+  "revision": 1385806162,
   "sections": [
    {
     "h": null,

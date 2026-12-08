@@ -1,14 +1,22 @@
 {
  "sci": "Ploceus grandis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 13789,
   "name": "Ploceus grandis",
-  "observations": 23,
+  "observations": 29,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Giant_weaver",
   "common": "Giant Weaver"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761270999/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Duarte Frade, some rights reserved (CC BY)",
+   "obs": 413605400,
+   "place": null,
+   "date": "2022-06-29"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611166145/{size}.jpg",
    "license": "cc-by-nc",
@@ -64,14 +72,6 @@
    "obs": 95431331,
    "place": null,
    "date": "2009-06-18"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469337541/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) William Stephens, some rights reserved (CC BY)",
-   "obs": 261262010,
-   "place": null,
-   "date": "2025-01-28"
   }
  ],
  "wiki": {
@@ -92,19 +92,19 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101108644/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC), uploaded by Nik Borrow",
+   "attribution": "(c) Nik Borrow, alguns direitos reservados (CC BY-NC), carregado por Nik Borrow",
    "photo": 101108644
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611171168/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Vasco Valadares, some rights reserved (CC BY-NC), uploaded by Vasco Valadares",
+   "attribution": "(c) Vasco Valadares, alguns direitos reservados (CC BY-NC), carregado por Vasco Valadares",
    "photo": 611171168
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12933258/{size}.jpeg",
    "license": "cc-by-sa",
-   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA), uploaded by Thibaud Aronson",
+   "attribution": "(c) Thibaud Aronson, alguns direitos reservados (CC BY-SA), carregado por Thibaud Aronson",
    "photo": 12933258
   }
  ]

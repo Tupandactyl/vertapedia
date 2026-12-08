@@ -1,10 +1,10 @@
 {
  "sci": "Sclerurus obscurior",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 1286915,
   "name": "Sclerurus obscurior",
-  "observations": 92,
+  "observations": 94,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Dusky_leaftosser",
   "common": "South American Leaftosser"
  },
@@ -18,20 +18,20 @@
    "date": "2010-01-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/594477965/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Julien Renoult, some rights reserved (CC BY)",
-   "obs": 328174645,
-   "place": "Guayabetal, Cundinamarca, Colombia",
-   "date": "2025-02-17"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29826296/{size}.jpg",
    "license": "cc-by-sa",
    "attribution": "(c) Oscar Marín, some rights reserved (CC BY-SA)",
    "obs": 19392519,
    "place": "Barbacoas, Nariño, Colombia",
    "date": "2013-09-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/594477965/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Julien Renoult, some rights reserved (CC BY)",
+   "obs": 328174645,
+   "place": "Guayabetal, Cundinamarca, Colombia",
+   "date": "2025-02-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/75884047/{size}.jpeg",
@@ -42,12 +42,12 @@
    "date": "2018-06-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/412333086/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/398700480/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Wagner Nogueira, some rights reserved (CC BY-NC)",
-   "obs": 232114874,
-   "place": "Trilha do Corisco, Picinguaba - Picinguaba, Ubatuba - SP, 11680-000, Brasil",
-   "date": "2024-07-22"
+   "attribution": "(c) Juan Carlos Figueroa, some rights reserved (CC BY-NC)",
+   "obs": 224919490,
+   "place": "FACE Trail & Loop, Archidona, Napo, EC",
+   "date": "2023-11-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/441110148/{size}.jpeg",
@@ -66,18 +66,18 @@
    "date": "2010-08-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/398700480/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/412333086/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Juan Carlos Figueroa, some rights reserved (CC BY-NC)",
-   "obs": 224919490,
-   "place": "FACE Trail & Loop, Archidona, Napo, EC",
-   "date": "2023-11-27"
+   "attribution": "(c) Wagner Nogueira, some rights reserved (CC BY-NC)",
+   "obs": 232114874,
+   "place": "Trilha do Corisco, Picinguaba - Picinguaba, Ubatuba - SP, 11680-000, Brasil",
+   "date": "2024-07-22"
   }
  ],
  "wiki": {
   "title": "Dusky leaftosser",
   "url": "https://en.wikipedia.org/wiki/Dusky_leaftosser",
-  "revision": 1360632039,
+  "revision": 1388070305,
   "sections": [
    {
     "h": null,
@@ -118,7 +118,7 @@
      "S. o. peruvianus, the western Amazon Basin",
      "S. o. macconnelli, the Guianas and northern Brazil",
      "S. o. bahiae, eastern Brazil",
-     "According to other sources detailed in Cooper et al, they are distributed thus:",
+     "According to other sources detailed in Cooper et al., they are distributed thus:",
      "S. o. andinus, from the Serranía del Perijá of Venezuela south in the Andes through Colombia to central Ecuador",
      "S. o. obscurior, the Chocó lowlands of Colombia and Ecuador and possibly Panama",
      "S. o. peruvianus, the lower elevations from the Colombian Andes south through eastern Ecuador and northeastern Peru and east through Bolivia into Brazil north of the Amazon River and west of the Rio Negro",

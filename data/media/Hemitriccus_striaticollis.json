@@ -1,14 +1,22 @@
 {
  "sci": "Hemitriccus striaticollis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 16311,
   "name": "Hemitriccus striaticollis",
-  "observations": 131,
+  "observations": 133,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Stripe-necked_tody-tyrant",
   "common": "Stripe-necked Tody-Tyrant"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/572276220/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Bruce Taylor, some rights reserved (CC BY-NC)",
+   "obs": 316730227,
+   "place": "Rio Sararé, Mato Grosso, Brazil",
+   "date": "2025-09-18"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/295315293/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,14 +32,6 @@
    "obs": 328916349,
    "place": "Andaraí - BA, Brasil",
    "date": "2022-07-18"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/572276220/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Bruce Taylor, some rights reserved (CC BY-NC)",
-   "obs": 316730227,
-   "place": "Rio Sararé, Mato Grosso, Brazil",
-   "date": "2025-09-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/454776484/{size}.jpg",
@@ -50,20 +50,12 @@
    "date": "2025-01-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55726883/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jhon Velasquez, some rights reserved (CC BY-NC)",
-   "obs": 35346360,
-   "place": "Puerto Gaitán, Meta, Colombia",
-   "date": "2019-10-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/148641319/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Paul Donahue, some rights reserved (CC BY-NC)",
-   "obs": 89977633,
-   "place": "Fazenda Santa Tereza, Mato Grosso, Brazil",
-   "date": "2009-05-23"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/591071128/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Thomaz de Carvalho Callado, some rights reserved (CC BY)",
+   "obs": 326366586,
+   "place": "Sapé - PB, Brasil",
+   "date": "2025-10-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/537958094/{size}.jpg",
@@ -72,12 +64,20 @@
    "obs": 298642638,
    "place": "Arinos - MG, 38680-000, Brasil",
    "date": "2025-06-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/148641319/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Paul Donahue, some rights reserved (CC BY-NC)",
+   "obs": 89977633,
+   "place": "Fazenda Santa Tereza, Mato Grosso, Brazil",
+   "date": "2009-05-23"
   }
  ],
  "wiki": {
   "title": "Stripe-necked tody-tyrant",
   "url": "https://en.wikipedia.org/wiki/Stripe-necked_tody-tyrant",
-  "revision": 1315204126,
+  "revision": 1379909046,
   "sections": [
    {
     "h": null,

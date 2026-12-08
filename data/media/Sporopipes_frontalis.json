@@ -1,10 +1,10 @@
 {
  "sci": "Sporopipes frontalis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 13920,
   "name": "Sporopipes frontalis",
-  "observations": 705,
+  "observations": 731,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Speckle-fronted_weaver",
   "common": "Speckle-fronted Weaver"
  },
@@ -16,6 +16,14 @@
    "obs": 282503227,
    "place": "Serengeti National Park, Tanzania",
    "date": "2017-07-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/723400897/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 394584715,
+   "place": "Narok, Kenya",
+   "date": "2024-03-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568734581/{size}.jpg",
@@ -34,20 +42,20 @@
    "date": "2023-10-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608452301/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Michał Górski, some rights reserved (CC BY-NC)",
-   "obs": 334983833,
-   "place": "Arusha, TZ",
-   "date": "2026-01-14"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/432688471/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Luiz Moschini, some rights reserved (CC BY-NC)",
    "obs": 242703476,
    "place": "Serengeti, Tanzânia",
    "date": "2012-09-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608452301/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Michał Górski, some rights reserved (CC BY-NC)",
+   "obs": 334983833,
+   "place": "Arusha, TZ",
+   "date": "2026-01-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/277424034/{size}.jpeg",
@@ -64,14 +72,6 @@
    "obs": 346342559,
    "place": "Serengeti Makoma Luxury Tented Lodge, Seronera, Tanzania",
    "date": "2026-03-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/201483385/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) marynvdlaarse, some rights reserved (CC BY-NC)",
-   "obs": 119200236,
-   "place": "Zakouma, Chad",
-   "date": "2022-05-19"
   }
  ],
  "wiki": {

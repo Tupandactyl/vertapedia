@@ -1,10 +1,10 @@
 {
  "sci": "Cichladusa ruficauda",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 13083,
   "name": "Cichladusa ruficauda",
-  "observations": 161,
+  "observations": 163,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Rufous-tailed_palm_thrush",
   "common": "Rufous-tailed Palm-Thrush"
  },
@@ -26,12 +26,20 @@
    "date": "2019-04-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/693357820/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) pavlaki1968, some rights reserved (CC BY)",
-   "obs": 379068252,
-   "place": "Pointe-Noire, Point-Noire, CG",
-   "date": "2026-07-07"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607900958/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Yolande Oelsen, some rights reserved (CC BY-NC)",
+   "obs": 334715367,
+   "place": "Kunene River, KU, NA",
+   "date": "2014-03-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/527482961/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Bryce Williamson, some rights reserved (CC BY-NC)",
+   "obs": 293089039,
+   "place": "Kunene Region, Namibia",
+   "date": "2024-08-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/436202611/{size}.jpeg",
@@ -50,20 +58,12 @@
    "date": "2025-02-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/527482961/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Bryce Williamson, some rights reserved (CC BY-NC)",
-   "obs": 293089039,
-   "place": "Kunene Region, Namibia",
-   "date": "2024-08-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607900958/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Yolande Oelsen, some rights reserved (CC BY-NC)",
-   "obs": 334715367,
-   "place": "Kunene River, KU, NA",
-   "date": "2014-03-30"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/693357820/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) pavlaki1968, some rights reserved (CC BY)",
+   "obs": 379068252,
+   "place": "Pointe-Noire, Point-Noire, CG",
+   "date": "2026-07-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102734679/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Rufous-tailed palm thrush",
   "url": "https://en.wikipedia.org/wiki/Rufous-tailed_palm_thrush",
-  "revision": 1315182738,
+  "revision": 1379847784,
   "sections": [
    {
     "h": null,

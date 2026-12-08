@@ -1,10 +1,10 @@
 {
  "sci": "Ampelion rubrocristatus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 8818,
   "name": "Ampelion rubrocristatus",
-  "observations": 1024,
+  "observations": 1078,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Red-crested_cotinga",
   "common": "Red-crested Cotinga"
  },
@@ -26,20 +26,20 @@
    "date": "2025-06-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29296213/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Oscar Marín, some rights reserved (CC BY-SA)",
-   "obs": 19091926,
-   "place": "Sonsón, Antioquia, Colombia",
-   "date": "2010-01-04"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/261586192/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Jana Václavíková, some rights reserved (CC BY-NC)",
    "obs": 151593758,
    "place": "Manizales, Caldas, Colombia",
    "date": "2023-03-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29296213/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Oscar Marín, some rights reserved (CC BY-SA)",
+   "obs": 19091926,
+   "place": "Sonsón, Antioquia, Colombia",
+   "date": "2010-01-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/478388128/{size}.jpeg",
@@ -158,16 +158,16 @@
    "photo": 186664170
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/158921240/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Floro Ortiz Contreras, some rights reserved (CC BY), uploaded by Floro Ortiz Contreras",
-   "photo": 158921240
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/121090188/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) David Monroy R, some rights reserved (CC BY-NC), uploaded by David Monroy R",
    "photo": 121090188
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/158921240/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Floro Ortiz Contreras, some rights reserved (CC BY), uploaded by Floro Ortiz Contreras",
+   "photo": 158921240
   }
  ]
 }

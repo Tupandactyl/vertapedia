@@ -1,14 +1,22 @@
 {
  "sci": "Cyornis rubeculoides",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 578349,
   "name": "Cyornis rubeculoides",
-  "observations": 710,
+  "observations": 737,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Blue-throated_blue_flycatcher",
   "common": "Blue-throated Flycatcher"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/749900761/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) nachiketl, some rights reserved (CC BY-NC)",
+   "obs": 408005339,
+   "place": "Vetal Hill",
+   "date": "2026-10-13"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598537168/{size}.jpg",
    "license": "cc-by-nc",
@@ -50,14 +58,6 @@
    "date": "2012-03-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/442532490/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 247740571,
-   "place": "Kumaon Division, Uttarakhand, India",
-   "date": "2024-10-04"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/307337276/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Nepal Bird Watching, some rights reserved (CC BY-NC)",
@@ -66,18 +66,18 @@
    "date": "2023-04-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338052572/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Uday Agashe, some rights reserved (CC BY-NC)",
-   "obs": 192554874,
-   "place": "Thattekad Bird Sanctuary",
-   "date": "2023-11-20"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/532834091/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Rejoice Gassah, some rights reserved (CC BY)",
+   "obs": 295948700,
+   "place": "Dosdewa Forest trail",
+   "date": "2024-10-18"
   }
  ],
  "wiki": {
   "title": "Blue-throated blue flycatcher",
   "url": "https://en.wikipedia.org/wiki/Blue-throated_blue_flycatcher",
-  "revision": 1328911738,
+  "revision": 1385823363,
   "sections": [
    {
     "h": null,

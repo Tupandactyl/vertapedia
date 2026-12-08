@@ -1,10 +1,10 @@
 {
  "sci": "Myiobius barbatus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 16658,
   "name": "Myiobius barbatus",
-  "observations": 293,
+  "observations": 303,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Whiskered_myiobius",
   "common": "Whiskered Flycatcher"
  },
@@ -26,14 +26,6 @@
    "date": "2024-12-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/35184188/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Justyn Stahl, some rights reserved (CC BY-NC)",
-   "obs": 22705758,
-   "place": "Palmari, Brazil",
-   "date": "2019-01-16"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/692994613/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) ilhabelaemdestaque, some rights reserved (CC BY-NC)",
@@ -42,20 +34,36 @@
    "date": "2026-07-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/150000923/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/35184188/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) David Rankin, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Justyn Stahl, some rights reserved (CC BY-NC)",
+   "obs": 22705758,
+   "place": "Palmari, Brazil",
+   "date": "2019-01-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/301949161/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Toby Holmes, some rights reserved (CC BY-NC)",
+   "obs": 173847895,
+   "place": "Iporanga - State of São Paulo, 18330-000, Brazil",
+   "date": "2023-07-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456549764/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Don Marsille, some rights reserved (CC BY-NC)",
+   "obs": 254841774,
+   "place": "G6WH+VV Reserva Ecológica de Guapiaçu, Cachoeiras de Macacu - RJ, 28680-000, Brazil",
+   "date": "2024-10-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/150000923/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) David Rankin, some rights reserved (CC BY)",
    "obs": 90742121,
    "place": "Ubatuba - State of São Paulo, 11680-000, Brazil",
    "date": "2018-08-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/679622162/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Mário José Nunes de Souza, some rights reserved (CC BY-NC)",
-   "obs": 371947504,
-   "place": "Cananéia - SP, 11990-000, Brasil",
-   "date": "2013-12-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/259580121/{size}.jpg",
@@ -69,7 +77,7 @@
  "wiki": {
   "title": "Whiskered myiobius",
   "url": "https://en.wikipedia.org/wiki/Whiskered_myiobius",
-  "revision": 1353753110,
+  "revision": 1380748048,
   "sections": [
    {
     "h": null,

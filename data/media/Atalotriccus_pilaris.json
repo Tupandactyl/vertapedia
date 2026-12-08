@@ -1,10 +1,10 @@
 {
  "sci": "Atalotriccus pilaris",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 17297,
   "name": "Atalotriccus pilaris",
-  "observations": 206,
+  "observations": 213,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Pale-eyed_pygmy_tyrant",
   "common": "Pale-eyed Pygmy-Tyrant"
  },
@@ -16,6 +16,22 @@
    "obs": 110436303,
    "place": "Boca Chica, Panama",
    "date": "2022-03-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/591755173/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Mabelin, some rights reserved (CC BY-NC)",
+   "obs": 326707906,
+   "place": "Chiriquí, PA",
+   "date": "2025-11-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/173405933/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 103587083,
+   "place": "Isla Boca Brava, Boca Chica, Panama",
+   "date": "2021-12-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/210411280/{size}.jpg",
@@ -34,30 +50,6 @@
    "date": "2023-12-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/718069446/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Francisco J. Castillo C., some rights reserved (CC BY-NC)",
-   "obs": 391862522,
-   "place": "La Mesa, Veraguas, Veraguas Province, Panama",
-   "date": "2026-08-15"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/737050125/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) gabiche99, some rights reserved (CC BY-NC)",
-   "obs": 401561802,
-   "place": "Panamá, PA",
-   "date": "2026-03-22"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/698510848/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) pkondrashov, some rights reserved (CC BY-NC)",
-   "obs": 381734109,
-   "place": "Playa Bonita, Panama",
-   "date": "2017-03-21"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/588167331/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Francisco J. Castillo C., some rights reserved (CC BY-NC)",
@@ -72,12 +64,20 @@
    "obs": 383732942,
    "place": "Potaro-Siparuni",
    "date": "2023-11-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/698510848/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) pkondrashov, some rights reserved (CC BY-NC)",
+   "obs": 381734109,
+   "place": "Playa Bonita, Panama",
+   "date": "2017-03-21"
   }
  ],
  "wiki": {
   "title": "Pale-eyed pygmy tyrant",
   "url": "https://en.wikipedia.org/wiki/Pale-eyed_pygmy_tyrant",
-  "revision": 1314755382,
+  "revision": 1379258032,
   "sections": [
    {
     "h": null,

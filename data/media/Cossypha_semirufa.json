@@ -1,10 +1,10 @@
 {
  "sci": "Cossypha semirufa",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 12795,
   "name": "Cossypha semirufa",
-  "observations": 261,
+  "observations": 280,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Rüppell's_robin-chat",
   "common": "Rüppell's Robin-Chat"
  },
@@ -34,14 +34,6 @@
    "date": "2019-03-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/606654011/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) koenbetjes, some rights reserved (CC BY-NC)",
-   "obs": 334102556,
-   "place": "Lari, Kenya",
-   "date": "2026-01-09"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244374355/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) rudyclaeys, some rights reserved (CC BY-NC)",
@@ -50,12 +42,12 @@
    "date": "2014-08-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/485550263/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/606654011/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) titi-uu, some rights reserved (CC BY-NC)",
-   "obs": 270015802,
-   "place": "Karura Forest, Nairobi, Kenya",
-   "date": "2024-11-01"
+   "attribution": "(c) koenbetjes, some rights reserved (CC BY-NC)",
+   "obs": 334102556,
+   "place": "Lari, Kenya",
+   "date": "2026-01-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568228154/{size}.jpg",
@@ -66,18 +58,26 @@
    "date": "2025-04-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701065644/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/485550263/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) christiaandevries, some rights reserved (CC BY-NC)",
-   "obs": 383084754,
-   "place": "Mara, Kenia",
-   "date": "2016-09-11"
+   "attribution": "(c) titi-uu, some rights reserved (CC BY-NC)",
+   "obs": 270015802,
+   "place": "Karura Forest, Nairobi, Kenya",
+   "date": "2024-11-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451968596/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) John Sterling, some rights reserved (CC BY-NC)",
+   "obs": 252474055,
+   "place": "Debre Libanos, Oromia, ET",
+   "date": "2024-11-19"
   }
  ],
  "wiki": {
   "title": "Rüppell's robin-chat",
   "url": "https://en.wikipedia.org/wiki/R%C3%BCppell%27s_robin-chat",
-  "revision": 1315189715,
+  "revision": 1380703038,
   "sections": [
    {
     "h": null,

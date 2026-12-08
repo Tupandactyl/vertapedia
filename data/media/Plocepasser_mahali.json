@@ -1,10 +1,10 @@
 {
  "sci": "Plocepasser mahali",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 14115,
   "name": "Plocepasser mahali",
-  "observations": 5445,
+  "observations": 5750,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-browed_sparrow-weaver",
   "common": "White-browed Sparrow-Weaver"
  },
@@ -42,6 +42,14 @@
    "date": "2015-02-22"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/755317369/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jarosław Krogulec, some rights reserved (CC BY-NC)",
+   "obs": 410660788,
+   "place": "Ngoliba, Kenia",
+   "date": "2026-09-20"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/422785760/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) leithallb, some rights reserved (CC BY-NC)",
@@ -58,26 +66,18 @@
    "date": "2007-12-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/467276891/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/747566564/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Subramanian Sevgan, some rights reserved (CC BY-NC)",
-   "obs": 260223420,
-   "place": "Kasarani, Nairobi, Kenya",
-   "date": "2025-01-30"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/455313053/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) congonaturalist, some rights reserved (CC BY-NC)",
-   "obs": 254223097,
-   "place": "Badinglo, Bahr al Jabal, SD-BG, SS",
-   "date": "2024-12-02"
+   "attribution": "(c) Jarosław Krogulec, some rights reserved (CC BY-NC)",
+   "obs": 406855430,
+   "place": "Akorian, Kenia",
+   "date": "2026-09-14"
   }
  ],
  "wiki": {
   "title": "White-browed sparrow-weaver",
   "url": "https://en.wikipedia.org/wiki/White-browed_sparrow-weaver",
-  "revision": 1375767309,
+  "revision": 1383881458,
   "sections": [
    {
     "h": null,
@@ -183,10 +183,16 @@
    "photo": 650806460
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/289899558/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Paul Hoekman, some rights reserved (CC BY), uploaded by Paul Hoekman",
-   "photo": 289899558
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/640288129/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Corrie du Toit, some rights reserved (CC BY-NC), uploaded by Corrie du Toit",
+   "photo": 640288129
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/337119327/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+   "photo": 337119327
   }
  ]
 }

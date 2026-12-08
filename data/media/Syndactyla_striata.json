@@ -1,14 +1,23 @@
 {
  "sci": "Syndactyla striata",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 558502,
   "name": "Syndactyla striata",
-  "observations": 2,
+  "observations": 3,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Bolivian_recurvebill",
   "common": "Bolivian Recurvebill"
  },
- "photos": [],
+ "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/749782252/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Martin Kennewell, some rights reserved (CC BY-NC)",
+   "obs": 407950101,
+   "place": "Camino a Refugio Volcan, Florida, Bolivia",
+   "date": "2023-09-25"
+  }
+ ],
  "wiki": {
   "title": "Bolivian recurvebill",
   "url": "https://en.wikipedia.org/wiki/Bolivian_recurvebill",

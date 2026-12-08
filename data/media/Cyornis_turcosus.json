@@ -1,10 +1,10 @@
 {
  "sci": "Cyornis turcosus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 12846,
   "name": "Cyornis turcosus",
-  "observations": 439,
+  "observations": 465,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Malaysian_blue_flycatcher",
   "common": "Malaysian Blue Flycatcher"
  },
@@ -50,6 +50,14 @@
    "date": "2018-06-09"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/641270255/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Wich’yanan (Jay) Limparungpatthanakij, some rights reserved (CC BY-NC)",
+   "obs": 351404038,
+   "place": "Kinabatangan, MY-SA, MY",
+   "date": "2026-04-16"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/76450795/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Andy Frank, some rights reserved (CC BY-NC)",
@@ -64,28 +72,20 @@
    "obs": 208464940,
    "place": "Sabah, MY",
    "date": "2024-04-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/367926808/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) koenbetjes, some rights reserved (CC BY-NC)",
-   "obs": 207993345,
-   "place": "Sabah, MY",
-   "date": "2024-03-27"
   }
  ],
  "wiki": {
-  "title": "Malaysian blue flycatcher",
-  "url": "https://en.wikipedia.org/wiki/Malaysian_blue_flycatcher",
-  "revision": 1332883043,
+  "title": "Malayan blue flycatcher",
+  "url": "https://en.wikipedia.org/wiki/Malayan_blue_flycatcher",
+  "revision": 1383275626,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The Malaysian blue flycatcher (Cyornis turcosus) is a species of bird in the family Muscicapidae. It has a brilliant blue upperparts, a pale orange throat and chest, and a white belly. A slightly paler female has a whitish throat, while a male's is blue; the sexes are otherwise quite similar.",
+     "The Malayan blue flycatcher or Malaysian blue flycatcher (Cyornis turcosus) is a species of bird in the family Muscicapidae. It has a brilliant blue upperparts, a pale orange throat and chest, and a white belly. A slightly paler female has a whitish throat, while a male's is blue; the sexes are otherwise quite similar.",
      "The head is fairly uniformly blue, without boldly lighter or darker patches, unlike in many other \"blue flycatchers\". Pale and restricted orange also serve as a helpful identifying feature. A lowland species, restricted to secluded riverine forests in Sumatra and the Malay Peninsula but found in a variety of dry and wet forests on Borneo.",
-     "Its natural habitat is subtropical or tropical moist lowland forests, found in Malaysia, Thailand, Indonesia and Brunei. It is threatened by habitat loss. The bird is well known as 'Burung Sambar Biru' in Malaysia."
+     "Its natural habitat is subtropical or tropical moist lowland forests, found in Malaysia, Thailand, Indonesia and Brunei. It is threatened by habitat loss. The bird is well known as burung sambar biru in Malaysia."
     ]
    }
   ]

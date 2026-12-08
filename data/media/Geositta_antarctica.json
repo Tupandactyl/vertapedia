@@ -1,10 +1,10 @@
 {
  "sci": "Geositta antarctica",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 10754,
   "name": "Geositta antarctica",
-  "observations": 95,
+  "observations": 100,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Short-billed_miner",
   "common": "Short-billed Miner"
  },
@@ -34,14 +34,6 @@
    "date": "2024-02-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342175783/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 194631720,
-   "place": "Río Grande, Tierra del Fuego, Argentina",
-   "date": "2023-12-16"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607251714/{size}.jpg",
    "license": "cc0",
    "attribution": "no rights reserved",
@@ -50,12 +42,12 @@
    "date": "2026-01-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/614424914/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Burak Doğansoysal, some rights reserved (CC BY-NC)",
-   "obs": 337927934,
-   "place": "Magdalena Island, Punta Arenas, Magallanes and Chilean Antarctica, Chile",
-   "date": "2026-02-02"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342175783/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 194631720,
+   "place": "Río Grande, Tierra del Fuego, Argentina",
+   "date": "2023-12-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344935237/{size}.jpg",
@@ -66,12 +58,20 @@
    "date": "2023-11-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350498079/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/614424914/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Maximiliano Aguilar, some rights reserved (CC BY-NC)",
-   "obs": 198816929,
-   "place": "Río Grande, Tierra del Fuego, Argentina",
-   "date": "2024-02-04"
+   "attribution": "(c) Burak Doğansoysal, some rights reserved (CC BY-NC)",
+   "obs": 337927934,
+   "place": "Magdalena Island, Punta Arenas, Magallanes and Chilean Antarctica, Chile",
+   "date": "2026-02-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/204747511/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Ezequiel Racker, some rights reserved (CC BY)",
+   "obs": 121021932,
+   "place": "Pto 9 de Julio, MLBA, Santa Cruz, Argentina",
+   "date": "2022-02-03"
   }
  ],
  "wiki": {
@@ -154,19 +154,19 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/209149884/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) ignacio_hernandez, nogle rettigheder forbeholdes (CC BY-NC), uploadet af ignacio_hernandez",
+   "attribution": "(c) ignacio_hernandez, some rights reserved (CC BY-NC), uploaded by ignacio_hernandez",
    "photo": 209149884
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/195916088/{size}.jpg",
    "license": "cc0",
-   "attribution": "ingen rettigheder forbeholdt, uploadet af Hugo Hulsberg",
+   "attribution": "no rights reserved, uploaded by Hugo Hulsberg",
    "photo": 195916088
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344935237/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) pkondrashov, nogle rettigheder forbeholdes (CC BY-NC)",
+   "attribution": "(c) pkondrashov, some rights reserved (CC BY-NC)",
    "photo": 344935237
   }
  ]

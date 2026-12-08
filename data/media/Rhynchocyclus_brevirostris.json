@@ -1,10 +1,10 @@
 {
  "sci": "Rhynchocyclus brevirostris",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 16365,
   "name": "Rhynchocyclus brevirostris",
-  "observations": 732,
+  "observations": 764,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Eye-ringed_flatbill",
   "common": "Eye-ringed Flatbill"
  },
@@ -18,12 +18,12 @@
    "date": "2019-07-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/551824487/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/289468119/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Lucija Makuc, some rights reserved (CC BY-NC)",
-   "obs": 306065320,
-   "place": "Field Station La Gamba, C. La Gamba, Provincia de Puntarenas, Golfito, 60703, Kostarika",
-   "date": "2025-07-11"
+   "attribution": "(c) Liam Pentangelo, some rights reserved (CC BY-NC)",
+   "obs": 167225119,
+   "place": "Puntarenas Province, Costa Rica",
+   "date": "2023-01-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251991225/{size}.jpg",
@@ -34,20 +34,12 @@
    "date": "2023-01-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/289468119/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/551824487/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Liam Pentangelo, some rights reserved (CC BY-NC)",
-   "obs": 167225119,
-   "place": "Puntarenas Province, Costa Rica",
-   "date": "2023-01-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/488029258/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Danny Tipton, some rights reserved (CC BY-NC)",
-   "obs": 271317654,
-   "place": "Orange Walk, BZ",
-   "date": "2025-03-29"
+   "attribution": "(c) Lucija Makuc, some rights reserved (CC BY-NC)",
+   "obs": 306065320,
+   "place": "Field Station La Gamba, C. La Gamba, Provincia de Puntarenas, Golfito, 60703, Kostarika",
+   "date": "2025-07-11"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/289072261/{size}.jpeg",
@@ -56,6 +48,14 @@
    "obs": 166908208,
    "place": "Tikal, Guatemala",
    "date": "2023-04-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/488029258/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Danny Tipton, some rights reserved (CC BY-NC)",
+   "obs": 271317654,
+   "place": "Orange Walk, BZ",
+   "date": "2025-03-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/413273352/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Eye-ringed flatbill",
   "url": "https://en.wikipedia.org/wiki/Eye-ringed_flatbill",
-  "revision": 1313837491,
+  "revision": 1379257799,
   "sections": [
    {
     "h": null,

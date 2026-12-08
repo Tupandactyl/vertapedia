@@ -1,14 +1,22 @@
 {
  "sci": "Empidonax albigularis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 16616,
   "name": "Empidonax albigularis",
-  "observations": 360,
+  "observations": 365,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-throated_flycatcher",
   "common": "White-throated Flycatcher"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701725110/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Rubén O. García Linares, some rights reserved (CC BY-NC)",
+   "obs": 383400946,
+   "place": "Cd. de México, México",
+   "date": "2026-05-17"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/293394713/{size}.jpg",
    "license": "cc-by-nc",
@@ -64,14 +72,6 @@
    "obs": 155068322,
    "place": "San Benito, Guatemala",
    "date": "2023-01-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456045476/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) abcdefgewing, some rights reserved (CC BY-NC)",
-   "obs": 254588654,
-   "place": "Orange Walk District, Belize",
-   "date": "2024-11-24"
   }
  ],
  "wiki": {

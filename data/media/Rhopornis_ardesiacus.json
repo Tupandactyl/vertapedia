@@ -1,10 +1,10 @@
 {
  "sci": "Rhopornis ardesiacus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 73346,
   "name": "Rhopornis ardesiacus",
-  "observations": 80,
+  "observations": 88,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Slender_antbird",
   "common": "Slender Antbird"
  },
@@ -18,12 +18,36 @@
    "date": "2018-11-07"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/754123239/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) John Bruin, some rights reserved (CC BY-NC)",
+   "obs": 410077477,
+   "place": "Bahia, BR",
+   "date": "2026-09-15"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/377578801/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Alessandro Rocha, some rights reserved (CC BY-NC)",
    "obs": 213642831,
    "place": "Bahia, BR",
    "date": "2024-05-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/754123178/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) John Bruin, some rights reserved (CC BY-NC)",
+   "obs": 410077469,
+   "place": "Bahia, BR",
+   "date": "2026-09-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342798409/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Laura Gaudette, some rights reserved (CC BY)",
+   "obs": 194935742,
+   "place": "Bahia, BR",
+   "date": "2023-12-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/646242281/{size}.jpg",
@@ -42,42 +66,18 @@
    "date": "2024-05-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342798409/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Laura Gaudette, some rights reserved (CC BY)",
-   "obs": 194935742,
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/311603456/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 179015921,
    "place": "Bahia, BR",
-   "date": "2023-12-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469753498/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) KENNEDY BORGES, some rights reserved (CC BY-NC)",
-   "obs": 261472466,
-   "place": "Bahia, BR",
-   "date": "2024-12-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/190825459/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) William R S Maciel, some rights reserved (CC BY-NC)",
-   "obs": 112948344,
-   "place": "Bahia, BR",
-   "date": "2017-10-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/566675326/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Bruce Wedderburn, some rights reserved (CC BY-NC)",
-   "obs": 313778631,
-   "place": "Bahia, BR",
-   "date": "2025-09-14"
+   "date": "2018-09-14"
   }
  ],
  "wiki": {
   "title": "Slender antbird",
   "url": "https://en.wikipedia.org/wiki/Slender_antbird",
-  "revision": 1351431249,
+  "revision": 1385813739,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Dendrocincla turdina",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 339651,
   "name": "Dendrocincla turdina",
-  "observations": 625,
+  "observations": 660,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Plain-winged_woodcreeper",
   "common": "Plain-winged Woodcreeper"
  },
@@ -16,6 +16,14 @@
    "obs": 8362107,
    "place": "Cariacica, ES, 29156-025, Brasil",
    "date": "2014-02-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/754133112/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Donald Davesne, some rights reserved (CC BY)",
+   "obs": 410082905,
+   "place": "Jardim Botânico, Rio de Janeiro, Brazil",
+   "date": "2025-08-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/693968443/{size}.jpg",
@@ -34,22 +42,6 @@
    "date": "2026-07-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/707491009/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Miguel Reis Rocha, some rights reserved (CC BY-NC)",
-   "obs": 386408678,
-   "place": "Ilhéus, BA, BR",
-   "date": "2026-07-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/676625071/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 370379498,
-   "place": "Ponta Negra - Saco Bravo (part 1), Paraty, RJ, BR",
-   "date": "2026-06-06"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/436613526/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) lararodriguesl_, some rights reserved (CC BY-NC)",
@@ -58,18 +50,34 @@
    "date": "2024-09-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/282601858/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/340986655/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Marco Antônio Zamith, some rights reserved (CC BY-NC)",
-   "obs": 163395313,
-   "place": "Parque Henrique Lage, Rio De Janeiro, RJ, BR",
-   "date": "2023-05-23"
+   "attribution": "(c) Alessandro Rocha, some rights reserved (CC BY-NC)",
+   "obs": 194047291,
+   "place": "Ilhéus - BA, Brasil",
+   "date": "2023-12-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/318311380/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jardel Leite, some rights reserved (CC BY-NC)",
+   "obs": 182553062,
+   "place": "Cachoeiras de Macacu - RJ, 28680-000, Brasil",
+   "date": "2023-09-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/707491009/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Miguel Reis Rocha, some rights reserved (CC BY-NC)",
+   "obs": 386408678,
+   "place": "Ilhéus, BA, BR",
+   "date": "2026-07-24"
   }
  ],
  "wiki": {
   "title": "Plain-winged woodcreeper",
   "url": "https://en.wikipedia.org/wiki/Plain-winged_woodcreeper",
-  "revision": 1355310526,
+  "revision": 1385816684,
   "sections": [
    {
     "h": null,

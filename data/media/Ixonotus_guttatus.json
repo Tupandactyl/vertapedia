@@ -1,10 +1,10 @@
 {
  "sci": "Ixonotus guttatus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 14672,
   "name": "Ixonotus guttatus",
-  "observations": 81,
+  "observations": 83,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Spotted_greenbul",
   "common": "Spotted Greenbul"
  },
@@ -42,20 +42,20 @@
    "date": "2025-08-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180599826/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Jay Pruett, some rights reserved (CC BY)",
-   "obs": 107386195,
-   "place": "Kakum National Park, Ghana",
-   "date": "2019-12-22"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/616473298/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Yorick Van Hoef, some rights reserved (CC BY-NC)",
    "obs": 338940887,
    "place": "Madingo-Kayes, Republic of the Congo",
    "date": "2026-02-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180599826/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Jay Pruett, some rights reserved (CC BY)",
+   "obs": 107386195,
+   "place": "Kakum National Park, Ghana",
+   "date": "2019-12-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13839874/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Spotted greenbul",
   "url": "https://en.wikipedia.org/wiki/Spotted_greenbul",
-  "revision": 1344529636,
+  "revision": 1380740234,
   "sections": [
    {
     "h": null,

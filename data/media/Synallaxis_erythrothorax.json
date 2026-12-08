@@ -1,10 +1,10 @@
 {
  "sci": "Synallaxis erythrothorax",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 10944,
   "name": "Synallaxis erythrothorax",
-  "observations": 269,
+  "observations": 275,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Rufous-breasted_spinetail",
   "common": "Rufous-breasted Spinetail"
  },
@@ -34,6 +34,14 @@
    "date": "2023-04-24"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/46776696/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Rolando Pasos Pérez, some rights reserved (CC BY-NC)",
+   "obs": 29954341,
+   "place": "Palizada, Camp., México",
+   "date": "2019-07-24"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14606785/{size}.jpg",
    "license": "cc-by-sa",
    "attribution": "(c) Gonzalo Zepeda Martínez, some rights reserved (CC BY-SA)",
@@ -50,28 +58,20 @@
    "date": "2025-04-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/567543664/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Cin-Ty Lee, some rights reserved (CC BY-NC)",
-   "obs": 314231070,
-   "place": "Santa Cruz De Yojoa, Cortes, HN",
-   "date": "2025-09-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/46776696/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Rolando Pasos Pérez, some rights reserved (CC BY-NC)",
-   "obs": 29954341,
-   "place": "Palizada, Camp., México",
-   "date": "2019-07-24"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27339564/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) David Sarkozi, some rights reserved (CC BY-NC)",
    "obs": 17885800,
    "place": "Cockscomb Basin Forest Reserve, , Stann Creek, BZ",
    "date": "2018-10-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/567543664/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Cin-Ty Lee, some rights reserved (CC BY-NC)",
+   "obs": 314231070,
+   "place": "Santa Cruz De Yojoa, Cortes, HN",
+   "date": "2025-09-07"
   }
  ],
  "wiki": {

@@ -1,22 +1,14 @@
 {
  "sci": "Thamnophilus punctatus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 15767,
   "name": "Thamnophilus punctatus",
-  "observations": 151,
+  "observations": 165,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Northern_slaty_antshrike",
   "common": "Northern Slaty-Antshrike"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338439527/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 192749200,
-   "place": "Macapá, AP, Brasil",
-   "date": "2023-10-14"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29544941/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 19232138,
    "place": "Guyana",
    "date": "2012-03-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338439527/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 192749200,
+   "place": "Macapá, AP, Brasil",
+   "date": "2023-10-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/419992458/{size}.jpg",
@@ -34,12 +34,12 @@
    "date": "2024-08-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/384373269/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/154286108/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) IPBio - Reserva Jutuarana, some rights reserved (CC BY-NC)",
-   "obs": 217285385,
-   "place": "Escola da Floresta",
-   "date": "2023-11-03"
+   "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC)",
+   "obs": 93117416,
+   "place": "Picota Province, Peru",
+   "date": "2014-05-20"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/75217334/{size}.jpeg",
@@ -50,12 +50,12 @@
    "date": "2019-11-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/154286108/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/384373269/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC)",
-   "obs": 93117416,
-   "place": "Picota Province, Peru",
-   "date": "2014-05-20"
+   "attribution": "(c) IPBio - Reserva Jutuarana, some rights reserved (CC BY-NC)",
+   "obs": 217285385,
+   "place": "Escola da Floresta",
+   "date": "2023-11-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470183714/{size}.jpg",

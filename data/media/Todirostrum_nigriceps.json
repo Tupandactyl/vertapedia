@@ -1,10 +1,10 @@
 {
  "sci": "Todirostrum nigriceps",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 17157,
   "name": "Todirostrum nigriceps",
-  "observations": 221,
+  "observations": 230,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black-headed_tody-flycatcher",
   "common": "Black-headed Tody-Flycatcher"
  },
@@ -26,20 +26,12 @@
    "date": "2025-04-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254679592/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/358860846/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Santi MD, some rights reserved (CC BY-NC)",
-   "obs": 147948752,
-   "place": "Puerto Nare, Antioquia, Colombia",
-   "date": "2023-01-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245542655/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Santi MD, some rights reserved (CC BY-NC)",
-   "obs": 143187042,
-   "place": "Santa Teresa, Dabeiba, Antioquia, Colombia",
-   "date": "2022-11-25"
+   "attribution": "(c) Linda, some rights reserved (CC BY-NC)",
+   "obs": 203139662,
+   "place": "Chimán District, Panamá Province, Panama",
+   "date": "2024-03-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/238364438/{size}.jpeg",
@@ -50,20 +42,12 @@
    "date": "2022-08-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6567841/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245542655/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Heather Pickard, some rights reserved (CC BY-NC)",
-   "obs": 5305048,
-   "place": "Alajuela Province, Guatuso, Costa Rica",
-   "date": "2008-02-13"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/358860846/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Linda, some rights reserved (CC BY-NC)",
-   "obs": 203139662,
-   "place": "Chimán District, Panamá Province, Panama",
-   "date": "2024-03-14"
+   "attribution": "(c) Santi MD, some rights reserved (CC BY-NC)",
+   "obs": 143187042,
+   "place": "Santa Teresa, Dabeiba, Antioquia, Colombia",
+   "date": "2022-11-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/403697966/{size}.jpeg",
@@ -72,12 +56,28 @@
    "obs": 227557478,
    "place": "Panama, Panamá Province, Panama",
    "date": "2022-10-31"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6567841/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Heather Pickard, some rights reserved (CC BY-NC)",
+   "obs": 5305048,
+   "place": "Alajuela Province, Guatuso, Costa Rica",
+   "date": "2008-02-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254679592/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Santi MD, some rights reserved (CC BY-NC)",
+   "obs": 147948752,
+   "place": "Puerto Nare, Antioquia, Colombia",
+   "date": "2023-01-28"
   }
  ],
  "wiki": {
   "title": "Black-headed tody-flycatcher",
   "url": "https://en.wikipedia.org/wiki/Black-headed_tody-flycatcher",
-  "revision": 1350433534,
+  "revision": 1382001468,
   "sections": [
    {
     "h": null,
@@ -159,10 +159,16 @@
    "photo": 2615635
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/77958/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Jerry Oldenettel, some rights reserved (CC BY-NC-SA)",
-   "photo": 77958
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/520051650/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Robin Gwen Agarwal, some rights reserved (CC BY-NC), uploaded by Robin Gwen Agarwal",
+   "photo": 520051650
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/359835104/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Alonso Garcia, some rights reserved (CC BY-NC), uploaded by Alonso Garcia",
+   "photo": 359835104
   }
  ]
 }

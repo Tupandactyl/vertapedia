@@ -1,14 +1,22 @@
 {
  "sci": "Zosterops palpebrosus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 980260,
   "name": "Zosterops palpebrosus",
-  "observations": 4836,
+  "observations": 5146,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Indian_white-eye",
   "common": "Indian White-eye"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/754823142/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Cane and Camera, some rights reserved (CC BY-NC)",
+   "obs": 410421169,
+   "place": "Rajasthan, IN",
+   "date": "2026-10-23"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15913553/{size}.jpg",
    "license": "cc-by-nc",
@@ -16,14 +24,6 @@
    "obs": 11218001,
    "place": "Vignana Kendra, Bengaluru, Karnataka, India",
    "date": "2018-02-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/181176113/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Surabhi Srivastava, some rights reserved (CC BY)",
-   "obs": 107691437,
-   "place": "Narsapur Forest Range, Telangana",
-   "date": "2022-02-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/600252796/{size}.jpg",
@@ -34,12 +34,28 @@
    "date": "2025-02-08"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/181176113/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Surabhi Srivastava, some rights reserved (CC BY)",
+   "obs": 107691437,
+   "place": "Narsapur Forest Range, Telangana",
+   "date": "2022-02-27"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/157901084/{size}.jpeg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) VarmaX, some rights reserved (CC BY-NC-SA)",
    "obs": 95133917,
    "place": "Whisper Valley, Hyderabad, Telangana 500090, India",
    "date": "2021-09-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/434300626/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Tahir Abbas Awan, some rights reserved (CC BY-NC)",
+   "obs": 243550450,
+   "place": "Margala Hills, Islamabad, Islamabad Capital Territory, Pakistan",
+   "date": "2018-04-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109086652/{size}.jpg",
@@ -56,28 +72,12 @@
    "obs": 330958050,
    "place": "Sanjayanagara, Bengaluru, Karnataka 560094, India",
    "date": "2025-03-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/434300626/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Tahir Abbas Awan, some rights reserved (CC BY-NC)",
-   "obs": 243550450,
-   "place": "Margala Hills, Islamabad, Islamabad Capital Territory, Pakistan",
-   "date": "2018-04-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/567230729/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Md. Imrul Kayes, some rights reserved (CC BY-NC)",
-   "obs": 314067669,
-   "place": "Paik Para, Bangladesh",
-   "date": "2018-02-25"
   }
  ],
  "wiki": {
   "title": "Indian white-eye",
   "url": "https://en.wikipedia.org/wiki/Indian_white-eye",
-  "revision": 1357530325,
+  "revision": 1385827151,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Phacellodomus striaticeps",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 11614,
   "name": "Phacellodomus striaticeps",
-  "observations": 191,
+  "observations": 200,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Streak-fronted_thornbird",
   "common": "Streak-fronted Thornbird"
  },
@@ -16,6 +16,14 @@
    "obs": 105216125,
    "place": "El Mollar, Tucumán, Argentina",
    "date": "2022-01-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/737453980/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Tiziano Luka Pesci Rubilar, some rights reserved (CC BY)",
+   "obs": 401768138,
+   "place": "Tafí del Valle, Tucumán, Argentina",
+   "date": "2026-08-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/426128973/{size}.jpeg",
@@ -32,14 +40,6 @@
    "obs": 117787588,
    "place": "Tafí del Valle, Tucumán, Argentina",
    "date": "2018-04-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/490682281/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 272737175,
-   "place": "Valle Grande, Jujuy, Argentina",
-   "date": "2025-04-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/39408407/{size}.jpeg",
@@ -66,18 +66,18 @@
    "date": "2022-08-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/78928732/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Carlos Schmidtutz, some rights reserved (CC BY-NC)",
-   "obs": 49716287,
-   "place": "Parque Nacional Los Cardones, Valle Encantado, Salta, Argentina",
-   "date": "2019-10-12"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/490682281/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 272737175,
+   "place": "Valle Grande, Jujuy, Argentina",
+   "date": "2025-04-09"
   }
  ],
  "wiki": {
   "title": "Streak-fronted thornbird",
   "url": "https://en.wikipedia.org/wiki/Streak-fronted_thornbird",
-  "revision": 1355308253,
+  "revision": 1389051605,
   "sections": [
    {
     "h": null,
@@ -90,7 +90,7 @@
     "h": "Taxonomy and systematics",
     "level": 2,
     "paras": [
-     "The streak-fronted thornbird has two subspecies, the nominate P. s. striaticeps (d'Orbigny & Lafresnaye, 1838) and P. s. griseipectus (Chapman, 1919). However, some authors consider the second to be a tentative rather than confirmed separate taxon, and note that some other populations differ more from the nominate than it does."
+     "The streak-fronted thornbird has two subspecies, the nominate P. s. striaticeps (d'Orbigny & de Lafresnaye, 1839) and P. s. griseipectus (Chapman, 1919). However, some authors consider the second to be a tentative rather than confirmed separate taxon, and note that some other populations differ more from the nominate than it does."
     ]
    },
    {

@@ -1,10 +1,10 @@
 {
  "sci": "Empidonax difficilis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 16598,
   "name": "Empidonax difficilis",
-  "observations": 17458,
+  "observations": 17646,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Western_flycatcher",
   "common": "Western Flycatcher"
  },
@@ -34,6 +34,14 @@
    "date": "2023-11-21"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/440144300/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) David D. Weldon, some rights reserved (CC BY-NC)",
+   "obs": 246536760,
+   "place": "Manhattan Beach, CA 90266, USA",
+   "date": "2024-10-09"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/635731233/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Eric Johnson, some rights reserved (CC BY-NC)",
@@ -58,14 +66,6 @@
    "date": "2022-08-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/440144300/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David D. Weldon, some rights reserved (CC BY-NC)",
-   "obs": 246536760,
-   "place": "Manhattan Beach, CA 90266, USA",
-   "date": "2024-10-09"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/316518016/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Western flycatcher",
   "url": "https://en.wikipedia.org/wiki/Western_flycatcher",
-  "revision": 1374675865,
+  "revision": 1379824594,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Leucoptilon concretum",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 1506136,
   "name": "Leucoptilon concretum",
-  "observations": 64,
+  "observations": 68,
   "wikipedia_url": "https://en.wikipedia.org/wiki/White-tailed_flycatcher",
   "common": "White-tailed Flycatcher"
  },
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "White-tailed flycatcher",
   "url": "https://en.wikipedia.org/wiki/White-tailed_flycatcher",
-  "revision": 1375238640,
+  "revision": 1383967763,
   "sections": [
    {
     "h": null,
@@ -102,6 +102,12 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/732587415/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Julie Mellinger, some rights reserved (CC BY-NC), uploaded by Julie Mellinger",
+   "photo": 732587415
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/65424355/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) M. A. Naturalist, some rights reserved (CC BY-NC), uploaded by M. A. Naturalist",
@@ -112,12 +118,6 @@
    "license": "cc-by-nc",
    "attribution": "(c) M. A. Naturalist, some rights reserved (CC BY-NC), uploaded by M. A. Naturalist",
    "photo": 65424329
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/65590811/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) M. A. Naturalist, some rights reserved (CC BY-NC), uploaded by M. A. Naturalist",
-   "photo": 65590811
   }
  ]
 }

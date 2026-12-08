@@ -1,22 +1,14 @@
 {
  "sci": "Turdoides hypoleuca",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 73533,
   "name": "Turdoides hypoleuca",
-  "observations": 241,
+  "observations": 258,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Northern_pied_babbler",
   "common": "Northern Pied-Babbler"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458493863/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Mark Dennis, some rights reserved (CC BY-NC)",
-   "obs": 255800336,
-   "place": "Naro Moru, Kenya",
-   "date": "2024-11-14"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/544050287/{size}.jpg",
    "license": "cc-by-nc",
@@ -42,20 +34,20 @@
    "date": "2016-09-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/685272585/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) cwait, some rights reserved (CC BY-NC)",
-   "obs": 374885590,
-   "place": "Kajiado East, KE-KJ, KE",
-   "date": "2026-06-24"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114741847/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
    "obs": 70564912,
    "place": "Kilosa, Tanzania",
    "date": "2014-10-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458493863/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Mark Dennis, some rights reserved (CC BY-NC)",
+   "obs": 255800336,
+   "place": "Naro Moru, Kenya",
+   "date": "2024-11-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/453741546/{size}.jpg",
@@ -66,18 +58,26 @@
    "date": "2021-01-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/275708252/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/685272585/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Paul Tavares, some rights reserved (CC BY-NC)",
-   "obs": 159572985,
-   "place": "Tarangire National Park, Tanzania",
-   "date": "2023-04-03"
+   "attribution": "(c) cwait, some rights reserved (CC BY-NC)",
+   "obs": 374885590,
+   "place": "Kajiado East, KE-KJ, KE",
+   "date": "2026-06-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/771286198/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) gracerunner, some rights reserved (CC BY-NC)",
+   "obs": 418608904,
+   "place": "Kajiado East, Kajiado, Kajiado, KE",
+   "date": "2026-12-04"
   }
  ],
  "wiki": {
   "title": "Northern pied babbler",
   "url": "https://en.wikipedia.org/wiki/Northern_pied_babbler",
-  "revision": 1315082050,
+  "revision": 1379257990,
   "sections": [
    {
     "h": null,
@@ -92,22 +92,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55739573/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Seig, some rights reserved (CC BY), uploaded by Seig",
-   "photo": 55739573
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5336829/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Valentina Storti, some rights reserved (CC BY)",
-   "photo": 5336829
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5336831/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/453741706/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Peter Steward, some rights reserved (CC BY-NC)",
-   "photo": 5336831
+   "attribution": "(c) Carlo, some rights reserved (CC BY-NC), uploaded by Carlo",
+   "photo": 453741706
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/216315012/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) neilbachie, some rights reserved (CC BY-NC)",
+   "photo": 216315012
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/211074345/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) rguinness, some rights reserved (CC BY-NC), uploaded by rguinness",
+   "photo": 211074345
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "sci": "Turdoides leucocephala",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 73534,
   "name": "Turdoides leucocephala",
@@ -18,20 +18,20 @@
    "date": "2024-03-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629658651/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Mohamed Salah, some rights reserved (CC BY-NC)",
-   "obs": 345502176,
-   "place": "Khartoum, Sudan",
-   "date": "2021-02-13"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59043366/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
    "obs": 37263828,
    "place": "North Gondar, Ethiopia",
    "date": "2019-11-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629658651/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Mohamed Salah, some rights reserved (CC BY-NC)",
+   "obs": 345502176,
+   "place": "Khartoum, Sudan",
+   "date": "2021-02-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/627520892/{size}.jpg",
@@ -69,16 +69,22 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59043366/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nik Borrow, algunos derechos reservados (CC BY-NC), subido por Nik Borrow",
+   "photo": 59043366
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13320395/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Nik Borrow, algunos derechos reservados (CC BY-NC)",
    "photo": 13320395
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13320396/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629660735/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
-   "photo": 13320396
+   "attribution": "(c) Mohamed Salah, algunos derechos reservados (CC BY-NC), subido por Mohamed Salah",
+   "photo": 629660735
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "sci": "Cinnyris ludovicensis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 145161,
   "name": "Cinnyris ludovicensis",
@@ -9,6 +9,22 @@
   "common": "Montane Double-collared Sunbird"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/602579614/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 332082878,
+   "place": "Dumbi, Cuanza Sul, AO",
+   "date": "2025-10-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/581517977/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 321536961,
+   "place": "Bibala, Namibe, AO",
+   "date": "2025-10-12"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52622088/{size}.jpg",
    "license": "cc-by",
@@ -34,28 +50,12 @@
    "date": "2024-09-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/602579614/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 332082878,
-   "place": "Dumbi, Cuanza Sul, AO",
-   "date": "2025-10-07"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/154683146/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC)",
    "obs": 93335960,
    "place": "Quitexe, Angola",
    "date": "2018-05-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/581517977/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 321536961,
-   "place": "Bibala, Namibe, AO",
-   "date": "2025-10-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605330121/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Ludwig's double-collared sunbird",
   "url": "https://en.wikipedia.org/wiki/Ludwig%27s_double-collared_sunbird",
-  "revision": 1124516091,
+  "revision": 1385806206,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Scytalopus diamantinensis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 73376,
   "name": "Scytalopus diamantinensis",
-  "observations": 29,
+  "observations": 32,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Diamantina_tapaculo",
   "common": "Diamantina Tapaculo"
  },
@@ -50,6 +50,14 @@
    "date": "2024-11-01"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/753281001/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) John Bruin, some rights reserved (CC BY-NC)",
+   "obs": 409661229,
+   "place": "Bahia, BR",
+   "date": "2026-09-13"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605987760/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Steve Foss, some rights reserved (CC BY-NC)",
@@ -64,14 +72,6 @@
    "obs": 257853841,
    "place": "Bahia, BR",
    "date": "2024-12-08"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/595972376/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Gabriel Völker Lacerda, some rights reserved (CC BY-NC)",
-   "obs": 328844985,
-   "place": "Bahia, BR",
-   "date": "2021-07-18"
   }
  ],
  "wiki": {

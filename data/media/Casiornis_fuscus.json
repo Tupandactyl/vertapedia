@@ -1,10 +1,10 @@
 {
  "sci": "Casiornis fuscus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 17101,
   "name": "Casiornis fuscus",
-  "observations": 77,
+  "observations": 79,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Ash-throated_casiornis",
   "common": "Ash-throated Casiornis"
  },
@@ -18,20 +18,20 @@
    "date": "2026-07-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446283068/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Thomaz de Carvalho Callado, some rights reserved (CC BY)",
-   "obs": 249638164,
-   "place": "Sítio Novo - RN, Brasil",
-   "date": "2024-07-11"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/699667001/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Romilson Silva Lopes Junior, some rights reserved (CC BY)",
    "obs": 382332804,
    "place": "Sobral, CE, Brasil",
    "date": "2026-07-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446283068/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Thomaz de Carvalho Callado, some rights reserved (CC BY)",
+   "obs": 249638164,
+   "place": "Sítio Novo - RN, Brasil",
+   "date": "2024-07-11"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/416898414/{size}.jpeg",
@@ -64,12 +64,20 @@
    "obs": 342600079,
    "place": "Lajes - RN, Brasil",
    "date": "2026-02-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/390981433/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Lucas Tavares, some rights reserved (CC BY-NC)",
+   "obs": 220811026,
+   "place": "Canindé - CE, Brasil",
+   "date": "2022-12-15"
   }
  ],
  "wiki": {
   "title": "Ash-throated casiornis",
   "url": "https://en.wikipedia.org/wiki/Ash-throated_casiornis",
-  "revision": 1325799796,
+  "revision": 1380705941,
   "sections": [
    {
     "h": null,
@@ -146,13 +154,13 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/435093391/{size}.png",
    "license": "cc-by",
-   "attribution": "(c) Renato Bandeira, some rights reserved (CC BY), uploaded by Renato Bandeira",
+   "attribution": "(c) Renato Bandeira, bazı hakları saklıdır (CC BY), yükleyen: Renato Bandeira",
    "photo": 435093391
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11040345/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) fabiomanfredini, some rights reserved (CC BY-NC), uploaded by fabiomanfredini",
+   "attribution": "(c) fabiomanfredini, bazı hakları saklıdır (CC BY-NC), yükleyen: fabiomanfredini",
    "photo": 11040345
   }
  ]

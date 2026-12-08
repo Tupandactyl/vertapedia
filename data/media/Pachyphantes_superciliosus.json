@@ -1,14 +1,22 @@
 {
  "sci": "Pachyphantes superciliosus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 145333,
   "name": "Pachyphantes superciliosus",
-  "observations": 111,
+  "observations": 116,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Compact_weaver",
   "common": "Compact Weaver"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/591213346/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) avocat, some rights reserved (CC BY)",
+   "obs": 326436353,
+   "place": "Masindi, Uganda",
+   "date": "2025-08-17"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/310295085/{size}.jpeg",
    "license": "cc-by-nc",
@@ -18,12 +26,12 @@
    "date": "2023-08-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/591213346/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) avocat, some rights reserved (CC BY)",
-   "obs": 326436353,
-   "place": "Masindi, Uganda",
-   "date": "2025-08-17"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59865063/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Mark Hulme, some rights reserved (CC BY-NC)",
+   "obs": 37725999,
+   "place": "Komenda, Ghana",
+   "date": "2010-03-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/565648916/{size}.jpg",
@@ -40,14 +48,6 @@
    "obs": 59227587,
    "place": "Atiwa, Ghana",
    "date": "2013-02-18"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59865063/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Mark Hulme, some rights reserved (CC BY-NC)",
-   "obs": 37725999,
-   "place": "Komenda, Ghana",
-   "date": "2010-03-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/486373614/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Compact weaver",
   "url": "https://en.wikipedia.org/wiki/Compact_weaver",
-  "revision": 1323578479,
+  "revision": 1380713940,
   "sections": [
    {
     "h": null,
@@ -106,19 +106,19 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354542270/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Robin Fjellström, some rights reserved (CC BY-NC), uploaded by Robin Fjellström",
+   "attribution": "(c) Robin Fjellström, alguns direitos reservados (CC BY-NC), carregado por Robin Fjellström",
    "photo": 354542270
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/82694495/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC), uploaded by Nik Borrow",
+   "attribution": "(c) Nik Borrow, alguns direitos reservados (CC BY-NC), carregado por Nik Borrow",
    "photo": 82694495
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4590846/{size}.jpg",
    "license": "cc-by-sa",
-   "attribution": "(c) Francesco Veronesi, some rights reserved (CC BY-SA)",
+   "attribution": "(c) Francesco Veronesi, alguns direitos reservados (CC BY-SA)",
    "photo": 4590846
   }
  ]

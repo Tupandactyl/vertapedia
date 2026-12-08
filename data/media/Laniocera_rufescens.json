@@ -1,10 +1,10 @@
 {
  "sci": "Laniocera rufescens",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 8736,
   "name": "Laniocera rufescens",
-  "observations": 63,
+  "observations": 65,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Speckled_mourner",
   "common": "Speckled Mourner"
  },
@@ -34,6 +34,14 @@
    "date": "2022-09-11"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4457974/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Andy Jones, some rights reserved (CC BY-NC)",
+   "obs": 3814125,
+   "place": "Darien, Panama",
+   "date": "2016-03-27"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/357748503/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) boverser, some rights reserved (CC BY-NC)",
@@ -48,14 +56,6 @@
    "obs": 258447360,
    "place": "Panama, Panamá Province, Panama",
    "date": "2021-11-09"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4457974/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Andy Jones, some rights reserved (CC BY-NC)",
-   "obs": 3814125,
-   "place": "Darien, Panama",
-   "date": "2016-03-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/181067767/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Speckled mourner",
   "url": "https://en.wikipedia.org/wiki/Speckled_mourner",
-  "revision": 1319071344,
+  "revision": 1380706221,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Cotinga nattererii",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 8912,
   "name": "Cotinga nattererii",
-  "observations": 298,
+  "observations": 321,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Blue_cotinga",
   "common": "Blue Cotinga"
  },
@@ -19,8 +19,8 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/627904392/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Dan Fitzgerald (Fitz), some rights reserved (CC BY-NC)",
+   "license": "cc0",
+   "attribution": "no rights reserved",
    "obs": 344602152,
    "place": "Darién Province, Panama",
    "date": "2026-02-26"
@@ -58,26 +58,26 @@
    "date": "2025-03-17"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757349754/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) bzimmerbirds, some rights reserved (CC BY-NC)",
+   "obs": 411664682,
+   "place": "Colon, PA",
+   "date": "2026-10-20"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/296714625/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Daniel S. Katz, some rights reserved (CC BY)",
    "obs": 171020521,
    "place": "Canopy Tower, Panama",
    "date": "2023-06-08"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5567401/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) alcedo77, some rights reserved (CC BY-NC)",
-   "obs": 4604412,
-   "place": "Gaillard (O. Torrijos), , Panamá, PA",
-   "date": "2016-11-20"
   }
  ],
  "wiki": {
   "title": "Blue cotinga",
   "url": "https://en.wikipedia.org/wiki/Blue_cotinga",
-  "revision": 1363718794,
+  "revision": 1379254010,
   "sections": [
    {
     "h": null,

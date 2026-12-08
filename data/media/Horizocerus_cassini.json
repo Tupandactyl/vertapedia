@@ -1,10 +1,10 @@
 {
  "sci": "Horizocerus cassini",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 1505270,
   "name": "Horizocerus cassini",
-  "observations": 112,
+  "observations": 115,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Eastern_long-tailed_hornbill",
   "common": "Eastern Long-tailed Hornbill"
  },
@@ -50,20 +50,20 @@
    "date": "2019-10-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/545933432/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) markusgmeiner, some rights reserved (CC BY-NC)",
-   "obs": 302914374,
-   "place": "Dja-Wildtierreservat, Somalomo, East Region, CM",
-   "date": "2025-05-26"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205743842/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) timothylloyd, some rights reserved (CC BY-NC)",
    "obs": 121574281,
    "place": "Semliki, Hoima, UG",
    "date": "2022-06-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/545933432/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) markusgmeiner, some rights reserved (CC BY-NC)",
+   "obs": 302914374,
+   "place": "Dja-Wildtierreservat, Somalomo, East Region, CM",
+   "date": "2025-05-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41543932/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Eastern long-tailed hornbill",
   "url": "https://en.wikipedia.org/wiki/Eastern_long-tailed_hornbill",
-  "revision": 1313882701,
+  "revision": 1379690978,
   "sections": [
    {
     "h": null,
@@ -99,19 +99,19 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/106486679/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Nik Borrow, osa oikeuksista pidätetään (CC BY-NC), lähettänyt Nik Borrow",
+   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC), uploaded by Nik Borrow",
    "photo": 106486679
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205743842/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) timothylloyd, osa oikeuksista pidätetään (CC BY-NC), lähettänyt timothylloyd",
+   "attribution": "(c) timothylloyd, some rights reserved (CC BY-NC), uploaded by timothylloyd",
    "photo": 205743842
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41543932/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Mathias D'haen, osa oikeuksista pidätetään (CC BY-NC), lähettänyt Mathias D'haen",
+   "attribution": "(c) Mathias D'haen, some rights reserved (CC BY-NC), uploaded by Mathias D'haen",
    "photo": 41543932
   }
  ]

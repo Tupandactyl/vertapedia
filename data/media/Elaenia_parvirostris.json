@@ -1,10 +1,10 @@
 {
  "sci": "Elaenia parvirostris",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 16733,
   "name": "Elaenia parvirostris",
-  "observations": 2205,
+  "observations": 2384,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Small-billed_elaenia",
   "common": "Small-billed Elaenia"
  },
@@ -26,20 +26,20 @@
    "date": "2021-11-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105982831/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Leonardo Adrián LEIVA, some rights reserved (CC BY-NC)",
-   "obs": 65808205,
-   "place": "La Capital, Santa Fe, Argentina",
-   "date": "2020-11-21"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/460581017/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Diego Trillo, some rights reserved (CC BY-NC)",
    "obs": 256833602,
    "place": "Eco Area Avellaneda, Provincia de Buenos Aires, Argentina",
    "date": "2024-12-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105982831/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Leonardo Adrián LEIVA, some rights reserved (CC BY-NC)",
+   "obs": 65808205,
+   "place": "La Capital, Santa Fe, Argentina",
+   "date": "2020-11-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11040316/{size}.jpg",
@@ -152,10 +152,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/103260661/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110685605/{size}.jpg",
    "license": "cc-by",
-   "attribution": "(c) Reinaldo de Oliveira Elias, some rights reserved (CC BY), uploaded by Reinaldo de Oliveira Elias",
-   "photo": 103260661
+   "attribution": "(c) Luciano Massa, some rights reserved (CC BY), uploaded by Luciano Massa",
+   "photo": 110685605
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/751826918/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) barnacl, some rights reserved (CC BY-NC)",
+   "photo": 751826918
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59361658/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Adrian Braidotti, some rights reserved (CC BY-NC), uploaded by Adrian Braidotti",
+   "photo": 59361658
   }
  ]
 }

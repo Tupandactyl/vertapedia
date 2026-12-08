@@ -1,10 +1,10 @@
 {
  "sci": "Epinecrophylla ornata",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 72837,
   "name": "Epinecrophylla ornata",
-  "observations": 46,
+  "observations": 47,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Ornate_antwren",
   "common": "Ornate Stipplethroat"
  },
@@ -26,14 +26,6 @@
    "date": "2006-01-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/381935407/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ronaldo Garcia, some rights reserved (CC BY-NC)",
-   "obs": 215989791,
-   "place": "Parauapebas, PA, 68515-000, Brasil",
-   "date": "2024-04-21"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/418053287/{size}.jpg",
    "license": "cc0",
    "attribution": "no rights reserved",
@@ -42,12 +34,12 @@
    "date": "2019-12-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/259759518/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/381935407/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Emily Hjalmarson, some rights reserved (CC BY-NC)",
-   "obs": 150623324,
-   "place": "Sumaco Road, Ecuador",
-   "date": "2022-10-11"
+   "attribution": "(c) Ronaldo Garcia, some rights reserved (CC BY-NC)",
+   "obs": 215989791,
+   "place": "Parauapebas, PA, 68515-000, Brasil",
+   "date": "2024-04-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/362054715/{size}.jpg",
@@ -56,6 +48,14 @@
    "obs": 204811352,
    "place": "Archidona Canton, Ecuador",
    "date": "2024-03-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/259759518/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Emily Hjalmarson, some rights reserved (CC BY-NC)",
+   "obs": 150623324,
+   "place": "Sumaco Road, Ecuador",
+   "date": "2022-10-11"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/169489235/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Ornate stipplethroat",
   "url": "https://en.wikipedia.org/wiki/Ornate_stipplethroat",
-  "revision": 1352111384,
+  "revision": 1389783757,
   "sections": [
    {
     "h": null,

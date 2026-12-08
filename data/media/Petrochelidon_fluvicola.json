@@ -1,10 +1,10 @@
 {
  "sci": "Petrochelidon fluvicola",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 144804,
   "name": "Petrochelidon fluvicola",
-  "observations": 867,
+  "observations": 915,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Streak-throated_swallow",
   "common": "Streak-throated Swallow"
  },
@@ -18,12 +18,28 @@
    "date": "2023-08-24"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/549403040/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Tejas M, some rights reserved (CC BY)",
+   "obs": 304743339,
+   "place": "Sarambhada, Gujarat 363330, India",
+   "date": "2025-08-07"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/654804080/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Ajay Malik., some rights reserved (CC BY-NC)",
    "obs": 358915819,
    "place": "NH 52, Jind, Haryana, IN",
    "date": "2026-05-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/264774581/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Tejas M, some rights reserved (CC BY)",
+   "obs": 153308595,
+   "place": "864R+2R6, Runde, Maharashtra 421605, India",
+   "date": "2023-04-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/596913973/{size}.jpg",
@@ -56,22 +72,6 @@
    "obs": 309227440,
    "place": "Shegaon Dumala, Maharashtra 413304, India",
    "date": "2024-11-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/538599929/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Tahir Abbas Awan, some rights reserved (CC BY-NC)",
-   "obs": 298977713,
-   "place": "Marala, Pakistan",
-   "date": "2025-07-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/610605692/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) lucamatyas, some rights reserved (CC BY-NC)",
-   "obs": 336052402,
-   "place": "Al Ahsa, Eastern Region, SA",
-   "date": "2026-01-19"
   }
  ],
  "wiki": {
@@ -125,16 +125,16 @@
    "photo": 303497672
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/264774581/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Tejas M, some rights reserved (CC BY), uploaded by Tejas M",
+   "photo": 264774581
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/94579594/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Altaf Hussain Talpur, some rights reserved (CC BY-NC), uploaded by Altaf Hussain Talpur",
    "photo": 94579594
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110380563/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Anil Kumar Verma, some rights reserved (CC BY-NC), uploaded by Anil Kumar Verma",
-   "photo": 110380563
   }
  ]
 }

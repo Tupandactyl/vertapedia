@@ -1,14 +1,22 @@
 {
  "sci": "Cranioleuca vulpina",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 578347,
   "name": "Cranioleuca vulpina",
-  "observations": 328,
+  "observations": 360,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Rusty-backed_spinetail",
   "common": "Rusty-backed Spinetail"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/567583668/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Rafael Rosa, some rights reserved (CC BY-SA)",
+   "obs": 314252335,
+   "place": "Campus da Usp, Ribeirão Preto - SP, Brazil",
+   "date": "2025-09-15"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27295945/{size}.jpeg",
    "license": "cc-by-nc",
@@ -26,28 +34,12 @@
    "date": "2021-05-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/567583668/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Rafael Rosa, some rights reserved (CC BY-SA)",
-   "obs": 314252335,
-   "place": "Campus da Usp, Ribeirão Preto - SP, Brazil",
-   "date": "2025-09-15"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593057725/{size}.jpg",
    "license": "cc-by-sa",
    "attribution": "(c) Francisco V. Bezerra Neto, some rights reserved (CC BY-SA)",
    "obs": 327360685,
    "place": "Aruanã - GO, 76710-000, Brasil",
    "date": "2025-11-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/204425094/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) joseluisblazquez, some rights reserved (CC BY-NC)",
-   "obs": 120840948,
-   "place": "Poconé - Mato Grosso, 78175-000, Brasil",
-   "date": "2018-07-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/313132245/{size}.jpeg",
@@ -58,18 +50,34 @@
    "date": "2023-08-01"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/646999405/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Rafael Rosa, some rights reserved (CC BY-SA)",
+   "obs": 354708934,
+   "place": "Agronomia, Piracicaba - SP, Brazil",
+   "date": "2026-04-24"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/62237551/{size}.jpeg",
    "license": "cc-by-sa",
    "attribution": "(c) Daniel Cavallari, some rights reserved (CC BY-SA)",
    "obs": 39244738,
    "place": "Campus da Usp, Ribeirão Preto - SP, Brasil",
    "date": "2020-02-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/204425094/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) joseluisblazquez, some rights reserved (CC BY-NC)",
+   "obs": 120840948,
+   "place": "Poconé - Mato Grosso, 78175-000, Brasil",
+   "date": "2018-07-27"
   }
  ],
  "wiki": {
   "title": "Rusty-backed spinetail",
   "url": "https://en.wikipedia.org/wiki/Rusty-backed_spinetail",
-  "revision": 1355307560,
+  "revision": 1380747993,
   "sections": [
    {
     "h": null,

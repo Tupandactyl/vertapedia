@@ -1,10 +1,10 @@
 {
  "sci": "Empidonax hammondii",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 16624,
   "name": "Empidonax hammondii",
-  "observations": 6815,
+  "observations": 7055,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Hammond's_flycatcher",
   "common": "Hammond's Flycatcher"
  },
@@ -24,6 +24,14 @@
    "obs": 173286899,
    "place": "Boulder County, CO, USA",
    "date": "2023-07-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/762175318/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Dan MacNeal, some rights reserved (CC BY)",
+   "obs": 414058516,
+   "place": "Waterloo, ON, CA",
+   "date": "2026-11-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/488619517/{size}.jpeg",
@@ -50,14 +58,6 @@
    "date": "2019-07-31"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254412873/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Davis Provan, some rights reserved (CC BY-NC)",
-   "obs": 147812294,
-   "place": "Balboa Park, San Diego, CA, USA",
-   "date": "2023-01-31"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30667297/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Ricardo Arredondo T., some rights reserved (CC BY-NC)",
@@ -66,12 +66,12 @@
    "date": "2019-01-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463356187/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254412873/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Sachi Snively, some rights reserved (CC BY-NC)",
-   "obs": 258280124,
-   "place": "Cariboo, BC, Canada",
-   "date": "2020-09-16"
+   "attribution": "(c) Davis Provan, some rights reserved (CC BY-NC)",
+   "obs": 147812294,
+   "place": "Balboa Park, San Diego, CA, USA",
+   "date": "2023-01-31"
   }
  ],
  "wiki": {

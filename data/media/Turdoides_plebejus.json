@@ -1,10 +1,10 @@
 {
  "sci": "Turdoides plebejus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 15057,
   "name": "Turdoides plebejus",
-  "observations": 675,
+  "observations": 717,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Brown_babbler",
   "common": "Brown Babbler"
  },
@@ -50,12 +50,20 @@
    "date": "2025-10-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/322096100/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/421891525/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) ONG OeBenin, some rights reserved (CC BY-NC)",
-   "obs": 184518331,
-   "place": "Natitingou, BJ-AK, BJ",
-   "date": "2023-09-11"
+   "attribution": "(c) cilifatou, some rights reserved (CC BY-NC)",
+   "obs": 237088081,
+   "place": "Tanguiéta, Bénin",
+   "date": "2024-05-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1460887/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Ron Savage, some rights reserved (CC BY-NC-SA)",
+   "obs": 1158783,
+   "place": "Juba, South Sudan",
+   "date": "2015-01-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/457741404/{size}.jpeg",
@@ -64,14 +72,6 @@
    "obs": 255421796,
    "place": "Parc Urbain Bangr Weogo",
    "date": "2024-12-17"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/324368512/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Abubakar S. Ringim, some rights reserved (CC BY-NC)",
-   "obs": 185705717,
-   "place": "Birnin Kudu, Jigawa, Nigeria",
-   "date": "2023-09-30"
   }
  ],
  "wiki": {
@@ -120,16 +120,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/648225/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/227324659/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Peter Steward, some rights reserved (CC BY-NC)",
-   "photo": 648225
+   "attribution": "(c) Iggino, some rights reserved (CC BY-NC), uploaded by Iggino",
+   "photo": 227324659
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/648227/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/321561541/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Isidro Vila Verde, some rights reserved (CC BY-NC)",
-   "photo": 648227
+   "attribution": "(c) Abubakar S. Ringim, some rights reserved (CC BY-NC), uploaded by Abubakar S. Ringim",
+   "photo": 321561541
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/79516373/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) ianrijsdijk, some rights reserved (CC BY-NC), uploaded by ianrijsdijk",
+   "photo": 79516373
   }
  ]
 }

@@ -1,10 +1,10 @@
 {
  "sci": "Hypsipetes thompsoni",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 14639,
   "name": "Hypsipetes thompsoni",
-  "observations": 99,
+  "observations": 103,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-headed_bulbul",
   "common": "White-headed Bulbul"
  },
@@ -34,28 +34,12 @@
    "date": "2026-01-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605061405/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Sam Hambly, some rights reserved (CC BY-NC)",
-   "obs": 333293403,
-   "place": "Thailand",
-   "date": "2026-01-03"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246266433/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) pine-wood, some rights reserved (CC BY-NC)",
    "obs": 143583362,
    "place": "119 Tambon Ban Luang, Amphoe Chom Thong, Chang Wat Chiang Mai 50160, Thailand",
    "date": "2017-01-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/546778500/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Ian Dugdale, some rights reserved (CC BY)",
-   "obs": 303365115,
-   "place": "Ban Luang, Chom Thong District, Chiang Mai, Thailand",
-   "date": "2009-01-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/569860829/{size}.jpg",
@@ -66,18 +50,34 @@
    "date": "2024-12-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/576808285/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/546778500/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Ian Dugdale, some rights reserved (CC BY)",
+   "obs": 303365115,
+   "place": "Ban Luang, Chom Thong District, Chiang Mai, Thailand",
+   "date": "2009-01-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605061405/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) johnlerond, some rights reserved (CC BY-NC)",
-   "obs": 319110673,
-   "place": "Mae Sun, Fang District, Chiang Mai, Thailand",
-   "date": "2017-01-05"
+   "attribution": "(c) Sam Hambly, some rights reserved (CC BY-NC)",
+   "obs": 333293403,
+   "place": "Thailand",
+   "date": "2026-01-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768466937/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Pandu Ilmi Prastyanto, some rights reserved (CC BY-NC)",
+   "obs": 417202349,
+   "place": "Ban Luang, Chom Thong District, Chiang Mai, Thailand",
+   "date": "2026-11-21"
   }
  ],
  "wiki": {
   "title": "White-headed bulbul",
   "url": "https://en.wikipedia.org/wiki/White-headed_bulbul",
-  "revision": 1374997742,
+  "revision": 1388827083,
   "sections": [
    {
     "h": null,
@@ -92,6 +92,13 @@
     "level": 2,
     "paras": [
      "The white-headed bulbul was previously placed in the monotypic genus Cerasophila (literally meaning \"cherry-lover\"). Following recently molecular phylogenetic studies, it is now placed in the genus Hypsipetes. Alternate names for the white-headed bulbul include Bingham's bulbul and brown-vented bulbul."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "A uniquely-plumaged, average-sized bulbul, the white-headed bulbul grows to an average length of 20 cm (7.9 in) and an average weight of 42 g (1.5 oz). It has a largely smoky-grey body and snow-white head, alongside its coral-red legs and bill. The eyes are surrounded by a narrow black eyering. The wings are darker grey than the rest of the body, while the vent is reddish-chestnut. The species may be confused with some white-headed morphs of the black bulbul, but differs from that species in its lighter colouration, vivid rufous-chestnut vent, smaller size, and smoother head plumage."
     ]
    }
   ]

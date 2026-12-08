@@ -1,22 +1,14 @@
 {
  "sci": "Argya aylmeri",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 1289420,
   "name": "Argya aylmeri",
-  "observations": 40,
+  "observations": 42,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Scaly_chatterer",
   "common": "Scaly Chatterer"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/635073363/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) peter maaskant, some rights reserved (CC BY-NC)",
-   "obs": 348234946,
-   "place": "Berbera, Somalia",
-   "date": "2025-04-03"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/452462628/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 252732019,
    "place": "Moshi Rural, Tanzanie",
    "date": "2020-12-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/635073363/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) peter maaskant, some rights reserved (CC BY-NC)",
+   "obs": 348234946,
+   "place": "Berbera, Somalia",
+   "date": "2025-04-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611837936/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Scaly chatterer",
   "url": "https://en.wikipedia.org/wiki/Scaly_chatterer",
-  "revision": 1315227094,
+  "revision": 1380714032,
   "sections": [
    {
     "h": null,

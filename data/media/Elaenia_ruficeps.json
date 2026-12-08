@@ -1,10 +1,10 @@
 {
  "sci": "Elaenia ruficeps",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 16735,
   "name": "Elaenia ruficeps",
-  "observations": 41,
+  "observations": 43,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Rufous-crowned_elaenia",
   "common": "Rufous-crowned Elaenia"
  },
@@ -34,20 +34,20 @@
    "date": "2024-11-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601524796/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) radinis, some rights reserved (CC BY-NC)",
-   "obs": 331575437,
-   "place": "Kaieteur, GY-PT-UN, GY-PT, GY",
-   "date": "2025-12-03"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249197488/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Martin Kennewell, some rights reserved (CC BY-NC)",
    "obs": 145108344,
    "place": "Kaieteur Falls, Kaieteur National Park, Potaro-Siparuni, Guyana",
    "date": "2022-12-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601524796/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) radinis, some rights reserved (CC BY-NC)",
+   "obs": 331575437,
+   "place": "Kaieteur, GY-PT-UN, GY-PT, GY",
+   "date": "2025-12-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249258907/{size}.jpeg",
@@ -151,16 +151,16 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60743341/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David Jeffrey Ringer, some rights reserved (CC BY-NC), uploaded by David Jeffrey Ringer",
-   "photo": 60743341
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60673225/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Eric Carpenter, some rights reserved (CC BY-NC), uploaded by Eric Carpenter",
    "photo": 60673225
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60743341/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) David Jeffrey Ringer, some rights reserved (CC BY-NC), uploaded by David Jeffrey Ringer",
+   "photo": 60743341
   }
  ]
 }

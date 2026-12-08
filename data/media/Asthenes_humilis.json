@@ -1,22 +1,14 @@
 {
  "sci": "Asthenes humilis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 11324,
   "name": "Asthenes humilis",
-  "observations": 101,
+  "observations": 108,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Streak-throated_canastero",
   "common": "Streak-throated Canastero"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/51672704/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Paul Fenwick, some rights reserved (CC BY-NC)",
-   "obs": 32923003,
-   "place": "Urubamba Province, Peru",
-   "date": "2017-07-21"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/528340953/{size}.jpg",
    "license": "cc-by",
@@ -42,6 +34,14 @@
    "date": "2024-07-05"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/51672704/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Paul Fenwick, some rights reserved (CC BY-NC)",
+   "obs": 32923003,
+   "place": "Urubamba Province, Peru",
+   "date": "2017-07-21"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/154286071/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC)",
@@ -50,20 +50,20 @@
    "date": "2014-05-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339740310/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
-   "obs": 193400460,
-   "place": "Urubamba Province, Peru",
-   "date": "2023-09-20"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/413208823/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Brandon Ortiz Arenas, some rights reserved (CC BY-NC)",
    "obs": 232580353,
    "place": "Canta, Perú",
    "date": "2024-07-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339740310/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+   "obs": 193400460,
+   "place": "Urubamba Province, Peru",
+   "date": "2023-09-20"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254106747/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Streak-throated canastero",
   "url": "https://en.wikipedia.org/wiki/Streak-throated_canastero",
-  "revision": 1355307123,
+  "revision": 1380748011,
   "sections": [
    {
     "h": null,

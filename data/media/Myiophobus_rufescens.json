@@ -1,22 +1,14 @@
 {
  "sci": "Myiophobus rufescens",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 1444348,
   "name": "Myiophobus rufescens",
-  "observations": 59,
+  "observations": 60,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Rufescent_flycatcher",
   "common": "Rufescent Flycatcher"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180208948/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Rob Westerduijn, some rights reserved (CC BY-NC)",
-   "obs": 107176999,
-   "place": "Huanchaco, Peru",
-   "date": "2021-11-15"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72068133/{size}.jpeg",
    "license": "cc-by",
@@ -24,6 +16,14 @@
    "obs": 45447593,
    "place": "A, La Molina 15024, Perú",
    "date": "2019-10-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180208948/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Rob Westerduijn, some rights reserved (CC BY-NC)",
+   "obs": 107176999,
+   "place": "Huanchaco, Peru",
+   "date": "2021-11-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/75479860/{size}.jpeg",
@@ -58,20 +58,20 @@
    "date": "2019-01-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/634228565/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) David F. Belmonte, some rights reserved (CC BY)",
-   "obs": 347810295,
-   "place": "María Cristina, Malpaso, Valle de Huarmey, Ancash, Perú",
-   "date": "2026-04-04"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/198761942/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Gordon Karre, some rights reserved (CC BY-NC)",
    "obs": 117677151,
    "place": "Lurin, Peru",
    "date": "2022-04-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/634228565/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) David F. Belmonte, some rights reserved (CC BY)",
+   "obs": 347810295,
+   "place": "María Cristina, Malpaso, Valle de Huarmey, Ancash, Perú",
+   "date": "2026-04-04"
   }
  ],
  "wiki": {
@@ -154,13 +154,13 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/86984833/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) doug_clarke, osa oikeuksista pidätetään (CC BY-NC)",
+   "attribution": "(c) doug_clarke, some rights reserved (CC BY-NC)",
    "photo": 86984833
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60973494/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Allen Chartier, osa oikeuksista pidätetään (CC BY-NC), lähettänyt Allen Chartier",
+   "attribution": "(c) Allen Chartier, some rights reserved (CC BY-NC), uploaded by Allen Chartier",
    "photo": 60973494
   }
  ]

@@ -1,10 +1,10 @@
 {
  "sci": "Mionectes olivaceus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 16529,
   "name": "Mionectes olivaceus",
-  "observations": 172,
+  "observations": 179,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Olive-striped_flycatcher",
   "common": "Olive-streaked Flycatcher"
  },
@@ -27,8 +27,8 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458966736/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David Rankin, some rights reserved (CC BY-NC)",
+   "license": "cc-by",
+   "attribution": "(c) David Rankin, some rights reserved (CC BY)",
    "obs": 256041429,
    "place": "Heredia, Sarapiquí, Barrio Flaminia, Costa Rica",
    "date": "2024-12-16"
@@ -58,20 +58,20 @@
    "date": "2022-05-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/411892473/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) tomas_kay, some rights reserved (CC BY)",
-   "obs": 231880731,
-   "place": "Trapp Family Lodge, Puntarenas, CR",
-   "date": "2024-07-26"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/289430218/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Liam Pentangelo, some rights reserved (CC BY-NC)",
    "obs": 167116507,
    "place": "Puntarenas Province, Monteverde, Costa Rica",
    "date": "2023-01-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458927757/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) kwat, some rights reserved (CC BY-NC)",
+   "obs": 256020695,
+   "place": "San José Province, Rivas, Costa Rica",
+   "date": "2024-12-22"
   }
  ],
  "wiki": {

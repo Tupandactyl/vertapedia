@@ -1,10 +1,10 @@
 {
  "sci": "Herpsilochmus axillaris",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 15778,
   "name": "Herpsilochmus axillaris",
-  "observations": 62,
+  "observations": 63,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Yellow-breasted_antwren",
   "common": "Yellow-breasted Antwren"
  },
@@ -26,14 +26,6 @@
    "date": "2020-03-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32744061/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Eric Carpenter, some rights reserved (CC BY-NC)",
-   "obs": 21183089,
-   "place": "Napo, EC",
-   "date": "2019-02-28"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/96849945/{size}.jpg",
    "license": "cc-by-sa",
    "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
@@ -50,12 +42,12 @@
    "date": "2019-10-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/219767691/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32744061/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Benoît Segerer, some rights reserved (CC BY-NC)",
-   "obs": 129333899,
-   "place": "Mariscal Cáceres, PE-SM, PE",
-   "date": "2022-07-16"
+   "attribution": "(c) Eric Carpenter, some rights reserved (CC BY-NC)",
+   "obs": 21183089,
+   "place": "Napo, EC",
+   "date": "2019-02-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247973826/{size}.jpeg",
@@ -64,6 +56,14 @@
    "obs": 144476782,
    "place": "Colombia",
    "date": "2022-08-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/219767691/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Benoît Segerer, some rights reserved (CC BY-NC)",
+   "obs": 129333899,
+   "place": "Mariscal Cáceres, PE-SM, PE",
+   "date": "2022-07-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/17093847/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Yellow-breasted antwren",
   "url": "https://en.wikipedia.org/wiki/Yellow-breasted_antwren",
-  "revision": 1364170061,
+  "revision": 1380737524,
   "sections": [
    {
     "h": null,

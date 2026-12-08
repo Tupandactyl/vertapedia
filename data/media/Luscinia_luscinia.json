@@ -1,10 +1,10 @@
 {
  "sci": "Luscinia luscinia",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 13075,
   "name": "Luscinia luscinia",
-  "observations": 11331,
+  "observations": 11377,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Thrush_nightingale",
   "common": "Thrush Nightingale"
  },
@@ -36,18 +36,10 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/211475645/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Геннадий, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Геннадий Колотин, some rights reserved (CC BY-NC)",
    "obs": 124748336,
    "place": "Автозаводский р-н, Нижний Новгород, Нижегородская обл., Россия",
    "date": "2022-05-31"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/291229099/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Мария Ушакова, some rights reserved (CC BY-NC)",
-   "obs": 168071193,
-   "place": "Кстовский р-н, Нижегородская обл., Россия",
-   "date": "2023-06-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7521397/{size}.jpeg",
@@ -58,6 +50,14 @@
    "date": "2016-09-10"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/291229099/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Мария Ушакова, some rights reserved (CC BY-NC)",
+   "obs": 168071193,
+   "place": "Кстовский р-н, Нижегородская обл., Россия",
+   "date": "2023-06-17"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/272665884/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Абакумов Николай Викторович, some rights reserved (CC BY-NC)",
@@ -66,18 +66,18 @@
    "date": "2023-04-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/81781270/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/293735110/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Vladimir Bryukhov, some rights reserved (CC BY-NC)",
-   "obs": 51471297,
-   "place": "Кирово-Чепецк, Кировская обл., Россия",
-   "date": "2020-06-30"
+   "attribution": "(c) Светлана Ларина, some rights reserved (CC BY-NC)",
+   "obs": 169429375,
+   "place": "Воскресенский р-н, Нижегородская обл., Россия",
+   "date": "2023-06-19"
   }
  ],
  "wiki": {
   "title": "Thrush nightingale",
   "url": "https://en.wikipedia.org/wiki/Thrush_nightingale",
-  "revision": 1360622673,
+  "revision": 1390150490,
   "sections": [
    {
     "h": null,
@@ -147,9 +147,15 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/199649010/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Татьяна Губина, some rights reserved (CC BY-NC), uploaded by Татьяна Губина",
+   "photo": 199649010
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/211475645/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Геннадий, some rights reserved (CC BY-NC), uploaded by Геннадий",
+   "attribution": "(c) Геннадий Колотин, some rights reserved (CC BY-NC), uploaded by Геннадий Колотин",
    "photo": 211475645
   },
   {
@@ -157,12 +163,6 @@
    "license": "cc-by-nc",
    "attribution": "(c) igor_voinov, some rights reserved (CC BY-NC), uploaded by igor_voinov",
    "photo": 383512652
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/388251043/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) yury-redkin, some rights reserved (CC BY-NC), uploaded by yury-redkin",
-   "photo": 388251043
   }
  ]
 }

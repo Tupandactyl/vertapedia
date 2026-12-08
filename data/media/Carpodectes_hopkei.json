@@ -1,14 +1,22 @@
 {
  "sci": "Carpodectes hopkei",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 8925,
   "name": "Carpodectes hopkei",
-  "observations": 79,
+  "observations": 85,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black-tipped_cotinga",
   "common": "Black-tipped Cotinga"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/195210143/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Justyn Stahl, some rights reserved (CC BY-NC)",
+   "obs": 115662999,
+   "place": "Bahía Solano, Choco, Colombia",
+   "date": "2014-01-29"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13384682/{size}.jpg",
    "license": "cc-by-nc",
@@ -34,20 +42,12 @@
    "date": "2021-10-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/73608801/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/636221019/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Andrés León-Reyes, some rights reserved (CC BY-NC)",
-   "obs": 46410668,
-   "place": "Reserva Privada Mashpi, Mashpi 150150, Ecuador",
-   "date": "2014-08-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/195210143/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Justyn Stahl, some rights reserved (CC BY-NC)",
-   "obs": 115662999,
-   "place": "Bahía Solano, Choco, Colombia",
-   "date": "2014-01-29"
+   "attribution": "(c) Blaze Birding, some rights reserved (CC BY-NC)",
+   "obs": 348815376,
+   "place": "Sachaguatusa, Mashpi, Pacto, km18 via Pacto, Pacto, Ecuador",
+   "date": "2026-04-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255931932/{size}.jpg",
@@ -58,26 +58,26 @@
    "date": "2023-01-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/636221019/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/73608801/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Blaze Birding, some rights reserved (CC BY-NC)",
-   "obs": 348815376,
-   "place": "Sachaguatusa, Mashpi, Pacto, km18 via Pacto, Pacto, Ecuador",
-   "date": "2026-04-06"
+   "attribution": "(c) Andrés León-Reyes, some rights reserved (CC BY-NC)",
+   "obs": 46410668,
+   "place": "Reserva Privada Mashpi, Mashpi 150150, Ecuador",
+   "date": "2014-08-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166678658/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/529174489/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) David Monroy R, some rights reserved (CC BY-NC)",
-   "obs": 99920906,
-   "place": "San Cipriano, Buenaventura, Valle del Cauca, Colombia",
-   "date": "2021-09-19"
+   "attribution": "(c) Stephen John Davies, some rights reserved (CC BY-NC)",
+   "obs": 294029791,
+   "place": "Buenaventura, Valle del Cauca, Colombia",
+   "date": "2024-11-13"
   }
  ],
  "wiki": {
   "title": "Black-tipped cotinga",
   "url": "https://en.wikipedia.org/wiki/Black-tipped_cotinga",
-  "revision": 1314908721,
+  "revision": 1379244630,
   "sections": [
    {
     "h": null,
@@ -154,7 +154,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166371412/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) David Monroy R, some rights reserved (CC BY-NC), uploaded by David Monroy R",
+   "attribution": "(c) David Monroy R, bazı hakları saklıdır (CC BY-NC), yükleyen: David Monroy R",
    "photo": 166371412
   }
  ]

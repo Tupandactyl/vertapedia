@@ -1,10 +1,10 @@
 {
  "sci": "Asthenes ottonis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 11318,
   "name": "Asthenes ottonis",
-  "observations": 64,
+  "observations": 68,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Rusty-fronted_canastero",
   "common": "Rusty-fronted Canastero"
  },
@@ -26,12 +26,12 @@
    "date": "2024-07-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341122874/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
-   "obs": 194114624,
-   "place": "Abancay Province, Peru",
-   "date": "2023-09-21"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624386772/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 342837366,
+   "place": "CU-113, Cuzco, PE",
+   "date": "2026-03-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66501548/{size}.jpg",
@@ -42,12 +42,12 @@
    "date": "2018-08-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624386772/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 342837366,
-   "place": "CU-113, Cuzco, PE",
-   "date": "2026-03-13"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341122874/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+   "obs": 194114624,
+   "place": "Abancay Province, Peru",
+   "date": "2023-09-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/626751493/{size}.jpg",
@@ -58,20 +58,20 @@
    "date": "2013-11-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55183591/{size}.jpeg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
-   "obs": 35015650,
-   "place": "ACP Abra Malaga Thastayoc, Peru",
-   "date": "2015-12-05"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55186131/{size}.jpeg",
    "license": "cc-by-sa",
    "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
    "obs": 35016609,
    "place": "ACP Choquechaca, Peru",
    "date": "2015-12-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55183591/{size}.jpeg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "obs": 35015650,
+   "place": "ACP Abra Malaga Thastayoc, Peru",
+   "date": "2015-12-05"
   }
  ],
  "wiki": {
@@ -153,7 +153,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55186131/{size}.jpeg",
    "license": "cc-by-sa",
-   "attribution": "(c) Thibaud Aronson, osa oikeuksista pidätetään (CC BY-SA), lähettänyt Thibaud Aronson",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA), uploaded by Thibaud Aronson",
    "photo": 55186131
   }
  ]

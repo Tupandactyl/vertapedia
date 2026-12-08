@@ -1,10 +1,10 @@
 {
  "sci": "Contopus punensis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 1441510,
   "name": "Contopus punensis",
-  "observations": 117,
+  "observations": 120,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Tumbes_pewee",
   "common": "Tumbes Pewee"
  },
@@ -18,20 +18,20 @@
    "date": "2015-11-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179390227/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) humbertobonilla, some rights reserved (CC BY-NC)",
-   "obs": 106747481,
-   "place": "Puerto del Morro, Ecuador",
-   "date": "2017-09-09"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1484023/{size}.JPG",
    "license": "cc-by-nc",
    "attribution": "(c) Carmelo López Abad, some rights reserved (CC BY-NC)",
    "obs": 1176067,
    "place": "Bombuscaro river, Podocarpus National Park, Zamora Chinchipe, Ecuador. ",
    "date": "2014-10-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179390227/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) humbertobonilla, some rights reserved (CC BY-NC)",
+   "obs": 106747481,
+   "place": "Puerto del Morro, Ecuador",
+   "date": "2017-09-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58442397/{size}.jpeg",
@@ -50,6 +50,14 @@
    "date": "2022-12-23"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/162957843/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Eric Carpenter, some rights reserved (CC BY-NC)",
+   "obs": 97935491,
+   "place": "Kennedy Norte, Guayaquil 090512, Ecuador",
+   "date": "2021-10-11"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/87544052/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) abcdefgewing, some rights reserved (CC BY-NC)",
@@ -58,26 +66,18 @@
    "date": "2019-03-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/65201485/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249593676/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Andy Frank, some rights reserved (CC BY-NC)",
-   "obs": 41119006,
-   "place": "Chiclayo, Peru",
-   "date": "2015-06-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59649684/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Trevor Van Loon, some rights reserved (CC BY-NC)",
-   "obs": 37607109,
-   "place": "Puerto Lopez, Ecuador",
-   "date": "2019-12-24"
+   "attribution": "(c) B, some rights reserved (CC BY-NC)",
+   "obs": 145311471,
+   "place": "Circuito Ecoturistico Colibri in Reserva Ayampe / Reserva Fundacion Jocotoco",
+   "date": "2022-12-16"
   }
  ],
  "wiki": {
   "title": "Tumbes pewee",
   "url": "https://en.wikipedia.org/wiki/Tumbes_pewee",
-  "revision": 1315335727,
+  "revision": 1379921282,
   "sections": [
    {
     "h": null,
@@ -153,13 +153,13 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/87544052/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) abcdefgewing, osa oikeuksista pidätetään (CC BY-NC), lähettänyt abcdefgewing",
+   "attribution": "(c) abcdefgewing, some rights reserved (CC BY-NC), uploaded by abcdefgewing",
    "photo": 87544052
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59706189/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Trevor Van Loon, osa oikeuksista pidätetään (CC BY-NC), lähettänyt Trevor Van Loon",
+   "attribution": "(c) Trevor Van Loon, some rights reserved (CC BY-NC), uploaded by Trevor Van Loon",
    "photo": 59706189
   }
  ]

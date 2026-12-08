@@ -1,10 +1,10 @@
 {
  "sci": "Psittacula krameri",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 18911,
   "name": "Psittacula krameri",
-  "observations": 48468,
+  "observations": 50832,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Rose-ringed_parakeet",
   "common": "Rose-ringed Parakeet"
  },
@@ -19,8 +19,8 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607449666/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Dani Alba, some rights reserved (CC BY)",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dani Alba, some rights reserved (CC BY-NC)",
    "obs": 334491826,
    "place": "India",
    "date": "2026-01-06"
@@ -42,6 +42,14 @@
    "date": "2025-07-03"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/754361452/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Jose Gutierrez Higa, some rights reserved (CC BY)",
+   "obs": 410195537,
+   "place": "Serpentine Road, London, England, GB",
+   "date": "2026-10-14"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/175618105/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Hans Holbrook, some rights reserved (CC BY-NC)",
@@ -58,14 +66,6 @@
    "date": "2019-03-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13352990/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Michel NOËL, some rights reserved (CC BY-NC)",
-   "obs": 9752870,
-   "place": "Creteil, Ile-de-France, France",
-   "date": "2018-02-01"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5251174/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) swissmiss44, some rights reserved (CC BY-NC)",
@@ -77,13 +77,13 @@
  "wiki": {
   "title": "Rose-ringed parakeet",
   "url": "https://en.wikipedia.org/wiki/Rose-ringed_parakeet",
-  "revision": 1378548157,
+  "revision": 1389919830,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The rose-ringed parakeet (Psittacula krameri), also known as the ring-necked parakeet, or colloquially as the Indian Ringneck, is a medium-sized parrot in the genus Psittacula, of the family Psittaculidae. It has a disjunct native range in tropical northern Africa and the Indian subcontinent, and is now introduced into many other parts of the world where populations have established themselves having been bred for the exotic pet trade and then escaped.",
+     "The rose-ringed parakeet (Psittacula krameri), also known as the ring-necked parakeet, or colloquially as the Indian ringneck, is a medium-sized parrot in the genus Psittacula, of the family Psittaculidae. It has a disjunct native range in tropical northern Africa and the Indian subcontinent, and is now introduced into many other parts of the world where populations have established themselves having been bred for the exotic pet trade and then escaped.",
      "The species is listed as least concern by the International Union for Conservation of Nature (IUCN) because its population appears to be increasing, but its popularity as a pet and unpopularity with farmers have reduced its numbers in some parts of its native range.",
      "One of the few parrot species that have successfully adapted to living in disturbed habitats, it has withstood the onslaught of urbanisation and deforestation. As a popular pet species, escaped birds have colonised a number of cities around the world, including populations in northern and western Europe. They can live in a variety of climates outside their native range, and are able to survive low winter temperatures in northern Europe."
     ]
@@ -93,7 +93,7 @@
     "level": 2,
     "paras": [
      "Four subspecies are recognised, with two in Africa and two in Asia. While they differ little in plumage, genetic evidence from studies in 2004, and 2016–2019, suggest they should probably be treated in two separate species, as the African and Asian populations are paraphyletic with respect to the Echo parakeet P. eques of Mauritius and (formerly) Réunion; the Asian populations are more closely related to P. eques than they are to African P. krameri. The subspecies differ in size, with the Asian birds being larger, and larger-billed, than the African; and most usefully for identification, in the pattern and tone of red and black on the bill.",
-     "The feral and naturalised populations in Great Britain, Germany and Spain, and likely those worldwide, in Australia, much of Europe, the United States, and other Western countries, are derived from an interbreeding mixture of P. k. manillensis and P. k. borealis; there is no evidence of any African origin birds naturalised in Britain, despite these being known to have featured in the birds imported for the cagebird trade. Escaped individual P. k. krameri in Germany have failed interbred with feral P. k. manillensis / P. k. borealis, preferring instead to try breeding with other even less related parrots. It is also suggested that the Asian populations are better adapted to survival in the cooler climates where most feral birds are.",
+     "The feral and naturalised populations in Great Britain, Germany and Spain, and likely those worldwide, in Australia, much of Europe, the United States, and other Western countries, are derived from an interbreeding mixture of P. k. manillensis and P. k. borealis; there is no evidence of any African origin birds being naturalised in Britain, despite these being known to have featured in the birds imported for the cagebird trade. Escaped individual P. k. krameri in Germany have failed to interbreed with feral P. k. manillensis / P. k. borealis, preferring instead to try breeding with other even less related parrots. It is also suggested that the Asian populations are better adapted to survival in the cooler climates where most feral birds are.",
      "The 2016–2019 genetic study suggested creating the new genus Alexandrinus for this species and the Echo parakeet, with three species, A. eques, A. manillensis (including A. m. borealis), and A. krameri (including A. k. parvirostris). Some organisations, including the IUCN, have accepted this new genus (but not the species split of A. manillensis), while others have not, retaining the broader treatment of Psittacula."
     ]
    },
@@ -108,7 +108,8 @@
     "h": "Description",
     "level": 2,
     "paras": [
-     "Rose-ringed parakeets are 37–43 cm (15–17 in) in length, including the tail feathers, a large portion of their total length. The folded wing length (outer wing joint to wing tip) is 14 to 16 cm (5.5 to 6.3 in) in African birds, and 15 to 19 cm (5.9 to 7.5 in) in Asian birds, and the tail length is 17 to 27 cm (6.7 to 10.6 in) in African birds, and 16 to 29 cm (6.3 to 11.4 in) in Asian birds; within Asian birds, P. k. borealis has longer tails than P. k. manillensis, and in all, males have longer tails than females. Weight ranges from 51–93 g in African birds, and 104–143 g (rarely to 174 g) in Asian birds. The rose-ringed parakeet is sexually dimorphic; adult males have a pink and black neck ring, and the female, and immature birds of both sexes, either show no neck rings, or display shadow-like pale to dark grey neck rings. Both sexes have a distinctive green colour in the wild with a red beak and blue tail. It is a noisy species with an unmistakable squawking call. They are herbivorous, and non-migratory."
+     "Rose-ringed parakeets are 37–43 cm (15–17 in) in length, including the tail feathers, a large portion of their total length. The folded wing length (outer wing joint to wing tip) is 14 to 16 cm (5.5 to 6.3 in) in African birds, and 15 to 19 cm (5.9 to 7.5 in) in Asian birds, and the tail length is 17 to 27 cm (6.7 to 10.6 in) in African birds, and 16 to 29 cm (6.3 to 11.4 in) in Asian birds; within Asian birds, P. k. borealis has longer tails than P. k. manillensis, and in all, males have longer tails than females. Weight ranges from 51–93 g in African birds, and 104–143 g (rarely to 174 g) in Asian birds. The rose-ringed parakeet is sexually dimorphic; adult males have a pink and black neck ring, and the female, and immature birds of both sexes, either show no neck rings, or display shadow-like pale to dark grey neck rings. Both sexes have a distinctive green colour in the wild with a red beak and blue tail. It is a noisy species with an unmistakable squawking call. They are herbivorous, and non-migratory.",
+     "The bird is also associated with the Hindu goddess Meenakshi, who is depicted holding this bird in her right hand in a shrine at the Madurai Temple in Tamil Nadu, India."
     ]
    },
    {
@@ -214,7 +215,7 @@
     "h": "Spain",
     "level": 4,
     "paras": [
-     "In Spain there are populations in Barcelona and Sant Feliu de Guíxols (species monk parakeet)."
+     "In Spain there are populations of monk parakeet in Barcelona and Sant Feliu de Guíxols."
     ]
    },
    {
@@ -228,7 +229,7 @@
     "h": "Turkey",
     "level": 4,
     "paras": [
-     "In Turkey, there are populations in Istanbul over 1,000 parakeets and also in İzmir, Manisa, Muğla, Balıkesir, Ankara, Antalya totally over 5,000."
+     "In Turkey, there are populations in Istanbul over 1,000 parakeets and also in İzmir, Manisa, Muğla, Balıkesir, Ankara, Antalya total over 5,000."
     ]
    },
    {
@@ -239,10 +240,10 @@
     ]
    },
    {
-    "h": "Palestine and Israel",
+    "h": "Israel",
     "level": 3,
     "paras": [
-     "In the Palestine-Israel region, the main invasive population may be the nominate subspecies. The first rose-ringed parakeets were brought to Israel from Iran as pets in the 1960s. Some have escaped and feral populations started to appear in the 1980s. As of 2025 it is the fifth most common bird in Israel."
+     "In Israel, the main invasive population may be the nominate subspecies. The first rose-ringed parakeets were brought to Israel from Iran as pets in the 1960s. Some have escaped and feral populations started to appear in the 1980s. As of 2025 it is the fifth most common bird in Israel."
     ]
    },
    {
@@ -256,7 +257,7 @@
     "h": "New Zealand",
     "level": 3,
     "paras": [
-     "Feral rose-ringed parakeets have sporadically been observed around New Zealand, and are treated as a major potential threat to the country's native bird populations due to their potential to outcompete native parakeet species, and introduce diseases."
+     "Feral rose-ringed parakeets have sporadically been observed around New Zealand, and are treated as a major potential threat to the country's native bird populations due to their potential to outcompete native parakeet species and introduce diseases."
     ]
    },
    {

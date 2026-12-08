@@ -1,10 +1,10 @@
 {
  "sci": "Laterallus flaviventer",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 1583491,
   "name": "Laterallus flaviventer",
-  "observations": 205,
+  "observations": 211,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Yellow-breasted_crake",
   "common": "Yellow-breasted Crake"
  },
@@ -50,6 +50,14 @@
    "date": "2018-01-20"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/659552487/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nicolas Lagière, some rights reserved (CC BY-NC)",
+   "obs": 361404268,
+   "place": "Alajuela Province, Los Chiles, Costa Rica",
+   "date": "2022-11-26"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/361487714/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Aves de Mazatlán, some rights reserved (CC BY-NC)",
@@ -58,26 +66,18 @@
    "date": "2024-03-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/289963989/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Howard Friedman, some rights reserved (CC BY-NC)",
-   "obs": 167388877,
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599133735/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Daniel S. Katz, some rights reserved (CC BY)",
+   "obs": 330406965,
    "place": "Alajuela Province, Los Chiles, Costa Rica",
-   "date": "2023-05-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/468107676/{size}.jpeg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Bety Pérez Alemán, some rights reserved (CC BY-NC-SA)",
-   "obs": 260641904,
-   "place": "San Blas, Nay., México",
-   "date": "2025-02-04"
+   "date": "2025-12-03"
   }
  ],
  "wiki": {
   "title": "Yellow-breasted crake",
   "url": "https://en.wikipedia.org/wiki/Yellow-breasted_crake",
-  "revision": 1357846247,
+  "revision": 1379250640,
   "sections": [
    {
     "h": null,
@@ -94,11 +94,11 @@
      "However, the yellow-breasted crake's taxonomy has not been resolved. It was formerly sometimes placed in the obsolete genus Poliolimnas or united with the Ocellated crake in Micropygia. Phylogenetic analyses of mitochondrial DNA revealed that it is not a part of Porzana proper, and instead belongs within the Coturnicops–Laterallus clade.",
      "As of late 2022 the International Ornithological Committee and BirdLife International's Handbook of the Birds of the World place the yellow-breasted crake in genus Laterallus. The North American Classification Committee of the American Ornithological Society (AOS) and the Clements taxonomy place it in the monotypic genus Hapalocrex. The South American Classification Committee of AOS retains it in genus Porzana after rejecting Laterallus but is seeking a proposal to move it to Hapalocrex.",
      "The worldwide taxonomic systems agree that the yellow-breasted crake has these five subspecies:",
-     "L. f. gossii (Bonaparte, 1856)",
-     "L. f. hendersoni Bartsch, 1917",
-     "L. f. woodi van Rossem, 1934",
-     "L. f. bangsi Darlington, 1931",
-     "L. f. flaviventer (Boddaert, 1783)"
+     "L. f. gossii (Bonaparte, 1856);",
+     "L. f. hendersoni Bartsch, 1917;",
+     "L. f. woodi van Rossem, 1934;",
+     "L. f. bangsi Darlington, 1931;",
+     "L. f. flaviventer (Boddaert, 1783)."
     ]
    },
    {

@@ -1,14 +1,22 @@
 {
  "sci": "Drymophila malura",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 15866,
   "name": "Drymophila malura",
-  "observations": 153,
+  "observations": 166,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Dusky-tailed_antbird",
   "common": "Dusky-tailed Antbird"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/238988462/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Paul Tavares, some rights reserved (CC BY-NC)",
+   "obs": 139698863,
+   "place": "Santuário do Caraça, MG, Brasil",
+   "date": "2022-10-07"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348767592/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,28 +34,12 @@
    "date": "2023-07-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/238988462/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/758379294/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Paul Tavares, some rights reserved (CC BY-NC)",
-   "obs": 139698863,
-   "place": "Santuário do Caraça, MG, Brasil",
-   "date": "2022-10-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1124648/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Nicolas Olejnik, some rights reserved (CC BY)",
-   "obs": 885619,
-   "place": "Refugio Mocona, Misiones",
-   "date": "2013-09-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27425206/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) guyincognito, some rights reserved (CC BY-NC)",
-   "obs": 17948552,
-   "place": "Ribeirão Grande, Intervales, São Paulo, Brazil",
-   "date": "2018-10-02"
+   "attribution": "(c) joannerusso, some rights reserved (CC BY-NC)",
+   "obs": 412186558,
+   "place": "Salesópolis - São Paulo, 08970-000, Brazil",
+   "date": "2026-10-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252774908/{size}.jpg",
@@ -58,18 +50,34 @@
    "date": "2023-01-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/308484941/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27425206/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) mkepp, some rights reserved (CC BY-NC)",
-   "obs": 177491495,
-   "place": "General Manuel Belgrano Department, Misiones Province, Argentina",
-   "date": "2023-08-06"
+   "attribution": "(c) guyincognito, some rights reserved (CC BY-NC)",
+   "obs": 17948552,
+   "place": "Ribeirão Grande, Intervales, São Paulo, Brazil",
+   "date": "2018-10-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1124648/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Nicolas Olejnik, some rights reserved (CC BY)",
+   "obs": 885619,
+   "place": "Refugio Mocona, Misiones",
+   "date": "2013-09-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469421880/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Bruno Oliani, some rights reserved (CC BY-NC)",
+   "obs": 261304661,
+   "place": "Santo Antônio do Pinhal, SP, 12450-000, Brasil",
+   "date": "2025-02-08"
   }
  ],
  "wiki": {
   "title": "Dusky-tailed antbird",
   "url": "https://en.wikipedia.org/wiki/Dusky-tailed_antbird",
-  "revision": 1314193299,
+  "revision": 1385826978,
   "sections": [
    {
     "h": null,

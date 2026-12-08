@@ -1,10 +1,10 @@
 {
  "sci": "Xipholena atropurpurea",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-08",
  "inat": {
   "id": 8906,
   "name": "Xipholena atropurpurea",
-  "observations": 59,
+  "observations": 62,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-winged_cotinga",
   "common": "White-winged Cotinga"
  },
@@ -16,6 +16,14 @@
    "obs": 54659315,
    "place": "Bahia, BR",
    "date": "2012-08-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/752403003/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Audrey Whitlock, some rights reserved (CC BY)",
+   "obs": 409238087,
+   "place": "Bahia, BR",
+   "date": "2026-02-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/600034777/{size}.jpg",
@@ -42,14 +50,6 @@
    "date": "2019-05-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/696775455/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Fernando Praynha, some rights reserved (CC BY-NC)",
-   "obs": 380838447,
-   "place": "Bahia, BR",
-   "date": "2026-05-10"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/505663199/{size}.jpg",
    "license": "cc0",
    "attribution": "no rights reserved",
@@ -66,18 +66,18 @@
    "date": "2025-05-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472763418/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/696775455/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) José Carlos Merino Mombach, some rights reserved (CC BY-NC)",
-   "obs": 263185116,
+   "attribution": "(c) Fernando Praynha, some rights reserved (CC BY-NC)",
+   "obs": 380838447,
    "place": "Bahia, BR",
-   "date": "2025-02-25"
+   "date": "2026-05-10"
   }
  ],
  "wiki": {
   "title": "White-winged cotinga",
   "url": "https://en.wikipedia.org/wiki/White-winged_cotinga",
-  "revision": 1343083332,
+  "revision": 1385813780,
   "sections": [
    {
     "h": null,
