@@ -1,22 +1,14 @@
 {
  "sci": "Piezorina cinerea",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 339890,
   "name": "Piezorina cinerea",
-  "observations": 54,
+  "observations": 55,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Cinereous_finch",
   "common": "Cinereous Finch"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/567976509/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Justin Walker, some rights reserved (CC BY-NC)",
-   "obs": 314468699,
-   "place": "G67H+GV6 Bosque Seco, 14340, Peru",
-   "date": "2025-09-16"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255794537/{size}.jpg",
    "license": "cc-by",
@@ -26,12 +18,12 @@
    "date": "2023-02-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/621612901/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 341458147,
-   "place": "Lambayeque, PE",
-   "date": "2026-03-05"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/567976509/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Justin Walker, some rights reserved (CC BY-NC)",
+   "obs": 314468699,
+   "place": "G67H+GV6 Bosque Seco, 14340, Peru",
+   "date": "2025-09-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/675493005/{size}.jpg",
@@ -40,6 +32,14 @@
    "obs": 369786961,
    "place": "8G5J+PC7, Cuculi 14620, Perú",
    "date": "2026-06-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/621612901/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 341458147,
+   "place": "Lambayeque, PE",
+   "date": "2026-03-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/712551022/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Cinereous finch",
   "url": "https://en.wikipedia.org/wiki/Cinereous_finch",
-  "revision": 1313893869,
+  "revision": 1379908577,
   "sections": [
    {
     "h": null,

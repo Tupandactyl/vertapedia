@@ -1,10 +1,10 @@
 {
  "sci": "Conothraupis mesoleuca",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 10496,
   "name": "Conothraupis mesoleuca",
-  "observations": 54,
+  "observations": 55,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Cone-billed_tanager",
   "common": "Cone-billed Tanager"
  },
@@ -16,6 +16,14 @@
    "obs": 143594773,
    "place": "Mato Grosso, BR",
    "date": "2022-05-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772754412/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 419325956,
+   "place": "Mato Grosso, BR",
+   "date": "2026-01-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/212469159/{size}.jpg",
@@ -36,7 +44,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612147673/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) THORONG, some rights reserved (CC BY-NC)",
+   "attribution": "(c) FABIENNE et PATRICK THIBAUT, some rights reserved (CC BY-NC)",
    "obs": 336815814,
    "place": "Mato Grosso, BR",
    "date": "2025-10-22"
@@ -64,14 +72,6 @@
    "obs": 144529749,
    "place": "Goiás, BR",
    "date": "2022-07-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/401370136/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) KENNEDY BORGES, some rights reserved (CC BY-NC)",
-   "obs": 226323048,
-   "place": "Brazil",
-   "date": "2022-12-30"
   }
  ],
  "wiki": {

@@ -1,10 +1,10 @@
 {
  "sci": "Eremomela canescens",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 144958,
   "name": "Eremomela canescens",
-  "observations": 42,
+  "observations": 47,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Green-backed_eremomela",
   "common": "Green-backed Eremomela"
  },
@@ -89,5 +89,24 @@
    }
   ]
  },
- "curated": []
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/267539682/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Robin Fjellström, some rights reserved (CC BY-NC), uploaded by Robin Fjellström",
+   "photo": 267539682
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608326747/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) leekelai, some rights reserved (CC BY-NC), uploaded by leekelai",
+   "photo": 608326747
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/232072838/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC), uploaded by Niall Perrins",
+   "photo": 232072838
+  }
+ ]
 }

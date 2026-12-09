@@ -1,10 +1,10 @@
 {
  "sci": "Batis senegalensis",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 8394,
   "name": "Batis senegalensis",
-  "observations": 126,
+  "observations": 131,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Senegal_batis",
   "common": "Senegal Batis"
  },
@@ -18,20 +18,28 @@
    "date": "2024-01-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8763008/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 6873359,
-   "place": "Saint-Louis Region, Senegal",
-   "date": "2009-02-11"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109096923/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) wimvz, some rights reserved (CC BY-NC)",
    "obs": 67514663,
    "place": "Tambacounda, Senegal",
    "date": "2019-11-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/747820103/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Alex Rebelo, some rights reserved (CC BY-NC)",
+   "obs": 406990440,
+   "place": "Mali, Labé, Guinea",
+   "date": "2026-09-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8763008/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 6873359,
+   "place": "Saint-Louis Region, Senegal",
+   "date": "2009-02-11"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/479296155/{size}.jpg",
@@ -58,26 +66,18 @@
    "date": "2024-03-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/418530021/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/634190819/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Luke Smith, some rights reserved (CC BY-NC)",
-   "obs": 235349043,
-   "place": "Tambacounda, Senegal",
-   "date": "2024-08-08"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/536919135/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Frédéric Bacuez, some rights reserved (CC BY-NC)",
-   "obs": 298095734,
-   "place": "Dagana, Sénégal",
-   "date": "2013-01-03"
+   "attribution": "(c) Éva SAISON, some rights reserved (CC BY-NC)",
+   "obs": 347790272,
+   "place": "Tougué, Labé, GN",
+   "date": "2025-05-06"
   }
  ],
  "wiki": {
   "title": "Senegal batis",
   "url": "https://en.wikipedia.org/wiki/Senegal_batis",
-  "revision": 1315271333,
+  "revision": 1387264550,
   "sections": [
    {
     "h": null,
@@ -128,22 +128,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/181793449/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/107907950/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) wimvz, some rights reserved (CC BY-NC), uploaded by wimvz",
+   "photo": 107907950
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/633566487/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC), uploaded by Niall Perrins",
+   "photo": 633566487
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/479296155/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC), uploaded by Nik Borrow",
-   "photo": 181793449
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2826858/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Steve Garvie, some rights reserved (CC BY-SA)",
-   "photo": 2826858
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2826859/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Steve Garvie, some rights reserved (CC BY-SA)",
-   "photo": 2826859
+   "photo": 479296155
   }
  ]
 }

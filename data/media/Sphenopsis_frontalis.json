@@ -1,14 +1,22 @@
 {
  "sci": "Sphenopsis frontalis",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 558555,
   "name": "Sphenopsis frontalis",
-  "observations": 118,
+  "observations": 127,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Oleaginous_hemispingus",
   "common": "Oleaginous Hemispingus"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/318343273/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Aitor, some rights reserved (CC BY)",
+   "obs": 182569099,
+   "place": "Parque Nacional Macarao, José Félix Ribas, Estado Aragua, VE",
+   "date": "2023-09-09"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/62134268/{size}.jpg",
    "license": "cc-by-nc",
@@ -16,22 +24,6 @@
    "obs": 39186037,
    "place": "Pico Codazzi Natural Monument, 1030, Aragua, Venezuela",
    "date": "2020-02-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/403142476/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) emeadows, some rights reserved (CC BY-NC)",
-   "obs": 227259083,
-   "place": "Aguas Calientes, Peru",
-   "date": "2024-05-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342511718/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) kcarrol2, some rights reserved (CC BY-NC)",
-   "obs": 194796664,
-   "place": "Quijos, Ecuador",
-   "date": "2023-03-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/614377750/{size}.jpg",
@@ -42,12 +34,28 @@
    "date": "2026-01-19"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/403142476/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) emeadows, some rights reserved (CC BY-NC)",
+   "obs": 227259083,
+   "place": "Aguas Calientes, Peru",
+   "date": "2024-05-27"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/415167940/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Nick Moore, some rights reserved (CC BY-NC)",
    "obs": 233604164,
    "place": "Satipo Province, Peru",
    "date": "2024-07-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342511718/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) kcarrol2, some rights reserved (CC BY-NC)",
+   "obs": 194796664,
+   "place": "Quijos, Ecuador",
+   "date": "2023-03-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585418339/{size}.jpg",
@@ -64,60 +72,95 @@
    "obs": 140718507,
    "place": "Manizales, Caldas, Kolumbien",
    "date": "2022-08-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/226636768/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Zac Peterson, some rights reserved (CC BY)",
-   "obs": 133087028,
-   "place": "Riosucio, Caldas, Colombia",
-   "date": "2022-05-21"
   }
  ],
  "wiki": {
   "title": "Oleaginous hemispingus",
   "url": "https://en.wikipedia.org/wiki/Oleaginous_hemispingus",
-  "revision": 1357169136,
+  "revision": 1385532701,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The oleaginous hemispingus (Sphenopsis frontalis) is a species of bird in the family Thraupidae. It is found in Colombia, Ecuador, Peru, and Venezuela. It inhabits wet montane rainforests at elevations of 1,400–2,700 m (4,600–8,900 ft). It is 14 cm (5.5 in) long and weighs 14–20 g (0.5–0.7 oz) on average. It has dull yellow underparts and olive-green upperparts. It is classified as being of least concern by the IUCN."
+     "The oleaginous hemispingus (Sphenopsis frontalis) is a species of bird in the family Thraupidae, the tanagers and allies. It is found in Colombia, Ecuador, Peru, and Venezuela."
     ]
    },
    {
-    "h": "Taxonomy",
+    "h": "Taxonomy and systematics",
     "level": 2,
     "paras": [
-     "The oleaginous hemispingus was formally described as Hylophilus frontalis by the Swiss naturalist Johann Jakob von Tschudi in 1844 based on specimens collected from the Peruvian Andes. The specific epithet is derived from the Latin word frontalis, meaning \"fronted\". The common name means \"having...appearance of oil\", referring to its olive coloration.",
-     "The oleaginous hemispingus has five recognised subspecies. These subspecies are fairly well-differentiated morphologically and exhibit clinal variation in Venezuela as they get further from the Andes.",
-     "S. f. frontalis (Tschudi, 1844): The nominate subspecies, it is found from Peru and Ecuador north to Colombia.",
-     "S. f. ignobilis (Sclater, 1862): It is found in the western Venezuelan Andes.",
-     "S. f. flavidorsalis (Phelps & Phelps, 1953): It is found in the Sierra de Perijá mountains of northwest Venezuela. Its range may extend into Colombia.",
-     "S. f. hanieli (Hellmayr & Seilern-Aspang, 1914): It is found in the coastal mountains of northern Venezuela.",
-     "S. f. iterata Chapman, 1925: It is found in northeastern Venezuela."
+     "The oleaginous hemispingus was formally described by the Swiss naturalist Johann Jakob von Tschudi in 1844 with the binomial Hylophilus frontalis. Tschudi mistakenly believed it to be a vireo. By 1938 it had been reassigned to the genus Hemispingus in the tanager family and included four subspecies. At that time the type specimen was noted as from the \"east slope of [the] Peruvian Andes, probably in [the] Department of Junín\". Based largely on a 2016 publication, taxonomic systems transferred H. frontalis to its present genus Sphenopsis.",
+     "The oleaginous hemispingus has these five subspecies:",
+     "S. f. ignobilis (Sclater, PL, 1862)",
+     "S. f. flavidorsalis (Phelps, WH & Phelps, WH Jr, 1953)",
+     "S. f. hanieli (Hellmayr & Seilern, 1914)",
+     "S. f. iterata Chapman, 1925",
+     "S. f. frontalis (Tschudi, 1844)",
+     "Some authors have suggested that all except S. f. frontalis might be treated as a separate species. Others have to a degree supported the suggestion, saying, \"in reality all four Venezuelan races differ fairly clearly from nominate [S. f. frontalis]\" but that further review is needed.",
+     "Within the species, the Clements taxonomy groups S. f. frontalis and S. f. ignobilis as the \"oleaginous hemispingus (Andean)\" and groups S. f. hanieli and S. f. iterata as the \"oleaginous hemispingus (Venezuelan)\". It calls S. f. flavidorsalis the \"oleaginous hemispingus (Perija)\".",
+     "The species' English name derives from its dominant olive color, \"having the property or appearance of oil — [oleaginous] is derived from olive\"."
     ]
    },
    {
     "h": "Description",
     "level": 2,
     "paras": [
-     "The oleaginous hemispingus is, on average, 14 cm (5.5 in) long and weighs 14–20 g (0.5–0.7 oz). Its underparts are dull yellow in colour while its upperparts are olive-green. There is a thin, elongate supercilium that is yellowish in color and most conspicuous near the eye. The bill is gray and the legs are brown to fuscous in color."
+     "The oleaginous hemispingus is about 14 cm (5.5 in) long and weighs 14 to 20 g (0.49 to 0.71 oz). The sexes have the same plumage. Adults of the nominate subspecies S. f. frontalis have a dirty olive crown, a long, thin, weak yellowish supercilium, a darker line through the eye, and dirty olive ear coverts. Their upperparts, tail, and upperwing coverts are dirty olive. Their flight feathers are dirty olive with thin cinnamon edges. Their throat and underparts are mostly dingy olive-yellow with somewhat more olive sides and a cinnamon tinge on the undertail coverts. Juveniles have no supercilium and are overall duller and dinger than adults.",
+     "Subspecies S. f. hanieli has a brighter, more visible supercilium and more yellow-ochre underparts than the nominate. S. f. iterata is also more yellow-ochre below than the nominate, and has a rich buff to orange-buff supercilium and throat.  S. f. ignobilis has a greenish yellow supercilium and a pale buffy throat with a clear division from the breast. S. f. flavidorsalis has more olive upperparts than the nominate, with olive-green edges on the flight feathers and a buff-yellow tinge on the supercilium and throat. All subspecies have a dark brown iris, a dusky gray bill, and pale brownish to brownish gray legs."
     ]
    },
    {
     "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "The oleaginous hemispingus is found in the mountains of Peru, Ecuador, Colombia, and Venezuela, where it inhabits wet montane rainforest with dense plant growth. Its elevational range varies throughout its range; it is known from elevations of 1,500–2,600 m (4,900–8,500 ft) in Peru and Ecuador, from 1,500–2,700 m (4,900–8,900 ft) in Colombia, and from 1,400–2,900 m (4,600–9,500 ft) in Venezuela."
+     "The oleaginous hemispingus has a highly disjunct distribution. The subspecies are found thus:",
+     "S. f. frontalis: all three ranges of the Colombian Andes, though not continuously in most; in Ecuador locally in the northwest and mostly continuously along the eastern slope of the Andes; and in Peru slightly into Piura Department from Ecuador and on the eastern Andean slope from central Amazonas Department south to central Cuzco Department",
+     "S. f. ignobilis: Venezuelan Andes from southern Táchira south to Lara state",
+     "S. f. flavidorsalis: Serranía del Perijá straddling the Colombia-Venezuela border",
+     "S. f. hanieli: Venezuelan Coastal Range in Aragua and Miranda states and probably the Capital District",
+     "S. f. iterata: northeastern Venezuela along the border of Sucre and Monagas states",
+     "The oleaginous hemispingus primarily inhabits the interior of moist montane forest where it favors thick and dense vegetation and vine tangles. It is found less frequently at the forest's edges. In elevation it ranges between 1,600 and 2,900 m (5,200 and 9,500 ft) in Venezuela, between 1,500 and 3,200 m (4,900 and 10,500 ft) in Colombia, mostly between 1,500 and 2,500 m (4,900 and 8,200 ft) in Ecuador, and between 1,500 and 2,600 m (4,900 and 8,500 ft) in Peru."
     ]
    },
    {
-    "h": "Conservation",
+    "h": "Behavior",
+    "level": 2,
+    "paras": []
+   },
+   {
+    "h": "Movement",
+    "level": 3,
+    "paras": [
+     "The oleaginous hemispingus is a year-round resident."
+    ]
+   },
+   {
+    "h": "Feeding",
+    "level": 3,
+    "paras": [
+     "The oleaginous hemispingus feeds on arthropods. It forages in pairs or groups of up to about eight of its species. It regularly joins mixed-species feeding flocks in the forest's understory and is sometimes the dominant species. It takes much prey from clumps of dead leaves, sometimes acrobatically hanging upside down to search them, and also takes prey from live leaves."
+    ]
+   },
+   {
+    "h": "Breeding",
+    "level": 3,
+    "paras": [
+     "The oleaginous hemispingus' breeding season has not been defined. However, it appears to span June to November in northwestern Venezuela and northeastern Colombia, and to include April in Peru. Its eggs are reported as white. Nothing else is known about the species' breeding biology."
+    ]
+   },
+   {
+    "h": "Vocalization",
+    "level": 3,
+    "paras": [
+     "The oleaginous hemispingus' song in Venezuela is described as a \"chattery stream of high-pitched, chipping notes, chipa'chipa'chip-chit'chit'chit'chit'it'it'it..., accelerating then slowing\". Several birds in a group may sing almost simultaneously, \"producing [a] vibrating chorus\". There its call is \"soft chit notes\". Another description, from Peru, is \"an accelerating series of nasal enk notes and chips that can become a chatter of musical chipping notes\" enk enk-enkenk-paCHEER pa-CHEER pa-CHEER\". There it makes a \"metallic tip\" call."
+    ]
+   },
+   {
+    "h": "Status",
     "level": 2,
     "paras": [
-     "The oleaginous hemispingus is classified as being of least concern by the IUCN. It is abundant throughout much of its range, but is nevertheless thought to be declining in population due to habitat loss."
+     "The IUCN has assessed the oleaginous hemispingus as being of Least Concern. It has a very large range; its population size is not known and is believed to be decreasing. No immediate threats have been identified. It is considered \"fairly common...but easily overlooked\" in Venezuela, \"locally common\" in Colombia, \"scarce\" in Ecuador, and \"uncommon to locally fairly common\" in Peru. It occurs \"in numerous protected sites in much of [its] range, although increasing human settlement and deforestation may place this species at risk elsewhere\"."
     ]
    }
   ]

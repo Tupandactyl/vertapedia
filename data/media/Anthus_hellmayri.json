@@ -1,14 +1,22 @@
 {
  "sci": "Anthus hellmayri",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 13742,
   "name": "Anthus hellmayri",
-  "observations": 594,
+  "observations": 617,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Hellmayr's_pipit",
   "common": "Hellmayr's Pipit"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/760672748/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) sical-isfla-veola, some rights reserved (CC BY-NC)",
+   "obs": 413310746,
+   "place": "Navarro, Provincia de Buenos Aires, Argentina",
+   "date": "2026-10-31"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32742912/{size}.jpg",
    "license": "cc-by",
@@ -18,20 +26,20 @@
    "date": "2017-10-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446612974/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 249798744,
-   "place": "Gral. López, Santa Fe, Argentina",
-   "date": "2024-10-27"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105499439/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) mauriciofreitas, some rights reserved (CC BY-NC)",
    "obs": 65536507,
    "place": "São João del-Rei - MG, Brasil",
    "date": "2020-11-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446612974/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 249798744,
+   "place": "Gral. López, Santa Fe, Argentina",
+   "date": "2024-10-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29815667/{size}.jpeg",
@@ -64,14 +72,6 @@
    "obs": 268437729,
    "place": "Balcarce, Provincia de Buenos Aires, Argentina",
    "date": "2024-07-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/518170333/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Leonardo Zoat, some rights reserved (CC BY-NC)",
-   "obs": 288151165,
-   "place": "Buchanan, Provincia de Buenos Aires, Argentina",
-   "date": "2025-06-08"
   }
  ],
  "wiki": {

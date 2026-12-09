@@ -1,22 +1,14 @@
 {
  "sci": "Sporophila corvina",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 54980,
   "name": "Sporophila corvina",
-  "observations": 6480,
+  "observations": 6718,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Variable_seedeater",
   "common": "Variable Seedeater"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/436747539/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) leshibug, some rights reserved (CC BY-NC)",
-   "obs": 244814728,
-   "place": "Provincia de Puntarenas, Puerto Jiménez, Costa Rica",
-   "date": "2024-09-29"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608208715/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,12 +18,20 @@
    "date": "2025-11-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/17399798/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/436747539/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Paul Cools, some rights reserved (CC BY-NC)",
-   "obs": 12126849,
-   "place": "Sarapiquí, CR-HE, CR",
-   "date": "2018-03-05"
+   "attribution": "(c) leshibug, some rights reserved (CC BY-NC)",
+   "obs": 244814728,
+   "place": "Provincia de Puntarenas, Puerto Jiménez, Costa Rica",
+   "date": "2024-09-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/309333593/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) setaphong, some rights reserved (CC BY-NC)",
+   "obs": 177825040,
+   "place": "Horquetas 9 km al Sur Heredia, Heredia, Sarapiquí, Costa Rica",
+   "date": "2022-05-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/468665014/{size}.jpeg",
@@ -42,12 +42,12 @@
    "date": "2025-02-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/309333593/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/17399798/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) setaphong, some rights reserved (CC BY-NC)",
-   "obs": 177825040,
-   "place": "Horquetas 9 km al Sur Heredia, Heredia, Sarapiquí, Costa Rica",
-   "date": "2022-05-05"
+   "attribution": "(c) Paul Cools, some rights reserved (CC BY-NC)",
+   "obs": 12126849,
+   "place": "Sarapiquí, CR-HE, CR",
+   "date": "2018-03-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/325952792/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Variable seedeater",
   "url": "https://en.wikipedia.org/wiki/Variable_seedeater",
-  "revision": 1315315046,
+  "revision": 1389918852,
   "sections": [
    {
     "h": null,

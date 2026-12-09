@@ -1,10 +1,10 @@
 {
  "sci": "Spinus spinescens",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 145311,
   "name": "Spinus spinescens",
-  "observations": 649,
+  "observations": 665,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Andean_siskin",
   "common": "Andean Siskin"
  },
@@ -18,12 +18,20 @@
    "date": "2019-03-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/658859368/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/196603638/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) GERMAN LEONEL SARMIENTO CRUZ, some rights reserved (CC BY)",
+   "obs": 116471980,
+   "place": "Vda. el Frailejonal, La Calera, Cundinamarca, Colombia",
+   "date": "2022-05-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350263448/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) David Riaño Cortés, some rights reserved (CC BY-NC)",
-   "obs": 361037643,
-   "place": "Facatativá, Cundinamarca, Colombia",
-   "date": "2024-03-24"
+   "attribution": "(c) Santi MD, some rights reserved (CC BY-NC)",
+   "obs": 198695341,
+   "place": "Guasca, Cundinamarca, Colombia",
+   "date": "2024-01-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/587192780/{size}.jpg",
@@ -34,36 +42,28 @@
    "date": "2025-10-29"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/321407709/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Russ Ruffing, some rights reserved (CC BY-NC)",
+   "obs": 184159642,
+   "place": "Salento, Quindio, Colombia",
+   "date": "2023-04-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/80931231/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Fundación Dodo Colombia, some rights reserved (CC BY-NC)",
+   "obs": 50952523,
+   "place": "Humedal Capellanía",
+   "date": "2016-12-15"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/91273978/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Fundación Dodo Colombia, some rights reserved (CC BY-NC)",
    "obs": 57234045,
    "place": "Engativá, Bogotá, Colombia",
    "date": "2015-11-09"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/196603638/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) GERMAN LEONEL SARMIENTO CRUZ, some rights reserved (CC BY)",
-   "obs": 116471980,
-   "place": "Vda. el Frailejonal, La Calera, Cundinamarca, Colombia",
-   "date": "2022-05-08"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/477562859/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) david_sannier_vireon, some rights reserved (CC BY-NC)",
-   "obs": 265834295,
-   "place": "Mongua, CO-BY, CO",
-   "date": "2025-03-17"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350263448/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Santi MD, some rights reserved (CC BY-NC)",
-   "obs": 198695341,
-   "place": "Guasca, Cundinamarca, Colombia",
-   "date": "2024-01-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/650318928/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Andean siskin",
   "url": "https://en.wikipedia.org/wiki/Andean_siskin",
-  "revision": 1347137102,
+  "revision": 1389218235,
   "sections": [
    {
     "h": null,

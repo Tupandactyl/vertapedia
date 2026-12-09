@@ -1,10 +1,10 @@
 {
  "sci": "Anthus campestris",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 13712,
   "name": "Anthus campestris",
-  "observations": 5618,
+  "observations": 5769,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Tawny_pipit",
   "common": "Tawny Pipit"
  },
@@ -34,14 +34,6 @@
    "date": "2015-06-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/390433763/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Maksymilian Wojtkiewicz, some rights reserved (CC BY-NC)",
-   "obs": 220519244,
-   "place": "Matarnia, Gdańsk, Polska",
-   "date": "2024-06-04"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/427498511/{size}.jpg",
    "license": "cc-by-sa",
    "attribution": "(c) Kudaibergen Amirekul, some rights reserved (CC BY-SA)",
@@ -50,12 +42,12 @@
    "date": "2024-08-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/239036956/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/390433763/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Stanislav Cherepushkin, some rights reserved (CC BY-NC)",
-   "obs": 139723722,
-   "place": "Кош-Агачский р-н, Респ. Алтай, Россия",
-   "date": "2022-05-14"
+   "attribution": "(c) Maksymilian Wojtkiewicz, some rights reserved (CC BY-NC)",
+   "obs": 220519244,
+   "place": "Matarnia, Gdańsk, Polska",
+   "date": "2024-06-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/619779990/{size}.jpg",
@@ -64,6 +56,14 @@
    "obs": 340562816,
    "place": "Алакольский район, Казахстан",
    "date": "2018-05-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/239036956/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Stanislav Cherepushkin, some rights reserved (CC BY-NC)",
+   "obs": 139723722,
+   "place": "Кош-Агачский р-н, Респ. Алтай, Россия",
+   "date": "2022-05-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3606706/{size}.JPG",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Tawny pipit",
   "url": "https://en.wikipedia.org/wiki/Tawny_pipit",
-  "revision": 1328742268,
+  "revision": 1386484793,
   "sections": [
    {
     "h": null,

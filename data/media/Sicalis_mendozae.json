@@ -1,6 +1,6 @@
 {
  "sci": "Sicalis mendozae",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 339892,
   "name": "Sicalis mendozae",
@@ -26,14 +26,6 @@
    "date": "2023-11-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30743187/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 19928583,
-   "place": "Los Zazos,, Amaicha del Valle, Tucumán, Argentina",
-   "date": "2019-01-23"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579573656/{size}.jpg",
    "license": "cc0",
    "attribution": "no rights reserved",
@@ -42,12 +34,12 @@
    "date": "2025-10-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/642278821/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Milan Sojitra, some rights reserved (CC BY-NC)",
-   "obs": 351921372,
-   "place": "Capital Department, Mendoza Province, Argentina",
-   "date": "2026-04-07"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30743187/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 19928583,
+   "place": "Los Zazos,, Amaicha del Valle, Tucumán, Argentina",
+   "date": "2019-01-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/703601075/{size}.jpg",
@@ -56,6 +48,14 @@
    "obs": 384376151,
    "place": "Potrerillos, Mendoza, Argentina",
    "date": "2026-07-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/642278821/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Milan Sojitra, some rights reserved (CC BY-NC)",
+   "obs": 351921372,
+   "place": "Capital Department, Mendoza Province, Argentina",
+   "date": "2026-04-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/227637515/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Monte yellow finch",
   "url": "https://en.wikipedia.org/wiki/Monte_yellow_finch",
-  "revision": 1344907843,
+  "revision": 1385825787,
   "sections": [
    {
     "h": null,

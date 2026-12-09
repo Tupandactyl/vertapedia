@@ -1,10 +1,10 @@
 {
  "sci": "Icterus leucopteryx",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 9335,
   "name": "Icterus leucopteryx",
-  "observations": 199,
+  "observations": 202,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Jamaican_oriole",
   "common": "Jamaican Oriole"
  },
@@ -42,6 +42,22 @@
    "date": "1998-05-15"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/353713016/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) avocat, some rights reserved (CC BY)",
+   "obs": 200477642,
+   "place": "Drapers, Jamaica",
+   "date": "2024-02-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/358863245/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jon Pleizier, some rights reserved (CC BY-NC)",
+   "obs": 203141217,
+   "place": "Hanover, JM",
+   "date": "2020-03-11"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451005075/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Sophie Mowles, some rights reserved (CC BY-NC)",
@@ -56,28 +72,12 @@
    "obs": 363775199,
    "place": null,
    "date": "2026-05-17"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/358863245/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jon Pleizier, some rights reserved (CC BY-NC)",
-   "obs": 203141217,
-   "place": "Hanover, JM",
-   "date": "2020-03-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/353713016/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) avocat, some rights reserved (CC BY)",
-   "obs": 200477642,
-   "place": "Drapers, Jamaica",
-   "date": "2024-02-09"
   }
  ],
  "wiki": {
   "title": "Jamaican oriole",
   "url": "https://en.wikipedia.org/wiki/Jamaican_oriole",
-  "revision": 1359082076,
+  "revision": 1385818198,
   "sections": [
    {
     "h": null,

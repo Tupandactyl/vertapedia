@@ -1,10 +1,10 @@
 {
  "sci": "Poecilostreptus cabanisi",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 979979,
   "name": "Poecilostreptus cabanisi",
-  "observations": 252,
+  "observations": 258,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Azure-rumped_tanager",
   "common": "Azure-rumped Tanager"
  },
@@ -42,28 +42,12 @@
    "date": "2023-12-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/300081241/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Andrea, some rights reserved (CC BY-NC)",
-   "obs": 172831740,
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/759365283/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 412661113,
    "place": "Guatemala",
-   "date": "2023-01-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344417396/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Miguel Ángel Mota Ayala, some rights reserved (CC BY-NC)",
-   "obs": 195730264,
-   "place": "Cacahoatán, Chis., México",
-   "date": "2023-12-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57735571/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Raúl Trujillo Tovar, some rights reserved (CC BY-NC)",
-   "obs": 36517635,
-   "place": "Jaltenango de la Paz, Chis., México",
-   "date": "2019-12-08"
+   "date": "2026-10-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110612438/{size}.jpg",
@@ -72,12 +56,28 @@
    "obs": 68330031,
    "place": "Chiapas, MX",
    "date": "2021-01-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/300081241/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Andrea, some rights reserved (CC BY-NC)",
+   "obs": 172831740,
+   "place": "Guatemala",
+   "date": "2023-01-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57735571/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Raúl Trujillo Tovar, some rights reserved (CC BY-NC)",
+   "obs": 36517635,
+   "place": "Jaltenango de la Paz, Chis., México",
+   "date": "2019-12-08"
   }
  ],
  "wiki": {
   "title": "Azure-rumped tanager",
   "url": "https://en.wikipedia.org/wiki/Azure-rumped_tanager",
-  "revision": 1356134664,
+  "revision": 1381597740,
   "sections": [
    {
     "h": null,
@@ -92,13 +92,19 @@
     "paras": [
      "Its plumage is mostly pale blue, with a purplish-blue crown, dark lores and lower auriculars, and distinctive dark spots across the chest. The mantle is mottled greenish-blue and black. The wings and tail are black with blue edgings. The bill is gray with a dark tip. Cabanis's tanagers utter several sibilant vocalizations, hard trills and twitters.",
      "The azure-rumped tanager is omnivorous, feeding on fruit and arthropods. In Guatemala, abundance was positively correlated with the density of Ficus aurea trees. Figs of that tree are a main food source. The nesting season ranges from April to September, during which azure-rumped tanagers move in pairs or family groups. Cooperative breeding has been reported. Outside the breeding season, larger flocks of up to 18 birds have been reported.",
-     "The azure-rumped tanager is Vulnerable because of deforestation to clear the way for coffee plantations. In Guatemala, only 21% or 25,000 ha (62,000 acres) of the potential area of distribution are still covered with broadleaf forest, the tanager's prime habitat. 80,000 ha or 68% of the potential area of distribution is covered with coffee plantations. It is estimated that there are 8,250–23,250 birds left in Guatemala. For Chiapas, there is no recent estimate, but in the 1980s there were 112,000 ha of suitable habitat, which is expected to be much smaller now due to a growing human population and increased pressure by agricultural activities.",
-     "Its closest relative appears to be the similarly patterned grey-and-gold tanager."
+     "The azure-rumped tanager is identified as Vulnerable by the IUCN due to deforestation used to convert forest land into coffee plantations. In Guatemala, only 21% or 25,000 ha (62,000 acres) of the potential area of distribution are still covered with broadleaf forest, the tanager's prime habitat. 80,000 ha or 68% of the potential area of distribution is covered with coffee plantations. It is estimated that there are 8,250–23,250 birds left in Guatemala. For Chiapas, there is no recent estimate, but in the 1980s there were 112,000 ha of suitable habitat, which is expected to be much smaller now due to a growing human population and increased pressure by agricultural activities.",
+     "The tanager has traditionally been positioned close to the grey-and-gold tanager, in relatedness studies. More current research choose not to include the azure-rumped tanager due to a lack of solid information on the species and its genetics."
     ]
    }
   ]
  },
  "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335672741/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Alfredo Tol Gonzalez, some rights reserved (CC BY-NC), uploaded by Alfredo Tol Gonzalez",
+   "photo": 335672741
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57686360/{size}.jpg",
    "license": "cc-by-nc",
@@ -110,12 +116,6 @@
    "license": "cc-by-nc",
    "attribution": "(c) stanlilley, some rights reserved (CC BY-NC), uploaded by stanlilley",
    "photo": 272001503
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54783834/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Raúl Trujillo Tovar, some rights reserved (CC BY-NC), uploaded by Raúl Trujillo Tovar",
-   "photo": 54783834
   }
  ]
 }

@@ -1,14 +1,22 @@
 {
  "sci": "Thraupis abbas",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 10294,
   "name": "Thraupis abbas",
-  "observations": 4781,
+  "observations": 4855,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Yellow-winged_tanager",
   "common": "Yellow-winged Tanager"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/283982690/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) benmun89, some rights reserved (CC BY-NC)",
+   "obs": 164146320,
+   "place": "3 de Mayo, Xalapa-Enríquez, Ver., Mexico",
+   "date": "2023-05-13"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/153346724/{size}.jpeg",
    "license": "cc-by-nc",
@@ -18,12 +26,12 @@
    "date": "2021-08-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/283982690/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/704051312/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) benmun89, some rights reserved (CC BY-NC)",
-   "obs": 164146320,
-   "place": "3 de Mayo, Xalapa-Enríquez, Ver., Mexico",
-   "date": "2023-05-13"
+   "attribution": "(c) Octavio Salcedo Simpson, some rights reserved (CC BY-NC)",
+   "obs": 384606788,
+   "place": "Barranca Honda, 91025 Xalapa-Enríquez, Ver., México",
+   "date": "2026-07-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/231914424/{size}.jpeg",
@@ -34,28 +42,12 @@
    "date": "2022-09-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244517761/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Manuel de Jesús Hernández Ancheita, some rights reserved (CC BY-NC-SA)",
-   "obs": 142606834,
-   "place": "Nueva Esperanza, 29960 Palenque, Chis., México",
-   "date": "2022-11-22"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/176088953/{size}.jpeg",
    "license": "cc-by-sa",
    "attribution": "(c) Leticia Jiménez Hernández, some rights reserved (CC BY-SA)",
    "obs": 105011115,
    "place": "Oaxaca, MX",
    "date": "2021-12-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/215896159/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Luis Guillermo, some rights reserved (CC BY-NC)",
-   "obs": 127185778,
-   "place": "Alta Cima, Tamps., México",
-   "date": "2022-04-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593878226/{size}.jpg",
@@ -66,12 +58,20 @@
    "date": "2025-11-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/243933006/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/215896159/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Luis Guillermo, some rights reserved (CC BY-NC)",
+   "obs": 127185778,
+   "place": "Alta Cima, Tamps., México",
+   "date": "2022-04-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244517761/{size}.jpg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) Manuel de Jesús Hernández Ancheita, some rights reserved (CC BY-NC-SA)",
-   "obs": 142297191,
+   "obs": 142606834,
    "place": "Nueva Esperanza, 29960 Palenque, Chis., México",
-   "date": "2022-11-18"
+   "date": "2022-11-22"
   }
  ],
  "wiki": {

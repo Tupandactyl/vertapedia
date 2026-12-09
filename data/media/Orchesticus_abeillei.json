@@ -1,14 +1,22 @@
 {
  "sci": "Orchesticus abeillei",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 10472,
   "name": "Orchesticus abeillei",
-  "observations": 156,
+  "observations": 165,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Brown_tanager",
   "common": "Brown Tanager"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/758015766/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) joannerusso, some rights reserved (CC BY-NC)",
+   "obs": 412002533,
+   "place": "Rio de Janeiro, BR",
+   "date": "2026-10-11"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/731415643/{size}.jpg",
    "license": "cc-by-nc",
@@ -69,7 +77,7 @@
  "wiki": {
   "title": "Brown tanager",
   "url": "https://en.wikipedia.org/wiki/Brown_tanager",
-  "revision": 1367349024,
+  "revision": 1379926098,
   "sections": [
    {
     "h": null,

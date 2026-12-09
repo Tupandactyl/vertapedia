@@ -1,21 +1,21 @@
 {
  "sci": "Macronyx aurantiigula",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 14101,
   "name": "Macronyx aurantiigula",
-  "observations": 162,
+  "observations": 167,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Pangani_longclaw",
   "common": "Pangani Longclaw"
  },
  "photos": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/160241810/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Rakesh Shah, some rights reserved (CC BY)",
-   "obs": 96452340,
-   "place": "Mugumoini, Nairobi, Kenya",
-   "date": "2021-04-16"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179799095/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Alex R, some rights reserved (CC BY-NC)",
+   "obs": 106960169,
+   "place": "Meru, Tanzania",
+   "date": "2018-05-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/471380355/{size}.jpg",
@@ -34,14 +34,6 @@
    "date": "2025-02-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2335226/{size}.JPG",
-   "license": "cc-by-nc",
-   "attribution": "(c) JEZ SIMMS, some rights reserved (CC BY-NC)",
-   "obs": 1912412,
-   "place": "Starehe, KE-NB, KE",
-   "date": "2015-06-09"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/673325322/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) heloderma, some rights reserved (CC BY-NC)",
@@ -50,20 +42,20 @@
    "date": "2026-05-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179799095/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2335226/{size}.JPG",
    "license": "cc-by-nc",
-   "attribution": "(c) Alex R, some rights reserved (CC BY-NC)",
-   "obs": 106960169,
-   "place": "Meru, Tanzania",
-   "date": "2018-05-19"
+   "attribution": "(c) JEZ SIMMS, some rights reserved (CC BY-NC)",
+   "obs": 1912412,
+   "place": "Starehe, KE-NB, KE",
+   "date": "2015-06-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342356854/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) jakeh2022, some rights reserved (CC BY-NC)",
-   "obs": 194722163,
-   "place": "Same, Tanzania",
-   "date": "2023-11-15"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/160241810/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Rakesh Shah, some rights reserved (CC BY)",
+   "obs": 96452340,
+   "place": "Mugumoini, Nairobi, Kenya",
+   "date": "2021-04-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/739383016/{size}.jpg",
@@ -72,12 +64,20 @@
    "obs": 402745242,
    "place": "Same, Tanzania",
    "date": "2026-08-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342356854/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) thewyldbornes, some rights reserved (CC BY-NC)",
+   "obs": 194722163,
+   "place": "Same, Tanzania",
+   "date": "2023-11-15"
   }
  ],
  "wiki": {
   "title": "Pangani longclaw",
   "url": "https://en.wikipedia.org/wiki/Pangani_longclaw",
-  "revision": 1321549437,
+  "revision": 1380595405,
   "sections": [
    {
     "h": null,

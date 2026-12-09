@@ -1,10 +1,10 @@
 {
  "sci": "Cacicus solitarius",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 10365,
   "name": "Cacicus solitarius",
-  "observations": 1507,
+  "observations": 1560,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Solitary_cacique",
   "common": "Solitary Black Cacique"
  },
@@ -26,14 +26,6 @@
    "date": "2022-07-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/392199963/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nicolas Mazzini, some rights reserved (CC BY-NC)",
-   "obs": 221465616,
-   "place": "La Lucila, Provincia de Buenos Aires, Argentina",
-   "date": "2024-06-07"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351511681/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Brendan Murtha, some rights reserved (CC BY-NC)",
@@ -48,6 +40,14 @@
    "obs": 343218291,
    "place": "Sítio Pau Preto, Sítio Pau Preto - Potengi, CE, 63160-000, Brasil",
    "date": "2026-03-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/392199963/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nicolas Mazzini, some rights reserved (CC BY-NC)",
+   "obs": 221465616,
+   "place": "La Lucila, Provincia de Buenos Aires, Argentina",
+   "date": "2024-06-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/541006805/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Solitary cacique",
   "url": "https://en.wikipedia.org/wiki/Solitary_cacique",
-  "revision": 1315190471,
+  "revision": 1380705604,
   "sections": [
    {
     "h": null,

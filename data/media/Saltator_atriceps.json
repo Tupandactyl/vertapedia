@@ -1,10 +1,10 @@
 {
  "sci": "Saltator atriceps",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 9854,
   "name": "Saltator atriceps",
-  "observations": 3595,
+  "observations": 3688,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black-headed_saltator",
   "common": "Black-headed Saltator"
  },
@@ -50,14 +50,6 @@
    "date": "2022-04-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/537389599/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Carlos Arturo Marín Medina, some rights reserved (CC BY-NC)",
-   "obs": 298352510,
-   "place": "El Haya, Xalapa-Enríquez, Ver., México",
-   "date": "2025-06-28"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611961733/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Grete Pasch, some rights reserved (CC BY)",
@@ -66,12 +58,20 @@
    "date": "2026-01-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/548644493/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/537389599/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Carlos Arturo Marín Medina, some rights reserved (CC BY-NC)",
-   "obs": 304346320,
-   "place": "Jardines de las Animas, 91190 Xalapa-Enríquez, Ver., México",
-   "date": "2025-07-19"
+   "obs": 298352510,
+   "place": "El Haya, Xalapa-Enríquez, Ver., México",
+   "date": "2025-06-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/194404689/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Ricard Busquets Reverte, some rights reserved (CC BY)",
+   "obs": 115169998,
+   "place": "El Remate, Guatemala",
+   "date": "2022-04-14"
   }
  ],
  "wiki": {

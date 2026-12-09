@@ -1,10 +1,10 @@
 {
  "sci": "Crithagra menachensis",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 558629,
   "name": "Crithagra menachensis",
-  "observations": 31,
+  "observations": 33,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Yemen_serin",
   "common": "Yemen Serin"
  },
@@ -50,6 +50,14 @@
    "date": "1982-03-15"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764110946/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ron Dowling, some rights reserved (CC BY-NC)",
+   "obs": 415013979,
+   "place": "Dhofar, OM",
+   "date": "2026-11-14"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/91401264/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
@@ -64,28 +72,39 @@
    "obs": 337992382,
    "place": "Tanomah Saudi Arabia",
    "date": "2026-02-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/243227216/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) mikee84, some rights reserved (CC BY-NC)",
-   "obs": 141920215,
-   "place": "Al Wahdah District, Sana'a, Yemen",
-   "date": "1982-03-15"
   }
  ],
  "wiki": {
   "title": "Yemen serin",
   "url": "https://en.wikipedia.org/wiki/Yemen_serin",
-  "revision": 1355103888,
+  "revision": 1390058773,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The Yemen serin (Crithagra menachensis) is a species of finch in the family Fringillidae.",
-     "It is found in Oman, Saudi Arabia, and Yemen.",
+     "The Yemen serin (Crithagra menachensis) is a species of finch in the family Fringillidae. It is found in Oman, Saudi Arabia, and Yemen. A small and dull greyish-brown finch, the Yemen serin is largely grey-brown, with diffuse darker streaking and a white belly. It has an average length of 11–12 cm (4.3–4.7 in)."
+    ]
+   },
+   {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
      "The Yemen serin was formerly placed in the genus Serinus but phylogenetic analysis using mitochondrial and nuclear DNA sequences found that the genus was polyphyletic. The genus was therefore split and a number of species, including the Yemen serin were moved to the resurrected genus Crithagra."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "A small and dull greyish-brown finch, the Yemen serin is largely grey-brown with darker streaking above, slightly paler brown on the face, densely brown-streaked buff on the throat and breast, and white on the belly. It has an average length of 11–12 cm (4.3–4.7 in)."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "An endemic denizen of the Arabian peninsula, the Yemen serin is found from Taif in west-central Saudi Arabia south along the Sarawat Mountains into southwest Saudi Arabia and western Yemen. It also occurs disjunctly in the Dhofar Mountains in far southwestern Oman. It inhabits open, arid mountainous regions, including vegetated scrublands and stony cliffs. Compared to the Arabian serin, which largely shares the same range, the Yemen serin inhabits rockier and less vegetated areas. This species is most common at elevations of 2,000–3,200 m (6,600–10,500 ft) above sea level, but can be seen as high as 3,700 m (12,100 ft). In Oman, it lives at lower elevations of 550–700 m (1,800–2,300 ft)."
     ]
    }
   ]

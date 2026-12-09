@@ -1,10 +1,10 @@
 {
  "sci": "Saltatricula multicolor",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 10464,
   "name": "Saltatricula multicolor",
-  "observations": 632,
+  "observations": 647,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Many-colored_Chaco_finch",
   "common": "Many-colored Chaco Finch"
  },
@@ -26,20 +26,20 @@
    "date": "2020-11-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/548584621/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Santi, some rights reserved (CC BY-NC)",
-   "obs": 304324675,
-   "place": "Parque Chateau Carreras, Córdoba, Argentina",
-   "date": "2025-07-30"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/663299551/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) jeremias posse, some rights reserved (CC BY-NC)",
    "obs": 363376391,
    "place": "Gral Belgrano, La Rioja, Argentina",
    "date": "2026-05-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/548584621/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Santi, some rights reserved (CC BY-NC)",
+   "obs": 304324675,
+   "place": "Parque Chateau Carreras, Córdoba, Argentina",
+   "date": "2025-07-30"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/495377775/{size}.jpg",
@@ -157,6 +157,18 @@
    "license": "cc-by",
    "attribution": "(c) Nicolas Olejnik, some rights reserved (CC BY), uploaded by Nicolas Olejnik",
    "photo": 1164207
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/652452433/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Pablo Demaio, some rights reserved (CC BY-NC), uploaded by Pablo Demaio",
+   "photo": 652452433
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/191892482/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Diego Trillo, some rights reserved (CC BY-NC), uploaded by Diego Trillo",
+   "photo": 191892482
   }
  ]
 }

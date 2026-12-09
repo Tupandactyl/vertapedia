@@ -1,10 +1,10 @@
 {
  "sci": "Thraupis sayaca",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 10293,
   "name": "Thraupis sayaca",
-  "observations": 12965,
+  "observations": 13987,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Sayaca_tanager",
   "common": "Sayaca Tanager"
  },
@@ -26,28 +26,12 @@
    "date": "2024-09-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255376692/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) André Ambrozio, some rights reserved (CC BY)",
-   "obs": 148311828,
-   "place": "Urussanga, SC, 88840-000, Brasil",
-   "date": "2022-05-31"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/549144561/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Vitor C. Dias Gonçalves, some rights reserved (CC BY-NC)",
    "obs": 304609991,
    "place": "Vargem Alta - ES, Brasil",
    "date": "2025-07-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/260466626/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Pablo Alejandro Pla, some rights reserved (CC BY-NC)",
-   "obs": 150997529,
-   "place": "Campana, Provincia de Buenos Aires, Argentina",
-   "date": "2020-03-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/572998469/{size}.jpg",
@@ -58,12 +42,20 @@
    "date": "2025-09-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/173989281/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255376692/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) André Ambrozio, some rights reserved (CC BY)",
+   "obs": 148311828,
+   "place": "Urussanga, SC, 88840-000, Brasil",
+   "date": "2022-05-31"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/260466626/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Martín Ferrari, some rights reserved (CC BY-NC)",
-   "obs": 103888226,
-   "place": "Casa",
-   "date": "2021-11-03"
+   "attribution": "(c) Pablo Alejandro Pla, some rights reserved (CC BY-NC)",
+   "obs": 150997529,
+   "place": "Campana, Provincia de Buenos Aires, Argentina",
+   "date": "2020-03-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246671634/{size}.jpg",
@@ -72,12 +64,20 @@
    "obs": 143794012,
    "place": "Pousada Aguapé, MS, Brasil",
    "date": "2022-10-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/181528384/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Graça Brito, some rights reserved (CC BY-NC)",
+   "obs": 107880724,
+   "place": "Itaparica, BA, 44460-000, Brasil",
+   "date": "2022-01-08"
   }
  ],
  "wiki": {
   "title": "Sayaca tanager",
   "url": "https://en.wikipedia.org/wiki/Sayaca_tanager",
-  "revision": 1345681304,
+  "revision": 1386484036,
   "sections": [
    {
     "h": null,

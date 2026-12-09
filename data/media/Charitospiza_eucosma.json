@@ -1,14 +1,38 @@
 {
  "sci": "Charitospiza eucosma",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 10663,
   "name": "Charitospiza eucosma",
-  "observations": 186,
+  "observations": 189,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Coal-crested_finch",
   "common": "Coal-crested Finch"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/523153290/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Francisco V. Bezerra Neto, some rights reserved (CC BY-SA)",
+   "obs": 290799637,
+   "place": "Minas Gerais, BR",
+   "date": "2025-05-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/438276671/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+   "obs": 245593472,
+   "place": "Caxias, BR-MA, BR",
+   "date": "2024-09-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/588215319/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) xandaoesteves, some rights reserved (CC BY-NC)",
+   "obs": 324930286,
+   "place": "Bahia, BR",
+   "date": "2025-11-02"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350404077/{size}.jpg",
    "license": "cc-by-nc",
@@ -18,20 +42,12 @@
    "date": "2018-03-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/200857923/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/713465274/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Ademir Carosia, some rights reserved (CC BY-NC)",
-   "obs": 118854753,
-   "place": "Minas Gerais, BR",
-   "date": "2022-03-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/523153290/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Francisco V. Bezerra Neto, some rights reserved (CC BY-SA)",
-   "obs": 290799637,
-   "place": "Minas Gerais, BR",
-   "date": "2025-05-03"
+   "attribution": "(c) Brian Williams, some rights reserved (CC BY-NC)",
+   "obs": 389499987,
+   "place": "Formosa do Rio Preto, BR-BA, BR",
+   "date": "2026-08-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/243582176/{size}.jpg",
@@ -50,34 +66,18 @@
    "date": "2022-11-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/438276671/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
-   "obs": 245593472,
-   "place": "Caxias, BR-MA, BR",
-   "date": "2024-09-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/713465274/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/200857923/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Brian Williams, some rights reserved (CC BY-NC)",
-   "obs": 389499987,
-   "place": "Formosa do Rio Preto, BR-BA, BR",
-   "date": "2026-08-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/588215319/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) xandaoesteves, some rights reserved (CC BY-NC)",
-   "obs": 324930286,
-   "place": "Bahia, BR",
-   "date": "2025-11-02"
+   "attribution": "(c) Ademir Carosia, some rights reserved (CC BY-NC)",
+   "obs": 118854753,
+   "place": "Minas Gerais, BR",
+   "date": "2022-03-28"
   }
  ],
  "wiki": {
   "title": "Coal-crested finch",
   "url": "https://en.wikipedia.org/wiki/Coal-crested_finch",
-  "revision": 1364140298,
+  "revision": 1383498412,
   "sections": [
    {
     "h": null,
@@ -113,7 +113,7 @@
     "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "Coal-crested finches are distributed from Eastern Bolivia to Northeast and Central Brazil. They have also been found in Northern Argentina. Their elevation range is 200 to 1200 meters. They are residents, and there are no definite proven patterns of their migration.  They are not migrants. Coal-crested finches prefer habitats with exposed ground."
+     "Coal-crested finches are distributed from Eastern Bolivia to Northeast and Central Brazil. They have also been found in Northern Argentina. Their elevation range is 200 to 1200 meters. They are residents, and there are no definite proven patterns of their migration. They are not migrants. Coal-crested finches prefer habitats with exposed ground."
     ]
    },
    {

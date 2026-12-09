@@ -1,10 +1,10 @@
 {
  "sci": "Diglossa gloriosa",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 9834,
   "name": "Diglossa gloriosa",
-  "observations": 11,
+  "observations": 13,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Mérida_flowerpiercer",
   "common": "Mérida Flowerpiercer"
  },
@@ -66,12 +66,12 @@
    "date": "2019-04-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/73794967/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) desertnaturalist, some rights reserved (CC BY)",
-   "obs": 46528186,
-   "place": "Los Nevados PN, Mérida, Venezuela",
-   "date": "2006-01-03"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768594568/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Lorena Pardo, some rights reserved (CC BY-NC)",
+   "obs": 417264810,
+   "place": "Mérida, VE",
+   "date": "2026-11-27"
   }
  ],
  "wiki": {
@@ -91,16 +91,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344635982/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Oswaldo Hernández, some rights reserved (CC BY-NC), uploaded by Oswaldo Hernández",
-   "photo": 344635982
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/718762913/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Sergio Rivero Beneitez, some rights reserved (CC BY-NC-SA), uploaded by Sergio Rivero Beneitez",
+   "photo": 718762913
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/73794967/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) desertnaturalist, some rights reserved (CC BY), uploaded by desertnaturalist",
-   "photo": 73794967
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/718760763/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Sergio Rivero Beneitez, some rights reserved (CC BY-NC-SA), uploaded by Sergio Rivero Beneitez",
+   "photo": 718760763
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248912995/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) aguilargm, some rights reserved (CC BY-NC), uploaded by aguilargm",
+   "photo": 248912995
   }
  ]
 }

@@ -1,22 +1,14 @@
 {
  "sci": "Heterospingus rubrifrons",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 10614,
   "name": "Heterospingus rubrifrons",
-  "observations": 44,
+  "observations": 46,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Sulphur-rumped_tanager",
   "common": "Sulphur-rumped Tanager"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/496165831/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Anthony Batista, some rights reserved (CC BY)",
-   "obs": 276280515,
-   "place": "Guna Yala, Guna Yala Comarca, Panama",
-   "date": "2025-04-27"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/147231318/{size}.jpeg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 89174698,
    "place": "Guna Yala, Panama",
    "date": "2021-06-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/496165831/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Anthony Batista, some rights reserved (CC BY)",
+   "obs": 276280515,
+   "place": "Guna Yala, Guna Yala Comarca, Panama",
+   "date": "2025-04-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598542357/{size}.jpg",
@@ -50,20 +50,20 @@
    "date": "2015-10-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2601954/{size}.JPG",
-   "license": "cc-by-nc",
-   "attribution": "(c) Carmelo López Abad, some rights reserved (CC BY-NC)",
-   "obs": 2343725,
-   "place": "Nusagandi Reserve, Kuna Yala Comarca, Panamá.",
-   "date": "2015-10-09"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/334801869/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) David Scott, some rights reserved (CC BY-NC)",
    "obs": 190920826,
    "place": "Guna Yala, Panama",
    "date": "2023-11-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2601954/{size}.JPG",
+   "license": "cc-by-nc",
+   "attribution": "(c) Carmelo López Abad, some rights reserved (CC BY-NC)",
+   "obs": 2343725,
+   "place": "Nusagandi Reserve, Kuna Yala Comarca, Panamá.",
+   "date": "2015-10-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/40333009/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Sulphur-rumped tanager",
   "url": "https://en.wikipedia.org/wiki/Sulphur-rumped_tanager",
-  "revision": 1369696931,
+  "revision": 1379921265,
   "sections": [
    {
     "h": null,

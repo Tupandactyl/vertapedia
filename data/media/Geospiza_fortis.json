@@ -1,10 +1,10 @@
 {
  "sci": "Geospiza fortis",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 9479,
   "name": "Geospiza fortis",
-  "observations": 2303,
+  "observations": 2422,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Medium_ground_finch",
   "common": "Medium Ground-Finch"
  },
@@ -34,20 +34,20 @@
    "date": "2018-09-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13494268/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ty Sharrow, some rights reserved (CC BY-NC)",
-   "obs": 9852760,
-   "place": "Galápagos Islands, Ecuador",
-   "date": "2017-07-02"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1532782/{size}.JPG",
    "license": "cc-by-nc",
    "attribution": "(c) Carmelo López Abad, some rights reserved (CC BY-NC)",
    "obs": 1214462,
    "place": "Santa Cruz, Parque Nacional Galápagos, EC-GA, EC",
    "date": "2014-10-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13494268/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ty Sharrow, some rights reserved (CC BY-NC)",
+   "obs": 9852760,
+   "place": "Galápagos Islands, Ecuador",
+   "date": "2017-07-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12243240/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Medium ground finch",
   "url": "https://en.wikipedia.org/wiki/Medium_ground_finch",
-  "revision": 1378004353,
+  "revision": 1380696160,
   "sections": [
    {
     "h": null,

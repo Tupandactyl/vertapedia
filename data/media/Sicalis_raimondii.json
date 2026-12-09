@@ -1,14 +1,22 @@
 {
  "sci": "Sicalis raimondii",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 9871,
   "name": "Sicalis raimondii",
-  "observations": 17,
+  "observations": 19,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Raimondi's_yellow_finch",
   "common": "Raimondi's Yellow-Finch"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244434437/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Cristián Estades, some rights reserved (CC BY-NC)",
+   "obs": 142562294,
+   "place": "Tamarugal, Tarapacá, Chile",
+   "date": "2019-05-02"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/536324167/{size}.jpg",
    "license": "cc0",
@@ -64,14 +72,6 @@
    "obs": 302967120,
    "place": "Asia, Perú",
    "date": "2025-07-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98414953/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nicole Henriod Cariat, some rights reserved (CC BY-NC)",
-   "obs": 61495746,
-   "place": "Coaillo 15685, Perú",
-   "date": "2019-09-01"
   }
  ],
  "wiki": {

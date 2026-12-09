@@ -1,14 +1,22 @@
 {
  "sci": "Thlypopsis ruficeps",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 9886,
   "name": "Thlypopsis ruficeps",
-  "observations": 198,
+  "observations": 216,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Rust-and-yellow_tanager",
   "common": "Rust-and-yellow Tanager"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/770680664/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) kck83, some rights reserved (CC BY-NC)",
+   "obs": 418309788,
+   "place": "Doctor Manuel Belgrano Department, Jujuy Province, Argentina",
+   "date": "2022-12-11"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/685759741/{size}.jpg",
    "license": "cc-by-nc",
@@ -16,22 +24,6 @@
    "obs": 375139621,
    "place": "Sorata",
    "date": "2026-05-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/158920937/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Floro Ortiz Contreras, some rights reserved (CC BY)",
-   "obs": 95709825,
-   "place": "Huamanga, Perú",
-   "date": "2020-02-05"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249337746/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Luca Boscain, some rights reserved (CC BY-NC)",
-   "obs": 145176146,
-   "place": "Urubamba Province, Peru",
-   "date": "2022-11-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470167832/{size}.jpg",
@@ -42,14 +34,6 @@
    "date": "2025-02-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/637374705/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Uri Wolkowski, some rights reserved (CC BY-NC)",
-   "obs": 349409237,
-   "place": "La Convención Province, Peru",
-   "date": "2025-07-20"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/473474248/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Dean Lyons, some rights reserved (CC BY-NC)",
@@ -58,34 +42,110 @@
    "date": "2025-02-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/669398/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 525815,
-   "place": "Machu Picchu",
-   "date": "2014-01-27"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/637374705/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Uri Wolkowski, some rights reserved (CC BY-NC)",
+   "obs": 349409237,
+   "place": "La Convención Province, Peru",
+   "date": "2025-07-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/410461905/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249337746/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Nick Moore, some rights reserved (CC BY-NC)",
-   "obs": 231127721,
-   "place": "Concepción Province, Peru",
-   "date": "2024-07-06"
+   "attribution": "(c) Luca Boscain, some rights reserved (CC BY-NC)",
+   "obs": 145176146,
+   "place": "Urubamba Province, Peru",
+   "date": "2022-11-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/158920937/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Floro Ortiz Contreras, some rights reserved (CC BY)",
+   "obs": 95709825,
+   "place": "Huamanga, Perú",
+   "date": "2020-02-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237981312/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Ben Costamagna, some rights reserved (CC BY)",
+   "obs": 139168543,
+   "place": "Valle Grande Department, Jujuy, Argentina",
+   "date": "2022-10-17"
   }
  ],
  "wiki": {
   "title": "Rust-and-yellow tanager",
   "url": "https://en.wikipedia.org/wiki/Rust-and-yellow_tanager",
-  "revision": 1315200989,
+  "revision": 1385820780,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The rust-and-yellow tanager (Thlypopsis ruficeps) is a species of bird in the family Thraupidae.",
-     "It is found in Argentina, Bolivia, and Peru.",
-     "Its natural habitats are subtropical or tropical moist montane forests and heavily degraded former forest."
+     "The rust-and-yellow tanager (Thlypopsis ruficeps) is a species of bird in the family Thraupidae, the tanagers and allies. It is found in Argentina, Bolivia, and Peru."
+    ]
+   },
+   {
+    "h": "Taxonomy and systematics",
+    "level": 2,
+    "paras": [
+     "The rust-and-yellow tanager was formally described in 1837 with the binomial Sylvia ruficeps in the family Sylvidae. By 1938 it had been reassigned to its current binomial in the tanager family.",
+     "The rust-and-yellow tanager is monotypic."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "The rust-and-yellow tanager is 12.5 to 14 cm (4.9 to 5.5 in) long. It weighs 9.6 to 13 g (0.34 to 0.46 oz). It is a small tanager with a slim bill. The species is  sexually dimorphic though not dramatically so. Adult males have a mostly bright rufous head. Their nape, upperparts, and upperwing coverts are bright olive-green. Their flight feathers are dusky with bright olive-green edges and their tertials dusky with olive-green outer webs. Their tail is a slightly duller olive-green than the upperparts. Their throat and underparts are bright yellow with an olive tinge on the sides and flanks. Adult females are overall duller than males. They have an olive crown and nape and a rufous-tinged buffy yellow face. Their back is olive  and their wings, tail, and underparts are like the male's. Both sexes have a dark brown iris, a dark gray to blackish bill with often a paler and bluer mandible, and horn-gray legs. Immature birds have very little rufous on the face, olive-green upperparts, and yellow underparts."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "The rust-and-yellow tanager is found on the eastern slope of the Andes from Junín and Cuzco departments in central Peru south through Puno Department. There are also records of vagrancy further north to Huánuco Department. Its range continues  through Bolivia into northwestern Argentina to Tucumán Province. The species inhabits shrubby humid secondary forest, the edges of older forest and cloudforest, and patches of Chusquea bamboo. It sometimes also is found in Polylepis woodlands. In Peru it ranges in elevation between 1,300 and 3,700 m (4,300 and 12,100 ft). It is mostly somewhat below that maximum in Argentina."
+    ]
+   },
+   {
+    "h": "Behavior",
+    "level": 2,
+    "paras": []
+   },
+   {
+    "h": "Movement",
+    "level": 3,
+    "paras": [
+     "The rust-and-yellow tanager is a year-round resident in most of its range though it appears to vacate the southernmost part in the austral winter. In Peru, \"numbers may be supplemented by austral migrants\"."
+    ]
+   },
+   {
+    "h": "Feeding",
+    "level": 3,
+    "paras": [
+     "The rust-and-yellow tanager's diet has not been studied but it is known to include insects. It forages singly, in pairs, and in family groups and often joins mixed-species feeding flocks. It forages restlessly in low, dense, vegetation. It takes prey from foliage, flowers, and bamboo stalks."
+    ]
+   },
+   {
+    "h": "Breeding",
+    "level": 3,
+    "paras": [
+     "The rust-and-yellow tanager's breeding season has not been detailed but includes at least May and June in Peru, February and May in Bolivia, and January in Argentina. Nothing else is known about the species' breeding biology."
+    ]
+   },
+   {
+    "h": "Vocalization",
+    "level": 3,
+    "paras": [
+     "The rust-and-yellow tanager's song is \"a thin, high, wheedling phrase\" and its call \"a thin tip or tink\"."
+    ]
+   },
+   {
+    "h": "Status",
+    "level": 2,
+    "paras": [
+     "The IUCN has assessed the rust-and-yellow tanager as being of Least Concern. It has a large range; its population size is not known and is believed to be decreasing. No immediate threats have been identified. It is considered fairly common to locally common overall and fairly common in Peru. It occurs in several protected areas and \"there are extensive areas of appropriate contiguous habitat in this species’ range that are not protected, but appear not to be under immediate threat\"."
     ]
    }
   ]

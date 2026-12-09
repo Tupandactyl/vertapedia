@@ -1,10 +1,10 @@
 {
  "sci": "Cisticola bakerorum",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 1376117,
   "name": "Cisticola bakerorum",
-  "observations": 11,
+  "observations": 12,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Kilombero_cisticola",
   "common": "Kilombero Cisticola"
  },
@@ -50,18 +50,18 @@
    "date": "2024-08-07"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/758334657/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Josef Stulz, some rights reserved (CC BY-NC)",
+   "obs": 412156339,
+   "place": "Kilombero, Tansania",
+   "date": "2026-09-24"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/614688204/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Liam Hutcheson, some rights reserved (CC BY-NC)",
    "obs": 338056265,
-   "place": "Kilombero, Tanzania",
-   "date": "2025-12-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/614688228/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Liam Hutcheson, some rights reserved (CC BY-NC)",
-   "obs": 338056266,
    "place": "Kilombero, Tanzania",
    "date": "2025-12-27"
   },
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Kilombero cisticola",
   "url": "https://en.wikipedia.org/wiki/Kilombero_cisticola",
-  "revision": 1344540469,
+  "revision": 1379694482,
   "sections": [
    {
     "h": null,

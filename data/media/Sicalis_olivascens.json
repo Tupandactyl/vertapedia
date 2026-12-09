@@ -1,10 +1,10 @@
 {
  "sci": "Sicalis olivascens",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 9874,
   "name": "Sicalis olivascens",
-  "observations": 1489,
+  "observations": 1546,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Greenish_yellow_finch",
   "common": "Greenish Yellow-Finch"
  },
@@ -50,20 +50,20 @@
    "date": "2010-12-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/299568204/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) joseluisblazquez, some rights reserved (CC BY-NC)",
-   "obs": 172556562,
-   "place": "Coronel Felipe Varela Department, La Rioja Province, Argentina",
-   "date": "2019-09-22"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/118883390/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Jorge Herreros de Lartundo, some rights reserved (CC BY)",
    "obs": 72866012,
    "place": "Parinacota, Arica y Parinacota, Chile",
    "date": "2012-04-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/299568204/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) joseluisblazquez, some rights reserved (CC BY-NC)",
+   "obs": 172556562,
+   "place": "Coronel Felipe Varela Department, La Rioja Province, Argentina",
+   "date": "2019-09-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/569671462/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Greenish yellow finch",
   "url": "https://en.wikipedia.org/wiki/Greenish_yellow_finch",
-  "revision": 1314104703,
+  "revision": 1389067022,
   "sections": [
    {
     "h": null,
@@ -85,7 +85,11 @@
     "paras": [
      "The greenish yellow finch (Sicalis olivascens) is a species of bird in the family Thraupidae.",
      "It is found in the central Andes of Argentina, Bolivia, Chile and Peru.",
-     "Its natural habitats are subtropical or tropical high-altitude shrubland and heavily degraded former forest."
+     "Its natural habitats are subtropical or tropical high-altitude shrubland and heavily degraded former forest.",
+     "Three subspecies are recognised:",
+     "S. o. salvini (Chubb, 1919) – Andes of northern Peru (La Libertad to Huánuco, Junín, and Ayacucho)",
+     "S. o. chloris Cabanis, 1846 – west slope of Andes of Peru (Ancash) to northern Chile (Coquimbo)",
+     "S. o. olivascens (d'Orbigny & de Lafresnaye, 1838) – Andes of southeastern Peru (Cusco) to western Bolivia and northwestern Argentina"
     ]
    }
   ]

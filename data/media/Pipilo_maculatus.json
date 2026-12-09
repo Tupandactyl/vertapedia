@@ -1,10 +1,10 @@
 {
  "sci": "Pipilo maculatus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 9420,
   "name": "Pipilo maculatus",
-  "observations": 80422,
+  "observations": 82198,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Spotted_towhee",
   "common": "Spotted Towhee"
  },
@@ -16,6 +16,14 @@
    "obs": 113687378,
    "place": "Los Angeles County, US-CA, US",
    "date": "2022-04-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/40122894/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) world_lineage, some rights reserved (CC BY-NC)",
+   "obs": 25871703,
+   "place": "Isla Socorro, Tecomán, , MX",
+   "date": "2019-03-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/241166062/{size}.png",
@@ -32,14 +40,6 @@
    "obs": 66456360,
    "place": "Riverside County, CA, USA",
    "date": "2020-12-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/40122894/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) world_lineage, some rights reserved (CC BY-NC)",
-   "obs": 25871703,
-   "place": "Isla Socorro, Tecomán, , MX",
-   "date": "2019-03-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/258910821/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Spotted towhee",
   "url": "https://en.wikipedia.org/wiki/Spotted_towhee",
-  "revision": 1378901197,
+  "revision": 1385926271,
   "sections": [
    {
     "h": null,
@@ -116,8 +116,8 @@
      "P. m. magnirostris Brewster, W, 1891 – mountains of southern Baja California (Sierra de la Laguna)",
      "P. m. curtatus Grinnell, J, 1911 – southeastern British Columbia to northeastern California, Nevada, and Idaho; winters to southeastern California",
      "P. m. falcinellus Swarth, HS, 1913 – interior southwestern Oregon to Sierra Nevada and San Joaquin Valley",
-     "P. m. arcticus (Swainson, WJ, 1832) – Great Plains of North America to southwestern USA; winters to northeastern Mexico",
-     "P. m. montanus Swarth, HS, 1905 – southwestern USA to northwestern Mexico; winters to northern Mexico",
+     "P. m. arcticus (Swainson, WJ, 1832) – Great Plains of North America to southwestern US; winters to northeastern Mexico",
+     "P. m. montanus Swarth, HS, 1905 – southwestern US to northwestern Mexico; winters to northern Mexico",
      "P. m. gaigei Van Tyne, J & Sutton, GM, 1937 – mountains of New Mexico, western Texas, and northern Mexico (northern Coahuila)",
      "P. m. griseipygius Van Rossem, AJ, 1934 – mountains of western Mexico (Sierra Madre Occidental)",
      "P. m. orientalis Sibley, CG, 1950 – mountains of eastern Mexico (Sierra Madre Oriental)",

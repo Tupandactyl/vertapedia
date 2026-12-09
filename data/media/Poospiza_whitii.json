@@ -1,10 +1,10 @@
 {
  "sci": "Poospiza whitii",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 827412,
   "name": "Poospiza whitii",
-  "observations": 236,
+  "observations": 246,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Black-and-chestnut_warbling_finch",
   "common": "Black-and-chestnut Warbling-Finch"
  },
@@ -42,28 +42,28 @@
    "date": "2023-09-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251569952/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Walter Bustamante, some rights reserved (CC BY-NC)",
-   "obs": 146340337,
-   "place": "Punilla, Córdoba, Argentina",
-   "date": "2022-10-22"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/383589304/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Jose Luis Navarro, some rights reserved (CC BY)",
-   "obs": 216871326,
-   "place": "San Ramon, Santiago del Estero, Argentina",
-   "date": "2024-05-19"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/299352183/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Nazareno, some rights reserved (CC BY-NC)",
    "obs": 172439328,
    "place": "Parque del Bicentenario - Unidad Coordinadora de Parques Urbanos",
    "date": "2023-07-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60770887/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) RAP, some rights reserved (CC BY)",
+   "obs": 38252181,
+   "place": "camino a las cascadas 930, Valle Hermoso, Córdoba, Argentina",
+   "date": "2020-02-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172864152/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Pablo Demaio, some rights reserved (CC BY-NC)",
+   "obs": 103305326,
+   "place": "Colón, Córdoba, Argentina",
+   "date": "2021-12-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339479274/{size}.jpeg",
@@ -77,21 +77,75 @@
  "wiki": {
   "title": "Black-and-chestnut warbling finch",
   "url": "https://en.wikipedia.org/wiki/Black-and-chestnut_warbling_finch",
-  "revision": 1314005510,
+  "revision": 1379957495,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The black-and-chestnut warbling finch (Poospiza whitii) is a species of bird in the tanager family Thraupidae. It is found on the slopes of the Andes in western Argentina and western Bolivia. Its natural habitats are woodland borders and hedgerows."
+     "The black-and-chestnut warbling finch (Poospiza whitii) is a species of bird in the family Thraupidae, the tanagers and allies. It is found in Argentina and Bolivia."
     ]
    },
    {
-    "h": "Taxonomy",
+    "h": "Taxonomy and systematics",
     "level": 2,
     "paras": [
-     "The black-and-chestnut warbling finch was formally described in 1883 by the English zoologist Philip Sclater under the current binomial name Poospiza whitii. The specific epithet was chosen to honour Ernest William White who had collected the specimen. The type locality is Cosquín, Córdoba in Argentina.",
-     "This species was formerly considered conspecific with the black-and-rufous warbling finch. The taxa were split based on molecular genetic and phenotypic data. The species is monotypic: no subspecies are recognised."
+     "The black-and-chestnut warbling finch has a complicated taxonomic history. It was formally described by the English zoologist Philip Sclater in 1883 under its current binomial Poospiza whitii in the family Emberizidae. The specific epithet  honors Ernest William White, who had collected several specimens.  The type locality is Cosquín, Córdoba in Argentina. In 1938 Hellmayr lumped this species into what is now the black-and-rufous warbling finch (P. nigrorufa) as Poospiza nigro-rufa whitii in the family Fringillidae. By 1970 the genus Poospiza had been returned to Emberizidae. Based on studies published between 1988 and 2011, beginning in 2012 Poospiza was moved to the tanager family Thraupidae. Based on studies published up to 2017, systems again recognized P. whitii as a species separate from P. nigrorufa.",
+     "For a time another taxon was treated as a subspecies, first called P. nigrorufa wagneri and then P. whitii wagneri. Major taxonomic systems have rejected it as not distinct from whitii and consider the black-and-chestnut warbling finch to be monotypic."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "The black-and-chestnut warbling finch is 12 to 14 cm (4.7 to 5.5 in) long and weighs 12 to 18.3 g (0.42 to 0.65 oz). The species is sexually dimorphic but not dramatically so. Adult males have a slate-gray crown and nape, a white supercilium that becomes chestnut behind the eye, and a white \"moustache\" on an otherwise black face. Their upperparts and wings are slate-gray and their tail blackish with large white tips on the outermost pairs of feathers and less on the next two pairs inward. Their chin is white, their throat, breast, and flanks deep chestnut, the center of their belly white, and their undertail coverts buff. Adult females have more olive-tinged upperparts and tawny-orange underparts than males. Juveniles have brownish gray upperparts, a yellow fore-supercilium, a white eye-ring, and pale ochre to cinnamon underparts with olivaceous flanks."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "The black-and-chestnut warbling finch is found in the Andes from northwestern Bolivia's La Paz Department south into northwestern Argentina as far as San Luis and western Córdoba provinces. It inhabits arid to somewhat humid brushland and woodlands and also the edges of denser forest and shrubby areas in agricultural lands. In elevation it mostly ranges between 600 and 2,850 m (2,000 and 9,400 ft) but locally reaches 3,800 m (12,500 ft) in Bolivia and is more common between 200 and 900 m (700 and 3,000 ft) in the southern part of its range."
+    ]
+   },
+   {
+    "h": "Behavior",
+    "level": 2,
+    "paras": []
+   },
+   {
+    "h": "Movement",
+    "level": 3,
+    "paras": [
+     "The black-and-chestnut warbling finch is primarily a year-round resident though some local movements have been noted in Bolivia and elevational ones in Argentina."
+    ]
+   },
+   {
+    "h": "Feeding",
+    "level": 3,
+    "paras": [
+     "The black-and-chestnut warbling finch's diet has not been studied. It forages on or near the ground, seldom more than 3 m (10 ft) above it. It often forages singly or in pairs but regularly joins mixed-species feeding flocks."
+    ]
+   },
+   {
+    "h": "Breeding",
+    "level": 3,
+    "paras": [
+     "The black-and-chestnut warbling finch's breeding season has not been fully defined but appears to span at least November to April. Its nest is a cup made from dry grasses and is typically in a shrub within about 1 m (3 ft) above the ground. The clutch is three or four eggs that are pale blue with dark spots. Nothing else is known about the species' breeding biology."
+    ]
+   },
+   {
+    "h": "Vocalization",
+    "level": 3,
+    "paras": [
+     "The black-and-chestnut warbling finch's song has been described as \"thin, in short phrases seewee-psewt or cheeooee-tsew\". Males sing from a high perch."
+    ]
+   },
+   {
+    "h": "Status",
+    "level": 2,
+    "paras": [
+     "The IUCN has assessed the black-and-chestnut warbling finch as being of Least Concern. It has a large range; its population size is not known but is believed to be stable. No immediate threats have been identified. It is \"fairly common\" in most of is range but \"patchy and uncommon\" in the north."
     ]
    }
   ]

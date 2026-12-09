@@ -1,6 +1,6 @@
 {
  "sci": "Linaria yemenensis",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 558635,
   "name": "Linaria yemenensis",
@@ -26,20 +26,20 @@
    "date": "2024-04-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/261076544/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY)",
-   "obs": 151324510,
-   "place": "Abha Saudi Arabia",
-   "date": "2023-02-25"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/261009024/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY)",
    "obs": 151286637,
    "place": "`Asir, Saudi Arabia",
    "date": "2023-02-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/261076544/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY)",
+   "obs": 151324510,
+   "place": "Abha Saudi Arabia",
+   "date": "2023-02-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/75008069/{size}.jpeg",
@@ -77,14 +77,34 @@
  "wiki": {
   "title": "Yemen linnet",
   "url": "https://en.wikipedia.org/wiki/Yemen_linnet",
-  "revision": 1345736040,
+  "revision": 1388844158,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The Yemen linnet (Linaria yemenensis) is a species of finch in the family Fringillidae. It is native to the Southwestern Arabian foothills savanna (Saudi Arabia and Yemen). Its natural habitat is subtropical or tropical dry shrubland.",
+     "The Yemen linnet (Linaria yemenensis) is a species of finch in the family Fringillidae. It is native to the Southwestern Arabian foothills savanna (Saudi Arabia and Yemen). Its natural habitat is subtropical or tropical dry shrubland."
+    ]
+   },
+   {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
      "The Yemen linnet has not yet been examined genetically; it was formerly placed in the genus Carduelis but was assigned to the genus Linaria based on its plumage similarities to the common linnet Linaria cannabina."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "A small and dull greyish-brown finch, the Yemen linnet has an average length of 11–12 cm (4.3–4.7 in). In their breeding plumage, adult males have pale grey heads down to the upper breast and nape, chestnut-brown upperparts, greyish rumps, chestnut brown on the flanks and sides of the breast, and otherwise white to sandy-buff underparts. Non-breeding males and females are duller."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "An endemic denizen of the Arabian peninsula, the Arabian serin is found from Taif in west-central Saudi Arabia south along the Sarawat Mountains into southwest Saudi Arabia and western Yemen. It inhabits scrublands across montane plateaux and other rock-strewn habitats in its range, including scree slopes and wadis. It is partial to juniper woodlands, but can also be seen in acacia or euphorbia vegetation, as well as cultivated areas. This species is most common at elevations of 1,800–3,000 m (5,900–9,800 ft) above sea level, but can be seen as higher or lower depending on the locale In Yemen, it has been seen as high as 3,700 m (12,100 ft) and as low as 590 m (1,940 ft) in winter, while in Saudi Arabia, it has been documented down to 915 m (3,002 ft)."
     ]
    }
   ]

@@ -1,10 +1,10 @@
 {
  "sci": "Spizella passerina",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 9135,
   "name": "Spizella passerina",
-  "observations": 131243,
+  "observations": 133516,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Chipping_sparrow",
   "common": "Chipping Sparrow"
  },
@@ -42,6 +42,14 @@
    "date": "2016-01-14"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757735315/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) froggymum, some rights reserved (CC BY)",
+   "obs": 411858440,
+   "place": "Clarksville",
+   "date": "2026-10-24"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/198992636/{size}.jpg",
    "license": "cc0",
    "attribution": "no rights reserved",
@@ -58,26 +66,18 @@
    "date": "2022-05-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28321993/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Mike Leveille, some rights reserved (CC BY-NC)",
-   "obs": 18515874,
-   "place": "Rockcliffe - Manor Park, Ottawa, ON, Canada",
-   "date": "2018-11-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/641102840/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Kiko, some rights reserved (CC BY-NC)",
-   "obs": 351326159,
-   "place": "Champaign, IL, USA",
-   "date": "2024-05-20"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/756194010/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) froggymum, some rights reserved (CC BY)",
+   "obs": 411092091,
+   "place": "Clarksville, MD 21029, USA",
+   "date": "2026-10-24"
   }
  ],
  "wiki": {
   "title": "Chipping sparrow",
   "url": "https://en.wikipedia.org/wiki/Chipping_sparrow",
-  "revision": 1373949742,
+  "revision": 1380658719,
   "sections": [
    {
     "h": null,
@@ -135,16 +135,16 @@
    "photo": 273251789
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/198992636/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved, uploaded by Kathlin Simpkins",
+   "photo": 198992636
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2883290/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley",
    "photo": 2883290
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/466262819/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ariel Hernandez, some rights reserved (CC BY-NC), uploaded by Ariel Hernandez",
-   "photo": 466262819
   }
  ]
 }

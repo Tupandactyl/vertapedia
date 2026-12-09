@@ -1,22 +1,14 @@
 {
  "sci": "Cisticola brachypterus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 7659,
   "name": "Cisticola brachypterus",
-  "observations": 149,
+  "observations": 159,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Short-winged_cisticola",
-  "common": "Siffling Cisticola"
+  "common": "Short-winged Cisticola"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/75178342/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Dérozier Violette, some rights reserved (CC BY-NC)",
-   "obs": 47401204,
-   "place": "Mbomo, Republic of the Congo",
-   "date": "2020-05-24"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/284997352/{size}.jpeg",
    "license": "cc-by-nc",
@@ -34,20 +26,20 @@
    "date": "2025-12-02"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/75178342/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dérozier Violette, some rights reserved (CC BY-NC)",
+   "obs": 47401204,
+   "place": "Mbomo, Republic of the Congo",
+   "date": "2020-05-24"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/108889262/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) wimvz, some rights reserved (CC BY-NC)",
    "obs": 67401232,
    "place": "Dalaba Prefecture, Guinee",
    "date": "2019-11-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/592263186/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 326963118,
-   "place": "Nyamasheke, Rwanda",
-   "date": "2025-11-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/417963326/{size}.jpeg",
@@ -66,18 +58,26 @@
    "date": "2019-12-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/51299309/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) rjq, some rights reserved (CC BY-NC)",
-   "obs": 32695660,
-   "place": "Nyabugogo, Kigali, Rwanda",
-   "date": "2019-08-22"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/592263186/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 326963118,
+   "place": "Nyamasheke, Rwanda",
+   "date": "2025-11-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/562323599/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Pedro Eça, some rights reserved (CC BY)",
+   "obs": 311508861,
+   "place": "Huambo, AO",
+   "date": "2025-07-17"
   }
  ],
  "wiki": {
   "title": "Short-winged cisticola",
   "url": "https://en.wikipedia.org/wiki/Short-winged_cisticola",
-  "revision": 1315182057,
+  "revision": 1385826053,
   "sections": [
    {
     "h": null,

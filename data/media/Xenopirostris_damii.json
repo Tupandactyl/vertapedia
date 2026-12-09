@@ -1,10 +1,10 @@
 {
  "sci": "Xenopirostris damii",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 8542,
   "name": "Xenopirostris damii",
-  "observations": 39,
+  "observations": 47,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Van_Dam's_vanga",
   "common": "Van Dam's Vanga"
  },
@@ -34,6 +34,22 @@
    "date": "2014-11-15"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/754537885/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Marc Cronje, some rights reserved (CC BY-NC)",
+   "obs": 410281321,
+   "place": "Boeny, MG-MA, MG",
+   "date": "2026-10-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764954368/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Hoiman, some rights reserved (CC BY-NC)",
+   "obs": 415427010,
+   "place": "Boeny, MG-MA, MG",
+   "date": "2026-10-19"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3013840/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Nick Block, some rights reserved (CC BY)",
@@ -56,28 +72,12 @@
    "obs": 322088934,
    "place": "Boeny, MG-MA, MG",
    "date": "2025-09-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12300354/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Carmelo López Abad, some rights reserved (CC BY-NC)",
-   "obs": 9105068,
-   "place": "Boeny, MG-MA, MG",
-   "date": "2017-10-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/452411322/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) aie_ling, some rights reserved (CC BY-NC)",
-   "obs": 252704737,
-   "place": "Boeny, MG-MA, MG",
-   "date": "2024-10-19"
   }
  ],
  "wiki": {
   "title": "Van Dam's vanga",
   "url": "https://en.wikipedia.org/wiki/Van_Dam%27s_vanga",
-  "revision": 1317216290,
+  "revision": 1380705105,
   "sections": [
    {
     "h": null,

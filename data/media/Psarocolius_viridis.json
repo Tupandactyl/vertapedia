@@ -1,22 +1,14 @@
 {
  "sci": "Psarocolius viridis",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 10127,
   "name": "Psarocolius viridis",
-  "observations": 360,
+  "observations": 386,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Green_oropendola",
   "common": "Green Oropendola"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/183687541/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) rudyclaeys, some rights reserved (CC BY-NC)",
-   "obs": 109031213,
-   "place": "Kabalebo, Suriname",
-   "date": "2019-07-21"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/214231176/{size}.jpeg",
    "license": "cc-by",
@@ -24,6 +16,14 @@
    "obs": 126271835,
    "place": "Vaca Diez, Bolivia",
    "date": "2018-01-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/183687541/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) rudyclaeys, some rights reserved (CC BY-NC)",
+   "obs": 109031213,
+   "place": "Kabalebo, Suriname",
+   "date": "2019-07-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11614246/{size}.jpeg",
@@ -50,6 +50,14 @@
    "date": "2019-05-29"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/56614104/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Gerry van Tonder, some rights reserved (CC BY)",
+   "obs": 35867526,
+   "place": "Tapanahony, Suriname",
+   "date": "2019-03-27"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/429711579/{size}.jpg",
    "license": "cc0",
    "attribution": "no rights reserved",
@@ -58,17 +66,9 @@
    "date": "2019-12-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/669432264/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC)",
-   "obs": 366608245,
-   "place": "Zuid-Para, Suriname",
-   "date": "2026-04-09"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/501174452/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Lilian L, some rights reserved (CC BY-NC)",
+   "attribution": "(c) petitcaiman, some rights reserved (CC BY-NC)",
    "obs": 279106783,
    "place": "Petit Saut, 97312, Guyane française",
    "date": "2025-04-19"
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Green oropendola",
   "url": "https://en.wikipedia.org/wiki/Green_oropendola",
-  "revision": 1360003741,
+  "revision": 1381250258,
   "sections": [
    {
     "h": null,
@@ -152,10 +152,10 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9003920/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Vincent A. Vos, some rights reserved (CC BY), uploaded by Vincent A. Vos",
-   "photo": 9003920
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/602322689/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Stephen John Davies, some rights reserved (CC BY-NC), uploaded by Stephen John Davies",
+   "photo": 602322689
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/96766802/{size}.jpg",
@@ -164,10 +164,10 @@
    "photo": 96766802
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/120063692/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Kevin Milazzo, some rights reserved (CC BY-NC-SA)",
-   "photo": 120063692
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/92907006/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nereston (Nelinho) Camargo, some rights reserved (CC BY-NC), uploaded by Nereston (Nelinho) Camargo",
+   "photo": 92907006
   }
  ]
 }

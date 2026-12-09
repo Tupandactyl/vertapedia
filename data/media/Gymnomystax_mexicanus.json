@@ -1,22 +1,14 @@
 {
  "sci": "Gymnomystax mexicanus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 10504,
   "name": "Gymnomystax mexicanus",
-  "observations": 1505,
+  "observations": 1551,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Oriole_blackbird",
   "common": "Oriole Blackbird"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387181933/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David Bygott, some rights reserved (CC BY-NC)",
-   "obs": 218782896,
-   "place": "Manaus - State of Amazonas, Brazil",
-   "date": "2024-05-16"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/42439991/{size}.jpeg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 27287463,
    "place": "Parroquia Leoncio Martínez, Miranda, Venezuela",
    "date": "2019-04-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387181933/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) David Bygott, some rights reserved (CC BY-NC)",
+   "obs": 218782896,
+   "place": "Manaus - State of Amazonas, Brazil",
+   "date": "2024-05-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30166076/{size}.jpg",
@@ -42,14 +42,6 @@
    "date": "2023-06-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/48719479/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Oswaldo Hernández, some rights reserved (CC BY-NC)",
-   "obs": 31147232,
-   "place": "San Felipe, Yaracuy, Venezuela",
-   "date": "2019-08-13"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/429190261/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Harley Vaca Calderón, some rights reserved (CC BY-NC)",
@@ -66,6 +58,14 @@
    "date": "2024-07-16"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/48719479/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Oswaldo Hernández, some rights reserved (CC BY-NC)",
+   "obs": 31147232,
+   "place": "San Felipe, Yaracuy, Venezuela",
+   "date": "2019-08-13"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/392150070/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) KENNEDY BORGES, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Oriole blackbird",
   "url": "https://en.wikipedia.org/wiki/Oriole_blackbird",
-  "revision": 1315103281,
+  "revision": 1387263733,
   "sections": [
    {
     "h": null,

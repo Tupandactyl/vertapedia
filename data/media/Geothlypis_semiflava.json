@@ -1,10 +1,10 @@
 {
  "sci": "Geothlypis semiflava",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 9720,
   "name": "Geothlypis semiflava",
-  "observations": 296,
+  "observations": 309,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Olive-crowned_yellowthroat",
   "common": "Olive-crowned Yellowthroat"
  },
@@ -58,26 +58,26 @@
    "date": "2023-01-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30658919/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) K Schneider, some rights reserved (CC BY-NC)",
-   "obs": 19881671,
-   "place": "Laguna San Miguel, Alajuela Province, Alajuela, Costa Rica",
-   "date": "2019-01-14"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/355180502/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) owlice, some rights reserved (CC BY-NC)",
    "obs": 201227202,
    "place": "Costa Rica",
    "date": "2024-03-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30658919/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) K Schneider, some rights reserved (CC BY-NC)",
+   "obs": 19881671,
+   "place": "Laguna San Miguel, Alajuela Province, Alajuela, Costa Rica",
+   "date": "2019-01-14"
   }
  ],
  "wiki": {
   "title": "Olive-crowned yellowthroat",
   "url": "https://en.wikipedia.org/wiki/Olive-crowned_yellowthroat",
-  "revision": 1362768878,
+  "revision": 1382608943,
   "sections": [
    {
     "h": null,
@@ -90,13 +90,12 @@
     "h": "Taxonomy and systematics",
     "level": 2,
     "paras": [
-     "The olive-crowned yellowthroat was formally described in 1860 with its current binomial Geothlypis semiflava.",
-     "The species' further taxonomy is unsettled. Most taxonomic systems assign it these three subspecies:",
-     "G. s. bairdi Ridgway, 1884",
-     "G. s. chiriquensis Salvin, 1872",
-     "G. s. semiflava Sclater, PL, 1860",
-     "The IOC treats G. s. chiriquensis as a separate species, the Chiriqui yellowthroat. BirdLife International's Handbook of the Birds of the World (HBW) treats G. s. chiriquensis as the Chiriqui yellowthroat and also treats G. s. bairdi as a species, \"Baird's yellowthroat\". In opposing these treatments, the AviList Core Team states, \"More comprehensive reviews of genetic and vocal variation would be required to justify splits in this species.\"",
-     "This article follows the majority three-subspecies model; there is also a separate article for the \"Chiriqui yellowthroat\"."
+     "The olive-crowned yellowthroat was formally described in 1860 by the English zoologist Philip Sclater based on a specimen that had been collected near Babahoyo in Ecuador by the zoologist Louis Fraser. Sclater coined the binomial name Geothlypis semiflava, where the specific epithet combines the Latin semi- meaning \"half-\" with flavus meaning \"yellow\".",
+     "Three subspecies are recognised:",
+     "G. s. chiriquensis Salvin, 1872 – Pacific slope of far southern Costa Rica and western Panama (western Chiriquí)",
+     "G. s. bairdi Ridgway, 1884 – tropical northeastern Honduras to Nicaragua, Costa Rica, and northwestern Panama",
+     "G. s. semiflava Sclater, 1860 – Pacific lowlands of western Colombia to western Ecuador (El Oro)",
+     "The subspecies G. s. chiriquensis has sometimes been considered as a subspecies of the masked yellowthroat (Geothlypis aequinoctialis). It has also been treated as a separate species, the Chiriqui yellowthroat."
     ]
    },
    {

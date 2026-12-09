@@ -1,10 +1,10 @@
 {
  "sci": "Eremomela flavicrissalis",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 15459,
   "name": "Eremomela flavicrissalis",
-  "observations": 6,
+  "observations": 7,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Yellow-vented_eremomela",
   "common": "Yellow-vented Eremomela"
  },
@@ -16,12 +16,20 @@
    "obs": 27777126,
    "place": "Liben, Ethiopia",
    "date": "2008-01-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/755113461/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC)",
+   "obs": 410565179,
+   "place": "Waso, Kenya",
+   "date": "2026-09-18"
   }
  ],
  "wiki": {
   "title": "Yellow-vented eremomela",
   "url": "https://en.wikipedia.org/wiki/Yellow-vented_eremomela",
-  "revision": 1315250133,
+  "revision": 1385826182,
   "sections": [
    {
     "h": null,
@@ -32,7 +40,20 @@
    }
   ]
  },
- "curated": [],
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/43253464/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nik Borrow, algunos derechos reservados (CC BY-NC), subido por Nik Borrow",
+   "photo": 43253464
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/755113461/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Niall Perrins, algunos derechos reservados (CC BY-NC), subido por Niall Perrins",
+   "photo": 755113461
+  }
+ ],
  "commons": [
   {
    "src": "commons",

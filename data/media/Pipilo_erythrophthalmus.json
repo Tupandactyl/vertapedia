@@ -1,10 +1,10 @@
 {
  "sci": "Pipilo erythrophthalmus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 9424,
   "name": "Pipilo erythrophthalmus",
-  "observations": 45833,
+  "observations": 46499,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Eastern_towhee",
   "common": "Eastern Towhee"
  },
@@ -32,6 +32,14 @@
    "obs": 70706284,
    "place": "District of Columbia, District of Columbia, United States",
    "date": "2021-03-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/18795557/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 12934894,
+   "place": "Tompkins County, NY, USA",
+   "date": "2018-05-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347339568/{size}.jpeg",
@@ -64,27 +72,19 @@
    "obs": 158975962,
    "place": "Stoneybrook, London, ON, Canada",
    "date": "2023-05-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/487413672/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Craig K. Hunt, some rights reserved (CC BY-NC)",
-   "obs": 270991153,
-   "place": "Townshend, VT, USA",
-   "date": "2025-04-16"
   }
  ],
  "wiki": {
   "title": "Eastern towhee",
   "url": "https://en.wikipedia.org/wiki/Eastern_towhee",
-  "revision": 1373894355,
+  "revision": 1387259877,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
      "The eastern towhee (Pipilo erythrophthalmus), also known as chewink, joree, or joree bird, is a large New World sparrow. The taxonomy of the towhees has been under debate in recent decades, and formerly this bird and the spotted towhee were considered a single species, the rufous-sided towhee.",
-     "Their breeding habitat is brushy areas across eastern North America. They nest either low in bushes or on the ground under shrubs. Northern birds migrate to the southern United States. One of this species was recorded as a vagrant to western Europe, a single bird in Great Britain in 1966.",
+     "Their breeding habitat is brushy areas across eastern North America. They nest either low in bushes or on the ground under shrubs. Northern birds migrate to the southern United States. One individual of this species was recorded as a vagrant to western Europe, a single bird in Great Britain in 1966.",
      "The song is a short drink your teeeeea lasting around one second, starting with a sharp call (\"drink!\") and ending with a short trill \"teeeeea\". The name \"towhee\" is onomatopoeic description of one of the towhee's most common calls, a short, two-part call rising in pitch and sometimes also called a \"chewink\" call."
     ]
    },

@@ -1,10 +1,10 @@
 {
  "sci": "Anthus similis",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 204463,
   "name": "Anthus similis",
-  "observations": 523,
+  "observations": 564,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Long-billed_pipit",
   "common": "Long-billed Pipit"
  },
@@ -42,12 +42,20 @@
    "date": "2026-01-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253053358/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/473920314/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Pål A. Olsvik, some rights reserved (CC BY)",
+   "obs": 263773148,
+   "place": "Beer Chhapar Rural, Rajasthan, India",
+   "date": "2024-12-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172888118/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Alex R, some rights reserved (CC BY-NC)",
-   "obs": 147097828,
-   "place": "Meru, Tanzania",
-   "date": "2019-12-24"
+   "attribution": "(c) mlanguy, some rights reserved (CC BY-NC)",
+   "obs": 103317573,
+   "place": "Gbehlay-Geh, Liberia",
+   "date": "2021-12-11"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/637212549/{size}.jpg",
@@ -58,26 +66,18 @@
    "date": "2025-04-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/480497047/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/731495366/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Yizhar Amir, some rights reserved (CC BY-NC)",
-   "obs": 267380194,
-   "place": "Israel",
-   "date": "2025-03-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341911315/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Pravin Kawale, some rights reserved (CC BY-NC)",
-   "obs": 194503635,
-   "place": "Konkan Division, Maharashtra, India",
-   "date": "2023-12-20"
+   "attribution": "(c) THOMSON SABURAJ, some rights reserved (CC BY-NC)",
+   "obs": 398741230,
+   "place": "Ponmudi Hill Station, Ponmudi, Kerala 695551, India",
+   "date": "2025-07-06"
   }
  ],
  "wiki": {
   "title": "Long-billed pipit",
   "url": "https://en.wikipedia.org/wiki/Long-billed_pipit",
-  "revision": 1314608683,
+  "revision": 1385809013,
   "sections": [
    {
     "h": null,

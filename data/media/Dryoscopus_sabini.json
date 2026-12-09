@@ -1,10 +1,10 @@
 {
  "sci": "Dryoscopus sabini",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 8293,
   "name": "Dryoscopus sabini",
-  "observations": 37,
+  "observations": 38,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Sabine's_puffback",
   "common": "Sabine's Puffback"
  },
@@ -34,6 +34,14 @@
    "date": "2024-11-24"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/333138005/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Marc Henrion, some rights reserved (CC BY-NC)",
+   "obs": 190081230,
+   "place": "Twifo Hemang Lower Denkyira, Ghana",
+   "date": "2023-09-17"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/340133269/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) mlanguy, some rights reserved (CC BY-NC)",
@@ -48,14 +56,6 @@
    "obs": 128956138,
    "place": "Abidjan, Côte d'Ivoire",
    "date": "2022-07-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/333138005/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Marc Henrion, some rights reserved (CC BY-NC)",
-   "obs": 190081230,
-   "place": "Twifo Hemang Lower Denkyira, Ghana",
-   "date": "2023-09-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/171053936/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Sabine's puffback",
   "url": "https://en.wikipedia.org/wiki/Sabine%27s_puffback",
-  "revision": 1315219480,
+  "revision": 1379749101,
   "sections": [
    {
     "h": null,

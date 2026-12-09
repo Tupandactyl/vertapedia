@@ -1,10 +1,10 @@
 {
  "sci": "Euphonia cayennensis",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 9304,
   "name": "Euphonia cayennensis",
-  "observations": 43,
+  "observations": 46,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Golden-sided_euphonia",
   "common": "Golden-sided Euphonia"
  },
@@ -34,6 +34,14 @@
    "date": "2011-09-09"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354216096/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) anonyme973, some rights reserved (CC BY-NC-SA)",
+   "obs": 200745125,
+   "place": "Maripasoula 97370, Guyane française",
+   "date": "2011-09-29"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/420614299/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Luiz Moschini, some rights reserved (CC BY-NC)",
@@ -50,20 +58,20 @@
    "date": "2019-07-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354216096/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) anonyme973, some rights reserved (CC BY-NC-SA)",
-   "obs": 200745125,
-   "place": "Maripasoula 97370, Guyane française",
-   "date": "2011-09-29"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/115710781/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Sébastien SANT, some rights reserved (CC BY-NC)",
    "obs": 71104507,
    "place": "Régina, Guyane française, savane-roche Virginie",
    "date": "2016-06-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341823423/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Thomas Diemer, some rights reserved (CC BY-NC)",
+   "obs": 194460847,
+   "place": "Kourou 97310, Guyane française",
+   "date": "2016-05-28"
   }
  ],
  "wiki": {

@@ -1,10 +1,10 @@
 {
  "sci": "Cisticola robustus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 7655,
   "name": "Cisticola robustus",
-  "observations": 102,
+  "observations": 109,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Stout_cisticola",
   "common": "Stout Cisticola"
  },
@@ -18,14 +18,6 @@
    "date": "2017-03-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/190312437/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY)",
-   "obs": 112663301,
-   "place": "Njoro, Kenya",
-   "date": "2021-12-28"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/584092667/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Tom Heijnen, some rights reserved (CC BY)",
@@ -34,12 +26,28 @@
    "date": "2025-09-01"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/190312437/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY)",
+   "obs": 112663301,
+   "place": "Njoro, Kenya",
+   "date": "2021-12-28"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/736887052/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) jose_madrid, some rights reserved (CC BY-NC)",
    "obs": 401476553,
    "place": "Mara, Kenia",
    "date": "2012-11-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/47702513/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
+   "obs": 30529448,
+   "place": "Rukungiri, Uganda",
+   "date": "2019-07-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/183269817/{size}.jpeg",
@@ -64,20 +72,12 @@
    "obs": 68652826,
    "place": "Kiruhura, Uganda",
    "date": "2012-08-05"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/47702513/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
-   "obs": 30529448,
-   "place": "Rukungiri, Uganda",
-   "date": "2019-07-27"
   }
  ],
  "wiki": {
   "title": "Stout cisticola",
   "url": "https://en.wikipedia.org/wiki/Stout_cisticola",
-  "revision": 1315224124,
+  "revision": 1380703047,
   "sections": [
    {
     "h": null,

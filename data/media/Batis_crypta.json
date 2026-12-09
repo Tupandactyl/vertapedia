@@ -1,6 +1,6 @@
 {
  "sci": "Batis crypta",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 95536,
   "name": "Batis crypta",
@@ -50,14 +50,6 @@
    "date": "2025-07-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/424692283/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Heinrich Human, some rights reserved (CC BY-NC)",
-   "obs": 238540587,
-   "place": "Kilolo, TZ-IG, TZ",
-   "date": "2024-08-09"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/155077264/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) markusgmeiner, some rights reserved (CC BY-NC)",
@@ -66,18 +58,26 @@
    "date": "2021-08-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/457490611/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/424692283/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Martin Kennewell, some rights reserved (CC BY-NC)",
-   "obs": 255299469,
-   "place": "Ipondelo Village Forest Reserve, Lumuma, Mpwapwa District, Dodoma, Tanzania",
-   "date": "2024-09-27"
+   "attribution": "(c) Heinrich Human, some rights reserved (CC BY-NC)",
+   "obs": 238540587,
+   "place": "Kilolo, TZ-IG, TZ",
+   "date": "2024-08-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/353179558/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) andreaudzungwa, some rights reserved (CC BY-NC)",
+   "obs": 200205116,
+   "place": "Kilolo, TZ",
+   "date": "2024-02-22"
   }
  ],
  "wiki": {
   "title": "Dark batis",
   "url": "https://en.wikipedia.org/wiki/Dark_batis",
-  "revision": 1353418036,
+  "revision": 1379694465,
   "sections": [
    {
     "h": null,
@@ -107,10 +107,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/95908667/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/457490594/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) markusgmeiner, some rights reserved (CC BY-NC), uploaded by markusgmeiner",
-   "photo": 95908667
+   "attribution": "(c) Martin Kennewell, bazı hakları saklıdır (CC BY-NC), yükleyen: Martin Kennewell",
+   "photo": 457490594
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/421562810/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Heinrich Human, bazı hakları saklıdır (CC BY-NC), yükleyen: Heinrich Human",
+   "photo": 421562810
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/224823981/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Marc Henrion, bazı hakları saklıdır (CC BY-NC), yükleyen: Marc Henrion",
+   "photo": 224823981
   }
  ]
 }

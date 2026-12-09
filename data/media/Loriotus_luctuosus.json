@@ -1,10 +1,10 @@
 {
  "sci": "Loriotus luctuosus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 1289364,
   "name": "Loriotus luctuosus",
-  "observations": 1856,
+  "observations": 1951,
   "wikipedia_url": "https://en.wikipedia.org/wiki/White-shouldered_tanager",
   "common": "White-shouldered Tanager"
  },
@@ -26,20 +26,20 @@
    "date": "2019-04-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/331538507/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Millie Basden, some rights reserved (CC BY)",
-   "obs": 189287709,
-   "place": "Alajuela Province, San Carlos, Costa Rica",
-   "date": "2023-10-12"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/268810740/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC)",
    "obs": 155505610,
    "place": "Colón District, Panama",
    "date": "2023-04-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/331538507/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Millie Basden, some rights reserved (CC BY)",
+   "obs": 189287709,
+   "place": "Alajuela Province, San Carlos, Costa Rica",
+   "date": "2023-10-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342324936/{size}.jpg",
@@ -50,20 +50,12 @@
    "date": "2023-12-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/269313051/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/269312914/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC)",
-   "obs": 155779902,
+   "obs": 155779840,
    "place": "Panama City, Panama",
    "date": "2023-04-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/576882563/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) jafrade, some rights reserved (CC BY-NC)",
-   "obs": 319150085,
-   "place": "San José, Carara, Costa Rica",
-   "date": "2017-05-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/356001503/{size}.jpeg",
@@ -72,12 +64,20 @@
    "obs": 201651995,
    "place": "Aguila de Osa Rainforest & Marine Adventure Lodge, Bahia Drake en Península de Osa Junto al Parque Nacional Corcovado Puntarenas Bahía Drake, Provincia de Puntarenas, Osa, 60503, Costa Rica",
    "date": "2017-02-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/576882563/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) jafrade, some rights reserved (CC BY-NC)",
+   "obs": 319150085,
+   "place": "San José, Carara, Costa Rica",
+   "date": "2017-05-12"
   }
  ],
  "wiki": {
   "title": "White-shouldered tanager",
   "url": "https://en.wikipedia.org/wiki/White-shouldered_tanager",
-  "revision": 1375373173,
+  "revision": 1385820882,
   "sections": [
    {
     "h": null,
@@ -175,16 +175,16 @@
    "photo": 268810740
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/95540/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David Cook, some rights reserved (CC BY-NC)",
-   "photo": 95540
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/478966744/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Jeffrey H. Skevington, some rights reserved (CC BY-NC), uploaded by Jeffrey H. Skevington",
    "photo": 478966744
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/95540/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) David Cook, some rights reserved (CC BY-NC)",
+   "photo": 95540
   }
  ]
 }

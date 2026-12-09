@@ -1,10 +1,10 @@
 {
  "sci": "Tachyphonus coronatus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 10079,
   "name": "Tachyphonus coronatus",
-  "observations": 4175,
+  "observations": 4748,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Ruby-crowned_tanager",
   "common": "Ruby-crowned Tanager"
  },
@@ -26,20 +26,20 @@
    "date": "2025-09-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456330376/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Don Marsille, some rights reserved (CC BY-NC)",
-   "obs": 254728723,
-   "place": "Nova Friburgo - State of Rio de Janeiro, Brazil",
-   "date": "2024-10-26"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/413250254/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) laisamanatureza, some rights reserved (CC BY-NC)",
    "obs": 232596632,
    "place": "Cachoeira de Minas, MG, 37545-000, Brasil",
    "date": "2024-07-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456330376/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Don Marsille, some rights reserved (CC BY-NC)",
+   "obs": 254728723,
+   "place": "Nova Friburgo - State of Rio de Janeiro, Brazil",
+   "date": "2024-10-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/182717869/{size}.jpeg",
@@ -66,12 +66,12 @@
    "date": "2023-06-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/418903834/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769143417/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Christopher H Graves, some rights reserved (CC BY-NC)",
-   "obs": 235536391,
-   "place": "Acores, Florianópolis - State of Santa Catarina, Brazil",
-   "date": "2024-08-13"
+   "attribution": "(c) José Valério G. Escrig, some rights reserved (CC BY-NC)",
+   "obs": 417537490,
+   "place": "São Paulo, SP, BR",
+   "date": "2026-11-28"
   }
  ],
  "wiki": {
@@ -153,6 +153,12 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/301208967/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved, uploaded by Ricardo Mitidieri",
+   "photo": 301208967
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102959/{size}.jpg",
    "license": "cc-by-sa",
    "attribution": "(c) Dario Sanches, some rights reserved (CC BY-SA)",
@@ -163,12 +169,6 @@
    "license": "cc-by-nc",
    "attribution": "(c) Claudia Komesu, some rights reserved (CC BY-NC), uploaded by Claudia Komesu",
    "photo": 5643289
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102958/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Dario Sanches, some rights reserved (CC BY-SA)",
-   "photo": 102958
   }
  ]
 }

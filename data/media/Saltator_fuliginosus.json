@@ -1,10 +1,10 @@
 {
  "sci": "Saltator fuliginosus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 9851,
   "name": "Saltator fuliginosus",
-  "observations": 368,
+  "observations": 384,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black-throated_grosbeak",
   "common": "Black-throated Grosbeak"
  },
@@ -42,14 +42,6 @@
    "date": "2024-10-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5643256/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Claudia Komesu, some rights reserved (CC BY-NC)",
-   "obs": 4660941,
-   "place": "Tapiraí - SP, Brasil",
-   "date": "2016-11-24"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451714586/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Tristan Jobin, some rights reserved (CC BY)",
@@ -58,26 +50,34 @@
    "date": "2024-10-23"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5643256/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Claudia Komesu, some rights reserved (CC BY-NC)",
+   "obs": 4660941,
+   "place": "Tapiraí - SP, Brasil",
+   "date": "2016-11-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764120351/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) David McCorquodale, some rights reserved (CC BY-NC)",
+   "obs": 415021458,
+   "place": "Iporanga - São Paulo, 18330-000, Brazil",
+   "date": "2026-11-03"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/476975556/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Daniel S. Katz, some rights reserved (CC BY)",
    "obs": 265535987,
    "place": "Parque Estadual Intervales, Ribeirão Grande - State of São Paulo, Brazil",
    "date": "2025-03-08"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/477680089/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Daniel S. Katz, some rights reserved (CC BY)",
-   "obs": 265894306,
-   "place": "Trilha dos Tucanos - Rodovia SP 79, Km 164,5, s/n - Zona Rural, Tapiraí - SP, 18180-000, Brazil",
-   "date": "2025-03-10"
   }
  ],
  "wiki": {
   "title": "Black-throated grosbeak",
   "url": "https://en.wikipedia.org/wiki/Black-throated_grosbeak",
-  "revision": 1371937506,
+  "revision": 1385813040,
   "sections": [
    {
     "h": null,

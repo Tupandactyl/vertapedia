@@ -1,10 +1,10 @@
 {
  "sci": "Asemospiza fuliginosa",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 979798,
   "name": "Asemospiza fuliginosa",
-  "observations": 309,
+  "observations": 321,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Sooty_grassquit",
   "common": "Sooty Grassquit"
  },
@@ -26,12 +26,12 @@
    "date": "2023-12-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/355641008/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/744047660/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) brunohemerly, some rights reserved (CC BY-NC)",
-   "obs": 201465999,
-   "place": "Gov. Valadares, MG, Brasil",
-   "date": "2024-03-02"
+   "attribution": "(c) Fundacion ProAves, some rights reserved (CC BY-NC)",
+   "obs": 405107862,
+   "place": "Reserva ProAves Chamicero del Perijá",
+   "date": "2026-10-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/319145556/{size}.jpg",
@@ -42,20 +42,12 @@
    "date": "2016-07-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345510149/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 196277783,
-   "place": "Misiones, AR",
-   "date": "2023-12-30"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/553356352/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/355641008/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Gustavo C. M. Silva, some rights reserved (CC BY-NC)",
-   "obs": 306826529,
-   "place": "Monte Alegre do Sul, SP, 13820-000, Brasil",
-   "date": "2025-08-07"
+   "attribution": "(c) brunohemerly, some rights reserved (CC BY-NC)",
+   "obs": 201465999,
+   "place": "Gov. Valadares, MG, Brasil",
+   "date": "2024-03-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474548672/{size}.jpg",
@@ -66,12 +58,20 @@
    "date": "2025-03-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350113583/{size}.png",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/173993995/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) brunohemerly, some rights reserved (CC BY-NC)",
-   "obs": 198619328,
-   "place": "Gov. Valadares, MG, Brasil",
-   "date": "2024-02-02"
+   "attribution": "(c) flavioubaid, some rights reserved (CC BY-NC)",
+   "obs": 103890932,
+   "place": "Batatais - SP, 14300-000, Brasil",
+   "date": "2015-12-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58409063/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Diogo Luiz, some rights reserved (CC BY)",
+   "obs": 36901486,
+   "place": "Bairro Tinguá - Nova Iguaçu - RJ, Brasil",
+   "date": "2014-11-27"
   }
  ],
  "wiki": {
@@ -163,6 +163,12 @@
    "license": "cc-by-sa",
    "attribution": "(c) Dario Sanches from São Paulo, Brazil, some rights reserved (CC BY-SA)",
    "photo": 21771417
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/744047660/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Fundacion ProAves, some rights reserved (CC BY-NC), uploaded by Fundacion ProAves",
+   "photo": 744047660
   }
  ]
 }

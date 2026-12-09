@@ -1,10 +1,10 @@
 {
  "sci": "Batis erlangeri",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 144211,
   "name": "Batis erlangeri",
-  "observations": 117,
+  "observations": 119,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Western_black-headed_batis",
   "common": "Western Black-headed Batis"
  },
@@ -18,28 +18,12 @@
    "date": "2017-11-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4718702/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Matt Muir, some rights reserved (CC BY)",
-   "obs": 3996343,
-   "place": "Nagero, Garamba NP HQ",
-   "date": "2016-08-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585370735/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58862568/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Marc Henrion, some rights reserved (CC BY-NC)",
-   "obs": 323506106,
-   "place": "West Arsi, Ethiopia",
-   "date": "2025-09-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/443154009/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Tommy Andriollo, some rights reserved (CC BY)",
-   "obs": 248061190,
-   "place": "West Arsi, Ethiopia",
-   "date": "2023-03-15"
+   "attribution": "(c) Thomas Desloges, some rights reserved (CC BY-NC)",
+   "obs": 37160361,
+   "place": "Bulisa, Uganda",
+   "date": "2019-03-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58200867/{size}.jpg",
@@ -50,12 +34,28 @@
    "date": "2019-11-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58862568/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/443154009/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Tommy Andriollo, some rights reserved (CC BY)",
+   "obs": 248061190,
+   "place": "West Arsi, Ethiopia",
+   "date": "2023-03-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585370735/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Thomas Desloges, some rights reserved (CC BY-NC)",
-   "obs": 37160361,
-   "place": "Bulisa, Uganda",
-   "date": "2019-03-18"
+   "attribution": "(c) Marc Henrion, some rights reserved (CC BY-NC)",
+   "obs": 323506106,
+   "place": "West Arsi, Ethiopia",
+   "date": "2025-09-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4718702/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Matt Muir, some rights reserved (CC BY)",
+   "obs": 3996343,
+   "place": "Nagero, Garamba NP HQ",
+   "date": "2016-08-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/22986209/{size}.jpg",
@@ -93,10 +93,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13862644/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/438232485/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
-   "photo": 13862644
+   "attribution": "(c) yacojoven, bazı hakları saklıdır (CC BY-NC)",
+   "photo": 438232485
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58200867/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nik Borrow, bazı hakları saklıdır (CC BY-NC), yükleyen: Nik Borrow",
+   "photo": 58200867
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/442581126/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Tommy Andriollo, bazı hakları saklıdır (CC BY), yükleyen: Tommy Andriollo",
+   "photo": 442581126
   }
  ]
 }

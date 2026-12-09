@@ -1,14 +1,22 @@
 {
  "sci": "Atlapetes melanolaemus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 57601,
   "name": "Atlapetes melanolaemus",
-  "observations": 113,
+  "observations": 136,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Grey-eared_brush_finch",
   "common": "Black-faced Brushfinch"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/752547051/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Don Marsille, some rights reserved (CC BY-NC)",
+   "obs": 409312578,
+   "place": "Paucartambo Province, Peru",
+   "date": "2026-09-22"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/482871324/{size}.jpg",
    "license": "cc-by-nc",
@@ -16,6 +24,14 @@
    "obs": 268622773,
    "place": "Departamento de Madre de Dios, PE",
    "date": "2024-10-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/765097399/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) sjbaird, some rights reserved (CC BY-NC)",
+   "obs": 415498326,
+   "place": "RCG7+24G, 08145, Peru",
+   "date": "2026-09-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/625553380/{size}.jpg",
@@ -26,12 +42,12 @@
    "date": "2026-03-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110688431/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) docprt, some rights reserved (CC BY-NC)",
-   "obs": 68370682,
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341914176/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Claude Kolwelter, some rights reserved (CC BY)",
+   "obs": 194509283,
    "place": "Paucartambo Province, Peru",
-   "date": "2011-09-20"
+   "date": "2023-08-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/103341753/{size}.jpeg",
@@ -42,14 +58,6 @@
    "date": "2019-06-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341914176/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Claude Kolwelter, some rights reserved (CC BY)",
-   "obs": 194509283,
-   "place": "Paucartambo Province, Peru",
-   "date": "2023-08-21"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613311866/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Sarah Lamond, some rights reserved (CC BY-NC)",
@@ -58,20 +66,12 @@
    "date": "2026-01-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240897588/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) desertnaturalist, some rights reserved (CC BY)",
-   "obs": 140708456,
-   "place": "Wayqecha Biologic Station, Peru",
-   "date": "2022-10-13"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462115476/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110688431/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Alistair Smith, some rights reserved (CC BY-NC)",
-   "obs": 257588763,
+   "attribution": "(c) docprt, some rights reserved (CC BY-NC)",
+   "obs": 68370682,
    "place": "Paucartambo Province, Peru",
-   "date": "2025-01-05"
+   "date": "2011-09-20"
   }
  ],
  "wiki": {

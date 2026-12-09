@@ -1,10 +1,10 @@
 {
  "sci": "Passer suahelicus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 73154,
   "name": "Passer suahelicus",
-  "observations": 154,
+  "observations": 165,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Swahili_sparrow",
   "common": "Swahili Sparrow"
  },
@@ -42,14 +42,6 @@
    "date": "2019-06-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/21451921/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Alexander Lees, some rights reserved (CC BY-NC)",
-   "obs": 14418620,
-   "place": "Ngorongoro, Tanzania",
-   "date": "2018-06-30"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624589178/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) radinis, some rights reserved (CC BY-NC)",
@@ -66,18 +58,26 @@
    "date": "2026-08-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177796277/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/21451921/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Alex R, some rights reserved (CC BY-NC)",
-   "obs": 105901140,
-   "place": "Lake Manyara, Tanzania",
-   "date": "2019-06-06"
+   "attribution": "(c) Alexander Lees, some rights reserved (CC BY-NC)",
+   "obs": 14418620,
+   "place": "Ngorongoro, Tanzania",
+   "date": "2018-06-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/734414459/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) craigjhowe, some rights reserved (CC BY-NC)",
+   "obs": 400235171,
+   "place": "Ngorongoro, Tanzania",
+   "date": "2026-08-11"
   }
  ],
  "wiki": {
   "title": "Swahili sparrow",
   "url": "https://en.wikipedia.org/wiki/Swahili_sparrow",
-  "revision": 1354828230,
+  "revision": 1384730416,
   "sections": [
    {
     "h": null,
@@ -93,13 +93,13 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/779498/{size}.jpg",
    "license": "cc-by-sa",
-   "attribution": "(c) JerryFriedman, some rights reserved (CC BY-SA)",
+   "attribution": "(c) JerryFriedman, alguns direitos reservados (CC BY-SA)",
    "photo": 779498
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/779499/{size}.jpg",
    "license": "cc-by-sa",
-   "attribution": "(c) Nevit Dilmen, some rights reserved (CC BY-SA)",
+   "attribution": "(c) Nevit Dilmen, alguns direitos reservados (CC BY-SA)",
    "photo": 779499
   }
  ]

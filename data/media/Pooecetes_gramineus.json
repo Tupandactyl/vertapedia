@@ -1,10 +1,10 @@
 {
  "sci": "Pooecetes gramineus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 10168,
   "name": "Pooecetes gramineus",
-  "observations": 20724,
+  "observations": 21170,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Vesper_sparrow",
   "common": "Vesper Sparrow"
  },
@@ -51,11 +51,19 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/385718735/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Dani Alba, some rights reserved (CC BY)",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dani Alba, some rights reserved (CC BY-NC)",
    "obs": 218002205,
    "place": "Minnesota, US",
    "date": "2024-05-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328242197/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC)",
+   "obs": 187664530,
+   "place": "El Paso, TX, USA",
+   "date": "2023-10-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/646985021/{size}.jpg",
@@ -64,14 +72,6 @@
    "obs": 354680879,
    "place": "Casper, WY, US",
    "date": "2026-04-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/71085668/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Sean Frey, some rights reserved (CC BY)",
-   "obs": 44840895,
-   "place": "Division No. 15, MB, Canada",
-   "date": "2020-05-03"
   }
  ],
  "wiki": {

@@ -1,10 +1,10 @@
 {
  "sci": "Icteria virens",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 10243,
   "name": "Icteria virens",
-  "observations": 15275,
+  "observations": 15461,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Yellow-breasted_chat",
   "common": "Yellow-breasted Chat"
  },
@@ -16,6 +16,14 @@
    "obs": 278080969,
    "place": "Ashbridge's Bay Park, Toronto, ON, Canada",
    "date": "2025-05-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/381604184/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 215816277,
+   "place": "Frederick County, MD, USA",
+   "date": "2024-05-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/19293453/{size}.jpeg",
@@ -42,14 +50,6 @@
    "date": "2022-06-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/381604184/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 215816277,
-   "place": "Frederick County, MD, USA",
-   "date": "2024-05-14"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172206901/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Luke Foster, some rights reserved (CC BY-NC)",
@@ -58,41 +58,41 @@
    "date": "2021-12-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/518560398/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) michaelkalisek, some rights reserved (CC BY-NC)",
-   "obs": 288357822,
-   "place": "Burnet County, TX, USA",
-   "date": "2025-06-08"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/413281100/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) quinnial, some rights reserved (CC BY-NC)",
    "obs": 232613281,
    "place": "Tijuana River Valley, San Diego, CA, USA",
    "date": "2024-04-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/518560398/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) michaelkalisek, some rights reserved (CC BY-NC)",
+   "obs": 288357822,
+   "place": "Burnet County, TX, USA",
+   "date": "2025-06-08"
   }
  ],
  "wiki": {
   "title": "Yellow-breasted chat",
   "url": "https://en.wikipedia.org/wiki/Yellow-breasted_chat",
-  "revision": 1362030538,
+  "revision": 1388460499,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The yellow-breasted chat (Icteria virens) is a large songbird in its own family, Icteriidae, that is found in North and Central America. It was once placed in the New World warbler family Parulidae and is occasionally placed in the similarly named New World blackbird family, Icteridae."
+     "The yellow-breasted chat (Icteria virens) is a large songbird found in North and Central America. It is the sole species of the genus Icteria and is placed either in its own subfamily, Icteriinae, within the New World blackbird family Icteridae, or in its own family, Icteriidae. It was formerly placed in the New World warbler family Parulidae."
     ]
    },
    {
     "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "The yellow-breasted chat was formally described in 1758 by Swedish naturalist Carl Linnaeus in the tenth edition of his Systema Naturae. He placed it with the thrushes in the genus Turdus, coined the binomial name Turdus virens, and specified the type locality as \"America\". The specific epithet is Latin meaning 'green'. The locality has been restricted to South Carolina. Linnaeus based his account on the \"yellow brested chat\" that had been described and illustrated by the English naturalist Mark Catesby in his book The Natural History of Carolina, Florida and the Bahama Islands. It is now the only species placed in the genus Icteria that was introduced in 1808 by the French ornithologist Louis Pierre Vieillot. It is also the only species placed in the family Icteriidae that was introduced (as Icterieae) in 1858 by the American naturalist Spencer Baird.",
-     "The yellow-breasted chat was formerly considered the largest member of the family Parulidae, but following taxonomic studies, it was moved to the monotypic family Icteriidae in 2017. Although the Icteriidae are a distinct family from the New World blackbirds (Icteridae), which have a very similar name, taxonomic studies support them as being the closest living relatives of one another, and in a 2019 study, which actually classified the yellow-breasted chat as a member of the Icteridae. In addition, the former grouping of the yellow-breasted chat as a warbler was not too far off because phylogenomic studies have placed the Parulidae as sister to a clade that includes the Icteridae. Those results make it reasonable to view the Parulidae as the sister group to the clade comprising the Icteridae and Icteriidae.",
-     "The cladogram below shows the relationship of the yellow-breasted chat to the other families. It is based on the molecular phylogenetic study by Oliveros et al. that was published in 2019. The species numbers are taken from the list maintained by Frank Gill, Pamela Rasmussen, and David Donsker on behalf of the International Ornithological Committee."
+     "The yellow-breasted chat was formally described in 1758 by Swedish naturalist Carl Linnaeus in the tenth edition of his Systema Naturae. He placed it with the thrushes in the genus Turdus, coined the binomial name Turdus virens, and specified the type locality as \"America\". The specific epithet is Latin meaning 'green'. The locality has been restricted to South Carolina. Linnaeus based his account on the \"yellow brested chat\" that had been described and illustrated by the English naturalist Mark Catesby in his book The Natural History of Carolina, Florida and the Bahama Islands. It is now the only species placed in the genus Icteria that was introduced in 1808 by the French ornithologist Louis Pierre Vieillot. It is also the only species placed in the subfamily Icteriinae that was introduced (as Icterieae) in 1858 by the American naturalist Spencer Baird.",
+     "The yellow-breasted chat was formerly considered the largest member of the family Parulidae, but following taxonomic studies, it was transferred to the monotypic family Icteriidae in 2017. A phylogenomic study by Oliveros et al. (2019) recovered the yellow-breasted chat as the sister group to the other members of the Icteridae, with the Parulidae as sister to this clade.",
+     "The inclusion of the yellow-breasted chat in the Icteridae was adopted by AviList in 2025. However, a proposal to merge the Icteriidae into the Icteridae was rejected by the American Ornithological Society in 2025 because the study had not sampled the Cuban warblers (Teretistridae), leaving the relationships among these lineages uncertain."
     ]
    },
    {
@@ -143,22 +143,22 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/191991168/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
+   "photo": 191991168
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/293515402/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings",
    "photo": 293515402
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/145926052/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/19293453/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Todd Dixon, some rights reserved (CC BY-NC), uploaded by Todd Dixon",
-   "photo": 145926052
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/77306370/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) guyincognito, some rights reserved (CC BY-NC), uploaded by guyincognito",
-   "photo": 77306370
+   "attribution": "(c) TVASQUEZ, some rights reserved (CC BY-NC), uploaded by TVASQUEZ",
+   "photo": 19293453
   }
  ]
 }

@@ -1,10 +1,10 @@
 {
  "sci": "Euphonia luteicapilla",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 9298,
   "name": "Euphonia luteicapilla",
-  "observations": 1285,
+  "observations": 1353,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Yellow-crowned_euphonia",
   "common": "Yellow-crowned Euphonia"
  },
@@ -16,6 +16,14 @@
    "obs": 140814861,
    "place": "Danlí, HN-EP, HN",
    "date": "2022-11-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/752864697/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) John Beer, some rights reserved (CC BY-NC)",
+   "obs": 409460514,
+   "place": "Provincia de Cartago, Turrialba, La Colina, Costa Rica",
+   "date": "2026-10-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350952921/{size}.jpeg",
@@ -50,28 +58,20 @@
    "date": "2025-01-16"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/634776926/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Navin Sasikumar, some rights reserved (CC BY)",
+   "obs": 348089509,
+   "place": "Panama City, Panamá Province, Panama",
+   "date": "2026-01-19"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/651928234/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Kellen Apuna, some rights reserved (CC BY-NC)",
    "obs": 357430279,
    "place": "Heredia Province, Sarapiqui, Costa Rica",
    "date": "2026-03-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/289197294/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Rajan Rao, some rights reserved (CC BY)",
-   "obs": 166973719,
-   "place": "Alajuela Province, San Carlos, Costa Rica",
-   "date": "2023-04-08"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/557671889/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nik Milek, some rights reserved (CC BY-NC)",
-   "obs": 309070560,
-   "place": "Provincia de Puntarenas, Savegre, Guapil, Costa Rica",
-   "date": "2025-07-22"
   }
  ],
  "wiki": {
@@ -158,16 +158,16 @@
    "photo": 74219785
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27156/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Jerry Oldenettel, some rights reserved (CC BY-NC-SA)",
-   "photo": 27156
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/752868425/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) John Beer, some rights reserved (CC BY-NC), uploaded by John Beer",
+   "photo": 752868425
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27157/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Jerry Oldenettel, some rights reserved (CC BY-NC-SA)",
-   "photo": 27157
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/752868836/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) John Beer, some rights reserved (CC BY-NC), uploaded by John Beer",
+   "photo": 752868836
   }
  ]
 }

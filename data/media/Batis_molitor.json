@@ -1,10 +1,10 @@
 {
  "sci": "Batis molitor",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 8399,
   "name": "Batis molitor",
-  "observations": 2185,
+  "observations": 2316,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Chinspot_batis",
   "common": "Chinspot Batis"
  },
@@ -18,14 +18,6 @@
    "date": "2018-07-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/700030101/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Michelle Dunford, some rights reserved (CC BY-NC)",
-   "obs": 382519382,
-   "place": "Wartburg, KwaZulu-Natal, ZA",
-   "date": "2026-07-18"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/314353915/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Alex, some rights reserved (CC BY-NC)",
@@ -34,12 +26,28 @@
    "date": "2023-08-27"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/700030101/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Michelle Dunford, some rights reserved (CC BY-NC)",
+   "obs": 382519382,
+   "place": "Wartburg, KwaZulu-Natal, ZA",
+   "date": "2026-07-18"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/559351771/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Carlo, some rights reserved (CC BY-NC)",
    "obs": 309953261,
    "place": "Taba, Rusha, Burundi",
    "date": "2025-08-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/754702684/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Chris Malumphy, some rights reserved (CC BY-NC)",
+   "obs": 410365237,
+   "place": "Hayfields, Pietermaritzburg, 3201, South Africa",
+   "date": "2017-11-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13386179/{size}.jpeg",
@@ -64,14 +72,6 @@
    "obs": 192229987,
    "place": "Babati Rural, Tanzania",
    "date": "2023-10-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11777940/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Peter Vos, some rights reserved (CC BY-NC)",
-   "obs": 8771453,
-   "place": "CrocWorld carpark",
-   "date": "2017-11-11"
   }
  ],
  "wiki": {
@@ -143,16 +143,16 @@
    "photo": 2050552
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2050553/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Derek Keats, some rights reserved (CC BY)",
-   "photo": 2050553
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2050554/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Derek Keats, some rights reserved (CC BY)",
    "photo": 2050554
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/594451809/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Liam Huber, some rights reserved (CC BY-NC), uploaded by Liam Huber",
+   "photo": 594451809
   }
  ]
 }

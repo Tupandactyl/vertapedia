@@ -1,10 +1,10 @@
 {
  "sci": "Spizella wortheni",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 9133,
   "name": "Spizella wortheni",
-  "observations": 209,
+  "observations": 212,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Worthen's_sparrow",
   "common": "Worthen's Sparrow"
  },
@@ -16,6 +16,14 @@
    "obs": 8871671,
    "place": "Galeana, N.L., México",
    "date": "2017-11-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341409246/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Pedro Guevara, some rights reserved (CC BY)",
+   "obs": 194255323,
+   "place": "25328 Coah., México",
+   "date": "2023-12-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15174466/{size}.jpeg",
@@ -34,20 +42,20 @@
    "date": "2013-11-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14099655/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Estefania Garduño, some rights reserved (CC BY-NC)",
-   "obs": 10206354,
-   "place": "2 arbolitos, Saltillo, Coah., México",
-   "date": "2018-03-07"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/399484/{size}.jpg",
    "license": "cc-by-sa",
    "attribution": "(c) Juan Cruzado Cortés, some rights reserved (CC BY-SA)",
    "obs": 321065,
    "place": "El Tepetate, San Luis Potosí",
    "date": "2010-12-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14099655/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Estefania Garduño, some rights reserved (CC BY-NC)",
+   "obs": 10206354,
+   "place": "2 arbolitos, Saltillo, Coah., México",
+   "date": "2018-03-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/211378/{size}.jpg",
@@ -64,14 +72,6 @@
    "obs": 212740989,
    "place": "Galeana, N.L., México",
    "date": "2024-04-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/738424361/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Pronatura Noreste A.C, some rights reserved (CC BY-NC)",
-   "obs": 402256464,
-   "place": "Saltillo, Coah., México",
-   "date": "2026-09-15"
   }
  ],
  "wiki": {

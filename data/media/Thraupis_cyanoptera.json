@@ -1,10 +1,10 @@
 {
  "sci": "Thraupis cyanoptera",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 10301,
   "name": "Thraupis cyanoptera",
-  "observations": 837,
+  "observations": 877,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Azure-shouldered_tanager",
   "common": "Azure-shouldered Tanager"
  },
@@ -42,6 +42,14 @@
    "date": "2024-11-13"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/758979474/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) luizanjos, some rights reserved (CC BY-NC)",
+   "obs": 412472586,
+   "place": "Imigrantes, Timbó - SC, 89120-000, Brasil",
+   "date": "2022-06-05"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/735679726/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Pedro Behne, some rights reserved (CC BY-NC)",
@@ -56,12 +64,20 @@
    "obs": 231877120,
    "place": "Miracatu - State of São Paulo, 11850-000, Brazil",
    "date": "2024-07-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/420591861/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Arthur Bruck, some rights reserved (CC BY)",
+   "obs": 236415391,
+   "place": "Miracatu - SP, 11850-000, Brasil",
+   "date": "2024-07-20"
   }
  ],
  "wiki": {
   "title": "Azure-shouldered tanager",
   "url": "https://en.wikipedia.org/wiki/Azure-shouldered_tanager",
-  "revision": 1371444530,
+  "revision": 1384613789,
   "sections": [
    {
     "h": null,

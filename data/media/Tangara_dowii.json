@@ -1,10 +1,10 @@
 {
  "sci": "Tangara dowii",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 9577,
   "name": "Tangara dowii",
-  "observations": 488,
+  "observations": 500,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Spangle-cheeked_tanager",
   "common": "Spangle-cheeked Tanager"
  },
@@ -26,14 +26,6 @@
    "date": "2024-01-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252372978/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Don Marsille, some rights reserved (CC BY-NC)",
-   "obs": 146749446,
-   "place": "San José, Copey, Costa Rica",
-   "date": "2023-01-09"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351266407/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Dan Sandri, some rights reserved (CC BY-NC)",
@@ -42,20 +34,20 @@
    "date": "2024-01-31"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252372978/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Don Marsille, some rights reserved (CC BY-NC)",
+   "obs": 146749446,
+   "place": "San José, Copey, Costa Rica",
+   "date": "2023-01-09"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14380753/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) frederikadelnero, some rights reserved (CC BY-NC)",
    "obs": 10366144,
    "place": "San José Province, Costa Rica",
    "date": "2018-01-17"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/414765360/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Jason Alexander, some rights reserved (CC BY)",
-   "obs": 233392309,
-   "place": "Nueva California, Provincia de Chiriquí, Panama",
-   "date": "2024-02-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459318400/{size}.jpeg",
@@ -72,12 +64,20 @@
    "obs": 201285438,
    "place": "Provincia de Guanacaste, Tilarán, Costa Rica",
    "date": "2023-02-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/173328233/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Rose Zappa, some rights reserved (CC BY)",
+   "obs": 103547198,
+   "place": "Puntarenas Province, Monteverde, Costa Rica",
+   "date": "2021-12-15"
   }
  ],
  "wiki": {
   "title": "Spangle-cheeked tanager",
   "url": "https://en.wikipedia.org/wiki/Spangle-cheeked_tanager",
-  "revision": 1315259424,
+  "revision": 1380705738,
   "sections": [
    {
     "h": null,

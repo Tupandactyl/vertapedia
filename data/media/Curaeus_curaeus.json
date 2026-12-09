@@ -1,10 +1,10 @@
 {
  "sci": "Curaeus curaeus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 10307,
   "name": "Curaeus curaeus",
-  "observations": 2552,
+  "observations": 2662,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Austral_blackbird",
   "common": "Austral Blackbird"
  },
@@ -42,6 +42,14 @@
    "date": "2024-12-09"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/723644642/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Marcelo Torres, some rights reserved (CC BY-NC)",
+   "obs": 394717289,
+   "place": "Capitán Prat, Aysén, Chile",
+   "date": "2023-09-23"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26136589/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) John D Reynolds, some rights reserved (CC BY-NC)",
@@ -58,14 +66,6 @@
    "date": "2025-10-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/138695195/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Camila Carrasco C, some rights reserved (CC BY-NC)",
-   "obs": 84389534,
-   "place": "Magallanes y la Antártica Chilena, Chile",
-   "date": "2017-07-31"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/616244156/{size}.jpg",
    "license": "cc0",
    "attribution": "no rights reserved",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Austral blackbird",
   "url": "https://en.wikipedia.org/wiki/Austral_blackbird",
-  "revision": 1350433497,
+  "revision": 1384813205,
   "sections": [
    {
     "h": null,
@@ -111,7 +111,7 @@
     "h": "Population & Migration",
     "level": 2,
     "paras": [
-     "Its population size and trend have remained stable, and the bird is not endangered as they are considered Least Concern with no current threats to their species. Its migration patterns are largely resident and they migrate to west-central Argentina, and on the Atlantic coast of Patagonia. Their exact population size is unknown but is around under 10,000."
+     "Its population size and trend have remained stable, and the bird is not endangered as they are considered Least Concern with no current threats to their species. Its migration patterns are largely resident and they migrate to west-central Argentina, and on the Atlantic coast of Patagonia. Their exact population size is unknown but is under 10,000."
     ]
    },
    {

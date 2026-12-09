@@ -1,10 +1,10 @@
 {
  "sci": "Melozone biarcuata",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 559376,
   "name": "Melozone biarcuata",
-  "observations": 144,
+  "observations": 146,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Prevost's_ground_sparrow",
   "common": "White-faced Ground-Sparrow"
  },
@@ -34,14 +34,6 @@
    "date": "2022-08-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/314567342/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Giovanni V, some rights reserved (CC BY-NC)",
-   "obs": 180572661,
-   "place": "Ataco Noroeste",
-   "date": "2023-08-27"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701598502/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) marcel_deventer, some rights reserved (CC BY-NC)",
@@ -50,12 +42,12 @@
    "date": "2026-07-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/119973204/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/314567342/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Miguel García Cruz, some rights reserved (CC BY-NC)",
-   "obs": 73482399,
-   "place": "Chiapas, MX",
-   "date": "2021-04-10"
+   "attribution": "(c) Giovanni V, some rights reserved (CC BY-NC)",
+   "obs": 180572661,
+   "place": "Ataco Noroeste",
+   "date": "2023-08-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/195968449/{size}.jpeg",
@@ -66,24 +58,32 @@
    "date": "2022-05-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/631021709/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/119973204/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) anneepierce, some rights reserved (CC BY-NC)",
-   "obs": 346197768,
-   "place": "Santiago Atitlán, Guatemala",
-   "date": "2026-03-15"
+   "attribution": "(c) Miguel García Cruz, some rights reserved (CC BY-NC)",
+   "obs": 73482399,
+   "place": "Chiapas, MX",
+   "date": "2021-04-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177986565/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Diego Manzano Méndez, some rights reserved (CC BY-NC)",
+   "obs": 106003755,
+   "place": "Chiapas, MX",
+   "date": "2022-01-31"
   }
  ],
  "wiki": {
   "title": "Prevost's ground sparrow",
   "url": "https://en.wikipedia.org/wiki/Prevost%27s_ground_sparrow",
-  "revision": 1314638412,
+  "revision": 1384914682,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "Prevost's ground sparrow (Melozone biarcuata), also known as the white-faced ground sparrow, is an American sparrow."
+     "Prevost's ground sparrow (Melozone biarcuata, English:  pray-VOH, French: [pʁevo]), also known as the white-faced ground sparrow, is an American sparrow."
     ]
    },
    {
@@ -97,14 +97,14 @@
     "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "This bird breeds at middle altitudes from southern Mexico to western Honduras.  The Cabanis's ground sparrow was previously considered a subspecies. It is found typically at altitudes between 600 and 1600 m in the undergrowth and thickets of semi-open woodland, coffee plantations, hedgerows and large gardens."
+     "This bird breeds at middle altitudes from southern Mexico to western Honduras. The Cabanis's ground sparrow was previously considered a subspecies. It is found typically at altitudes between 600 and 1600 m in the undergrowth and thickets of semi-open woodland, coffee plantations, hedgerows and large gardens."
     ]
    },
    {
     "h": "Description",
     "level": 2,
     "paras": [
-     "Prevost's ground sparrow is on average 15 cm long and weighs 28 g.  The adult has a stubby dark-grey bill, unstreaked olive-brown upperparts, a rufous crown and mainly white underparts.  Young birds are browner above, have yellower underparts, and a duller indistinct head pattern. It has a simple head pattern in which the rufous of the crown extends down the sides of the neck as a half collar behind the white face."
+     "Prevost's ground sparrow is on average 15 cm long and weighs 28 g. The adult has a stubby dark-grey bill, unstreaked olive-brown upperparts, a rufous crown and mainly white underparts. Young birds are browner above, have yellower underparts, and a duller indistinct head pattern. It has a simple head pattern in which the rufous of the crown extends down the sides of the neck as a half collar behind the white face."
     ]
    },
    {
@@ -132,7 +132,7 @@
     "h": "Voice",
     "level": 3,
     "paras": [
-     "Calls include a thin tsit or a clearer psee. The male's song, given from a hidden perch in the wet season,  is a whistled pst’t’t’t peer peer peer whee whee whee."
+     "Calls include a thin tsit or a clearer psee. The male's song, given from a hidden perch in the wet season, is a whistled pst’t’t’t peer peer peer whee whee whee."
     ]
    }
   ]

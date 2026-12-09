@@ -1,10 +1,10 @@
 {
  "sci": "Stilpnia cayana",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 979978,
   "name": "Stilpnia cayana",
-  "observations": 4700,
+  "observations": 5081,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Burnished-buff_tanager",
   "common": "Burnished-buff Tanager"
  },
@@ -50,12 +50,20 @@
    "date": "2025-09-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/717293561/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/435005329/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) José Gabriel Sodré, some rights reserved (CC BY-NC)",
-   "obs": 391460007,
-   "place": "São Pedro de Alcântara, Santo Antônio de Pádua - RJ, 28470-000, Brazil",
-   "date": "2026-08-15"
+   "attribution": "(c) brunavonrondon, some rights reserved (CC BY-NC)",
+   "obs": 243913151,
+   "place": "Jardim Botânico de Brasília, Brasília, DF, BR",
+   "date": "2024-08-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/756506589/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Rafael Ribeiro, some rights reserved (CC BY-NC)",
+   "obs": 411248067,
+   "place": "Chapéu do Sol, São João da Barra - RJ, Brasil",
+   "date": "2024-11-11"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/494504889/{size}.jpeg",
@@ -64,47 +72,18 @@
    "obs": 275228268,
    "place": "Centro-Sul - Belo Horizonte, MG, Brasil",
    "date": "2025-04-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/435005329/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) brunavonrondon, some rights reserved (CC BY-NC)",
-   "obs": 243913151,
-   "place": "Jardim Botânico de Brasília, Brasília, DF, BR",
-   "date": "2024-08-03"
   }
  ],
  "wiki": {
   "title": "Burnished-buff tanager",
   "url": "https://en.wikipedia.org/wiki/Burnished-buff_tanager",
-  "revision": 1350194004,
+  "revision": 1390067074,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
      "The burnished-buff tanager (Stilpnia cayana), also known as the rufous-crowned tanager, is a common South American species of bird in the family Thraupidae."
-    ]
-   },
-   {
-    "h": "Distribution and habitat",
-    "level": 2,
-    "paras": [
-     "It is found in the northern Guianas, most of Venezuela, and east-central Colombia; also near the Amazon River outlet in Brazil, as well as most of the east of that country, Paraguay, and northeast Argentina. It also occurs very locally in Bolivia and Peru. It can be seen in virtually any semi-open habitat with trees, including human-altered habitats such as gardens, plantations, and parks."
-    ]
-   },
-   {
-    "h": "Description",
-    "level": 2,
-    "paras": [
-     "There are several subspecies of the burnished-buff tanager, falling into two main groups: the northern and western cayana group, and the southern and eastern flava group. The subspecies huberi from Marajó Island is intermediate between the two main groups. Males of the cayana group have an orange-rufous crown, black mask, and cream underparts distinctly tinged blue on the throat and chest. Males of the flava group have an orange-buff crown and buff underparts with a black patch extending from the mask, over the throat and central chest, to the mid-belly. Males of both groups have turquoise wings and tail. Females are duller than the males, and have black restricted to a poorly demarcated \"shadow\" of a mask."
-    ]
-   },
-   {
-    "h": "Diet and behaviour",
-    "level": 2,
-    "paras": [
-     "It is generally common, and usually seen singly or in pairs. As with all tanagers, it is a largely frugivorous species, being particularly fond of the fruits of the native Cecropia and Brazilian pepper as well as that of introduced Magnoliaceae such as Michelia champaca."
     ]
    },
    {
@@ -120,6 +99,27 @@
      "S. c. sincipitalis (Berlepsch, 1907) – east-central Brazil",
      "S. c. chloroptera (Vieillot, 1819) – southeast Brazil, Paraguay, and Argentina",
      "S. c. margaritae (Allen, JA, 1891) – southwest Brazil"
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "The subspecies of the burnished-buff tanager fall into two main groups: the northern and western cayana group, and the southern and eastern flava group. The subspecies huberi from Marajó Island is intermediate between the two main groups. Males of the cayana group have an orange-rufous crown, black mask, and cream underparts distinctly tinged blue on the throat and chest. Males of the flava group have an orange-buff crown and buff underparts with a black patch extending from the mask, over the throat and central chest, to the mid-belly. Males of both groups have turquoise wings and tail. Females are duller than the males, and have black restricted to a poorly demarcated \"shadow\" of a mask."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "It is found in the northern Guianas, most of Venezuela, and east-central Colombia; also near the Amazon River outlet in Brazil, as well as most of the east of that country, Paraguay, and northeast Argentina. It also occurs very locally in Bolivia and Peru. It can be seen in virtually any semi-open habitat with trees, including human-altered habitats such as gardens, plantations, and parks."
+    ]
+   },
+   {
+    "h": "Diet and behaviour",
+    "level": 2,
+    "paras": [
+     "It is generally common, and usually seen singly or in pairs. As with all tanagers, it is a largely frugivorous species, being particularly fond of the fruits of the native Cecropia and Brazilian pepper as well as that of introduced Magnoliaceae such as Michelia champaca."
     ]
    }
   ]

@@ -1,6 +1,6 @@
 {
  "sci": "Torreornis inexpectata",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 10645,
   "name": "Torreornis inexpectata",
@@ -34,14 +34,6 @@
    "date": "2023-03-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459155203/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) coralaviles, some rights reserved (CC BY-NC)",
-   "obs": 256132767,
-   "place": "Matanzas, CU",
-   "date": "2024-11-18"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336671504/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) rthunen, some rights reserved (CC BY-NC)",
@@ -50,12 +42,12 @@
    "date": "2023-11-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604074963/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459155203/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) lhughes170, some rights reserved (CC BY-NC)",
-   "obs": 332811506,
-   "place": null,
-   "date": "2024-01-30"
+   "attribution": "(c) coralaviles, some rights reserved (CC BY-NC)",
+   "obs": 256132767,
+   "place": "Matanzas, CU",
+   "date": "2024-11-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53982224/{size}.jpg",
@@ -72,6 +64,14 @@
    "obs": 110938719,
    "place": "Matanzas, CU",
    "date": "2016-03-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604074963/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) lhughes170, some rights reserved (CC BY-NC)",
+   "obs": 332811506,
+   "place": null,
+   "date": "2024-01-30"
   }
  ],
  "wiki": {
@@ -140,5 +140,24 @@
    }
   ]
  },
- "curated": []
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336671504/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) rthunen, some rights reserved (CC BY-NC)",
+   "photo": 336671504
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604075931/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) lhughes170, some rights reserved (CC BY-NC)",
+   "photo": 604075931
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/191743933/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) rosamiragliotta, some rights reserved (CC BY-NC), uploaded by rosamiragliotta",
+   "photo": 191743933
+  }
+ ]
 }

@@ -1,10 +1,10 @@
 {
  "sci": "Eremomela pusilla",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 204507,
   "name": "Eremomela pusilla",
-  "observations": 304,
+  "observations": 321,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Green-backed_eremomela",
   "common": "Senegal Eremomela"
  },
@@ -26,6 +26,14 @@
    "date": "2024-12-01"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/618506668/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Valentin Moser, some rights reserved (CC BY)",
+   "obs": 339940240,
+   "place": "Dangbe East, GH-AA, GH",
+   "date": "2026-02-23"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/614972474/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Luke Smith, some rights reserved (CC BY-NC)",
@@ -34,12 +42,12 @@
    "date": "2026-02-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/618506668/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Valentin Moser, some rights reserved (CC BY)",
-   "obs": 339940240,
-   "place": "Dangbe East, GH-AA, GH",
-   "date": "2026-02-23"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766018591/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sam Schaack, some rights reserved (CC BY-NC)",
+   "obs": 415977911,
+   "place": "Kombo Central, The Gambia",
+   "date": "2026-11-11"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568911877/{size}.jpg",
@@ -50,12 +58,12 @@
    "date": "2025-07-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/602723413/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/258548642/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Luc Claes, some rights reserved (CC BY-NC)",
-   "obs": 332150974,
-   "place": "Foni Bintang Karenai, Gambie",
-   "date": "2025-11-18"
+   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
+   "obs": 149990441,
+   "place": "Kédougou, Senegal",
+   "date": "2023-02-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/475633780/{size}.jpg",
@@ -64,14 +72,6 @@
    "obs": 264854387,
    "place": "Shai Osudoku, Ghana",
    "date": "2025-02-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/258548642/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
-   "obs": 149990441,
-   "place": "Kédougou, Senegal",
-   "date": "2023-02-05"
   }
  ],
  "wiki": {
@@ -91,10 +91,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1945693/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170854202/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools",
-   "photo": 1945693
+   "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC), uploaded by Niall Perrins",
+   "photo": 170854202
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5616638/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Babajide Agboola, some rights reserved (CC BY-NC), uploaded by Babajide Agboola",
+   "photo": 5616638
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/475633799/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Zac Peterson, some rights reserved (CC BY), uploaded by Zac Peterson",
+   "photo": 475633799
   }
  ]
 }

@@ -1,10 +1,10 @@
 {
  "sci": "Myiothlypis nigrocristata",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 201226,
   "name": "Myiothlypis nigrocristata",
-  "observations": 610,
+  "observations": 627,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black-crested_warbler",
   "common": "Black-crested Warbler"
  },
@@ -50,14 +50,6 @@
    "date": "2024-05-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624429442/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) leekelai, some rights reserved (CC BY-NC)",
-   "obs": 342858106,
-   "place": "Ecuador",
-   "date": "2026-02-24"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/461696737/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Brennan Moore, some rights reserved (CC BY-NC)",
@@ -66,18 +58,26 @@
    "date": "2024-12-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/126545923/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624429442/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Fundación Wasi, some rights reserved (CC BY-NC)",
-   "obs": 77386001,
-   "place": "San Salvador, Quito, Ecuador",
-   "date": "2021-05-03"
+   "attribution": "(c) leekelai, some rights reserved (CC BY-NC)",
+   "obs": 342858106,
+   "place": "Ecuador",
+   "date": "2026-02-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/574399103/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) ANDERSSON JHOVANY ROSADO GOMEZ, some rights reserved (CC BY-NC)",
+   "obs": 317854500,
+   "place": "Urumita, La Guajira, Colombia",
+   "date": "2024-09-20"
   }
  ],
  "wiki": {
   "title": "Black-crested warbler",
   "url": "https://en.wikipedia.org/wiki/Black-crested_warbler",
-  "revision": 1366104436,
+  "revision": 1379908428,
   "sections": [
    {
     "h": null,
@@ -153,6 +153,12 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28964593/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dave Wendelken, some rights reserved (CC BY-NC), uploaded by Dave Wendelken",
+   "photo": 28964593
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247219775/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Christoph Moning, some rights reserved (CC BY), uploaded by Christoph Moning",
@@ -163,12 +169,6 @@
    "license": "cc-by",
    "attribution": "(c) Christoph Moning, some rights reserved (CC BY), uploaded by Christoph Moning",
    "photo": 247219807
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247219839/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Christoph Moning, some rights reserved (CC BY), uploaded by Christoph Moning",
-   "photo": 247219839
   }
  ]
 }

@@ -1,10 +1,10 @@
 {
  "sci": "Anthus nattereri",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 13728,
   "name": "Anthus nattereri",
-  "observations": 40,
+  "observations": 41,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Ochre-breasted_pipit",
   "common": "Ochre-breasted Pipit"
  },
@@ -42,6 +42,14 @@
    "date": "2021-12-12"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/303616397/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 174746985,
+   "place": "Minas Gerais, BR",
+   "date": "2021-11-17"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607640674/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC)",
@@ -50,20 +58,20 @@
    "date": "2024-08-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/441714030/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) sunny1az, some rights reserved (CC BY-NC)",
-   "obs": 247330759,
-   "place": "Minas Gerais, BR",
-   "date": "2024-10-09"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/641086344/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Eduardo Franco, some rights reserved (CC BY-NC)",
    "obs": 351316290,
    "place": "Minas Gerais, BR",
    "date": "2022-10-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/441714030/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) sunny1az, some rights reserved (CC BY-NC)",
+   "obs": 247330759,
+   "place": "Minas Gerais, BR",
+   "date": "2024-10-09"
   }
  ],
  "wiki": {

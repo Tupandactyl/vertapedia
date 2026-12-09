@@ -1,10 +1,10 @@
 {
  "sci": "Pipilo chlorurus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 9419,
   "name": "Pipilo chlorurus",
-  "observations": 8795,
+  "observations": 8918,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Green-tailed_towhee",
   "common": "Green-tailed Towhee"
  },
@@ -18,6 +18,14 @@
    "date": "2022-12-06"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469704551/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) cjackson, some rights reserved (CC BY-NC)",
+   "obs": 261447518,
+   "place": "University City, San Diego, CA, USA",
+   "date": "2025-02-07"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/259817504/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Brownjay, some rights reserved (CC BY-NC)",
@@ -26,12 +34,12 @@
    "date": "2023-01-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469704551/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484606655/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) cjackson, some rights reserved (CC BY-NC)",
-   "obs": 261447518,
-   "place": "University City, San Diego, CA, USA",
-   "date": "2025-02-07"
+   "attribution": "(c) Jim Carretta, some rights reserved (CC BY-NC)",
+   "obs": 269520240,
+   "place": "La Jolla Shores Dr & Shellback Way, San Diego, CA 92037, USA",
+   "date": "2025-04-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347994261/{size}.jpg",
@@ -64,20 +72,12 @@
    "obs": 200653299,
    "place": "Sunset Cliffs Coastal Trail (Linear Park), San Diego, CA 92107, USA",
    "date": "2024-02-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/471122408/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Max Roberts, some rights reserved (CC BY-NC)",
-   "obs": 262231303,
-   "place": "Imperial Beach, CA, USA",
-   "date": "2025-02-15"
   }
  ],
  "wiki": {
   "title": "Green-tailed towhee",
   "url": "https://en.wikipedia.org/wiki/Green-tailed_towhee",
-  "revision": 1356630468,
+  "revision": 1381485650,
   "sections": [
    {
     "h": null,
@@ -90,7 +90,7 @@
     "h": "Taxonomy and systematics",
     "level": 2,
     "paras": [
-     "The formal description of the green-tailed towhee is credited to Audubon, lthough the bird's description was written by John Townsend in a letter to him. Audubon gave this bird the binomial Fringilla chlorura and the English name \"green-tailed sparrow\". Because the species' wing shape and some other characteristics are somewhat distinctive, various authors placed it genera Oreospiza, Chlorura, or Oberholseria before it settled into its current Pipilo.",
+     "The formal description of the green-tailed towhee is credited to Audubon, although the bird's description was written by John Townsend in a letter to him. Audubon gave this bird the binomial Fringilla chlorura and the English name \"green-tailed sparrow\". Because the species' wing shape and some other characteristics are somewhat distinctive, various authors placed it genera Oreospiza, Chlorura, or Oberholseria before it settled into its current Pipilo.",
      "The genus (Pipilo) of the green-tailed towhee is monotypic."
     ]
    },

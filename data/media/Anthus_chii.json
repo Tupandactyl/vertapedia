@@ -1,10 +1,10 @@
 {
  "sci": "Anthus chii",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 1506152,
   "name": "Anthus chii",
-  "observations": 1080,
+  "observations": 1114,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Yellowish_pipit",
   "common": "Yellowish Pipit"
  },
@@ -42,20 +42,20 @@
    "date": "2026-07-19"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/746285382/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Holger Braun, some rights reserved (CC BY)",
+   "obs": 406217543,
+   "place": "Ensenada, Provincia de Buenos Aires, Argentina",
+   "date": "2026-10-04"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/362113367/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) FERNANDO CARLOS RAFFO, some rights reserved (CC BY-NC)",
    "obs": 204842614,
    "place": "Colón, Entre Ríos, Argentina",
    "date": "2006-10-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172592065/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Pablo Edgardo Lucconi Grisolia, some rights reserved (CC BY-NC)",
-   "obs": 103158696,
-   "place": "Marcos Paz, Provincia de Buenos Aires, Argentina",
-   "date": "2021-12-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/590241290/{size}.jpg",
@@ -66,18 +66,18 @@
    "date": "2025-11-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/386838466/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172592065/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Maël Dewynter, some rights reserved (CC BY-NC)",
-   "obs": 218600107,
-   "place": "Savane du Galion",
-   "date": "2014-06-01"
+   "attribution": "(c) Pablo Edgardo Lucconi Grisolia, some rights reserved (CC BY-NC)",
+   "obs": 103158696,
+   "place": "Marcos Paz, Provincia de Buenos Aires, Argentina",
+   "date": "2021-12-08"
   }
  ],
  "wiki": {
   "title": "Yellowish pipit",
   "url": "https://en.wikipedia.org/wiki/Yellowish_pipit",
-  "revision": 1369324745,
+  "revision": 1381734390,
   "sections": [
    {
     "h": null,
@@ -146,7 +146,7 @@
     "h": "Status",
     "level": 2,
     "paras": [
-     "The IUCN has assessed the yellowish pipit as being of Least Concern. It has an extremely large range; its estimated population of at least five million mature individuals is believed to be decreasing. No immediate threats have been identified. It is considered common in Colombia, locally common in Venezuela, uncommon in Peru, and \"common to frequent\" in Brazil.  Its range is believed to be increasing due to deforestation."
+     "The IUCN has assessed the yellowish pipit as being of Least Concern. It has an extremely large range; its estimated population of at least five million mature individuals is believed to be decreasing. No immediate threats have been identified. It is considered common in Colombia, locally common in Venezuela, uncommon in Peru, and \"common to frequent\" in Brazil. Its range is believed to be increasing due to deforestation."
     ]
    }
   ]

@@ -1,10 +1,10 @@
 {
  "sci": "Sylvietta leucophrys",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 15251,
   "name": "Sylvietta leucophrys",
-  "observations": 25,
+  "observations": 27,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-browed_crombec",
   "common": "White-browed Crombec"
  },
@@ -50,20 +50,20 @@
    "date": "2026-01-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109301909/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
-   "obs": 67622278,
-   "place": "Shinyalu, Kenya",
-   "date": "2013-10-25"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13629913/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
    "obs": 9932313,
    "place": "Bwindi Impenetrable National Park, Uganda",
    "date": "2017-07-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109301909/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
+   "obs": 67622278,
+   "place": "Shinyalu, Kenya",
+   "date": "2013-10-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/602342074/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "White-browed crombec",
   "url": "https://en.wikipedia.org/wiki/White-browed_crombec",
-  "revision": 1355306400,
+  "revision": 1385826137,
   "sections": [
    {
     "h": null,
@@ -93,7 +93,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13629913/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Nik Borrow, algunos derechos reservados (CC BY-NC)",
+   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
    "photo": 13629913
   }
  ]

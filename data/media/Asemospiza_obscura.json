@@ -1,10 +1,10 @@
 {
  "sci": "Asemospiza obscura",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 979797,
   "name": "Asemospiza obscura",
-  "observations": 549,
+  "observations": 580,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Dull-coloured_grassquit",
   "common": "Dull-colored Grassquit"
  },
@@ -18,12 +18,12 @@
    "date": "2018-02-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255229847/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444327431/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Gustavo Fernando Brahamian, some rights reserved (CC BY-NC)",
-   "obs": 148235406,
-   "place": "Puerto Madero, CABA, Argentina",
-   "date": "2023-02-05"
+   "attribution": "(c) César Garzón, some rights reserved (CC BY-NC)",
+   "obs": 248650300,
+   "place": "Cristo del Consuelo, Marcabelí",
+   "date": "2024-02-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/295113186/{size}.jpg",
@@ -50,6 +50,14 @@
    "date": "2024-09-03"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255229847/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gustavo Fernando Brahamian, some rights reserved (CC BY-NC)",
+   "obs": 148235406,
+   "place": "Puerto Madero, CABA, Argentina",
+   "date": "2023-02-05"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/195072380/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) David Monroy R, some rights reserved (CC BY-NC)",
@@ -64,20 +72,12 @@
    "obs": 44325389,
    "place": "Cali, Valle del Cauca, Colombia",
    "date": "2020-03-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444327431/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) César Garzón, some rights reserved (CC BY-NC)",
-   "obs": 248650300,
-   "place": "Cristo del Consuelo, Marcabelí",
-   "date": "2024-02-12"
   }
  ],
  "wiki": {
   "title": "Dull-coloured grassquit",
   "url": "https://en.wikipedia.org/wiki/Dull-coloured_grassquit",
-  "revision": 1379059501,
+  "revision": 1389082755,
   "sections": [
    {
     "h": null,
@@ -90,11 +90,11 @@
     "h": "Taxonomy and systematics",
     "level": 2,
     "paras": [
-     "The dull-colored grassquit was formally described in 1837 with the binomial Emberiza obscura. For much of the twentieth century it was placed in the genus Sporophila but by the early twenty-first it had been transferred to Tiaris. Finally, based on studies published in 2014 and 2015, in 2016 Burns et al. erected the genus Asemospiza with the sooty grassquit (A. fuliginosa) as the type species and including the dull-colored grassquit. The genus is closely related to Darwin's finches.",
+     "The dull-colored grassquit was formally described in 1838 with the binomial Emberiza obscura. For much of the twentieth century it was placed in the genus Sporophila but by the early twenty-first it had been transferred to Tiaris. Finally, based on studies published in 2014 and 2015, in 2016 Burns et al. erected the genus Asemospiza with the sooty grassquit (A. fuliginosa) as the type species and including the dull-colored grassquit. The genus is closely related to Darwin's finches.",
      "The dull-colored grassquit has these four subspecies:",
      "A. o. haplochroma (Todd, 1912)",
      "A. o. pauper (Berlepsch & Taczanowski, 1884)",
-     "A. o. obscura (d'Orbigny & Lafresnaye, 1837)",
+     "A. o. obscura (d'Orbigny & de Lafresnaye, 1838)",
      "A. o. pacifica (Koepcke, 1963)"
     ]
    },
@@ -166,6 +166,18 @@
    "license": "cc-by-nc",
    "attribution": "(c) Jimmy Little, some rights reserved (CC BY-NC), uploaded by Jimmy Little",
    "photo": 22892655
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255229847/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gustavo Fernando Brahamian, some rights reserved (CC BY-NC), uploaded by Gustavo Fernando Brahamian",
+   "photo": 255229847
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/360912519/{size}.jpeg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Alejandro Lopez, some rights reserved (CC BY-NC-SA), uploaded by Alejandro Lopez",
+   "photo": 360912519
   }
  ]
 }

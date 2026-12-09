@@ -1,10 +1,10 @@
 {
  "sci": "Chlorospingus parvirostris",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 10214,
   "name": "Chlorospingus parvirostris",
-  "observations": 49,
+  "observations": 51,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Yellow-whiskered_bush_tanager",
   "common": "Short-billed Chlorospingus"
  },
@@ -24,6 +24,14 @@
    "obs": 337348271,
    "place": "Vía San Francisco - el Pepino - Villa Garzon, San Francisco, Putumayo, CO",
    "date": "2026-02-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/753888147/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Diego Pino, some rights reserved (CC BY-NC)",
+   "obs": 409965489,
+   "place": "Cantón Baños, Ecuador",
+   "date": "2026-10-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/331277845/{size}.jpg",
@@ -50,14 +58,6 @@
    "date": "2016-08-31"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474132349/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Sebastián de Jesús Herrera Buenfil, some rights reserved (CC BY)",
-   "obs": 263880460,
-   "place": "Urubamba, PE-CS, PE",
-   "date": "2025-02-23"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246269723/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Nick Moore, some rights reserved (CC BY-NC)",
@@ -66,18 +66,18 @@
    "date": "2022-11-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/176004931/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nelson Apolo, some rights reserved (CC BY-NC)",
-   "obs": 104966368,
-   "place": "Guango Lodge",
-   "date": "2021-08-27"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474132349/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Sebastián de Jesús Herrera Buenfil, some rights reserved (CC BY)",
+   "obs": 263880460,
+   "place": "Urubamba, PE-CS, PE",
+   "date": "2025-02-23"
   }
  ],
  "wiki": {
   "title": "Yellow-whiskered chlorospingus",
   "url": "https://en.wikipedia.org/wiki/Yellow-whiskered_chlorospingus",
-  "revision": 1350807731,
+  "revision": 1381996153,
   "sections": [
    {
     "h": null,

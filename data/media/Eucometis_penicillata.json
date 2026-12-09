@@ -1,10 +1,10 @@
 {
  "sci": "Eucometis penicillata",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 10698,
   "name": "Eucometis penicillata",
-  "observations": 2403,
+  "observations": 2491,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Grey-headed_tanager",
   "common": "Gray-headed Tanager"
  },
@@ -16,14 +16,6 @@
    "obs": 243703219,
    "place": "Costanera Sur, Provincia de Puntarenas, Savegre, Guapil, Costa Rica",
    "date": "2024-09-08"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/138786336/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Sebastián de Jesús Herrera Buenfil, some rights reserved (CC BY)",
-   "obs": 84440780,
-   "place": "Chocholá, Yuc., México",
-   "date": "2021-06-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/302919702/{size}.jpg",
@@ -42,6 +34,14 @@
    "date": "2010-07-16"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/373927530/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Cornelio Chablé, some rights reserved (CC BY-NC)",
+   "obs": 211508590,
+   "place": "Tikal, Guatemala",
+   "date": "2024-04-27"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/702044438/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Bruno Lima, some rights reserved (CC BY-NC)",
@@ -50,12 +50,12 @@
    "date": "2011-04-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/373927530/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101993271/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Cornelio Chablé, some rights reserved (CC BY-NC)",
-   "obs": 211508590,
-   "place": "Tikal, Guatemala",
-   "date": "2024-04-27"
+   "attribution": "(c) juanflores, some rights reserved (CC BY-NC)",
+   "obs": 63543786,
+   "place": "Benito Juárez, Q.R., México",
+   "date": "2020-10-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568332578/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Grey-headed tanager",
   "url": "https://en.wikipedia.org/wiki/Grey-headed_tanager",
-  "revision": 1373709594,
+  "revision": 1380717122,
   "sections": [
    {
     "h": null,

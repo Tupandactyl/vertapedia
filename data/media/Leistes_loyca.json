@@ -1,10 +1,10 @@
 {
  "sci": "Leistes loyca",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 793313,
   "name": "Leistes loyca",
-  "observations": 6767,
+  "observations": 7180,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Long-tailed_meadowlark",
   "common": "Long-tailed Meadowlark"
  },
@@ -50,6 +50,14 @@
    "date": "2025-08-03"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/763576568/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Tomás Carranza Perales, some rights reserved (CC BY)",
+   "obs": 414751115,
+   "place": "Mina Clavero, Córdoba, Argentina",
+   "date": "2026-09-17"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/131312933/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Dana Aguilar, some rights reserved (CC BY-NC)",
@@ -64,20 +72,12 @@
    "obs": 352968223,
    "place": "Cerro Castillo, Torres del Paine, Região de Magallanes e da Antártica Chilena, CL",
    "date": "2026-04-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/439209162/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) pkondrashov, some rights reserved (CC BY-NC)",
-   "obs": 246066813,
-   "place": "Lago Argentino Department, Santa Cruz Province, Argentina",
-   "date": "2023-11-22"
   }
  ],
  "wiki": {
   "title": "Long-tailed meadowlark",
   "url": "https://en.wikipedia.org/wiki/Long-tailed_meadowlark",
-  "revision": 1376538441,
+  "revision": 1388908150,
   "sections": [
    {
     "h": null,
@@ -90,7 +90,7 @@
     "h": "Taxonomy and systematics",
     "level": 2,
     "paras": [
-     "The long-tailed meadowlark has a complicated taxonomic history. It was formally described in 1782 with the binomial Sturnus Loyca [sic]. In the 1800s it was assigned to genus Sturnella, and for a time it and two other species were separated in genus Pezites. This genus was later again merged into Sturnella. In 2016 BirdLife International's Handbook of the Birds of the World assigned it to its current genus Leistes that had been erected in 1825. By 2019 the IOC, the Clements taxonomy, and the South American Classification Committee had also made the reassignment.",
+     "The long-tailed meadowlark has a complicated taxonomic history. It was formally described in 1782 with the binomial Sturnus Loyca [sic]. In the 1800s it was assigned to genus Sturnella, and for a time it and two other species were separated in genus Pezites. This genus was later merged back into Sturnella. In 2016 BirdLife International's Handbook of the Birds of the World assigned it to its current genus Leistes, which had been erected in 1825. By 2019 the IOC, the Clements taxonomy, and the South American Classification Committee had also made the reassignment.",
      "The long-tailed meadowlark has these four subspecies:",
      "L. l. loyca (Molina, 1782)",
      "L. l. catamarcanus (Zotta, 1937)",
@@ -102,7 +102,7 @@
     "h": "Description",
     "level": 2,
     "paras": [
-     "Long-tailed meadowlark males average 27 cm (11 in) long. Males weigh an average of 112 g (4.0 oz) and females 97 g (3.4 oz). Adult males of the nominate subspecies L. l. loyca have a mostly blackish head with a long supercilium that is red from the bill to the eye and white beyond it, a white lower eyelid, and a short white \"moustache\". Their upperparts, wings, and tail are mostly brown with blackish streaks. A few wing coverts are rosy red and the underwing coverts are pale grayish white. Their chin, throat, and breast are rosy red with blackish sides. Their belly is black and their flanks and undertail coverts are striped with buffish and black. Adult females have an all-white supercilium. Their upperparts are paler than the male's. Their throat is white, their central belly is pale red, and the rest of their underparts are heavily streaked like their back. Juveniles resemble adult females with little or red on the belly.",
+     "Long-tailed meadowlark males average 27 cm (11 in) long. Males weigh an average of 112 g (4.0 oz) and females 97 g (3.4 oz). Adult males of the nominate subspecies L. l. loyca have a mostly blackish head with a long supercilium that is red from the bill to the eye and white beyond it, a white lower eyelid, and a short white \"moustache\". Their upperparts, wings, and tail are mostly brown with blackish streaks. A few wing coverts are rosy red and the underwing coverts are pale grayish white. Their chin, throat, and breast are rosy red with blackish sides. Their belly is black and their flanks and undertail coverts are striped with buffish and black. Adult females have an all-white supercilium. Their upperparts are paler than the male's. Their throat is white, their central belly is pale red, and the rest of their underparts are heavily streaked like their back. Juveniles resemble adult females but have little or no red on the belly.",
      "Males of subspecies L. l. catamarcanus are paler than the nominate. L. l. obscurus males are darker and the red of their underparts does not extend to the lower belly. L. l. falklandicus has a longer bill with a wider tip than the nominate and its outermost tail feathers have some white. Both sexes of all subspecies have a dark brown iris, a bluish ivory bill with a blackish brown tip, and gray-brown legs and feet."
     ]
    },
@@ -130,7 +130,7 @@
     "h": "Feeding",
     "level": 3,
     "paras": [
-     "The long-tailed meadowlark feeds mostly on insects; other arthropods and fruits are a minor part of its diet. It has been observed feeding on maize (Zea mays) in Argentina. It has been reported feeding on growing potatoes in the Falklands. It feeds mostly on the ground, where it turns over debris and other items to expose prey, and in low vegetation. It commonly is seen perched on fenceposts, on rocks, and on shrubs and in trees. It typically forages in flocks that in the non-breeding season may reach 100 individuals."
+     "The long-tailed meadowlark feeds mostly on insects; other arthropods and fruits are a minor part of its diet. It has been observed feeding on maize (Zea mays) in Argentina and has been reported feeding on growing potatoes in the Falklands. It feeds mostly on the ground, where it turns over debris and other items to expose prey, and in low vegetation. It is commonly seen perched on fenceposts, rocks, shrubs, and trees. It typically forages in flocks that may reach 100 individuals in the non-breeding season."
     ]
    },
    {

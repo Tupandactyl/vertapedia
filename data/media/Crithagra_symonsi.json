@@ -1,14 +1,22 @@
 {
  "sci": "Crithagra symonsi",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 558632,
   "name": "Crithagra symonsi",
-  "observations": 151,
+  "observations": 161,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Drakensberg_siskin",
   "common": "Drakensberg Siskin"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/762110947/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Mashao Tshepo Makgopa, some rights reserved (CC BY-NC)",
+   "obs": 414026940,
+   "place": "Mokhotlong, LS",
+   "date": "2026-11-10"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348279185/{size}.jpeg",
    "license": "cc-by-nc",
@@ -26,20 +34,20 @@
    "date": "2016-02-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/200356300/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Jay Pruett, some rights reserved (CC BY)",
-   "obs": 118575909,
-   "place": "Sani Pass area, Lesotho",
-   "date": "2016-09-29"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474014751/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Laura Keene, some rights reserved (CC BY-NC)",
    "obs": 263825137,
    "place": "Harry Gwala District Municipality, South Africa",
    "date": "2025-02-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/200356300/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Jay Pruett, some rights reserved (CC BY)",
+   "obs": 118575909,
+   "place": "Sani Pass area, Lesotho",
+   "date": "2016-09-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/559795772/{size}.jpg",
@@ -58,14 +66,6 @@
    "date": "2026-01-31"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/324523173/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Valentin Moser, some rights reserved (CC BY)",
-   "obs": 185791832,
-   "place": "Thaba-Tseka, Lesotho",
-   "date": "2023-09-29"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612731136/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Karel du Toit (+2782 4928291), some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Drakensberg siskin",
   "url": "https://en.wikipedia.org/wiki/Drakensberg_siskin",
-  "revision": 1355098501,
+  "revision": 1380597705,
   "sections": [
    {
     "h": null,

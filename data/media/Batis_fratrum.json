@@ -1,10 +1,10 @@
 {
  "sci": "Batis fratrum",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 8403,
   "name": "Batis fratrum",
-  "observations": 101,
+  "observations": 105,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Woodward's_batis",
   "common": "Woodwards' Batis"
  },
@@ -26,12 +26,12 @@
    "date": "2022-08-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/145899604/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/712985765/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) manatok, some rights reserved (CC BY-NC)",
-   "obs": 88438612,
-   "place": "Pangue, Mozambique",
-   "date": "2010-03-15"
+   "attribution": "(c) John Turner Cambridge, some rights reserved (CC BY-NC)",
+   "obs": 389251075,
+   "place": "St Lucia, 3936, South Africa",
+   "date": "2017-08-20"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58124243/{size}.jpeg",
@@ -42,20 +42,12 @@
    "date": "2017-01-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/712985765/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/145899604/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) John Turner Cambridge, some rights reserved (CC BY-NC)",
-   "obs": 389251075,
-   "place": "St Lucia, 3936, South Africa",
-   "date": "2017-08-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1410750/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Celesta, some rights reserved (CC BY-NC)",
-   "obs": 1122518,
-   "place": "TCT Dalmann Catapu, Mozambique",
-   "date": "2014-11-17"
+   "attribution": "(c) manatok, some rights reserved (CC BY-NC)",
+   "obs": 88438612,
+   "place": "Pangue, Mozambique",
+   "date": "2010-03-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/213434862/{size}.jpeg",
@@ -64,6 +56,14 @@
    "obs": 125835676,
    "place": "North Uthungulu, South Africa",
    "date": "2022-07-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/326331361/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Piet du Preez, some rights reserved (CC BY-NC)",
+   "obs": 186702846,
+   "place": "Greater St Lucia Wetland Nature Reserve, Umkhanyakude, KwaZulu-Natal, South Africa",
+   "date": "2023-04-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/404733382/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Woodwards' batis",
   "url": "https://en.wikipedia.org/wiki/Woodwards%27_batis",
-  "revision": 1369390690,
+  "revision": 1387494633,
   "sections": [
    {
     "h": null,
@@ -127,16 +127,16 @@
    "photo": 850673
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/850674/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Francesco Veronesi, some rights reserved (CC BY-NC-SA)",
-   "photo": 850674
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347615110/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Roelof van der Breggen, some rights reserved (CC BY-NC), uploaded by Roelof van der Breggen",
+   "photo": 347615110
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/19186460/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342371516/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) cefox, some rights reserved (CC BY-NC), uploaded by cefox",
-   "photo": 19186460
+   "attribution": "(c) Peter Lupton, some rights reserved (CC BY-NC), uploaded by Peter Lupton",
+   "photo": 342371516
   }
  ]
 }

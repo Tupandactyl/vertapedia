@@ -1,10 +1,10 @@
 {
  "sci": "Serinus canaria",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 9246,
   "name": "Serinus canaria",
-  "observations": 6152,
+  "observations": 6372,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Atlantic_canary",
   "common": "Island Canary"
  },
@@ -16,6 +16,14 @@
    "obs": 71677773,
    "place": "Laguna Niguel, CA, USA",
    "date": "2021-03-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/771493527/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Antti Henttonen, some rights reserved (CC BY-NC)",
+   "obs": 418632483,
+   "place": "Madeira Island, Machico, Madeira, PT",
+   "date": "2026-11-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/573615205/{size}.jpg",
@@ -64,20 +72,12 @@
    "obs": 68387796,
    "place": "6000 Castelo Branco, Portugal",
    "date": "2019-08-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/503234949/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Miguel Berkemeier, some rights reserved (CC BY-NC)",
-   "obs": 280255760,
-   "place": "9230 Faial, Portugal",
-   "date": "2017-09-05"
   }
  ],
  "wiki": {
   "title": "Atlantic canary",
   "url": "https://en.wikipedia.org/wiki/Atlantic_canary",
-  "revision": 1370334689,
+  "revision": 1386456473,
   "sections": [
    {
     "h": null,

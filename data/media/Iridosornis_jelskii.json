@@ -1,10 +1,10 @@
 {
  "sci": "Iridosornis jelskii",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 9277,
   "name": "Iridosornis jelskii",
-  "observations": 108,
+  "observations": 115,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Golden-collared_tanager",
   "common": "Golden-collared Tanager"
  },
@@ -50,14 +50,6 @@
    "date": "2022-05-31"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/432896146/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) vanellus_indicus, some rights reserved (CC BY-NC)",
-   "obs": 242807711,
-   "place": "RCC3+2W Pilco Grande, Peru",
-   "date": "2024-09-03"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/260984695/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Tim Forrester, some rights reserved (CC BY-NC)",
@@ -66,12 +58,20 @@
    "date": "2011-11-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3110847/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/432896146/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) juanfernando90, some rights reserved (CC BY-NC)",
-   "obs": 2751890,
-   "place": "Estación Biológica Wayqecha",
-   "date": "2016-01-28"
+   "attribution": "(c) vanellus_indicus, some rights reserved (CC BY-NC)",
+   "obs": 242807711,
+   "place": "RCC3+2W Pilco Grande, Peru",
+   "date": "2024-09-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/744558901/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Beatriz Castaño, some rights reserved (CC BY-NC)",
+   "obs": 405362289,
+   "place": "Paucartambo, Perú",
+   "date": "2026-08-30"
   }
  ],
  "wiki": {

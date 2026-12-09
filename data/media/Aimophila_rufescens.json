@@ -1,22 +1,14 @@
 {
  "sci": "Aimophila rufescens",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 9978,
   "name": "Aimophila rufescens",
-  "observations": 1542,
+  "observations": 1568,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Rusty_sparrow",
   "common": "Rusty Sparrow"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/217010608/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ivani Martínez, some rights reserved (CC BY-NC)",
-   "obs": 127802039,
-   "place": "Campo Nuevo, Xalapa-Enríquez, Ver., México",
-   "date": "2022-07-22"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342899419/{size}.jpg",
    "license": "cc-by",
@@ -34,6 +26,14 @@
    "date": "2026-04-17"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/217010608/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ivani Martínez, some rights reserved (CC BY-NC)",
+   "obs": 127802039,
+   "place": "Campo Nuevo, Xalapa-Enríquez, Ver., México",
+   "date": "2022-07-22"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/602640780/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Andrew Core, some rights reserved (CC BY-NC)",
@@ -42,20 +42,20 @@
    "date": "2025-12-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/682963587/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Caleb Strand, some rights reserved (CC BY-NC)",
-   "obs": 373696227,
-   "place": "Álamos, Son., MX",
-   "date": "2021-08-06"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/573121695/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Carlos Arturo Marín Medina, some rights reserved (CC BY-NC)",
    "obs": 317184745,
    "place": "Parque Naturalia, Carr. Xalapa Veracruz S/N, Campo Nuevo, 91198 Xalapa-Enríquez, Ver., México",
    "date": "2025-09-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/682963587/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Caleb Strand, some rights reserved (CC BY-NC)",
+   "obs": 373696227,
+   "place": "Álamos, Son., MX",
+   "date": "2021-08-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/518096773/{size}.jpg",

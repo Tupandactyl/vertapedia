@@ -1,10 +1,10 @@
 {
  "sci": "Geospizopsis unicolor",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 558575,
   "name": "Geospizopsis unicolor",
-  "observations": 2833,
+  "observations": 2981,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Plumbeous_sierra_finch",
   "common": "Plumbeous Sierra Finch"
  },
@@ -26,20 +26,20 @@
    "date": "2022-01-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246641479/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Anthony, some rights reserved (CC BY-NC)",
-   "obs": 143777516,
-   "place": "Quito, Pichincha, EC",
-   "date": "2022-11-17"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342296701/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Agus Montaña, some rights reserved (CC BY-NC)",
    "obs": 194693769,
    "place": "Estacion 8 \"La Mejicana\" (4.371 m), Chilecito, Famatina, La Rioja, Argentina",
    "date": "2022-01-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246641479/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Anthony, some rights reserved (CC BY-NC)",
+   "obs": 143777516,
+   "place": "Quito, Pichincha, EC",
+   "date": "2022-11-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/48794195/{size}.jpeg",
@@ -69,14 +69,22 @@
  "wiki": {
   "title": "Plumbeous sierra finch",
   "url": "https://en.wikipedia.org/wiki/Plumbeous_sierra_finch",
-  "revision": 1314811281,
+  "revision": 1389071350,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
      "The plumbeous sierra finch (Geospizopsis unicolor) is a species of bird in the family Thraupidae.",
-     "It is found in Argentina, Bolivia, Chile, Colombia, Ecuador, Peru, and Venezuela. Its natural habitats are subtropical or tropical high-altitude grassland and pastureland."
+     "It is found in Argentina, Bolivia, Chile, Colombia, Ecuador, Peru, and Venezuela. Its natural habitats are subtropical or tropical high-altitude grassland and pastureland.",
+     "Seven subspecies are recognised:",
+     "G. u. nivaria (Bangs, 1899) – northeastern Colombia (Sierra Nevada de Santa Marta) and Andes of northwestern Venezuela",
+     "G. u. geospizopsis (Bonaparte, 1853) – eastern and central Andes of Colombia and Ecuador",
+     "G. u. inca (Zimmer, 1929) – Andes of Peru to western Bolivia (La Paz)",
+     "G. u. unicolor (d'Orbigny & de Lafresnaye, 1838) – Andes of southwestern Peru (Tacna) to southern Chile and western Argentina",
+     "G. u. tucumana (Chapman, 1925) – central Bolivia (Cochabamba) southward to northwestern Argentina (Jujuy southward to La Rioja)",
+     "G. u. cyanea (Nores & Yzurieta, 1983) – highlands of Córdoba (north-central Argentina)",
+     "G. u. ultima (Ripley, 1950) – mountains of southern Argentina (Tierra del Fuego)"
     ]
    }
   ]

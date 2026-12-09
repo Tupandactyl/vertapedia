@@ -1,10 +1,10 @@
 {
  "sci": "Pseudospingus verticalis",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 558578,
   "name": "Pseudospingus verticalis",
-  "observations": 73,
+  "observations": 75,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Black-headed_hemispingus",
   "common": "Black-headed Hemispingus"
  },
@@ -26,12 +26,12 @@
    "date": "2025-11-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251469406/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/749267200/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) lappuggla, some rights reserved (CC BY-NC)",
-   "obs": 146287367,
-   "place": "La Calera, Cundinamarca, Colombia",
-   "date": "2011-02-23"
+   "attribution": "(c) Fundacion ProAves, some rights reserved (CC BY-NC)",
+   "obs": 407697070,
+   "place": "Reserva ProAves Loro Fuertesi-",
+   "date": "2026-10-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/545039431/{size}.jpg",
@@ -40,6 +40,14 @@
    "obs": 302432028,
    "place": "Cerro Acacana",
    "date": "2025-07-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251469406/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) lappuggla, some rights reserved (CC BY-NC)",
+   "obs": 146287367,
+   "place": "La Calera, Cundinamarca, Colombia",
+   "date": "2011-02-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/382180695/{size}.jpg",
@@ -64,27 +72,81 @@
    "obs": 205172237,
    "place": "Reserva Municipal El Mirador",
    "date": "2023-04-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/486171391/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Moses J. Michelsohn, some rights reserved (CC BY-NC)",
-   "obs": 270342791,
-   "place": "Cundinamarca, CO",
-   "date": "2025-03-22"
   }
  ],
  "wiki": {
   "title": "Black-headed hemispingus",
   "url": "https://en.wikipedia.org/wiki/Black-headed_hemispingus",
-  "revision": 1314116268,
+  "revision": 1379924977,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The black-headed hemispingus (Pseudospingus verticalis) is a species of bird in the family Thraupidae.",
-     "It is found in Colombia, Ecuador, Peru, and Venezuela. Its natural habitat is subtropical or tropical moist montane forests."
+     "The black-headed hemispingus (Pseudospingus verticalis) is a species of bird in the family Thraupidae, the tanagers and allies. It is found in Colombia, Ecuador, Peru, and Venezuela."
+    ]
+   },
+   {
+    "h": "Taxonomy and systematics",
+    "level": 2,
+    "paras": [
+     "The black-headed hemispingus has a complicated taxonomic history. It was formally described in 1840 with the binomial Nemosia verticalis. In 1896 Hans von Berlepsch erected the genus Pseudospingus for this species and the drab hemispingus (P. xanthophthalmus). In 1947 John T. Zimmer merged Pseudospingus into the genus Hemispingus. Based on studies published between 2014 and 2016, taxonomic systems re-split many species from the genus Hemispingus. They resurrected genus Pseudospingus, creating the black-headed hemispingus' current binomial.",
+     "The black-headed hemispingus shares the genus Pseudospingus with the drab hemispingus. It is monotypic."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "The black-headed hemispingus is about 14 cm (5.5 in) long and weighs 12 to 15.7 g (0.42 to 0.55 oz). Adults have a mostly black head with a wide clay-colored central stripe from the forehead to the middle of the crown. Their upperparts and tail are dark gray. Their upperwing coverts are dark gray with faint brown edges. Their flight feathers are dusky with brown edges on the outer ones and dark gray edges on the inner ones. Their underparts are mostly pale gray with a whitish belly and a buff tinge on the undertail coverts. They have a white iris, a thin blackish bill, and blackish legs. Immatures are much like adults but with a black and white throat and mostly whitish underparts with gray sides and flanks."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "The black-headed hemispingus has a disjunct distribution. It is found from extreme southern Táchira in western Venezuela into Colombia along the Eastern Andes to Cundinamarca Department and in most of the lengths of the Central and Western Andes to Ecuador. Its range continues south along the eastern Andean slope through Ecuador and slightly into far northern Peru along the Piura-Cajamarca border to the Marañón River.",
+     "The black-headed hemispingus inhabits humid montane and elfin forest to the tree line and somewhat beyond it in shrubby areas. In Venezuela it is known at elevations between 2,800 and 3,000 m (9,200 and 9,800 ft) and is probably also higher. In Colombia it ranges between 3,000 and 3,600 m (9,800 and 11,800 ft), in Ecuador mostly between 1,800 and 2,700 m (5,900 and 8,900 ft), and in Peru between 2,700 and 2,950 m (8,900 and 9,700 ft)."
+    ]
+   },
+   {
+    "h": "Behavior",
+    "level": 2,
+    "paras": []
+   },
+   {
+    "h": "Movement",
+    "level": 3,
+    "paras": [
+     "The black-headed hemispingus is believed to be a sedentary year-round resident."
+    ]
+   },
+   {
+    "h": "Feeding",
+    "level": 3,
+    "paras": [
+     "The black-headed hemispingus feeds primarily on insects but also includes small berries in its diet. It typically forages in pairs and small groups and regularly joins mixed-species feeding flocks. It feeds mostly in the canopy, even of shrubs, walking and hopping across leaves and branches and gleaning prey from them."
+    ]
+   },
+   {
+    "h": "Breeding",
+    "level": 3,
+    "paras": [
+     "The black-headed hemispingus' breeding season includes September in Colombia. Nothing else is known about the species' breeding biology."
+    ]
+   },
+   {
+    "h": "Vocalization",
+    "level": 3,
+    "paras": [
+     "The black-headed hemispingus' song is \"a burst 5–15 seconds long of squeaky twittering notes mixed with [a] stream of higher-pitched thin seet or steet notes\". Its calls while foraging are a \"high tweet and tiip\"."
+    ]
+   },
+   {
+    "h": "Status",
+    "level": 2,
+    "paras": [
+     "The IUCN has assessed the black-headed hemispingus as being of Least Concern. It has a limited range; its population size is not known and is believed to be decreasing. No immediate threats have been identified. It is known in Venezuela from only a few records. It is considered \"local and uncommon\" in Colombia and \"fairly common\" in Peru. It is more common in southern Ecuador than in the north."
     ]
    }
   ]

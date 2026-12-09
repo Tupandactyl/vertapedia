@@ -1,10 +1,10 @@
 {
  "sci": "Anthus cinnamomeus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 145208,
   "name": "Anthus cinnamomeus",
-  "observations": 3865,
+  "observations": 4043,
   "wikipedia_url": "http://en.wikipedia.org/wiki/African_pipit",
   "common": "African Pipit"
  },
@@ -18,20 +18,20 @@
    "date": "2025-01-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/149486605/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) manatok, some rights reserved (CC BY-NC)",
-   "obs": 90455116,
-   "place": "Oshikoto Region, Namibia",
-   "date": "2011-02-07"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15664479/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Gawie Malan, some rights reserved (CC BY-NC)",
    "obs": 11091777,
    "place": "Addo Elephant National Park",
    "date": "2014-11-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/149486605/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) manatok, some rights reserved (CC BY-NC)",
+   "obs": 90455116,
+   "place": "Oshikoto Region, Namibia",
+   "date": "2011-02-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530186586/{size}.jpg",
@@ -42,14 +42,6 @@
    "date": "2025-01-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/268715698/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) John Gale, some rights reserved (CC BY-NC)",
-   "obs": 155451770,
-   "place": "King Cetshwayo District Municipality, South Africa",
-   "date": "2023-04-14"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245936727/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Doug Macdonald, some rights reserved (CC BY-NC)",
@@ -58,26 +50,34 @@
    "date": "2022-11-17"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/268715698/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) John Gale, some rights reserved (CC BY-NC)",
+   "obs": 155451770,
+   "place": "King Cetshwayo District Municipality, South Africa",
+   "date": "2023-04-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/749596122/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel S., some rights reserved (CC BY-NC)",
+   "obs": 407856867,
+   "place": "Oshikoto, Namibia",
+   "date": "2026-10-12"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/526985904/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) jean hirons, some rights reserved (CC BY-NC)",
    "obs": 292836981,
    "place": "Vukani Loop, Addo, Sarah Baartman District Municipality, South Africa",
    "date": "2025-06-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/487796281/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Peter Hollinger, some rights reserved (CC BY-NC)",
-   "obs": 271192405,
-   "place": "Rra Dinare Private Reserve, Okavango Delta, Botswana",
-   "date": "2025-03-20"
   }
  ],
  "wiki": {
   "title": "African pipit",
   "url": "https://en.wikipedia.org/wiki/African_pipit",
-  "revision": 1349014706,
+  "revision": 1380702934,
   "sections": [
    {
     "h": null,

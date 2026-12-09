@@ -1,10 +1,10 @@
 {
  "sci": "Crithagra leucoptera",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 558625,
   "name": "Crithagra leucoptera",
-  "observations": 132,
+  "observations": 135,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Protea_canary",
   "common": "Protea Canary"
  },
@@ -26,20 +26,20 @@
    "date": "2021-01-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/206277332/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Fiona Hellmann, some rights reserved (CC BY-NC)",
-   "obs": 121865740,
-   "place": " Kunje Guest Farm, Cape Winelands, South Africa",
-   "date": "2022-06-09"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/33836445/{size}.jpg",
    "license": "cc-by-sa",
    "attribution": "(c) Dave U, some rights reserved (CC BY-SA)",
    "obs": 21842658,
    "place": "Eden District Municipality, , WC, ZA",
    "date": "2019-03-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/206277332/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Fiona Hellmann, some rights reserved (CC BY-NC)",
+   "obs": 121865740,
+   "place": " Kunje Guest Farm, Cape Winelands, South Africa",
+   "date": "2022-06-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/267499003/{size}.jpg",
@@ -51,8 +51,8 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/221705969/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Andrea Battisti, some rights reserved (CC BY-NC)",
+   "license": "cc-by",
+   "attribution": "(c) Andrea Battisti, some rights reserved (CC BY)",
    "obs": 130372239,
    "place": "Municipalità distrettuale di West Coast, Sudafrica",
    "date": "2013-09-08"
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Protea canary",
   "url": "https://en.wikipedia.org/wiki/Protea_canary",
-  "revision": 1355101325,
+  "revision": 1385825952,
   "sections": [
    {
     "h": null,

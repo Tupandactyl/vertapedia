@@ -1,10 +1,10 @@
 {
  "sci": "Zeledonia coronata",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 10665,
   "name": "Zeledonia coronata",
-  "observations": 81,
+  "observations": 85,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Wrenthrush",
   "common": "Wrenthrush"
  },
@@ -50,20 +50,20 @@
    "date": "2023-06-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/699899278/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) mattiexoxo, some rights reserved (CC BY-NC)",
-   "obs": 382453082,
-   "place": "Provincia de Cartago, Paraíso, Costa Rica",
-   "date": "2026-06-20"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/399548199/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) floris_heemskerk, some rights reserved (CC BY-NC)",
    "obs": 225371491,
    "place": "San José, Copey, Costa Rica",
    "date": "2024-06-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/699899278/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) mattiexoxo, some rights reserved (CC BY-NC)",
+   "obs": 382453082,
+   "place": "Provincia de Cartago, Paraíso, Costa Rica",
+   "date": "2026-06-20"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/453122238/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Wrenthrush",
   "url": "https://en.wikipedia.org/wiki/Wrenthrush",
-  "revision": 1337994316,
+  "revision": 1386832736,
   "sections": [
    {
     "h": null,
@@ -90,7 +90,7 @@
     "h": "Taxonomy and systematics",
     "level": 2,
     "paras": [
-     "The wrenthrush is the only member of its genus and family. Despite its name, it is neither a wren (Troglodytidae) nor a thrush (Turdidae), and is not closely related to either of those families. Over time it has been treated as related to thrushes and Old World flycatchers (Muscicapidae) and by the late 20th century was placed as a member of the New World warblers (Parulidae). Phylogenetic studies of nuclear and mitochondrial DNA after that date led to reassessment of several genera and in 2017 the wrenthrush was moved to its own family. The exact placement of that family is still not firmly settled, but most taxonomic systems agree that it is closely related to the spindalises (Spindalidae), Cuban warblers (Teretistridae), and several other small Caribbean families, and more distantly related to New World sparrows (Passerellidae) and New World blackbirds (Icteridae). BirdLife International's Handbook of the Birds of the World places it much closer to the New World sparrows and blackbirds than do the others.",
+     "The wrenthrush is the only member of its genus and family. Despite its name, it is neither a wren (Troglodytidae) nor a thrush (Turdidae), and is not closely related to either of those families. Over time it has been treated as related to thrushes and Old World flycatchers (Muscicapidae) and by the late 20th century was placed as a member of the New World warblers (Parulidae). Phylogenetic studies of nuclear and mitochondrial DNA after that date led to reassessment of several genera and in 2017 the wrenthrush was moved to its own family. The exact placement of that family is still not firmly settled, but most taxonomic systems agree that it is closely related to the spindalises (Spindalidae), Cuban warblers (Teretistridae), Greater Antillean tanagers (Phaenicophilidae) and several other small Caribbean families, and more distantly related to New World sparrows (Passerellidae) and New World blackbirds (Icteridae). BirdLife International's Handbook of the Birds of the World places it much closer to the New World sparrows and blackbirds than do the others.",
      "The wrenthrush's genus name commemorates José Castulo Zeledón, a Costa Rican ornithologist. It is monotypic."
     ]
    },
@@ -152,7 +152,7 @@
     "h": "Status",
     "level": 2,
     "paras": [
-     "The IUCN has assessed the wrenthrush as being of Least Concern. It has a small range and its population size is unknown but believed to be stable. No immeditate threats have been identified. \"[H]abitat degradation and destruction could become a concern\" but \"its specialized high-altitude habitat seems not to be presently under threat\"."
+     "The IUCN has assessed the wrenthrush as being of Least Concern. It has a small range and its population size is unknown but believed to be stable. No immediate threats have been identified. \"[H]abitat degradation and destruction could become a concern\" but \"its specialized high-altitude habitat seems not to be presently under threat\"."
     ]
    }
   ]
@@ -163,6 +163,18 @@
    "license": "cc-by-nc",
    "attribution": "(c) Steven Easley, some rights reserved (CC BY-NC), uploaded by Steven Easley",
    "photo": 7661038
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/294579867/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Anthony Batista, some rights reserved (CC BY), uploaded by Anthony Batista",
+   "photo": 294579867
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/391045226/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) David Bishop, some rights reserved (CC BY-NC), uploaded by David Bishop",
+   "photo": 391045226
   }
  ]
 }

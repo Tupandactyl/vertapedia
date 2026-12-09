@@ -1,14 +1,30 @@
 {
  "sci": "Atlapetes leucopterus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 10340,
   "name": "Atlapetes leucopterus",
-  "observations": 356,
+  "observations": 375,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-winged_brush_finch",
   "common": "White-winged Brushfinch"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609332513/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 335420566,
+   "place": "170150 170150, Quito 170150, Ecuador",
+   "date": "2026-01-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/754868936/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Alan Rockefeller, some rights reserved (CC BY)",
+   "obs": 410443981,
+   "place": "Metropolitan District of Quito, Ecuador",
+   "date": "2026-01-31"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/87947425/{size}.jpeg",
    "license": "cc-by-nc",
@@ -18,12 +34,12 @@
    "date": "2016-06-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/121875598/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245780529/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Glenda Pozo, some rights reserved (CC BY-NC)",
-   "obs": 74566827,
-   "place": "Selva Alegre, Ecuador",
-   "date": "2011-08-24"
+   "attribution": "(c) Emily Hjalmarson, some rights reserved (CC BY-NC)",
+   "obs": 143321433,
+   "place": "Wyndham Quito Airport, Ecuador",
+   "date": "2022-10-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/94234700/{size}.jpeg",
@@ -32,22 +48,6 @@
    "obs": 59000219,
    "place": "Bellavista Cloud Forest Reserve & Lodge",
    "date": "2016-02-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/694823192/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Juleseth, some rights reserved (CC BY-NC)",
-   "obs": 379829664,
-   "place": "Nanegalito, Ecuador",
-   "date": "2026-07-09"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/500276752/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Eric van den Berghe, some rights reserved (CC BY-NC)",
-   "obs": 278630046,
-   "place": "maraksacha",
-   "date": "2024-03-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/464695151/{size}.jpg",
@@ -66,18 +66,18 @@
    "date": "2015-11-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245780529/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/121875598/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Emily Hjalmarson, some rights reserved (CC BY-NC)",
-   "obs": 143321433,
-   "place": "Wyndham Quito Airport, Ecuador",
-   "date": "2022-10-03"
+   "attribution": "(c) Glenda Pozo, some rights reserved (CC BY-NC)",
+   "obs": 74566827,
+   "place": "Selva Alegre, Ecuador",
+   "date": "2011-08-24"
   }
  ],
  "wiki": {
   "title": "White-winged brushfinch",
   "url": "https://en.wikipedia.org/wiki/White-winged_brushfinch",
-  "revision": 1356250444,
+  "revision": 1390067021,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Myiothlypis basilica",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 339884,
   "name": "Myiothlypis basilica",
-  "observations": 75,
+  "observations": 76,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Santa_Marta_warbler",
   "common": "Santa Marta Warbler"
  },
@@ -16,6 +16,14 @@
    "obs": 200933135,
    "place": "Santa Marta (Dist. Esp.), CO-MA, CO",
    "date": "2014-11-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/454769846/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) nature_with_krista, some rights reserved (CC BY-NC)",
+   "obs": 253947775,
+   "place": "Santa Marta (Dist. Esp.), CO-MA, CO",
+   "date": "2024-11-20"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/476507163/{size}.jpeg",
@@ -32,14 +40,6 @@
    "obs": 361697248,
    "place": "Santa Marta (Dist. Esp.), CO-MA, CO",
    "date": "2022-03-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/454769846/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) nature_with_krista, some rights reserved (CC BY-NC)",
-   "obs": 253947775,
-   "place": "Santa Marta (Dist. Esp.), CO-MA, CO",
-   "date": "2024-11-20"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/377274756/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Santa Marta warbler",
   "url": "https://en.wikipedia.org/wiki/Santa_Marta_warbler",
-  "revision": 1363832855,
+  "revision": 1380735490,
   "sections": [
    {
     "h": null,

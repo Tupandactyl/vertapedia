@@ -1,10 +1,10 @@
 {
  "sci": "Dryoscopus senegalensis",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 8294,
   "name": "Dryoscopus senegalensis",
-  "observations": 24,
+  "observations": 25,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Red-eyed_puffback",
   "common": "Red-eyed Puffback"
  },
@@ -34,20 +34,20 @@
    "date": "2019-10-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/329000576/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) markusgmeiner, some rights reserved (CC BY-NC)",
-   "obs": 188045721,
-   "place": "Nyong-et-So, Cameroon",
-   "date": "2023-05-22"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/65911492/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Dérozier Violette, some rights reserved (CC BY-NC)",
    "obs": 41544132,
    "place": "Mbomo, République du Congo",
    "date": "2020-04-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/329000576/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) markusgmeiner, some rights reserved (CC BY-NC)",
+   "obs": 188045721,
+   "place": "Nyong-et-So, Cameroon",
+   "date": "2023-05-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629159798/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Red-eyed puffback",
   "url": "https://en.wikipedia.org/wiki/Red-eyed_puffback",
-  "revision": 1346262002,
+  "revision": 1379847753,
   "sections": [
    {
     "h": null,
@@ -90,10 +90,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53790407/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/65911515/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Dérozier Violette, some rights reserved (CC BY-NC), uploaded by Dérozier Violette",
-   "photo": 53790407
+   "attribution": "(c) Dérozier Violette, algunos derechos reservados (CC BY-NC), subido por Dérozier Violette",
+   "photo": 65911515
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/124000394/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nik Borrow, algunos derechos reservados (CC BY-NC), subido por Nik Borrow",
+   "photo": 124000394
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601431970/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) peter maaskant, algunos derechos reservados (CC BY-NC), subido por peter maaskant",
+   "photo": 601431970
   }
  ]
 }

@@ -1,10 +1,10 @@
 {
  "sci": "Diglossa indigotica",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 72813,
   "name": "Diglossa indigotica",
-  "observations": 114,
+  "observations": 117,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Indigo_flowerpiercer",
   "common": "Indigo Flowerpiercer"
  },
@@ -34,12 +34,28 @@
    "date": "2023-06-02"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/753883020/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Richard Carlson, some rights reserved (CC BY-NC)",
+   "obs": 409959795,
+   "place": "SN Miguel Bancos, Pichincha, EC",
+   "date": "2026-10-10"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/202795901/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Edwin Múnera Chavarría, some rights reserved (CC BY-NC)",
    "obs": 119934579,
    "place": "Yarumal, Antioquia, Colombia",
    "date": "2022-05-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/645229899/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Wesley McGee, some rights reserved (CC BY-NC)",
+   "obs": 353653058,
+   "place": "Metropolitan District of Quito, Ecuador",
+   "date": "2026-02-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/202863058/{size}.jpg",
@@ -56,22 +72,6 @@
    "obs": 240661897,
    "place": "Chachagüí, Nariño, Colombia",
    "date": "2024-08-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/464631459/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jeff Chapman, some rights reserved (CC BY-NC)",
-   "obs": 258904987,
-   "place": "Reserva Privada Mashpi, Mashpi 150150, Ecuador",
-   "date": "2025-01-15"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/645229899/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Wesley McGee, some rights reserved (CC BY-NC)",
-   "obs": 353653058,
-   "place": "Metropolitan District of Quito, Ecuador",
-   "date": "2026-02-01"
   }
  ],
  "wiki": {

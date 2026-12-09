@@ -1,14 +1,22 @@
 {
  "sci": "Ramphocelus sanguinolentus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 10054,
   "name": "Ramphocelus sanguinolentus",
-  "observations": 1746,
+  "observations": 1787,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Crimson-collared_tanager",
   "common": "Crimson-collared Tanager"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/751796754/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Pepito Baldeo Jr, some rights reserved (CC BY-NC)",
+   "obs": 408937244,
+   "place": "Heredia Province, Puerto Viejo de Sarapiqui, Costa Rica",
+   "date": "2026-09-02"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/118210245/{size}.jpeg",
    "license": "cc-by-nc",
@@ -26,14 +34,6 @@
    "date": "2026-03-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/154251345/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Carlos Sanchez, some rights reserved (CC BY-NC)",
-   "obs": 93099770,
-   "place": "Cinchona, Provincia de Alajuela, Alajuela, Costa Rica",
-   "date": "2021-03-23"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/663572812/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) guilhermercostasilva, some rights reserved (CC BY-NC)",
@@ -42,12 +42,12 @@
    "date": "2026-02-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12785831/{size}.jpeg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Leticia Jiménez Hernández, some rights reserved (CC BY-SA)",
-   "obs": 9412187,
-   "place": "San Pedro Sochiápam, Oax., México",
-   "date": "2018-01-04"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/154251345/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Carlos Sanchez, some rights reserved (CC BY-NC)",
+   "obs": 93099770,
+   "place": "Cinchona, Provincia de Alajuela, Alajuela, Costa Rica",
+   "date": "2021-03-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253327824/{size}.jpeg",
@@ -66,18 +66,18 @@
    "date": "2022-01-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/667971606/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Luis Trinchan, some rights reserved (CC BY-NC)",
-   "obs": 365843959,
-   "place": "29936 Lacanjá Chansayab, Chis., Mexico",
-   "date": "2026-05-20"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12785831/{size}.jpeg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Leticia Jiménez Hernández, some rights reserved (CC BY-SA)",
+   "obs": 9412187,
+   "place": "San Pedro Sochiápam, Oax., México",
+   "date": "2018-01-04"
   }
  ],
  "wiki": {
   "title": "Crimson-collared tanager",
   "url": "https://en.wikipedia.org/wiki/Crimson-collared_tanager",
-  "revision": 1375070958,
+  "revision": 1379926115,
   "sections": [
    {
     "h": null,

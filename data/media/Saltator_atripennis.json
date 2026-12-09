@@ -1,10 +1,10 @@
 {
  "sci": "Saltator atripennis",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 9858,
   "name": "Saltator atripennis",
-  "observations": 898,
+  "observations": 926,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black-winged_saltator",
   "common": "Black-winged Saltator"
  },
@@ -26,12 +26,36 @@
    "date": "2026-01-27"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/668819625/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Pawel115, some rights reserved (CC BY-NC)",
+   "obs": 366284089,
+   "place": "Pacto Aria Mashpi, Quito, Ecuador",
+   "date": "2026-02-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13663956/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Vásquez-Restrepo, some rights reserved (CC BY-NC)",
+   "obs": 9952254,
+   "place": "Uruta, Giraldo, Antioquia, Colombia",
+   "date": "2018-02-15"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/113284590/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) David Monroy R, some rights reserved (CC BY-NC)",
    "obs": 69768115,
    "place": "El Sutú--Camino Costa Rica, Mistrato, Risaralda, Colombia",
    "date": "2021-01-31"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/201094747/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Santi MD, some rights reserved (CC BY-NC)",
+   "obs": 118984826,
+   "place": "San Rafael, Antioquia, Colombia",
+   "date": "2022-05-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248282481/{size}.jpg",
@@ -48,36 +72,12 @@
    "obs": 145898743,
    "place": "510 vereda Chicoral rural la cumbre, 105394 #1504, Bitaco, La Cumbre, Valle del Cauca, Colombia",
    "date": "2023-01-05"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237310690/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
-   "obs": 138811137,
-   "place": "Anorí, Antioquia, Kolumbien",
-   "date": "2022-08-18"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/242859864/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Alejandro Williams Viveros, some rights reserved (CC BY-NC)",
-   "obs": 141728071,
-   "place": "Circasia, Quindio, Colombia",
-   "date": "2022-07-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/653125160/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Juan Antonio Alonso de Juan, some rights reserved (CC BY-NC)",
-   "obs": 358055802,
-   "place": "El Carbón, Pacho, Cundinamarca, CO",
-   "date": "2026-05-03"
   }
  ],
  "wiki": {
   "title": "Black-winged saltator",
   "url": "https://en.wikipedia.org/wiki/Black-winged_saltator",
-  "revision": 1379380986,
+  "revision": 1385882229,
   "sections": [
    {
     "h": null,
@@ -147,7 +147,7 @@
     "h": "Status",
     "level": 2,
     "paras": [
-     "The IUCN has assessed the black-winged saltator as being of Least Concern. It has an large range; its population size and trend are not known. No immediate threats have been identified. It is \"[f]airly common in suitable habitat in Colombia; uncommon to locally fairly common in Ecuador\"."
+     "The IUCN has assessed the black-winged saltator as being of Least Concern. It has a large range; its population size and trend are not known. No immediate threats have been identified. It is \"[f]airly common in suitable habitat in Colombia; uncommon to locally fairly common in Ecuador\"."
     ]
    }
   ]

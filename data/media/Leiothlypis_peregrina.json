@@ -1,10 +1,10 @@
 {
  "sci": "Leiothlypis peregrina",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 979756,
   "name": "Leiothlypis peregrina",
-  "observations": 28349,
+  "observations": 29751,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Tennessee_warbler",
   "common": "Tennessee Warbler"
  },
@@ -50,14 +50,6 @@
    "date": "2024-05-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/500734581/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) michaelkalisek, some rights reserved (CC BY-NC)",
-   "obs": 278863619,
-   "place": "Colorado County, TX, USA",
-   "date": "2025-05-03"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/34169020/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Carlos Sanchez, some rights reserved (CC BY-NC)",
@@ -72,12 +64,20 @@
    "obs": 64098060,
    "place": "Lockport, LA 70374, USA",
    "date": "2020-11-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/500734581/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) michaelkalisek, some rights reserved (CC BY-NC)",
+   "obs": 278863619,
+   "place": "Colorado County, TX, USA",
+   "date": "2025-05-03"
   }
  ],
  "wiki": {
   "title": "Tennessee warbler",
   "url": "https://en.wikipedia.org/wiki/Tennessee_warbler",
-  "revision": 1342781971,
+  "revision": 1380707480,
   "sections": [
    {
     "h": null,

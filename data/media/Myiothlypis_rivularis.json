@@ -1,10 +1,10 @@
 {
  "sci": "Myiothlypis rivularis",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 145267,
   "name": "Myiothlypis rivularis",
-  "observations": 465,
+  "observations": 503,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Riverbank_warbler",
   "common": "Riverbank Warbler"
  },
@@ -16,6 +16,22 @@
    "obs": 294059909,
    "place": "Iguazú, Misiones, Argentina",
    "date": "2025-06-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465641444/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Marisel Morales, some rights reserved (CC BY-NC)",
+   "obs": 259401854,
+   "place": "Iguazú, Misiones, Argentina",
+   "date": "2023-08-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/618631414/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Daniel Hinckley, some rights reserved (CC BY-SA)",
+   "obs": 340000446,
+   "place": "Pousada Birdwatching Samambaia Azul",
+   "date": "2024-07-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/590139434/{size}.jpg",
@@ -32,22 +48,6 @@
    "obs": 4715295,
    "place": "Roura, Französisch-Guyana",
    "date": "2016-07-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/618631414/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Daniel Hinckley, some rights reserved (CC BY-SA)",
-   "obs": 340000446,
-   "place": "Pousada Birdwatching Samambaia Azul",
-   "date": "2024-07-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465641444/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Marisel Morales, some rights reserved (CC BY-NC)",
-   "obs": 259401854,
-   "place": "Iguazú, Misiones, Argentina",
-   "date": "2023-08-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/621203141/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Riverbank warbler",
   "url": "https://en.wikipedia.org/wiki/Riverbank_warbler",
-  "revision": 1366104484,
+  "revision": 1390067027,
   "sections": [
    {
     "h": null,

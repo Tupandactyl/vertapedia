@@ -1,10 +1,10 @@
 {
  "sci": "Peucaea cassinii",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 73175,
   "name": "Peucaea cassinii",
-  "observations": 2205,
+  "observations": 2241,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Cassin's_sparrow",
   "common": "Cassin's Sparrow"
  },
@@ -42,22 +42,6 @@
    "date": "2022-08-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/479359784/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) dontfencemein, some rights reserved (CC BY-NC)",
-   "obs": 266790782,
-   "place": "Earl Scott Pond",
-   "date": "2025-03-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/644639108/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) dnvarga, some rights reserved (CC BY-NC)",
-   "obs": 353282437,
-   "place": "Canyon Lake, TX, USA",
-   "date": "2026-04-24"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/406008099/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) michaelkalisek, some rights reserved (CC BY-NC)",
@@ -72,12 +56,28 @@
    "obs": 37141336,
    "place": "Bustamante, Nuevo León, Mexico",
    "date": "2019-12-31"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/644639108/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) dnvarga, some rights reserved (CC BY-NC)",
+   "obs": 353282437,
+   "place": "Canyon Lake, TX, USA",
+   "date": "2026-04-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/479359784/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) dontfencemein, some rights reserved (CC BY-NC)",
+   "obs": 266790782,
+   "place": "Earl Scott Pond",
+   "date": "2025-03-24"
   }
  ],
  "wiki": {
   "title": "Cassin's sparrow",
   "url": "https://en.wikipedia.org/wiki/Cassin%27s_sparrow",
-  "revision": 1378674670,
+  "revision": 1380254211,
   "sections": [
    {
     "h": null,

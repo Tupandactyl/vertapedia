@@ -1,10 +1,10 @@
 {
  "sci": "Psarocolius atrovirens",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 10129,
   "name": "Psarocolius atrovirens",
-  "observations": 350,
+  "observations": 379,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Dusky-green_oropendola",
   "common": "Dusky-green Oropendola"
  },
@@ -34,22 +34,6 @@
    "date": "2024-05-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2642278/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Colin Barrows, some rights reserved (CC BY-NC)",
-   "obs": 2372513,
-   "place": "Challabamba, Cusco, Peru",
-   "date": "2015-08-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172679352/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Rob Westerduijn, some rights reserved (CC BY-NC)",
-   "obs": 103205493,
-   "place": "Oxapampa, Peru",
-   "date": "2021-09-17"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/461420294/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) leekelai, some rights reserved (CC BY-NC)",
@@ -58,26 +42,42 @@
    "date": "2023-11-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456144651/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764395546/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) A Lamberts, some rights reserved (CC BY-NC)",
-   "obs": 254637880,
-   "place": "Paucartambo Province, Peru",
-   "date": "2024-11-12"
+   "attribution": "(c) Samantha und Simon, some rights reserved (CC BY-NC)",
+   "obs": 415156134,
+   "place": "Provinz Nor Yungas, Bolivien",
+   "date": "2026-10-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328548674/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/652039211/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) jidean, some rights reserved (CC BY-NC)",
-   "obs": 187818706,
-   "place": "Paucartambo, Perú",
-   "date": "2023-09-29"
+   "attribution": "(c) Uri Wolkowski, some rights reserved (CC BY-NC)",
+   "obs": 357514189,
+   "place": "Urubamba Province, Peru",
+   "date": "2025-08-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/415671936/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nick Moore, some rights reserved (CC BY-NC)",
+   "obs": 233865990,
+   "place": "Satipo Province, Peru",
+   "date": "2024-07-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60616779/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dr. Ryne D. Rutherford, some rights reserved (CC BY-NC)",
+   "obs": 38165833,
+   "place": "Pedro Domingo Murillo Province, Bolivia",
+   "date": "2011-02-06"
   }
  ],
  "wiki": {
   "title": "Dusky-green oropendola",
   "url": "https://en.wikipedia.org/wiki/Dusky-green_oropendola",
-  "revision": 1314274816,
+  "revision": 1389062907,
   "sections": [
    {
     "h": null,
@@ -118,10 +118,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6728444/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/551596284/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Rigoberto Pantoja, some rights reserved (CC BY-NC), uploaded by Rigoberto Pantoja",
-   "photo": 6728444
+   "attribution": "(c) Kenton, some rights reserved (CC BY-NC), uploaded by Kenton",
+   "photo": 551596284
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/719654326/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Alexander Naumov, some rights reserved (CC BY-NC), uploaded by Alexander Naumov",
+   "photo": 719654326
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336676230/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) David F. Belmonte, some rights reserved (CC BY), uploaded by David F. Belmonte",
+   "photo": 336676230
   }
  ]
 }

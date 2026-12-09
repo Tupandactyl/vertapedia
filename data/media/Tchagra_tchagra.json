@@ -1,22 +1,14 @@
 {
  "sci": "Tchagra tchagra",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 8451,
   "name": "Tchagra tchagra",
-  "observations": 387,
+  "observations": 405,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Southern_tchagra",
   "common": "Southern Tchagra"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/126449472/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Marie Delport, some rights reserved (CC BY-NC)",
-   "obs": 77324872,
-   "place": "Colchester, Gqeberha, South Africa",
-   "date": "2021-05-01"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52857727/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 33641133,
    "place": "South Cape DC, South Africa",
    "date": "2019-09-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/126449472/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Marie Delport, some rights reserved (CC BY-NC)",
+   "obs": 77324872,
+   "place": "Colchester, Gqeberha, South Africa",
+   "date": "2021-05-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/396863089/{size}.jpg",
@@ -66,12 +66,12 @@
    "date": "2021-09-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15392466/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351266590/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Marion Maclean, some rights reserved (CC BY-NC)",
-   "obs": 10945425,
-   "place": "Cape Winelands, ZA-WC, ZA",
-   "date": "2014-03-06"
+   "attribution": "(c) Gigi Laidler, some rights reserved (CC BY-NC)",
+   "obs": 199207997,
+   "place": "Haarwegskloof Nature Reserve",
+   "date": "2024-01-29"
   }
  ],
  "wiki": {
@@ -113,6 +113,18 @@
    "license": "cc-by-nc",
    "attribution": "(c) suemarsden, some rights reserved (CC BY-NC), uploaded by suemarsden",
    "photo": 15793102
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/171057931/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) jandutoit, some rights reserved (CC BY-NC)",
+   "photo": 171057931
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15675954/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Michael McSweeney, some rights reserved (CC BY-NC), uploaded by Michael McSweeney",
+   "photo": 15675954
   }
  ]
 }

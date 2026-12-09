@@ -1,10 +1,10 @@
 {
  "sci": "Tangara nigroviridis",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 9576,
   "name": "Tangara nigroviridis",
-  "observations": 985,
+  "observations": 1023,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Beryl-spangled_tanager",
   "common": "Beryl-spangled Tanager"
  },
@@ -34,14 +34,6 @@
    "date": "2024-05-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6362982/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Bioexploradores Farallones, some rights reserved (CC BY-NC)",
-   "obs": 5162544,
-   "place": "Cd Bolívar, Antioquia, Colombia",
-   "date": "2016-03-18"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335211287/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) cjmatheson, some rights reserved (CC BY-NC)",
@@ -50,12 +42,12 @@
    "date": "2023-07-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6134007/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6362982/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Aaron Hulsey, some rights reserved (CC BY-NC)",
-   "obs": 5014656,
-   "place": "Reserva Ecologica Rio Blanco, Manizales - Caldas, Colombia",
-   "date": "2017-01-07"
+   "attribution": "(c) Bioexploradores Farallones, some rights reserved (CC BY-NC)",
+   "obs": 5162544,
+   "place": "Cd Bolívar, Antioquia, Colombia",
+   "date": "2016-03-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/676935958/{size}.jpg",
@@ -66,12 +58,20 @@
    "date": "2026-06-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32399036/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6134007/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Alejandro Cardona, some rights reserved (CC BY-NC)",
-   "obs": 20980635,
-   "place": "Pensilvania, Caldas, Colombia",
-   "date": "2019-03-03"
+   "attribution": "(c) Aaron Hulsey, some rights reserved (CC BY-NC)",
+   "obs": 5014656,
+   "place": "Reserva Ecologica Rio Blanco, Manizales - Caldas, Colombia",
+   "date": "2017-01-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/201208257/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Alejandro Lopez, some rights reserved (CC BY-NC-SA)",
+   "obs": 119048050,
+   "place": "Reserva Natural Cuzcungos, Supatá, Cundinamarca, Colombia",
+   "date": "2022-05-21"
   }
  ],
  "wiki": {

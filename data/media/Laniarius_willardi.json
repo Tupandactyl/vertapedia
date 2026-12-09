@@ -1,10 +1,10 @@
 {
  "sci": "Laniarius willardi",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 144722,
   "name": "Laniarius willardi",
-  "observations": 11,
+  "observations": 12,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Willard's_sooty_boubou",
   "common": "Willard's Sooty Boubou"
  },
@@ -34,20 +34,20 @@
    "date": "2019-07-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/633646532/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Alexander Yates, some rights reserved (CC BY)",
-   "obs": 347516320,
-   "place": "NR10, Nyamasheke, RW",
-   "date": "2012-12-24"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/230671189/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
    "obs": 135259480,
    "place": "Kanungu, Uganda",
    "date": "2022-07-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/633646532/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Alexander Yates, some rights reserved (CC BY)",
+   "obs": 347516320,
+   "place": "NR10, Nyamasheke, RW",
+   "date": "2012-12-24"
   }
  ],
  "wiki": {
@@ -77,7 +77,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/47716772/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Nik Borrow, osa oikeuksista pidätetään (CC BY-NC), lähettänyt Nik Borrow",
+   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC), uploaded by Nik Borrow",
    "photo": 47716772
   }
  ]

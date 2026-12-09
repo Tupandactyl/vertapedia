@@ -1,22 +1,14 @@
 {
  "sci": "Crithagra mozambica",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 558601,
   "name": "Crithagra mozambica",
-  "observations": 5994,
+  "observations": 6266,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Yellow-fronted_canary",
   "common": "Yellow-fronted Canary"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/738518717/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ryan Tippett, some rights reserved (CC BY-NC)",
-   "obs": 402307268,
-   "place": "uMkhanyakude District Municipality, South Africa",
-   "date": "2010-12-03"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/614380494/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 337907564,
    "place": "Hawaii County, HI, USA",
    "date": "2026-01-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/738518717/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ryan Tippett, some rights reserved (CC BY-NC)",
+   "obs": 402307268,
+   "place": "uMkhanyakude District Municipality, South Africa",
+   "date": "2010-12-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/143988352/{size}.jpeg",
@@ -42,6 +42,14 @@
    "date": "2021-10-05"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13577501/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Peter Vos, some rights reserved (CC BY-NC)",
+   "obs": 9902243,
+   "place": "Umdoni Forest, Pennington",
+   "date": "2018-02-16"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/266918220/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) adri13114, some rights reserved (CC BY-NC)",
@@ -58,14 +66,6 @@
    "date": "2022-02-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13577501/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Peter Vos, some rights reserved (CC BY-NC)",
-   "obs": 9902243,
-   "place": "Umdoni Forest, Pennington",
-   "date": "2018-02-16"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/369557404/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) mateweindarlo, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Yellow-fronted canary",
   "url": "https://en.wikipedia.org/wiki/Yellow-fronted_canary",
-  "revision": 1355103530,
+  "revision": 1380565044,
   "sections": [
    {
     "h": null,

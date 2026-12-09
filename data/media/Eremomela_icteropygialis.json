@@ -1,10 +1,10 @@
 {
  "sci": "Eremomela icteropygialis",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 204508,
   "name": "Eremomela icteropygialis",
-  "observations": 509,
+  "observations": 543,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Yellow-bellied_eremomela",
   "common": "Yellow-bellied Eremomela"
  },
@@ -34,6 +34,14 @@
    "date": "2024-10-19"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/755682676/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) cmmteixeira, some rights reserved (CC BY-NC)",
+   "obs": 410854487,
+   "place": "JWRW+9Q Khorixas, Namibia",
+   "date": "2026-07-01"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/520677995/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Marie Delport, some rights reserved (CC BY-NC)",
@@ -42,42 +50,34 @@
    "date": "2024-08-09"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/197188795/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) koenbetjes, some rights reserved (CC BY-NC)",
+   "obs": 116797827,
+   "place": "Mugumoini, Nairobi, Kenia",
+   "date": "2022-04-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/610143512/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Diego Rubolini, some rights reserved (CC BY)",
+   "obs": 335819897,
+   "place": "Municipalità locale di Emthanjeni, Sudafrica",
+   "date": "2026-01-23"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/433541486/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Frédéric Bacuez, some rights reserved (CC BY-NC)",
    "obs": 243153970,
    "place": "Dagana, Sénégal",
    "date": "2023-03-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347610686/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ricardo Rodero Henández, some rights reserved (CC BY-NC)",
-   "obs": 197374028,
-   "place": "Departamento de Kébémer, Senegal",
-   "date": "2024-01-08"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/520182798/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) jandutoit, some rights reserved (CC BY-NC)",
-   "obs": 289220557,
-   "place": "Central Karoo District Municipality, South Africa",
-   "date": "2011-04-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/106486546/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nico Vromant, some rights reserved (CC BY-NC)",
-   "obs": 66101192,
-   "place": "Lusaka National Park",
-   "date": "2020-10-10"
   }
  ],
  "wiki": {
   "title": "Yellow-bellied eremomela",
   "url": "https://en.wikipedia.org/wiki/Yellow-bellied_eremomela",
-  "revision": 1315357373,
+  "revision": 1379909151,
   "sections": [
    {
     "h": null,
@@ -115,22 +115,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/178562501/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/755682731/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Alex R, some rights reserved (CC BY-NC), uploaded by Alex R",
-   "photo": 178562501
+   "attribution": "(c) cmmteixeira, some rights reserved (CC BY-NC), uploaded by cmmteixeira",
+   "photo": 755682731
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341789/{size}.JPG",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/755682676/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Carmelo López Abad, some rights reserved (CC BY-NC), uploaded by Carmelo López Abad",
-   "photo": 341789
+   "attribution": "(c) cmmteixeira, some rights reserved (CC BY-NC), uploaded by cmmteixeira",
+   "photo": 755682676
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/22739932/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/256809468/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Bird Explorers, some rights reserved (CC BY-NC), uploaded by Bird Explorers",
-   "photo": 22739932
+   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC), uploaded by Nik Borrow",
+   "photo": 256809468
   }
  ]
 }

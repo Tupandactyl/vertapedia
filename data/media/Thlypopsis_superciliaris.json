@@ -1,10 +1,10 @@
 {
  "sci": "Thlypopsis superciliaris",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 558558,
   "name": "Thlypopsis superciliaris",
-  "observations": 518,
+  "observations": 539,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Superciliaried_hemispingus",
   "common": "Superciliaried Hemispingus"
  },
@@ -26,6 +26,22 @@
    "date": "2020-10-25"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/640349361/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Eskildsen, some rights reserved (CC BY-NC)",
+   "obs": 350934561,
+   "place": "Quijos, Ecuador",
+   "date": "2026-03-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/214522982/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Zac Peterson, some rights reserved (CC BY)",
+   "obs": 126436418,
+   "place": "Villamaría, Caldas, Colombia",
+   "date": "2022-05-29"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/313725928/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) agujaceratops, some rights reserved (CC BY)",
@@ -34,28 +50,12 @@
    "date": "2023-08-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/141776117/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/277333731/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) David Rankin, some rights reserved (CC BY-NC)",
-   "obs": 86097547,
-   "place": "Cuenca, Ecuador",
-   "date": "2019-07-09"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/547427188/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Juan Camilo Muñoz, some rights reserved (CC BY-NC)",
-   "obs": 303706463,
-   "place": "Cota, Cundinamarca, Colombia",
-   "date": "2025-08-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/207326618/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) clicque, some rights reserved (CC BY-NC)",
-   "obs": 122451404,
-   "place": "Paucartambo, Peru",
-   "date": "2022-05-31"
+   "attribution": "(c) Omar Miranda B., some rights reserved (CC BY-NC)",
+   "obs": 160495453,
+   "place": "Nor Yungas, Bolivia",
+   "date": "2023-04-30"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/181595414/{size}.jpeg",
@@ -66,52 +66,109 @@
    "date": "2022-02-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/214522982/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/141776117/{size}.jpeg",
    "license": "cc-by",
-   "attribution": "(c) Zac Peterson, some rights reserved (CC BY)",
-   "obs": 126436418,
-   "place": "Villamaría, Caldas, Colombia",
-   "date": "2022-05-29"
+   "attribution": "(c) David Rankin, some rights reserved (CC BY)",
+   "obs": 86097547,
+   "place": "Cuenca, Ecuador",
+   "date": "2019-07-09"
   }
  ],
  "wiki": {
   "title": "Superciliaried hemispingus",
   "url": "https://en.wikipedia.org/wiki/Superciliaried_hemispingus",
-  "revision": 1362944071,
+  "revision": 1383369653,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The superciliaried hemispingus (Thlypopsis superciliaris) is a species of bird in the family Thraupidae. It is found in Bolivia, Colombia, Ecuador, Peru, and Venezuela. Its natural habitats are subtropical or tropical moist montane forests and degraded former forest."
+     "The superciliaried hemispingus (Thlypopsis superciliaris) is a species of bird in the family Thraupidae, the tanagers and allies. It is found in Bolivia, Colombia, Ecuador, Peru, and Venezuela."
     ]
    },
    {
-    "h": "Taxonomy",
+    "h": "Taxonomy and systematics",
     "level": 2,
     "paras": [
-     "The superciliaried hemispingus was formally described as Arremon superciliaris by the French ornithologist Frédéric de Lafresnaye in 1840. Lafresnaye described the species based on a specimen from \"Santa Fe de Bogota\", which is current-day Bogotá, Colombia. The specific epithet is derived from the Latin word meaning \"eyebrowed\". The superciliaried hemispingus has seven recognised subspecies in four subspecies groups. The irregular and non-clinal variation in morphological features such as the color of the underparts and supercilium suggests that several of these subspecies may be better treated as separate species.",
-     "T. s. chrysophrys (Sclater & Salvin, 1875): Found in the Andes of western Venezuela.",
-     "T. s. superciliaris (de Lafresnaye, 1840): The nominate subspecies, it is found in the Andes of Colombia in Santander, Boyacá, and Cundinamarca.",
-     "T. s. nigrifrons (Lawrence, 1875): Native to Ecuador and Colombia's Central Andes.",
-     "T. s. maculifrons (Zimmer, 1947): Found on the western versant of the Andes from northern Peru north to southern Ecuador.",
-     "T. s. insignis (Zimmer, 1947): Native to the eastern versant of the Peruvian Andes from Junín to Amazonas.",
-     "T. s. leucogastra (Taczanowski, 1874): Native to the eastern versant of the Andes in Junín.",
-     "T. s. urubambae (Zimmer, 1947): Found on the eastern versant of the Andes from central Bolivia north to Cusco in Peru."
+     "The superciliaried hemispingus has a somewhat complicated taxonomic history. It was formally described by the French ornithologist Frédéric de Lafresnaye in 1840 with the binomial Arremon superciliaris. Lafresnaye described the species based on a specimen from \"Santa Fe de Bogota\", which is current-day Bogotá, Colombia. The specific epithet superciliaris is derived from the Modern Latin and means \"eyebrowed\". By 1938 the species had been reassigned to the genus Hemispingus in its current family Thraupidae and acquired a second subspecies. By 1970 it had acquired its current seven subspecies. Based largely on a 2016 publication, taxonomic systems transferred H. superciliaris to its present genus Thlypopsis.",
+     "The seven subspecies of the superciliaried hemispingus are:",
+     "T. s. chrysophrys (Sclater, PL & Salvin, 1875)",
+     "T. s. superciliaris (Lafresnaye, 1840)",
+     "T. s. nigrifrons (Lawrence, 1875)",
+     "T. s. maculifrons (Zimmer, JT, 1947)",
+     "T. s. insignis (Zimmer, 1947)",
+     "T. s. leucogastra (Taczanowski, 1874)",
+     "T. s. urubambae (Zimmer, 1947)",
+     "Plumage differences among the subspecies suggests \"that more than one species is involved\". However, their vocalizations are very similar. The Clements taxonomy recognizes differences within the species by grouping T. s. superciliaris,  T. s. nigrifrons, and T. s. maculifrons as the \"superciliaried hemispingus (superciliaried)\" and grouping T. s. insignis and T. s. leucogastra as the \"superciliaried hemispingus (white-bellied)\". It calls T. s. chrysophrys the \"superciliaried hemispingus (yellow-browed)\" and T. s. urubambae the \"superciliaried hemispingus (urubambae)."
     ]
    },
    {
     "h": "Description",
     "level": 2,
     "paras": [
-     "The superciliaried hemispingus is, on average, 13–14 cm (5.1–5.5 in) long and weighs 11–17 g (0.4–0.6 oz)."
+     "The superciliaried hemispingus is 13 to 14 cm (5.1 to 5.5 in) long and weighs 11 to 17 g (0.39 to 0.60 oz). The sexes have the same plumage. Adults of the nominate subspecies T. s. superciliaris have a dusky forecrown and cheek, an olive-green mid- and hindcrown, and the long thin white supercilium which gives the species its English name. Their nape, upperparts, upperwing coverts, and tail are olive-green. Their primary coverts are blackish. Their flight feathers are blackish with olive-yellow edges on the outer primaries and olive-green edges on the inner ones. Their throat and underparts are bright yellow with an olive tinge on the flanks. All subspecies have a reddish brown iris, a small slender gray bill, and dark gray legs.",
+     "The other subspecies of the superciliaried hemispingus differ from the nominate and each other thus:",
+     "T. s. chrysophrys: olive forecrown, yellow supercilium, and duller cheek than nominate",
+     "T. s. nigrifrons: duskier forecrown and cheek than nominate",
+     "T. s. maculifrons: pale grayish olive forecrown and cheek",
+     "T. s. leucogastra: gray crown, cheek, and upperparts; white supercilium; mostly whitish underparts with dusky mottling on sides of throat, deep gray tinge on breast, and buff tinge on undertail coverts",
+     "T. s. insignis: much like leucogastra but overall paler with faint yellow tinge on undertail coverts",
+     "T. s. urubambae: blackish forecrown, traces of yellow at rear of supercilium, and slightly paler underparts than nominate"
     ]
    },
    {
     "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "The superciliaried hemispingus is native to most of the Andes from Venezuela south through Colombia, Ecuador, and Peru to Bolivia, being absent only from the western versant of the Colombian Andes. It is a denizen of moist forests, woodland edges, and secondary forests, typically at elevations of 1,900–3,350 m (6,230–10,990 ft). In Peru and Ecuador, it is known from elevations as high as 3,450 m (11,320 ft) and 3,700 m (12,100 ft), respectively."
+     "The superciliaried hemispingus has a disjunct distribution. The subspecies are found thus:",
+     "T. s. chrysophrys: Venezuelan Andes from Trujillo south to northern Táchira and perhaps beyond",
+     "T. s. superciliaris: Colombia's Eastern Andes, on the eastern slope of Boyacá and Cundinamarca departments and western slope of Santander, Boyacá, and Cundinamarca departments",
+     "T. s. nigrifrons: Colombia's Central Andes on both slopes from Antioquia Department south to Nariño Department and continuing into Ecuador on the western slope to southern Los Rios and Bolívar provinces and on the eastern slope to western Morona-Santiago Province",
+     "T. s. maculifrons: from Azuay Province in southern Ecuador south into northern Peru to the Marañón River in southern Cajamarca Department",
+     "T. s. insignis: eastern slope of Peruvian Andes from Amazonas Department south to Junín Department",
+     "T. s. leucogastra: eastern slope of Peruvian Andes in Junín",
+     "T. s. urubambae: eastern Andean slope from near Vilcabamba in southern Peru's Cuzco Department south into Bolivia to Cochabamba Department",
+     "The superciliated hemispingus primarily inhabits the canopy and edges of humid forest; it also occurs in secondary forest, alder (Alnus) stands in landslide scars, and from Ecuador south locally in mature Polylepis woodlands. In Venezuela it ranges in elevation between 1,900 and 3,600 m (6,200 and 11,800 ft) but is mostly found between 2,100 and 3,200 m (6,900 and 10,500 ft). It ranges between 2,200 and 3,400 m (7,200 and 11,200 ft) in Colombia and mostly between 2,400 and 3,200 m (7,900 and 10,500 ft) in Ecuador. In Peru's northwest it is found between 2,200 and 2,900 m (7,200 and 9,500 ft) and on the eastern Andean slope between 2,200 and 3,450 m (7,200 and 11,300 ft)."
+    ]
+   },
+   {
+    "h": "Behavior",
+    "level": 2,
+    "paras": []
+   },
+   {
+    "h": "Movement",
+    "level": 3,
+    "paras": [
+     "The superciliated hemispingus is a year-round resident throughout its range."
+    ]
+   },
+   {
+    "h": "Feeding",
+    "level": 3,
+    "paras": [
+     "The superciliated hemispingus primarily feeds on arthropods but also probably includes small berries and seeds in its diet. It typically forages in pairs and groups of up to about 20 of its species and almost always as part of a mixed-species feeding flock. It takes most prey by gleaning from foliage, occasionally reaching or hanging upside down to capture it. It forages in the canopy throughout the forest and down to the understory at its edges."
+    ]
+   },
+   {
+    "h": "Breeding",
+    "level": 3,
+    "paras": [
+     "The superciliated hemispingus' breeding season in Colombia's Central Andes appears to span at least February to July. Nothing else is known about the species' breeding biology."
+    ]
+   },
+   {
+    "h": "Vocalization",
+    "level": 3,
+    "paras": [
+     "One description of the superciliated hemispingus' song is \"an accelerating and rather loud series of jumbled notes, sometimes given by several birds at once\". Its call is \"a harsh chatter whose pitch often drops in [the] middle, then recovers\". Its song is also described as \"a rapid, dry, chippering chatter\" and a call as \"a high ti\"."
+    ]
+   },
+   {
+    "h": "Status",
+    "level": 2,
+    "paras": [
+     "The IUCN has assessed the superciliated hemispingus as being of Least Concern. It has an extremely large range; its population size is not known and is believed to be decreasing. No immediate threats have been identified. It is considered fairly common to common in Venezuela and fairly common in Colombia and Peru. \"Increasing human colonization and wood-cutting at high elevations an ongoing concern, but this species should be able to survive in various older-age stages of second growth and forested borders.\""
     ]
    }
   ]

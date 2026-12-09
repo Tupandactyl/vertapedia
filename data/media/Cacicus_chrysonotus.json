@@ -1,10 +1,10 @@
 {
  "sci": "Cacicus chrysonotus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 10364,
   "name": "Cacicus chrysonotus",
-  "observations": 581,
+  "observations": 618,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Mountain_cacique",
   "common": "Mountain Cacique"
  },
@@ -32,14 +32,6 @@
    "obs": 117017996,
    "place": "La Casa del Arbol",
    "date": "2022-05-08"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568601679/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Bud Lensing, some rights reserved (CC BY-NC)",
-   "obs": 314798524,
-   "place": "Quijos, Ecuador",
-   "date": "2025-09-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/448665282/{size}.jpg",
@@ -72,12 +64,20 @@
    "obs": 392429148,
    "place": "Archidona Canton, Ecuador",
    "date": "2025-12-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/104842739/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+   "obs": 65164845,
+   "place": "Quijos, Ecuador",
+   "date": "2019-09-05"
   }
  ],
  "wiki": {
   "title": "Mountain cacique",
   "url": "https://en.wikipedia.org/wiki/Mountain_cacique",
-  "revision": 1360618620,
+  "revision": 1385820702,
   "sections": [
    {
     "h": null,

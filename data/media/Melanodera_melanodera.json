@@ -1,10 +1,10 @@
 {
  "sci": "Melanodera melanodera",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 10123,
   "name": "Melanodera melanodera",
-  "observations": 180,
+  "observations": 225,
   "wikipedia_url": "https://en.wikipedia.org/wiki/White-bridled_finch",
   "common": "White-bridled Finch"
  },
@@ -26,20 +26,12 @@
    "date": "2026-01-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248854444/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Tristan Jobin, some rights reserved (CC BY)",
-   "obs": 144929725,
-   "place": "Falkland Islands",
-   "date": "2022-11-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/235730394/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 137968671,
-   "place": "Isla de los Leones Marinos, FIQQ 1ZZ, Islas Malvinas (Falkland Islands)",
-   "date": "2006-02-22"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/742706057/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Benny Cottele, some rights reserved (CC BY-NC)",
+   "obs": 404430847,
+   "place": "MFVM+G3 Carcass, Falklandeilanden (Islas Malvinas)",
+   "date": "2019-11-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462221493/{size}.jpeg",
@@ -50,20 +42,28 @@
    "date": "2024-12-24"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/235730394/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 137968671,
+   "place": "Isla de los Leones Marinos, FIQQ 1ZZ, Islas Malvinas (Falkland Islands)",
+   "date": "2006-02-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248854444/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Tristan Jobin, some rights reserved (CC BY)",
+   "obs": 144929725,
+   "place": "Falkland Islands",
+   "date": "2022-11-11"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/590877465/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) cwlonie6626, some rights reserved (CC BY-NC)",
    "obs": 326267056,
    "place": "Falkland Islands, FK",
    "date": "2025-11-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/447747644/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 250363981,
-   "place": "Carcass Island, FIQQ 1ZZ, Falkland Islands (Islas Malvinas)",
-   "date": "2024-11-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/473178268/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "White-bridled finch",
   "url": "https://en.wikipedia.org/wiki/White-bridled_finch",
-  "revision": 1315317565,
+  "revision": 1385814081,
   "sections": [
    {
     "h": null,

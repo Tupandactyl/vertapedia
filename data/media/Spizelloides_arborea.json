@@ -1,10 +1,10 @@
 {
  "sci": "Spizelloides arborea",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 474210,
   "name": "Spizelloides arborea",
-  "observations": 30608,
+  "observations": 31528,
   "wikipedia_url": "http://en.wikipedia.org/wiki/American_tree_sparrow",
   "common": "American Tree Sparrow"
  },
@@ -58,26 +58,26 @@
    "date": "2022-12-11"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/755062981/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 410538106,
+   "place": "Nicolet Dr, Green Bay, WI, US",
+   "date": "2026-10-24"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/488039951/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) mhalsted, some rights reserved (CC BY-NC)",
    "obs": 271354371,
    "place": "Lennox and Addington County, ON, Canada",
    "date": "2025-04-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/178052169/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Joanne Muis Redwood, some rights reserved (CC BY-NC)",
-   "obs": 106038467,
-   "place": "Flamborough, Hamilton, ON, Canada",
-   "date": "2022-02-02"
   }
  ],
  "wiki": {
   "title": "American tree sparrow",
   "url": "https://en.wikipedia.org/wiki/American_tree_sparrow",
-  "revision": 1337811619,
+  "revision": 1382321689,
   "sections": [
    {
     "h": null,
@@ -122,7 +122,7 @@
     "h": "Nesting and breeding",
     "level": 3,
     "paras": [
-     "American Tree Sparrows typically nest on or near the ground. The nest is composed of fine grasses, feathers, mosses, twigs and strips of bark.",
+     "American Tree Sparrows typically nest on or near the ground. The nest is composed of fine grasses, feathers, mosses, twigs, and strips of bark.",
      "Despite laying one egg per day over a week, the hatching of the chicks is synchronized to within a few hours of each other. Because of this, all the chicks fledge and forage together. Breeding pairs do not stay together after the season."
     ]
    },
@@ -130,7 +130,7 @@
     "h": "Call",
     "level": 3,
     "paras": [
-     "This bird's song is a sweet high warble descending in pitch and becoming buzzy near the finish."
+     "This bird's song is a high warble descending in pitch and becoming buzzy near the finish."
     ]
    }
   ]

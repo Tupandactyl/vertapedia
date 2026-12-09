@@ -1,10 +1,10 @@
 {
  "sci": "Spinus atratus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 145319,
   "name": "Spinus atratus",
-  "observations": 953,
+  "observations": 995,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Black_siskin",
   "common": "Black Siskin"
  },
@@ -42,14 +42,6 @@
    "date": "2024-10-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/37635931/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Boris Roger Fernandez Astro, some rights reserved (CC BY-NC)",
-   "obs": 24340397,
-   "place": "Pedro Domingo Murillo, BO-LP, BO",
-   "date": "2019-04-29"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/317519945/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Diane Bricmont, some rights reserved (CC BY-NC)",
@@ -58,26 +50,34 @@
    "date": "2023-01-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/83530636/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1563497/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Dany Sloan, some rights reserved (CC BY-NC)",
-   "obs": 52541557,
-   "place": "La Convención Province, Peru",
-   "date": "2018-11-23"
+   "attribution": "(c) morenopablo, some rights reserved (CC BY-NC)",
+   "obs": 1241681,
+   "place": "Reserva natural provincial Manzano historico",
+   "date": "2015-01-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/204005420/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/37635931/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) grizzlymarmot, some rights reserved (CC BY-NC)",
-   "obs": 120606683,
-   "place": "Lago Titicaca, Puno, Peru",
-   "date": "2022-04-29"
+   "attribution": "(c) Boris Roger Fernandez Astro, some rights reserved (CC BY-NC)",
+   "obs": 24340397,
+   "place": "Pedro Domingo Murillo, BO-LP, BO",
+   "date": "2019-04-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/56445593/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Luca Boscain, some rights reserved (CC BY-NC)",
+   "obs": 35770981,
+   "place": "Yumani, Bolivia",
+   "date": "2019-10-23"
   }
  ],
  "wiki": {
   "title": "Black siskin",
   "url": "https://en.wikipedia.org/wiki/Black_siskin",
-  "revision": 1347137112,
+  "revision": 1389061909,
   "sections": [
    {
     "h": null,
@@ -152,22 +152,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/224976745/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved, uploaded by Hugo Hulsberg",
-   "photo": 224976745
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/224976230/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved, uploaded by Hugo Hulsberg",
-   "photo": 224976230
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/122292592/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/716892140/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) María Belén Dri, some rights reserved (CC BY-NC), uploaded by María Belén Dri",
-   "photo": 122292592
+   "attribution": "(c) Gabriel Delasala, some rights reserved (CC BY-NC), uploaded by Gabriel Delasala",
+   "photo": 716892140
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/357803113/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) David Samata Flores, some rights reserved (CC BY-NC), uploaded by David Samata Flores",
+   "photo": 357803113
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1563497/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) morenopablo, some rights reserved (CC BY-NC)",
+   "photo": 1563497
   }
  ]
 }

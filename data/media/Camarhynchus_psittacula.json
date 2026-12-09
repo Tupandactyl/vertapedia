@@ -1,10 +1,10 @@
 {
  "sci": "Camarhynchus psittacula",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 9471,
   "name": "Camarhynchus psittacula",
-  "observations": 43,
+  "observations": 45,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Large_tree_finch",
   "common": "Large Tree-Finch"
  },
@@ -34,20 +34,20 @@
    "date": "2020-01-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12790271/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Julien Renoult, some rights reserved (CC BY)",
-   "obs": 9415135,
-   "place": "Santa Cruz, Parque Nacional Galápagos, EC-GA, EC",
-   "date": "2017-03-27"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/443958695/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) melanie_torres08, some rights reserved (CC BY-NC)",
    "obs": 248464260,
    "place": null,
    "date": "2024-10-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12790271/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Julien Renoult, some rights reserved (CC BY)",
+   "obs": 9415135,
+   "place": "Santa Cruz, Parque Nacional Galápagos, EC-GA, EC",
+   "date": "2017-03-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/745473932/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Large tree finch",
   "url": "https://en.wikipedia.org/wiki/Large_tree_finch",
-  "revision": 1355307268,
+  "revision": 1379734183,
   "sections": [
    {
     "h": null,

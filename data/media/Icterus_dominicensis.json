@@ -1,14 +1,22 @@
 {
  "sci": "Icterus dominicensis",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 9326,
   "name": "Icterus dominicensis",
-  "observations": 97,
+  "observations": 99,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Hispaniolan_oriole",
   "common": "Hispaniolan Oriole"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/419782662/{size}.png",
+   "license": "cc-by-nc",
+   "attribution": "(c) Pedro Genaro Rodriguez, some rights reserved (CC BY-NC)",
+   "obs": 235993876,
+   "place": "Miramar, 84000 Pedernales, Dominican Republic",
+   "date": "2019-11-07"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/475291772/{size}.jpg",
    "license": "cc-by",
@@ -32,14 +40,6 @@
    "obs": 223586574,
    "place": "Duverge, República Dominicana",
    "date": "2024-06-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/419782662/{size}.png",
-   "license": "cc-by-nc",
-   "attribution": "(c) Pedro Genaro Rodriguez, some rights reserved (CC BY-NC)",
-   "obs": 235993876,
-   "place": "Miramar, 84000 Pedernales, Dominican Republic",
-   "date": "2019-11-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/466961149/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Hispaniolan oriole",
   "url": "https://en.wikipedia.org/wiki/Hispaniolan_oriole",
-  "revision": 1348814776,
+  "revision": 1387261792,
   "sections": [
    {
     "h": null,

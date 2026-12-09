@@ -1,14 +1,22 @@
 {
  "sci": "Spinus dominicensis",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 145307,
   "name": "Spinus dominicensis",
-  "observations": 78,
+  "observations": 80,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Antillean_siskin",
   "common": "Antillean Siskin"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/749989226/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) R Grullón Feria, some rights reserved (CC BY)",
+   "obs": 408049267,
+   "place": "Bonao, República Dominicana",
+   "date": "2026-10-11"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/453301970/{size}.png",
    "license": "cc-by-nc",
@@ -64,14 +72,6 @@
    "obs": 264681820,
    "place": "Duverge, Dominican Republic",
    "date": "2025-03-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/199268010/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) abcdefgewing, some rights reserved (CC BY-NC)",
-   "obs": 117965398,
-   "place": "Pedernales, Dominican Republic",
-   "date": "2022-03-18"
   }
  ],
  "wiki": {

@@ -1,10 +1,10 @@
 {
  "sci": "Basileuterus melanotis",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 518302,
   "name": "Basileuterus melanotis",
-  "observations": 534,
+  "observations": 552,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black-eared_warbler",
   "common": "Costa Rican Warbler"
  },
@@ -26,14 +26,6 @@
    "date": "2019-05-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/197261525/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Attila Oláh, some rights reserved (CC BY)",
-   "obs": 116839940,
-   "place": "Puntarenas Province, Monteverde, Costa Rica",
-   "date": "2022-04-19"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335312845/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) cjmatheson, some rights reserved (CC BY-NC)",
@@ -42,12 +34,12 @@
    "date": "2023-01-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/289210694/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/197261525/{size}.jpg",
    "license": "cc-by",
-   "attribution": "(c) Rajan Rao, some rights reserved (CC BY)",
-   "obs": 166981472,
+   "attribution": "(c) Attila Oláh, some rights reserved (CC BY)",
+   "obs": 116839940,
    "place": "Puntarenas Province, Monteverde, Costa Rica",
-   "date": "2023-04-13"
+   "date": "2022-04-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598509873/{size}.jpg",
@@ -58,12 +50,12 @@
    "date": "2025-11-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/70578547/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/289210694/{size}.jpg",
    "license": "cc-by",
-   "attribution": "(c) Roland Godon, some rights reserved (CC BY)",
-   "obs": 44518489,
-   "place": "Los Naranjos, Panama",
-   "date": "2019-07-20"
+   "attribution": "(c) Rajan Rao, some rights reserved (CC BY)",
+   "obs": 166981472,
+   "place": "Puntarenas Province, Monteverde, Costa Rica",
+   "date": "2023-04-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/553866355/{size}.jpg",
@@ -72,12 +64,20 @@
    "obs": 307096493,
    "place": "Provincia de Guanacaste, Tilarán, Costa Rica",
    "date": "2025-08-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/70578547/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Roland Godon, some rights reserved (CC BY)",
+   "obs": 44518489,
+   "place": "Los Naranjos, Panama",
+   "date": "2019-07-20"
   }
  ],
  "wiki": {
   "title": "Black-eared warbler",
   "url": "https://en.wikipedia.org/wiki/Black-eared_warbler",
-  "revision": 1365288784,
+  "revision": 1379921016,
   "sections": [
    {
     "h": null,

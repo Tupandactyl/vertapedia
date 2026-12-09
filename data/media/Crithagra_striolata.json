@@ -1,10 +1,10 @@
 {
  "sci": "Crithagra striolata",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 558619,
   "name": "Crithagra striolata",
-  "observations": 1157,
+  "observations": 1212,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Streaky_seedeater",
   "common": "Streaky Seedeater"
  },
@@ -16,6 +16,14 @@
    "obs": 192739595,
    "place": "Ngorongoro, Tanzania",
    "date": "2023-10-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/70347347/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) bogmyrtle, some rights reserved (CC BY-NC)",
+   "obs": 44370768,
+   "place": "Musanze, Rwanda",
+   "date": "2013-08-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/24449385/{size}.jpeg",
@@ -34,14 +42,6 @@
    "date": "2018-09-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/70347347/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) bogmyrtle, some rights reserved (CC BY-NC)",
-   "obs": 44370768,
-   "place": "Musanze, Rwanda",
-   "date": "2013-08-09"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/299192863/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Alex, some rights reserved (CC BY-NC)",
@@ -52,7 +52,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/559215747/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Tony KM, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Tony, some rights reserved (CC BY-NC)",
    "obs": 309870255,
    "place": "Musanze, RW",
    "date": "2025-08-24"
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Streaky seedeater",
   "url": "https://en.wikipedia.org/wiki/Streaky_seedeater",
-  "revision": 1355102550,
+  "revision": 1380703049,
   "sections": [
    {
     "h": null,

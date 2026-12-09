@@ -1,10 +1,10 @@
 {
  "sci": "Spinus lawrencei",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 145309,
   "name": "Spinus lawrencei",
-  "observations": 4867,
+  "observations": 4942,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Lawrence's_goldfinch",
   "common": "Lawrence's Goldfinch"
  },
@@ -34,28 +34,12 @@
    "date": "2025-02-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/304684049/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/360491450/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Robert Meehan, some rights reserved (CC BY-NC)",
-   "obs": 175324880,
-   "place": "2310 Hollister St, San Diego, CA 92154",
-   "date": "2023-06-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/497680263/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) sglevanik, some rights reserved (CC BY-NC)",
-   "obs": 277159641,
-   "place": "Rancho San Diego, CA, USA",
-   "date": "2025-04-25"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/473977766/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Brodie Cass Talbott, some rights reserved (CC BY)",
-   "obs": 263802487,
-   "place": "Lakeside, CA 92040, USA",
-   "date": "2025-02-27"
+   "attribution": "(c) tombaxter, some rights reserved (CC BY-NC)",
+   "obs": 203988274,
+   "place": "San Diego County, CA, USA",
+   "date": "2024-03-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/493879328/{size}.jpg",
@@ -66,12 +50,28 @@
    "date": "2025-04-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/360491450/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/304684049/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) tombaxter, some rights reserved (CC BY-NC)",
-   "obs": 203988274,
-   "place": "San Diego County, CA, USA",
-   "date": "2024-03-25"
+   "attribution": "(c) Robert Meehan, some rights reserved (CC BY-NC)",
+   "obs": 175324880,
+   "place": "2310 Hollister St, San Diego, CA 92154",
+   "date": "2023-06-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/232637836/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Eric Johnson, some rights reserved (CC BY-NC)",
+   "obs": 136333991,
+   "place": "O'Melveny Park, Granada Hills, Los Angeles, CA, USA",
+   "date": "2022-09-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/497680263/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) sglevanik, some rights reserved (CC BY-NC)",
+   "obs": 277159641,
+   "place": "Rancho San Diego, CA, USA",
+   "date": "2025-04-25"
   }
  ],
  "wiki": {

@@ -1,10 +1,10 @@
 {
  "sci": "Saltator cinctus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 9859,
   "name": "Saltator cinctus",
-  "observations": 43,
+  "observations": 44,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Masked_saltator",
   "common": "Masked Saltator"
  },
@@ -66,18 +66,18 @@
    "date": "2018-03-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/616347971/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Russ Ruffing, some rights reserved (CC BY-NC)",
-   "obs": 338875233,
-   "place": "Tolima, CO",
-   "date": "2026-02-02"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/755266161/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Paul Hoekman, some rights reserved (CC BY)",
+   "obs": 410637642,
+   "place": "Colombia",
+   "date": "2025-10-12"
   }
  ],
  "wiki": {
   "title": "Masked saltator",
   "url": "https://en.wikipedia.org/wiki/Masked_saltator",
-  "revision": 1371946897,
+  "revision": 1380747923,
   "sections": [
    {
     "h": null,
@@ -162,6 +162,12 @@
    "license": "cc0",
    "attribution": "no rights reserved, uploaded by Don Wellmann",
    "photo": 222616253
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/630509104/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Donald Fraser, some rights reserved (CC BY-NC), uploaded by Donald Fraser",
+   "photo": 630509104
   }
  ]
 }

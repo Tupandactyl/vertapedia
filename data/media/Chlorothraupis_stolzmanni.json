@@ -1,10 +1,10 @@
 {
  "sci": "Chlorothraupis stolzmanni",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 10559,
   "name": "Chlorothraupis stolzmanni",
-  "observations": 197,
+  "observations": 207,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Ochre-breasted_tanager",
   "common": "Ochre-breasted Tanager"
  },
@@ -18,20 +18,20 @@
    "date": "2014-10-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/615244909/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Cheryl Rosenfeld, some rights reserved (CC BY-NC)",
-   "obs": 338328412,
-   "place": "Quito, Pichincha, EC",
-   "date": "2026-01-19"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172601488/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Hector Caballero Ballesteros, some rights reserved (CC BY-NC)",
    "obs": 103164583,
    "place": "San Jorge-Tumaco, Barbacoas, Nariño, Colombia",
    "date": "2021-10-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/615244909/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Cheryl Rosenfeld, some rights reserved (CC BY-NC)",
+   "obs": 338328412,
+   "place": "Quito, Pichincha, EC",
+   "date": "2026-01-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/323092621/{size}.jpg",
@@ -50,14 +50,6 @@
    "date": "2026-01-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/583039606/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Santi MD, some rights reserved (CC BY-NC)",
-   "obs": 322309674,
-   "place": "Dagua, Valle del Cauca, Colombia",
-   "date": "2025-10-06"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/359187032/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Jon Pleizier, some rights reserved (CC BY-NC)",
@@ -72,12 +64,20 @@
    "obs": 40927303,
    "place": "Bangsias Bird Lodge, Barbacoas, Nariño, Colombia",
    "date": "2019-08-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/235718107/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) max_hof_mann, some rights reserved (CC BY-NC)",
+   "obs": 137963441,
+   "place": "Pueblo Rico, Risaralda, Kolumbien",
+   "date": "2022-09-05"
   }
  ],
  "wiki": {
   "title": "Ochre-breasted tanager",
   "url": "https://en.wikipedia.org/wiki/Ochre-breasted_tanager",
-  "revision": 1379244727,
+  "revision": 1380731441,
   "sections": [
    {
     "h": null,

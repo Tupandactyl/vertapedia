@@ -1,10 +1,10 @@
 {
  "sci": "Zonotrichia querula",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 9182,
   "name": "Zonotrichia querula",
-  "observations": 9287,
+  "observations": 9593,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Harris's_sparrow",
   "common": "Harris's Sparrow"
  },
@@ -26,20 +26,20 @@
    "date": "2024-12-15"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/754803714/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) jonah_joestar, some rights reserved (CC BY-NC)",
+   "obs": 410411419,
+   "place": "Rogers, MN, USA",
+   "date": "2026-10-04"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246191180/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Russ Hoverman, some rights reserved (CC BY-NC)",
    "obs": 143543438,
    "place": "Travis County, TX, USA",
    "date": "2022-12-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339255111/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ken O., some rights reserved (CC BY-NC)",
-   "obs": 193151232,
-   "place": "Staffordville, Lethbridge, AB T1H, Canada",
-   "date": "2023-12-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/358018924/{size}.jpg",
@@ -50,20 +50,20 @@
    "date": "2024-03-16"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339255111/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ken O., some rights reserved (CC BY-NC)",
+   "obs": 193151232,
+   "place": "Staffordville, Lethbridge, AB T1H, Canada",
+   "date": "2023-12-03"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166429923/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Leslie S, some rights reserved (CC BY-NC)",
    "obs": 99790611,
    "place": "Boulder County, CO, USA",
    "date": "2021-10-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/371233324/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Max Leibowitz, some rights reserved (CC BY-NC)",
-   "obs": 209822448,
-   "place": "San Diego County, US-CA, US",
-   "date": "2024-04-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/355079220/{size}.png",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Harris's sparrow",
   "url": "https://en.wikipedia.org/wiki/Harris%27s_sparrow",
-  "revision": 1340327882,
+  "revision": 1385523789,
   "sections": [
    {
     "h": null,
@@ -99,7 +99,7 @@
     "h": "Habitat",
     "level": 2,
     "paras": [
-     "Harris's sparrow breeds in stunted coniferous forests and adjacent scrubs, especially areas of the grand boreal forests where stands of spruce abut mossy bogs. They often nest near the northern limit of tree growth in the forest-tundra ecotone. Typical plant life in the breeding grounds consist of white and black spruce (Picea glauca and P. mariana) and American larch (Larix laricina), dwarf birch-willow, and wet sedge meadow and shrubby tundra with dwarf ericad/lichen plant life. The species migrates mainly through tallgrass prairies to winter in open woodlands, woodland edges and clearings, hedgerows, dense riparian thickets and around brush piles. Harris's sparrow regularly occurs at feeders in suburban and rural gardens during the wintertime. They typically avoid dry shortgrass prairies and dense woods during winter. Migrating sparrows may be attracted to marsh elder (Iva annua) and giant ragweed (Ambrosia trifida)."
+     "Harris's sparrow breeds in stunted coniferous forests and adjacent scrubs, especially areas of the grand boreal forests where stands of spruce abut mossy bogs. They often nest near the northern limit of tree growth in the forest-tundra ecotone. Typical plant life in the breeding grounds consist of white and black spruce (Picea glauca and P. mariana) and American larch (Larix laricina), dwarf birch-willow, and wet sedge meadow and shrubby tundra with dwarf ericad/lichen plant life. The species migrates mainly through tallgrass prairies to winter in open woodlands, woodland edges and clearings, hedgerows, dense riparian thickets and around brush piles. Harris's sparrow regularly occurs at feeders in suburban and rural gardens during the wintertime. Their winter range is generally restricted to tallgrass prairies and sparse oak-hickory forests; wintering and migrating sparrows are attracted to brush piles, low hedges, and dense riparian vegetation. They may also favor foraging in rural roadways lined with marsh elder (Iva annua) and giant ragweed (Ambrosia trifida)."
     ]
    },
    {
@@ -111,14 +111,14 @@
     "h": "Migration",
     "level": 3,
     "paras": [
-     "Spring migration commences around late February with birds arriving on breeding grounds by May. Sparrows arrive on their wintering grounds as early as late October, though mostly during November and early December. Records from Banff National Park suggest Harris's sparrows use mountain valleys as migration routes. Apparently, fall migration is less strict than spring migration as Harris's sparrows regularly wander about prairie provinces in Canada until harsh weather forces them south."
+     "Spring migration commences around late February with birds arriving on breeding grounds by May. Sparrows arrive on their wintering grounds as early as late October, though mostly during November and early December. Records from Banff National Park suggest Harris's sparrows may use mountain valleys as migration routes during the autumn migration when blown off course in poor weather. Apparently, fall migration is less strict than spring migration as Harris's sparrows regularly wander about prairie provinces in Canada until harsh weather forces them south."
     ]
    },
    {
     "h": "Feeding ecology",
     "level": 3,
     "paras": [
-     "Harris's sparrow generally feeds on the ground, scratching vigorously in the leaves and soil for food. Observed foraging during nesting was 85% ground-gleaning. During the breeding season individuals typically forage alone or with a mate. Primary in the diet (66% of stomach contents of breeding birds) are seeds, largely of Carex sedges, grasses and Scirpus bulrush. Also important in the breeding season diet are fruits, largely black crowberry (Empetrum nigrum), mountain bearberry (Arctostaphylos alpina) and various Vaccinium species. Pine needles, flower buds and blossoms are eaten supplementally. Larval invertebrates are important from June to September in the diet, as available prey becomes more common at this point. The principal preferred animal prey includes beetles, flies, bees, ants, moths, butterflies, spiders, cicadas, aphids and leafhoppers. The diet of wintering Harris's sparrow is less well-known and has not been quantitatively studied."
+     "Harris's sparrow generally feeds on the ground, scratching vigorously in the leaves and soil for food. Observed foraging during nesting was 85% ground-gleaning. During the breeding season individuals typically forage alone or with a mate. Primary in the diet (66% of stomach contents of breeding birds) are seeds, largely of Carex sedges, grasses and Scirpus bulrush. Also important in the breeding season diet are fruits, largely black crowberry (Empetrum nigrum), mountain bearberry (Arctostaphylos alpina) and various Vaccinium species. Pine needles, flower buds and blossoms are eaten supplementally. Larval invertebrates are important from June to September in the diet, as available prey becomes more common at this point. The principal preferred animal prey includes beetles, flies, bees, ants, moths, butterflies, spiders, cicadas, aphids and leafhoppers. On its wintering range, Harris's sparrow eats primarily seeds, especially those of ragweed and Polygonum species. It will also take waste grains from agricultural fields, primarily corn but also wheat and oats. The small minority (<10%) of their winter diet which is not composed of various seeds and grains is made up of invertebrates, with up to a quarter of these being leafhoppers (Cicadellidae)."
     ]
    },
    {
@@ -139,7 +139,7 @@
     "h": "Longevity and mortality",
     "level": 2,
     "paras": [
-     "Harris's sparrow has lived for up to 11 years and 8 months in the wild. Predators on the nest can including varied terrestrial mammals, including Arctic ground squirrels (Spermophilus parryii) and stoats (Mustela erminea). Harris's sparrows provide an easy target for these predators due to the location of their nests on the ground. Canada jays (Perisoreus canadensis), northern shrikes (Lanius excubitor) and merlins (Falco columbarius) can be a serious predators at the nest (including both nestlings and adults). Shrikes, sharp-shinned hawks (Accipiter striatus) and great horned owls (Bubo virginianus) are known predators of wintering Harris's sparrows. As an anti-predator adaptation, Harris's sparrows fly up into trees when startled by other animals, usually issuing an alarm call in the process (weenk). They duck down to the ground when threatened by other birds. They also produce alarm calls when threatened to alert others."
+     "The oldest known Harris's sparrow was at least 11 years and 8 months when it was recaptured at a banding station in 1983. Predators of eggs and nestlings include terrestrial mammals, primarily Arctic ground squirrels (Spermophilus parryii) but also stoats (Mustela erminea) and potentially American red squirrels (Tamasciurus hudsonicus). Nesting adults also give alarm calls upon seeing Canada jays (Perisoreus canadensis) approach the nest, indicating that these birds might be infrequent nest predators. Northern shrikes (Lanius excubitor) are the primary predator of adult Harris's sparrows on the breeding grounds, though Canada jays, parasitic jaegers (Stercorarius parasiticus), and merlins (Falco columbarius) may also occaisionally depredate adults. Potential predators of Harris's sparrow on its wintering grounds include hawks of the Accipiter and Astur genera along with domestic cats. As an anti-predator adaptation, Harris's sparrows fly up into trees when startled by other animals, usually issuing an alarm call in the process (weenk). They duck down to the ground when threatened by other birds. They also produce alarm calls when threatened to alert others."
     ]
    },
    {

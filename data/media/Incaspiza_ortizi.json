@@ -1,14 +1,22 @@
 {
  "sci": "Incaspiza ortizi",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 10550,
   "name": "Incaspiza ortizi",
-  "observations": 31,
+  "observations": 32,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Grey-winged_Inca_finch",
   "common": "Gray-winged Inca-Finch"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/705514330/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) John Bruin, some rights reserved (CC BY-NC)",
+   "obs": 385402043,
+   "place": "Celendín Province, Peru",
+   "date": "2019-10-13"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101973529/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,14 +32,6 @@
    "obs": 266506142,
    "place": "Celendín Province, Peru",
    "date": "2025-03-22"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/705514330/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) John Bruin, some rights reserved (CC BY-NC)",
-   "obs": 385402043,
-   "place": "Celendín Province, Peru",
-   "date": "2019-10-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/316868016/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Grey-winged Inca finch",
   "url": "https://en.wikipedia.org/wiki/Grey-winged_Inca_finch",
-  "revision": 1368054960,
+  "revision": 1380747909,
   "sections": [
    {
     "h": null,

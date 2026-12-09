@@ -1,10 +1,10 @@
 {
  "sci": "Batis occulta",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 8410,
   "name": "Batis occulta",
-  "observations": 22,
+  "observations": 25,
   "wikipedia_url": "http://en.wikipedia.org/wiki/West_African_batis",
   "common": "West African Batis"
  },
@@ -26,20 +26,20 @@
    "date": "2019-10-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/181197345/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Jay Pruett, some rights reserved (CC BY)",
-   "obs": 107702845,
-   "place": "Atewa Range, Ghana",
-   "date": "2020-01-04"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/51657706/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
    "obs": 32913795,
    "place": "Ivindo, Gabon",
    "date": "2009-07-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/181197345/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Jay Pruett, some rights reserved (CC BY)",
+   "obs": 107702845,
+   "place": "Atewa Range, Ghana",
+   "date": "2020-01-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474785633/{size}.jpeg",
@@ -93,21 +93,21 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/51657706/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nik Borrow, osa oikeuksista pidätetään (CC BY-NC), lähettänyt Nik Borrow",
-   "photo": 51657706
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351117141/{size}.png",
+   "license": "cc0",
+   "attribution": "no rights reserved, uploaded by Ben Keen",
+   "photo": 351117141
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250422594/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) mlanguy, osa oikeuksista pidätetään (CC BY-NC), lähettänyt mlanguy",
+   "attribution": "(c) mlanguy, some rights reserved (CC BY-NC), uploaded by mlanguy",
    "photo": 250422594
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/113092560/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Nik Borrow, osa oikeuksista pidätetään (CC BY-NC), lähettänyt Nik Borrow",
+   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC), uploaded by Nik Borrow",
    "photo": 113092560
   }
  ]

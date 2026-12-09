@@ -1,10 +1,10 @@
 {
  "sci": "Platyspiza crassirostris",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 73255,
   "name": "Platyspiza crassirostris",
-  "observations": 199,
+  "observations": 207,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Vegetarian_finch",
   "common": "Vegetarian Finch"
  },
@@ -42,14 +42,6 @@
    "date": "2017-03-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339396824/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Jay Pruett, some rights reserved (CC BY)",
-   "obs": 193221657,
-   "place": "Highlands, Isla Santa Cruz, Galapagos Islands, Ecuador",
-   "date": "2014-06-22"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66756962/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) John G. Phillips, some rights reserved (CC BY)",
@@ -66,6 +58,14 @@
    "date": "2020-01-11"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339396824/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Jay Pruett, some rights reserved (CC BY)",
+   "obs": 193221657,
+   "place": "Highlands, Isla Santa Cruz, Galapagos Islands, Ecuador",
+   "date": "2014-06-22"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629930205/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Uri Wolkowski, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Vegetarian finch",
   "url": "https://en.wikipedia.org/wiki/Vegetarian_finch",
-  "revision": 1354835426,
+  "revision": 1386249874,
   "sections": [
    {
     "h": null,

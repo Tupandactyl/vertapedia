@@ -1,10 +1,10 @@
 {
  "sci": "Batis capensis",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 8396,
   "name": "Batis capensis",
-  "observations": 2228,
+  "observations": 2338,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Cape_batis",
   "common": "Cape Batis"
  },
@@ -24,6 +24,14 @@
    "obs": 220010599,
    "place": "Sarah Baartman District Municipality, South Africa",
    "date": "2021-07-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/352346349/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Kim von Weidts, some rights reserved (CC BY-NC)",
+   "obs": 199766387,
+   "place": "Newlands Forest",
+   "date": "2024-01-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/439931356/{size}.jpeg",
@@ -50,14 +58,6 @@
    "date": "2019-07-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/225053802/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Paolo Candotti, some rights reserved (CC BY-NC)",
-   "obs": 132179507,
-   "place": "Buckingham Road, Kloof, KZN, ZA",
-   "date": "2022-08-24"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/331631253/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Peter Lupton, some rights reserved (CC BY-NC)",
@@ -66,18 +66,18 @@
    "date": "2023-10-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249197512/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/225053802/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Dylan Leonard, some rights reserved (CC BY-NC)",
-   "obs": 145105110,
-   "place": "Eshowe, 3815, South Africa",
-   "date": "2022-11-01"
+   "attribution": "(c) Paolo Candotti, some rights reserved (CC BY-NC)",
+   "obs": 132179507,
+   "place": "Buckingham Road, Kloof, KZN, ZA",
+   "date": "2022-08-24"
   }
  ],
  "wiki": {
   "title": "Cape batis",
   "url": "https://en.wikipedia.org/wiki/Cape_batis",
-  "revision": 1316301490,
+  "revision": 1387171056,
   "sections": [
    {
     "h": null,
@@ -132,10 +132,16 @@
    "photo": 47826345
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/318902/{size}.JPG",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/439931356/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Carmelo López Abad, some rights reserved (CC BY-NC), uploaded by Carmelo López Abad",
-   "photo": 318902
+   "attribution": "(c) Roy Holtzkampf, some rights reserved (CC BY-NC), uploaded by Roy Holtzkampf",
+   "photo": 439931356
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/435405514/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Colin Ralston, some rights reserved (CC BY-NC), uploaded by Colin Ralston",
+   "photo": 435405514
   }
  ]
 }

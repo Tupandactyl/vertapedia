@@ -1,10 +1,10 @@
 {
  "sci": "Dryoscopus angolensis",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 8297,
   "name": "Dryoscopus angolensis",
-  "observations": 36,
+  "observations": 38,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Pink-footed_puffback",
   "common": "Pink-footed Puffback"
  },
@@ -18,20 +18,20 @@
    "date": "2021-07-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/353111867/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) bureaubenjamin, some rights reserved (CC BY-NC)",
-   "obs": 200169932,
-   "place": "parc",
-   "date": "2023-09-24"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246037217/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Stephen John Davies, some rights reserved (CC BY-NC)",
    "obs": 143462276,
    "place": "Bwindi Impenetrable, Kanungu, Kinkiizi, Uganda",
    "date": "2022-10-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/353111867/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) bureaubenjamin, some rights reserved (CC BY-NC)",
+   "obs": 200169932,
+   "place": "parc",
+   "date": "2023-09-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/229692628/{size}.jpg",
@@ -50,20 +50,20 @@
    "date": "2024-12-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/395159929/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Rafael Würtemberger, some rights reserved (CC BY)",
-   "obs": 223041805,
-   "place": "Kapchorwa, Uganda",
-   "date": "2024-02-16"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/407850633/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) bureaubenjamin, some rights reserved (CC BY-NC)",
    "obs": 229748855,
    "place": "BKG-BKG",
    "date": "2024-02-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/395159929/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Rafael Würtemberger, some rights reserved (CC BY)",
+   "obs": 223041805,
+   "place": "Kapchorwa, Uganda",
+   "date": "2024-02-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/560745149/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Pink-footed puffback",
   "url": "https://en.wikipedia.org/wiki/Pink-footed_puffback",
-  "revision": 1344508893,
+  "revision": 1379847720,
   "sections": [
    {
     "h": null,

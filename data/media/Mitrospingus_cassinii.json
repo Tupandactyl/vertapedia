@@ -1,10 +1,10 @@
 {
  "sci": "Mitrospingus cassinii",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 10611,
   "name": "Mitrospingus cassinii",
-  "observations": 570,
+  "observations": 582,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Dusky-faced_tanager",
   "common": "Dusky-faced Tanager"
  },
@@ -34,6 +34,22 @@
    "date": "2018-10-06"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/445068562/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) David J Barton, some rights reserved (CC BY-NC)",
+   "obs": 249023071,
+   "place": "Anton Valley, Coclé Province, Panama",
+   "date": "2024-10-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/178560020/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Michael Bakker Paiva, some rights reserved (CC BY)",
+   "obs": 106311073,
+   "place": "Metropolitan District of Quito, Ecuador",
+   "date": "2022-01-14"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/187547033/{size}.png",
    "license": "cc-by-nc",
    "attribution": "(c) Nicolás Jiménez B., some rights reserved (CC BY-NC)",
@@ -56,28 +72,12 @@
    "obs": 354583533,
    "place": "Puerto Quito, Ecuador",
    "date": "2026-03-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10430912/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Julien Renoult, some rights reserved (CC BY)",
-   "obs": 7906363,
-   "place": "Provinz Pichincha, Ecuador",
-   "date": "2017-03-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12774567/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 9399436,
-   "place": "San Francisco, Antioquia, Colombia",
-   "date": "2018-01-03"
   }
  ],
  "wiki": {
   "title": "Dusky-faced tanager",
   "url": "https://en.wikipedia.org/wiki/Dusky-faced_tanager",
-  "revision": 1336088019,
+  "revision": 1379921095,
   "sections": [
    {
     "h": null,
@@ -150,6 +150,18 @@
    "license": "cc-by-nc-sa",
    "attribution": "(c) Francesco Veronesi, some rights reserved (CC BY-NC-SA)",
    "photo": 137610
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444144504/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) David J Barton, some rights reserved (CC BY-NC), uploaded by David J Barton",
+   "photo": 444144504
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30511794/{size}.jpeg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Gabriel Camilo Jaramillo Giraldo, some rights reserved (CC BY-NC-SA), uploaded by Gabriel Camilo Jaramillo Giraldo",
+   "photo": 30511794
   }
  ]
 }

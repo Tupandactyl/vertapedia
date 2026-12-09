@@ -1,14 +1,22 @@
 {
  "sci": "Tephrodornis pondicerianus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 117122,
   "name": "Tephrodornis pondicerianus",
-  "observations": 1420,
+  "observations": 1483,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Common_woodshrike",
   "common": "Common Woodshrike"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/713711014/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nitin Mahamuni, some rights reserved (CC BY-NC)",
+   "obs": 389627322,
+   "place": "9QG9+8MV, Sinhagad Paytha Road, Aatekar Vasti, Ghera Sinhagad, Maharashtra 412205, India",
+   "date": "2025-03-15"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/481837376/{size}.jpeg",
    "license": "cc-by-nc",
@@ -24,6 +32,14 @@
    "obs": 21445016,
    "place": "Gaya - Mokama Rd, Rajgir, Bihar 803116, India",
    "date": "2019-03-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/763903398/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Jigu, some rights reserved (CC BY)",
+   "obs": 414909501,
+   "place": "Kachchh, IN-GJ, IN",
+   "date": "2026-09-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348032640/{size}.jpeg",
@@ -50,28 +66,12 @@
    "date": "2013-03-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/130461818/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Vivek Patel, some rights reserved (CC BY-NC)",
-   "obs": 79642156,
-   "place": "Kensara, Chhattisgarh, India",
-   "date": "2021-05-21"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341865316/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Andy Frank, some rights reserved (CC BY-NC)",
    "obs": 194479987,
    "place": "Sultanpur, Gurugram, Haryana, India",
    "date": "2023-12-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/647748258/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Aparajita, some rights reserved (CC BY-NC-SA)",
-   "obs": 355118649,
-   "place": "218, Bharat nagar, near ashok vihar phase 4, near Deep Chand Bandhu Hospital, Qila Rai Pithora, New Delhi, Delhi 110016, India",
-   "date": "2026-04-26"
   }
  ],
  "wiki": {

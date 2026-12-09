@@ -1,10 +1,10 @@
 {
  "sci": "Oreophilais robertsi",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 793240,
   "name": "Oreophilais robertsi",
-  "observations": 13,
+  "observations": 14,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Roberts's_warbler",
   "common": "Roberts's Warbler"
  },
@@ -42,6 +42,14 @@
    "date": "2024-12-19"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/748213318/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) simonescrase, some rights reserved (CC BY-NC)",
+   "obs": 407177893,
+   "place": "Nyanga, Zimbabwe",
+   "date": "2026-10-10"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/436898997/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) lindsay_mandy, some rights reserved (CC BY-NC)",
@@ -50,34 +58,26 @@
    "date": "2024-09-23"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/702000379/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 383542806,
+   "place": "Mutasa, Zimbabwe",
+   "date": "2026-02-21"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/602001455/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC)",
    "obs": 331802984,
    "place": "Mutare, Zimbabwe",
    "date": "2025-03-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/575566505/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) alanbedfordshaw, some rights reserved (CC BY-SA)",
-   "obs": 318462862,
-   "place": "26, Manicaland, ZW",
-   "date": "2024-02-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/265686683/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) scaup, some rights reserved (CC BY)",
-   "obs": 153802263,
-   "place": "Mutare, Zimbabwe",
-   "date": "2015-11-25"
   }
  ],
  "wiki": {
   "title": "Roberts's warbler",
   "url": "https://en.wikipedia.org/wiki/Roberts%27s_warbler",
-  "revision": 1355308354,
+  "revision": 1387619180,
   "sections": [
    {
     "h": null,
@@ -126,7 +126,7 @@
     "h": "Conservation status",
     "level": 2,
     "paras": [
-     "Robert's warbler is classified as a species of Least Concern by the International Union for Conservation of Nature. It does have a restricted range but this does not seem to approach the thresholds for the species to be classified as Vulnerable. The population, although not know, is apparently stable and is thought to be large enough to justify its classification as Least Concern."
+     "Robert's warbler is classified as a near-threatened species by the International Union for Conservation of Nature. It has a restricted range, and its habitat is threatened by agricultural expansion and resource extraction. Its overall population is believed to be decreasing."
     ]
    }
   ]

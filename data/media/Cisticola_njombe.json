@@ -1,22 +1,14 @@
 {
  "sci": "Cisticola njombe",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 7687,
   "name": "Cisticola njombe",
-  "observations": 24,
+  "observations": 26,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Churring_cisticola",
   "common": "Churring Cisticola"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/452688635/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Morten Christensen, some rights reserved (CC BY-NC)",
-   "obs": 252855658,
-   "place": "Njombe Urban, TZ",
-   "date": "2024-11-23"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6806499/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 5518400,
    "place": "Nyika National Park, Malawi",
    "date": "2016-12-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/452688635/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Morten Christensen, some rights reserved (CC BY-NC)",
+   "obs": 252855658,
+   "place": "Njombe Urban, TZ",
+   "date": "2024-11-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/473809624/{size}.jpg",
@@ -42,19 +42,19 @@
    "date": "2013-12-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/575851542/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Heinrich Human, some rights reserved (CC BY-NC)",
-   "obs": 318611620,
-   "place": "Mvomero, Tanzania",
-   "date": "2025-09-16"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/576245362/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Heinrich Human, some rights reserved (CC BY-NC)",
    "obs": 318818312,
    "place": "Kilolo, Tanzania",
+   "date": "2025-09-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/575851542/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Heinrich Human, some rights reserved (CC BY-NC)",
+   "obs": 318611620,
+   "place": "Mvomero, Tanzania",
    "date": "2025-09-16"
   },
   {
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Churring cisticola",
   "url": "https://en.wikipedia.org/wiki/Churring_cisticola",
-  "revision": 1314488422,
+  "revision": 1380008637,
   "sections": [
    {
     "h": null,
@@ -94,7 +94,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6806499/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Nik Borrow, einige Rechte vorbehalten (CC BY-NC)",
+   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
    "photo": 6806499
   }
  ]

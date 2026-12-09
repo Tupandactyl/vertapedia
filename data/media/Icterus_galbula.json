@@ -1,10 +1,10 @@
 {
  "sci": "Icterus galbula",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 9346,
   "name": "Icterus galbula",
-  "observations": 77194,
+  "observations": 78015,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Baltimore_oriole",
   "common": "Baltimore Oriole"
  },
@@ -26,6 +26,14 @@
    "date": "2015-05-09"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/145445553/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 88173051,
+   "place": "801 Strodtman Rd, St. Louis, MO 63138, USA",
+   "date": "2016-05-28"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/38283254/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Daniel Onea, some rights reserved (CC BY-NC)",
@@ -42,6 +50,14 @@
    "date": "2023-03-11"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/392711068/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gabriel Diggs, some rights reserved (CC BY-NC)",
+   "obs": 221740521,
+   "place": "Democracy Blvd, Bethesda, MD, US",
+   "date": "2024-06-09"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/130297522/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Weston Barker, some rights reserved (CC BY-NC)",
@@ -50,34 +66,18 @@
    "date": "2021-05-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/145445553/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 88173051,
-   "place": "801 Strodtman Rd, St. Louis, MO 63138, USA",
-   "date": "2016-05-28"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/396910656/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) sfreeman7, some rights reserved (CC BY-NC)",
    "obs": 223976812,
    "place": "Colonel  Samuel Smith Park, Toronto, ON, Canada",
    "date": "2024-06-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/563334921/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Mike Stewart, some rights reserved (CC BY-NC)",
-   "obs": 312038078,
-   "place": "Port Aransas, TX, USA",
-   "date": "2025-09-06"
   }
  ],
  "wiki": {
   "title": "Baltimore oriole",
   "url": "https://en.wikipedia.org/wiki/Baltimore_oriole",
-  "revision": 1370824858,
+  "revision": 1387869307,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Gubernatrix cristata",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 10717,
   "name": "Gubernatrix cristata",
-  "observations": 649,
+  "observations": 684,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Yellow_cardinal",
   "common": "Yellow Cardinal"
  },
@@ -50,6 +50,14 @@
    "date": "2023-09-13"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/400418291/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Lindolfo Souto, some rights reserved (CC BY)",
+   "obs": 225820281,
+   "place": "Argentina",
+   "date": "2018-10-19"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/722570740/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Mauricio Silvera, some rights reserved (CC BY-NC)",
@@ -64,20 +72,12 @@
    "obs": 17435969,
    "place": "Buenos Aires, AR",
    "date": "2016-06-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/217755958/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Santiago Vitali, some rights reserved (CC BY)",
-   "obs": 128210997,
-   "place": "Utracán, AR-LP, AR",
-   "date": "2022-07-18"
   }
  ],
  "wiki": {
   "title": "Yellow cardinal",
   "url": "https://en.wikipedia.org/wiki/Yellow_cardinal",
-  "revision": 1374819388,
+  "revision": 1379927317,
   "sections": [
    {
     "h": null,
@@ -115,16 +115,16 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/90432121/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/707555966/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Juan Diego Döke, some rights reserved (CC BY-NC), uploaded by Juan Diego Döke",
-   "photo": 90432121
+   "attribution": "(c) Alicia, some rights reserved (CC BY-NC), uploaded by Alicia",
+   "photo": 707555966
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26501410/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved, uploaded by Diego Carús",
-   "photo": 26501410
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/400418291/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Lindolfo Souto, some rights reserved (CC BY), uploaded by Lindolfo Souto",
+   "photo": 400418291
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2614764/{size}.jpg",

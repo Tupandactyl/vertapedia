@@ -1,12 +1,12 @@
 {
  "sci": "Artisornis moreaui",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 72536,
   "name": "Artisornis moreaui",
-  "observations": 15,
+  "observations": 16,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Long-billed_forest_warbler",
-  "common": "Long-billed Tailorbird"
+  "common": "Long-billed Forest Warbler"
  },
  "photos": [
   {
@@ -26,20 +26,20 @@
    "date": "2024-09-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254029546/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Laura Gaudette, some rights reserved (CC BY)",
-   "obs": 147611132,
-   "place": "Tanga, TZ",
-   "date": "2023-01-13"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/496869776/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Scott Bowers, some rights reserved (CC BY-NC)",
    "obs": 276697209,
    "place": "Tanga, TZ",
    "date": "2025-02-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254029546/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Laura Gaudette, some rights reserved (CC BY)",
+   "obs": 147611132,
+   "place": "Tanga, TZ",
+   "date": "2023-01-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/452679855/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Long-billed forest warbler",
   "url": "https://en.wikipedia.org/wiki/Long-billed_forest_warbler",
-  "revision": 1363114561,
+  "revision": 1387617026,
   "sections": [
    {
     "h": null,
@@ -116,8 +116,7 @@
     "h": "Status",
     "level": 2,
     "paras": [
-     "A. moreaui moreaui has a small total area of occurrence which is estimated to be approximately 950 km2 (367 mi2). It is an uncommon, and elusive species occurring at a low density, and the total number of mature birds is estimated to be thirty to two hundred. On this basis, the International Union for Conservation of Nature has assessed its conservation status as being \"critically endangered\"; however if its range turns out to be more extensive than is currently recognised, its rating is likely to be lowered to a less threatened category.",
-     "The total population of the Mozambique forest warbler is conservatively estimated to include 50-249 mature individuals, but may be more numerous, and is considered stable. It is classified as endangered based on its small population and limited range.",
+     "A. moreaui has a small total area of occurrence which is estimated to be approximately 440 km2 (170 mi2). It is an uncommon, and elusive species occurring at a low density, and the total number of mature birds is estimated to be 200 – 400. The total population is believed to be decreasing. On this basis, the International Union for Conservation of Nature has assessed its conservation status as being \"endangered\".",
      "In 1945 the British ornithologist Constantine Benson identified a second population from bird skins collected by Jali Makawa in the Njesi Highlands of northern Mozambique. Benson classified the Mozambique birds as a subspecies of the long-billed forest warbler, Apalis moreaui sousae. The Njesi Highlands and Usambara Plateau are separated by 1,000 km (621 mi) and the bird is not known to occur in the intervening area. The Mozambique race is now sometimes treated as a separate species, the Mozambique forest warbler."
     ]
    }

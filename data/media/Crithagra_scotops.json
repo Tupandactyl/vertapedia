@@ -1,10 +1,10 @@
 {
  "sci": "Crithagra scotops",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 558607,
   "name": "Crithagra scotops",
-  "observations": 1134,
+  "observations": 1173,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Forest_canary",
   "common": "Forest Canary"
  },
@@ -26,20 +26,20 @@
    "date": "2023-10-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/129811849/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) John Gale, some rights reserved (CC BY-NC)",
-   "obs": 79263093,
-   "place": "Wynberg NU (2), Cape Town, 7824, South Africa",
-   "date": "2021-05-17"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254946860/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) jandutoit, some rights reserved (CC BY-NC)",
    "obs": 148087953,
    "place": "Wilderness, South Africa",
    "date": "2023-01-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/129811849/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) John Gale, some rights reserved (CC BY-NC)",
+   "obs": 79263093,
+   "place": "Wynberg NU (2), Cape Town, 7824, South Africa",
+   "date": "2021-05-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/155573288/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Forest canary",
   "url": "https://en.wikipedia.org/wiki/Forest_canary",
-  "revision": 1355100155,
+  "revision": 1380728922,
   "sections": [
    {
     "h": null,
@@ -128,16 +128,16 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/696507211/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) John Gale, some rights reserved (CC BY-NC), uploaded by John Gale",
-   "photo": 696507211
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/219385053/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Marie Delport, some rights reserved (CC BY-NC), uploaded by Marie Delport",
    "photo": 219385053
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/696507211/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) John Gale, some rights reserved (CC BY-NC), uploaded by John Gale",
+   "photo": 696507211
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/219384509/{size}.jpg",

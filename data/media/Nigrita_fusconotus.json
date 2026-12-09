@@ -1,10 +1,10 @@
 {
  "sci": "Nigrita fusconotus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 73095,
   "name": "Nigrita fusconotus",
-  "observations": 120,
+  "observations": 124,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-breasted_nigrita",
   "common": "White-breasted Nigrita"
  },
@@ -18,20 +18,20 @@
    "date": "2025-02-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/562523250/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) avocat, some rights reserved (CC BY)",
-   "obs": 311606018,
-   "place": "Buikwe, Uganda",
-   "date": "2025-08-09"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/548310893/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) billyschofield, some rights reserved (CC BY-NC)",
    "obs": 304170299,
    "place": "Kamwenge, Uganda",
    "date": "2025-06-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/562523250/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) avocat, some rights reserved (CC BY)",
+   "obs": 311606018,
+   "place": "Buikwe, Uganda",
+   "date": "2025-08-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/81128632/{size}.jpg",
@@ -42,6 +42,14 @@
    "date": "2019-08-01"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768806792/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) yannapis, some rights reserved (CC BY-NC)",
+   "obs": 417369567,
+   "place": "Mouloudnou, GA-OL, GA",
+   "date": "2026-11-24"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/588980193/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) yannapis, some rights reserved (CC BY-NC)",
@@ -50,28 +58,20 @@
    "date": "2025-11-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/332173827/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Marc Henrion, some rights reserved (CC BY-NC)",
-   "obs": 189594989,
-   "place": "Twifo Hemang Lower Denkyira, Ghana",
-   "date": "2023-09-17"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/243325281/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Tommy Andriollo, some rights reserved (CC BY)",
-   "obs": 141970718,
-   "place": "Wakiso, Ouganda",
-   "date": "2022-11-13"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61465964/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Ivan Phillipsen, some rights reserved (CC BY-NC)",
    "obs": 38654998,
    "place": "Kanungu, Uganda",
    "date": "2019-03-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180197913/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) pgtz, some rights reserved (CC BY-NC)",
+   "obs": 107170742,
+   "place": "Lekoko, Gabon",
+   "date": "2022-02-03"
   }
  ],
  "wiki": {

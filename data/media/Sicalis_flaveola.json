@@ -1,22 +1,14 @@
 {
  "sci": "Sicalis flaveola",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 9864,
   "name": "Sicalis flaveola",
-  "observations": 50566,
+  "observations": 53595,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Saffron_finch",
   "common": "Saffron Finch"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/592977303/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Josiah Smith, some rights reserved (CC BY-NC)",
-   "obs": 327319656,
-   "place": "Kaloko, HI 96740, USA",
-   "date": "2025-10-20"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/306195429/{size}.jpg",
    "license": "cc-by-nc",
@@ -50,12 +42,12 @@
    "date": "2025-05-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/722501305/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/592977303/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Elder, some rights reserved (CC BY-NC)",
-   "obs": 394126912,
-   "place": "Bom Jesus do Galho - MG, 35340-000, Brasil",
-   "date": "2023-05-05"
+   "attribution": "(c) Josiah Smith, some rights reserved (CC BY-NC)",
+   "obs": 327319656,
+   "place": "Kaloko, HI 96740, USA",
+   "date": "2025-10-20"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/103064434/{size}.jpeg",
@@ -64,6 +56,14 @@
    "obs": 64137603,
    "place": "E585, Ecuador",
    "date": "1970-01-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/471972006/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) amazon-san, some rights reserved (CC BY-NC)",
+   "obs": 262789417,
+   "place": "Бразилиа, Федеральный округ, Бразилия",
+   "date": "2024-08-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26029362/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Saffron finch",
   "url": "https://en.wikipedia.org/wiki/Saffron_finch",
-  "revision": 1348853645,
+  "revision": 1386483916,
   "sections": [
    {
     "h": null,
@@ -123,16 +123,16 @@
    "photo": 220765971
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1465116/{size}.JPG",
-   "license": "cc-by",
-   "attribution": "(c) Nicolas Olejnik, some rights reserved (CC BY), uploaded by Nicolas Olejnik",
-   "photo": 1465116
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255647599/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Brennan Moore, some rights reserved (CC BY-NC), uploaded by Brennan Moore",
+   "photo": 255647599
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2971148/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/306195429/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Steven Mlodinow, some rights reserved (CC BY-NC), uploaded by Steven Mlodinow",
-   "photo": 2971148
+   "attribution": "(c) balmaseba, some rights reserved (CC BY-NC)",
+   "photo": 306195429
   }
  ]
 }

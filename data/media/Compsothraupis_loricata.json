@@ -1,22 +1,14 @@
 {
  "sci": "Compsothraupis loricata",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 10409,
   "name": "Compsothraupis loricata",
-  "observations": 224,
+  "observations": 238,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Scarlet-throated_tanager",
   "common": "Scarlet-throated Tanager"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/413533778/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Willianderson Lima, some rights reserved (CC BY-NC)",
-   "obs": 232745273,
-   "place": "São Miguel do Gostoso - RN, Brasil",
-   "date": "2024-07-12"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/357480328/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,36 +18,28 @@
    "date": "2018-09-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446283054/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/413533778/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Willianderson Lima, some rights reserved (CC BY-NC)",
+   "obs": 232745273,
+   "place": "São Miguel do Gostoso - RN, Brasil",
+   "date": "2024-07-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/765734009/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Paulo Nogueira, some rights reserved (CC BY)",
+   "obs": 415823409,
+   "place": "Mucambo - CE, Brasil",
+   "date": "2026-11-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250703515/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Thomaz de Carvalho Callado, some rights reserved (CC BY)",
-   "obs": 249638160,
-   "place": "Sítio Novo - RN, Brasil",
-   "date": "2024-07-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456673008/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Thomaz de Carvalho Callado, some rights reserved (CC BY)",
-   "obs": 254895537,
-   "place": "Caiçara do Rio do Vento - RN, Brasil",
-   "date": "2024-11-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470414354/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David Lang, some rights reserved (CC BY-NC)",
-   "obs": 261803069,
-   "place": "Sítio do Mato - State of Bahia, Brazil",
-   "date": "2019-08-25"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597469029/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) ricardo_metallicos, some rights reserved (CC BY-NC)",
-   "obs": 329586885,
-   "place": "Santos Dumont I, Gov. Valadares - MG, Brasil",
-   "date": "2025-12-05"
+   "obs": 145895669,
+   "place": "Prata - PB, Brasil",
+   "date": "2022-12-31"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/734804591/{size}.jpg",
@@ -66,10 +50,26 @@
    "date": "2026-09-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470414430/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597469029/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) ricardo_metallicos, some rights reserved (CC BY-NC)",
+   "obs": 329586885,
+   "place": "Santos Dumont I, Gov. Valadares - MG, Brasil",
+   "date": "2025-12-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446283054/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Thomaz de Carvalho Callado, some rights reserved (CC BY)",
+   "obs": 249638160,
+   "place": "Sítio Novo - RN, Brasil",
+   "date": "2024-07-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470414354/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) David Lang, some rights reserved (CC BY-NC)",
-   "obs": 261803100,
+   "obs": 261803069,
    "place": "Sítio do Mato - State of Bahia, Brazil",
    "date": "2019-08-25"
   }
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Scarlet-throated tanager",
   "url": "https://en.wikipedia.org/wiki/Scarlet-throated_tanager",
-  "revision": 1367529087,
+  "revision": 1385817288,
   "sections": [
    {
     "h": null,

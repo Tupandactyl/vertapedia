@@ -1,10 +1,10 @@
 {
  "sci": "Myiothlypis signata",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 201225,
   "name": "Myiothlypis signata",
-  "observations": 70,
+  "observations": 73,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Pale-legged_warbler",
   "common": "Pale-legged Warbler"
  },
@@ -42,14 +42,6 @@
    "date": "2021-09-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/404837316/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ben Zerante, some rights reserved (CC BY-NC)",
-   "obs": 228155295,
-   "place": "Urubamba Province, Peru",
-   "date": "2024-07-04"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/233847333/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Sebastián Fornés, some rights reserved (CC BY)",
@@ -66,6 +58,14 @@
    "date": "2022-11-02"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/404837316/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ben Zerante, some rights reserved (CC BY-NC)",
+   "obs": 228155295,
+   "place": "Urubamba Province, Peru",
+   "date": "2024-07-04"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60924345/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Gonzalo Diaz, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Pale-legged warbler",
   "url": "https://en.wikipedia.org/wiki/Pale-legged_warbler",
-  "revision": 1366104239,
+  "revision": 1382925853,
   "sections": [
    {
     "h": null,
@@ -105,7 +105,7 @@
     "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "The pale-legged warbler's nominate subspecies is the more northerly of the two. One source places it in central Peru's Pasco and Junín departments. Another continues that range further south into the departments of Ayacucho and Cuzco but the cited survey does not state which subspecies was found there.  Subspecies M. s. flavovirens is found from Cuzco south through Puno department and Bolivia into far northern Argentina's Jujuy and Salta provinces. Much doubt has been cast on a specimen from Colombia that was identified as this species; the species is not included in the list of Colombian bird species.",
+     "The pale-legged warbler's nominate subspecies is the more northerly of the two. One source places it in central Peru's Pasco and Junín departments. Another continues that range further south into the departments of Ayacucho and Cuzco but the cited survey does not state which subspecies was found there. Subspecies M. s. flavovirens is found from Cuzco south through Puno department and Bolivia into far northern Argentina's Jujuy and Salta provinces. Much doubt has been cast on a specimen from Colombia that was identified as this species; the species is not included in the list of Colombian bird species.",
      "The pale-legged warbler inhabits the interior and edges of humid montane forest, where it favors dense undergrowth along small watercourses and also stands of Chusquea bamboo. Sources differ slightly on its elevational range. One states it is mostly 1,800 to 3,050 m (5,900 to 10,000 ft) but is found as low as 1,500 m (4,900 ft) in Argentina. Another says it ranges between 1,700 and 2,900 m (5,600 and 9,500 ft) in Peru."
     ]
    },

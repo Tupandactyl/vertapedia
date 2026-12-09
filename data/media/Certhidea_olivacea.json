@@ -1,10 +1,10 @@
 {
  "sci": "Certhidea olivacea",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 200000,
   "name": "Certhidea olivacea",
-  "observations": 233,
+  "observations": 247,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Green_warbler-finch",
   "common": "Green Warbler-Finch"
  },
@@ -18,44 +18,20 @@
    "date": "2021-06-11"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/733148042/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Grigory Heaton, some rights reserved (CC BY-NC)",
+   "obs": 399594319,
+   "place": "Isabela, Ecuador",
+   "date": "2026-07-11"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/516365919/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Nancy Holcroft Benson, some rights reserved (CC BY-NC)",
    "obs": 287189284,
    "place": "Santa Rosa, Ecuador",
    "date": "2025-05-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/673478102/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Angie, some rights reserved (CC BY-NC)",
-   "obs": 368725293,
-   "place": "Pit Craters, Ecuador",
-   "date": "2022-05-17"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458964431/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 256039849,
-   "place": "Isabela, Ecuador",
-   "date": "2024-12-09"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13383539/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Scott Bowers, some rights reserved (CC BY-NC)",
-   "obs": 9773311,
-   "place": "Isla Santa Cruz - Highlands",
-   "date": "2006-12-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/68880166/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Scott Wilson, some rights reserved (CC BY-NC)",
-   "obs": 43410286,
-   "place": "Los Gemelos trail, Santa Cruz, Ecuador",
-   "date": "2015-11-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/524072824/{size}.jpg",
@@ -66,18 +42,42 @@
    "date": "2025-06-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/733148042/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/68880166/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Grigory Heaton, some rights reserved (CC BY-NC)",
-   "obs": 399594319,
+   "attribution": "(c) Scott Wilson, some rights reserved (CC BY-NC)",
+   "obs": 43410286,
+   "place": "Los Gemelos trail, Santa Cruz, Ecuador",
+   "date": "2015-11-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458964431/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 256039849,
    "place": "Isabela, Ecuador",
-   "date": "2026-07-11"
+   "date": "2024-12-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/673478102/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Angie, some rights reserved (CC BY-NC)",
+   "obs": 368725293,
+   "place": "Pit Craters, Ecuador",
+   "date": "2022-05-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13383539/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Scott Bowers, some rights reserved (CC BY-NC)",
+   "obs": 9773311,
+   "place": "Isla Santa Cruz - Highlands",
+   "date": "2006-12-11"
   }
  ],
  "wiki": {
   "title": "Green warbler-finch",
   "url": "https://en.wikipedia.org/wiki/Green_warbler-finch",
-  "revision": 1373717167,
+  "revision": 1379734109,
   "sections": [
    {
     "h": null,

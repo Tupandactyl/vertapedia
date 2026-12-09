@@ -1,30 +1,14 @@
 {
  "sci": "Anthus pallidiventris",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 13745,
   "name": "Anthus pallidiventris",
-  "observations": 142,
+  "observations": 145,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Long-legged_pipit",
   "common": "Long-legged Pipit"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/115180507/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) bureaubenjamin, some rights reserved (CC BY-NC)",
-   "obs": 70809263,
-   "place": "Lekoko, Gabon",
-   "date": "2021-03-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/512017959/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Pedro Beja, some rights reserved (CC BY-NC)",
-   "obs": 284880624,
-   "place": "Ciudad de la Paz, Equatorial Guinea",
-   "date": "2025-05-28"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/88939446/{size}.jpg",
    "license": "cc-by-nc",
@@ -42,12 +26,20 @@
    "date": "2025-08-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605860285/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Nathan Van Cooten, some rights reserved (CC BY)",
-   "obs": 333712689,
-   "place": "X86R+56G, Kobékobe, Gabon",
-   "date": "2026-01-06"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/115180507/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) bureaubenjamin, some rights reserved (CC BY-NC)",
+   "obs": 70809263,
+   "place": "Lekoko, Gabon",
+   "date": "2021-03-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/512017959/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Pedro Beja, some rights reserved (CC BY-NC)",
+   "obs": 284880624,
+   "place": "Ciudad de la Paz, Equatorial Guinea",
+   "date": "2025-05-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/543734312/{size}.jpg",
@@ -58,6 +50,14 @@
    "date": "2025-03-27"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/512710630/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) congonaturalist, some rights reserved (CC BY-NC)",
+   "obs": 285246820,
+   "place": "Mbomo, Odzala-Kokoua, CG-CO, CG",
+   "date": "2025-05-26"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345500104/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Royle Safaris, some rights reserved (CC BY-NC)",
@@ -66,18 +66,18 @@
    "date": "2023-06-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/512710630/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) congonaturalist, some rights reserved (CC BY-NC)",
-   "obs": 285246820,
-   "place": "Mbomo, Odzala-Kokoua, CG-CO, CG",
-   "date": "2025-05-26"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605860285/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Nathan Van Cooten, some rights reserved (CC BY)",
+   "obs": 333712689,
+   "place": "X86R+56G, Kobékobe, Gabon",
+   "date": "2026-01-06"
   }
  ],
  "wiki": {
   "title": "Long-legged pipit",
   "url": "https://en.wikipedia.org/wiki/Long-legged_pipit",
-  "revision": 1314659052,
+  "revision": 1385825730,
   "sections": [
    {
     "h": null,

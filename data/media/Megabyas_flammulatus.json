@@ -1,10 +1,10 @@
 {
  "sci": "Megabyas flammulatus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-09",
  "inat": {
   "id": 73009,
   "name": "Megabyas flammulatus",
-  "observations": 80,
+  "observations": 85,
   "wikipedia_url": "http://en.wikipedia.org/wiki/African_shrike-flycatcher",
   "common": "African Shrike-flycatcher"
  },
@@ -34,14 +34,6 @@
    "date": "2021-12-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/397620162/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Heinrich Human, some rights reserved (CC BY-NC)",
-   "obs": 224354923,
-   "place": "Kamwenge, Uganda",
-   "date": "2021-06-24"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/229701253/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC)",
@@ -50,12 +42,12 @@
    "date": "2022-07-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112337397/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/397620162/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Anne Laudisoit, some rights reserved (CC BY-NC)",
-   "obs": 69253836,
-   "place": "Ituri, FG1",
-   "date": "2021-02-07"
+   "attribution": "(c) Heinrich Human, some rights reserved (CC BY-NC)",
+   "obs": 224354923,
+   "place": "Kamwenge, Uganda",
+   "date": "2021-06-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/108647072/{size}.jpg",
@@ -64,6 +56,14 @@
    "obs": 67271872,
    "place": "Unnamed Road, Sérédou, Guinee",
    "date": "2019-11-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112337397/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Anne Laudisoit, some rights reserved (CC BY-NC)",
+   "obs": 69253836,
+   "place": "Ituri, FG1",
+   "date": "2021-02-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248494915/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "African shrike-flycatcher",
   "url": "https://en.wikipedia.org/wiki/African_shrike-flycatcher",
-  "revision": 1359402094,
+  "revision": 1380739984,
   "sections": [
    {
     "h": null,
