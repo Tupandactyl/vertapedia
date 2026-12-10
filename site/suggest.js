@@ -71,16 +71,21 @@
     return "find.html?q=" + encodeURIComponent(r[2]);
   };
 
+  // 머리 검색창(form.hs)과 첫 화면 큰 검색창(form.bigs) 모두에 붙인다
+  var css = false;
   document.addEventListener("DOMContentLoaded", function () {
-    var form = document.querySelector("form.hs"), input = form && form.querySelector("input");
+    Array.prototype.forEach.call(document.querySelectorAll("form.hs, form.bigs"), bind);
+  });
+  function bind(form, n) {
+    var input = form.querySelector("input");
     if (!input) return;
     form.style.position = "relative";
     input.setAttribute("autocomplete", "off");
     input.setAttribute("role", "combobox");
     input.setAttribute("aria-expanded", "false");
-    input.setAttribute("aria-controls", "hs-list");
+    input.setAttribute("aria-controls", "hs-list" + n);
     var box = document.createElement("ul");
-    box.id = "hs-list";
+    box.id = "hs-list" + n;
     box.className = "hs-list";
     box.setAttribute("role", "listbox");
     box.hidden = true;
@@ -92,7 +97,7 @@
       ".hs-list li a:hover,.hs-list li a.on{background:var(--moss-soft)}" +
       ".hs-list .rk{font-size:11px;color:var(--muted);min-width:18px}.hs-list .s{color:var(--muted);font-size:12.5px;font-style:italic;" +
       "overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.hs-list .al{color:var(--muted);font-size:12px}";
-    document.head.appendChild(st);
+    if (!css) { document.head.appendChild(st); css = true; }
     var items = [], cur = -1, tmr;
     function draw() {
       var q = input.value, k = key(q);
@@ -127,5 +132,5 @@
     });
     box.addEventListener("click", function () { box.hidden = true; input.blur(); });
     document.addEventListener("click", function (e) { if (!form.contains(e.target)) box.hidden = true; });
-  });
+  }
 })();
