@@ -84,6 +84,10 @@ jobs:
           python scripts/build_site.py
           python scripts/build_phylo.py
           python scripts/build_review.py
+      - name: 배포 전 점검 (자바스크립트 문법·종 문서 자료)
+        if: steps.plan.outputs.deploy == 'true'
+        run: |
+          python scripts/check_site.py
           rm site/*.template.html
       - uses: actions/upload-pages-artifact@v3
         if: steps.plan.outputs.deploy == 'true'
