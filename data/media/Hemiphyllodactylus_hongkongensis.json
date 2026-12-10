@@ -1,10 +1,10 @@
 {
  "sci": "Hemiphyllodactylus hongkongensis",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 738104,
   "name": "Hemiphyllodactylus hongkongensis",
-  "observations": 240,
+  "observations": 246,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Hemiphyllodactylus_hongkongensis",
   "common": "Hong Kong Slender Gecko"
  },
@@ -19,8 +19,8 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172302527/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Lawrence Hylton, some rights reserved (CC BY)",
+   "license": "cc-by-nc",
+   "attribution": "(c) Lawrence Hylton, some rights reserved (CC BY-NC)",
    "obs": 103004187,
    "place": null,
    "date": "2021-12-13"
@@ -34,12 +34,28 @@
    "date": "2023-04-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/645229340/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/637044343/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Gilbert Ho, some rights reserved (CC BY-NC)",
-   "obs": 353654475,
-   "place": "香港山頂",
-   "date": "2026-04-25"
+   "attribution": "(c) vivi1874, some rights reserved (CC BY-NC)",
+   "obs": 349237340,
+   "place": "香港",
+   "date": "2026-04-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/637135878/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Terence Leung, some rights reserved (CC BY-NC)",
+   "obs": 349283018,
+   "place": null,
+   "date": "2026-04-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/535836652/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ben Chisem, some rights reserved (CC BY-NC)",
+   "obs": 297526128,
+   "place": "The Peak, Hong Kong",
+   "date": "2025-07-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/332623576/{size}.png",
@@ -50,28 +66,12 @@
    "date": "2023-10-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/473147627/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) 虹, some rights reserved (CC BY-NC)",
-   "obs": 263380053,
-   "place": "Ningde, CN-FJ, CN",
-   "date": "2025-02-28"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/473615914/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) JIN Pin-Tsen, some rights reserved (CC BY-NC)",
    "obs": 263617168,
    "place": "Ningde, CN-FJ, CN",
    "date": "2025-03-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/482847010/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) 虹, some rights reserved (CC BY-NC)",
-   "obs": 268610897,
-   "place": "Ningde, CN-FJ, CN",
-   "date": "2025-04-05"
   }
  ],
  "wiki": {

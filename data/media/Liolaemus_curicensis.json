@@ -1,10 +1,10 @@
 {
  "sci": "Liolaemus curicensis",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 200949,
   "name": "Liolaemus curicensis",
-  "observations": 51,
+  "observations": 52,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Liolaemus_curicensis",
   "common": "Curicó Smooth-throated Lizard"
  },
@@ -26,22 +26,6 @@
    "date": "2018-02-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/399516175/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) rodrigo_contreras-aguilera, some rights reserved (CC BY-NC)",
-   "obs": 225346114,
-   "place": "Colchagua, O'Higgins, Chile",
-   "date": "2024-04-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/358962509/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) elpatogavilan, some rights reserved (CC BY-NC)",
-   "obs": 203189872,
-   "place": "Parque Nacional Radal Siete Tazas, Molina, Región del Maule, CL",
-   "date": "2024-03-16"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/466203524/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Matías, some rights reserved (CC BY-NC)",
@@ -56,6 +40,22 @@
    "obs": 348585931,
    "place": "Melipilla, Región Metropolitana, Chile",
    "date": "2026-04-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/399516175/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) rodrigo_contreras-aguilera, some rights reserved (CC BY-NC)",
+   "obs": 225346114,
+   "place": "Colchagua, O'Higgins, Chile",
+   "date": "2024-04-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/358962509/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) elpatogavilan, some rights reserved (CC BY-NC)",
+   "obs": 203189872,
+   "place": "Parque Nacional Radal Siete Tazas, Molina, Región del Maule, CL",
+   "date": "2024-03-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64523778/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Liolaemus curicensis",
   "url": "https://en.wikipedia.org/wiki/Liolaemus_curicensis",
-  "revision": 1354864241,
+  "revision": 1389164070,
   "sections": [
    {
     "h": null,

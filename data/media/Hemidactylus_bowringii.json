@@ -1,10 +1,10 @@
 {
  "sci": "Hemidactylus bowringii",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 68344,
   "name": "Hemidactylus bowringii",
-  "observations": 3264,
+  "observations": 3413,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Oriental_leaf-toed_gecko",
   "common": "Oriental House Gecko"
  },
@@ -35,11 +35,19 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/226165480/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) 卢江离, some rights reserved (CC BY)",
+   "license": "cc-by-nc",
+   "attribution": "(c) 卢江离, some rights reserved (CC BY-NC)",
    "obs": 132832245,
    "place": "Shenzhen, CN-GD, CN",
    "date": "2020-06-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/750298197/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Eric Ching, some rights reserved (CC BY-NC)",
+   "obs": 408198134,
+   "place": "Hong Kong Wetland Park, New Territories, Hong Kong",
+   "date": "2026-10-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28861198/{size}.jpeg",
@@ -64,14 +72,6 @@
    "obs": 57718577,
    "place": "香港岛, 薄扶林, HK",
    "date": "2020-08-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/433016822/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Yee, some rights reserved (CC BY-NC)",
-   "obs": 242873082,
-   "place": "臺北城市科技大學, 北投區, TPE, TW",
-   "date": "2023-06-04"
   }
  ],
  "wiki": {

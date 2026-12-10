@@ -1,10 +1,10 @@
 {
  "sci": "Hemidactylus whitakeri",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 797689,
   "name": "Hemidactylus whitakeri",
-  "observations": 320,
+  "observations": 335,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Hemidactylus_whitakeri",
   "common": "Whitaker’s Termite Hill Gecko"
  },
@@ -18,20 +18,20 @@
    "date": "2021-04-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/319011144/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Harsha Jayaramaiah, some rights reserved (CC BY)",
-   "obs": 182910004,
-   "place": "8MQ8+CW4, Karahalli, Karnataka 562110, India",
-   "date": "2023-09-12"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/381323919/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Jyotsna Nag, some rights reserved (CC BY)",
    "obs": 215663141,
    "place": "Canara Bank Layout, Rajiv Gandhi Nagar, Kodigehalli, Bengaluru, Karnataka, India",
    "date": "2024-05-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/319011144/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Harsha Jayaramaiah, some rights reserved (CC BY)",
+   "obs": 182910004,
+   "place": "8MQ8+CW4, Karahalli, Karnataka 562110, India",
+   "date": "2023-09-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205966064/{size}.jpeg",
@@ -60,7 +60,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336640003/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Chinmay Pathak, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Dr. Chinmay kishor Pathak, some rights reserved (CC BY-NC)",
    "obs": 191836660,
    "place": "Chitradurga, Karnataka, India",
    "date": "2023-04-23"
@@ -96,10 +96,16 @@
    "photo": 76389279
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/84490972/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Firos AK, some rights reserved (CC BY), uploaded by Firos AK",
-   "photo": 84490972
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336640003/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dr. Chinmay kishor Pathak, some rights reserved (CC BY-NC), uploaded by Dr. Chinmay kishor Pathak",
+   "photo": 336640003
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336640019/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dr. Chinmay kishor Pathak, some rights reserved (CC BY-NC), uploaded by Dr. Chinmay kishor Pathak",
+   "photo": 336640019
   }
  ]
 }

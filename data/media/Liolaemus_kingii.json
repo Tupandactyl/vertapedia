@@ -1,10 +1,10 @@
 {
  "sci": "Liolaemus kingii",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 39186,
   "name": "Liolaemus kingii",
-  "observations": 74,
+  "observations": 83,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Liolaemus_kingii",
   "common": "Port Desire Smooth-throated Lizard"
  },
@@ -34,14 +34,6 @@
    "date": "2022-03-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/78526096/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Carlos Schmidtutz, some rights reserved (CC BY-NC)",
-   "obs": 49467602,
-   "place": "Parque Nacional Bosques Petrificados de Jaramillo, Santa Cruz, Argentina",
-   "date": "2020-01-10"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26455030/{size}.jpeg",
    "license": "cc0",
    "attribution": "no rights reserved",
@@ -58,26 +50,34 @@
    "date": "2012-11-17"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/78526096/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Carlos Schmidtutz, some rights reserved (CC BY-NC)",
+   "obs": 49467602,
+   "place": "Parque Nacional Bosques Petrificados de Jaramillo, Santa Cruz, Argentina",
+   "date": "2020-01-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/753418050/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Fernando Vidal, some rights reserved (CC BY-NC)",
+   "obs": 409729154,
+   "place": "Escalante, Chubut, Argentina",
+   "date": "2026-10-16"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/145811840/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) rdsage, some rights reserved (CC BY-NC)",
    "obs": 88378959,
    "place": "Deseado Department, Santa Cruz Province, Argentina",
    "date": "1975-12-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/272191222/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Adrian Braidotti, some rights reserved (CC BY-NC)",
-   "obs": 157421285,
-   "place": "Cañón del Río Pinturas, Santa Cruz, Argentina",
-   "date": "2023-04-11"
   }
  ],
  "wiki": {
   "title": "Liolaemus kingii",
   "url": "https://en.wikipedia.org/wiki/Liolaemus_kingii",
-  "revision": 1355152821,
+  "revision": 1389164264,
   "sections": [
    {
     "h": null,

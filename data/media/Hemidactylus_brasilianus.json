@@ -1,10 +1,10 @@
 {
  "sci": "Hemidactylus brasilianus",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 33500,
   "name": "Hemidactylus brasilianus",
-  "observations": 109,
+  "observations": 116,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Amaral's_Brazilian_gecko",
   "common": "Brazilian Half-toed Gecko"
  },
@@ -16,6 +16,22 @@
    "obs": 332614333,
    "place": "Casa Nova - BA, 47300-000, Brasil",
    "date": "2025-05-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/692963815/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Robin Heymans, some rights reserved (CC BY-NC)",
+   "obs": 378869698,
+   "place": "Palmeiras - Bahia, Brésil",
+   "date": "2026-01-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/725400492/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gabriel de Jesus Mercês, some rights reserved (CC BY-NC)",
+   "obs": 395611073,
+   "place": "Junco, Juazeiro - BA, Brasil",
+   "date": "2026-08-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12166161/{size}.jpeg",
@@ -34,6 +50,14 @@
    "date": "2023-06-22"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/765584665/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) André Molina de Albuquerque, some rights reserved (CC BY-NC)",
+   "obs": 415746187,
+   "place": "Brasil",
+   "date": "2026-06-02"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/85634717/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Paulo Nogueira, some rights reserved (CC BY)",
@@ -48,36 +72,12 @@
    "obs": 320077520,
    "place": "2PV3+W7 - Serra Talhada, PE, Brasil",
    "date": "2025-10-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/511665766/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Thomaz de Carvalho Callado, some rights reserved (CC BY)",
-   "obs": 284693440,
-   "place": "São Bento do Norte - RN, Brasil",
-   "date": "2025-04-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/99430273/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Frederico Acaz Sonntag, some rights reserved (CC BY-NC)",
-   "obs": 62085766,
-   "place": "Pico do Jabre, Maturéia, BR-PB, BR",
-   "date": "2019-11-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/221600463/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Frederico Acaz Sonntag, some rights reserved (CC BY-NC)",
-   "obs": 130316117,
-   "place": "Maturéia - PB, Brasil",
-   "date": "2022-08-04"
   }
  ],
  "wiki": {
   "title": "Amaral's Brazilian gecko",
   "url": "https://en.wikipedia.org/wiki/Amaral%27s_Brazilian_gecko",
-  "revision": 1368526005,
+  "revision": 1385846850,
   "sections": [
    {
     "h": null,

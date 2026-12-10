@@ -1,10 +1,10 @@
 {
  "sci": "Liolaemus lemniscatus",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 39179,
   "name": "Liolaemus lemniscatus",
-  "observations": 2225,
+  "observations": 2414,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Liolaemus_lemniscatus",
   "common": "Valparaiso Smooth-throated Lizard"
  },
@@ -34,12 +34,28 @@
    "date": "2021-12-12"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/749356625/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Danny Castro, some rights reserved (CC BY)",
+   "obs": 407739753,
+   "place": "Cholchol, Araucanía, Chile",
+   "date": "2026-10-10"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/602475989/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Rigoberto Yáñez, some rights reserved (CC BY-NC)",
    "obs": 332032180,
    "place": "58RQ+PJ, Santo Domingo, Valparaíso, Chile",
    "date": "2025-12-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/756472963/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) rukachucao, some rights reserved (CC BY-NC)",
+   "obs": 411230996,
+   "place": "Talcamávida, Hualqui, Región del Biobío, CL",
+   "date": "2026-10-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/261287941/{size}.jpeg",
@@ -50,28 +66,12 @@
    "date": "2009-10-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/106076828/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ernesto Octavio Guzman Tapia, some rights reserved (CC BY-NC)",
-   "obs": 65860772,
-   "place": "San Antonio, Valparaíso, Chile",
-   "date": "2020-11-21"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/578539296/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Pablo Concha, some rights reserved (CC BY-NC)",
    "obs": 320014048,
    "place": "Itahue, Molina, Región del Maule, CL",
    "date": "2025-10-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30896950/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Eneas Acevedo Gutiérrez, some rights reserved (CC BY-NC)",
-   "obs": 20016851,
-   "place": "Cachapoal, Región del Libertador Gral. Bernardo O’Higgins, Chile",
-   "date": "2016-12-17"
   }
  ],
  "wiki": {

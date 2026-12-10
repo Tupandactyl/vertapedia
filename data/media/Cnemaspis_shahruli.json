@@ -1,14 +1,30 @@
 {
  "sci": "Cnemaspis shahruli",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 98071,
   "name": "Cnemaspis shahruli",
-  "observations": 2,
+  "observations": 5,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Cnemaspis_shahruli",
   "common": "Telok Bahang Round-eyed Gecko"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/290825128/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nadja Baumgartner, some rights reserved (CC BY-NC)",
+   "obs": 167851008,
+   "place": "11100, Penang, Malaysia",
+   "date": "2023-03-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/290783906/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nadja Baumgartner, some rights reserved (CC BY-NC)",
+   "obs": 167828326,
+   "place": "Penang Butterfly Farm",
+   "date": "2023-03-22"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/479552852/{size}.jpeg",
    "license": "cc-by-nc",
@@ -21,7 +37,7 @@
  "wiki": {
   "title": "Cnemaspis shahruli",
   "url": "https://en.wikipedia.org/wiki/Cnemaspis_shahruli",
-  "revision": 1376333744,
+  "revision": 1386049662,
   "sections": [
    {
     "h": null,
@@ -36,10 +52,8 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/479552852/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Alexius L.Z.L, some rights reserved (CC BY-NC), uploaded by Alexius L.Z.L",
+   "attribution": "(c) Alexius, some rights reserved (CC BY-NC), uploaded by Alexius",
    "photo": 479552852
   }
- ],
- "commons": [],
- "commons_checked": "2026-11-16"
+ ]
 }

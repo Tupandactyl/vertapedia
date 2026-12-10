@@ -1,21 +1,29 @@
 {
  "sci": "Liolaemus buergeri",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 39240,
   "name": "Liolaemus buergeri",
-  "observations": 154,
+  "observations": 163,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Liolaemus_buergeri",
   "common": "Planchón Smooth-throated Lizard"
  },
  "photos": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247214815/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59671489/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Guillermo Debandi, some rights reserved (CC BY)",
+   "obs": 37619061,
+   "place": "Malargüe, Mendoza, Argentina",
+   "date": "2017-03-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/586650980/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Hederd Torres García, some rights reserved (CC BY-NC)",
-   "obs": 144080102,
-   "place": "Chile",
-   "date": "2022-12-08"
+   "attribution": "(c) Juan Carlos Neira, some rights reserved (CC BY-NC)",
+   "obs": 324150771,
+   "place": "Talca, CL-ML, CL",
+   "date": "2025-10-30"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244845875/{size}.jpg",
@@ -34,28 +42,20 @@
    "date": "2023-01-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59671489/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Guillermo Debandi, some rights reserved (CC BY)",
-   "obs": 37619061,
-   "place": "Malargüe, Mendoza, Argentina",
-   "date": "2017-03-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/586650980/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247214815/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Juan Carlos Neira, some rights reserved (CC BY-NC)",
-   "obs": 324150771,
-   "place": "Talca, CL-ML, CL",
-   "date": "2025-10-30"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247359358/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Sebastian Haeger, some rights reserved (CC BY-NC)",
-   "obs": 144153761,
+   "attribution": "(c) Hederd Torres García, some rights reserved (CC BY-NC)",
+   "obs": 144080102,
    "place": "Chile",
    "date": "2022-12-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179669622/{size}.jpeg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) David C. Blackburn, some rights reserved (CC BY-NC-SA)",
+   "obs": 106891967,
+   "place": "Chile",
+   "date": "2022-02-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59671484/{size}.jpeg",
@@ -66,18 +66,18 @@
    "date": "2017-03-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179669622/{size}.jpeg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) David C. Blackburn, some rights reserved (CC BY-NC-SA)",
-   "obs": 106891967,
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/219671951/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Nicolás Villaseca Merino, some rights reserved (CC BY-SA)",
+   "obs": 129275908,
    "place": "Chile",
-   "date": "2022-02-12"
+   "date": "2019-01-15"
   }
  ],
  "wiki": {
   "title": "Liolaemus buergeri",
   "url": "https://en.wikipedia.org/wiki/Liolaemus_buergeri",
-  "revision": 1354861258,
+  "revision": 1389163940,
   "sections": [
    {
     "h": null,

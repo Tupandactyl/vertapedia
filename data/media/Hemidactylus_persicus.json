@@ -1,14 +1,22 @@
 {
  "sci": "Hemidactylus persicus",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 34470,
   "name": "Hemidactylus persicus",
-  "observations": 95,
+  "observations": 98,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Hemidactylus_persicus",
   "common": "Persian Leaf-toed Gecko"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57171260/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Parham Beyhaghi, some rights reserved (CC BY-NC)",
+   "obs": 36187019,
+   "place": "Bushehr Province, Iran",
+   "date": "2019-10-04"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179483757/{size}.jpeg",
    "license": "cc-by-nc",
@@ -64,14 +72,6 @@
    "obs": 369976146,
    "place": "Umm Al Daman - Dubai - United Arab Emirates",
    "date": "2025-01-22"
-  },
-  {
-   "url": "https://static.inaturalist.org/photos/2478490/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Tamsin Carlisle, some rights reserved (CC BY-NC-SA)",
-   "obs": 2074316,
-   "place": "Jumeirah Beach Residence, Dubai",
-   "date": "2015-10-04"
   }
  ],
  "wiki": {
@@ -106,10 +106,22 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/400736201/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sebastian Voitel, some rights reserved (CC BY-NC), uploaded by Sebastian Voitel",
+   "photo": 400736201
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/271069/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) 2011 Todd Pierson, some rights reserved (CC BY-NC)",
    "photo": 271069
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/135540614/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Kseniia Marianna Prondzynska, some rights reserved (CC BY), uploaded by Kseniia Marianna Prondzynska",
+   "photo": 135540614
   }
  ]
 }

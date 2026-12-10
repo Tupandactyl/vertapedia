@@ -1,10 +1,10 @@
 {
  "sci": "Cyrtodactylus sadleiri",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 33292,
   "name": "Cyrtodactylus sadleiri",
-  "observations": 29,
+  "observations": 50,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Cyrtodactylus_sadleiri",
   "common": "Christmas Island Giant Gecko"
  },
@@ -42,14 +42,6 @@
    "date": "2025-09-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/649882299/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) tstewart582000, some rights reserved (CC BY-NC)",
-   "obs": 356366059,
-   "place": null,
-   "date": "2026-04-27"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/527521389/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) jatfi, some rights reserved (CC BY-NC)",
@@ -58,26 +50,34 @@
    "date": "2025-05-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459846379/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/649882299/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) tanyahattingh, some rights reserved (CC BY-NC)",
-   "obs": 256469875,
+   "attribution": "(c) tstewart582000, some rights reserved (CC BY-NC)",
+   "obs": 356366059,
    "place": null,
-   "date": "2024-12-06"
+   "date": "2026-04-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/562215098/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768408989/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) EcoNeighbour_, some rights reserved (CC BY-NC)",
-   "obs": 311441026,
+   "attribution": "(c) miles michaud, some rights reserved (CC BY-NC)",
+   "obs": 417170837,
    "place": null,
-   "date": "2016-02-12"
+   "date": "2026-11-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766605222/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) miles michaud, some rights reserved (CC BY-NC)",
+   "obs": 416272070,
+   "place": null,
+   "date": "2026-11-22"
   }
  ],
  "wiki": {
   "title": "Cyrtodactylus sadleiri",
   "url": "https://en.wikipedia.org/wiki/Cyrtodactylus_sadleiri",
-  "revision": 1377274044,
+  "revision": 1389159945,
   "sections": [
    {
     "h": null,
@@ -90,11 +90,11 @@
     "h": "Etymology",
     "level": 2,
     "paras": [
-     "The specific name, sadleiri, is in honour of \"Dr. R. Sadleir\"."
+     "The specific name, sadleiri, is in honour of \"Dr. R. Sadleir\". The species has the common names giant gecko, Christmas Island giant gecko, Sadleir's bow-fingered gecko, and Christmas Island forest gecko."
     ]
    },
    {
-    "h": "Habitat",
+    "h": "Distribution and habitat",
     "level": 2,
     "paras": [
      "The preferred natural habitat of C. sadleiri is forest, at altitudes from sea level to 300 m (980 ft)."
@@ -104,7 +104,14 @@
     "h": "Reproduction",
     "level": 2,
     "paras": [
-     "C. sadleiri is oviparous."
+     "Cyrtodactylus sadleiri is oviparous, laying eggs in clutches of two."
+    ]
+   },
+   {
+    "h": "Conservation",
+    "level": 2,
+    "paras": [
+     "Cyrtodactylus sadleiri is considered to be endangered by the IUCN on the IUCN Red List. It is endemic to a single island where it is vulnerable to the threats posed by invasive species and habitat degradation. The populations of native reptiles on Christmas Island have declined precipitously since the introduction of the Asian wolf snake in the 1980s, and the consequent extinctions of several of these species may further increase pressure on Cyrtodactylus sadleiri as the snake has fewer other options for prey. The gecko also faces the threat of predation by several other invasives, such as the black rat, feral cats, yellow crazy ants, and the giant centipede Scolopendra subspinipes. The other major threat to the gecko is the degradation of its habitat by mining and deforestation. The combination of these threats means that the gecko, although still common across vegetated areas on the island, has probably suffered a significant decline in its population over the past three generations."
     ]
    }
   ]

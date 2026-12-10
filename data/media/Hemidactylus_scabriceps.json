@@ -1,10 +1,10 @@
 {
  "sci": "Hemidactylus scabriceps",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 34461,
   "name": "Hemidactylus scabriceps",
-  "observations": 12,
+  "observations": 13,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Hemidactylus_scabriceps",
   "common": "Scaly Gecko"
  },
@@ -26,6 +26,22 @@
    "date": "2023-01-14"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/704909006/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Anjoe Shaiju, some rights reserved (CC BY-NC)",
+   "obs": 384988536,
+   "place": "GXXG+H2P, Thirumaraiyur, Nazareth, Tamil Nadu 628617, India",
+   "date": "2026-07-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/510715474/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Vinod Kumar, some rights reserved (CC BY-NC)",
+   "obs": 284188782,
+   "place": "MF42+343, Pappankulam South, Tamil Nadu 627416, India",
+   "date": "2023-12-03"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/90480919/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Prasanth, some rights reserved (CC BY-NC)",
@@ -34,18 +50,34 @@
    "date": "2019-10-05"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/687121994/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Selvaganesh K, some rights reserved (CC BY)",
+   "obs": 375843636,
+   "place": "Arasoor II, Tamil Nadu 627657, India",
+   "date": "2026-06-20"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/700836532/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Vinoba Anand, some rights reserved (CC BY-NC)",
    "obs": 382938637,
    "place": "7H55+R69, Kumarapuram, Tamil Nadu 629301, India",
    "date": "2026-06-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/759243839/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) guru_sankar_government_high_school, some rights reserved (CC BY-NC)",
+   "obs": 412605446,
+   "place": "Munanjipatti, Tamil Nadu, India",
+   "date": "2026-10-16"
   }
  ],
  "wiki": {
   "title": "Scaly gecko",
   "url": "https://en.wikipedia.org/wiki/Scaly_gecko",
-  "revision": 1327796808,
+  "revision": 1381780543,
   "sections": [
    {
     "h": null,

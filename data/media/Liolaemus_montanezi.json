@@ -1,14 +1,31 @@
 {
  "sci": "Liolaemus montanezi",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 104677,
   "name": "Liolaemus montanezi",
-  "observations": 0,
+  "observations": 2,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Liolaemus_montanezi",
   "common": null
  },
- "photos": [],
+ "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/412079969/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Maël Dewynter, some rights reserved (CC BY-NC)",
+   "obs": 231977845,
+   "place": "Cto. Parque Triásico Ischigualasto, San Juan, Argentine",
+   "date": "2005-04-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59532554/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) edu_bal, some rights reserved (CC BY-NC)",
+   "obs": 37541117,
+   "place": "Reserva San Guillermo, San Juan, Argentina",
+   "date": "2016-02-08"
+  }
+ ],
  "wiki": {
   "title": "Liolaemus montanezi",
   "url": "https://en.wikipedia.org/wiki/Liolaemus_montanezi",
@@ -51,7 +68,14 @@
    }
   ]
  },
- "curated": [],
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59532554/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) edu_bal, some rights reserved (CC BY-NC), uploaded by edu_bal",
+   "photo": 59532554
+  }
+ ],
  "commons": [],
  "commons_checked": "2026-11-16"
 }

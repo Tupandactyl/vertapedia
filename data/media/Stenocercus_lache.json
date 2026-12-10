@@ -1,10 +1,10 @@
 {
  "sci": "Stenocercus lache",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 39023,
   "name": "Stenocercus lache",
-  "observations": 26,
+  "observations": 28,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Stenocercus_lache",
   "common": null
  },
@@ -89,6 +89,12 @@
   ]
  },
  "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613535710/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Iván Lau, some rights reserved (CC BY-NC), uploaded by Iván Lau",
+   "photo": 613535710
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/70575491/{size}.jpg",
    "license": "cc-by-nc",

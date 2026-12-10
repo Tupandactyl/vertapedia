@@ -1,10 +1,10 @@
 {
  "sci": "Gehyra mutilata",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 34630,
   "name": "Gehyra mutilata",
-  "observations": 5896,
+  "observations": 6107,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Gehyra_mutilata",
   "common": "Common Four-clawed Gecko"
  },
@@ -35,11 +35,19 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470068128/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Foo Chuan Wei, some rights reserved (CC BY-NC)",
+   "license": "cc-by",
+   "attribution": "(c) Foo Chuan Wei, some rights reserved (CC BY)",
    "obs": 261630004,
    "place": null,
    "date": "2025-02-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/649504117/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Himadri, some rights reserved (CC BY-NC)",
+   "obs": 356164529,
+   "place": "2JPF+HHP, Sasthamcotta, Kerala 690521, India",
+   "date": "2026-04-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/122514586/{size}.jpeg",
@@ -64,20 +72,12 @@
    "obs": 70336670,
    "place": "Semarang, Jawa Tengah, Indonesia",
    "date": "2021-02-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5989607/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Forest_13, some rights reserved (CC BY-NC)",
-   "obs": 4918445,
-   "place": "Miguel Hidalgo, 44760 Guadalajara, Jal., México",
-   "date": "2016-04-03"
   }
  ],
  "wiki": {
   "title": "Gehyra mutilata",
   "url": "https://en.wikipedia.org/wiki/Gehyra_mutilata",
-  "revision": 1366453031,
+  "revision": 1385865192,
   "sections": [
    {
     "h": null,

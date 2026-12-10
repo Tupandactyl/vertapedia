@@ -1,10 +1,10 @@
 {
  "sci": "Microlophus bivittatus",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 105790,
   "name": "Microlophus bivittatus",
-  "observations": 2027,
+  "observations": 2127,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Microlophus_bivittatus",
   "common": "San Cristobal Lava Lizard"
  },
@@ -34,14 +34,6 @@
    "date": "2025-01-31"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9542897/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Diego Tamayo, some rights reserved (CC BY-NC)",
-   "obs": 7359659,
-   "place": "Unnamed Road Ecuador",
-   "date": "2017-08-02"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/533268589/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Marie Tarrant, some rights reserved (CC BY-NC)",
@@ -50,28 +42,36 @@
    "date": "2025-07-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/224902554/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9542897/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Tomás Guerrero-Molina, some rights reserved (CC BY-NC)",
-   "obs": 132098087,
+   "attribution": "(c) Diego Tamayo, some rights reserved (CC BY-NC)",
+   "obs": 7359659,
+   "place": "Unnamed Road Ecuador",
+   "date": "2017-08-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/284702048/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Tyler Vogel, some rights reserved (CC BY)",
+   "obs": 164540165,
+   "place": "El Progreso, Ecuador",
+   "date": "2023-05-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/309993279/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) grahamcm, some rights reserved (CC BY-NC)",
+   "obs": 178173988,
+   "place": "Parque Nacional Galápagos, San Cristobal, Galapagos, EC",
+   "date": "2023-08-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/304632412/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Eric Carpenter, some rights reserved (CC BY-NC)",
+   "obs": 175296640,
    "place": "San Cristobal, Ecuador",
-   "date": "2022-08-15"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102423167/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Juan Arias Bermeo, some rights reserved (CC BY-NC)",
-   "obs": 63782806,
-   "place": "Isla de San Cristóbal, Ecuador",
-   "date": "2020-10-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346977143/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Michal Slaný, some rights reserved (CC BY-NC)",
-   "obs": 197058214,
-   "place": "San Cristobal, Ekvádor",
-   "date": "2019-04-10"
+   "date": "2023-06-23"
   }
  ],
  "wiki": {

@@ -1,14 +1,23 @@
 {
  "sci": "Cyrtodactylus pecelmadiun",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 1637359,
   "name": "Cyrtodactylus pecelmadiun",
-  "observations": 1,
+  "observations": 4,
   "wikipedia_url": null,
   "common": "Pecelmadiun’s Bent-toed Gecko"
  },
- "photos": [],
+ "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/765674950/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Muhammad Taufiq Arrachman, some rights reserved (CC BY-NC)",
+   "obs": 415741167,
+   "place": "Kabupaten Madiun, Jawa Timur, Indonesia",
+   "date": "2026-11-19"
+  }
+ ],
  "wiki": {
   "title": "Cyrtodactylus pecelmadiun",
   "url": "https://en.wikipedia.org/wiki/Cyrtodactylus_pecelmadiun",
@@ -50,7 +59,14 @@
   ],
   "found_by": "Cyrtodactylus pecelmadiun"
  },
- "curated": [],
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/765674950/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Muhammad Taufiq Arrachman, some rights reserved (CC BY-NC), uploaded by Muhammad Taufiq Arrachman",
+   "photo": 765674950
+  }
+ ],
  "commons": [],
  "commons_checked": "2026-11-16"
 }

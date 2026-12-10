@@ -1,6 +1,6 @@
 {
  "sci": "Sceloporus unicanthalis",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 605980,
   "name": "Sceloporus unicanthalis",
@@ -72,5 +72,24 @@
    }
   ]
  },
- "curated": []
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/62368236/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jesus Gordolomi Butterball RC, some rights reserved (CC BY-NC), uploaded by Jesus Gordolomi Butterball RC",
+   "photo": 62368236
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27469024/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gilberto Ponce Tejeda, some rights reserved (CC BY-NC), uploaded by Gilberto Ponce Tejeda",
+   "photo": 27469024
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27473203/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gilberto Ponce Tejeda, some rights reserved (CC BY-NC), uploaded by Gilberto Ponce Tejeda",
+   "photo": 27473203
+  }
+ ]
 }

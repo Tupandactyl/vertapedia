@@ -1,14 +1,22 @@
 {
  "sci": "Heteronotia fasciolata",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 539832,
   "name": "Heteronotia fasciolata",
-  "observations": 23,
+  "observations": 25,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Pale-headed_gecko",
   "common": "Pale-headed Prickly Gecko"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766865372/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Third Silence, some rights reserved (CC BY-SA)",
+   "obs": 416404491,
+   "place": "Tanami, AU-NT, AU",
+   "date": "2020-10-31"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/477691206/{size}.jpg",
    "license": "cc-by-nc",
@@ -64,14 +72,6 @@
    "obs": 145791655,
    "place": "Tjoritja/West MacDonnell National Park, Burt Plain, NT, AU",
    "date": "2023-01-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/89339618/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) dhfischer, some rights reserved (CC BY)",
-   "obs": 56080783,
-   "place": "Ormiston Gorge, Mount Zeil NT 0872, Australia",
-   "date": "2013-01-05"
   }
  ],
  "wiki": {

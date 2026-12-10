@@ -1,30 +1,14 @@
 {
  "sci": "Cyrtodactylus macrotuberculatus",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 98996,
   "name": "Cyrtodactylus macrotuberculatus",
-  "observations": 126,
+  "observations": 130,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Cyrtodactylus_macrotuberculatus",
   "common": "Large-tubercled Bent-toed Gecko"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/128839971/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Laurent Barthe, some rights reserved (CC BY-NC)",
-   "obs": 78706726,
-   "place": "Langkawi, Kedah, Malaisie",
-   "date": "2016-01-18"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/149165473/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Parinya Pawangkhanant, some rights reserved (CC BY-NC)",
-   "obs": 90266726,
-   "place": "Wang Prachan, Khuan Don District, Satun, Thailand",
-   "date": "2019-04-04"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/319033971/{size}.jpeg",
    "license": "cc-by-nc",
@@ -42,12 +26,20 @@
    "date": "2023-06-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/494937501/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/149165473/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) nickdobbs, some rights reserved (CC BY-NC)",
-   "obs": 275430153,
-   "place": "Langkawi, Kedah, Malaysia",
-   "date": "2025-04-13"
+   "attribution": "(c) Parinya Pawangkhanant, some rights reserved (CC BY-NC)",
+   "obs": 90266726,
+   "place": "Wang Prachan, Khuan Don District, Satun, Thailand",
+   "date": "2019-04-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/128839971/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Laurent Barthe, some rights reserved (CC BY-NC)",
+   "obs": 78706726,
+   "place": "Langkawi, Kedah, Malaisie",
+   "date": "2016-01-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/292795789/{size}.jpg",
@@ -66,6 +58,14 @@
    "date": "2023-06-22"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/494937501/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) nickdobbs, some rights reserved (CC BY-NC)",
+   "obs": 275430153,
+   "place": "Langkawi, Kedah, Malaysia",
+   "date": "2025-04-13"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/542605859/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Sarka Masova, some rights reserved (CC BY)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Cyrtodactylus macrotuberculatus",
   "url": "https://en.wikipedia.org/wiki/Cyrtodactylus_macrotuberculatus",
-  "revision": 1368312224,
+  "revision": 1388109209,
   "sections": [
    {
     "h": null,

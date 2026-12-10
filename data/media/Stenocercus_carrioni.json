@@ -1,6 +1,6 @@
 {
  "sci": "Stenocercus carrioni",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 39042,
   "name": "Stenocercus carrioni",
@@ -23,7 +23,14 @@
    }
   ]
  },
- "curated": [],
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/502679065/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Holger Sanchez, some rights reserved (CC BY-NC), uploaded by Holger Sanchez",
+   "photo": 502679065
+  }
+ ],
  "commons": [],
  "commons_checked": "2026-11-16"
 }

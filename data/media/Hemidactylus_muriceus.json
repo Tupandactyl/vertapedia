@@ -1,10 +1,10 @@
 {
  "sci": "Hemidactylus muriceus",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 34475,
   "name": "Hemidactylus muriceus",
-  "observations": 34,
+  "observations": 35,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Guinea_leaf-toed_gecko",
   "common": "Guinea Leaf-toed Gecko"
  },
@@ -50,6 +50,14 @@
    "date": "2022-10-20"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/696752568/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Javier Barón, some rights reserved (CC BY-NC)",
+   "obs": 380825929,
+   "place": "Twifo Hemang Lower Denkyira, Central, GH",
+   "date": "2024-11-04"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/23845025/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) John Sullivan, some rights reserved (CC BY-NC)",
@@ -63,14 +71,6 @@
    "attribution": "(c) Vial, some rights reserved (CC BY-NC)",
    "obs": 294347836,
    "place": "Kouma, Togo",
-   "date": "2025-07-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/529816496/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) RUFRAY Maël, some rights reserved (CC BY-NC)",
-   "obs": 294354337,
-   "place": "Kloto, TG-PL, TG",
    "date": "2025-07-01"
   }
  ],

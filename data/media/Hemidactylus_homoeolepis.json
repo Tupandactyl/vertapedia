@@ -1,10 +1,10 @@
 {
  "sci": "Hemidactylus homoeolepis",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 34495,
   "name": "Hemidactylus homoeolepis",
-  "observations": 21,
+  "observations": 23,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Arabian_leaf-toed_gecko",
   "common": "Arabian Half-toed Gecko"
  },
@@ -56,18 +56,47 @@
    "obs": 1465717,
    "place": "Darsa",
    "date": "2010-03-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/591510928/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Nikita Tiunov, some rights reserved (CC BY-NC-SA)",
+   "obs": 326653312,
+   "place": "Hidaybu, YE-HD, YE",
+   "date": "2025-11-06"
   }
  ],
  "wiki": {
   "title": "Arabian leaf-toed gecko",
   "url": "https://en.wikipedia.org/wiki/Arabian_leaf-toed_gecko",
-  "revision": 1313880571,
+  "revision": 1388821295,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The Arabian leaf-toed gecko (Hemidactylus homoeolepis) is a species of gecko. It is found in the southern Arabian Peninsula (Saudi Arabia, Yemen, and Oman) and the island of Socotra."
+     "The Arabian leaf-toed gecko (Hemidactylus homoeolepis) is a species of gecko. It is found in the southern Arabian Peninsula (Yemen and Oman) and the island of Socotra. It is a small house gecko that reaches a snout–vent length of 42 mm (1.7 in)."
+    ]
+   },
+   {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
+     "The Arabian leaf-toed gecko was formerly thought to be a Socotran endemic, but since 1977, several populations of geckos from mainland Arabia have been included in the species. In 2012, a review of the taxonomy of some of these populations found that several Omani populations previously included in Hemidactylus homoeolepis were genetically distinct enough to be regarded as new species. They also found that there was a considerable genetic difference between the mainland and Socotran populations of H. homoeolepis, although their exact taxonomic status requires further study. H. homoeolepis is sister to a clade formed by H. masirahensis and H. inexpectatus."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "The Arabian leaf-toed gecko is a small house gecko that reaches a snout–vent length of 42 mm (1.7 in)."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "An Arabian endemic, the Arabian leaf-toed gecko is found on the Socotran Archipelago, southwest and far eastern Yemen, and parts of Oman. Records from Kiyat in Saudi Arabia are unconfirmed and those from Abd al-Huri are erroneous. It occurs at elevations of up to 670 m (2,200 ft) above sea level. It is a nocturnal species and is usually seen on rocks or sand, although it can sometimes be seen on trees or buildings."
     ]
    }
   ]

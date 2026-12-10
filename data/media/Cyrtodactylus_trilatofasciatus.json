@@ -1,10 +1,10 @@
 {
  "sci": "Cyrtodactylus trilatofasciatus",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 200258,
   "name": "Cyrtodactylus trilatofasciatus",
-  "observations": 0,
+  "observations": 2,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Cameron_Highlands_bent-toed_gecko",
   "common": "Cameron Highlands Bent-toed Gecko"
  },
@@ -23,7 +23,14 @@
    }
   ]
  },
- "curated": [],
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/505548262/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) 昆虫学liuye, some rights reserved (CC BY-NC), uploaded by 昆虫学liuye",
+   "photo": 505548262
+  }
+ ],
  "commons": [],
  "commons_checked": "2026-11-16"
 }

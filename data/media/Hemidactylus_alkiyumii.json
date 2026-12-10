@@ -1,10 +1,10 @@
 {
  "sci": "Hemidactylus alkiyumii",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 146137,
   "name": "Hemidactylus alkiyumii",
-  "observations": 178,
+  "observations": 179,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Hemidactylus_alkiyumii",
   "common": "Tawi Atair Half-toed Gecko"
  },
@@ -34,12 +34,12 @@
    "date": "2025-12-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13550935/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13529378/{size}.jpeg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) Roberto Sindaco, some rights reserved (CC BY-NC-SA)",
-   "obs": 9885421,
-   "place": null,
-   "date": "2013-10-15"
+   "obs": 9872300,
+   "place": "Dhofar, OM",
+   "date": "2010-11-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456392710/{size}.jpeg",
@@ -77,13 +77,34 @@
  "wiki": {
   "title": "Hemidactylus alkiyumii",
   "url": "https://en.wikipedia.org/wiki/Hemidactylus_alkiyumii",
-  "revision": 1368564920,
+  "revision": 1388461063,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "Hemidactylus alkiyumii is a species of house gecko from Oman."
+     "Hemidactylus alkiyumii is a species of house gecko from Oman. The specific epithet alkiyumii honors Ali bin Amer Al Kiyumi. It is found in southern Oman and eastern Yemen at elevations of up to 800 m (2,620 ft) above sea level. It is medium-sized and reaches a snout–vent length of 74.5 mm (2.93 in). Adults are mostly brown-grey to buff-coloured with a pale underside."
+    ]
+   },
+   {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
+     "Hemidactylus alkiyumii was formally described in 2012 on the basis of an adult male collected from Tawi Atair in Oman. The species is named after Ali bin Amer Al Kiyumi, Director General of Nature Conservation of Oman. The species is not very closely related to any other gecko in its genus, having split from all other species 11.1 million years ago. It is sister to a clade that includes H. robustus, H. homoeolepis, and several other undescribed species. H. alkiyumii has three subpopulations that are well-differentiated genetically, but as their geographic limits and morphological differences are poorly known, their taxonomic status is uncertain."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "Hemidactylus alkiyumii is a medium-sized house gecko that reaches a snout–vent length of 74.5 mm (2.93 in). Adults are mostly brown-grey to buff-coloured with a pale underside."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "An Arabian endemic, Hemidactylus alkiyumii is only found in southern Oman and eastern Yemen. In southern Oman, it inhabits the Dhofar mountains. It occurs at elevations of up to 800 m (2,620 ft) above sea level. Found on the sea-facing slopes of mountains, it inhabits woodlands, wadis, and gardens, where it can be seen on rocks, in caves, or on buildings."
     ]
    }
   ]

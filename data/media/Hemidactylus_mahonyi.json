@@ -1,6 +1,6 @@
 {
  "sci": "Hemidactylus mahonyi",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 1403119,
   "name": "Hemidactylus mahonyi",
@@ -23,7 +23,14 @@
    }
   ]
  },
- "curated": [],
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/637604490/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Chitra Shanker, some rights reserved (CC BY-NC), uploaded by Chitra Shanker",
+   "photo": 637604490
+  }
+ ],
  "commons": [],
  "commons_checked": "2026-11-16"
 }

@@ -1,14 +1,55 @@
 {
  "sci": "Gekko carusadensis",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 101314,
   "name": "Gekko carusadensis",
-  "observations": 0,
+  "observations": 8,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Gekko_carusadensis",
   "common": "Luzon Karst Gecko"
  },
- "photos": [],
+ "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/763695578/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Wilhelm Joshua Tan, some rights reserved (CC BY-NC)",
+   "obs": 414808291,
+   "place": "Philippines",
+   "date": "2026-11-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/763780068/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Paolo Co, some rights reserved (CC BY)",
+   "obs": 414912387,
+   "place": "Biak-na-Bato, San Miguel, Bulacan, Philippines",
+   "date": "2026-11-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764917801/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) javisark, some rights reserved (CC BY-NC)",
+   "obs": 415408203,
+   "place": "Doña Remedios Trinidad, Central Luzon, PH",
+   "date": "2026-11-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/763695582/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Wilhelm Joshua Tan, some rights reserved (CC BY-NC)",
+   "obs": 414808292,
+   "place": "Philippines",
+   "date": "2026-11-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/763781197/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Paolo Co, some rights reserved (CC BY)",
+   "obs": 414912405,
+   "place": "Biak-na-Bato, San Miguel, Bulacan, Philippines",
+   "date": "2026-11-14"
+  }
+ ],
  "wiki": {
   "title": "Luzon karst gecko",
   "url": "https://en.wikipedia.org/wiki/Luzon_karst_gecko",
@@ -23,24 +64,5 @@
    }
   ]
  },
- "curated": [],
- "commons": [
-  {
-   "src": "commons",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Gekko_carusadensis_2011_stamp_of_the_Philippines.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Gekko_carusadensis_2011_stamp_of_the_Philippines.jpg",
-   "license": "Public domain",
-   "artist": "Philippine Postal Corporation",
-   "title": "Gekko carusadensis 2011 stamp of the Philippines.jpg"
-  },
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Preserved_bodies_of_Luzon_Karst_Geckos_at_Philippine_National_Museum.jpg/960px-Preserved_bodies_of_Luzon_Karst_Geckos_at_Philippine_National_Museum.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Preserved_bodies_of_Luzon_Karst_Geckos_at_Philippine_National_Museum.jpg",
-   "license": "CC BY-SA 4.0",
-   "artist": "Julan Shirwod Nueva",
-   "title": "Preserved bodies of Luzon Karst Geckos at Philippine National Museum.jpg"
-  }
- ],
- "commons_checked": "2026-11-16"
+ "curated": []
 }

@@ -1,10 +1,10 @@
 {
  "sci": "Hemidactylus festivus",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 146142,
   "name": "Hemidactylus festivus",
-  "observations": 73,
+  "observations": 75,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Hemidactylus_festivus",
   "common": "Wadi Ayoun Half-toed Gecko"
  },
@@ -50,6 +50,14 @@
    "date": "2007-04-08"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252161923/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Joachim Bertrands, some rights reserved (CC BY-NC)",
+   "obs": 146643730,
+   "place": "Dhofar Governorate, Oman",
+   "date": "2022-11-15"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/600795493/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) DenisNikitenko, some rights reserved (CC BY-NC)",
@@ -64,26 +72,39 @@
    "obs": 268279651,
    "place": "Dhofar, Oman",
    "date": "2025-02-22"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465235392/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) James Bailey, some rights reserved (CC BY-NC)",
-   "obs": 259201590,
-   "place": "Dhofar Governorate, Oman",
-   "date": "2024-12-17"
   }
  ],
  "wiki": {
   "title": "Hemidactylus festivus",
   "url": "https://en.wikipedia.org/wiki/Hemidactylus_festivus",
-  "revision": 1368564936,
+  "revision": 1390059552,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "Hemidactylus festivus is a species of house gecko from Oman."
+     "Hemidactylus festivus is a species of house gecko from Oman. The specific epithet festivus alludes to its \"happy\" behaviour. It is found in southern Oman and southeastern Yemen at elevations of 586–670 m (1,920–2,200 ft) above sea level. It is medium-sized and reaches a snout–vent length of 53.6 mm (2.11 in). Adults are mostly buff-coloured with a pale underside and five dark bands along the back and neck."
+    ]
+   },
+   {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
+     "Hemidactylus festivus was formally described in 2012 on the basis of an adult female collected from Wadi Ayoun in Oman. The species is named festivus to allude to its \"happy\" behaviour, which includes the \"bright dorsal coloring\" of these geckos and \"the juveniles moving around leaping with the tail raised to show [their] conspicuous black and white coloring\". The species is probably sister to either H. shihraensis or another undescribed species. H. festivus is fairly uniform genetically across its range."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "Hemidactylus festivus is a medium-sized house gecko that reaches a snout–vent length of 53.6 mm (2.11 in). Adults are mostly buff-coloured with a pale underside. There are five dark bands along the back and neck."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "An Arabian endemic, Hemidactylus festivus is only found in southern Oman and southeastern Yemen. In southern Oman, it inhabits the Dhofar mountains, while in Yemen, it is found in Hadramaut. It occurs at elevations of 586–670 m (1,920–2,200 ft) above sea level. Found on the landward slopes of mountains, it inhabits somewhat dry habitats, although it avoids very arid areas. It can be seen on boulders and pavements. It is nocturnal. The species is agile and juveniles will jump away if startled, displaying their black-and-white tails."
     ]
    }
   ]

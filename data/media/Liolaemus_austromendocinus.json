@@ -1,14 +1,22 @@
 {
  "sci": "Liolaemus austromendocinus",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 39247,
   "name": "Liolaemus austromendocinus",
-  "observations": 120,
+  "observations": 129,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Liolaemus_austromendocinus",
   "common": "Southern Mendoza Smooth-throated Lizard"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/762169312/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Quentin Vandemoortele, some rights reserved (CC BY-NC)",
+   "obs": 414065074,
+   "place": "San Rafael, Mendoza, Argentina",
+   "date": "2026-11-08"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55586560/{size}.jpg",
    "license": "cc-by-nc-sa",
@@ -34,14 +42,6 @@
    "date": "2026-01-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253494009/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Melisa, some rights reserved (CC BY-NC)",
-   "obs": 147327569,
-   "place": "Malargüe, Mendoza, Argentina",
-   "date": "2023-01-24"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1590593/{size}.JPG",
    "license": "cc-by-nc-sa",
    "attribution": "(c) Leandro Alvarez, some rights reserved (CC BY-NC-SA)",
@@ -58,20 +58,20 @@
    "date": "2016-02-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/56815475/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) milacros, some rights reserved (CC BY-NC)",
-   "obs": 35982242,
-   "place": "Malargüe, Mendoza, Argentina",
-   "date": "2018-02-04"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180486461/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Lauu, some rights reserved (CC BY)",
    "obs": 107324449,
    "place": "Malargüe, Mendoza, Argentina",
    "date": "2016-02-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/56815475/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) milacros, some rights reserved (CC BY-NC)",
+   "obs": 35982242,
+   "place": "Malargüe, Mendoza, Argentina",
+   "date": "2018-02-04"
   }
  ],
  "wiki": {

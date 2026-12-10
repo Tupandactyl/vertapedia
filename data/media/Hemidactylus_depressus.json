@@ -1,22 +1,14 @@
 {
  "sci": "Hemidactylus depressus",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 34511,
   "name": "Hemidactylus depressus",
-  "observations": 242,
+  "observations": 257,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Hemidactylus_depressus",
   "common": "Kandian Half-toed Gecko"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/129645969/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Pasindu Dilshan Abegunawaradhana, some rights reserved (CC BY-NC)",
-   "obs": 79169242,
-   "place": "Katugastota",
-   "date": "2021-03-12"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/187718392/{size}.jpeg",
    "license": "cc-by-sa",
@@ -24,6 +16,14 @@
    "obs": 111215104,
    "place": "Matara, Sri Lanka",
    "date": "2022-03-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/129645969/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Pasindu Dilshan Abegunawaradhana, some rights reserved (CC BY-NC)",
+   "obs": 79169242,
+   "place": "Katugastota",
+   "date": "2021-03-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617778674/{size}.jpg",
@@ -34,20 +34,12 @@
    "date": "2026-02-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/129580347/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/589664362/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Pasindu Dilshan Abegunawaradhana, some rights reserved (CC BY-NC)",
-   "obs": 79130879,
-   "place": "Katugastota",
-   "date": "2021-03-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/447642335/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) boris_nikitenko, some rights reserved (CC BY-NC)",
-   "obs": 250297444,
-   "place": "Buttala, LK-MJ, LK",
-   "date": "2024-11-03"
+   "obs": 325664587,
+   "place": "Ella, Sri Lanka",
+   "date": "2024-03-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/38913374/{size}.jpeg",
@@ -58,12 +50,12 @@
    "date": "2019-05-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247354413/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/447642335/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Harshada Siriwardena, some rights reserved (CC BY-NC)",
-   "obs": 144151257,
-   "place": "Demuththewa, Sri Lanka",
-   "date": "2022-10-30"
+   "attribution": "(c) boris_nikitenko, some rights reserved (CC BY-NC)",
+   "obs": 250297444,
+   "place": "Buttala, LK-MJ, LK",
+   "date": "2024-11-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/743500549/{size}.jpg",
@@ -72,6 +64,14 @@
    "obs": 404833308,
    "place": "North Western Province, LK",
    "date": "2024-06-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247354413/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Harshada Siriwardena, some rights reserved (CC BY-NC)",
+   "obs": 144151257,
+   "place": "Demuththewa, Sri Lanka",
+   "date": "2022-10-30"
   }
  ],
  "wiki": {

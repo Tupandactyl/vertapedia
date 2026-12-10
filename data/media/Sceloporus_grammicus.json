@@ -1,10 +1,10 @@
 {
  "sci": "Sceloporus grammicus",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 36262,
   "name": "Sceloporus grammicus",
-  "observations": 11412,
+  "observations": 11750,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Sceloporus_grammicus",
   "common": "Graphic Spiny Lizard"
  },
@@ -19,11 +19,19 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/226720119/{size}.jpeg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Diana Fuentes, some rights reserved (CC BY-SA)",
+   "license": "cc-by-nc",
+   "attribution": "(c) Diana Fuentes, some rights reserved (CC BY-NC)",
    "obs": 133131117,
    "place": "Santa Ana Centro, 13300 Ciudad de México, CDMX, Mexico",
    "date": "2022-07-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/577555099/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Roberto González, some rights reserved (CC BY-NC)",
+   "obs": 319500864,
+   "place": "Bustamante, N.L., México",
+   "date": "2025-10-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253686889/{size}.jpeg",
@@ -40,14 +48,6 @@
    "obs": 215970411,
    "place": "Ciudad de México",
    "date": "2024-05-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/577555099/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Roberto González, some rights reserved (CC BY-NC)",
-   "obs": 319500864,
-   "place": "Bustamante, N.L., México",
-   "date": "2025-10-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/83866726/{size}.jpg",

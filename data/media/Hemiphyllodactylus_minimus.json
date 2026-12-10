@@ -1,6 +1,6 @@
 {
  "sci": "Hemiphyllodactylus minimus",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 1161441,
   "name": "Hemiphyllodactylus minimus",
@@ -8,7 +8,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Hemiphyllodactylus_minimus",
   "common": "Ganjam Slender Gecko"
  },
- "photos": [],
+ "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177400585/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Civin Solomon, some rights reserved (CC BY-NC)",
+   "obs": 105696748,
+   "place": "Deulapada, Odisha 764081, India",
+   "date": "2022-01-01"
+  }
+ ],
  "wiki": {
   "title": "Hemiphyllodactylus minimus",
   "url": "https://en.wikipedia.org/wiki/Hemiphyllodactylus_minimus",
@@ -23,7 +32,14 @@
    }
   ]
  },
- "curated": [],
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177400585/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Civin Solomon, some rights reserved (CC BY-NC), uploaded by Civin Solomon",
+   "photo": 177400585
+  }
+ ],
  "commons": [],
  "commons_checked": "2026-11-16"
 }

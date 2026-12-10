@@ -1,6 +1,6 @@
 {
  "sci": "Hemidactylus hajarensis",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 146145,
   "name": "Hemidactylus hajarensis",
@@ -34,20 +34,20 @@
    "date": "2023-03-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/592282629/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) forosix, some rights reserved (CC BY-NC)",
-   "obs": 326971828,
-   "place": "Izki - Nizwa - Bahla Road, Ad Dakhiliyah, OM",
-   "date": "2025-11-17"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/93227115/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) dhfischer, some rights reserved (CC BY)",
    "obs": 58394932,
    "place": "Ad Dakhiliyah ‍Governorate, Oman",
    "date": "2013-10-31"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/592282629/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) forosix, some rights reserved (CC BY-NC)",
+   "obs": 326971828,
+   "place": "Izki - Nizwa - Bahla Road, Ad Dakhiliyah, OM",
+   "date": "2025-11-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/164777924/{size}.jpg",
@@ -77,13 +77,35 @@
  "wiki": {
   "title": "Hemidactylus hajarensis",
   "url": "https://en.wikipedia.org/wiki/Hemidactylus_hajarensis",
-  "revision": 1368564946,
+  "revision": 1388443476,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "Hemidactylus hajarensis is a species of house gecko from Oman."
+     "Hemidactylus hajarensis is a species of house gecko from Oman. It is found in the eastern Hajar Mountains in northern Oman at elevations of up to 1,683 m (5,520 ft) above sea level. The species is named after the Hajar Mountains where it was discovered. It is medium-sized and reaches a snout–vent length of 66.9 mm (2.63 in). Adults are mostly greyish-buff in colour."
+    ]
+   },
+   {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
+     "Hemidactylus hajarensis was formally described in 2012 on the basis of an adult male collected from Wadi Bani Khalid in Oman. The species is named after the Hajar Mountains where it was discovered. It seems to form a clade with H. luqueorum and H. persicus, and is most closely related to the former, having split from H. luqueorum 9.6 million years ago and H. persicus 12.6 million years ago. H. hajarensis has two subpopulations that are well-differentiated genetically, but as their geographic limits and morphological differences are poorly known, their taxonomic status is uncertain."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "Hemidactylus hajarensis is a medium-sized house gecko that reaches a snout–vent length of 66.9 mm (2.63 in). Adults are mostly greyish-buff with a pale greyish underside."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "An Arabian endemic, Hemidactylus hajarensis is only found in the Hajar Mountains of northern Oman. Within the mountains, it is restricted to the Jebel Akhdar range and mountains further eastward, and has not been documented from the Western Hajars or Musandam. It occurs at elevations of up to 1,683 m (5,520 ft) above sea level. It mostly inhabits wadis, where it can be seen on rocks or gravel.",
+     "An agile gecko, it tends to flee if approached. It is prone to shedding its skin if handled or during fights with other geckos."
     ]
    }
   ]

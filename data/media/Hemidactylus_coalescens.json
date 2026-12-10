@@ -1,10 +1,10 @@
 {
  "sci": "Hemidactylus coalescens",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 425076,
   "name": "Hemidactylus coalescens",
-  "observations": 92,
+  "observations": 94,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Hemidactylus_coalescens",
   "common": "Nkoelon Half-toed Gecko"
  },
@@ -50,14 +50,6 @@
    "date": "2013-11-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105480809/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Rod Cassidy, some rights reserved (CC BY-NC)",
-   "obs": 65525708,
-   "place": "Bayanga, Djomo, Central African Republic",
-   "date": "2010-06-10"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/400638756/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Gwili Gibbon, some rights reserved (CC BY-NC)",
@@ -66,12 +58,20 @@
    "date": "2024-03-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/113323783/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105480809/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Guenther Eichhorn, some rights reserved (CC BY-NC)",
-   "obs": 69788512,
-   "place": "Mbomo, Republic of the Congo",
-   "date": "2019-07-06"
+   "attribution": "(c) Rod Cassidy, some rights reserved (CC BY-NC)",
+   "obs": 65525708,
+   "place": "Bayanga, Djomo, Central African Republic",
+   "date": "2010-06-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/149012351/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) thierry_aebischer_chinko, some rights reserved (CC BY-NC)",
+   "obs": 90182306,
+   "place": "Rafaï, Mbomou, Central African Republic",
+   "date": "2021-07-09"
   }
  ],
  "wiki": {

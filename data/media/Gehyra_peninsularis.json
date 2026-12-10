@@ -1,14 +1,23 @@
 {
  "sci": "Gehyra peninsularis",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 797676,
   "name": "Gehyra peninsularis",
-  "observations": 0,
+  "observations": 1,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Burrup_Peninsula_rock_gehyra",
   "common": "Burrup Peninsula Rock Dtella"
  },
- "photos": [],
+ "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/756250143/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) kenty_8881, some rights reserved (CC BY-NC)",
+   "obs": 411118978,
+   "place": "The Esplanade, Dampier, WA, AU",
+   "date": "2026-10-26"
+  }
+ ],
  "wiki": {
   "title": "Burrup Peninsula rock gehyra",
   "url": "https://en.wikipedia.org/wiki/Burrup_Peninsula_rock_gehyra",
@@ -23,7 +32,14 @@
    }
   ]
  },
- "curated": [],
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/756250143/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) kenty_8881, some rights reserved (CC BY-NC)",
+   "photo": 756250143
+  }
+ ],
  "commons": [],
  "commons_checked": "2026-11-16"
 }

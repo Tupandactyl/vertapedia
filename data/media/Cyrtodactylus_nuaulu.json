@@ -1,10 +1,10 @@
 {
  "sci": "Cyrtodactylus nuaulu",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 99004,
   "name": "Cyrtodactylus nuaulu",
-  "observations": 2,
+  "observations": 3,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Cyrtodactylus_nuaulu",
   "common": "Seram Bent-toed Gecko"
  },
@@ -16,12 +16,20 @@
    "obs": 218627610,
    "place": "Indonesia",
    "date": "2024-01-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/755439699/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gun Gun Gunawan, some rights reserved (CC BY-NC)",
+   "obs": 410474718,
+   "place": "258Q+VGJ, Sawai, Kec. Seram Utara, Kabupaten Maluku Tengah, Maluku, Indonesia",
+   "date": "2026-10-24"
   }
  ],
  "wiki": {
   "title": "Cyrtodactylus nuaulu",
   "url": "https://en.wikipedia.org/wiki/Cyrtodactylus_nuaulu",
-  "revision": 1375083135,
+  "revision": 1388108998,
   "sections": [
    {
     "h": null,
@@ -81,7 +89,5 @@
    "attribution": "(c) Tom Kirschey, some rights reserved (CC BY-NC), uploaded by Tom Kirschey",
    "photo": 30654886
   }
- ],
- "commons": [],
- "commons_checked": "2026-11-16"
+ ]
 }

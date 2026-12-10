@@ -1,10 +1,10 @@
 {
  "sci": "Sceloporus anahuacus",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 36292,
   "name": "Sceloporus anahuacus",
-  "observations": 740,
+  "observations": 767,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Sceloporus_anahuacus",
   "common": "Anahuacan Bunchgrass Lizard"
  },
@@ -18,20 +18,12 @@
    "date": "2017-06-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/301966067/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/192270713/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Analisa Shields-Estrada, some rights reserved (CC BY-NC)",
-   "obs": 173854606,
-   "place": "Mexico",
-   "date": "2023-07-17"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28407224/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Mario Castañeda, some rights reserved (CC BY-NC)",
-   "obs": 18566767,
-   "place": "Cd. de México, México",
-   "date": "2018-11-17"
+   "attribution": "(c) rodolfochyken, some rights reserved (CC BY-NC)",
+   "obs": 113826417,
+   "place": "Parque Estatal Sierra de Guadalupe, Ciudad de México, CDMX, MX",
+   "date": "2022-04-30"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/25144460/{size}.jpeg",
@@ -42,20 +34,20 @@
    "date": "2018-09-09"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28407224/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Mario Castañeda, some rights reserved (CC BY-NC)",
+   "obs": 18566767,
+   "place": "Cd. de México, México",
+   "date": "2018-11-17"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/40195165/{size}.jpeg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Diana Fuentes, some rights reserved (CC BY-SA)",
+   "license": "cc-by-nc",
+   "attribution": "(c) Diana Fuentes, some rights reserved (CC BY-NC)",
    "obs": 25916580,
    "place": "Distrito Federal, Mexico",
    "date": "2019-05-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/192270713/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) rodolfochyken, some rights reserved (CC BY-NC)",
-   "obs": 113826417,
-   "place": "Parque Estatal Sierra de Guadalupe, Ciudad de México, CDMX, MX",
-   "date": "2022-04-30"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/202035015/{size}.jpg",
@@ -64,6 +56,14 @@
    "obs": 119514505,
    "place": "Amecameca, Iztaccihuatl-Popocatepetl, México, Mexico",
    "date": "2022-05-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/301966067/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Analisa Shields-Estrada, some rights reserved (CC BY-NC)",
+   "obs": 173854606,
+   "place": "Mexico",
+   "date": "2023-07-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/586811720/{size}.jpg",
@@ -91,8 +91,8 @@
  "curated": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/40195187/{size}.jpeg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Diana Fuentes, some rights reserved (CC BY-SA), uploaded by Diana Fuentes",
+   "license": "cc-by-nc",
+   "attribution": "(c) Diana Fuentes, some rights reserved (CC BY-NC), uploaded by Diana Fuentes",
    "photo": 40195187
   },
   {

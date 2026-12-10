@@ -1,10 +1,10 @@
 {
  "sci": "Microlophus koepckeorum",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 39067,
   "name": "Microlophus koepckeorum",
-  "observations": 110,
+  "observations": 130,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Microlophus_koepckeorum",
   "common": "Frost's Lava Lizard"
  },
@@ -42,6 +42,14 @@
    "date": "2026-09-12"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/751437202/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) raul_ortiz_rios, some rights reserved (CC BY-NC)",
+   "obs": 408760261,
+   "place": "Chiclayo, Peru",
+   "date": "2026-09-24"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/371332327/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Stephany Mendoza, some rights reserved (CC BY-NC)",
@@ -64,14 +72,6 @@
    "obs": 373692248,
    "place": "06665, Perú",
    "date": "2026-06-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102877425/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ruth Magali, some rights reserved (CC BY-NC)",
-   "obs": 64034682,
-   "place": "Cerro Reque, 14800, Perú",
-   "date": "2015-01-08"
   }
  ],
  "wiki": {
@@ -110,6 +110,18 @@
   ]
  },
  "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/734147921/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Roger G. Barboza Castro, some rights reserved (CC BY-NC), uploaded by Roger G. Barboza Castro",
+   "photo": 734147921
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/729952605/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Roger G. Barboza Castro, some rights reserved (CC BY-NC), uploaded by Roger G. Barboza Castro",
+   "photo": 729952605
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32926206/{size}.jpeg",
    "license": "cc-by-nc",

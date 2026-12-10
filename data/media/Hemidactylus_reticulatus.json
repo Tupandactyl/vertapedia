@@ -1,10 +1,10 @@
 {
  "sci": "Hemidactylus reticulatus",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 34458,
   "name": "Hemidactylus reticulatus",
-  "observations": 116,
+  "observations": 126,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Hemidactylus_reticulatus",
   "common": "Reticulate Leaf-toed Gecko"
  },
@@ -42,14 +42,6 @@
    "date": "2021-07-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/259825427/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) @dineshphotography7797, some rights reserved (CC BY)",
-   "obs": 150657552,
-   "place": "Thazhambur, Tamil Nadu, India",
-   "date": "2023-03-07"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245991420/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) @dineshphotography7797, some rights reserved (CC BY)",
@@ -58,18 +50,26 @@
    "date": "2022-12-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/139270836/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/259825427/{size}.jpg",
    "license": "cc-by",
-   "attribution": "(c) Ansil B.R., some rights reserved (CC BY)",
-   "obs": 84721391,
-   "place": "Pavandahalli, Karnataka, India",
-   "date": "2021-06-27"
+   "attribution": "(c) @dineshphotography7797, some rights reserved (CC BY)",
+   "obs": 150657552,
+   "place": "Thazhambur, Tamil Nadu, India",
+   "date": "2023-03-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/139217547/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Ashwin Viswanathan, some rights reserved (CC BY)",
    "obs": 84688041,
+   "place": "Pavandahalli, Karnataka, India",
+   "date": "2021-06-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/139270836/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Ansil B.R., some rights reserved (CC BY)",
+   "obs": 84721391,
    "place": "Pavandahalli, Karnataka, India",
    "date": "2021-06-27"
   }

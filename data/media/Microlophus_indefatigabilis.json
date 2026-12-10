@@ -1,10 +1,10 @@
 {
  "sci": "Microlophus indefatigabilis",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 539986,
   "name": "Microlophus indefatigabilis",
-  "observations": 3481,
+  "observations": 3618,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Microlophus_albemarlensis",
   "common": "Santa Cruz Lava Lizard"
  },
@@ -34,20 +34,20 @@
    "date": "2008-12-17"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/56742433/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ethan Romanowsky, some rights reserved (CC BY-NC)",
+   "obs": 35941230,
+   "place": "Puerto Ayora, Ecuador",
+   "date": "2017-03-14"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/590670150/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) greg012345, some rights reserved (CC BY-NC)",
    "obs": 326161748,
    "place": "Santa Cruz, Ecuador",
    "date": "2024-11-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/56742433/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ethan R, some rights reserved (CC BY-NC)",
-   "obs": 35941230,
-   "place": "Puerto Ayora, Ecuador",
-   "date": "2017-03-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/687684617/{size}.jpg",
@@ -58,20 +58,20 @@
    "date": "2010-06-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/210667852/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Simon Pierce, some rights reserved (CC BY-NC)",
-   "obs": 124298930,
-   "place": "Parque Nacional Galápagos, Santa Cruz, Galapagos, EC",
-   "date": "2022-07-01"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585137718/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Tara Michele, some rights reserved (CC BY-NC)",
    "obs": 323385766,
    "place": "Santa Cruz",
    "date": "2025-10-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/210667852/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Simon Pierce, some rights reserved (CC BY-NC)",
+   "obs": 124298930,
+   "place": "Parque Nacional Galápagos, Santa Cruz, Galapagos, EC",
+   "date": "2022-07-01"
   }
  ],
  "wiki": {

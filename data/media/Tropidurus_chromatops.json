@@ -1,6 +1,6 @@
 {
  "sci": "Tropidurus chromatops",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 38993,
   "name": "Tropidurus chromatops",
@@ -9,14 +9,6 @@
   "common": null
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/243975275/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) mockingbird12, some rights reserved (CC BY-NC)",
-   "obs": 142321943,
-   "place": "Marban, Bolivia",
-   "date": "2022-09-26"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/210602487/{size}.jpg",
    "license": "cc0",
@@ -32,6 +24,14 @@
    "obs": 124263747,
    "place": "Noel Kempff Mercado, José Miguel de Velasco, Santa Cruz, Bolivia",
    "date": "2022-06-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/243975275/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) mockingbird12, some rights reserved (CC BY-NC)",
+   "obs": 142321943,
+   "place": "Marban, Bolivia",
+   "date": "2022-09-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/497739883/{size}.jpeg",
@@ -92,8 +92,20 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/115719792/{size}.jpeg",
    "license": "cc-by-nc-sa",
-   "attribution": "(c) Rich Hoyer，保留部分权利（CC BY-NC-SA）, 由 Rich Hoyer 上传",
+   "attribution": "(c) Rich Hoyer, some rights reserved (CC BY-NC-SA), uploaded by Rich Hoyer",
    "photo": 115719792
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/243975275/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) mockingbird12, some rights reserved (CC BY-NC)",
+   "photo": 243975275
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/497727784/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Raquel Mondino, some rights reserved (CC BY), uploaded by Raquel Mondino",
+   "photo": 497727784
   }
  ]
 }

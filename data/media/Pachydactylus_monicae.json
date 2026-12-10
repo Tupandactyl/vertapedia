@@ -1,6 +1,6 @@
 {
  "sci": "Pachydactylus monicae",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 108164,
   "name": "Pachydactylus monicae",
@@ -26,20 +26,20 @@
    "date": "2026-01-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/622204116/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ronald Wan, some rights reserved (CC BY-NC)",
-   "obs": 341748818,
-   "place": "6039, ǁKaras, NA",
-   "date": "2026-03-07"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/319947529/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Frank Gaude, some rights reserved (CC BY-NC)",
    "obs": 183395047,
    "place": "Keetmanshoop Rural, NA-KA, NA",
    "date": "2023-09-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/622204116/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ronald Wan, some rights reserved (CC BY-NC)",
+   "obs": 341748818,
+   "place": "6039, ǁKaras, NA",
+   "date": "2026-03-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/562178271/{size}.jpg",
@@ -123,5 +123,24 @@
    }
   ]
  },
- "curated": []
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/358194580/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Vojtěch Víta, some rights reserved (CC BY-NC), uploaded by Vojtěch Víta",
+   "photo": 358194580
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/319947529/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Frank Gaude, some rights reserved (CC BY-NC), uploaded by Frank Gaude",
+   "photo": 319947529
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/562178271/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) 昆虫学liuye, some rights reserved (CC BY-NC), uploaded by 昆虫学liuye",
+   "photo": 562178271
+  }
+ ]
 }

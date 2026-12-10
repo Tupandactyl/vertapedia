@@ -1,18 +1,27 @@
 {
  "sci": "Gekko rossi",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 101321,
   "name": "Gekko rossi",
-  "observations": 0,
+  "observations": 1,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Ross's_Calayan_gecko",
   "common": "Ross’ Calayan Gecko"
  },
- "photos": [],
+ "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757083319/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) dmalerta, some rights reserved (CC BY-NC)",
+   "obs": 411531175,
+   "place": "Cabudadan, Calayan, Cagayan, Philippines",
+   "date": "2026-10-06"
+  }
+ ],
  "wiki": {
   "title": "Ross's Calayan gecko",
   "url": "https://en.wikipedia.org/wiki/Ross%27s_Calayan_gecko",
-  "revision": 1376662123,
+  "revision": 1382420696,
   "sections": [
    {
     "h": null,
@@ -37,7 +46,14 @@
    }
   ]
  },
- "curated": [],
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757083319/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) dmalerta, some rights reserved (CC BY-NC), uploaded by dmalerta",
+   "photo": 757083319
+  }
+ ],
  "commons": [],
  "commons_checked": "2026-11-16"
 }

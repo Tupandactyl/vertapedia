@@ -1,10 +1,10 @@
 {
  "sci": "Cyrtodactylus baluensis",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 98966,
   "name": "Cyrtodactylus baluensis",
-  "observations": 419,
+  "observations": 485,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Balu_bow-fingered_gecko",
   "common": "Balu Bow-fingered Gecko"
  },
@@ -18,20 +18,20 @@
    "date": "2023-11-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/685835839/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) marcel-silvius, some rights reserved (CC BY-NC)",
-   "obs": 375179378,
-   "place": "Tanjung Puting NP, West Kotawaringin Regency, Central Kalimantan, Indonesia",
-   "date": "2026-06-17"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/466935741/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) aazicat, some rights reserved (CC BY-NC)",
    "obs": 260051076,
    "place": "Sabah, 马来西亚",
    "date": "2025-01-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/290854804/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) muangpaisuetrong, some rights reserved (CC BY-NC)",
+   "obs": 167870967,
+   "place": "Sabah, MY",
+   "date": "2023-04-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341267958/{size}.jpg",
@@ -50,14 +50,6 @@
    "date": "2019-03-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/290854804/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) muangpaisuetrong, some rights reserved (CC BY-NC)",
-   "obs": 167870967,
-   "place": "Sabah, MY",
-   "date": "2023-04-08"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608311778/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Alex Rebelo, some rights reserved (CC BY-NC)",
@@ -66,12 +58,20 @@
    "date": "2025-12-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/422589122/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Ryan van Huyssteen, some rights reserved (CC BY)",
-   "obs": 237453251,
-   "place": "Kinabalu Park",
-   "date": "2024-08-19"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/16299753/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) John Sullivan, some rights reserved (CC BY-NC)",
+   "obs": 11429607,
+   "place": "Kinabalu, Kota Belud, Sabah, Malaysia",
+   "date": "2018-03-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/685835839/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) marcel-silvius, some rights reserved (CC BY-NC)",
+   "obs": 375179378,
+   "place": "Tanjung Puting NP, West Kotawaringin Regency, Central Kalimantan, Indonesia",
+   "date": "2026-06-17"
   }
  ],
  "wiki": {

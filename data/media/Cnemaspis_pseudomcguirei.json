@@ -1,18 +1,27 @@
 {
  "sci": "Cnemaspis pseudomcguirei",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 98062,
   "name": "Cnemaspis pseudomcguirei",
-  "observations": 1,
+  "observations": 3,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Cnemaspis_pseudomcguirei",
   "common": "Larut Hills Round-eyed Gecko"
  },
- "photos": [],
+ "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/740417256/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Alexius, some rights reserved (CC BY-NC)",
+   "obs": 403274851,
+   "place": null,
+   "date": "2026-09-19"
+  }
+ ],
  "wiki": {
   "title": "Cnemaspis pseudomcguirei",
   "url": "https://en.wikipedia.org/wiki/Cnemaspis_pseudomcguirei",
-  "revision": 1377451004,
+  "revision": 1386049645,
   "sections": [
    {
     "h": null,
@@ -23,7 +32,20 @@
    }
   ]
  },
- "curated": [],
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/740417328/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Alexius, some rights reserved (CC BY-NC), uploaded by Alexius",
+   "photo": 740417328
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613797447/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Future, some rights reserved (CC BY-NC), uploaded by Future",
+   "photo": 613797447
+  }
+ ],
  "commons": [],
  "commons_checked": "2026-11-16"
 }

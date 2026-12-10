@@ -1,10 +1,10 @@
 {
  "sci": "Sceloporus huichol",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 1403090,
   "name": "Sceloporus huichol",
-  "observations": 24,
+  "observations": 27,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Sceloporus_huichol",
   "common": null
  },
@@ -16,6 +16,14 @@
    "obs": 146703836,
    "place": "63797 La Noria, Nay., Mexico",
    "date": "2023-01-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/771089500/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Dan Riley, some rights reserved (CC BY)",
+   "obs": 418512600,
+   "place": "La Yesca, Nayarit, Mexico",
+   "date": "2026-11-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/536236311/{size}.jpg",
@@ -34,6 +42,14 @@
    "date": "2023-06-24"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/771089074/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Dan Riley, some rights reserved (CC BY)",
+   "obs": 418512595,
+   "place": "La Yesca, Nayarit, Mexico",
+   "date": "2026-11-16"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/267173202/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Iván Trinidad Ahumada Carrillo, some rights reserved (CC BY-NC)",
@@ -48,22 +64,6 @@
    "obs": 249531018,
    "place": "Bolaños, Jal., México",
    "date": "2024-10-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/310767059/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) JINOR, some rights reserved (CC BY-NC)",
-   "obs": 178580740,
-   "place": "Bolaños, Jal., México",
-   "date": "2022-05-17"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346252567/{size}.jpeg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Christian Franco, some rights reserved (CC BY-SA)",
-   "obs": 196702489,
-   "place": "63594 Nay., México",
-   "date": "2021-02-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/586550875/{size}.jpg",
@@ -88,5 +88,18 @@
    }
   ]
  },
- "curated": []
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/586550875/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Brayan Artigas, some rights reserved (CC BY-NC), uploaded by Brayan Artigas",
+   "photo": 586550875
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/565719695/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Adán Bautista-del Moral, some rights reserved (CC BY-NC), uploaded by Adán Bautista-del Moral",
+   "photo": 565719695
+  }
+ ]
 }

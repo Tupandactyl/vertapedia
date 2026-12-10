@@ -1,10 +1,10 @@
 {
  "sci": "Hemidactylus hunae",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 34483,
   "name": "Hemidactylus hunae",
-  "observations": 21,
+  "observations": 22,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Hemidactylus_hunae",
   "common": "Spotted Giant Gecko"
  },
@@ -50,20 +50,20 @@
    "date": "2024-09-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/106121693/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Leonid A. Neymark, some rights reserved (CC BY-NC)",
-   "obs": 65886591,
-   "place": "Lahugala, LK-AP, LK",
-   "date": "2017-05-10"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/457098985/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) jvdwinden, some rights reserved (CC BY-NC)",
    "obs": 255115790,
    "place": "Lahugala, Sri Lanka",
    "date": "2019-04-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/106121693/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Leonid A. Neymark, some rights reserved (CC BY-NC)",
+   "obs": 65886591,
+   "place": "Lahugala, LK-AP, LK",
+   "date": "2017-05-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/715117478/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Spotted giant gecko",
   "url": "https://en.wikipedia.org/wiki/Spotted_giant_gecko",
-  "revision": 1328145287,
+  "revision": 1390345971,
   "sections": [
    {
     "h": null,

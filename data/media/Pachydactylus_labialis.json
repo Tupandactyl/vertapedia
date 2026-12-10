@@ -1,10 +1,10 @@
 {
  "sci": "Pachydactylus labialis",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-10",
  "inat": {
   "id": 34146,
   "name": "Pachydactylus labialis",
-  "observations": 66,
+  "observations": 74,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Pachydactylus_labialis",
   "common": "Calvinia Thick-toed Gecko"
  },
@@ -42,20 +42,12 @@
    "date": "2021-02-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102607039/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Ryan van Huyssteen, some rights reserved (CC BY)",
-   "obs": 63887615,
-   "place": "Namakwa, South Africa",
-   "date": "2020-10-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112375824/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/564438893/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Willem Van Zyl, some rights reserved (CC BY-NC)",
-   "obs": 69272521,
-   "place": "Matzikama Local Municipality, South Africa",
-   "date": "2021-02-08"
+   "attribution": "(c) Bob Steele, some rights reserved (CC BY-NC)",
+   "obs": 312609521,
+   "place": "West Coast, ZA-WC, ZA",
+   "date": "2025-09-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/575572832/{size}.jpg",
@@ -66,18 +58,26 @@
    "date": "2025-09-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/564438893/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112375824/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Bob Steele, some rights reserved (CC BY-NC)",
-   "obs": 312609521,
-   "place": "West Coast, ZA-WC, ZA",
-   "date": "2025-09-08"
+   "attribution": "(c) Willem Van Zyl, some rights reserved (CC BY-NC)",
+   "obs": 69272521,
+   "place": "Matzikama Local Municipality, South Africa",
+   "date": "2021-02-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102607039/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Ryan van Huyssteen, some rights reserved (CC BY)",
+   "obs": 63887615,
+   "place": "Namakwa, South Africa",
+   "date": "2020-10-11"
   }
  ],
  "wiki": {
   "title": "Pachydactylus labialis",
   "url": "https://en.wikipedia.org/wiki/Pachydactylus_labialis",
-  "revision": 1314687608,
+  "revision": 1390344550,
   "sections": [
    {
     "h": null,
