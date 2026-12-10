@@ -411,6 +411,20 @@ def main():
     kos = parse_kos(DATA / "kos2025.xlsx")
 
     sheet = parse_birds(DATA / "birds.xlsx") + parse_reptiles(DATA / "reptiles.xlsx", ov)
+    # 조류 시트의 절멸 과 묶음에는 소속 목 줄(닭목·두루미목 등)이 한 번 더 나온다.
+    # 같은 목이 두 줄이 되면 검색 추천에 겹쳐 뜨고, 뒤 줄 영명은 그 과의 영명이라 틀리다 → 앞 줄만 남기고 빈 값만 채운다
+    first = {}
+    for t in list(sheet):
+        if t["rank"] not in ("order", "suborder"):
+            continue
+        k = (t["group"], t["rank"], t["sci"])
+        if k in first:
+            for f, v in t.items():
+                if v and not first[k].get(f) and f != "en":
+                    first[k][f] = v
+            sheet.remove(t)
+        else:
+            first[k] = t
     # 같은 학명의 종 행이 또 나오면(시트 입력 실수) 첫 행만 쓴다
     seen_sp, dup_rows = set(), []
     for t in list(sheet):
