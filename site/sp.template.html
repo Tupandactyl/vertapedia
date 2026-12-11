@@ -243,7 +243,20 @@ document.addEventListener('click',e=>{
   sec.dataset.lang=DESC_LANG;
   sec.querySelectorAll('.langtog button').forEach(x=>x.setAttribute('aria-pressed',x===b));
   sizeFold();
+  if(DESC_LANG==='en')fillEn();
 });
+// 번역이 있는 종의 영문 원문은 종 문서에 없고 data/en/<묶음>.json 에 있다. 원문 보기를 누를 때 받는다
+const EN_CACHE={};
+function fillEn(){
+  const d=CUR,w=d&&d.wiki;if(!w||w.sections||w.en==null)return;
+  const got=EN_CACHE[w.en]||(EN_CACHE[w.en]=fetch(`data/en/${w.en}.json`).then(r=>{if(!r.ok)throw 0;return r.json()}));
+  got.then(m=>{
+    if(CUR!==d)return;
+    w.sections=m[d.sci]||[];
+    const ph=document.querySelector('.prose .enwait');if(!ph)return;
+    ph.insertAdjacentHTML('beforebegin',enSecs(d));ph.remove();sizeFold();
+  }).catch(()=>{delete EN_CACHE[w.en];const ph=document.querySelector('.prose .enwait');if(ph)ph.textContent='원문을 불러오지 못했습니다.'});
+}
 /* 설명 접기: 넓은 화면은 오른쪽 칸(국명·보전·더 보기) 높이까지, 좁은 화면은 약 3문단(440px)까지 보인다.
    그보다 35% 넘게 길 때만 접고, 자르는 자리는 문단 경계에 맞춘다. 출처·번역 안내는 접지 않는다 */
 function foldProse(){
@@ -295,6 +308,7 @@ function paraEn(p,self){
     return esc(x[5]||'')+(go?`<a href="${go}" title="${esc(x[0])}">${esc(x[1])}</a>`:esc(x[1]));
   }).join('');
 }
+const enSecs=d=>d.wiki.sections.map(s=>(s.h?`<h${Math.min(s.level+1,5)} lang="en">${esc(s.h)}</h${Math.min(s.level+1,5)}>`:'')+s.paras.map(p=>`<p lang="en">${paraEn(p,d.sci)}</p>`).join('')).join('');
 function descKo(d){
   const w=d.wiki,k=d.wiki_ko,src=`<a href="${esc(w.url)}" target="_blank" rel="noopener">Wikipedia, “${esc(w.title)}”</a>`;
   const body=k.sections.map(s=>(s.h?`<h${Math.min(s.level+1,5)}>${esc(s.h)}</h${Math.min(s.level+1,5)}>`:'')+s.paras.map(q=>`<p>${paraKo(q.p,d.sci)}${q.n.map(i=>`<sup class="kn" title="${esc(k.notes[i-1].text.replace(/\*/g,''))}">${i}</sup>`).join('')}</p>`).join('')).join('');
@@ -302,7 +316,7 @@ function descKo(d){
   const skip=k.skipped.length?`<p class="src">번역 생략한 절: ${k.skipped.map(esc).join(', ')}</p>`:'';
   const gen=w.genus_doc?`<div class="notice">종 문서 없음 · <b>속(<i>${esc(w.title)}</i>) 문서</b>로 대신함</div>`:'';
   return `<div class="l-ko">${gen}${body}${skip}<div class="notice">AI(${esc(k.translator || "Claude")}) 번역본으로, 엄밀성을 위해 원본 문서 및 연구논문과의 대조를 권장합니다.${k.renamed&&k.renamed.length?` · 바뀐 국명 반영: ${k.renamed.map(([a,b])=>`${esc(a)} → ${koText(b)}`).join(', ')}`:''}</div>${notes}<p class="src">출처: ${src}${k.revision?` (번역 기준 판 ${k.revision})`:''} · 번역 ${esc(k.translator || "Claude")}${k.date?`, ${esc(k.date)}`:''} · <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ko" target="_blank" rel="noopener">CC BY-SA 4.0</a></p></div>
-  <div class="l-en">${gen}${w.sections.map(s=>(s.h?`<h${Math.min(s.level+1,5)} lang="en">${esc(s.h)}</h${Math.min(s.level+1,5)}>`:'')+s.paras.map(p=>`<p lang="en">${paraEn(p,d.sci)}</p>`).join('')).join('')}<p class="src">출처: ${src}${w.revision?` (판 ${w.revision})`:''} · <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ko" target="_blank" rel="noopener">CC BY-SA 4.0</a></p></div>`;
+  <div class="l-en">${gen}${w.sections?enSecs(d):'<p class="enwait">원문을 불러오는 중입니다.</p>'}<p class="src">출처: ${src}${w.revision?` (판 ${w.revision})`:''} · <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ko" target="_blank" rel="noopener">CC BY-SA 4.0</a></p></div>`;
 }
 const langTog=()=>`<span class="langtog" role="group" aria-label="설명 언어"><button type="button" data-l="ko" aria-pressed="${DESC_LANG==='ko'}" title="한국어 번역 보기" aria-label="한국어 번역 보기">가</button><button type="button" data-l="en" aria-pressed="${DESC_LANG==='en'}" title="영어 원문 보기" aria-label="영어 원문 보기">A</button></span>`;
 const ST={kos:'한국조류목록 2025',kshr:'한국양서파충류학회 2025',consensus:'편집진 합의',proposal:'편집진 제안',none:'국명 없음',split:'국명 없음',kos_held:'보류종 국명',derived:'과 국명에서 만든 이름'};
@@ -628,7 +642,7 @@ function render(d){
   const w=d.wiki;
   const body=w&&w.sections?w.sections.map(s=>(s.h?`<h${Math.min(s.level+1,5)} lang="en">${esc(s.h)}</h${Math.min(s.level+1,5)}>`:'')+s.paras.map(p=>`<p lang="en">${para(p,d.sci)}</p>`).join('')).join('')
     :w&&w.extract?`<p lang="en">${esc(w.extract)}</p>`:'';
-  const desc=d.wiki_ko&&w&&w.sections?descKo(d):body?`${w.genus_doc?`<div class="notice">종 문서 없음 · <b>속(<i>${esc(w.title)}</i>) 문서</b>로 대신함</div>`:''}${body}<p class="src">출처: <a href="${esc(w.url)}" target="_blank" rel="noopener">Wikipedia, “${esc(w.title)}”</a>${w.revision?` (판 ${w.revision})`:''} · <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ko" target="_blank" rel="noopener">CC BY-SA 4.0</a></p>`
+  const desc=d.wiki_ko&&w&&(w.sections||w.en!=null)?descKo(d):body?`${w.genus_doc?`<div class="notice">종 문서 없음 · <b>속(<i>${esc(w.title)}</i>) 문서</b>로 대신함</div>`:''}${body}<p class="src">출처: <a href="${esc(w.url)}" target="_blank" rel="noopener">Wikipedia, “${esc(w.title)}”</a>${w.revision?` (판 ${w.revision})`:''} · <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ko" target="_blank" rel="noopener">CC BY-SA 4.0</a></p>`
     :`<p class="src">위키백과 문서 없음</p>`;
   const why=d.rationale?`<p class="why"><b>명칭 근거</b>${esc(d.rationale)}</p>`:'';
   const refs=[];
@@ -677,10 +691,16 @@ function render(d){
   placeNav();
   drawDist(d);
   stickTitle(d);
+  if(DESC_LANG==='en')fillEn();
 }
+// 종 문서 자료는 각 종 HTML 안의 <script id="spd"> 에 있다. 처음 연 종은 그대로 읽고, 다른 종으로 넘어갈 때는 그 종의 HTML 을 받아 꺼낸다
+const SPD={};
+try{const s=document.getElementById('spd');if(s){const x=JSON.parse(s.textContent);SPD[x.sci.replace(/ /g,'_')]=x}}catch(e){}
+const spData=sci=>SPD[sci]?Promise.resolve(SPD[sci]):fetch(`sp/${encodeURIComponent(sci)}.html`,{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.text()})
+  .then(t=>{const m=/<script type="application\/json" id="spd">([\s\S]*?)<\/script>/.exec(t);if(!m)throw 0;return SPD[sci]=JSON.parse(m[1])});
 function load(){
   const sci=decodeURIComponent(location.pathname.split('/').pop().replace(/\.html$/,''));
-  fetch(`sp/${encodeURIComponent(sci)}.json`, {cache: 'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(render)
+  spData(sci).then(render)
     .catch(()=>{document.getElementById('main').innerHTML=`<p class="empty">“${esc(sci.replace(/_/g,' '))}” 종을 찾지 못했습니다. <a href="find.html">이름 찾기</a>로 돌아가기</p>`});
   scrollTo(0,0);
 }

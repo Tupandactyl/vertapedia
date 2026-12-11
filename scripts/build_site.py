@@ -4,7 +4,8 @@
 - site/data/tree.json      : 목 > (아목) > (상과) > 과 > (아과) > 속 > 종 분류군 (시트 순서)
 - site/data/random.json    : 무작위 종(random.html)에서 고를 종 (국명과 사진이 있는 종)
 - site/data/proposals.json : 편집진 제안 명칭과 처음 보인 날짜 (메인 화면의 최근 명칭 제안)
-- site/sp/<학명>.json      : 종 문서 (시트 기준 이전·다음 종 포함)
+- site/sp/<학명>.html 안의 <script id="spd"> : 종 문서 자료 (시트 기준 이전·다음 종 포함, 따로 파일을 두지 않는다)
+- site/data/en/<n>.json   : 번역이 있는 종의 영문 원문(원문 보기를 누를 때만 받는다, 학명 해시로 256묶음)
 - site/fam/<학명>.json     : 과 문서 — 명칭 근거와 포함 속·종 목록
 - site/sp/<학명>.html      : 종 주소. 공유 미리보기(Open Graph) 태그를 담고 본문은 sp.css·sp.js 로 그린다
 - site/{index,random,find,sp,fam}.html (sp.html 은 옛 주소 sp.html#학명 을 새 주소로 넘긴다)
@@ -15,6 +16,7 @@ import json
 import re
 import shutil
 import urllib.request
+import zlib
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import quote
@@ -405,6 +407,9 @@ def rich_html(p, e, self_sci):
     return "".join(out)
 
 
+SIB_SIDE = 6  # 같은 속의 다른 종: 앞뒤로 이만큼씩
+
+
 def seo_body(rec, siblings=()):
     """검색엔진이 자바스크립트 없이 읽는 본문. 화면은 sp.js 가 곧바로 새로 그린다.
     이름 정보, 명칭 근거, 한국어 번역 전문, 같은 속의 다른 종과 이전·다음 종 링크를 담는다."""
@@ -461,10 +466,18 @@ def seo_body(rec, siblings=()):
         if w.get("url"):
             body.append(f'<p class="src">출처: 영문 위키백과 「{e(w.get("title"))}」의 한국어 번역 (CC BY-SA 4.0)</p>')
         parts.append("".join(body) + "</section>")
-    sib = [t for t in siblings if t["sci"] != rec["sci"]]
+    # 같은 속의 다른 종: 큰 속(수백 종)은 모든 종 문서에 전부 실으면 사이트가 속 크기의 제곱으로 커지므로,
+    # 시트 순서로 앞뒤 가까운 종만 싣고 나머지는 과 문서로 잇는다
+    sib_all = list(siblings)
+    at = next((i for i, t in enumerate(sib_all) if t["sci"] == rec["sci"]), 0)
+    lo = max(0, min(at - SIB_SIDE, len(sib_all) - 2 * SIB_SIDE - 1))
+    sib = [t for t in sib_all[lo:lo + 2 * SIB_SIDE + 1] if t["sci"] != rec["sci"]]
     if sib:
+        more = len(sib_all) - 1 - len(sib)
+        tail = (f'<p>이 밖에 {more}종이 더 있다: <a href="fam/{quote(fam["sci"])}.html">{e(fam.get("name") or fam["sci"])} 문서</a></p>'
+                if more > 0 and fam.get("sci") else "")
         parts.append(f"<section><h2>{e(nm('genus') or '같은 속')}의 다른 종</h2><ul>"
-                     + "".join(f"<li>{sp_a(t)} <i>{e(t['sci'])}</i></li>" for t in sib) + "</ul></section>")
+                     + "".join(f"<li>{sp_a(t)} <i>{e(t['sci'])}</i></li>" for t in sib) + "</ul>" + tail + "</section>")
     nav = [f"이전: {sp_a(rec['prev'])}" if rec.get("prev") else None, f"다음: {sp_a(rec['next'])}" if rec.get("next") else None]
     if any(nav):
         parts.append(f'<nav class="seqnav"><p>{" · ".join(filter(None, nav))}</p></nav>')
@@ -634,6 +647,10 @@ def home_entry(rec):
 
 shutil.rmtree(SITE / "sp", ignore_errors=True)
 (SITE / "sp").mkdir(parents=True)
+shutil.rmtree(SITE / "data" / "en", ignore_errors=True)
+(SITE / "data" / "en").mkdir(parents=True)
+EN_BUCKETS = 256
+recs, en_store = {}, {}
 seq = {g: [t for t in species if t["group"] == g] for g in G}
 by_genus = {}
 for t in species:
@@ -670,10 +687,17 @@ for g, lst in seq.items():
         if rec["wiki"]:
             rec["wiki"] = dict(rec["wiki"], sections=[s for s in rec["wiki"].get("sections") or []
                                                       if (s.get("h") or "").strip().lower() not in BIB_SECTIONS])
-        (SITE / "sp" / fname(t["sci"])).write_text(dump(rec), encoding="utf-8")
         home_lite[t["sci"]] = home_entry(rec)
         shares[t["sci"]] = share_tags(rec)
         bodies[t["sci"]] = seo_body(rec, by_genus.get((g, t["sci"].split()[0]), ()))
+        # 번역이 있는 종의 영문 원문은 종 문서에 싣지 않고 묶음 파일로 뺀다(원문 보기를 누를 때 받는다)
+        if rec["wiki_ko"] and rec["wiki"] and rec["wiki"].get("sections"):
+            b = zlib.crc32(t["sci"].encode()) % EN_BUCKETS
+            en_store.setdefault(b, {})[t["sci"]] = rec["wiki"]["sections"]
+            rec["wiki"] = dict(rec["wiki"], sections=None, en=b)
+        recs[t["sci"]] = rec
+for b, v in en_store.items():
+    (SITE / "data" / "en" / f"{b}.json").write_text(dump(v), encoding="utf-8")
 
 # --- 과 문서: 명칭 근거 + 포함 속·종 ---
 def fam_seo(rec, sps):
@@ -944,9 +968,12 @@ shell = (tpl[:css_at] + '<link rel="stylesheet" href="sp.css">' + tpl[css_end + 
 shell = shell.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<base href="../">', 1)
 MAIN_EMPTY = '<main class="wrap" id="main"><p class="empty">불러오는 중입니다.</p></main>'
 assert MAIN_EMPTY in shell
+SP_JS = '<script src="sp.js"></script>'
+assert SP_JS in shell
 for sci, tags in shares.items():
+    data = '<script type="application/json" id="spd">' + dump(recs[sci]).replace("</", "<\\/") + "</script>\n"
     page = shell.replace("<title>Vertapedia</title>", tags, 1).replace(
-        MAIN_EMPTY, '<main class="wrap" id="main">' + bodies[sci] + "</main>", 1)
+        MAIN_EMPTY, '<main class="wrap" id="main">' + bodies[sci] + "</main>", 1).replace(SP_JS, data + SP_JS, 1)
     (SITE / "sp" / (sci.replace(" ", "_") + ".html")).write_text(page, encoding="utf-8")
 
 # 과 문서: fam/<학명>.html (옛 주소 fam.html#<학명> 은 fam.html 이 넘긴다)

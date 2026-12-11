@@ -67,16 +67,24 @@ def check_js():
     print(f"  자바스크립트 {n}개 검사", flush=True)
 
 
+SPD = re.compile(r'<script type="application/json" id="spd">(.*?)</script>', re.S)
+
+
 def check_data():
-    files = list((SITE / "sp").glob("*.json"))
+    # 종 문서 자료는 sp/<학명>.html 안의 <script type="application/json" id="spd"> 에 들어 있다
+    files = [f for f in (SITE / "sp").glob("*.html") if f.stat().st_size > 2000]  # 옛 학명 넘김 페이지는 뺀다
     if len(files) < MIN_SPECIES:
         fail(f"종 문서가 {len(files)}개뿐 (최소 {MIN_SPECIES})")
     bad_iucn = []
     for f in files:
+        m = SPD.search(f.read_text(encoding="utf-8"))
+        if not m:
+            fail(f"sp/{f.name}: 종 자료(spd)가 없음")
+            continue
         try:
-            d = json.loads(f.read_text(encoding="utf-8"))
+            d = json.loads(m.group(1))
         except Exception as e:
-            fail(f"sp/{f.name}: JSON 을 읽지 못함 ({e})")
+            fail(f"sp/{f.name}: 종 자료 JSON 을 읽지 못함 ({e})")
             continue
         if not d.get("sci") or d.get("group") not in ("AVES", "REPTILIA"):
             fail(f"sp/{f.name}: 학명이나 분류군이 없음")
