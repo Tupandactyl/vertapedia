@@ -279,7 +279,7 @@ def check():
         ko, heads, notes = tr.get("ko", {}), tr.get("heads", {}), tr.get("notes", [])
         ko = {k: spell(v) for k, v in ko.items()}
         heads = {k: v and spell(v) for k, v in heads.items()}
-        notes = [dict(n, text=spell(n.get("text", ""))) for n in notes]
+        notes = [dict(n, text=spell(n.get("text", ""))) if isinstance(n, dict) else {"type": "번역 메모", "text": spell(str(n))} for n in (notes if isinstance(notes, list) else [notes])]
         # omit: 일부러 뺀 문단(끊긴 문단을 앞 문단에 합쳤거나, 다른 문서를 가리키기만 하는 문장)
         src["paras"] = {k: v for k, v in src["paras"].items() if k not in tr.get("omit", [])}
         missing = [k for k in src["paras"] if not (ko.get(k) or "").strip()]
