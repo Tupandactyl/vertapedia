@@ -1,10 +1,10 @@
 {
  "sci": "Anolis festae",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 36440,
   "name": "Anolis festae",
-  "observations": 97,
+  "observations": 100,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Anolis_festae",
   "common": "Veronica's Anole"
  },
@@ -34,6 +34,14 @@
    "date": "2021-12-07"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/736233880/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) arthur1101, some rights reserved (CC BY-NC)",
+   "obs": 401140982,
+   "place": "Guayas, EC",
+   "date": "2026-09-17"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/96560595/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Felipe Campos, some rights reserved (CC BY-NC)",
@@ -50,28 +58,20 @@
    "date": "2025-11-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/736233880/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) arthur1101, some rights reserved (CC BY-NC)",
-   "obs": 401140982,
-   "place": "Guayas, EC",
-   "date": "2026-09-17"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/558155566/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jeremy Liberman, some rights reserved (CC BY-NC)",
-   "obs": 309319250,
-   "place": "Troncal del Pacífico, Sucre, Manabí, EC",
-   "date": "2025-08-26"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474110602/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) martinpescadorpachijalmashpi, some rights reserved (CC BY-NC)",
    "obs": 263866855,
    "place": "Pedro Vicente Maldonado, EC-PI, EC",
    "date": "2025-03-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/289631159/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) miguelaporta, some rights reserved (CC BY-NC)",
+   "obs": 167214979,
+   "place": "Cantón de Naranjito, Ecuador",
+   "date": "2023-05-31"
   }
  ],
  "wiki": {

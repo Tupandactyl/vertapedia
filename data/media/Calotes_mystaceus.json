@@ -1,10 +1,10 @@
 {
  "sci": "Calotes mystaceus",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 31288,
   "name": "Calotes mystaceus",
-  "observations": 232,
+  "observations": 248,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Calotes_mystaceus",
   "common": "Myanmar Blue Crested Lizard"
  },
@@ -42,12 +42,20 @@
    "date": "2022-08-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/652839058/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63539771/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) davidbeo, some rights reserved (CC BY-NC)",
-   "obs": 357906260,
-   "place": "Rangun, Myanmar (Birma)",
-   "date": "2004-08-10"
+   "attribution": "(c) Nick, some rights reserved (CC BY-NC)",
+   "obs": 40008970,
+   "place": "Taungoo, MM-BA, MM",
+   "date": "2020-03-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/639928407/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 350706598,
+   "place": "Sheung Tsuen Park, Pat Heung, Yuen Long, N.T., Shek Kong, Hong Kong",
+   "date": "2026-04-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/644747843/{size}.jpg",
@@ -58,20 +66,12 @@
    "date": "2026-04-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/628285601/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/652839058/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) fymay1220, some rights reserved (CC BY-NC)",
-   "obs": 344802553,
-   "place": "Tai Lam, New Territories, HK",
-   "date": "2026-03-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63301965/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nick, some rights reserved (CC BY-NC)",
-   "obs": 39871640,
-   "place": "Taungoo, MM-BA, MM",
-   "date": "2020-03-11"
+   "attribution": "(c) davidbeo, some rights reserved (CC BY-NC)",
+   "obs": 357906260,
+   "place": "Rangun, Myanmar (Birma)",
+   "date": "2004-08-10"
   }
  ],
  "wiki": {

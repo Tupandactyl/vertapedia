@@ -1,6 +1,6 @@
 {
  "sci": "Calyptotis lepidorostrum",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 37275,
   "name": "Calyptotis lepidorostrum",
@@ -88,5 +88,18 @@
    }
   ]
  },
- "curated": []
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/562655873/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Andrew Hall, some rights reserved (CC BY-NC), uploaded by Andrew Hall",
+   "photo": 562655873
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/308042959/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Scott W. Gavins, some rights reserved (CC BY), uploaded by Scott W. Gavins",
+   "photo": 308042959
+  }
+ ]
 }

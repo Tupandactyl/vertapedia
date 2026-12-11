@@ -1,10 +1,10 @@
 {
  "sci": "Agama hispida",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 31141,
   "name": "Agama hispida",
-  "observations": 250,
+  "observations": 266,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Agama_hispida",
   "common": "Common Spiny Agama"
  },
@@ -26,6 +26,22 @@
    "date": "2022-08-31"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/746901630/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sue Milton-Dean, some rights reserved (CC BY-NC)",
+   "obs": 406523605,
+   "place": "Tierberg LTER",
+   "date": "2002-01-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/282461278/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) _3foxes, some rights reserved (CC BY-NC)",
+   "obs": 163318999,
+   "place": "Cape Winelands District Municipality, South Africa",
+   "date": "2021-10-25"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/437819732/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) alfie_curling, some rights reserved (CC BY-NC)",
@@ -42,14 +58,6 @@
    "date": "2023-10-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/282461278/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) _3foxes, some rights reserved (CC BY-NC)",
-   "obs": 163318999,
-   "place": "Cape Winelands District Municipality, South Africa",
-   "date": "2021-10-25"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/48669346/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) nkivanrensburg, some rights reserved (CC BY-NC)",
@@ -64,14 +72,6 @@
    "obs": 11250679,
    "place": "Aties",
    "date": "2016-05-31"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/747091226/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jeran C., some rights reserved (CC BY-NC)",
-   "obs": 406576389,
-   "place": "Prince Albert Local Municipality, South Africa",
-   "date": "2026-10-07"
   }
  ],
  "wiki": {

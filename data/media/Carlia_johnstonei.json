@@ -1,10 +1,10 @@
 {
  "sci": "Carlia johnstonei",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 37268,
   "name": "Carlia johnstonei",
-  "observations": 4,
+  "observations": 5,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Carlia_johnstonei",
   "common": "Rough Brown Rainbow Skink"
  },
@@ -16,6 +16,14 @@
    "obs": 144382212,
    "place": "Wunaamin Miliwundi Ranges WA 6728, Australia",
    "date": "2012-09-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768819784/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dr Melissa Staines, some rights reserved (CC BY-NC)",
+   "obs": 416855126,
+   "place": "Kalumburu WA 6740, Australia",
+   "date": "2026-11-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1147280/{size}.jpg",
@@ -82,7 +90,5 @@
    "attribution": "(c) Travis W. Reeder, some rights reserved (CC BY-NC), uploaded by Travis W. Reeder",
    "photo": 1147280
   }
- ],
- "commons": [],
- "commons_checked": "2026-11-16"
+ ]
 }

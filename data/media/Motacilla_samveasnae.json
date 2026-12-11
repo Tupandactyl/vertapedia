@@ -1,10 +1,10 @@
 {
  "sci": "Motacilla samveasnae",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 73068,
   "name": "Motacilla samveasnae",
-  "observations": 55,
+  "observations": 57,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Mekong_wagtail",
   "common": "Mekong Wagtail"
  },
@@ -16,6 +16,14 @@
    "obs": 375173684,
    "place": null,
    "date": "2025-12-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/161584743/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Benoît Segerer, some rights reserved (CC BY-NC)",
+   "obs": 97190444,
+   "place": "Krâchéh, KH",
+   "date": "2006-12-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363092806/{size}.jpeg",
@@ -34,14 +42,6 @@
    "date": "2025-12-31"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/161584743/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Benoît Segerer, some rights reserved (CC BY-NC)",
-   "obs": 97190444,
-   "place": "Krâchéh, KH",
-   "date": "2006-12-29"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/510756874/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) johnlerond, some rights reserved (CC BY-NC)",
@@ -58,20 +58,20 @@
    "date": "2024-03-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470880876/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Khemthong Tonsakulrungruang, some rights reserved (CC BY-NC)",
-   "obs": 262061788,
-   "place": "Thailand",
-   "date": "2025-02-16"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/637067558/{size}.jpg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) Keith Martin-Smith, some rights reserved (CC BY-NC-SA)",
    "obs": 349248019,
    "place": "Krâchéh, KH",
    "date": "2026-04-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470880876/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Khemthong Tonsakulrungruang, some rights reserved (CC BY-NC)",
+   "obs": 262061788,
+   "place": "Thailand",
+   "date": "2025-02-16"
   }
  ],
  "wiki": {

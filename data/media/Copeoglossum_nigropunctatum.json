@@ -1,14 +1,22 @@
 {
  "sci": "Copeoglossum nigropunctatum",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 146043,
   "name": "Copeoglossum nigropunctatum",
-  "observations": 994,
+  "observations": 1051,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Copeoglossum_nigropunctatum",
   "common": "South American Spotted Skink"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174741754/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Mateus Gabriel, some rights reserved (CC BY-NC)",
+   "obs": 104302934,
+   "place": "Porto Acre - AC, 69921-000, Brasil",
+   "date": "2019-12-24"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/439759104/{size}.jpeg",
    "license": "cc-by-nc",
@@ -16,6 +24,14 @@
    "obs": 246342878,
    "place": "Novo Mundo - MT, 78528-000, Brasil",
    "date": "2024-10-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/731565109/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) micah_riegner, some rights reserved (CC BY-NC)",
+   "obs": 398778215,
+   "place": "Alvarães - Amazonas, Brazil",
+   "date": "2026-08-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/564426073/{size}.jpg",
@@ -26,20 +42,20 @@
    "date": "2025-09-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109193234/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Rafael M R Serra, some rights reserved (CC BY)",
-   "obs": 67565089,
-   "place": "Ceasa, Salvador - BA, Brasil",
-   "date": "2020-10-17"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/705321307/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Joaquin Ramos, some rights reserved (CC BY-NC)",
    "obs": 385276482,
    "place": "Tambopata, Perú",
    "date": "2026-07-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109193234/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Rafael M R Serra, some rights reserved (CC BY)",
+   "obs": 67565089,
+   "place": "Ceasa, Salvador - BA, Brasil",
+   "date": "2020-10-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/165682795/{size}.jpeg",
@@ -56,22 +72,6 @@
    "obs": 149439392,
    "place": "Oriximiná - PA, 68270-000, Brasil",
    "date": "2022-10-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174741754/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Mateus Gabriel, some rights reserved (CC BY-NC)",
-   "obs": 104302934,
-   "place": "Porto Acre - AC, 69921-000, Brasil",
-   "date": "2019-12-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593733670/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Vincent Rufray, some rights reserved (CC BY-NC)",
-   "obs": 327705591,
-   "place": "Kourou 97310, Guyane française",
-   "date": "2025-08-17"
   }
  ],
  "wiki": {

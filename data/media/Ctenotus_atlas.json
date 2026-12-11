@@ -1,10 +1,10 @@
 {
  "sci": "Ctenotus atlas",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 37133,
   "name": "Ctenotus atlas",
-  "observations": 76,
+  "observations": 81,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Ctenotus_atlas",
   "common": "Southern Mallee Ctenotus"
  },
@@ -26,14 +26,6 @@
    "date": "2019-11-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456477609/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David Hancock, some rights reserved (CC BY-NC)",
-   "obs": 254800341,
-   "place": "Lake Gilles SA 5611, Australia",
-   "date": "2023-03-22"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328644921/{size}.jpg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) Sam Gordon, some rights reserved (CC BY-NC-SA)",
@@ -48,6 +40,14 @@
    "obs": 331500964,
    "place": "Blanchetown SA 5357, Australia",
    "date": "2025-02-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456477609/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) David Hancock, some rights reserved (CC BY-NC)",
+   "obs": 254800341,
+   "place": "Lake Gilles SA 5611, Australia",
+   "date": "2023-03-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/467765133/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Ctenotus atlas",
   "url": "https://en.wikipedia.org/wiki/Ctenotus_atlas",
-  "revision": 1347811077,
+  "revision": 1389159421,
   "sections": [
    {
     "h": null,

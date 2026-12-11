@@ -1,22 +1,14 @@
 {
  "sci": "Anolis nebuloides",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 73628,
   "name": "Anolis nebuloides",
-  "observations": 24,
+  "observations": 25,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Anolis_nebuloides",
   "common": "False Clouded Anole"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237070037/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Omar Carax, some rights reserved (CC BY-NC)",
-   "obs": 138675754,
-   "place": "71091 Santa María Ipalapa, Oax., México",
-   "date": "2022-05-16"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/116453284/{size}.jpeg",
    "license": "cc-by-nc-sa",
@@ -26,9 +18,17 @@
    "date": "2004-01-02"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237070037/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Omar Carax, some rights reserved (CC BY-NC)",
+   "obs": 138675754,
+   "place": "71091 Santa María Ipalapa, Oax., México",
+   "date": "2022-05-16"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/226520395/{size}.jpeg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Diana Fuentes, some rights reserved (CC BY-SA)",
+   "license": "cc-by-nc",
+   "attribution": "(c) Diana Fuentes, some rights reserved (CC BY-NC)",
    "obs": 133022966,
    "place": "San Juan Cacahuatepec Municipality, Oaxaca, Mexico",
    "date": "2022-08-26"

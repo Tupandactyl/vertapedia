@@ -1,10 +1,10 @@
 {
  "sci": "Asio madagascariensis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 20326,
   "name": "Asio madagascariensis",
-  "observations": 69,
+  "observations": 84,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Madagascar_owl",
   "common": "Madagascar Owl"
  },
@@ -34,12 +34,28 @@
    "date": "2024-10-27"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/746146935/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) CORDENOS Thierry, some rights reserved (CC BY-NC)",
+   "obs": 406150025,
+   "place": "District d'Ihosy, Madagascar",
+   "date": "2017-07-01"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/740247838/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Philipp, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Litty and Philipp, some rights reserved (CC BY-NC)",
    "obs": 403188165,
    "place": "Ifanadiana, Madagascar",
    "date": "2026-08-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/770189993/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Tom Heijnen, some rights reserved (CC BY)",
+   "obs": 418064514,
+   "place": "Moramanga, Madagascar",
+   "date": "2026-11-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3569385/{size}.jpg",
@@ -50,28 +66,12 @@
    "date": "2015-10-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/460828584/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) acoma1, some rights reserved (CC BY-NC)",
-   "obs": 256953469,
-   "place": "Isalo National Park, Sakamalio, Madagascar",
-   "date": "2023-10-26"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/674015136/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) cwlonie6626, some rights reserved (CC BY-NC)",
    "obs": 369008995,
    "place": "Ranomafana, Haute matsiatra, MG-FI, MG",
    "date": "2026-06-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/160637948/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) inlandbirder, some rights reserved (CC BY-NC)",
-   "obs": 96672874,
-   "place": "Alaotra-Mangoro, Madagascar",
-   "date": "2014-10-11"
   }
  ],
  "wiki": {
@@ -113,16 +113,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4790227/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/740247838/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Guy Eric Onjalalaina, some rights reserved (CC BY-NC), uploaded by Guy Eric Onjalalaina",
-   "photo": 4790227
+   "attribution": "(c) Litty and Philipp, some rights reserved (CC BY-NC), uploaded by Litty and Philipp",
+   "photo": 740247838
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/18553946/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/460828584/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Guy Eric Onjalalaina, some rights reserved (CC BY-NC), uploaded by Guy Eric Onjalalaina",
-   "photo": 18553946
+   "attribution": "(c) acoma1, some rights reserved (CC BY-NC)",
+   "photo": 460828584
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/674850761/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) alanvannorman, some rights reserved (CC BY-NC)",
+   "photo": 674850761
   }
  ]
 }

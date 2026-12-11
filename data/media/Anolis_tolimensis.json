@@ -1,10 +1,10 @@
 {
  "sci": "Anolis tolimensis",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 94184,
   "name": "Anolis tolimensis",
-  "observations": 162,
+  "observations": 174,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Anolis_tolimensis",
   "common": "Tolima Anole"
  },
@@ -42,12 +42,12 @@
    "date": "2020-02-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474991858/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253514921/{size}.jpg",
    "license": "cc-by",
-   "attribution": "(c) ESTEBAN AGUDELO RODRIGUEZ, some rights reserved (CC BY)",
-   "obs": 264522546,
-   "place": "Ibagué, Tolima, Colombia",
-   "date": "2025-02-18"
+   "attribution": "(c) Kristiina Hurme, some rights reserved (CC BY)",
+   "obs": 147338301,
+   "place": "Tierranegra, Fusagasugá, Cundinamarca, CO",
+   "date": "2023-01-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52420253/{size}.jpeg",
@@ -58,20 +58,20 @@
    "date": "2019-09-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253514921/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474991858/{size}.jpeg",
    "license": "cc-by",
-   "attribution": "(c) Kristiina Hurme, some rights reserved (CC BY)",
-   "obs": 147338301,
-   "place": "Tierranegra, Fusagasugá, Cundinamarca, CO",
-   "date": "2023-01-25"
+   "attribution": "(c) ESTEBAN AGUDELO RODRIGUEZ, some rights reserved (CC BY)",
+   "obs": 264522546,
+   "place": "Ibagué, Tolima, Colombia",
+   "date": "2025-02-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/161430/{size}.JPG",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/259677589/{size}.jpg",
    "license": "cc-by",
-   "attribution": "(c) 114514207698930800003, some rights reserved (CC BY)",
-   "obs": 112947,
-   "place": "Fusagasugá, Cundinamarca, CO",
-   "date": "2012-08-04"
+   "attribution": "(c) Kristiina Hurme, some rights reserved (CC BY)",
+   "obs": 150009102,
+   "place": "Tierranegra, Fusagasugá, Cundinamarca, CO",
+   "date": "2023-03-01"
   }
  ],
  "wiki": {
@@ -90,10 +90,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/307588004/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474991858/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) ESTEBAN AGUDELO RODRIGUEZ, some rights reserved (CC BY), uploaded by ESTEBAN AGUDELO RODRIGUEZ",
+   "photo": 474991858
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/506336404/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Juan Antonio Alonso de Juan, some rights reserved (CC BY-NC), uploaded by Juan Antonio Alonso de Juan",
-   "photo": 307588004
+   "attribution": "(c) camixcabg, some rights reserved (CC BY-NC)",
+   "photo": 506336404
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/340186271/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) samuelitobarra, some rights reserved (CC BY-NC)",
+   "photo": 340186271
   }
  ]
 }

@@ -1,10 +1,10 @@
 {
  "sci": "Phrynocephalus versicolor",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 31440,
   "name": "Phrynocephalus versicolor",
-  "observations": 793,
+  "observations": 820,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Phrynocephalus_versicolor",
   "common": "Tuvan Toad-headed Agama"
  },
@@ -34,12 +34,28 @@
    "date": "2012-05-07"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/720074195/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ray Turnbull, some rights reserved (CC BY-NC)",
+   "obs": 392889762,
+   "place": "Tarialan, Uvs, Mongolia",
+   "date": "2026-07-31"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/113969791/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Elena Shnayder, some rights reserved (CC BY-NC)",
    "obs": 70141989,
    "place": "Тес-Хемский р-н, Респу́блика Тыва́, Россия",
    "date": "2019-06-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/678646935/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) jianxun, some rights reserved (CC BY-NC)",
+   "obs": 370533534,
+   "place": "乌兰察布市",
+   "date": "2026-06-11"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/82257326/{size}.jpg",
@@ -56,22 +72,6 @@
    "obs": 303636086,
    "place": "肃州区, 酒泉市, 甘肃省, CN",
    "date": "2018-04-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/65473871/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Бадамнямбуу, some rights reserved (CC BY-NC)",
-   "obs": 41280952,
-   "place": "Övörkhangai, Mongolia",
-   "date": "2019-08-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472440338/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Amaranthine, some rights reserved (CC BY-NC)",
-   "obs": 263023769,
-   "place": "Dornogovi, MN",
-   "date": "2024-08-12"
   }
  ],
  "wiki": {

@@ -1,6 +1,6 @@
 {
  "sci": "Eurylepis taeniolata",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 1127942,
   "name": "Eurylepis taeniolata",
@@ -34,20 +34,20 @@
    "date": "2024-09-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/575308760/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ameerhamza, some rights reserved (CC BY-NC)",
-   "obs": 318327007,
-   "place": "Jamrud, Pakistan",
-   "date": "2025-10-02"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/573732427/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Remco Hofland, some rights reserved (CC BY-NC)",
    "obs": 317502498,
    "place": "Bikaner Fort, Bikaner, Rajasthan 334001, India",
    "date": "2025-08-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/575308760/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ameerhamza, some rights reserved (CC BY-NC)",
+   "obs": 318327007,
+   "place": "Jamrud, Pakistan",
+   "date": "2025-10-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/513507144/{size}.jpg",
@@ -61,20 +61,13 @@
  "wiki": {
   "title": "Eurylepis taeniolata",
   "url": "https://en.wikipedia.org/wiki/Eurylepis_taeniolata",
-  "revision": 1341995986,
+  "revision": 1389070120,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
      "Eurylepis taeniolata, the ribbon-sided skink, alpine Punjab skink, or yellow-bellied mole skink, is a species of skink found in Central Asia, South Asia, and West Asia. It is the type species of the genus Eurylepis."
-    ]
-   },
-   {
-    "h": "Description",
-    "level": 2,
-    "paras": [
-     "Diagnosis of the genus Eurylepis (Griffith et al. 2000): Elongate, 35 or more presacral vertebrae (convergent with many other scincid groups). Limbs relatively slender, lamellae not expanded. Head somewhat conical, dorsal surface convex in lateral view, parietal bone with clear lateral indentations and supratemporal fontanelle open. Sexual dimorphism in head proportions not distinct. Scales shiny, separated by shallow sutures. Two loreals, followed by two presuboculars. Post-nasal scales present. Palpebral scales and superciliaries not separated by groove. Four or five pairs of nuchal scales, followed by several pairs of broadened mid-dorsal scales and broad row of fused mid-dorsal scales. Large medial preanal scales overlie small lateral pair. Ear lobules conspicuous, but not covering ear opening. Color pattern consists of gray-brown background, with pale, broad dorsolateral stripes, more distinct anteriorly, brown rectangular spots dominating posteriorly."
     ]
    },
    {
@@ -99,13 +92,13 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/292934665/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Thomas Bader, niektoré práva vyhradené (CC BY-NC), uploaded by Thomas Bader",
+   "attribution": "(c) Thomas Bader, some rights reserved (CC BY-NC), uploaded by Thomas Bader",
    "photo": 292934665
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/513507144/{size}.jpg",
    "license": "cc-by",
-   "attribution": "(c) Parth Kansara, niektoré práva vyhradené (CC BY), uploaded by Parth Kansara",
+   "attribution": "(c) Parth Kansara, some rights reserved (CC BY), uploaded by Parth Kansara",
    "photo": 513507144
   }
  ]

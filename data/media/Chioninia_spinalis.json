@@ -1,10 +1,10 @@
 {
  "sci": "Chioninia spinalis",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 97527,
   "name": "Chioninia spinalis",
-  "observations": 92,
+  "observations": 106,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Chioninia_spinalis",
   "common": "Sal Island Skink"
  },
@@ -18,20 +18,20 @@
    "date": "2024-05-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/450995560/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) nunomag, some rights reserved (CC BY-NC)",
-   "obs": 251988102,
-   "place": "Cabo Verde",
-   "date": "2024-11-15"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/747169452/{size}.jpg",
    "license": "cc-by",
-   "attribution": "(c) Tony KM, some rights reserved (CC BY)",
+   "attribution": "(c) Tony, some rights reserved (CC BY)",
    "obs": 406655366,
    "place": "Santa Isabel, Cabo Verde",
    "date": "2026-10-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/450995560/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nuno Gonçalves, some rights reserved (CC BY-NC)",
+   "obs": 251988102,
+   "place": "Cabo Verde",
+   "date": "2024-11-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/235347237/{size}.jpeg",
@@ -50,14 +50,6 @@
    "date": "2026-10-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/175822003/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) AtelesFilms, some rights reserved (CC BY-NC)",
-   "obs": 104871192,
-   "place": "Boa Vista, Cape Verde",
-   "date": "2010-10-05"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/584700224/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Pedro Alonso, some rights reserved (CC BY-NC)",
@@ -66,18 +58,26 @@
    "date": "2014-08-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1486316/{size}.JPG",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/175822003/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Fundación Tierra Ibérica, some rights reserved (CC BY-NC)",
-   "obs": 1177702,
-   "place": "Morro Negro",
-   "date": "2007-08-26"
+   "attribution": "(c) AtelesFilms, some rights reserved (CC BY-NC)",
+   "obs": 104871192,
+   "place": "Boa Vista, Cape Verde",
+   "date": "2010-10-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/256641809/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) andygpos, some rights reserved (CC BY)",
+   "obs": 148980857,
+   "place": "Sal, Cabo Verde",
+   "date": "2023-02-10"
   }
  ],
  "wiki": {
   "title": "Chioninia spinalis",
   "url": "https://en.wikipedia.org/wiki/Chioninia_spinalis",
-  "revision": 1314167735,
+  "revision": 1389158561,
   "sections": [
    {
     "h": null,

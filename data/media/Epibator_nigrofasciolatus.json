@@ -1,10 +1,10 @@
 {
  "sci": "Epibator nigrofasciolatus",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 539646,
   "name": "Epibator nigrofasciolatus",
-  "observations": 154,
+  "observations": 168,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Epibator_nigrofasciolatus",
   "common": "Green-bellied Tree Skink"
  },
@@ -36,7 +36,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/234114180/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Miranda K, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Miranda Kaspan, some rights reserved (CC BY-NC)",
    "obs": 137113074,
    "place": "Le Parc Zoologique et Forestier, Nouméa, Nouvelle-Calédonie, NC",
    "date": "2022-09-24"
@@ -58,32 +58,61 @@
    "date": "2025-06-18"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/621105824/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Carole BERNARD, some rights reserved (CC BY-NC)",
+   "obs": 341212363,
+   "place": "Grande-Terre, Nouméa, Nouvelle-Calédonie, NC",
+   "date": "2026-03-01"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/417583385/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Valentin Nemia, some rights reserved (CC BY-NC)",
    "obs": 234854346,
    "place": "Maré, Nouvelle-Calédonie",
    "date": "2024-08-09"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341421581/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) lele koteureu, some rights reserved (CC BY-NC)",
-   "obs": 194262155,
-   "place": "Nouméa, NC-SU, NC",
-   "date": "2023-02-15"
   }
  ],
  "wiki": {
   "title": "Epibator nigrofasciolatus",
   "url": "https://en.wikipedia.org/wiki/Epibator_nigrofasciolatus",
-  "revision": 1365440608,
+  "revision": 1383230560,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "Epibator nigrofasciolatus, the green-bellied tree skink, is a species of lizard in the family Scincidae. It is found in New Caledonia."
+     "Epibator nigrofasciolatus, the green-bellied tree skink, is a species of lizard belonging to the subfamily Eugongylinae in the family Scincidae, the skinks. This skink is endemic to New Caledonia."
+    ]
+   },
+   {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
+     "Epibator nigrofasciolatus was first formally described in 1869 as Lygosoma (Mocoa) nigrofasciolatum by the German zoologist Wilhelm Peters with its type locality given as New Caledonia. It was formerly included in the genus Lioscincus but in 2015 Ross Allen Sadlier, Aaron M. Bauer, Glenn M. Shea and Sarah A. Smith found that Lioscincus was polyphyletic and proposed three additional new genera, one of which was Epibator, with this species being designated as the type species of the new genus. This genus is classified within the subfamily Eugongylinae in the family Scincidae."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "Epibator nigrofasciolatus has a moderately elongated body, with long limbs and digits and a moderately long tail. It has a snout–vent length that reaches 112 mm (4.4 in), with a tail length of 145 mm (5.7 in). The back is midbrown",
+     "with a greyish tinge marked with vague light and dark flecks scattered over the front of the body, but the marking line up to form r=transverse bands acroos the rear of the body. The nape may have a darkk longitudinal bar which may extend to the middle of the back. The head is typically a uniform coppery-brown colour head coppery, although there may be dark markings on the scale margins. The upper flanks have wide, dark streaks running from the eye over the ear and continuing towards the front legsThe underside of the body and tail as well as the legs and the soles of the feet are lime green."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "Epibator nigrofasciolatus is endemic to New Caledonia, where it is widespread on occurs Grande Terre, as well as on Iles Belep, Ile des Pins, Maré, Lifou and Ouvéa in the Iles Loyauté, plus many smaller satellite islands. This sking can  be found up to 1,000 m (3,300 ft) above sea level in a wide range of open and wooded habitats, including habitats created by or extensively altered by humans, from mangroves to closed forest."
+    ]
+   },
+   {
+    "h": "Behaviour",
+    "level": 2,
+    "paras": [
+     "Epibator nigrofasciolatus is a diurnal skink which can be both arboreal and terrestrial, preferring to be active on sunny days. It hides in under stones, in crevices and holes in soil, rock and trees, and under loose bark. It hunts from the ground up into the canopy. It is usually found basking rocks and trees. It is an oviparous species."
     ]
    }
   ]

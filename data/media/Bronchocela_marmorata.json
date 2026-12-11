@@ -1,11 +1,11 @@
 {
  "sci": "Bronchocela marmorata",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
-  "id": 31295,
+  "id": 1716701,
   "name": "Bronchocela marmorata",
-  "observations": 79,
-  "wikipedia_url": "http://en.wikipedia.org/wiki/Bronchocela_marmorata",
+  "observations": 116,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Bronchocela_marmorata",
   "common": "Marbled Crested Lizard"
  },
  "photos": [
@@ -27,8 +27,8 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/695538535/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Gabriel, some rights reserved (CC BY)",
+   "license": "cc-by-nc",
+   "attribution": "(c) Robert Gabriel Bermeo, some rights reserved (CC BY-NC)",
    "obs": 380192918,
    "place": "Bulusan, Bicol, PH",
    "date": "2026-07-09"
@@ -42,36 +42,36 @@
    "date": "2020-03-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470928745/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/600219451/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Alejandro Calzada Arciniega, some rights reserved (CC BY-NC)",
+   "obs": 330934340,
+   "place": "Bulad, Isabela, Negros Occidental, Filipinas",
+   "date": "2016-02-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/655721628/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) acidt3st, some rights reserved (CC BY-NC)",
+   "obs": 359394518,
+   "place": "Banaue, PH-IF, PH",
+   "date": "2026-05-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/210826130/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Martin Kennewell, some rights reserved (CC BY-NC)",
-   "obs": 262085815,
-   "place": "Guijalo, Camarines Sur, Philippines",
-   "date": "2025-02-14"
+   "obs": 124394234,
+   "place": "Goa south 3.5 stream, Camarines Sur, Philippines",
+   "date": "2022-07-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/80639597/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/211952503/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Albert Kang, some rights reserved (CC BY-NC)",
-   "obs": 50770267,
-   "place": "Real, Quezon, Philippines",
-   "date": "2019-06-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/491089157/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Wilhelm Joshua Tan, some rights reserved (CC BY-NC)",
-   "obs": 272984675,
-   "place": "Taytay",
-   "date": "2025-04-25"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/686014779/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Jay Paroline, some rights reserved (CC BY)",
-   "obs": 375277738,
-   "place": "Camarines Sur, PH",
-   "date": "2026-06-04"
+   "attribution": "(c) Martin Kennewell, some rights reserved (CC BY-NC)",
+   "obs": 125008991,
+   "place": "km487 (stream) Gov. Jose T. Fuentebella National Highway",
+   "date": "2022-07-06"
   }
  ],
  "wiki": {
@@ -90,22 +90,16 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470985738/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/210829045/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) kenny_well, some rights reserved (CC BY-NC)",
-   "photo": 470985738
+   "attribution": "(c) Martin Kennewell, some rights reserved (CC BY-NC), uploaded by Martin Kennewell",
+   "photo": 210829045
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/695538551/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Gabriel, some rights reserved (CC BY), uploaded by Gabriel",
-   "photo": 695538551
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/686014604/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Jay Paroline, some rights reserved (CC BY), uploaded by Jay Paroline",
-   "photo": 686014604
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/211952511/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Martin Kennewell, some rights reserved (CC BY-NC), uploaded by Martin Kennewell",
+   "photo": 211952511
   }
  ]
 }

@@ -1,11 +1,11 @@
 {
  "sci": "Ramphastos ambiguus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 339907,
   "name": "Ramphastos ambiguus",
-  "observations": 10157,
-  "wikipedia_url": "http://en.wikipedia.org/wiki/Yellow-throated_toucan",
+  "observations": 10658,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Yellow-throated_toucan",
   "common": "Yellow-throated Toucan"
  },
  "photos": [
@@ -34,28 +34,12 @@
    "date": "2020-07-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/163020887/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Paul Prappas, some rights reserved (CC BY-NC)",
-   "obs": 97968721,
-   "place": "La Fortuna - El Castillo, Provincia de Alajuela, Costa Rica",
-   "date": "2021-10-11"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110613335/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Morten Ross, some rights reserved (CC BY)",
    "obs": 68332159,
    "place": "Alajuela Province, San Carlos, Costa Rica",
    "date": "2018-11-09"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255659537/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) frogbandit, some rights reserved (CC BY-NC)",
-   "obs": 148458227,
-   "place": "Puntarenas Province, Uvita, Costa Rica",
-   "date": "2020-02-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5722636/{size}.jpeg",
@@ -66,12 +50,28 @@
    "date": "2016-12-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172448877/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/163020887/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Jonas Konicek, some rights reserved (CC BY-NC)",
-   "obs": 103082218,
-   "place": "Puntarenas Province, Costa Rica",
-   "date": "2021-11-27"
+   "attribution": "(c) Paul Prappas, some rights reserved (CC BY-NC)",
+   "obs": 97968721,
+   "place": "La Fortuna - El Castillo, Provincia de Alajuela, Costa Rica",
+   "date": "2021-10-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767694763/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Manuel A. Pérez R., some rights reserved (CC BY-NC)",
+   "obs": 416818374,
+   "place": "Pipeline Road, Colón, Provincia de Colón, Panamá",
+   "date": "2026-11-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255659537/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) frogbandit, some rights reserved (CC BY-NC)",
+   "obs": 148458227,
+   "place": "Puntarenas Province, Uvita, Costa Rica",
+   "date": "2020-02-28"
   }
  ],
  "wiki": {

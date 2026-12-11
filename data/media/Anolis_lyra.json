@@ -1,10 +1,10 @@
 {
  "sci": "Anolis lyra",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 94164,
   "name": "Anolis lyra",
-  "observations": 159,
+  "observations": 162,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Anolis_lyra",
   "common": "Lyre Anole"
  },
@@ -42,6 +42,22 @@
    "date": "2009-06-28"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179848338/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) mateoan, some rights reserved (CC BY-NC)",
+   "obs": 106986462,
+   "place": "Tulcan, Ecuador",
+   "date": "2019-07-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55697141/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Danny Santana Rosero, some rights reserved (CC BY-NC)",
+   "obs": 35327676,
+   "place": "Timbiquí, Cauca, Colombia",
+   "date": "2019-04-08"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205164423/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Tom Kennedy, some rights reserved (CC BY)",
@@ -56,22 +72,6 @@
    "obs": 203821615,
    "place": "Los Bancos Canton, Ecuador",
    "date": "2009-08-09"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55697141/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Danny Santana Rosero, some rights reserved (CC BY-NC)",
-   "obs": 35327676,
-   "place": "Timbiquí, Cauca, Colombia",
-   "date": "2019-04-08"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179848338/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) mateoan, some rights reserved (CC BY-NC)",
-   "obs": 106986462,
-   "place": "Tulcan, Ecuador",
-   "date": "2019-07-21"
   }
  ],
  "wiki": {

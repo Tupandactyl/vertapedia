@@ -1,10 +1,10 @@
 {
  "sci": "Ctenotus strauchii",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 37043,
   "name": "Ctenotus strauchii",
-  "observations": 54,
+  "observations": 55,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Ctenotus_strauchii",
   "common": "Eastern Barred Wedge-snout Ctenotus"
  },
@@ -26,12 +26,28 @@
    "date": "2024-04-13"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/476778649/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) smith_matt, some rights reserved (CC BY-NC)",
+   "obs": 265437164,
+   "place": "Fowlers Gap NSW 2880, Australia",
+   "date": "2025-03-15"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/324030636/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Jules Farquhar, some rights reserved (CC BY-NC)",
    "obs": 185486138,
    "place": "Andamooka Station, SA, AU",
    "date": "2023-09-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/735794880/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) jane_rea, some rights reserved (CC BY-NC)",
+   "obs": 400917103,
+   "place": "Nilpena SA 5730, Australia",
+   "date": "2026-09-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/325437948/{size}.jpg",
@@ -56,22 +72,6 @@
    "obs": 326923951,
    "place": "Hookswood QLD 4415, Australia",
    "date": "2025-11-17"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/360230318/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) runswild, some rights reserved (CC BY-NC)",
-   "obs": 203852431,
-   "place": "Fowlers Gap, NSW, AU",
-   "date": "2024-03-25"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244773644/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Euan Moore, some rights reserved (CC BY-NC)",
-   "obs": 142741056,
-   "place": "Blackall QLD 4472, Australia",
-   "date": "2022-08-16"
   }
  ],
  "wiki": {

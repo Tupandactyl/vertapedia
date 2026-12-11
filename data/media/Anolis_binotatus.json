@@ -1,22 +1,14 @@
 {
  "sci": "Anolis binotatus",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 36530,
   "name": "Anolis binotatus",
-  "observations": 73,
+  "observations": 75,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Anolis_binotatus",
   "common": "Two-marked Anole"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/633736119/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) ellaholbrook3, some rights reserved (CC BY-NC)",
-   "obs": 347562573,
-   "place": "Sucre, Manabí, EC",
-   "date": "2026-04-04"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/583208019/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,12 +18,20 @@
    "date": "2025-10-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/289634727/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/633736119/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) miguelaporta, some rights reserved (CC BY-NC)",
-   "obs": 167215220,
-   "place": "Cantón de Naranjito, Ecuador",
-   "date": "2023-05-29"
+   "attribution": "(c) ellaholbrook3, some rights reserved (CC BY-NC)",
+   "obs": 347562573,
+   "place": "Sucre, Manabí, EC",
+   "date": "2026-04-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4305794/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Austin Bohannon, some rights reserved (CC BY-NC)",
+   "obs": 3707715,
+   "place": "Manabí Province, Ecuador",
+   "date": "2016-07-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/377906379/{size}.jpg",
@@ -42,12 +42,12 @@
    "date": "2024-04-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4305794/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/289634727/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Austin Bohannon, some rights reserved (CC BY-NC)",
-   "obs": 3707715,
-   "place": "Manabí Province, Ecuador",
-   "date": "2016-07-16"
+   "attribution": "(c) miguelaporta, some rights reserved (CC BY-NC)",
+   "obs": 167215220,
+   "place": "Cantón de Naranjito, Ecuador",
+   "date": "2023-05-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/96536002/{size}.jpeg",

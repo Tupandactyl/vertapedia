@@ -1,6 +1,6 @@
 {
  "sci": "Ablepharus pannonicus",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 36985,
   "name": "Ablepharus pannonicus",
@@ -90,10 +90,22 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1531823/{size}.JPG",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Roberto Sindaco, some rights reserved (CC BY-NC-SA), uploaded by Roberto Sindaco",
+   "photo": 1531823
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5448221/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Omid Mozaffari, some rights reserved (CC BY)",
    "photo": 5448221
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/487242434/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Azan Khan, some rights reserved (CC BY-NC), uploaded by Azan Khan",
+   "photo": 487242434
   }
  ]
 }

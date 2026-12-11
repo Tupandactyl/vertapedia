@@ -1,14 +1,22 @@
 {
  "sci": "Anolis podocarpus",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 94174,
   "name": "Anolis podocarpus",
-  "observations": 26,
+  "observations": 27,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Anolis_podocarpus",
   "common": "Podocarpus Anole"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335451959/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) andes2amazonexpeditions, some rights reserved (CC BY-NC)",
+   "obs": 191244056,
+   "place": "Peru",
+   "date": "2023-10-20"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/168771348/{size}.jpeg",
    "license": "cc-by-nc",
@@ -64,14 +72,6 @@
    "obs": 101082668,
    "place": "Ecuador",
    "date": "2021-11-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/100551564/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Angel Mario Hualpa Erazo, some rights reserved (CC BY-NC)",
-   "obs": 62728328,
-   "place": "Ecuador",
-   "date": "2020-10-09"
   }
  ],
  "wiki": {

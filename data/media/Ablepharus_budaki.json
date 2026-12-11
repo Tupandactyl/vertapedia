@@ -1,14 +1,22 @@
 {
  "sci": "Ablepharus budaki",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 73584,
   "name": "Ablepharus budaki",
-  "observations": 235,
+  "observations": 240,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Ablepharus_budaki",
   "common": "Budak's snake-eyed skink"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/728944824/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Vlad Vatsek, some rights reserved (CC BY-NC)",
+   "obs": 397436258,
+   "place": "Aglandjia, Nicosia, CY",
+   "date": "2026-09-05"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/94449705/{size}.jpeg",
    "license": "cc-by-nc",
@@ -26,6 +34,30 @@
    "date": "2025-06-28"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613225877/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Radim J. Vašut, some rights reserved (CC BY-NC)",
+   "obs": 337309526,
+   "place": "Nicosia, CY",
+   "date": "2026-02-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/711738356/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) naama0, some rights reserved (CC BY-NC)",
+   "obs": 388601755,
+   "place": null,
+   "date": "2026-07-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53263545/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Denis Makhnovsky, some rights reserved (CC BY-NC)",
+   "obs": 33881506,
+   "place": "Полис, Кипр",
+   "date": "2019-09-22"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/467598591/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) angliag, some rights reserved (CC BY-NC)",
@@ -40,38 +72,6 @@
    "obs": 260425267,
    "place": "Cyprus, Androlykou, Paphos, CY",
    "date": "2025-02-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/330134518/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) vojtobalaz, some rights reserved (CC BY-NC)",
-   "obs": 188597569,
-   "place": "Erdemli/Mersin, Turecko",
-   "date": "2008-04-09"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/487365001/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Günther Wöss, some rights reserved (CC BY-NC)",
-   "obs": 270965172,
-   "place": "Neo Chorio, Zypern",
-   "date": "2025-04-17"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/18391239/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Bart, some rights reserved (CC BY)",
-   "obs": 12702129,
-   "place": "Prodhromi, Paphos District, Cyprus",
-   "date": "2018-04-08"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53263545/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Denis Makhnovsky, some rights reserved (CC BY-NC)",
-   "obs": 33881506,
-   "place": "Полис, Кипр",
-   "date": "2019-09-22"
   }
  ],
  "wiki": {

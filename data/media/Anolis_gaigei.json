@@ -1,18 +1,18 @@
 {
  "sci": "Anolis gaigei",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 318628,
   "name": "Anolis gaigei",
-  "observations": 768,
+  "observations": 796,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Anolis_gaigei",
   "common": "Gaige's Anole"
  },
  "photos": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354385671/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Khristian Venegas Valencia, some rights reserved (CC BY-NC)",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Khristian Venegas Valencia, some rights reserved (CC BY-NC-SA)",
    "obs": 200825224,
    "place": "Colombia",
    "date": "2022-09-15"
@@ -50,20 +50,20 @@
    "date": "2019-09-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/167313563/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) jmanzanares, some rights reserved (CC BY-NC)",
-   "obs": 100262170,
-   "place": "Panamá Oeste, Panamá",
-   "date": "2021-11-03"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249043291/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) helemiqa, some rights reserved (CC BY-NC)",
    "obs": 145025578,
    "place": "Arraiján, Panamá",
    "date": "2022-12-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/167313563/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) jmanzanares, some rights reserved (CC BY-NC)",
+   "obs": 100262170,
+   "place": "Panamá Oeste, Panamá",
+   "date": "2021-11-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/259755773/{size}.jpeg",

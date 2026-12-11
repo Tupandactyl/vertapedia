@@ -1,14 +1,23 @@
 {
  "sci": "Madascincus ankodabensis",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 38342,
   "name": "Madascincus ankodabensis",
-  "observations": 1,
+  "observations": 2,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Madascincus_ankodabensis",
   "common": "Ankodabe Skink"
  },
- "photos": [],
+ "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/615684521/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Wouter Beukema, some rights reserved (CC BY-NC)",
+   "obs": 338537625,
+   "place": "Vatovavy Fitovinany, MG-FI, MG",
+   "date": "2026-02-12"
+  }
+ ],
  "wiki": {
   "title": "Madascincus ankodabensis",
   "url": "https://en.wikipedia.org/wiki/Madascincus_ankodabensis",
@@ -23,7 +32,14 @@
    }
   ]
  },
- "curated": [],
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/615684521/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Wouter Beukema, some rights reserved (CC BY-NC), uploaded by Wouter Beukema",
+   "photo": 615684521
+  }
+ ],
  "commons": [
   {
    "src": "commons",

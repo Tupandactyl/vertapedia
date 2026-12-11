@@ -1,18 +1,18 @@
 {
  "sci": "Anolis latifrons",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 36729,
   "name": "Anolis latifrons",
-  "observations": 115,
+  "observations": 117,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Anolis_latifrons",
   "common": "Popeyan Giant Anole"
  },
  "photos": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/115960027/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Khristian Venegas Valencia, some rights reserved (CC BY-NC)",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Khristian Venegas Valencia, some rights reserved (CC BY-NC-SA)",
    "obs": 71245229,
    "place": "Antioquia, CO",
    "date": "2021-03-02"
@@ -50,28 +50,28 @@
    "date": "2018-01-31"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/181492951/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) pgkaestner, some rights reserved (CC BY-NC)",
-   "obs": 107862404,
-   "place": "DARIEN NP Panama",
-   "date": "2022-02-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617034144/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Khristian Venegas Valencia, some rights reserved (CC BY-NC)",
-   "obs": 339220944,
-   "place": "Antioquia, CO",
-   "date": "2021-02-20"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/616157334/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Thomas Beck, some rights reserved (CC BY-NC)",
    "obs": 338779733,
    "place": "Nuquí, CO-CH, CO",
    "date": "2026-02-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617034144/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Khristian Venegas Valencia, some rights reserved (CC BY-NC-SA)",
+   "obs": 339220944,
+   "place": "Antioquia, CO",
+   "date": "2021-02-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/181492951/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) pgkaestner, some rights reserved (CC BY-NC)",
+   "obs": 107862404,
+   "place": "DARIEN NP Panama",
+   "date": "2022-02-28"
   }
  ],
  "wiki": {
@@ -98,8 +98,8 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/115960027/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Khristian Venegas Valencia, some rights reserved (CC BY-NC), uploaded by Khristian Venegas Valencia",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Khristian Venegas Valencia, some rights reserved (CC BY-NC-SA), uploaded by Khristian Venegas Valencia",
    "photo": 115960027
   },
   {

@@ -1,10 +1,10 @@
 {
  "sci": "Morethia adelaidensis",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 37921,
   "name": "Morethia adelaidensis",
-  "observations": 86,
+  "observations": 88,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Morethia_adelaidensis",
   "common": "Saltbush Morethia Skink"
  },
@@ -34,22 +34,6 @@
    "date": "2006-03-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/615185059/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 338298730,
-   "place": "Nullarbor SA 5690, Australia",
-   "date": "2025-12-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/85956588/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Asimakis Patitsas, some rights reserved (CC BY-NC)",
-   "obs": 54031947,
-   "place": "Thompsons Beach Road, Dublin, SA, AU",
-   "date": "2020-07-21"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/127361491/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) kenty_8881, some rights reserved (CC BY-NC)",
@@ -66,12 +50,28 @@
    "date": "2021-03-11"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/85956588/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Asimakis Patitsas, some rights reserved (CC BY-NC)",
+   "obs": 54031947,
+   "place": "Thompsons Beach Road, Dublin, SA, AU",
+   "date": "2020-07-21"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/362275014/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Connor Margetts, some rights reserved (CC BY)",
    "obs": 204925901,
    "place": "Ceduna, AU-SA, AU",
    "date": "2024-03-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/615185059/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 338298730,
+   "place": "Nullarbor SA 5690, Australia",
+   "date": "2025-12-28"
   }
  ],
  "wiki": {

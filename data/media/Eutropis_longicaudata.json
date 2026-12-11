@@ -1,14 +1,22 @@
 {
  "sci": "Eutropis longicaudata",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 38021,
   "name": "Eutropis longicaudata",
-  "observations": 5281,
+  "observations": 5466,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Eutropis_longicaudata",
   "common": "Longtail Mabuya"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/732893534/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Rin, some rights reserved (CC BY-NC)",
+   "obs": 399460140,
+   "place": "Sanya, CN-HA, CN",
+   "date": "2025-10-29"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/590115116/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,20 +34,20 @@
    "date": "2021-07-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/165779958/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) dr_jiang, some rights reserved (CC BY-NC)",
-   "obs": 99447417,
-   "place": "香港仔郊野公园, 香港仔, HK",
-   "date": "2020-05-24"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/303493372/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) chomnapha, some rights reserved (CC BY-NC)",
    "obs": 174679487,
    "place": "สถาบันการจัดการปัญญาภิวัฒน์อีอีซี, สัตหีบ, จ.ชลบุรี, TH",
    "date": "2023-07-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/165779958/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) dr_jiang, some rights reserved (CC BY-NC)",
+   "obs": 99447417,
+   "place": "香港仔郊野公园, 香港仔, HK",
+   "date": "2020-05-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/155124104/{size}.jpeg",
@@ -64,14 +72,6 @@
    "obs": 281439130,
    "place": "Nguyen Hue, Van Ninh, Khanh Hoa, VN",
    "date": "2025-03-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/594942550/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) yunlin_wayne, some rights reserved (CC BY-NC-SA)",
-   "obs": 328334019,
-   "place": "臺灣島, 古坑鄉, 雲林縣, TW",
-   "date": "2025-11-26"
   }
  ],
  "wiki": {

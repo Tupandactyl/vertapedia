@@ -1,14 +1,22 @@
 {
  "sci": "Ateuchosaurus chinensis",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 37342,
   "name": "Ateuchosaurus chinensis",
-  "observations": 205,
+  "observations": 222,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Ateuchosaurus_chinensis",
   "common": "Chinese Ateuchosaurus"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28853386/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dickson Wong, some rights reserved (CC BY-NC)",
+   "obs": 18836092,
+   "place": "Lam Tsuen, Hong Kong",
+   "date": "2018-11-18"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20284625/{size}.jpeg",
    "license": "cc-by-nc",
@@ -42,14 +50,6 @@
    "date": "2024-10-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28853386/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Dickson Wong, some rights reserved (CC BY-NC)",
-   "obs": 18836092,
-   "place": "Lam Tsuen, Hong Kong",
-   "date": "2018-11-18"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/714875613/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) 管牧山, some rights reserved (CC BY-NC)",
@@ -58,19 +58,19 @@
    "date": "2026-07-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/16772220/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) ivanllam, some rights reserved (CC BY-NC)",
-   "obs": 11729470,
-   "place": "香港大埔滘大埔滘林道-滘鉛段",
-   "date": "2018-04-27"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/16506390/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) augustinechung, some rights reserved (CC BY-NC)",
    "obs": 11559001,
    "place": "Tai Po Kau Nature Reserve, , Hong Kong, HK",
+   "date": "2018-04-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/16772220/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) ivanllam, some rights reserved (CC BY-NC)",
+   "obs": 11729470,
+   "place": "香港大埔滘大埔滘林道-滘鉛段",
    "date": "2018-04-27"
   }
  ],

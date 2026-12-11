@@ -1,6 +1,6 @@
 {
  "sci": "Anolis valencienni",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 116475,
   "name": "Anolis valencienni",
@@ -58,20 +58,20 @@
    "date": "2009-02-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/485739135/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Damany Calder, some rights reserved (CC BY-NC)",
-   "obs": 270114419,
-   "place": "Jamaica, Saint Thomas, Surrey County, JM",
-   "date": "2025-01-11"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/409924036/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) editaf, some rights reserved (CC BY-NC)",
    "obs": 230879393,
    "place": "Jamaica",
    "date": "2024-06-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/485739135/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Damany Calder, some rights reserved (CC BY-NC)",
+   "obs": 270114419,
+   "place": "Jamaica, Saint Thomas, Surrey County, JM",
+   "date": "2025-01-11"
   }
  ],
  "wiki": {
@@ -88,5 +88,24 @@
    }
   ]
  },
- "curated": []
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/127325651/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Robert Dobbs, some rights reserved (CC BY-NC), uploaded by Robert Dobbs",
+   "photo": 127325651
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/204027496/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Damion Laren Whyte, some rights reserved (CC BY-NC), uploaded by Damion Laren Whyte",
+   "photo": 204027496
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/127325857/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Robert Dobbs, some rights reserved (CC BY-NC), uploaded by Robert Dobbs",
+   "photo": 127325857
+  }
+ ]
 }

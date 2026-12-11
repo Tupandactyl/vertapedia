@@ -1,10 +1,10 @@
 {
  "sci": "Phrynocephalus arabicus",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 31498,
   "name": "Phrynocephalus arabicus",
-  "observations": 239,
+  "observations": 242,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Phrynocephalus_arabicus",
   "common": "Arabian Toad-headed Agama"
  },
@@ -26,12 +26,12 @@
    "date": "2023-09-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350815461/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 198978867,
-   "place": "Al Majmaah Saudi Arabia",
-   "date": "2023-03-14"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/264092244/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) abdullah_alorabi, some rights reserved (CC BY-NC)",
+   "obs": 152945023,
+   "place": "Rumah, Riyadh Region, SA",
+   "date": "2022-12-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/269375180/{size}.jpeg",
@@ -40,6 +40,14 @@
    "obs": 155815339,
    "place": "Dubái - Emiratos Árabes Unidos",
    "date": "2023-04-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350815461/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 198978867,
+   "place": "Al Majmaah Saudi Arabia",
+   "date": "2023-03-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170848257/{size}.jpg",
@@ -64,33 +72,31 @@
    "obs": 191212803,
    "place": "Thar Saudi Arabia",
    "date": "2023-03-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449636851/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) doubi_velenska, some rights reserved (CC BY-NC)",
-   "obs": 251306266,
-   "place": "CXQX+P3 آبار الشقيق Saúdská Arábie",
-   "date": "2024-10-16"
   }
  ],
  "wiki": {
   "title": "Phrynocephalus arabicus",
   "url": "https://en.wikipedia.org/wiki/Phrynocephalus_arabicus",
-  "revision": 1314869483,
+  "revision": 1388434000,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "Arabian toad-headed agama (Phrynocephalus arabicus) is a species of agamid lizard found in Saudi Arabia, Qatar, United Arab Emirates, Oman, Iran, and Jordan."
+     "The Arabian toad-headed agama (Phrynocephalus arabicus) is a species of agamid lizard found in Saudi Arabia, Qatar, United Arab Emirates, Oman, Iran, and Jordan. A common lizard across much of Arabia, it is partial to dune made of soft, fine sand, but will also inhabit harder substrates. Its taxonomy is currently contested, with some authorities splitting it into as many as five distinct species."
+    ]
+   },
+   {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
+     "The taxonomy of the Arabian toad-headed agama and the specific status of its various populations is currently undecided. In 2014, Melnikov and colleagues reviewed the taxonomy of the species and decided to recognize its two subspecies, P. a. macropeltis and P. a. nedjensis, as distinct species, as well as describing another species, P. ahvazicus, from Iran that was formerly thought to be a population of P. arabicus. In 2015, they also described P. sakoi from northeastern Oman, restricting the distribution of P. arabicus sensu stricto to Yemen, southwestern Oman, southern Saudi Arabia, and the United Arab Emirates. These results were contested as the labelling of specimens and genetic data by the authors was confusing and subsequent authors have sometimes recommended considering all populations of P. arabicus sensu lato a single species pending further study. However, recent genetic studies suggest that although P. ahvazicus is not well-differentiated enough genetically to be considered a distinct species, at least P. sakoi and P. nejdensis seem to be valid species."
     ]
    },
    {
     "h": "Description",
     "level": 2,
     "paras": [
-     "It is one of 34 recognized species within the genus Phrynocephalus. In 2014, Melkinov split P. arabicus into 4 distinct species: arabicus sensu stricto, nejdensis, macropeltis, and ahvazicus. To date only P. ahvazicus has been formally recognized as a separate species.",
      "P. arabicus sensu stricto is recognizable by its unique tail coloration. It has a white coloration on the underside of the tail with a black tip. When the animal is alerted the whole last quarter of the tail becomes black. P. arabicus also has a relatively long tail and a pointed snout. Adults may attain a snout-to-vent length (SVL) of 51 mm (2 in) and weigh 4.08g on average."
     ]
    },
@@ -99,6 +105,20 @@
     "level": 2,
     "paras": [
      "This species is diurnal. They are insectivores and females only lay 1–2 eggs per clutch."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "The Arabian toad-headed agama is common across much of Arabia, having been recorded from Yemen, Oman, Iran, Bahrain, Kuwait, Qatar, Saudi Arabia, the United Arab Emirates, and possibly Iraq. It is partial to dune made of soft, fine sand, but will also inhabit harder substrates."
+    ]
+   },
+   {
+    "h": "Conservation",
+    "level": 2,
+    "paras": [
+     "The Arabian toad-headed agama is considered to be of least concern by the IUCN on the IUCN Red List due to its large range and relative commonness across its range. It is known from protected areas in Jordan, Saudi Arabia, and the United Arab Emirates."
     ]
    }
   ]

@@ -1,14 +1,22 @@
 {
  "sci": "Asio clamator",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 558468,
   "name": "Asio clamator",
-  "observations": 2766,
+  "observations": 2890,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Striped_owl",
   "common": "Striped Owl"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57506509/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gera Guzman, some rights reserved (CC BY-NC)",
+   "obs": 36383137,
+   "place": "Turrialba, CR-CA, CR",
+   "date": "2019-11-26"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61492821/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,14 +32,6 @@
    "obs": 29815453,
    "place": "Prado, Medellín, Medellin, Antioquia, Colombia",
    "date": "2019-07-18"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57506509/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Gera Guzman, some rights reserved (CC BY-NC)",
-   "obs": 36383137,
-   "place": "Turrialba, CR-CA, CR",
-   "date": "2019-11-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/567634650/{size}.jpg",
@@ -50,6 +50,14 @@
    "date": "2022-12-03"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/425843/{size}.JPG",
+   "license": "cc-by-nc",
+   "attribution": "(c) Rafael Paredes Montesinos, some rights reserved (CC BY-NC)",
+   "obs": 342159,
+   "place": "Acapetahua, Chiapas, Mexico",
+   "date": "2010-05-11"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/587837239/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Mauricio Silvera, some rights reserved (CC BY-NC)",
@@ -58,18 +66,18 @@
    "date": "2025-11-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8565784/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Gabriel Camilo Jaramillo Giraldo, some rights reserved (CC BY-NC-SA)",
-   "obs": 6744370,
-   "place": "Los Naranjos, Medellín, Medellin, Antioquia, Colombia",
-   "date": "2015-04-22"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/594597012/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Tomás Carranza Perales, some rights reserved (CC BY)",
+   "obs": 328160700,
+   "place": "Córdoba, AR",
+   "date": "2025-09-05"
   }
  ],
  "wiki": {
   "title": "Striped owl",
   "url": "https://en.wikipedia.org/wiki/Striped_owl",
-  "revision": 1358573591,
+  "revision": 1380706695,
   "sections": [
    {
     "h": null,
@@ -122,10 +130,10 @@
    "photo": 57506509
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8565784/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Gabriel Camilo Jaramillo Giraldo, some rights reserved (CC BY-NC-SA), uploaded by Gabriel Camilo Jaramillo Giraldo",
-   "photo": 8565784
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/643777394/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Pablo Barrios, some rights reserved (CC BY-NC), uploaded by Pablo Barrios",
+   "photo": 643777394
   }
  ]
 }

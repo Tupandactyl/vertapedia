@@ -1,10 +1,10 @@
 {
  "sci": "Anolis jacare",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 36414,
   "name": "Anolis jacare",
-  "observations": 10,
+  "observations": 12,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Anolis_jacare",
   "common": "Jacare Anole"
  },
@@ -26,6 +26,14 @@
    "date": "2025-08-27"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/750791649/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Andrés Chacín, some rights reserved (CC BY-NC)",
+   "obs": 408437337,
+   "place": "Mérida, VE",
+   "date": "2026-09-24"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/293314900/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Luis Ángel Niño Barreat, some rights reserved (CC BY)",
@@ -40,6 +48,14 @@
    "obs": 63234848,
    "place": "Parroquia Antonio Spinetti Dini, Mérida 5101, Mérida, Venezuela",
    "date": "2020-10-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/755309364/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Andrés Chacín, some rights reserved (CC BY-NC)",
+   "obs": 410657225,
+   "place": "Mérida, VE",
+   "date": "2026-10-24"
   }
  ],
  "wiki": {
@@ -59,14 +75,14 @@
  "curated": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101453540/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Luis Ángel Niño Barreat, some rights reserved (CC BY-NC), uploaded by Luis Ángel Niño Barreat",
+   "license": "cc-by",
+   "attribution": "(c) Luis Ángel Niño Barreat, some rights reserved (CC BY), uploaded by Luis Ángel Niño Barreat",
    "photo": 101453540
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101459278/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Luis Ángel Niño Barreat, some rights reserved (CC BY-NC), uploaded by Luis Ángel Niño Barreat",
+   "license": "cc-by",
+   "attribution": "(c) Luis Ángel Niño Barreat, some rights reserved (CC BY), uploaded by Luis Ángel Niño Barreat",
    "photo": 101459278
   }
  ]

@@ -1,10 +1,10 @@
 {
  "sci": "Oligosoma chloronoton",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 37877,
   "name": "Oligosoma chloronoton",
-  "observations": 78,
+  "observations": 82,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Green_skink",
   "common": "Green Skink"
  },
@@ -18,20 +18,20 @@
    "date": "2023-03-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/71892195/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Emma &amp; Tom, some rights reserved (CC BY-NC)",
-   "obs": 45340005,
-   "place": "Southland, NZ-SO, NZ",
-   "date": "2018-11-10"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/239641593/{size}.jpeg",
    "license": "cc0",
    "attribution": "no rights reserved",
    "obs": 140036924,
    "place": "Southland, NZ",
    "date": "2022-10-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/71892195/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Emma &amp; Tom, some rights reserved (CC BY-NC)",
+   "obs": 45340005,
+   "place": "Southland, NZ-SO, NZ",
+   "date": "2018-11-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/113079683/{size}.jpeg",
@@ -50,6 +50,14 @@
    "date": "2021-03-10"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764491855/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Tonia Kraakman, some rights reserved (CC BY-NC)",
+   "obs": 415198026,
+   "place": "Central Otago, NZ-OT, NZ",
+   "date": "2026-09-25"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328681331/{size}.jpeg",
    "license": "cc-by-sa",
    "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
@@ -64,20 +72,12 @@
    "obs": 193469423,
    "place": "Central Otago, NZ-OT, NZ",
    "date": "2023-12-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/557428666/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Oscar Thomas, some rights reserved (CC BY-NC)",
-   "obs": 308938357,
-   "place": "Otago, NZ",
-   "date": "2024-09-21"
   }
  ],
  "wiki": {
   "title": "Green skink",
   "url": "https://en.wikipedia.org/wiki/Green_skink",
-  "revision": 1322040730,
+  "revision": 1388257525,
   "sections": [
    {
     "h": null,

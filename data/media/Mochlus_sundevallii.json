@@ -1,14 +1,22 @@
 {
  "sci": "Mochlus sundevallii",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 37932,
   "name": "Mochlus sundevallii",
-  "observations": 519,
+  "observations": 543,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Mochlus_sundevallii",
   "common": "Sundevall's Writhing Skink"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/202421440/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) James Kuria NDUNG’U, some rights reserved (CC BY-NC)",
+   "obs": 119723253,
+   "place": "Central, BW",
+   "date": "2022-06-01"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/322353555/{size}.jpeg",
    "license": "cc-by-nc",
@@ -24,14 +32,6 @@
    "obs": 102885859,
    "place": "Ehlanzeni, South Africa",
    "date": "2021-11-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/202421440/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) James Kuria NDUNG’U, some rights reserved (CC BY-NC)",
-   "obs": 119723253,
-   "place": "Central, BW",
-   "date": "2022-06-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/521820/{size}.jpg",
@@ -58,20 +58,20 @@
    "date": "2024-01-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/667161/{size}.JPG",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Roberto Sindaco, some rights reserved (CC BY-NC-SA)",
-   "obs": 523835,
-   "place": "Gatab area",
-   "date": "2005-07-15"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/573979086/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) fearlessshrew, some rights reserved (CC BY-NC)",
    "obs": 317632502,
    "place": "Pretoria, Gauteng, ZA",
    "date": "2025-09-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/667161/{size}.JPG",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Roberto Sindaco, some rights reserved (CC BY-NC-SA)",
+   "obs": 523835,
+   "place": "Gatab area",
+   "date": "2005-07-15"
   }
  ],
  "wiki": {

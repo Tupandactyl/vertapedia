@@ -1,10 +1,10 @@
 {
  "sci": "Carinascincus microlepidotus",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 552268,
   "name": "Carinascincus microlepidotus",
-  "observations": 146,
+  "observations": 160,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Carinascincus_microlepidotus",
   "common": "Boulder Coolskink"
  },
@@ -18,20 +18,20 @@
    "date": "2026-01-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/452995665/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Richard Johnson, some rights reserved (CC BY-NC)",
-   "obs": 253030392,
-   "place": "Mount Field TAS 7140, Australia",
-   "date": "2024-11-25"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/263615961/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) wconnor19, some rights reserved (CC BY-NC)",
    "obs": 152689550,
    "place": "Wellington Park TAS 7054, Australia",
    "date": "2023-03-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/452995665/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Richard Johnson, some rights reserved (CC BY-NC)",
+   "obs": 253030392,
+   "place": "Mount Field TAS 7140, Australia",
+   "date": "2024-11-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/379301466/{size}.jpg",
@@ -50,14 +50,6 @@
    "date": "2023-02-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465280789/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Owen Lishmund, some rights reserved (CC BY-NC)",
-   "obs": 259223111,
-   "place": "Southwest TAS 7116, Australia",
-   "date": "2025-01-17"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/460117218/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Joe Atkinson, some rights reserved (CC BY)",
@@ -66,18 +58,26 @@
    "date": "2024-12-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/147605347/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) dhfischer, some rights reserved (CC BY)",
-   "obs": 89389373,
-   "place": "Mount Wellington, TAS",
-   "date": "2009-11-07"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465280789/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Owen Lishmund, some rights reserved (CC BY-NC)",
+   "obs": 259223111,
+   "place": "Southwest TAS 7116, Australia",
+   "date": "2025-01-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/753248503/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) clayt_, some rights reserved (CC BY-NC)",
+   "obs": 409644467,
+   "place": "South Wellington Tk, Wellington Park, TAS, AU",
+   "date": "2026-10-20"
   }
  ],
  "wiki": {
   "title": "Carinascincus microlepidotus",
   "url": "https://en.wikipedia.org/wiki/Carinascincus_microlepidotus",
-  "revision": 1335751733,
+  "revision": 1390753617,
   "sections": [
    {
     "h": null,

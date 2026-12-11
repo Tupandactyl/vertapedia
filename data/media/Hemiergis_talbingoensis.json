@@ -1,14 +1,30 @@
 {
  "sci": "Hemiergis talbingoensis",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 38360,
   "name": "Hemiergis talbingoensis",
-  "observations": 308,
+  "observations": 328,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Hemiergis_talbingoensis",
   "common": "Eastern Three-toed Earless Skink"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177411366/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) heidi_d, some rights reserved (CC BY-NC)",
+   "obs": 105701876,
+   "place": "Bocoble",
+   "date": "2022-01-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/561160355/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Andrew Webber, some rights reserved (CC BY-NC)",
+   "obs": 310879216,
+   "place": "Armidale NSW 2350, Australia",
+   "date": "2025-09-01"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/415752736/{size}.jpeg",
    "license": "cc-by-nc",
@@ -26,22 +42,6 @@
    "date": "2026-05-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/561160355/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Andrew Webber, some rights reserved (CC BY-NC)",
-   "obs": 310879216,
-   "place": "Armidale NSW 2350, Australia",
-   "date": "2025-09-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341205990/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) woodstone_park, some rights reserved (CC BY-NC)",
-   "obs": 194156014,
-   "place": "Fernleigh Ct, Osbornes Flat, VIC, AU",
-   "date": "2023-12-17"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/91392379/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Ryan Shofner, some rights reserved (CC BY-NC)",
@@ -50,20 +50,20 @@
    "date": "2015-05-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/714962945/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) lucia_sherley, some rights reserved (CC BY-NC)",
-   "obs": 390265963,
-   "place": "Currawang Rd, Currawang, NSW, AU",
-   "date": "2026-08-11"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/726641346/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) da_slug, some rights reserved (CC BY-NC)",
    "obs": 396235240,
    "place": "Chiltern-Mt Pilot National Park, Chiltern, VIC, AU",
    "date": "2026-09-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/662366143/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) bcsjtenisonwoods, some rights reserved (CC BY-NC)",
+   "obs": 362886606,
+   "place": "Hodgson La, Yackandandah, VIC, AU",
+   "date": "2026-05-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/132882511/{size}.jpg",

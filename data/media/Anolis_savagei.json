@@ -1,10 +1,10 @@
 {
  "sci": "Anolis savagei",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 606445,
   "name": "Anolis savagei",
-  "observations": 18,
+  "observations": 19,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Anolis_savagei",
   "common": "Las Cruces Giant Anole"
  },
@@ -16,6 +16,14 @@
    "obs": 28022729,
    "place": "Puntarenas Province, Costa Rica",
    "date": "2019-06-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/276847652/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) David A. Rodríguez Arias, some rights reserved (CC BY)",
+   "obs": 160215615,
+   "place": "Calle Cántaros, Coto Brus, Puntarenas, CR",
+   "date": "2023-03-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28378226/{size}.jpeg",
@@ -40,14 +48,6 @@
    "obs": 151434766,
    "place": "Linda Vista, Provincia de Puntarenas, Costa Rica",
    "date": "2023-03-17"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/276847652/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) David A. Rodríguez Arias, some rights reserved (CC BY)",
-   "obs": 160215615,
-   "place": "Calle Cántaros, Coto Brus, Puntarenas, CR",
-   "date": "2023-03-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/486774630/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Anolis savagei",
   "url": "https://en.wikipedia.org/wiki/Anolis_savagei",
-  "revision": 1355150756,
+  "revision": 1381998291,
   "sections": [
    {
     "h": null,

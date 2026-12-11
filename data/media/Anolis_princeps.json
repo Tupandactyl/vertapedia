@@ -1,14 +1,22 @@
 {
  "sci": "Anolis princeps",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 36649,
   "name": "Anolis princeps",
-  "observations": 105,
+  "observations": 113,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Anolis_princeps",
   "common": "First Anole"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/18595368/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) TOUROULT Julien, some rights reserved (CC BY)",
+   "obs": 12820686,
+   "place": "Chuchubi, Esmeraldas, Équateur",
+   "date": "2016-02-27"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/302499134/{size}.jpg",
    "license": "cc-by-nc",
@@ -18,12 +26,28 @@
    "date": "2023-07-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/18595368/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) TOUROULT Julien, some rights reserved (CC BY)",
-   "obs": 12820686,
-   "place": "Chuchubi, Esmeraldas, Équateur",
-   "date": "2016-02-27"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/636182982/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Caleb Villar, some rights reserved (CC BY-NC)",
+   "obs": 348817318,
+   "place": "Puerto Quito, Ecuador",
+   "date": "2026-01-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/765004311/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nicolás Rangel, some rights reserved (CC BY-NC)",
+   "obs": 415452017,
+   "place": "Tumaco, Nariño, CO",
+   "date": "2026-11-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/758490117/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Fundacion ProAves, some rights reserved (CC BY-NC)",
+   "obs": 412232687,
+   "place": "Barbacoas, CO-NA, CO",
+   "date": "2026-10-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/186671962/{size}.jpeg",
@@ -42,36 +66,12 @@
    "date": "2004-08-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339036454/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Moira Wiedebusch, some rights reserved (CC BY-NC)",
-   "obs": 193045076,
-   "place": "Eloy Alfaro, Ecuador",
-   "date": "2023-11-29"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/186513384/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Barna Takats, some rights reserved (CC BY-NC)",
    "obs": 110553343,
    "place": "Provincia de, Ecuador",
    "date": "2022-03-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601276678/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Moira Wiedebusch, some rights reserved (CC BY-NC)",
-   "obs": 331450519,
-   "place": "Eloy Alfaro, EC-ES, EC",
-   "date": "2025-11-30"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613637465/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) EL NEGRO, some rights reserved (CC BY-NC)",
-   "obs": 337544794,
-   "place": "Eloy Alfaro, EC-ES, EC",
-   "date": "2026-02-04"
   }
  ],
  "wiki": {

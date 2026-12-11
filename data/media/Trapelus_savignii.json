@@ -1,10 +1,10 @@
 {
  "sci": "Trapelus savignii",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 31372,
   "name": "Trapelus savignii",
-  "observations": 41,
+  "observations": 45,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Savigny's_agama",
   "common": "Savigny's Agama"
  },
@@ -50,6 +50,14 @@
    "date": "2025-09-19"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/750089818/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Pryadko, some rights reserved (CC BY-NC)",
+   "obs": 408099707,
+   "place": null,
+   "date": "2026-09-29"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/429248241/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Rafi Amar, some rights reserved (CC BY-NC)",
@@ -64,68 +72,60 @@
    "obs": 172368670,
    "place": null,
    "date": "2022-06-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/557593186/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) משה נאמן, some rights reserved (CC BY-NC)",
-   "obs": 309033351,
-   "place": null,
-   "date": "2024-04-19"
   }
  ],
  "wiki": {
   "title": "Savigny's agama",
   "url": "https://en.wikipedia.org/wiki/Savigny%27s_agama",
-  "revision": 1354936087,
+  "revision": 1383324361,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "Savigny's agama (Trapelus savignii)  is a species of lizard in the family Agamidae. The species is native to the Levant."
+     "Savigny's agama (Trapelus savignii)  is a species of lizard belonging to the family Agamidae, the agamas. This lizard is found in southwestern Asia."
+    ]
+   },
+   {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
+     "Savigny's agama was first formally described as Agama savignii in 1837 by the French zoologists André Marie Constant Duméril and Gabriel Bibron with its type locality given as Egypt. This was later restricted to El Arish in the northern Sinai Peninsula of Egypt when a neotype was designated in 2009 by Philipp Wagner and Pierre-André Crochet. This lizard belongs to the Agamidae, a family of lizards found in southern Eurasia and Africa."
     ]
    },
    {
     "h": "Etymology",
     "level": 2,
     "paras": [
-     "Both the specific name, savignii, and the common name, Savigny's agama, are in honor of French zoologist Marie Jules César Savigny."
-    ]
-   },
-   {
-    "h": "Geographic range",
-    "level": 2,
-    "paras": [
-     "T. savignii is found in Egypt, Israel, and the Palestinian territories."
-    ]
-   },
-   {
-    "h": "Habitat",
-    "level": 2,
-    "paras": [
-     "The natural habitats of T. savignii are subtropical or tropical dry shrubland, subtropical or tropical dry lowland grassland, and hot deserts."
-    ]
-   },
-   {
-    "h": "Conservation status",
-    "level": 2,
-    "paras": [
-     "T. savignii is threatened by habitat loss."
-    ]
-   },
-   {
-    "h": "Diet",
-    "level": 2,
-    "paras": [
-     "The main source of water for Savigny's agama is its food, which consist of vegetables, insects, and small lizards."
+     "Savigny's agama has the specific name, savignii, and the common name, Savigny's agama, both of which honuor the French zoologist Marie Jules César Savigny."
     ]
    },
    {
     "h": "Description",
     "level": 2,
     "paras": [
-     "T. savignii has a snout-to-vent length (SVL) of up to 25 cm (9.8 in), and its tail is almost as long as its SVL."
+     "Savigny's agama has a maxium snout to vent of 12.3 cm (4.8 in).  Typically these lizards are a uniform sandy grey colour marked with five brown transverse bands, these are broken up by a yellowish stripe and whitish lines on the body, and a barred tail. There are also two transverse bands between the eyes. Breeding Adult males develop a characteristic coloration, with bright to violet blue coloration developing on the throat and flanks, the flanks being marked with white spots. Gravid females have brick red dorsal bands."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "Savigny's agama is almost endemic to Egypt, it is found from the northern part of the Eastern Desert across most of northern Sinai, to the western Negev Desert in Israel and the Gaza Strip. This species is found in sand and gravel deserts, including habitats on the margins of desret areas such as small, stabilised valleys between dunes. It prefers to be within vegetation cover, including grasslands, vegetated sand dunes and alluvial soils in large wadis."
+    ]
+   },
+   {
+    "h": "Biology",
+    "level": 2,
+    "paras": [
+     "Savigny's agama is known to be oviparous."
+    ]
+   },
+   {
+    "h": "Conservation status",
+    "level": 2,
+    "paras": [
+     "Savigny's agama has been assessed by the International Union for Conservation of Nature as Near Threatened because this species is thought to have become effectively extinct in a substantial minority of its range over the 20 years leading up to  the assessment."
     ]
    }
   ]

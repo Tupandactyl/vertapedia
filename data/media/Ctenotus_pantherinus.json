@@ -1,10 +1,10 @@
 {
  "sci": "Ctenotus pantherinus",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 37070,
   "name": "Ctenotus pantherinus",
-  "observations": 165,
+  "observations": 167,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Ctenotus_pantherinus",
   "common": "Leopard Ctenotus"
  },
@@ -50,6 +50,14 @@
    "date": "2026-06-20"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598217949/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Alen N. Tanoyo, some rights reserved (CC BY-NC)",
+   "obs": 329958701,
+   "place": "Shark Bay, WA, Australia",
+   "date": "2024-10-05"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/461271235/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) B Shepp, some rights reserved (CC BY-NC)",
@@ -64,14 +72,6 @@
    "obs": 311885306,
    "place": "Tanami, AU-NT, AU",
    "date": "2025-09-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598217949/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Alen N. Tanoyo, some rights reserved (CC BY-NC)",
-   "obs": 329958701,
-   "place": "Shark Bay, WA, Australia",
-   "date": "2024-10-05"
   }
  ],
  "wiki": {

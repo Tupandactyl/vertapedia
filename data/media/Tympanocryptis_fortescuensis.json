@@ -1,14 +1,22 @@
 {
  "sci": "Tympanocryptis fortescuensis",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 540279,
   "name": "Tympanocryptis fortescuensis",
-  "observations": 4,
+  "observations": 6,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Tympanocryptis_fortescuensis",
   "common": "Fortescue Pebble Dragon"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/753113571/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) leristabait, some rights reserved (CC BY-NC)",
+   "obs": 409580164,
+   "place": "North Ward, Marble Bar, WA, AU",
+   "date": "2026-10-09"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613990993/{size}.jpg",
    "license": "cc-by-nc",
@@ -16,6 +24,14 @@
    "obs": 337717674,
    "place": "Fortescue WA 6716, Australia",
    "date": "2025-10-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764165443/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nic Gambold, some rights reserved (CC BY-NC)",
+   "obs": 415039536,
+   "place": "Fortescue WA 6716, Australia",
+   "date": "2026-09-28"
   }
  ],
  "wiki": {
@@ -32,7 +48,5 @@
    }
   ]
  },
- "curated": [],
- "commons": [],
- "commons_checked": "2026-11-16"
+ "curated": []
 }

@@ -1,10 +1,10 @@
 {
  "sci": "Ctenotus severus",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 1250234,
   "name": "Ctenotus severus",
-  "observations": 22,
+  "observations": 25,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Ctenotus_severus",
   "common": "Stern Ctenotus"
  },
@@ -34,6 +34,14 @@
    "date": "2026-04-29"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768674826/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ben Hicks, some rights reserved (CC BY-NC)",
+   "obs": 417304938,
+   "place": "Paynes Find, WA, AU",
+   "date": "2022-06-05"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/239651690/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Bryce van der Heide, some rights reserved (CC BY-NC)",
@@ -50,28 +58,20 @@
    "date": "2026-04-04"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/756720970/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Andrea Ruggeri, some rights reserved (CC BY-NC)",
+   "obs": 411352345,
+   "place": "Paynes Find, WA, AU",
+   "date": "2026-10-23"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/265208803/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Graham Armstrong, some rights reserved (CC BY-NC)",
    "obs": 153543907,
    "place": "Paynes Find WA 6612, Australia",
    "date": "2011-05-22"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/745818556/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) jarrahdog, some rights reserved (CC BY-NC)",
-   "obs": 405985325,
-   "place": "Canna, WA, AU",
-   "date": "2026-10-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/485407835/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Steve Lofthouse, some rights reserved (CC BY-NC)",
-   "obs": 269937777,
-   "place": "Bonnie Rock WA 6479, Australia",
-   "date": "2025-03-22"
   }
  ],
  "wiki": {

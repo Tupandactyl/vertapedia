@@ -1,6 +1,6 @@
 {
  "sci": "Oligosoma stenotis",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 37860,
   "name": "Oligosoma stenotis",
@@ -34,20 +34,20 @@
    "date": "2017-03-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/467093966/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Daniel Papworth, some rights reserved (CC BY-NC)",
-   "obs": 260131019,
-   "place": "Rakiura, Rakiura National Park, NZ-SO-SL, NZ-SO, NZ",
-   "date": "2025-01-26"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/619177250/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) John Barkla, some rights reserved (CC BY)",
    "obs": 340264548,
    "place": "Southland, NZ-SO, NZ",
    "date": "2026-02-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/467093966/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Daniel Papworth, some rights reserved (CC BY)",
+   "obs": 260131019,
+   "place": "Rakiura, Rakiura National Park, NZ-SO-SL, NZ-SO, NZ",
+   "date": "2025-01-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/443013385/{size}.jpg",
@@ -69,13 +69,41 @@
  "wiki": {
   "title": "Small-eared skink",
   "url": "https://en.wikipedia.org/wiki/Small-eared_skink",
-  "revision": 1375990423,
+  "revision": 1388257725,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The small-eared skink (Oligosoma stenotis) is found only on Stewart Island/Rakiura, New Zealand. It was first described in 1994 by Geoff Patterson and Charles Daugherty. It is a moderately small (80 mm snout to vent) skink, that lives in one of the most inhospitable (to lizards) environments on earth."
+     "The small-eared skink (Oligosoma stenotis) is a species of skink endemic to New Zealand. It was originally described in 1994. As at 2021 this species was classified as being Nationally Vulnerable under the New Zealand Threat Classification System."
+    ]
+   },
+   {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
+     "It was first described in 1994 by Geoff Patterson and Charles Daugherty."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "The small-eared skink is a moderately small (80 mm snout to vent) skink, that lives in one of the most inhospitable (to lizards) environments on earth. O. stenotis can be distinguished from the other four or five species of skink on Stewart Island by its very small ear (hence the name stenotis), and also occasionally by the number of scales on mid-row in the back, and by the coloration. It is occasionally a very bright green, which can sometimes be confused for the aptly named O. chloronoton, which means 'green backed' in Greek."
+    ]
+   },
+   {
+    "h": "Distribution",
+    "level": 2,
+    "paras": [
+     "This species is found only in New Zealand."
+    ]
+   },
+   {
+    "h": "Conservation status",
+    "level": 2,
+    "paras": [
+     "In 2021, the Department of Conservation (Te Papa Atawhai) changed the threat classification of the small-eared skink from At Risk - Nationally Uncommon to Threatened - Nationally Vulnerable under the New Zealand Threat Classification System."
     ]
    }
   ]

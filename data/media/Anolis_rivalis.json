@@ -1,14 +1,31 @@
 {
  "sci": "Anolis rivalis",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 116457,
   "name": "Anolis rivalis",
-  "observations": 3,
+  "observations": 5,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Anolis_rivalis",
   "common": "Neighbor Anole"
  },
- "photos": [],
+ "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/722181069/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) rjaffrey, some rights reserved (CC BY-NC)",
+   "obs": 393964545,
+   "place": "Chocó, CO",
+   "date": "2026-08-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/722181337/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) rjaffrey, some rights reserved (CC BY-NC)",
+   "obs": 393964681,
+   "place": "Chocó, CO",
+   "date": "2026-08-16"
+  }
+ ],
  "wiki": {
   "title": "Anolis rivalis",
   "url": "https://en.wikipedia.org/wiki/Anolis_rivalis",

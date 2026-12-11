@@ -1,21 +1,61 @@
 {
  "sci": "Phrynocephalus saidalievi",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
-  "id": 31487,
-  "name": "Phrynocephalus helioscopus saidalievi",
-  "observations": 4,
-  "wikipedia_url": null,
+  "id": 1719111,
+  "name": "Phrynocephalus saidalievi",
+  "observations": 23,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Phrynocephalus_saidalievi",
   "common": null
  },
  "photos": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/321386964/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/383088870/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Вячеслав Юсупов, some rights reserved (CC BY)",
-   "obs": 184143965,
+   "obs": 216606469,
+   "place": "Чустский район, Наманганская область, Узбекистан",
+   "date": "2024-04-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/566351487/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Вячеслав Юсупов, some rights reserved (CC BY)",
+   "obs": 313610844,
    "place": "Namangan, UZ",
-   "date": "2023-09-20"
+   "date": "2025-09-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179630661/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) vladimir_pankratov, some rights reserved (CC BY-NC)",
+   "obs": 106872165,
+   "place": "Исфара, Таджикистан",
+   "date": "2019-05-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/710347860/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Bernhard Dickoré, some rights reserved (CC BY-NC)",
+   "obs": 387892916,
+   "place": "Batken, KG-BA, KG",
+   "date": "2024-06-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/709976182/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Bernhard Dickoré, some rights reserved (CC BY-NC)",
+   "obs": 387704574,
+   "place": "Batken, KG-BA, KG",
+   "date": "2024-06-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179630630/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) vladimir_pankratov, some rights reserved (CC BY-NC)",
+   "obs": 106872163,
+   "place": "Leninabad, TJ",
+   "date": "2019-05-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/150581429/{size}.jpeg",
@@ -38,17 +78,26 @@
      "Phrynocephalus saidalievi, the Fergana toad-headed agama,  is a species of agamid lizard found in Uzbekistan, Tajikistan, and Kyrgyzstan."
     ]
    }
-  ],
-  "found_by": "Phrynocephalus saidalievi"
+  ]
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/150581429/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Наталья Бешко, some rights reserved (CC BY-NC), uploaded by Наталья Бешко",
-   "photo": 150581429
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/321412592/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Вячеслав Юсупов, some rights reserved (CC BY), uploaded by Вячеслав Юсупов",
+   "photo": 321412592
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/383088870/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Вячеслав Юсупов, some rights reserved (CC BY), uploaded by Вячеслав Юсупов",
+   "photo": 383088870
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/321386928/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Вячеслав Юсупов, some rights reserved (CC BY), uploaded by Вячеслав Юсупов",
+   "photo": 321386928
   }
- ],
- "commons": [],
- "commons_checked": "2026-11-16"
+ ]
 }

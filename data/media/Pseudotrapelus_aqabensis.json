@@ -1,14 +1,22 @@
 {
  "sci": "Pseudotrapelus aqabensis",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 484766,
   "name": "Pseudotrapelus aqabensis",
-  "observations": 164,
+  "observations": 189,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Pseudotrapelus_aqabensis",
   "common": "Aqaba Agama"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/43914944/{size}.jpeg",
+   "license": "cc-by-nc-nd",
+   "attribution": "(c) Matthieu Gauvain, some rights reserved (CC BY-NC-ND)",
+   "obs": 28185462,
+   "place": "Ein Gedi, Israël",
+   "date": "2009-08-15"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/561554764/{size}.jpg",
    "license": "cc-by-nc",
@@ -18,12 +26,12 @@
    "date": "2010-09-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1535152/{size}.JPG",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Roberto Sindaco, some rights reserved (CC BY-NC-SA)",
-   "obs": 1216266,
-   "place": "Sheikh Ghannah N / Sinai",
-   "date": "2009-04-26"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64020536/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jukka Jantunen, some rights reserved (CC BY-NC)",
+   "obs": 40301024,
+   "place": "Nahal Grofit, Israel",
+   "date": "2016-03-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28993195/{size}.jpg",
@@ -34,6 +42,14 @@
    "date": "2013-04-02"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1535152/{size}.JPG",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Roberto Sindaco, some rights reserved (CC BY-NC-SA)",
+   "obs": 1216266,
+   "place": "Sheikh Ghannah N / Sinai",
+   "date": "2009-04-26"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/18843040/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Tom Kirschey, some rights reserved (CC BY-NC)",
@@ -42,36 +58,20 @@
    "date": "2013-04-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36303589/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) K. Zyskowski & Y. Bereshpolova, some rights reserved (CC BY)",
-   "obs": 23442917,
-   "place": "En Gedi, Southern, Israel",
-   "date": "2019-03-28"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/738227069/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Juan Ramírez Román, some rights reserved (CC BY-NC)",
+   "obs": 402152851,
+   "place": "Sub-distrito de Beersheva, Israel",
+   "date": "2014-11-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/471433083/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/258422312/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Nikita Sevastianov, some rights reserved (CC BY-NC)",
-   "obs": 262428380,
-   "place": "Dahab, South Sinai Governorate, Egypt",
-   "date": "2025-02-18"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/355641241/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jacques Turner-Moss, some rights reserved (CC BY-NC)",
-   "obs": 201464613,
-   "place": "Eilat, Israel",
-   "date": "2019-12-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/38793319/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Leonid A. Neymark, some rights reserved (CC BY-NC)",
-   "obs": 25068373,
-   "place": "HaDarom, IL",
-   "date": "2014-03-09"
+   "attribution": "(c) elenakuraeva, some rights reserved (CC BY-NC)",
+   "obs": 149923997,
+   "place": "שמורת מאסיבי אלת, שיטים, מחוז הדרום, IL",
+   "date": "2023-02-24"
   }
  ],
  "wiki": {

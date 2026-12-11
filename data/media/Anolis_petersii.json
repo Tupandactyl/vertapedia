@@ -1,10 +1,10 @@
 {
  "sci": "Anolis petersii",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 116449,
   "name": "Anolis petersii",
-  "observations": 120,
+  "observations": 124,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Anolis_petersii",
   "common": "Peters' Anole"
  },
@@ -42,20 +42,12 @@
    "date": "2023-07-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/448178486/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/263631069/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Guillermo SG, some rights reserved (CC BY-NC)",
-   "obs": 250577562,
-   "place": "Chiapas, MX",
-   "date": "2024-01-05"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/321749560/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Josue Ramos Galdamez, some rights reserved (CC BY-NC)",
-   "obs": 184343759,
-   "place": "Honduras",
-   "date": "2023-07-19"
+   "attribution": "(c) Rudy Botzoc, some rights reserved (CC BY-NC)",
+   "obs": 152696387,
+   "place": "Guatemala",
+   "date": "2023-03-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/554287554/{size}.jpg",
@@ -64,6 +56,14 @@
    "obs": 307310615,
    "place": "Honduras",
    "date": "2025-07-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/448178486/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Guillermo SG, some rights reserved (CC BY-NC)",
+   "obs": 250577562,
+   "place": "Chiapas, MX",
+   "date": "2024-01-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/471717116/{size}.jpg",
@@ -77,13 +77,41 @@
  "wiki": {
   "title": "Anolis petersii",
   "url": "https://en.wikipedia.org/wiki/Anolis_petersii",
-  "revision": 1355149568,
+  "revision": 1385210845,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "Anolis petersii, Peters's anole, is a species of lizard in the family Dactyloidae. The species is found in Mexico, Guatemala, and Honduras."
+     "Anolis petersii, also known commonly as Peters's anole and el abaniquillo de Peters in New World Spanish, is a species of lizard in the family Anolidae. The species is native to Guatemala, Honduras, and Mexico."
+    ]
+   },
+   {
+    "h": "Etymology",
+    "level": 2,
+    "paras": [
+     "The specific name, petersii, is in honor of German Herpetologist Wilhelm Peters."
+    ]
+   },
+   {
+    "h": "Habitat",
+    "level": 2,
+    "paras": [
+     "The preferred natural habitat of Anolis petersii is forest, at elevations of 200–2,130 m (660–6,990 ft)."
+    ]
+   },
+   {
+    "h": "Behavior",
+    "level": 2,
+    "paras": [
+     "Anolis petersii is terrestrial, foraging on the forest floor, especially near streams."
+    ]
+   },
+   {
+    "h": "Reproduction",
+    "level": 2,
+    "paras": [
+     "Anolis petersii is oviparous."
     ]
    }
   ]

@@ -1,22 +1,14 @@
 {
  "sci": "Asio stygius",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 20331,
   "name": "Asio stygius",
-  "observations": 1380,
+  "observations": 1441,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Stygian_owl",
   "common": "Stygian Owl"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7340993/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) mariasachica, some rights reserved (CC BY-NC)",
-   "obs": 5889512,
-   "place": "Santafé de Bogotá, CO-CU, CO",
-   "date": "2014-10-29"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/171083741/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 102358336,
    "place": "Hidalgo County, TX, USA",
    "date": "1996-12-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7340993/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) mariasachica, some rights reserved (CC BY-NC)",
+   "obs": 5889512,
+   "place": "Santafé de Bogotá, CO-CU, CO",
+   "date": "2014-10-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474821487/{size}.jpg",
@@ -64,12 +64,20 @@
    "obs": 53205915,
    "place": "Canal Boyacá",
    "date": "2020-07-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29459937/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Roberto González, some rights reserved (CC BY-NC)",
+   "obs": 19181489,
+   "place": "Gral Zaragoza, N.L., México",
+   "date": "2018-12-14"
   }
  ],
  "wiki": {
   "title": "Stygian owl",
   "url": "https://en.wikipedia.org/wiki/Stygian_owl",
-  "revision": 1376349881,
+  "revision": 1385818283,
   "sections": [
    {
     "h": null,

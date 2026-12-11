@@ -1,6 +1,6 @@
 {
  "sci": "Phrynocephalus sakoi",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 540087,
   "name": "Phrynocephalus sakoi",
@@ -18,20 +18,20 @@
    "date": "2018-11-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/379923616/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Shearwaters, some rights reserved (CC BY)",
-   "obs": 214915231,
-   "place": "Biddiya, OM-SN, OM",
-   "date": "2024-05-11"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13537876/{size}.jpeg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) Roberto Sindaco, some rights reserved (CC BY-NC-SA)",
    "obs": 9877686,
    "place": "Oman",
    "date": "2010-11-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/379923616/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Shearwaters, some rights reserved (CC BY)",
+   "obs": 214915231,
+   "place": "Biddiya, OM-SN, OM",
+   "date": "2024-05-11"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246933080/{size}.jpeg",
@@ -77,13 +77,34 @@
  "wiki": {
   "title": "Phrynocephalus sakoi",
   "url": "https://en.wikipedia.org/wiki/Phrynocephalus_sakoi",
-  "revision": 1313999548,
+  "revision": 1388430067,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "Phrynocephalus sakoi is a species of agamid lizard. It is endemic to Oman."
+     "Phrynocephalus sakoi is a species of agamid lizard. Previously considered a population of P. arabicus, it was described as a distinct species in 2015 and is named after Sako Tuniyev. It has a bluish grey body with a patch shaped roughly like a five-pointed star on the head, two bands on the neck, and two rows of spots running down the back. These markings are black in males and orange-red in females. This species is endemic to the Al Sharqiyah Sands, a desert in northeastern Oman."
+    ]
+   },
+   {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
+     "Phrynocephalus sakoi was formally described in 2015 on the basis of an adult male collected from the Al Sharqiyah Sands in Oman. The specific name, sakoi, is in honor of the zoologist Sako Tuniyev, a colleague of the scientists describing the species. This species was formerly considered a population of P. arabicus before genetic and morphological analyses showed that it was well-differentiated enough to warrant recognition as a distinct species. It is part of the P. arabicus species complex, which includes P. arabicus, P. ahvazicus, and P. nejdensis, and is most closely related to P. nejdensis."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "A large and long-tailed lizard for its genus, Phrynocephalus sakoi has a bluish-grey body. In adult females, the head is marked by an orange patch shaped roughly like a five-pointed star and two orange-red bands on the neck. The dorsum has two rows of orange-red spots running down it and turns a similar colour on the sides. The underside is largely whitish. Males have the same patterning as females, but these markings are black instead of orange-red. Colouration also varies according to the habitat inhabited by an individual, with lizards living on gravel being darker and less uniformly coloured than those living on fine sands."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "An Arabian endemic, Phrynocephalus sakoi is only found in northeastern Oman, where its range is thought to be restricted to the isolated desert of Al Sharqiyah Sands. This desert, located near Filim, is a collection of sand dunes located at distances of 2–3 km (1.2–1.9 mi) from each other."
     ]
    }
   ]

@@ -1,6 +1,6 @@
 {
  "sci": "Ctenotus ehmanni",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 37113,
   "name": "Ctenotus ehmanni",
@@ -8,7 +8,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Ctenotus_ehmanni",
   "common": "Brown-tailed Finesnout Ctenotus"
  },
- "photos": [],
+ "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/724464930/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Vicki, some rights reserved (CC BY-NC)",
+   "obs": 395118187,
+   "place": "Wunaamin Miliwundi Ranges WA 6728, Australia",
+   "date": "2026-08-11"
+  }
+ ],
  "wiki": {
   "title": "Ctenotus ehmanni",
   "url": "https://en.wikipedia.org/wiki/Ctenotus_ehmanni",
@@ -44,7 +53,14 @@
    }
   ]
  },
- "curated": [],
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/724464930/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Vicki, some rights reserved (CC BY-NC), uploaded by Vicki",
+   "photo": 724464930
+  }
+ ],
  "commons": [],
  "commons_checked": "2026-11-16"
 }

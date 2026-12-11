@@ -1,14 +1,22 @@
 {
  "sci": "Anolis humilis",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-11",
  "inat": {
   "id": 116419,
   "name": "Anolis humilis",
-  "observations": 1966,
+  "observations": 2077,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Anolis_humilis",
   "common": "Humble Anole"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/390362561/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Dean Hester, some rights reserved (CC BY)",
+   "obs": 220481478,
+   "place": "Heredia, Sarapiquí, Barrio Flaminia, Costa Rica",
+   "date": "2024-05-04"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250157236/{size}.jpg",
    "license": "cc-by-nc",
@@ -34,14 +42,6 @@
    "date": "2024-06-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/38628907/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Aitor, some rights reserved (CC BY)",
-   "obs": 24968336,
-   "place": "Parque Nacional Altos De Campana, , Provincia de Panamá, PA",
-   "date": "2019-05-11"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12963501/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Mark Fishbein, some rights reserved (CC BY-NC)",
@@ -50,34 +50,34 @@
    "date": "2013-05-24"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/38628907/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Aitor, some rights reserved (CC BY)",
+   "obs": 24968336,
+   "place": "Parque Nacional Altos De Campana, , Provincia de Panamá, PA",
+   "date": "2019-05-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/533583391/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) floris_heemskerk, some rights reserved (CC BY-NC)",
+   "obs": 296342147,
+   "place": "Heredia, Sarapiquí, Costa Rica",
+   "date": "2025-07-08"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/262981532/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) jvdwinden, some rights reserved (CC BY-NC)",
    "obs": 152346186,
    "place": "Heredia, Sarapiquí, Costa Rica",
    "date": "2009-12-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/135843742/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) María José Bermúdez Bonilla, some rights reserved (CC BY-NC)",
-   "obs": 82751620,
-   "place": "San José, Alajuelita, Costa Rica",
-   "date": "2021-05-15"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/145967539/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 88470788,
-   "place": "Limón, Costa Rica",
-   "date": "2021-07-17"
   }
  ],
  "wiki": {
   "title": "Anolis humilis",
   "url": "https://en.wikipedia.org/wiki/Anolis_humilis",
-  "revision": 1355148321,
+  "revision": 1383412644,
   "sections": [
    {
     "h": null,
