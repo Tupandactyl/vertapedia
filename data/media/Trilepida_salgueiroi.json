@@ -1,14 +1,22 @@
 {
  "sci": "Trilepida salgueiroi",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 146505,
   "name": "Trilepida salgueiroi",
-  "observations": 39,
+  "observations": 42,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Espírito_Santo_blind_snake",
   "common": "Espíritu Santo Blind Snake"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/770645417/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Henrique C. Costa, some rights reserved (CC BY-NC)",
+   "obs": 418293071,
+   "place": "Muriaé, MG, 36880-000, Brasil",
+   "date": "2007-06-21"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/175829930/{size}.jpeg",
    "license": "cc-by-sa",
@@ -34,6 +42,14 @@
    "date": "2026-08-04"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/758423354/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Luan Nascimento, some rights reserved (CC BY-NC)",
+   "obs": 412200265,
+   "place": "Goiabeira - MG, 35248-000, Brasil",
+   "date": "2026-11-01"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336678103/{size}.jpg",
    "license": "cc-by-sa",
    "attribution": "(c) sheylarossi, some rights reserved (CC BY-SA)",
@@ -56,28 +72,12 @@
    "obs": 131487567,
    "place": "Campos dos Goytacazes - RJ, Brasil",
    "date": "2019-10-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336681125/{size}.jpeg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Nágyla Fachetti Coser, some rights reserved (CC BY-NC-SA)",
-   "obs": 191858148,
-   "place": "Reserva Biológica de Sooretama",
-   "date": "2023-11-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/263785143/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) thiagolyra, some rights reserved (CC BY-NC)",
-   "obs": 152781594,
-   "place": "Porciúncula, RJ, 28390-000, Brasil",
-   "date": "2023-03-25"
   }
  ],
  "wiki": {
   "title": "Espírito Santo blind snake",
   "url": "https://en.wikipedia.org/wiki/Esp%C3%ADrito_Santo_blind_snake",
-  "revision": 1378299157,
+  "revision": 1389791481,
   "sections": [
    {
     "h": null,

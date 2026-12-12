@@ -1,10 +1,10 @@
 {
  "sci": "Abronia taeniata",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 31998,
   "name": "Abronia taeniata",
-  "observations": 284,
+  "observations": 288,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Abronia_taeniata",
   "common": "Bromeliad Arboreal Alligator Lizard"
  },
@@ -58,26 +58,26 @@
    "date": "2017-06-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/306464623/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Wouter Beukema, some rights reserved (CC BY)",
-   "obs": 176285182,
-   "place": "Veracruz, MX",
-   "date": "2023-08-01"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/327082205/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Daniel Durán Arceo, some rights reserved (CC BY-NC)",
    "obs": 187076058,
    "place": "Hidalgo, MX",
    "date": "2023-10-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/306464623/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Wouter Beukema, some rights reserved (CC BY)",
+   "obs": 176285182,
+   "place": "Veracruz, MX",
+   "date": "2023-08-01"
   }
  ],
  "wiki": {
   "title": "Abronia taeniata",
   "url": "https://en.wikipedia.org/wiki/Abronia_taeniata",
-  "revision": 1358258424,
+  "revision": 1386532132,
   "sections": [
    {
     "h": null,
@@ -93,7 +93,7 @@
     "paras": [
      "Males reached sexual maturity at a smaller SVL (snout-vent length) than females. The same pattern emerged with body mass and both males and females had similar weights.",
      "In males, testicular volume varied with the month; smaller in November, increases in December through January, a plateau from April to August and after a peak in September and October there was a patterned decline in November. Testicular increase correlated with mean monthly precipitation, but not temperature or photoperiod.",
-     "Litter size was not correlated with female SVL (snout-vent. length)."
+     "Litter size was not correlated with female SVL (snout-vent length)."
     ]
    }
   ]

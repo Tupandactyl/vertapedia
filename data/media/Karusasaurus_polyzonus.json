@@ -1,10 +1,10 @@
 {
  "sci": "Karusasaurus polyzonus",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 33061,
   "name": "Karusasaurus polyzonus",
-  "observations": 1011,
+  "observations": 1073,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Karusasaurus_polyzonus",
   "common": "Karoo Girdled Lizard"
  },
@@ -42,14 +42,6 @@
    "date": "2024-06-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/409865620/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nicole Rothman, some rights reserved (CC BY-NC)",
-   "obs": 230814413,
-   "place": "West Coast Peninsula, South Africa",
-   "date": "2024-07-20"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/324082797/{size}.jpeg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) Willemina v/d Harst-De Wet, some rights reserved (CC BY-NC-SA)",
@@ -58,9 +50,17 @@
    "date": "2023-09-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/577354521/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/409865620/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Pieter Theron, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Nicole Rothman, some rights reserved (CC BY-NC)",
+   "obs": 230814413,
+   "place": "West Coast Peninsula, South Africa",
+   "date": "2024-07-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/577354521/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Pieter Theron, some rights reserved (CC BY)",
    "obs": 319401362,
    "place": "West Coast District Municipality, South Africa",
    "date": "2025-08-28"

@@ -1,22 +1,14 @@
 {
  "sci": "Aspidoscelis sexlineatus",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 717858,
   "name": "Aspidoscelis sexlineatus",
-  "observations": 15235,
+  "observations": 15367,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Six-lined_racerunner",
   "common": "Six-lined Racerunner"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/855046/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC)",
-   "obs": 678835,
-   "place": "Lick Creek Park, Brazos Co., Texas",
-   "date": "2014-05-15"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/281293734/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 162673805,
    "place": "Lynchburg, VA, US",
    "date": "2023-05-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/855046/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC)",
+   "obs": 678835,
+   "place": "Lick Creek Park, Brazos Co., Texas",
+   "date": "2014-05-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/272242967/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Six-lined racerunner",
   "url": "https://en.wikipedia.org/wiki/Six-lined_racerunner",
-  "revision": 1350000906,
+  "revision": 1387341337,
   "sections": [
    {
     "h": null,

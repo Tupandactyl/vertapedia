@@ -1,14 +1,22 @@
 {
  "sci": "Aspidoscelis cozumela",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 717855,
   "name": "Aspidoscelis cozumela",
-  "observations": 107,
+  "observations": 111,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Aspidoscelis_cozumela",
   "common": "Cozumel Racerunner"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/481615812/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Smith Family, some rights reserved (CC BY-NC)",
+   "obs": 267968970,
+   "place": "Cozumel, Quintana Roo, Mexico",
+   "date": "2025-03-23"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/35887375/{size}.jpeg",
    "license": "cc-by-nc",
@@ -16,14 +24,6 @@
    "obs": 23154212,
    "place": "Cozumel, Q.R., México",
    "date": "2019-04-25"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/148678781/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Janet Guardiola, some rights reserved (CC BY-NC)",
-   "obs": 89996394,
-   "place": "Cozumel, Q.R., México",
-   "date": "2021-03-31"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/445995570/{size}.jpeg",
@@ -34,20 +34,12 @@
    "date": "2024-09-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/481615812/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/148678781/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Smith Family, some rights reserved (CC BY-NC)",
-   "obs": 267968970,
-   "place": "Cozumel, Quintana Roo, Mexico",
-   "date": "2025-03-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/414663522/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Daniel Correia, some rights reserved (CC BY-NC)",
-   "obs": 233334448,
-   "place": "Cozumel, Quintana Roo, Mexico",
-   "date": "2024-07-19"
+   "attribution": "(c) Janet Guardiola, some rights reserved (CC BY-NC)",
+   "obs": 89996394,
+   "place": "Cozumel, Q.R., México",
+   "date": "2021-03-31"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/236352167/{size}.jpeg",
@@ -56,6 +48,14 @@
    "obs": 138297591,
    "place": "México",
    "date": "2018-08-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/414663522/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Correia, some rights reserved (CC BY-NC)",
+   "obs": 233334448,
+   "place": "Cozumel, Quintana Roo, Mexico",
+   "date": "2024-07-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/21881670/{size}.jpeg",

@@ -1,10 +1,10 @@
 {
  "sci": "Aspidoscelis tesselatus",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 717860,
   "name": "Aspidoscelis tesselatus",
-  "observations": 2490,
+  "observations": 2504,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Common_checkered_whiptail",
   "common": "Common Checkered Whiptail"
  },
@@ -42,12 +42,12 @@
    "date": "2015-06-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/196154571/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/520777226/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) bennyep, some rights reserved (CC BY-NC)",
-   "obs": 116217431,
-   "place": "El Paso, TX, USA",
-   "date": "2022-04-29"
+   "attribution": "(c) wagonwheelfelloe, some rights reserved (CC BY-NC)",
+   "obs": 289538173,
+   "place": "Socorro County, US-NM, US",
+   "date": "2025-06-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/191390426/{size}.jpg",
@@ -58,12 +58,12 @@
    "date": "2022-04-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/520777226/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/196154571/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) wagonwheelfelloe, some rights reserved (CC BY-NC)",
-   "obs": 289538173,
-   "place": "Socorro County, US-NM, US",
-   "date": "2025-06-14"
+   "attribution": "(c) bennyep, some rights reserved (CC BY-NC)",
+   "obs": 116217431,
+   "place": "El Paso, TX, USA",
+   "date": "2022-04-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/504705678/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Common checkered whiptail",
   "url": "https://en.wikipedia.org/wiki/Common_checkered_whiptail",
-  "revision": 1320309566,
+  "revision": 1385874354,
   "sections": [
    {
     "h": null,
@@ -87,16 +87,32 @@
     ]
    },
    {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
+     "The gray checkered whiptail (A. dixoni), once considered a species, is now considered to be a synonym of the common checkered whiptail."
+    ]
+   },
+   {
+    "h": "Etymology",
+    "level": 2,
+    "paras": [
+     "The epithet, dixoni, is in homage of renowned American herpetologist James R. Dixon,"
+    ]
+   },
+   {
     "h": "Description",
     "level": 2,
     "paras": [
-     "The checkered whiptail grows to about 4 inches in length. Their pattern and base coloration varies widely, with brown or black blotching, checkering or striping on a pale yellow or white base color. Their rear legs often have dark spotting, and their underside is usually white with dark flecking on the throat area. They are slender bodied, with a long tail."
+     "The checkered whiptail grows to about 4 inches in length. Their pattern and base coloration varies widely, with brown or black blotching, checkering or striping on a pale yellow or white base color. Their rear legs often have dark spotting, and their underside is usually white with dark flecking on the throat area. They are slender bodied, with a long tail.",
+     "The gray checkered whiptail grows to between 20 and 30 centimetres (8 and 12 in) in total length (including tail). It is typically gray in color, with 10–12 white or yellow stripes that go the length of the body, often with spotting or checkering on the stripes. It is thin-bodied, with a long tail."
     ]
    },
    {
     "h": "Behavior",
     "level": 2,
     "paras": [
+     "It is one of many lizard species known to be parthenogenetic.",
      "Like other species of whiptail lizard, the checkered whiptail is diurnal and insectivorous. They are wary, energetic, and fast moving, darting for cover if approached. They are found in semi-arid, rocky habitats, normally in canyon lands or hilled regions. They are parthenogenic, laying up to eight unfertilized eggs in mid summer, which hatch in six to eight weeks."
     ]
    },

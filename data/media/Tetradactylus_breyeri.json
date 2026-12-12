@@ -1,6 +1,6 @@
 {
  "sci": "Tetradactylus breyeri",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 34721,
   "name": "Tetradactylus breyeri",
@@ -16,6 +16,14 @@
    "obs": 139421873,
    "place": "Ehlanzeni District Municipality, South Africa",
    "date": "2017-10-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/759157834/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Adriaan Jordaan, some rights reserved (CC BY-NC)",
+   "obs": 412544899,
+   "place": "Sabie, Mpumalanga, ZA",
+   "date": "2026-10-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/122199745/{size}.jpg",
@@ -75,7 +83,18 @@
    }
   ]
  },
- "curated": [],
- "commons": [],
- "commons_checked": "2026-11-16"
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/759157834/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Adriaan Jordaan, some rights reserved (CC BY-NC), uploaded by Adriaan Jordaan",
+   "photo": 759157834
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/759127916/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Adriaan Jordaan, some rights reserved (CC BY-NC), uploaded by Adriaan Jordaan",
+   "photo": 759127916
+  }
+ ]
 }

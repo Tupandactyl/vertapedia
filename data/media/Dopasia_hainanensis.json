@@ -1,6 +1,6 @@
 {
  "sci": "Dopasia hainanensis",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 146102,
   "name": "Dopasia hainanensis",
@@ -8,9 +8,25 @@
   "wikipedia_url": null,
   "common": "Hainan Island Glass Lizard"
  },
- "photos": [],
+ "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/732945578/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) island-lover, some rights reserved (CC BY-NC)",
+   "obs": 399486901,
+   "place": "Hainan, CN-HA, CN",
+   "date": "2011-05-21"
+  }
+ ],
  "wiki": null,
- "curated": [],
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/732945578/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) island-lover, some rights reserved (CC BY-NC)",
+   "photo": 732945578
+  }
+ ],
  "commons": [],
  "commons_checked": "2026-11-16"
 }

@@ -1,10 +1,10 @@
 {
  "sci": "Podarcis thais",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 1629340,
   "name": "Podarcis thais",
-  "observations": 218,
+  "observations": 234,
   "wikipedia_url": null,
   "common": "Eastern Peloponnese Wall Lizard"
  },
@@ -42,6 +42,14 @@
    "date": "2022-04-23"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/759369493/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Kurt Nadler, some rights reserved (CC BY-NC)",
+   "obs": 412664163,
+   "place": "Kato Vervena 220 01, Griechenland",
+   "date": "2026-10-20"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/318673870/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Alex Slavenko, some rights reserved (CC BY-NC)",
@@ -50,28 +58,20 @@
    "date": "2014-06-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172426636/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Frédéric Dupont, some rights reserved (CC BY-NC)",
-   "obs": 103070125,
-   "place": "Kosmas 230 58, Grèce",
-   "date": "1988-04-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/198170265/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) vesper, some rights reserved (CC BY-NC)",
-   "obs": 117347514,
-   "place": "Voies, Voies, Lakonien, GR",
-   "date": "2022-04-13"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/188560765/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Kseniia Marianna Prondzynska, some rights reserved (CC BY)",
    "obs": 111685932,
    "place": "Monemvasia, Greece",
    "date": "2022-04-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172426636/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Frédéric Dupont, some rights reserved (CC BY-NC)",
+   "obs": 103070125,
+   "place": "Kosmas 230 58, Grèce",
+   "date": "1988-04-06"
   }
  ],
  "wiki": null,

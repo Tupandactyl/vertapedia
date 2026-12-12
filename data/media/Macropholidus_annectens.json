@@ -1,10 +1,10 @@
 {
  "sci": "Macropholidus annectens",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 539948,
   "name": "Macropholidus annectens",
-  "observations": 42,
+  "observations": 43,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Macropholidus_annectens",
   "common": "Parker's Pholiodobolus"
  },
@@ -32,6 +32,14 @@
    "obs": 55442411,
    "place": "Ecuador",
    "date": "2020-07-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761306758/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) nangaritzawildlife, some rights reserved (CC BY-NC)",
+   "obs": 413623131,
+   "place": "Ecuador",
+   "date": "2026-11-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/74383031/{size}.jpeg",
@@ -64,14 +72,6 @@
    "obs": 131243391,
    "place": "Ecuador",
    "date": "2022-08-17"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/497050152/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Angel Mario Hualpa Erazo, some rights reserved (CC BY-NC)",
-   "obs": 276807826,
-   "place": "Ecuador",
-   "date": "2025-04-27"
   }
  ],
  "wiki": {
@@ -89,6 +89,12 @@
   ]
  },
  "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/74383084/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) bluebugs, some rights reserved (CC BY-NC), uploaded by bluebugs",
+   "photo": 74383084
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/88283868/{size}.jpeg",
    "license": "cc-by-nc",

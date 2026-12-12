@@ -1,6 +1,6 @@
 {
  "sci": "Plestiodon tamdaoensis",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 37767,
   "name": "Plestiodon tamdaoensis",
@@ -9,6 +9,14 @@
   "common": "Vietnam Skink"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/572844654/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) leekelai, some rights reserved (CC BY-NC)",
+   "obs": 317039191,
+   "place": "Chongzuo, CN-GX, CN",
+   "date": "2025-09-24"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26878499/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,28 +34,12 @@
    "date": "2011-07-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/572844654/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) leekelai, some rights reserved (CC BY-NC)",
-   "obs": 317039191,
-   "place": "Chongzuo, CN-GX, CN",
-   "date": "2025-09-24"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20405350/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Phil Benstead, some rights reserved (CC BY-NC)",
    "obs": 13828678,
    "place": "Ba Vì, Hanoi, Vietnam",
    "date": "2018-06-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/388077856/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Tommy Hui, some rights reserved (CC BY-NC)",
-   "obs": 219260741,
-   "place": "Hong Kong",
-   "date": "2018-05-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/657177453/{size}.jpg",
@@ -72,6 +64,14 @@
    "obs": 227308451,
    "place": null,
    "date": "2024-07-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/214125036/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) randall_f, some rights reserved (CC BY-NC)",
+   "obs": 126212674,
+   "place": null,
+   "date": "2022-07-14"
   }
  ],
  "wiki": {
@@ -90,22 +90,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54902/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/572844654/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Thomas Brown, some rights reserved (CC BY-NC), uploaded by Thomas Brown",
-   "photo": 54902
+   "attribution": "(c) leekelai，保留部分权利（CC BY-NC）, 由 leekelai 上传",
+   "photo": 572844654
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244504869/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20405350/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Tse Chung Yi, some rights reserved (CC BY-NC), uploaded by Tse Chung Yi",
-   "photo": 244504869
+   "attribution": "(c) Phil Benstead，保留部分权利（CC BY-NC）, 由 Phil Benstead 上传",
+   "photo": 20405350
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244504877/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/572844675/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Tse Chung Yi, some rights reserved (CC BY-NC), uploaded by Tse Chung Yi",
-   "photo": 244504877
+   "attribution": "(c) leekelai，保留部分权利（CC BY-NC）, 由 leekelai 上传",
+   "photo": 572844675
   }
  ]
 }

@@ -1,14 +1,22 @@
 {
  "sci": "Trachylepis quinquetaeniata",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 37421,
   "name": "Trachylepis quinquetaeniata",
-  "observations": 1356,
+  "observations": 1433,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Trachylepis_quinquetaeniata",
   "common": "African Five-lined Skink"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/652141055/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) ale_2012, some rights reserved (CC BY-NC)",
+   "obs": 357544471,
+   "place": "Sharm el-Sheikh, South Sinai, EG",
+   "date": "2026-04-27"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/724234847/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +32,22 @@
    "obs": 68719400,
    "place": "Buikwe, Uganda",
    "date": "2021-01-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/754025414/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) 花生, some rights reserved (CC BY-NC)",
+   "obs": 410030799,
+   "place": "Ondo West, Ondo, 奈及利亞",
+   "date": "2026-08-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111340613/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Thomas Desloges, some rights reserved (CC BY-NC)",
+   "obs": 68719397,
+   "place": "Buikwe, Uganda",
+   "date": "2021-01-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/719110819/{size}.jpg",
@@ -42,36 +66,12 @@
    "date": "2026-04-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111340613/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Thomas Desloges, some rights reserved (CC BY-NC)",
-   "obs": 68719397,
-   "place": "Buikwe, Uganda",
-   "date": "2021-01-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/652141055/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) ale_2012, some rights reserved (CC BY-NC)",
-   "obs": 357544471,
-   "place": "Sharm el-Sheikh, South Sinai, EG",
-   "date": "2026-04-27"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7284752/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Carl, some rights reserved (CC BY-NC)",
    "obs": 5852454,
    "place": "Florida, US",
    "date": "2017-04-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/709583401/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) fmarmillion, some rights reserved (CC BY-NC)",
-   "obs": 387498227,
-   "place": "Shaba National Reserve, Isiolo, Isiolo, KE",
-   "date": "2026-08-02"
   }
  ],
  "wiki": {

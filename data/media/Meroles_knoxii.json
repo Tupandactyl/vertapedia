@@ -1,22 +1,14 @@
 {
  "sci": "Meroles knoxii",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 35825,
   "name": "Meroles knoxii",
-  "observations": 515,
+  "observations": 545,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Meroles_knoxii",
   "common": "Knox's Ocellated Sand Lizard"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/318050570/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Luke Goddard, some rights reserved (CC BY-NC)",
-   "obs": 182416577,
-   "place": "Laingsburg Rural, Laingsburg, WC, ZA",
-   "date": "2023-09-06"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/721205452/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 393467211,
    "place": "Namakwa District Municipality, South Africa",
    "date": "2026-08-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/318050570/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Luke Goddard, some rights reserved (CC BY-NC)",
+   "obs": 182416577,
+   "place": "Laingsburg Rural, Laingsburg, WC, ZA",
+   "date": "2023-09-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/93725639/{size}.jpeg",
@@ -50,20 +50,20 @@
    "date": "2023-01-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338005166/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) lennartn, some rights reserved (CC BY-NC)",
-   "obs": 192534093,
-   "place": "Garden Route District Municipality, South Africa",
-   "date": "2023-11-27"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53546537/{size}.jpg",
    "license": "cc-by-sa",
    "attribution": "(c) Chris Vynbos, some rights reserved (CC BY-SA)",
    "obs": 34052758,
    "place": "Vlakte, Eastern Base of Bokkeveld Sneeukop",
    "date": "2019-10-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338005166/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Lennart Nelson, some rights reserved (CC BY-NC)",
+   "obs": 192534093,
+   "place": "Garden Route District Municipality, South Africa",
+   "date": "2023-11-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/516038824/{size}.jpg",

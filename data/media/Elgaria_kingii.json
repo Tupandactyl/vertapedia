@@ -1,10 +1,10 @@
 {
  "sci": "Elgaria kingii",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 32061,
   "name": "Elgaria kingii",
-  "observations": 1980,
+  "observations": 2057,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Madrean_alligator_lizard",
   "common": "Madrean Alligator Lizard"
  },
@@ -26,14 +26,6 @@
    "date": "2018-08-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/586476042/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Alfredo Gutiérrez, some rights reserved (CC BY-NC)",
-   "obs": 324058069,
-   "place": "60906 Mich., México",
-   "date": "2025-10-29"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/448290135/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Juan C.M., some rights reserved (CC BY-NC)",
@@ -42,9 +34,17 @@
    "date": "2024-11-05"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/586476042/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Alfredo Gutiérrez, some rights reserved (CC BY-NC)",
+   "obs": 324058069,
+   "place": "60906 Mich., México",
+   "date": "2025-10-29"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/632072528/{size}.jpg",
    "license": "cc-by",
-   "attribution": "(c) L. Reid, some rights reserved (CC BY)",
+   "attribution": "(c) L Reid, some rights reserved (CC BY)",
    "obs": 346725057,
    "place": "Camp Verde, AZ 86322, USA",
    "date": "2026-04-01"

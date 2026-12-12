@@ -1,10 +1,10 @@
 {
  "sci": "Aspidoscelis neomexicanus",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 194096,
   "name": "Aspidoscelis neomexicanus",
-  "observations": 1056,
+  "observations": 1066,
   "wikipedia_url": "http://en.wikipedia.org/wiki/New_Mexico_whiptail",
   "common": "New Mexico Whiptail"
  },
@@ -50,20 +50,20 @@
    "date": "2026-06-13"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/122139618/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) rmpleytez, some rights reserved (CC BY-NC)",
+   "obs": 74710685,
+   "place": "The University of Texas at El Paso, El Paso, TX, US",
+   "date": "2021-03-17"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/569164662/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) squamatologist, some rights reserved (CC BY-NC)",
    "obs": 315087167,
    "place": "Socorro County, NM, USA",
    "date": "2025-08-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/494854263/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Moses J. Michelsohn, some rights reserved (CC BY-NC)",
-   "obs": 275376977,
-   "place": "New Mexico, US",
-   "date": "2025-04-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/411046836/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "New Mexico whiptail",
   "url": "https://en.wikipedia.org/wiki/New_Mexico_whiptail",
-  "revision": 1375973912,
+  "revision": 1387380548,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Trachylepis perrotetii",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 114292,
   "name": "Trachylepis perrotetii",
-  "observations": 264,
+  "observations": 286,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Trachylepis_perrotetii",
   "common": "Fire-sided Skink"
  },
@@ -42,20 +42,20 @@
    "date": "2023-12-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/89882020/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) ONG OeBenin, some rights reserved (CC BY-NC)",
-   "obs": 56401848,
-   "place": "Materi, Benin",
-   "date": "2020-08-07"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/504929575/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Luke Kemp, some rights reserved (CC BY-NC)",
    "obs": 281104031,
    "place": "Boké Prefecture, Guinea",
    "date": "2019-12-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/89882020/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) ONG OeBenin, some rights reserved (CC BY-NC)",
+   "obs": 56401848,
+   "place": "Materi, Benin",
+   "date": "2020-08-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/714383063/{size}.jpg",
@@ -77,13 +77,13 @@
  "wiki": {
   "title": "Trachylepis perrotetii",
   "url": "https://en.wikipedia.org/wiki/Trachylepis_perrotetii",
-  "revision": 1355143829,
+  "revision": 1381729283,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "Trachylepis perrotetii, also known commonly as the African red-sided skink, the red-sided skink, and the Teita mabuya, is a species of lizard in the family Scincidae. The species is endemic to Africa."
+     "Trachylepis perrotetii, also known commonly as the African red-sided skink, the red-sided skink, and the Teita mabuya, is a species of lizard in the subfamily Mabuyinae of the family Scincidae. The species is native to Sub-Saharan West Africa. There are two recognized subspecies."
     ]
    },
    {
@@ -97,14 +97,37 @@
     "h": "Geographic range",
     "level": 2,
     "paras": [
-     "T. perrotetii is found in Benin, Burkina Faso, Cameroon, Central African Republic, Chad, Democratic Republic of the Congo, The Gambia, Ghana, Guinea, Guinea-Bissau, Ivory Coast, Liberia, Mali, Mauritania, Niger, Nigeria, Senegal, Sierra Leone, Sudan, Togo, and Uganda."
+     "Trachylepis perrotetii is found in Benin, Burkina Faso, Cameroon, Central African Republic, Chad, Democratic Republic of the Congo, The Gambia, Ghana, Guinea, Guinea-Bissau, Ivory Coast, Liberia, Mali, Mauritania, Niger, Nigeria, Senegal, Sierra Leone, Sudan, Togo, and Uganda."
+    ]
+   },
+   {
+    "h": "Habitat",
+    "level": 2,
+    "paras": [
+     "The preferred natural habitat of Trachylepis perrotetii is savanna, at elevations from near sea level to 1,900 m (6,200 ft)."
+    ]
+   },
+   {
+    "h": "Behavior",
+    "level": 2,
+    "paras": [
+     "Trachylepis perrotetii is diurnal and terrestrial. It digs short burrows under bushes for shelter."
     ]
    },
    {
     "h": "Reproduction",
     "level": 2,
     "paras": [
-     "T. perrotetii is oviparous."
+     "Trachylepis perrotetii is oviparous."
+    ]
+   },
+   {
+    "h": "Subspecies",
+    "level": 2,
+    "paras": [
+     "Two subspecies are recognized as being valid, including the nominotypical subspecies.",
+     "Trachylepis perrotetii perrotetii (A.M.C. Duméril & Bibron, 1839)",
+     "Trachylepis perrotetii upembae (de Witte, 1953)"
     ]
    }
   ]

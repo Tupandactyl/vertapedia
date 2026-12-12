@@ -1,22 +1,14 @@
 {
  "sci": "Trachylepis tandrefana",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 37989,
   "name": "Trachylepis tandrefana",
-  "observations": 40,
+  "observations": 42,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Trachylepis_tandrefana",
   "common": "Tandrefana Skink"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64635811/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) CORDENOS Thierry, some rights reserved (CC BY-NC)",
-   "obs": 40774446,
-   "place": "Madagascar",
-   "date": "2011-10-30"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/406138/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 132914766,
    "place": "Anjajavy Reserve, Analalava, Mahajanga, Madagascar",
    "date": "2007-05-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64635811/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) CORDENOS Thierry, some rights reserved (CC BY-NC)",
+   "obs": 40774446,
+   "place": "Madagascar",
+   "date": "2011-10-30"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/399656/{size}.jpg",
@@ -58,20 +58,20 @@
    "date": "2026-06-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446823844/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Simon M Bell, some rights reserved (CC BY-NC)",
-   "obs": 249905803,
-   "place": "Morondava, Madagascar",
-   "date": "2024-10-01"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/334335745/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Daniel Branch, some rights reserved (CC BY-NC)",
    "obs": 190688819,
    "place": "Antsalova, Madagascar",
    "date": "2023-10-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446823844/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Simon M Bell, some rights reserved (CC BY-NC)",
+   "obs": 249905803,
+   "place": "Morondava, Madagascar",
+   "date": "2024-10-01"
   }
  ],
  "wiki": {

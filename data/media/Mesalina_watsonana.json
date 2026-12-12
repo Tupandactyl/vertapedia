@@ -1,12 +1,12 @@
 {
  "sci": "Mesalina watsonana",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 35802,
   "name": "Mesalina watsonana",
-  "observations": 27,
+  "observations": 29,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Mesalina_watsonana",
-  "common": null
+  "common": "Spotted Lacerta"
  },
  "photos": [
   {
@@ -66,18 +66,18 @@
    "date": "2016-08-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/200085232/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) موسی مزینانیان Mousa Mazinanian, some rights reserved (CC BY)",
-   "obs": 118426310,
-   "place": "Shahrud, IR-SM, IR",
-   "date": "2020-08-24"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761172844/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) جلال ریگی, some rights reserved (CC BY-NC)",
+   "obs": 413556824,
+   "place": "مکان: ۲۸٫۹۴۳۵۵۸, ۶۰٫۸۲۶۸۱۲",
+   "date": "2026-11-06"
   }
  ],
  "wiki": {
   "title": "Mesalina watsonana",
   "url": "https://en.wikipedia.org/wiki/Mesalina_watsonana",
-  "revision": 1374522591,
+  "revision": 1386430609,
   "sections": [
    {
     "h": null,
@@ -90,7 +90,7 @@
     "h": "Etymology",
     "level": 2,
     "paras": [
-     "The specific name, watsonana, is in honor of \"Mr. H.E. Watson\" who was a Civil Officer in Pakistan."
+     "The specific name, watsonana, is in honor of \"Mr. H. E. Watson\" who was a civil officer in Pakistan."
     ]
    },
    {
@@ -111,10 +111,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8870272/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/157572295/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Parham Beyhaghi, some rights reserved (CC BY-NC), uploaded by Parham Beyhaghi",
-   "photo": 8870272
+   "attribution": "(c) Benoît Segerer, some rights reserved (CC BY-NC), uploaded by Benoît Segerer",
+   "photo": 157572295
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/543729276/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ameerhamza, some rights reserved (CC BY-NC), uploaded by Ameerhamza",
+   "photo": 543729276
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608866433/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ameerhamza, some rights reserved (CC BY-NC), uploaded by Ameerhamza",
+   "photo": 608866433
   }
  ]
 }

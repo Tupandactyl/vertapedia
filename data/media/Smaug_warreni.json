@@ -1,14 +1,22 @@
 {
  "sci": "Smaug warreni",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 33046,
   "name": "Smaug warreni",
-  "observations": 31,
+  "observations": 38,
   "wikipedia_url": null,
   "common": "Warren's Girdled Lizard"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768914131/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) davidmaguire, some rights reserved (CC BY-NC)",
+   "obs": 417425311,
+   "place": "Lubombo, SZ",
+   "date": "2026-11-27"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/665939094/{size}.jpg",
    "license": "cc-by-nc",
@@ -64,14 +72,6 @@
    "obs": 315606533,
    "place": "Bushbuckridge, Mpumalanga, ZA",
    "date": "2025-09-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/688615/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) James Culverwell, some rights reserved (CC BY-NC)",
-   "obs": 542189,
-   "place": "Mlawula Nature Reserve, Swaziland",
-   "date": "1974-06-15"
   }
  ],
  "wiki": {

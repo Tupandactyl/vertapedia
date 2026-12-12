@@ -1,10 +1,10 @@
 {
  "sci": "Aspidoscelis sackii",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 145953,
   "name": "Aspidoscelis sackii",
-  "observations": 350,
+  "observations": 354,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Aspidoscelis_sackii",
   "common": "Sack's Giant Whiptail Lizard"
  },
@@ -34,6 +34,14 @@
    "date": "2020-09-09"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/189974681/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Larry Chen, some rights reserved (CC BY-NC)",
+   "obs": 112472914,
+   "place": "Antigua Carretera a Monte Albán, Oaxaca de Juárez, OAX, MX",
+   "date": "2022-04-22"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/641955910/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Alicia Rodríguez-Hernández, some rights reserved (CC BY-NC)",
@@ -48,14 +56,6 @@
    "obs": 351764681,
    "place": "Zapotitlán, Pue., México",
    "date": "2026-04-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/489779331/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) daniela_slzr, some rights reserved (CC BY-NC)",
-   "obs": 272245910,
-   "place": "Azuchilera, 62914 Tehuixtla, Mor., México",
-   "date": "2025-04-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30032542/{size}.jpeg",
@@ -136,8 +136,8 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9453485/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Joey Santore, some rights reserved (CC BY-NC), uploaded by Joey Santore",
+   "license": "cc-by",
+   "attribution": "(c) Joey Santore, some rights reserved (CC BY), uploaded by Joey Santore",
    "photo": 9453485
   }
  ]

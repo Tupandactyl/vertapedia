@@ -1,14 +1,22 @@
 {
  "sci": "Monopeltis mauricei",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 1632686,
   "name": "Monopeltis mauricei",
-  "observations": 6,
+  "observations": 7,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Monopeltis_mauricei",
   "common": "Maurice's Worm Lizard"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/751696102/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) sherriffc, some rights reserved (CC BY-NC)",
+   "obs": 408782090,
+   "place": "Benede, South Africa",
+   "date": "2026-10-08"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/257611635/{size}.jpg",
    "license": "cc-by-nc",
@@ -57,8 +65,8 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/385991025/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) kingfisher14, some rights reserved (CC BY-NC), uploaded by kingfisher14",
+   "license": "cc0",
+   "attribution": "no rights reserved, uploaded by kingfisher14",
    "photo": 385991025
   }
  ]

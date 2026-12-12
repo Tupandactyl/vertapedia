@@ -1,10 +1,10 @@
 {
  "sci": "Neusticurus arekuna",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 738123,
   "name": "Neusticurus arekuna",
-  "observations": 5,
+  "observations": 6,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Neusticurus_arekuna",
   "common": null
  },
@@ -16,6 +16,14 @@
    "obs": 321448744,
    "place": "Pacaraima - Roraima, 69345-000, Brésil",
    "date": "2025-09-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766579239/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) sachafacchini, some rights reserved (CC BY-NC)",
+   "obs": 416259202,
+   "place": "Gran Sabana, Bolívar, VE",
+   "date": "2026-11-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/588168860/{size}.jpg",
@@ -47,7 +55,5 @@
    "attribution": "(c) Arnaud Aury, some rights reserved (CC BY-NC), uploaded by Arnaud Aury",
    "photo": 581343949
   }
- ],
- "commons": [],
- "commons_checked": "2026-11-16"
+ ]
 }

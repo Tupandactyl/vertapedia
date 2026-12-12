@@ -1,10 +1,10 @@
 {
  "sci": "Trachylepis adamastor",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 487443,
   "name": "Trachylepis adamastor",
-  "observations": 15,
+  "observations": 17,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Trachylepis_adamastor",
   "common": "Adamastor Skink"
  },
@@ -42,6 +42,14 @@
    "date": "2016-01-29"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1513837/{size}.JPG",
+   "license": "cc-by-nc",
+   "attribution": "(c) Fundación Tierra Ibérica, some rights reserved (CC BY-NC)",
+   "obs": 1198520,
+   "place": "Isla de Príncipe",
+   "date": "2014-08-03"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342565888/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Luke Verburgt, some rights reserved (CC BY-NC)",
@@ -58,14 +66,6 @@
    "date": "2025-08-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1513837/{size}.JPG",
-   "license": "cc-by-nc",
-   "attribution": "(c) Fundación Tierra Ibérica, some rights reserved (CC BY-NC)",
-   "obs": 1198520,
-   "place": "Isla de Príncipe",
-   "date": "2014-08-03"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/467201259/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Jonathan Slifkin, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Trachylepis adamastor",
   "url": "https://en.wikipedia.org/wiki/Trachylepis_adamastor",
-  "revision": 1374347985,
+  "revision": 1390346333,
   "sections": [
    {
     "h": null,

@@ -1,6 +1,6 @@
 {
  "sci": "Mitophis calypso",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 32526,
   "name": "Mitophis calypso",
@@ -32,7 +32,14 @@
    }
   ]
  },
- "curated": [],
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/628753007/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Pedro Genaro Rodriguez, algunos derechos reservados (CC BY-NC), subido por Pedro Genaro Rodriguez",
+   "photo": 628753007
+  }
+ ],
  "commons": [],
  "commons_checked": "2026-11-16"
 }

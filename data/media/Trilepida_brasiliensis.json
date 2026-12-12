@@ -1,18 +1,27 @@
 {
  "sci": "Trilepida brasiliensis",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 146498,
   "name": "Trilepida brasiliensis",
-  "observations": 3,
+  "observations": 4,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Brazilian_blind_snake",
   "common": "Brazilian Blind Snake"
  },
- "photos": [],
+ "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/758493272/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Elias Sousa, some rights reserved (CC BY-NC)",
+   "obs": 412234330,
+   "place": "Ceará, BR",
+   "date": "2026-10-10"
+  }
+ ],
  "wiki": {
   "title": "Brazilian blind snake",
   "url": "https://en.wikipedia.org/wiki/Brazilian_blind_snake",
-  "revision": 1133084142,
+  "revision": 1385864893,
   "sections": [
    {
     "h": null,

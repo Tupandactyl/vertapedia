@@ -1,10 +1,10 @@
 {
  "sci": "Ichnotropis capensis",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 35957,
   "name": "Ichnotropis capensis",
-  "observations": 107,
+  "observations": 117,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Ichnotropis_capensis",
   "common": "Cape Rough-scaled Lizard"
  },
@@ -42,20 +42,20 @@
    "date": "2023-11-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166836363/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Siegwalt U Küsel, some rights reserved (CC BY-NC)",
-   "obs": 100000525,
-   "place": "LP, ZA",
-   "date": "2021-10-31"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/532962342/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Sean Botha, some rights reserved (CC BY-NC)",
    "obs": 296017548,
    "place": "Waterberg District Municipality, South Africa",
    "date": "2025-07-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166836363/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Siegwalt U Küsel, some rights reserved (CC BY-NC)",
+   "obs": 100000525,
+   "place": "LP, ZA",
+   "date": "2021-10-31"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/290848234/{size}.jpg",
@@ -156,6 +156,12 @@
    "license": "cc-by-nc",
    "attribution": "(c) farmy, some rights reserved (CC BY-NC)",
    "photo": 166280008
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/602205788/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) pietersen_darren, some rights reserved (CC BY-NC), uploaded by pietersen_darren",
+   "photo": 602205788
   }
  ]
 }

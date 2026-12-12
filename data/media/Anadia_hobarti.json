@@ -1,10 +1,10 @@
 {
  "sci": "Anadia hobarti",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 34932,
   "name": "Anadia hobarti",
-  "observations": 3,
+  "observations": 5,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Anadia_hobarti",
   "common": "Hobart's Anadia"
  },
@@ -24,6 +24,14 @@
    "obs": 379898758,
    "place": "El Carmen, 3103, Trujillo, Venezuela",
    "date": "2026-07-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772540721/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Mauro, some rights reserved (CC BY-NC)",
+   "obs": 419219673,
+   "place": "Boconó",
+   "date": "2026-11-27"
   }
  ],
  "wiki": {
@@ -75,7 +83,5 @@
    "attribution": "(c) Henrry, some rights reserved (CC BY), uploaded by Henrry",
    "photo": 589507936
   }
- ],
- "commons": [],
- "commons_checked": "2026-11-16"
+ ]
 }

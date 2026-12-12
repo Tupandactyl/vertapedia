@@ -1,14 +1,30 @@
 {
  "sci": "Cercosaura parkeri",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 97046,
   "name": "Cercosaura parkeri",
-  "observations": 60,
+  "observations": 61,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Cercosaura_parkeri",
   "common": "Parker's Many-fingered Teiid"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469067806/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Laura Pereyra, some rights reserved (CC BY-NC)",
+   "obs": 261127365,
+   "place": "Barrio Bajo la Viña, Y4600 San Salvador de Jujuy, Jujuy, Argentina",
+   "date": "2025-02-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/547438082/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Cesar Bracamonte, some rights reserved (CC BY-NC)",
+   "obs": 303710992,
+   "place": "Dr Manuel Belgrano, Jujuy, Argentina",
+   "date": "2025-08-03"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342551176/{size}.jpeg",
    "license": "cc0",
@@ -42,36 +58,20 @@
    "date": "2015-04-07"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772973315/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) fernando vilar, some rights reserved (CC BY)",
+   "obs": 419431752,
+   "place": "Tomina, BO-CQ, BO",
+   "date": "2026-11-28"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/200402470/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Sol Quipildor, some rights reserved (CC BY)",
    "obs": 118600489,
    "place": "Av. H. Yrigoyen pasando 25 de Mayo, La Merced, Salta, Argentina",
    "date": "2022-05-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/352186319/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Brian Hofstetter, some rights reserved (CC BY-NC)",
-   "obs": 199683933,
-   "place": "Ruta Provincial 6, Palma Sola, Jujuy, AR",
-   "date": "2023-12-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/389743296/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Lourdes Mariel Quarin, some rights reserved (CC BY)",
-   "obs": 220151587,
-   "place": "El Alto, AR-CT, AR",
-   "date": "2024-06-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/263131858/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) camilanavia18, some rights reserved (CC BY-NC)",
-   "obs": 152426786,
-   "place": "Trinidad, Departamento del Beni, BO",
-   "date": "2023-03-26"
   }
  ],
  "wiki": {

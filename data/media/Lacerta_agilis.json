@@ -1,10 +1,10 @@
 {
  "sci": "Lacerta agilis",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 35912,
   "name": "Lacerta agilis",
-  "observations": 41582,
+  "observations": 41901,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Sand_lizard",
   "common": "Sand Lizard"
  },
@@ -26,14 +26,6 @@
    "date": "2016-06-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/148038111/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) alevtinaalex, some rights reserved (CC BY-NC)",
-   "obs": 89631582,
-   "place": "Черниговская область, UA",
-   "date": "2010-07-27"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/50862707/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Lennart Hudel, some rights reserved (CC BY)",
@@ -42,12 +34,12 @@
    "date": "2019-09-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/495010717/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Kamilya Medeubaeva, some rights reserved (CC BY)",
-   "obs": 275472082,
-   "place": "Караганда, Караганда, KZ",
-   "date": "2025-04-25"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/148038111/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) alevtinaalex, some rights reserved (CC BY-NC)",
+   "obs": 89631582,
+   "place": "Черниговская область, UA",
+   "date": "2010-07-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45399883/{size}.jpg",
@@ -56,6 +48,14 @@
    "obs": 29099615,
    "place": "Germany",
    "date": "2019-07-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/495010717/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Kamilya Medeubaeva, some rights reserved (CC BY)",
+   "obs": 275472082,
+   "place": "Караганда, Караганда, KZ",
+   "date": "2025-04-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/70701308/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Sand lizard",
   "url": "https://en.wikipedia.org/wiki/Sand_lizard",
-  "revision": 1339978773,
+  "revision": 1388807848,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Placosoma glabellum",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 34893,
   "name": "Placosoma glabellum",
-  "observations": 182,
+  "observations": 192,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Placosoma_glabellum",
   "common": null
  },
@@ -26,12 +26,28 @@
    "date": "2020-03-28"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761657969/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Leonardo Rebello, some rights reserved (CC BY-NC)",
+   "obs": 413803533,
+   "place": "Armação, Penha - SC, Brasil",
+   "date": "2026-11-09"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/506237023/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Maria Silvia Pitman, some rights reserved (CC BY-NC)",
    "obs": 281796589,
    "place": "Estrada da Baitaca, Quatro Barras, PR, BR",
    "date": "2025-05-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/748691523/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Letícia Moura, some rights reserved (CC BY-NC)",
+   "obs": 407415443,
+   "place": "Paraty, RJ, BR",
+   "date": "2026-10-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474213570/{size}.jpeg",
@@ -42,14 +58,6 @@
    "date": "2017-11-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/173739497/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) flavioubaid, some rights reserved (CC BY-NC)",
-   "obs": 103761458,
-   "place": "Caraguatatuba - SP, Brasil",
-   "date": "2013-05-15"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/286464262/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Bruno Oliani, some rights reserved (CC BY-NC)",
@@ -58,20 +66,12 @@
    "date": "2020-09-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112060739/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Cajá-manga, some rights reserved (CC BY)",
-   "obs": 69105585,
-   "place": "Potuvera, Itapecerica da Serra - SP, Brasil",
-   "date": "2021-02-05"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/122350003/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/173739497/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Rogerio Dias, some rights reserved (CC BY-NC)",
-   "obs": 74829717,
-   "place": "Alto da Boa Vista, Rio de Janeiro - RJ, Brasil",
-   "date": "2021-02-24"
+   "attribution": "(c) flavioubaid, some rights reserved (CC BY-NC)",
+   "obs": 103761458,
+   "place": "Caraguatatuba - SP, Brasil",
+   "date": "2013-05-15"
   }
  ],
  "wiki": {

@@ -1,14 +1,22 @@
 {
  "sci": "Pygomeles braconnieri",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 37736,
   "name": "Pygomeles braconnieri",
-  "observations": 4,
+  "observations": 6,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Pygomeles_braconnieri",
   "common": "Braconnier's Short Skink"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/749601391/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) brechtheusequin, some rights reserved (CC BY-NC)",
+   "obs": 407859528,
+   "place": "Atsimo-Andrefana, MG-TL, MG",
+   "date": "2026-10-12"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470103880/{size}.jpg",
    "license": "cc-by-nc",
@@ -68,7 +76,5 @@
    }
   ]
  },
- "curated": [],
- "commons": [],
- "commons_checked": "2026-11-16"
+ "curated": []
 }

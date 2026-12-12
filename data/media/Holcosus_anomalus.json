@@ -1,10 +1,10 @@
 {
  "sci": "Holcosus anomalus",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 318687,
   "name": "Holcosus anomalus",
-  "observations": 77,
+  "observations": 79,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Holcosus_anomalus",
   "common": "Echternacht's Ameiva"
  },
@@ -26,6 +26,14 @@
    "date": "2025-03-20"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/649842465/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) JFSO, some rights reserved (CC BY-NC)",
+   "obs": 356345217,
+   "place": "San Cipriano, Buenaventura, Valle del Cauca, Colombia",
+   "date": "2022-08-22"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/362969217/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Michelle Martin, some rights reserved (CC BY-NC)",
@@ -42,12 +50,12 @@
    "date": "2023-09-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/149856131/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/48978119/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Danny Santana Rosero, some rights reserved (CC BY-NC)",
-   "obs": 90660411,
-   "place": "López, Cauca, Colômbia",
-   "date": "2021-06-16"
+   "attribution": "(c) Leonardo Buitrago, some rights reserved (CC BY-NC)",
+   "obs": 31301352,
+   "place": "Buenaventura, CO-VC, CO",
+   "date": "2019-08-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/326145985/{size}.jpg",
@@ -58,20 +66,12 @@
    "date": "2023-10-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/565669213/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/149856131/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Brayan, some rights reserved (CC BY-NC)",
-   "obs": 313251096,
-   "place": "San José Del Palmar, Chocó, Colombia",
-   "date": "2025-09-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/48978119/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Leonardo Buitrago, some rights reserved (CC BY-NC)",
-   "obs": 31301352,
-   "place": "Buenaventura, CO-VC, CO",
-   "date": "2019-08-17"
+   "attribution": "(c) Danny Santana Rosero, some rights reserved (CC BY-NC)",
+   "obs": 90660411,
+   "place": "López, Cauca, Colômbia",
+   "date": "2021-06-16"
   }
  ],
  "wiki": {

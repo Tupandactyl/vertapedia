@@ -1,6 +1,6 @@
 {
  "sci": "Platysaurus maculatus",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 33095,
   "name": "Platysaurus maculatus",
@@ -26,20 +26,20 @@
    "date": "1995-08-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/384323834/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Tim Brammer, some rights reserved (CC BY-NC)",
-   "obs": 217258982,
-   "place": "Malema, Mozambique",
-   "date": "2024-05-11"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/646307180/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Yasalde Massingue, some rights reserved (CC BY-NC)",
    "obs": 354269092,
    "place": "Marrupa, MZ-NS, MZ",
    "date": "2026-04-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/384323834/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Tim Brammer, some rights reserved (CC BY-NC)",
+   "obs": 217258982,
+   "place": "Malema, Mozambique",
+   "date": "2024-05-11"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/532326997/{size}.jpg",
@@ -51,8 +51,8 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52994424/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) bewambay, some rights reserved (CC BY-NC)",
+   "license": "cc-by",
+   "attribution": "(c) bewambay, some rights reserved (CC BY)",
    "obs": 33723423,
    "place": "Ribaue, Mozambique",
    "date": "2019-03-22"
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Spotted flat lizard",
   "url": "https://en.wikipedia.org/wiki/Spotted_flat_lizard",
-  "revision": 1315303667,
+  "revision": 1389170273,
   "sections": [
    {
     "h": null,

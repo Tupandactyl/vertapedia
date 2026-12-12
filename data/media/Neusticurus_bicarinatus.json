@@ -1,10 +1,10 @@
 {
  "sci": "Neusticurus bicarinatus",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 107009,
   "name": "Neusticurus bicarinatus",
-  "observations": 98,
+  "observations": 113,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Neusticurus_bicarinatus",
   "common": "Two-faced Neusticurus"
  },
@@ -16,6 +16,14 @@
    "obs": 335739991,
    "place": "68Q938F4+29",
    "date": "2022-06-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/749982296/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) nicolas burnel, some rights reserved (CC BY-NC)",
+   "obs": 408049934,
+   "place": "Roura 97352, Guyane française",
+   "date": "2024-12-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252315040/{size}.jpeg",
@@ -42,14 +50,6 @@
    "date": "2014-02-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/219895406/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Sébastien SANT, some rights reserved (CC BY-NC)",
-   "obs": 129398412,
-   "place": "Saül, Guyane française, crique Limonade, zone coeur du Parc Amazonien de Guyane",
-   "date": "2017-06-21"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/115549182/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Bernard DUPONT, some rights reserved (CC BY)",
@@ -58,26 +58,26 @@
    "date": "2000-01-16"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/219895406/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sébastien SANT, some rights reserved (CC BY-NC)",
+   "obs": 129398412,
+   "place": "Saül, Guyane française, crique Limonade, zone coeur du Parc Amazonien de Guyane",
+   "date": "2017-06-21"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/264615239/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Lilian Hacquin, some rights reserved (CC BY-NC)",
    "obs": 153230585,
    "place": "Kourou 97310, Guyane française",
    "date": "2023-01-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252789098/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) raphael_lgde, some rights reserved (CC BY-NC)",
-   "obs": 146961482,
-   "place": "Kourou 97310, Guyane française",
-   "date": "2023-01-19"
   }
  ],
  "wiki": {
   "title": "Neusticurus bicarinatus",
   "url": "https://en.wikipedia.org/wiki/Neusticurus_bicarinatus",
-  "revision": 1314619138,
+  "revision": 1387340790,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Dracaena guianensis",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 38641,
   "name": "Dracaena guianensis",
-  "observations": 590,
+  "observations": 610,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Northern_caiman_lizard",
   "common": "Northern Caiman Lizard"
  },
@@ -26,20 +26,20 @@
    "date": "2026-02-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/128965263/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) taopina, some rights reserved (CC BY-NC)",
-   "obs": 78781285,
-   "place": "Providencia, Quito, Ecuador",
-   "date": "2021-04-21"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/638628853/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Susan Hopkins, some rights reserved (CC BY-NC)",
    "obs": 350046268,
    "place": "16300, Peru",
    "date": "2026-04-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/128965263/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) taopina, some rights reserved (CC BY-NC)",
+   "obs": 78781285,
+   "place": "Providencia, Quito, Ecuador",
+   "date": "2021-04-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/190756799/{size}.jpg",
@@ -127,22 +127,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/191906/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Brett Weinstein, some rights reserved (CC BY-SA)",
-   "photo": 191906
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/364674064/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) roegoo, some rights reserved (CC BY-NC)",
+   "photo": 364674064
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/535192322/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Petersen och Peter Sullivan, some rights reserved (CC BY-NC), uploaded by Daniel Petersen och Peter Sullivan",
+   "photo": 535192322
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/210814127/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Justin Walker, some rights reserved (CC BY-NC), uploaded by Justin Walker",
    "photo": 210814127
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/128965263/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) taopina, some rights reserved (CC BY-NC), uploaded by taopina",
-   "photo": 128965263
   }
  ]
 }

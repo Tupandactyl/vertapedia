@@ -1,10 +1,10 @@
 {
  "sci": "Lacerta trilineata",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 35871,
   "name": "Lacerta trilineata",
-  "observations": 2578,
+  "observations": 2639,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Balkan_green_lizard",
   "common": "Balkan Green Lizard"
  },
@@ -26,6 +26,14 @@
    "date": "2012-08-13"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/747346765/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Valia Pavlou, some rights reserved (CC BY-NC)",
+   "obs": 406742389,
+   "place": "Εθνικό Πάρκο Ορεινών Όγκων Χελμού-Βουραϊκού-Ζώνες Ειδικών Ρυθμίσεων Β1, Πλανητέρο, Δυτική Ελλάδα, GR",
+   "date": "2026-10-07"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/176014211/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Thanasis Papanikolaou, some rights reserved (CC BY-NC)",
@@ -42,14 +50,6 @@
    "date": "2025-03-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484709856/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) suncicas, some rights reserved (CC BY-NC)",
-   "obs": 269572527,
-   "place": "51513, Omišalj, Croatia",
-   "date": "2025-04-09"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/633609777/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) bbeaury, some rights reserved (CC BY-NC)",
@@ -58,20 +58,20 @@
    "date": "2026-04-05"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484709856/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) suncicas, some rights reserved (CC BY-NC)",
+   "obs": 269572527,
+   "place": "51513, Omišalj, Croatia",
+   "date": "2025-04-09"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/217738025/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Andrea Angiari, some rights reserved (CC BY-NC)",
    "obs": 128201930,
    "place": "Argo 212 00, Grecia",
    "date": "2022-07-22"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470553786/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Bart, some rights reserved (CC BY)",
-   "obs": 261870303,
-   "place": "Cetinje, Cetinje, Montenegro",
-   "date": "2012-05-03"
   }
  ],
  "wiki": {

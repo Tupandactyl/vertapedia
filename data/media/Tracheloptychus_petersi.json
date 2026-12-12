@@ -1,10 +1,10 @@
 {
  "sci": "Tracheloptychus petersi",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 34717,
   "name": "Tracheloptychus petersi",
-  "observations": 65,
+  "observations": 70,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Tracheloptychus_petersi",
   "common": "Peters's Keeled Cordylid"
  },
@@ -42,6 +42,14 @@
    "date": "2016-11-23"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/602967527/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Pierre Malan, some rights reserved (CC BY-NC)",
+   "obs": 332269996,
+   "place": "Atsimo-Andrefana, MG-TL, MG",
+   "date": "2025-03-20"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/100810422/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Stephane Philizot, some rights reserved (CC BY-NC)",
@@ -64,27 +72,61 @@
    "obs": 45227,
    "place": "Atsimo-Andrefana, MG-TL, MG",
    "date": "2011-11-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/285542294/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) CORDENOS Thierry, some rights reserved (CC BY-NC)",
-   "obs": 164991895,
-   "place": null,
-   "date": "2023-01-04"
   }
  ],
  "wiki": {
   "title": "Tracheloptychus petersi",
   "url": "https://en.wikipedia.org/wiki/Tracheloptychus_petersi",
-  "revision": 1355155838,
+  "revision": 1384865132,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "Tracheloptychus petersi, commonly known as Peters's keeled cordylid, is a species of lizard in the family Gerrhosauridae.",
-     "The species is found in Madagascar."
+     "Tracheloptychus petersi, commonly known as Peters' keeled cordylid and Peters' keeled plated lizard, is a species of lizard in the subfamily Zonosaurinae of the family Gerrhosauridae. The species is endemic to Madagascar."
+    ]
+   },
+   {
+    "h": "Etymology",
+    "level": 2,
+    "paras": [
+     "The specific name, petersi, is in honor of German herpetologist Wilhelm Peters."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "Tracheloptychus petersi may attain a total length (tail included) of 20 cm (7.9 in). The dorsal scales are finely striated. Boulenger described its coloration as follows:",
+     "\"A light brown band on the middle of the back, between two dark brown streaks. A greyish streak and an irregular reddish band with a few small white spots on each side. Flanks greyish, barred with white and red. Hind limbs grey; inner face of thigh whitish, with a longitudinal black shaft. Belly white. Head with scattered black spots\"."
+    ]
+   },
+   {
+    "h": "Geographic distribution",
+    "level": 2,
+    "paras": [
+     "Tracheloptychus petersi is found in southwestern Madagascar."
+    ]
+   },
+   {
+    "h": "Habitat",
+    "level": 2,
+    "paras": [
+     "The preferred natural habitat of Tracheloptychus petersi is forest, at elevations of 15–225 m (49–738 ft)."
+    ]
+   },
+   {
+    "h": "Behavior",
+    "level": 2,
+    "paras": [
+     "Tracheloptychus petersi is diurnal and terrestrial."
+    ]
+   },
+   {
+    "h": "Reproduction",
+    "level": 2,
+    "paras": [
+     "Tracheloptychus petersi is oviparous."
     ]
    }
   ]

@@ -1,22 +1,14 @@
 {
  "sci": "Zonosaurus karsteni",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 34711,
   "name": "Zonosaurus karsteni",
-  "observations": 60,
+  "observations": 67,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Zonosaurus_karsteni",
   "common": "Karsten's Girdled Lizard"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/505331054/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) a_desousa, some rights reserved (CC BY-NC)",
-   "obs": 281314657,
-   "place": "Ambolomailaka, Madagascar",
-   "date": "2025-05-09"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/214348639/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 126341919,
    "place": "District de Morondava, Madagascar",
    "date": "2022-07-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/505331054/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) a_desousa, some rights reserved (CC BY-NC)",
+   "obs": 281314657,
+   "place": "Ambolomailaka, Madagascar",
+   "date": "2025-05-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/115647290/{size}.jpeg",
@@ -34,20 +34,20 @@
    "date": "2015-10-31"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351269104/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) amantedarmanin, some rights reserved (CC BY)",
-   "obs": 199225110,
-   "place": "Morondava, Madagascar",
-   "date": "2023-10-29"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28507766/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) dennis-mada, some rights reserved (CC BY-NC)",
    "obs": 18625776,
    "place": "Madagascar",
    "date": "2018-11-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351269104/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) amantedarmanin, some rights reserved (CC BY)",
+   "obs": 199225110,
+   "place": "Morondava, Madagascar",
+   "date": "2023-10-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/638505366/{size}.jpg",

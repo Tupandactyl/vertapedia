@@ -1,11 +1,11 @@
 {
  "sci": "Mesalina olivieri",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 1715967,
   "name": "Mesalina olivieri",
-  "observations": 204,
-  "wikipedia_url": null,
+  "observations": 210,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Mesalina_olivieri",
   "common": null
  },
  "photos": [
@@ -34,14 +34,6 @@
    "date": "2024-12-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205162993/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) mcgowenm, some rights reserved (CC BY-NC)",
-   "obs": 121252730,
-   "place": "Tivaouane, Thies, SN",
-   "date": "2022-06-11"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335565543/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Jean Nicolas, some rights reserved (CC BY-NC)",
@@ -64,6 +56,14 @@
    "obs": 49631555,
    "place": "El Achir, Algérie",
    "date": "2018-06-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205162993/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) mcgowenm, some rights reserved (CC BY-NC)",
+   "obs": 121252730,
+   "place": "Tivaouane, Thies, SN",
+   "date": "2022-06-11"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/115509614/{size}.jpeg",
@@ -128,8 +128,7 @@
      "Mesalina olivieri is oviparous. Clutch size is two to four eggs, and each sexually mature female lays at least two clutches per year."
     ]
    }
-  ],
-  "found_by": "Mesalina olivieri"
+  ]
  },
  "curated": []
 }

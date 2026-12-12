@@ -1,10 +1,10 @@
 {
  "sci": "Nucras caesicaudata",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 35791,
   "name": "Nucras caesicaudata",
-  "observations": 2,
+  "observations": 3,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Nucras_caesicaudata",
   "common": "Bluetail Scrub Lizard"
  },
@@ -16,6 +16,14 @@
    "obs": 331818364,
    "place": "7R25+J94 Banhine National Park, Dambi, Mozambique",
    "date": "2025-12-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/750796067/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) pietersen_darren, some rights reserved (CC BY-NC)",
+   "obs": 408439260,
+   "place": "Mavodze, Mozambique",
+   "date": "2026-10-07"
   }
  ],
  "wiki": {
@@ -51,16 +59,5 @@
    "attribution": "(c) Museum of Comparative Zoology, Harvard University, some rights reserved (CC BY-NC-SA)",
    "photo": 6251595
   }
- ],
- "commons": [
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Nucras_caesicaudata.jpg/960px-Nucras_caesicaudata.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Nucras_caesicaudata.jpg",
-   "license": "CC BY-SA 4.0",
-   "artist": "Hans Hillewaert",
-   "title": "Nucras caesicaudata.jpg"
-  }
- ],
- "commons_checked": "2026-11-16"
+ ]
 }

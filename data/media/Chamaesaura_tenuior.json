@@ -1,10 +1,10 @@
 {
  "sci": "Chamaesaura tenuior",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 145997,
   "name": "Chamaesaura tenuior",
-  "observations": 6,
+  "observations": 7,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Chamaesaura_tenuior",
   "common": "East African Highland Grass Lizard"
  },
@@ -16,6 +16,14 @@
    "obs": 350215868,
    "place": "Nakuru, KE",
    "date": "2026-04-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766282005/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) jochemverweij06, some rights reserved (CC BY-NC)",
+   "obs": 416109531,
+   "place": "Kajiado, Kajiado, KE",
+   "date": "2026-11-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593354375/{size}.jpg",
@@ -46,6 +54,18 @@
    "license": "cc-by-nc",
    "attribution": "(c) David Bygott, some rights reserved (CC BY-NC), uploaded by David Bygott",
    "photo": 62150268
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593354375/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) mimgrooms, some rights reserved (CC BY-NC)",
+   "photo": 593354375
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/638968699/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Bobby Bok, some rights reserved (CC BY-NC), uploaded by Bobby Bok",
+   "photo": 638968699
   }
  ]
 }

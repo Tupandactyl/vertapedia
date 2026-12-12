@@ -1,10 +1,10 @@
 {
  "sci": "Scincella modesta",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 61512,
   "name": "Scincella modesta",
-  "observations": 656,
+  "observations": 714,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Scincella_modesta",
   "common": "Modest Ground Skink"
  },
@@ -16,6 +16,14 @@
    "obs": 394712780,
    "place": "Changping District, Beijing, China",
    "date": "2026-08-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/679552668/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) 碧玉环, some rights reserved (CC BY-NC)",
+   "obs": 371910415,
+   "place": "中国 北京市怀柔区 喇叭沟门满族乡喇叭沟原始森林风景区-白桦林景区北京喇叭沟原始森林公园",
+   "date": "2026-06-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/314509290/{size}.jpeg",
@@ -64,14 +72,6 @@
    "obs": 395831157,
    "place": "中国北京市延庆区",
    "date": "2026-08-30"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/640006535/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) 氘氚聚变, some rights reserved (CC BY-NC)",
-   "obs": 350745603,
-   "place": "中国天津市蓟州区",
-   "date": "2026-04-18"
   }
  ],
  "wiki": {
@@ -90,22 +90,22 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/752574235/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) 藜梓柠, some rights reserved (CC BY-NC), uploaded by 藜梓柠",
+   "photo": 752574235
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/752574187/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) 藜梓柠, some rights reserved (CC BY-NC), uploaded by 藜梓柠",
+   "photo": 752574187
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/241623453/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) 昆虫学小鱼, some rights reserved (CC BY-NC), uploaded by 昆虫学小鱼",
    "photo": 241623453
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/18815006/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Tommy Hui, some rights reserved (CC BY-NC), uploaded by Tommy Hui",
-   "photo": 18815006
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4622815/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Amaël Borzée, some rights reserved (CC BY-NC), uploaded by Amaël Borzée",
-   "photo": 4622815
   }
  ]
 }

@@ -1,10 +1,10 @@
 {
  "sci": "Darevskia unisexualis",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 35368,
   "name": "Darevskia unisexualis",
-  "observations": 65,
+  "observations": 66,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Darevskia_unisexualis",
   "common": "Unisexual Lizard"
  },
@@ -42,6 +42,14 @@
    "date": "2026-07-05"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/731600323/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Viktor SWA, some rights reserved (CC BY-NC)",
+   "obs": 398795803,
+   "place": "Armenia",
+   "date": "2025-06-28"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/316760745/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Leonid A. Neymark, some rights reserved (CC BY-NC)",
@@ -64,14 +72,6 @@
    "obs": 186162274,
    "place": "Armenia",
    "date": "2023-10-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/294103291/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Anna Yargina, some rights reserved (CC BY-NC)",
-   "obs": 169625654,
-   "place": "Armenia",
-   "date": "2023-06-26"
   }
  ],
  "wiki": {
@@ -91,15 +91,21 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/731600323/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(с) Viktor SWA, некоторые права защищены (CC BY-NC), загрузил Viktor SWA",
+   "photo": 731600323
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/744525/{size}.JPG",
    "license": "cc-by-nc-sa",
-   "attribution": "(c) Roberto Sindaco, some rights reserved (CC BY-NC-SA), uploaded by Roberto Sindaco",
+   "attribution": "(с) Roberto Sindaco, некоторые права защищены (CC BY-NC-SA), загрузил Roberto Sindaco",
    "photo": 744525
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/760517/{size}.JPG",
    "license": "cc-by-nc-sa",
-   "attribution": "(c) Roberto Sindaco, some rights reserved (CC BY-NC-SA), uploaded by Roberto Sindaco",
+   "attribution": "(с) Roberto Sindaco, некоторые права защищены (CC BY-NC-SA), загрузил Roberto Sindaco",
    "photo": 760517
   }
  ]

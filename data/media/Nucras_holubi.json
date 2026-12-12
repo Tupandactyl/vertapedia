@@ -1,10 +1,10 @@
 {
  "sci": "Nucras holubi",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 577815,
   "name": "Nucras holubi",
-  "observations": 75,
+  "observations": 88,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Nucras_holubi",
   "common": "Holub’s Sandveld Lizard"
  },
@@ -50,14 +50,6 @@
    "date": "2025-10-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/646483090/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 354377391,
-   "place": "Polokwane Rural, Pietersburg, Limpopo, ZA",
-   "date": "2026-04-26"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/721297542/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Luke Kemp, some rights reserved (CC BY-NC)",
@@ -66,12 +58,20 @@
    "date": "2020-08-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446779674/{size}.jpeg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Noeleen du Toit, some rights reserved (CC BY-SA)",
-   "obs": 249881605,
-   "place": "Vhembe, Kruger National Park, ZA-NP, ZA",
-   "date": "2024-10-28"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/646483090/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 354377391,
+   "place": "Polokwane Rural, Pietersburg, Limpopo, ZA",
+   "date": "2026-04-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/163226577/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) dhfischer, some rights reserved (CC BY)",
+   "obs": 58820511,
+   "place": "Mopani, South Africa",
+   "date": "2014-11-19"
   }
  ],
  "wiki": {

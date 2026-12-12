@@ -1,10 +1,10 @@
 {
  "sci": "Pholidoscelis griswoldi",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 540073,
   "name": "Pholidoscelis griswoldi",
-  "observations": 145,
+  "observations": 147,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Griswold's_ameiva",
   "common": "Antiguan ameiva"
  },
@@ -12,7 +12,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/603951322/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Tony KM, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Tony, some rights reserved (CC BY-NC)",
    "obs": 332751985,
    "place": null,
    "date": "2025-12-30"
@@ -26,20 +26,20 @@
    "date": "2018-12-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/263937715/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Addshore, some rights reserved (CC BY)",
-   "obs": 152863076,
-   "place": null,
-   "date": "2023-03-26"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/628843004/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Addison Stockham, some rights reserved (CC BY-NC)",
    "obs": 345087875,
    "place": null,
    "date": "2026-03-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/263937715/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Addshore, some rights reserved (CC BY)",
+   "obs": 152863076,
+   "place": null,
+   "date": "2023-03-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/376439972/{size}.jpeg",
@@ -59,8 +59,8 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/357616200/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) woody832, some rights reserved (CC BY-NC)",
+   "license": "cc-by",
+   "attribution": "(c) woody832, some rights reserved (CC BY)",
    "obs": 202483666,
    "place": null,
    "date": "2024-03-11"

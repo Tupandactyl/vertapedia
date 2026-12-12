@@ -1,10 +1,10 @@
 {
  "sci": "Acanthodactylus cantoris",
- "fetched": "2026-10-12",
+ "fetched": "2026-12-12",
  "inat": {
   "id": 35434,
   "name": "Acanthodactylus cantoris",
-  "observations": 68,
+  "observations": 76,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Indian_fringe-fingered_lizard",
   "common": "Indian Fringe-fingered Lizard"
  },
@@ -16,6 +16,14 @@
    "obs": 169162930,
    "place": "Pingleshwar, Gujarat 370655, India",
    "date": "2015-05-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/655718943/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Tejas M, some rights reserved (CC BY)",
+   "obs": 359393191,
+   "place": "Raghwa, Rajasthan 345022, India",
+   "date": "2026-05-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/259612550/{size}.jpeg",
@@ -42,12 +50,12 @@
    "date": "2017-10-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/304673010/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/750818268/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Rohan Chakravarty, some rights reserved (CC BY-NC)",
-   "obs": 175318199,
-   "place": "Vishwakarma Industrial Area, Jaipur, Rajasthan, India",
-   "date": "2023-07-27"
+   "attribution": "(c) Flora Bittermann, some rights reserved (CC BY-NC)",
+   "obs": 408451639,
+   "place": "Lal Dungri, Jaipur, Jaipur Nagar Nigam Area, Rajasthan, Indien",
+   "date": "2008-08-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463690361/{size}.jpg",
@@ -58,20 +66,12 @@
    "date": "2024-09-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/187667293/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/304673010/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) greenlenstrails, some rights reserved (CC BY-NC)",
-   "obs": 111185422,
-   "place": "NH 70, Jaisalmer, RJ, IN",
-   "date": "2022-03-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/262021743/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Adit Jeyan, some rights reserved (CC BY-NC)",
-   "obs": 151824952,
-   "place": "Sam, Rajasthan 345001, India",
-   "date": "2023-03-01"
+   "attribution": "(c) Rohan Chakravarty, some rights reserved (CC BY-NC)",
+   "obs": 175318199,
+   "place": "Vishwakarma Industrial Area, Jaipur, Rajasthan, India",
+   "date": "2023-07-27"
   }
  ],
  "wiki": {
@@ -141,16 +141,16 @@
    "photo": 167892153
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568076304/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Yasir Pechuho, some rights reserved (CC BY-NC), uploaded by Yasir Pechuho",
+   "photo": 568076304
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52022668/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Subhadra Devi, some rights reserved (CC BY), uploaded by Subhadra Devi",
    "photo": 52022668
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/117330046/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) amolmm, some rights reserved (CC BY-NC), uploaded by amolmm",
-   "photo": 117330046
   }
  ]
 }
