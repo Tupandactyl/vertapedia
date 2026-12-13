@@ -1,10 +1,10 @@
 {
  "sci": "Cerberus schneiderii",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 200191,
   "name": "Cerberus schneiderii",
-  "observations": 1548,
+  "observations": 1625,
   "wikipedia_url": null,
   "common": "Southeast Asian Bockadam"
  },
@@ -34,14 +34,6 @@
    "date": "2022-11-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346330453/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) muangpaisuetrong, some rights reserved (CC BY-NC)",
-   "obs": 196740049,
-   "place": "Thailand",
-   "date": "2023-12-30"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/81353888/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) ꦥꦤ꧀ꦗꦶꦒꦸꦱ꧀ꦠꦶꦄꦏ꧀ꦧꦂ, some rights reserved (CC BY)",
@@ -58,20 +50,28 @@
    "date": "2023-09-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/460456752/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Kevin Chen, some rights reserved (CC BY-NC)",
-   "obs": 256771960,
-   "place": "Pasir Ris, Singapore",
-   "date": "2024-12-30"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/500816971/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Rui, some rights reserved (CC BY-NC)",
    "obs": 278906373,
    "place": "Singapore, SG, SG",
    "date": "2025-05-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346330453/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) muangpaisuetrong, some rights reserved (CC BY-NC)",
+   "obs": 196740049,
+   "place": "Thailand",
+   "date": "2023-12-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/460456752/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Kevin Chen, some rights reserved (CC BY-NC)",
+   "obs": 256771960,
+   "place": "Pasir Ris, Singapore",
+   "date": "2024-12-30"
   }
  ],
  "wiki": null,

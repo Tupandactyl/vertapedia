@@ -1,22 +1,14 @@
 {
  "sci": "Uropeltis jerdoni",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 1367321,
   "name": "Uropeltis jerdoni",
-  "observations": 32,
+  "observations": 39,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Uropeltis_jerdoni",
   "common": null
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/745377639/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) kishoretn, some rights reserved (CC BY-NC)",
-   "obs": 405770331,
-   "place": "GKVK Campus Road, Bengaluru, Karnataka, IN",
-   "date": "2026-10-04"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/740909072/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 403522984,
    "place": "Audala, Karnataka 581336, India",
    "date": "2026-09-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/745377639/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) kishoretn, some rights reserved (CC BY-NC)",
+   "obs": 405770331,
+   "place": "GKVK Campus Road, Bengaluru, Karnataka, IN",
+   "date": "2026-10-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/529785445/{size}.jpg",
@@ -58,20 +58,20 @@
    "date": "2023-10-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/742094485/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/754912950/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Subhas Picheli, some rights reserved (CC BY-NC)",
-   "obs": 404124059,
-   "place": "3HHH+9F6 Gandhi Krishi Vignana Kendra Parking, Vignana Kendra, Bengaluru, Karnataka 560065, India",
-   "date": "2026-09-27"
+   "attribution": "(c) Prakash Narnolia, some rights reserved (CC BY-NC)",
+   "obs": 410464488,
+   "place": "9M9P+PCP, Nandi Hills, Karnataka 562103, India",
+   "date": "2026-10-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/718729343/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764544659/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) daboiar, some rights reserved (CC BY-NC)",
-   "obs": 392203320,
-   "place": "01, Malleshwaram, Bengaluru, Karnataka 560012, India",
-   "date": "2026-08-18"
+   "attribution": "(c) Samyak S, some rights reserved (CC BY-NC)",
+   "obs": 415223043,
+   "place": "Sadashivanagara Police Station, Mathikere, Bengaluru, Karnataka 560012, India",
+   "date": "2026-09-25"
   }
  ],
  "wiki": {
@@ -111,10 +111,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328925600/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/23748423/{size}.jpeg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) harshithjv, some rights reserved (CC BY-NC-SA), uploaded by harshithjv",
+   "photo": 23748423
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/740909072/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) aninaturalist, some rights reserved (CC BY-NC)",
-   "photo": 328925600
+   "attribution": "(c) Amatya Sharma, some rights reserved (CC BY-NC), uploaded by Amatya Sharma",
+   "photo": 740909072
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/23748405/{size}.jpeg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) harshithjv, some rights reserved (CC BY-NC-SA), uploaded by harshithjv",
+   "photo": 23748405
   }
  ]
 }

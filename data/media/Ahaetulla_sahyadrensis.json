@@ -1,10 +1,10 @@
 {
  "sci": "Ahaetulla sahyadrensis",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 1161473,
   "name": "Ahaetulla sahyadrensis",
-  "observations": 68,
+  "observations": 71,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Ahaetulla_sahyadrensis",
   "common": "Sahyadri Hills Whipsnake"
  },
@@ -32,6 +32,14 @@
    "obs": 204004581,
    "place": "Belgaum Division, Karnataka, India",
    "date": "2019-07-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354516194/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Tejas M, some rights reserved (CC BY)",
+   "obs": 200888770,
+   "place": "Karnataka, IN",
+   "date": "2024-02-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/302320831/{size}.jpeg",
@@ -64,20 +72,12 @@
    "obs": 98406070,
    "place": "Shendurney Wild life division, Thenmala, 691308, India",
    "date": "2015-02-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/610335401/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) mschneider, some rights reserved (CC BY-NC)",
-   "obs": 335915073,
-   "place": "Wayanad, IN-KL, IN",
-   "date": "2026-01-22"
   }
  ],
  "wiki": {
   "title": "Ahaetulla sahyadrensis",
   "url": "https://en.wikipedia.org/wiki/Ahaetulla_sahyadrensis",
-  "revision": 1376488565,
+  "revision": 1387657509,
   "sections": [
    {
     "h": null,
@@ -111,6 +111,12 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354516194/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Tejas M, some rights reserved (CC BY), uploaded by Tejas M",
+   "photo": 354516194
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/88401584/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Yuwaraj Gurjar, some rights reserved (CC BY-NC), uploaded by Yuwaraj Gurjar",
@@ -121,12 +127,6 @@
    "license": "cc-by-nc",
    "attribution": "(c) Jayant M Deshpande, some rights reserved (CC BY-NC), uploaded by Jayant M Deshpande",
    "photo": 87752571
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/88703954/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Kedar, some rights reserved (CC BY-NC), uploaded by Kedar",
-   "photo": 88703954
   }
  ]
 }

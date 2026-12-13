@@ -1,10 +1,10 @@
 {
  "sci": "Geophis sanniolus",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 1367268,
   "name": "Geophis sanniolus",
-  "observations": 162,
+  "observations": 168,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Geophis_sanniolus",
   "common": "Pygmy Snail Sucker"
  },
@@ -42,22 +42,6 @@
    "date": "2018-10-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/652601162/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Emilio Carlos, some rights reserved (CC BY-NC)",
-   "obs": 357782760,
-   "place": "Progreso, Yuc., México",
-   "date": "2025-06-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/115914683/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Pedro E. Nahuat-Cervera, some rights reserved (CC BY-NC)",
-   "obs": 71218436,
-   "place": "Solidaridad, Q.R., México",
-   "date": "2021-03-04"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/38117113/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Luis Trinchan, some rights reserved (CC BY-NC)",
@@ -66,12 +50,28 @@
    "date": "2019-05-04"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/652601162/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Emilio Carlos, some rights reserved (CC BY-NC)",
+   "obs": 357782760,
+   "place": "Progreso, Yuc., México",
+   "date": "2025-06-03"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72288127/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Bernardo Zorrilla, some rights reserved (CC BY-NC)",
    "obs": 45584821,
    "place": "Corozal, BZ",
    "date": "2018-06-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/115914683/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Pedro E. Nahuat-Cervera, some rights reserved (CC BY-NC)",
+   "obs": 71218436,
+   "place": "Solidaridad, Q.R., México",
+   "date": "2021-03-04"
   }
  ],
  "wiki": {

@@ -1,14 +1,22 @@
 {
  "sci": "Micrurus ruatanus",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 30534,
   "name": "Micrurus ruatanus",
-  "observations": 18,
+  "observations": 20,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Roatan_coral_snake",
   "common": "Roatán Coralsnake"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/759451288/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) kerryc_rtb, some rights reserved (CC BY-NC)",
+   "obs": 412705007,
+   "place": "Honduras",
+   "date": "2026-11-03"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/526120377/{size}.jpg",
    "license": "cc-by-nc",
@@ -18,20 +26,20 @@
    "date": "2023-09-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611448165/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Angie Hernández, some rights reserved (CC BY-NC)",
-   "obs": 336472906,
-   "place": "Honduras",
-   "date": "2026-01-28"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/90108228/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) pstaff, some rights reserved (CC BY-NC)",
    "obs": 56539428,
    "place": "Islas de la Bahía, HN",
    "date": "2020-08-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611448165/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Angie Hernández, some rights reserved (CC BY-NC)",
+   "obs": 336472906,
+   "place": "Honduras",
+   "date": "2026-01-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462120666/{size}.jpg",

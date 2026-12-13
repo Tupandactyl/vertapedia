@@ -1,22 +1,14 @@
 {
  "sci": "Ramphotyphlops bituberculatus",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 539268,
   "name": "Anilios bituberculatus",
-  "observations": 180,
+  "observations": 195,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Prong-snouted_blind_snake",
   "common": "Prong-snouted Blind Snake"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/324032997/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) mjbmjb62, some rights reserved (CC BY-NC)",
-   "obs": 185526979,
-   "place": "Murrayville-Nhill Rd, Big Desert VIC 3490, Australia",
-   "date": "2023-09-29"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/740872655/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 403505402,
    "place": "Parkeston WA 6434, Australia",
    "date": "2026-09-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/324032997/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) mjbmjb62, some rights reserved (CC BY-NC)",
+   "obs": 185526979,
+   "place": "Murrayville-Nhill Rd, Big Desert VIC 3490, Australia",
+   "date": "2023-09-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/329123825/{size}.jpg",
@@ -58,20 +58,20 @@
    "date": "2026-01-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/452189847/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) donnewagemans, some rights reserved (CC BY-NC)",
-   "obs": 252585520,
-   "place": "Hipwell Rd, Gunbower, VIC, AU",
-   "date": "2024-11-22"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/122879173/{size}.jpg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) Sam Gordon, some rights reserved (CC BY-NC-SA)",
    "obs": 75133149,
    "place": "Dublin, SA, AU",
    "date": "2018-12-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/452189847/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) donnewagemans, some rights reserved (CC BY-NC)",
+   "obs": 252585520,
+   "place": "Hipwell Rd, Gunbower, VIC, AU",
+   "date": "2024-11-22"
   }
  ],
  "wiki": {

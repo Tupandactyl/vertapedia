@@ -1,18 +1,18 @@
 {
  "sci": "Dendrelaphis girii",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 146081,
   "name": "Dendrelaphis girii",
-  "observations": 130,
+  "observations": 138,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Dendrelaphis_girii",
   "common": "Giri's Bronzeback"
  },
  "photos": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/406469819/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Alen Alex Pathisseril, some rights reserved (CC BY-NC)",
+   "license": "cc-by",
+   "attribution": "(c) Alen Alex Pathisseril, some rights reserved (CC BY)",
    "obs": 229012742,
    "place": "48GM+6GX, Aluva, Kerala 683102, India",
    "date": "2024-07-02"
@@ -58,20 +58,20 @@
    "date": "2020-07-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/406460975/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Santosh Roy, some rights reserved (CC BY-NC)",
-   "obs": 229008063,
-   "place": "Neyyar Wildlife Sanctuary, Thiruvananthapuram, KL, IN",
-   "date": "2024-07-13"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/264987434/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Renjith Jacob Mathews, some rights reserved (CC BY)",
    "obs": 153424026,
    "place": "Koothattukulam",
    "date": "2023-04-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/406460975/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Santosh Roy, some rights reserved (CC BY-NC)",
+   "obs": 229008063,
+   "place": "Neyyar Wildlife Sanctuary, Thiruvananthapuram, KL, IN",
+   "date": "2024-07-13"
   }
  ],
  "wiki": {

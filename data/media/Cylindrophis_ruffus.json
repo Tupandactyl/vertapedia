@@ -1,10 +1,10 @@
 {
  "sci": "Cylindrophis ruffus",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 32278,
   "name": "Cylindrophis ruffus",
-  "observations": 217,
+  "observations": 216,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Cylindrophis_ruffus",
   "common": "Red Cylinder Snake"
  },
@@ -50,6 +50,14 @@
    "date": "2016-11-25"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611785646/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) hiss_story, some rights reserved (CC BY-NC)",
+   "obs": 336637533,
+   "place": "Singapore, SG, SG",
+   "date": "2024-03-10"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/507246760/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Ramdani, some rights reserved (CC BY-NC)",
@@ -64,14 +72,6 @@
    "obs": 280111143,
    "place": "Ladang,Sawah, Rejodadi, Kec. Cimanggu, Kabupaten Cilacap, Jawa Tengah, Indonesia",
    "date": "2025-05-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611785646/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) hiss_story, some rights reserved (CC BY-NC)",
-   "obs": 336637533,
-   "place": "Singapore, SG, SG",
-   "date": "2024-03-10"
   }
  ],
  "wiki": {
@@ -112,16 +112,16 @@
    "photo": 3202028
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/44895493/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Andri, some rights reserved (CC BY-NC), uploaded by Andri",
-   "photo": 44895493
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/48343291/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) bocah, some rights reserved (CC BY-NC), uploaded by bocah",
    "photo": 48343291
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/44895493/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Andri, some rights reserved (CC BY-NC), uploaded by Andri",
+   "photo": 44895493
   }
  ]
 }

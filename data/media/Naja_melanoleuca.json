@@ -1,10 +1,10 @@
 {
  "sci": "Naja melanoleuca",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 30489,
   "name": "Naja melanoleuca",
-  "observations": 112,
+  "observations": 123,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Forest_cobra",
   "common": "Forest Cobra"
  },
@@ -18,20 +18,20 @@
    "date": "2018-05-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/427474599/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Ryan van Huyssteen, some rights reserved (CC BY)",
-   "obs": 239973280,
-   "place": "Lekoko, Gabon",
-   "date": "2022-10-05"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/374012798/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) samriley, some rights reserved (CC BY-NC)",
    "obs": 211565033,
    "place": "Luba Crater Scientific Reserve, Bioko Sur, GQ",
    "date": "2018-01-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/427474599/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Ryan van Huyssteen, some rights reserved (CC BY)",
+   "obs": 239973280,
+   "place": "Lekoko, Gabon",
+   "date": "2022-10-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/286557620/{size}.jpg",
@@ -42,20 +42,20 @@
    "date": "2023-06-04"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/587129912/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Mariano Houngbédji, some rights reserved (CC BY-NC)",
+   "obs": 324397178,
+   "place": "Natitingou, Benin",
+   "date": "2025-10-11"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/151976884/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) gmerveillet, some rights reserved (CC BY-NC)",
    "obs": 91839783,
    "place": "Agla Hlazonto, Cotonou, Bénin",
    "date": "2021-08-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/382070279/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Yorick Van Hoef, some rights reserved (CC BY-NC)",
-   "obs": 216058522,
-   "place": "Madingo-Kayes, Conkouati, CG-KO, CG",
-   "date": "2024-05-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/154359515/{size}.jpg",
@@ -66,18 +66,18 @@
    "date": "2016-12-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/38875747/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/382070279/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) markusgmeiner, some rights reserved (CC BY-NC)",
-   "obs": 25118195,
-   "place": "Tiben, Kamerun",
-   "date": "2011-12-09"
+   "attribution": "(c) Yorick Van Hoef, some rights reserved (CC BY-NC)",
+   "obs": 216058522,
+   "place": "Madingo-Kayes, Conkouati, CG-KO, CG",
+   "date": "2024-05-15"
   }
  ],
  "wiki": {
   "title": "Forest cobra",
   "url": "https://en.wikipedia.org/wiki/Forest_cobra",
-  "revision": 1373720779,
+  "revision": 1381221986,
   "sections": [
    {
     "h": null,

@@ -1,16 +1,86 @@
 {
  "sci": "Bronchocela octospinosa",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 1715016,
   "name": "Bronchocela octospinosa",
-  "observations": 0,
+  "observations": 3202,
   "wikipedia_url": null,
   "common": "Baumann’s Crested Lizard"
  },
- "photos": [],
+ "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98694860/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Mahyana, some rights reserved (CC BY-NC)",
+   "obs": 61663076,
+   "place": "Kuta Malaka, Aceh Besar Regency, Aceh, Indonesia",
+   "date": "2020-10-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/464473354/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) budak, some rights reserved (CC BY-NC)",
+   "obs": 258825282,
+   "place": "Yishun Ave 1, Singapore",
+   "date": "2024-11-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/641254938/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Melvyn Yeo, some rights reserved (CC BY-NC)",
+   "obs": 351396995,
+   "place": null,
+   "date": "2026-04-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/214809512/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Cheongweei Gan, some rights reserved (CC BY)",
+   "obs": 126591493,
+   "place": "Gopeng, Perak, Malaysia",
+   "date": "2009-06-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328672706/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Pizzas fear me, some rights reserved (CC BY-NC)",
+   "obs": 187882173,
+   "place": "1 Cluny Rd, Singapore 259569",
+   "date": "2023-10-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/163779077/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Leonid A. Neymark, some rights reserved (CC BY-NC)",
+   "obs": 98378115,
+   "place": "Mae Wat, Than To District, Yala, Таиланд",
+   "date": "2015-01-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/93726270/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Cheongweei Gan, some rights reserved (CC BY-NC)",
+   "obs": 58693926,
+   "place": "Upper Seletar Reservoir, Singapore",
+   "date": "2020-09-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/421463995/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 236864985,
+   "place": "Lundu, Sarawak, Malaysia",
+   "date": "2024-08-03"
+  }
+ ],
  "wiki": null,
- "curated": [],
- "commons": [],
- "commons_checked": "2026-11-16"
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6295594/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) John Sullivan, some rights reserved (CC BY-NC), uploaded by John Sullivan",
+   "photo": 6295594
+  }
+ ]
 }

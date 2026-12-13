@@ -1,10 +1,10 @@
 {
  "sci": "Micrurus altirostris",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 105866,
   "name": "Micrurus altirostris",
-  "observations": 297,
+  "observations": 328,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Micrurus_altirostris",
   "common": "Uruguayan Coralsnake"
  },
@@ -26,6 +26,22 @@
    "date": "2026-04-10"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/396695973/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Guillermo Menéndez, some rights reserved (CC BY-NC)",
+   "obs": 223864228,
+   "place": "Cuchilla de Laureles, Tacuarembó, Uruguay",
+   "date": "2024-06-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/356366473/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) emmanuelsiri, some rights reserved (CC BY-NC)",
+   "obs": 201854714,
+   "place": "85000 Trinidad, Departamento de Flores, Uruguay",
+   "date": "2024-03-07"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/217239594/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Tomás Carranza Perales, some rights reserved (CC BY)",
@@ -42,14 +58,6 @@
    "date": "2024-02-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/186390462/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) claitonrsouza, some rights reserved (CC BY-NC)",
-   "obs": 110487392,
-   "place": "Uruguaiana - RS, Brasil",
-   "date": "2021-05-18"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/673347210/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Eduardo Cazon, some rights reserved (CC BY-NC)",
@@ -58,20 +66,12 @@
    "date": "2026-06-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/357476921/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/186390462/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) adriano_klauss, some rights reserved (CC BY-NC)",
-   "obs": 202410955,
-   "place": "Pranchita, PR, BR",
-   "date": "2024-03-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/385308150/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Diego Caballero, some rights reserved (CC BY-NC)",
-   "obs": 217781450,
-   "place": "Villa Constitucion, Departamento de Salto, Uruguay",
-   "date": "2024-05-18"
+   "attribution": "(c) claitonrsouza, some rights reserved (CC BY-NC)",
+   "obs": 110487392,
+   "place": "Uruguaiana - RS, Brasil",
+   "date": "2021-05-18"
   }
  ],
  "wiki": {

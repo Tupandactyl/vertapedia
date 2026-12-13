@@ -1,10 +1,10 @@
 {
  "sci": "Coronella austriaca",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 26904,
   "name": "Coronella austriaca",
-  "observations": 13236,
+  "observations": 13418,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Coronella_austriaca",
   "common": "Smooth Snake"
  },
@@ -18,20 +18,20 @@
    "date": "2019-09-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6061039/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) rharris70, some rights reserved (CC BY-NC)",
-   "obs": 4967593,
-   "place": "Wareham, UK",
-   "date": "2015-06-07"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31134216/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) internet_valid_data, some rights reserved (CC BY-NC)",
    "obs": 20176305,
    "place": "Кишертский р-н, Пермский край, Россия",
    "date": "2015-05-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6061039/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) rharris70, some rights reserved (CC BY-NC)",
+   "obs": 4967593,
+   "place": "Wareham, UK",
+   "date": "2015-06-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/287274809/{size}.jpeg",
@@ -42,14 +42,6 @@
    "date": "2023-06-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/47609372/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Daniel Branch, some rights reserved (CC BY-NC)",
-   "obs": 30471960,
-   "place": "Dorset, UK",
-   "date": "2015-07-15"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/622503767/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Noé Santos, some rights reserved (CC BY-NC)",
@@ -58,32 +50,40 @@
    "date": "2026-03-08"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/47609372/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Branch, some rights reserved (CC BY-NC)",
+   "obs": 30471960,
+   "place": "Dorset, UK",
+   "date": "2015-07-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6061023/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) rharris70, some rights reserved (CC BY-NC)",
+   "obs": 4967588,
+   "place": "Wareham, UK",
+   "date": "2015-06-07"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/357057002/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Aleksey Levashkin, some rights reserved (CC BY-NC)",
    "obs": 202195118,
    "place": "Russia",
    "date": "2023-07-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/161776742/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Eva Kundtová Klocová, some rights reserved (CC BY-NC)",
-   "obs": 97291441,
-   "place": "Dolní Loučky 352, 594 55 Dolní Loučky, Česko",
-   "date": "2021-09-19"
   }
  ],
  "wiki": {
   "title": "Smooth snake",
   "url": "https://en.wikipedia.org/wiki/Smooth_snake",
-  "revision": 1372399332,
+  "revision": 1384332542,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The smooth snake (Coronella austriaca) is a species of small dimensions in the family Colubridae. The species is found in northern and central Europe, but also as far east as northern Iran. The Reptile Database recognizes two subspecies as being valid, including the nominotypical subspecies described here."
+     "The smooth snake (Coronella austriaca) is a species of small snakes in the family Colubridae. The species is found in northern and central Europe, but also as far east as northern Iran. The Reptile Database recognizes two subspecies as being valid, including the nominotypical subspecies described here."
     ]
    },
    {
@@ -129,16 +129,16 @@
    "photo": 47609662
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6061023/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) rharris70, some rights reserved (CC BY-NC), uploaded by rharris70",
-   "photo": 6061023
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/606844480/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Johannes S., some rights reserved (CC BY), uploaded by Johannes S.",
+   "photo": 606844480
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11067043/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ioana Mita, some rights reserved (CC BY-NC), uploaded by Ioana Mita",
-   "photo": 11067043
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/212744485/{size}.jpeg",
+   "license": "cc-by-sa",
+   "attribution": "(c) B. P. White, some rights reserved (CC BY-SA), uploaded by B. P. White",
+   "photo": 212744485
   }
  ]
 }

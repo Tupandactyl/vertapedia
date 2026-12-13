@@ -1,14 +1,22 @@
 {
  "sci": "Eirenis modestus",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 30293,
   "name": "Eirenis modestus",
-  "observations": 315,
+  "observations": 319,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Eirenis_modestus",
   "common": "Ring-Headed Dwarf Snake"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767448054/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Stamatis Kalogiannis, some rights reserved (CC BY-NC)",
+   "obs": 416692464,
+   "place": "North Aegean, Aegean, GR",
+   "date": "2026-04-20"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177442290/{size}.jpeg",
    "license": "cc-by-nc-sa",
@@ -16,14 +24,6 @@
    "obs": 105717471,
    "place": null,
    "date": "2012-05-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/630544185/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) brechtheusequin, some rights reserved (CC BY-NC)",
-   "obs": 345956305,
-   "place": "Kvemo Kartli, GE",
-   "date": "2024-04-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/481494948/{size}.jpg",
@@ -40,6 +40,14 @@
    "obs": 54925,
    "place": "Bjni, Armenia",
    "date": "1997-06-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/630544185/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) brechtheusequin, some rights reserved (CC BY-NC)",
+   "obs": 345956305,
+   "place": "Kvemo Kartli, GE",
+   "date": "2024-04-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/532882346/{size}.jpg",
@@ -64,14 +72,6 @@
    "obs": 158722846,
    "place": "Barbaros Cd., Bornova, İzmir, TR",
    "date": "2023-05-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/652115911/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Baransel PERÇİN, some rights reserved (CC BY-NC)",
-   "obs": 357531351,
-   "place": "Bozbük, 48200 Milas/Muğla, Türkiye",
-   "date": "2024-06-26"
   }
  ],
  "wiki": {

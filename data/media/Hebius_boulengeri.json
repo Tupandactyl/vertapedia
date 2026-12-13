@@ -1,10 +1,10 @@
 {
  "sci": "Hebius boulengeri",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 505782,
   "name": "Hebius boulengeri",
-  "observations": 169,
+  "observations": 173,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Hebius_boulengeri",
   "common": "Tai-yong Keelback"
  },
@@ -26,14 +26,6 @@
    "date": "2025-09-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5843723/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Tommy Hui, some rights reserved (CC BY-NC)",
-   "obs": 4794128,
-   "place": "Tai Mo Shan, Hong Kong",
-   "date": "2016-03-06"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/744824033/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Lap Wan, some rights reserved (CC BY-NC)",
@@ -50,6 +42,14 @@
    "date": "2026-07-09"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/675183504/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Yuzefovich Alexander, some rights reserved (CC BY-NC)",
+   "obs": 369622153,
+   "place": "Krong Bong, Dak Lak, Вьетнам",
+   "date": "2026-06-07"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/221354638/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Niran Anurakpongsathorn, some rights reserved (CC BY-NC)",
@@ -59,8 +59,8 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/104448451/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Lawrence Hylton, some rights reserved (CC BY)",
+   "license": "cc-by-nc",
+   "attribution": "(c) Lawrence Hylton, some rights reserved (CC BY-NC)",
    "obs": 64920267,
    "place": null,
    "date": "2020-11-12"
@@ -124,12 +124,6 @@
   ]
  },
  "curated": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5843723/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Tommy Hui, some rights reserved (CC BY-NC), uploaded by Tommy Hui",
-   "photo": 5843723
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59713872/{size}.jpg",
    "license": "cc-by-nc",

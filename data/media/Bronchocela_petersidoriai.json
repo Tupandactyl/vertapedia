@@ -1,16 +1,60 @@
 {
  "sci": "Bronchocela petersidoriai",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 1715017,
   "name": "Bronchocela petersidoriai",
-  "observations": 0,
+  "observations": 5,
   "wikipedia_url": null,
   "common": "Kendari crested lizard"
  },
- "photos": [],
+ "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/372594367/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jonathan Newman, some rights reserved (CC BY-NC)",
+   "obs": 210667082,
+   "place": "Beo, Kec. Beo, Kabupaten Kepulauan Talaud, Sulawesi Utara, Indonesia",
+   "date": "2023-11-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335660545/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) MUH IDRIS, some rights reserved (CC BY-NC)",
+   "obs": 191348252,
+   "place": "2J8Q+7JP, Alude, Kalongan, Kabupaten Kepulauan Talaud, Sulawesi Utara, Indonesia",
+   "date": "2023-09-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170696577/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Rocky Reviko, some rights reserved (CC BY-NC)",
+   "obs": 102148249,
+   "place": "Kabupaten Banggai Kepulauan, Sulawesi Tengah, Indonesia",
+   "date": "2021-11-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335660616/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) MUH IDRIS, some rights reserved (CC BY-NC)",
+   "obs": 191348292,
+   "place": "2J8Q+7JP, Alude, Kalongan, Kabupaten Kepulauan Talaud, Sulawesi Utara, Indonesia",
+   "date": "2023-09-26"
+  }
+ ],
  "wiki": null,
- "curated": [],
- "commons": [],
- "commons_checked": "2026-11-16"
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170696577/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Rocky Reviko, some rights reserved (CC BY-NC), uploaded by Rocky Reviko",
+   "photo": 170696577
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335661065/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) MUH IDRIS, some rights reserved (CC BY-NC), uploaded by MUH IDRIS",
+   "photo": 335661065
+  }
+ ]
 }

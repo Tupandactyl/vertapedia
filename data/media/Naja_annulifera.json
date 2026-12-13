@@ -1,10 +1,10 @@
 {
  "sci": "Naja annulifera",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 106446,
   "name": "Naja annulifera",
-  "observations": 386,
+  "observations": 407,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Snouted_cobra",
   "common": "Snouted Cobra"
  },
@@ -18,12 +18,28 @@
    "date": "2014-12-28"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/542156621/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ryan Tippett, some rights reserved (CC BY-NC)",
+   "obs": 300883524,
+   "place": "Umkhanyakude, ZA-NL, ZA",
+   "date": "2011-06-23"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/262200749/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Linda Loffler, some rights reserved (CC BY-NC)",
    "obs": 151919330,
    "place": "Manzini, Eswatini",
    "date": "2023-03-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/358888779/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) László Haraszthy, some rights reserved (CC BY-NC)",
+   "obs": 203153711,
+   "place": "Mopani District Municipality, Dél-afrikai Köztársaság",
+   "date": "2010-11-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/542156705/{size}.jpg",
@@ -34,44 +50,28 @@
    "date": "2014-03-09"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/358888757/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) László Haraszthy, some rights reserved (CC BY-NC)",
+   "obs": 203153709,
+   "place": "Mopani District Municipality, Dél-afrikai Köztársaság",
+   "date": "2010-11-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/267069319/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jacob Dirsuwei, some rights reserved (CC BY-NC)",
+   "obs": 154556762,
+   "place": "Honingnestkrans Road, Pretoria, GP, ZA",
+   "date": "2023-04-08"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64478743/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) copper, some rights reserved (CC BY-NC)",
    "obs": 40677663,
    "place": "Mopani-Letaba rd, Kruger NP",
    "date": "2020-03-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/714386670/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Mike “Champ” Krzychylkiewicz, some rights reserved (CC BY-NC)",
-   "obs": 389969716,
-   "place": "Road Chikumba, Pafuri, Mozambique",
-   "date": "2026-06-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/542156621/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ryan Tippett, some rights reserved (CC BY-NC)",
-   "obs": 300883524,
-   "place": "Umkhanyakude, ZA-NL, ZA",
-   "date": "2011-06-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/377762555/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 213747349,
-   "place": "53RX+RPP, Harare, Zimbabwe",
-   "date": "2024-05-05"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1242128/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) i_c_riddell, some rights reserved (CC BY)",
-   "obs": 1019879,
-   "place": "Mana Pools National Park",
-   "date": "1989-01-07"
   }
  ],
  "wiki": {
@@ -139,16 +139,16 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/256462828/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) herpking_, some rights reserved (CC BY-NC), uploaded by herpking_",
+   "photo": 256462828
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1242960/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) sheilapic76, some rights reserved (CC BY)",
    "photo": 1242960
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66249822/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David Blyth, some rights reserved (CC BY-NC), uploaded by David Blyth",
-   "photo": 66249822
   }
  ]
 }

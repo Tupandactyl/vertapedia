@@ -1,14 +1,22 @@
 {
  "sci": "Drymobius margaritiferus",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 26835,
   "name": "Drymobius margaritiferus",
-  "observations": 2388,
+  "observations": 2447,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Drymobius_margaritiferus",
   "common": "Speckled Racer"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624577533/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Shreybae, some rights reserved (CC BY-NC)",
+   "obs": 342931850,
+   "place": "United States",
+   "date": "2025-11-01"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112152042/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,10 +34,10 @@
    "date": "2018-11-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624577533/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624576571/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Shreybae, some rights reserved (CC BY-NC)",
-   "obs": 342931850,
+   "obs": 342931225,
    "place": "United States",
    "date": "2025-11-01"
   },
@@ -42,12 +50,12 @@
    "date": "2020-07-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624576571/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/770287032/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Shreybae, some rights reserved (CC BY-NC)",
-   "obs": 342931225,
+   "attribution": "(c) hammondhou, some rights reserved (CC BY-NC)",
+   "obs": 418113206,
    "place": "United States",
-   "date": "2025-11-01"
+   "date": "2026-11-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27942000/{size}.jpg",
@@ -64,14 +72,6 @@
    "obs": 83097236,
    "place": "Chunyaxché, Q.R., México",
    "date": "2019-05-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112149681/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) crotrox, some rights reserved (CC BY-NC)",
-   "obs": 69153709,
-   "place": "United States",
-   "date": "2020-06-08"
   }
  ],
  "wiki": {
@@ -133,6 +133,18 @@
   ]
  },
  "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769176030/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jason Guo 郭紫宸, some rights reserved (CC BY-NC), uploaded by Jason Guo 郭紫宸",
+   "photo": 769176030
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769175978/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jason Guo 郭紫宸, some rights reserved (CC BY-NC), uploaded by Jason Guo 郭紫宸",
+   "photo": 769175978
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2640199/{size}.jpg",
    "license": "cc-by-nc",

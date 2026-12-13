@@ -1,14 +1,22 @@
 {
  "sci": "Atractus occipitoalbus",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 27811,
   "name": "Atractus occipitoalbus",
-  "observations": 26,
+  "observations": 27,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Atractus_occipitoalbus",
   "common": "Gray Ground Snake"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/750661484/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nicolas Betancourt, some rights reserved (CC BY-NC)",
+   "obs": 408326488,
+   "place": "Santa Rosa, CO-CA, CO",
+   "date": "2026-10-11"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/436079120/{size}.jpeg",
    "license": "cc-by-nc",
@@ -35,8 +43,8 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/468713408/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Joey Santore, some rights reserved (CC BY-NC)",
+   "license": "cc-by",
+   "attribution": "(c) Joey Santore, some rights reserved (CC BY)",
    "obs": 260947973,
    "place": "Ecuador",
    "date": "2025-02-07"
@@ -64,14 +72,6 @@
    "obs": 291560340,
    "place": "Ecuador",
    "date": "2025-06-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/189276175/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Dwain Holmes, some rights reserved (CC BY-NC)",
-   "obs": 112074355,
-   "place": "Morona Santiago, EC",
-   "date": "2009-05-26"
   }
  ],
  "wiki": {

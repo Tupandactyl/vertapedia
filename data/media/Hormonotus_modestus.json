@@ -1,14 +1,22 @@
 {
  "sci": "Hormonotus modestus",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 29908,
   "name": "Hormonotus modestus",
-  "observations": 29,
+  "observations": 34,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Hormonotus",
   "common": "Uganda House Snake"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/758771519/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Alempijevic, some rights reserved (CC BY-NC)",
+   "obs": 412368796,
+   "place": "Basankusu, CD",
+   "date": "2026-11-01"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/540218616/{size}.jpg",
    "license": "cc-by",
@@ -34,20 +42,20 @@
    "date": "2026-08-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/169483538/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Daniel Alempijevic, some rights reserved (CC BY-NC)",
-   "obs": 101479815,
-   "place": "South Kivu, CD",
-   "date": "2021-11-10"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/162847375/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Rod Cassidy, some rights reserved (CC BY-NC)",
    "obs": 97873571,
    "place": "Djomo, Central African Republic",
    "date": "2018-09-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769350570/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Yorick Van Hoef, some rights reserved (CC BY-NC)",
+   "obs": 417644829,
+   "place": "Madingo-Kayes, Conkouati, CG-KO, CG",
+   "date": "2026-11-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/705897321/{size}.jpg",
@@ -64,14 +72,6 @@
    "obs": 129257352,
    "place": "Cavally, Côte d'Ivoire",
    "date": "2022-07-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/155664354/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Bernd-J. Seitz, some rights reserved (CC BY-NC)",
-   "obs": 93884855,
-   "place": "Budongo Forest National Reserve Murchison Falls, Uganda",
-   "date": "2021-08-01"
   }
  ],
  "wiki": {

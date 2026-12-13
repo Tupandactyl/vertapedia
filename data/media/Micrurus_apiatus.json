@@ -1,10 +1,10 @@
 {
  "sci": "Micrurus apiatus",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 1646850,
   "name": "Micrurus apiatus",
-  "observations": 825,
+  "observations": 930,
   "wikipedia_url": null,
   "common": null
  },
@@ -24,6 +24,14 @@
    "obs": 54475010,
    "place": "RAWACALA ECO PARK",
    "date": "2019-07-31"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/396990860/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 224020286,
+   "place": "Tepakán Municipality, Yucatan, Mexico",
+   "date": "2019-07-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469588733/{size}.jpeg",
@@ -64,14 +72,6 @@
    "obs": 56357211,
    "place": "La Ceiba, Yuc., México",
    "date": "2020-08-13"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/137754340/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Pedro E. Nahuat-Cervera, some rights reserved (CC BY-NC)",
-   "obs": 83854672,
-   "place": "Residencial del Mayab, Mérida, Yuc., México",
-   "date": "2021-06-17"
   }
  ],
  "wiki": null,

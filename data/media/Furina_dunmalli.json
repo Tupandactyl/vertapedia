@@ -1,6 +1,6 @@
 {
  "sci": "Furina dunmalli",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 35250,
   "name": "Furina dunmalli",
@@ -66,12 +66,12 @@
    "date": "2022-11-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/511178246/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/467741749/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) alexdaviesz, some rights reserved (CC BY-NC)",
-   "obs": 284436345,
-   "place": "Inglewood, AU-QL, AU",
-   "date": "2025-02-04"
+   "attribution": "(c) Scott Burnett, some rights reserved (CC BY-NC)",
+   "obs": 260458789,
+   "place": "Struck Oil QLD 4714, Australia",
+   "date": "2007-11-18"
   }
  ],
  "wiki": {
@@ -132,16 +132,22 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247738245/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Indra Bone, some rights reserved (CC BY-NC), uploaded by Indra Bone",
+   "photo": 247738245
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/511178751/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) alexdaviesz, some rights reserved (CC BY-NC), uploaded by alexdaviesz",
+   "photo": 511178751
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/173064001/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Melissa Bruton, some rights reserved (CC BY-NC), uploaded by Melissa Bruton",
    "photo": 173064001
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/173068252/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Melissa Bruton, some rights reserved (CC BY-NC), uploaded by Melissa Bruton",
-   "photo": 173068252
   }
  ]
 }

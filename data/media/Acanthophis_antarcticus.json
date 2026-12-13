@@ -1,10 +1,10 @@
 {
  "sci": "Acanthophis antarcticus",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 35060,
   "name": "Acanthophis antarcticus",
-  "observations": 693,
+  "observations": 769,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Common_death_adder",
   "common": "Southern Death Adder"
  },
@@ -59,8 +59,8 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240209774/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David Gobbett, some rights reserved (CC BY-NC)",
+   "license": "cc-by",
+   "attribution": "(c) David Gobbett, some rights reserved (CC BY)",
    "obs": 140334706,
    "place": "Unincorp. Whyalla, AU-SA, AU",
    "date": "2022-10-28"
@@ -77,56 +77,63 @@
  "wiki": {
   "title": "Common death adder",
   "url": "https://en.wikipedia.org/wiki/Common_death_adder",
-  "revision": 1334828354,
+  "revision": 1389101799,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The common death adder (Acanthophis antarcticus) is a species of death adder native to Australia. It is one of the most venomous land snakes in Australia and globally. While it remains widespread (unlike related species), it is facing increased threat from the ongoing Australian cane toad invasion."
+     "The common death adder (Acanthophis antarcticus) is a species of death adder, a venomous snake in the family Elapidae. The species is endemic to Australia. It is one of the most venomous land snakes in Australia and globally. While it remains widespread (unlike related species), it is facing increased threat from the ongoing Australian cane toad invasion."
     ]
    },
    {
     "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "The common death adder was first described in 1802. The common death adder feeds on frogs, lizards and birds and, unlike most Australian venomous snakes that actively search for prey, this snake sits in one place and waits for prey to come to it."
+     "The common death adder was first described as a species new to science in 1802 by English biologist George Kearsley Shaw, who named it Boa antarctica. Unlike the common European viper, the common death adder is a member of the snake family Elapidae, rather than the family Viperidae (vipers)."
     ]
    },
    {
     "h": "Description",
     "level": 2,
     "paras": [
-     "The common death adder has a broad flattened, triangular head and a thick body with bands of red, brown and black with a grey, cream or pink belly. It's known to reach a maximum body length of 70–100 centimetres (2.3–3.3 ft). Unlike the common or European adder (Vipera berus), the common death adder is a member of the snake family Elapidae, rather than the family Viperidae, which are not found in Australia."
+     "The common death adder has a broad, flattened, triangular head and a thick body. Dorsally, its color pattern consists of crossbands of red, brown, and black on a lighter background. Ventrally, it is grey, cream, or pink. It is known to reach a snout-to-vent length (SVL) of 70–100 cm (2.3–3.3 ft).",
+     "The dorsal scales are arranged in 21–23 rows at midbody. The ventrals number 113–130. The anal plate is entire. The subcaudals number 41–51, and are undivided (single) anteriorly but divided (paired) posteriorly."
     ]
    },
    {
-    "h": "Distribution and habitat",
+    "h": "Geographic distribution",
     "level": 2,
     "paras": [
-     "The common death adder occurs over much of eastern and coastal southern Australia – Queensland, New South Wales and South Australia. It is more scarce in the Northern Territory, Western Australia and the west parts of South Australia, and is no longer found in Victoria. It is also native to Papua.",
-     "Common death adders are found in forests, woodlands, grasslands and heaths of the eastern coast of Australia. Thanks to its band stripes, the death adder is a master of camouflage, hiding beneath loose leaf litter and debris in woodland, shrubland and grassland."
+     "The common death adder occurs abundantly over much of eastern and coastal southern Australia:  Queensland, New South Wales, and South Australia. It is more scarce in the Northern Territory, Western Australia and the western parts of South Australia, and is no longer found in Victoria."
     ]
    },
    {
-    "h": "Concerns",
-    "level": 3,
+    "h": "Habitat",
+    "level": 2,
     "paras": [
-     "Habitat loss and the spread of invasive cane toads are a concern. The toad eats young death adders and adult death adders that eat the toads are poisoned by the toxic glands on their skin."
+     "The common death adder is found in forests, woodlands, grasslands, and heaths of the eastern coast of Australia. Thanks to its crossbands, the common death adder is a master of camouflage, hiding beneath loose leaf litter and debris in woodland, shrubland, and grassland."
+    ]
+   },
+   {
+    "h": "Conservation concerns",
+    "level": 2,
+    "paras": [
+     "Habitat loss and the spread of the invasive cane toad (Rhinella marina) are concerns. The cane toad eats young death adders, and adult death adders that eat the cane toad are poisoned by the toxic glands on the toad's skin."
     ]
    },
    {
     "h": "Diet",
     "level": 2,
     "paras": [
-     "Common death adders eat small mammals and birds as a primary diet. Unlike other elapids, a common death adder lies in wait for its prey (often for many days) until a meal passes. It covers itself with leaves—making itself inconspicuous—and lies coiled in ambush, twitching its grub-like tail close to its head as a lure. When an animal approaches to investigate the movement, the death adder quickly strikes, injecting its venom and then waiting for the victim to die before eating it. Death adders are not aggressive, yet their ambush hunting technique and reliance on camouflage rather than flight to avoid threats render them more dangerous than other elapids to humans who venture into bushland habitats."
+     "The common death adder preys upon small mammals and birds as a primary diet. Unlike other elapids, the common death adder lies in wait for its prey (often for many days) until a meal passes. It covers itself with leaves, making itself inconspicuous, and lies coiled in ambush, twitching its grub-like tail close to its head as a lure. When an animal approaches to investigate the movement, the death adder quickly strikes, injecting its venom and then waiting for the victim to die before eating it. The common death adder is not aggressive toward humans, yet its ambush hunting technique and reliance on camouflage rather than flight to avoid threats renders it more dangerous than other elapids to humans who venture into bushland habitats."
     ]
    },
    {
     "h": "Reproduction",
     "level": 2,
     "paras": [
-     "Unlike most snakes, death adders produce litters of live young. In the late summer, a female death adder will produce a litter of live offspring, approximately 3–20; however, over 30 young have been recorded in a single litter."
+     "Unlike most snakes, the common death adder produces litters of live young. In the late summer, a female common death adder will produce a litter of approximately 3–20 live offspring. However, over 30 young have been recorded in a single litter."
     ]
    }
   ]

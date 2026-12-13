@@ -1,14 +1,22 @@
 {
  "sci": "Dendrelaphis humayuni",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 26687,
   "name": "Dendrelaphis humayuni",
-  "observations": 5,
+  "observations": 7,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Dendrelaphis_humayuni",
   "common": "Tiwar's Bronzeback"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/751631606/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Anon Ray, some rights reserved (CC BY)",
+   "obs": 408854220,
+   "place": "Nicobar Islands, IN-AN, IN",
+   "date": "2026-10-17"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/651159966/{size}.jpg",
    "license": "cc-by-nc",
@@ -82,24 +90,5 @@
    }
   ]
  },
- "curated": [],
- "commons": [
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Dendrelaphis_humayuni.jpg/960px-Dendrelaphis_humayuni.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Dendrelaphis_humayuni.jpg",
-   "license": "CC BY-SA 3.0",
-   "artist": "Rohini",
-   "title": "Dendrelaphis humayuni.jpg"
-  },
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Nicobarese_bronzeback_tree_snake.jpg/960px-Nicobarese_bronzeback_tree_snake.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Nicobarese_bronzeback_tree_snake.jpg",
-   "license": "CC BY-SA 3.0",
-   "artist": "Rohini",
-   "title": "Nicobarese bronzeback tree snake.jpg"
-  }
- ],
- "commons_checked": "2026-11-16"
+ "curated": []
 }

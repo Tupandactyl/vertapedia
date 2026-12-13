@@ -1,10 +1,10 @@
 {
  "sci": "Dipsas sanctijoannis",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 30383,
   "name": "Dipsas sanctijoannis",
-  "observations": 170,
+  "observations": 177,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Dipsas_sanctijoannis",
   "common": "Tropical Snail-eater"
  },
@@ -26,6 +26,14 @@
    "date": "2025-01-14"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/488508084/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Estevan Rubio, some rights reserved (CC BY-NC)",
+   "obs": 271573692,
+   "place": "Calima, Valle del Cauca, Colombia",
+   "date": "2025-04-16"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/89430940/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Julián Alberto Ríos-Soto, some rights reserved (CC BY-NC)",
@@ -42,36 +50,28 @@
    "date": "2022-06-20"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/631361121/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Fundacion ProAves, some rights reserved (CC BY-NC)",
+   "obs": 340028760,
+   "place": "Reserva ProAves Arrierito Antioqueño",
+   "date": "2025-07-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/359899938/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Fundacion ProAves, some rights reserved (CC BY-NC)",
+   "obs": 203679675,
+   "place": "Reserva ProAves Loro Coroniazul",
+   "date": "2023-09-15"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350521175/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Bioexploradores Farallones, some rights reserved (CC BY-NC)",
    "obs": 198840447,
    "place": "Cd Bolívar, Antioquia, Colombia",
    "date": "2024-01-08"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/164337532/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Juan Felipe Herrera Polania, some rights reserved (CC BY-NC)",
-   "obs": 98279864,
-   "place": "Reserva Natural Privada Merenberg",
-   "date": "2021-10-09"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11411706/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Carolina Ortiz Movliav, some rights reserved (CC BY-NC-SA)",
-   "obs": 8542105,
-   "place": "Santa Rosa de Cabal, CO-RI, CO",
-   "date": "2017-05-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/357250114/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) dannasgo, some rights reserved (CC BY-NC)",
-   "obs": 202293621,
-   "place": "Acopi, Yumbo, Valle del Cauca, Colombia",
-   "date": "2024-03-11"
   }
  ],
  "wiki": {
@@ -91,8 +91,8 @@
  "curated": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105557991/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Khristian Venegas Valencia, some rights reserved (CC BY-NC), uploaded by Khristian Venegas Valencia",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Khristian Venegas Valencia, some rights reserved (CC BY-NC-SA), uploaded by Khristian Venegas Valencia",
    "photo": 105557991
   },
   {

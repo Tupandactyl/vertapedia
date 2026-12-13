@@ -1,10 +1,10 @@
 {
  "sci": "Naja savannula",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 797732,
   "name": "Naja savannula",
-  "observations": 49,
+  "observations": 58,
   "wikipedia_url": "https://en.wikipedia.org/wiki/West_African_banded_cobra",
   "common": "West African Banded Cobra"
  },
@@ -34,6 +34,14 @@
    "date": "2025-01-18"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764399275/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) milas_santos, some rights reserved (CC BY-NC)",
+   "obs": 415153744,
+   "place": "Brufut, Gâmbia",
+   "date": "2026-11-05"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/34636240/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) mwatts, some rights reserved (CC BY-NC)",
@@ -50,28 +58,20 @@
    "date": "2026-01-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/482135058/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768510430/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Jean, some rights reserved (CC BY-NC)",
-   "obs": 268239163,
-   "place": "Missira, Senegal",
-   "date": "2025-03-16"
+   "attribution": "(c) brewmaster, some rights reserved (CC BY-NC)",
+   "obs": 417225466,
+   "place": "Kombo North/Saint Mary, The Gambia",
+   "date": "2026-11-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31479440/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767820651/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) ONG OeBenin, some rights reserved (CC BY-NC)",
-   "obs": 20385181,
-   "place": "Tanguiéta, BJ-AK, BJ",
-   "date": "2019-02-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29906287/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) gwwarbler, some rights reserved (CC BY-NC)",
-   "obs": 19440033,
-   "place": "Tambacounda, Senegal",
-   "date": "2018-12-27"
+   "attribution": "(c) Alex, some rights reserved (CC BY-NC)",
+   "obs": 416881337,
+   "place": "Kuntaur, The Gambia",
+   "date": "2026-10-13"
   }
  ],
  "wiki": {
@@ -105,6 +105,12 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/295163064/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Benjamin German, MD, some rights reserved (CC BY-NC), uploaded by Benjamin German, MD",
+   "photo": 295163064
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29906289/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) gwwarbler, some rights reserved (CC BY-NC)",
@@ -115,12 +121,6 @@
    "license": "cc-by-nc",
    "attribution": "(c) gwwarbler, some rights reserved (CC BY-NC)",
    "photo": 29906287
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66294712/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jordan Benjamin, some rights reserved (CC BY-NC), uploaded by Jordan Benjamin",
-   "photo": 66294712
   }
  ]
 }

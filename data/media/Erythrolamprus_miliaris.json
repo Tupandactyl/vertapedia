@@ -1,14 +1,22 @@
 {
  "sci": "Erythrolamprus miliaris",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 539689,
   "name": "Erythrolamprus miliaris",
-  "observations": 1398,
+  "observations": 1474,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Military_ground_snake",
   "common": "Military Ground Snake"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/759390138/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Robin Heymans, some rights reserved (CC BY-NC)",
+   "obs": 412674457,
+   "place": "Presidente Figueiredo - Amazonas, 69735-000, Brésil",
+   "date": "2026-10-31"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6646438/{size}.jpg",
    "license": "cc-by-nc",
@@ -16,6 +24,14 @@
    "obs": 5408315,
    "place": "Guaraqueçaba - PR, Brasil",
    "date": "2016-11-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/690966067/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Kenny Uéslei, some rights reserved (CC BY-NC)",
+   "obs": 377829083,
+   "place": "Parque Nacional da Serra do Divisor, Mâncio Lima, AC, BR",
+   "date": "2026-07-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/18416073/{size}.jpg",
@@ -34,6 +50,14 @@
    "date": "2022-03-05"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/763320763/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) henio, some rights reserved (CC BY-NC)",
+   "obs": 414624739,
+   "place": "Itaipu, Niterói - RJ, Brasil",
+   "date": "2026-11-13"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/530933123/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Artur Alves, some rights reserved (CC BY)",
@@ -42,42 +66,18 @@
    "date": "2022-11-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338424032/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) vinicarvalho, some rights reserved (CC BY-NC)",
-   "obs": 192741265,
-   "place": "Ufrrj, Seropédica - RJ, 23890-000, Brasil",
-   "date": "2023-11-30"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174638075/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Frederico Acaz Sonntag, some rights reserved (CC BY-NC)",
-   "obs": 104239832,
-   "place": "Arabutã - SC, Brasil",
-   "date": "2022-01-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/192657607/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) nena_bergallo, some rights reserved (CC BY-NC)",
-   "obs": 114068032,
-   "place": "Condomínio, Recreio dos Bandeirantes, Rio de Janeiro - RJ, Brasil",
-   "date": "2022-04-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/197654866/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Rodrigo Paiva Lázaro, some rights reserved (CC BY)",
-   "obs": 117062864,
-   "place": "Jardim Barbacena, Cotia - SP, Brasil",
-   "date": "2022-05-14"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/588114789/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 324878715,
+   "place": "Piratininga, Niterói - RJ, Brazil",
+   "date": "2025-11-04"
   }
  ],
  "wiki": {
   "title": "Military ground snake",
   "url": "https://en.wikipedia.org/wiki/Military_ground_snake",
-  "revision": 1354657978,
+  "revision": 1387340726,
   "sections": [
    {
     "h": null,
@@ -182,16 +182,16 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6646438/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Pedro Ivo, some rights reserved (CC BY-NC), uploaded by Pedro Ivo",
-   "photo": 6646438
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/305606940/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Vincent Prémel, some rights reserved (CC BY-NC), uploaded by Vincent Prémel",
    "photo": 305606940
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6646438/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Pedro Ivo, some rights reserved (CC BY-NC), uploaded by Pedro Ivo",
+   "photo": 6646438
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6646926/{size}.jpg",

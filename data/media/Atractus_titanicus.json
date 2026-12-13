@@ -1,10 +1,10 @@
 {
  "sci": "Atractus titanicus",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 94885,
   "name": "Atractus titanicus",
-  "observations": 33,
+  "observations": 35,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Atractus_titanicus",
   "common": null
  },
@@ -50,6 +50,14 @@
    "date": "2019-12-22"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/771049913/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) mariajosearcecerquera, some rights reserved (CC BY-NC)",
+   "obs": 418491614,
+   "place": "Reserva Natural La Patasola, Salento, Quindío, Colombia",
+   "date": "2026-11-09"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/457878670/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) raspberryyoghurt, some rights reserved (CC BY-NC)",
@@ -64,14 +72,6 @@
    "obs": 256696430,
    "place": "Santa Rosa de Cabal, Santa Rosa de Cabal, Risaralda, CO",
    "date": "2024-12-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/333422806/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) ccabrera, some rights reserved (CC BY-NC)",
-   "obs": 190233118,
-   "place": "Valle del Cauca, CO",
-   "date": "2022-12-08"
   }
  ],
  "wiki": {

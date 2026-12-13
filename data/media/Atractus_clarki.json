@@ -1,14 +1,22 @@
 {
  "sci": "Atractus clarki",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 27914,
   "name": "Atractus clarki",
-  "observations": 36,
+  "observations": 37,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Atractus_clarki",
   "common": "Clark's Ground Snake"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/773509854/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Leighton Reid, some rights reserved (CC BY-NC)",
+   "obs": 419693803,
+   "place": "Cube, Ecuador",
+   "date": "2026-12-10"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347675316/{size}.jpeg",
    "license": "cc-by-nc",
@@ -26,20 +34,20 @@
    "date": "2021-10-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/71785171/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) manolotm, some rights reserved (CC BY-NC)",
-   "obs": 45278545,
-   "place": "Dagua, Valle del Cauca, Colombia",
-   "date": "2020-05-03"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/397498494/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Hector, some rights reserved (CC BY-NC)",
    "obs": 224287106,
    "place": "Llano Grande, Dabeiba, Antioquia, Colombia",
    "date": "2024-06-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/71785171/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) manolotm, some rights reserved (CC BY-NC)",
+   "obs": 45278545,
+   "place": "Dagua, Valle del Cauca, Colombia",
+   "date": "2020-05-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/82998576/{size}.jpg",
@@ -64,14 +72,6 @@
    "obs": 159347593,
    "place": "Dagua, Valle del Cauca, Colombia",
    "date": "2023-02-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57657552/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Juan Manuel de Roux, some rights reserved (CC BY-NC)",
-   "obs": 36472375,
-   "place": "Via a Dapa, Santiago De Cali, Valle Del Cauca, CO",
-   "date": "2019-12-08"
   }
  ],
  "wiki": {

@@ -1,10 +1,10 @@
 {
  "sci": "Micrurus brasiliensis",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 30565,
   "name": "Micrurus brasiliensis",
-  "observations": 24,
+  "observations": 25,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Micrurus_brasiliensis",
   "common": "Brazilian Short-tail Coralsnake"
  },
@@ -34,14 +34,6 @@
    "date": "2024-07-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/692323622/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Reuber Brandão, some rights reserved (CC BY)",
-   "obs": 378536978,
-   "place": "Cocos - State of Bahia, Brazil",
-   "date": "2023-05-10"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/258372662/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) hbottai, some rights reserved (CC BY-NC)",
@@ -50,12 +42,12 @@
    "date": "2023-02-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/90829083/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 56892834,
-   "place": "Tocantins, BR",
-   "date": "2020-03-31"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/692323622/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Reuber Brandão, some rights reserved (CC BY)",
+   "obs": 378536978,
+   "place": "Cocos - State of Bahia, Brazil",
+   "date": "2023-05-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/692326077/{size}.jpg",
@@ -66,11 +58,19 @@
    "date": "2023-05-10"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/90829083/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 56892834,
+   "place": "Tocantins, BR",
+   "date": "2020-03-31"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/327692808/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Laryssa Stefany, some rights reserved (CC BY-NC)",
    "obs": 187388714,
-   "place": "Axixá do Tocantins, TO, 77930-000",
+   "place": "Tocantínia, TO, BR",
    "date": "2023-10-13"
   }
  ],

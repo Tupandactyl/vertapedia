@@ -1,14 +1,22 @@
 {
  "sci": "Vermicella intermedia",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 35071,
   "name": "Vermicella intermedia",
-  "observations": 24,
+  "observations": 25,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Intermediate_bandy_bandy",
   "common": "Intermediate Bandy Bandy"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/753116577/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) leristabait, some rights reserved (CC BY-NC)",
+   "obs": 409580596,
+   "place": "Sturt Creek, WA, AU",
+   "date": "2026-10-03"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/455794317/{size}.jpg",
    "license": "cc-by-nc",
@@ -64,14 +72,6 @@
    "obs": 333785460,
    "place": "Arnhem Hwy, Kakadu, NT, AU",
    "date": "2024-04-05"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/673771138/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) crocattackdatabase, some rights reserved (CC BY-NC)",
-   "obs": 368875156,
-   "place": "Litchfield Park NT 0822, Australia",
-   "date": "2023-04-24"
   }
  ],
  "wiki": {

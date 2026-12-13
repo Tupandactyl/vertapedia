@@ -1,10 +1,10 @@
 {
  "sci": "Antaresia maculosa",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 32142,
   "name": "Antaresia maculosa",
-  "observations": 942,
+  "observations": 1025,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Antaresia_maculosa",
   "common": "Spotted Python"
  },
@@ -34,6 +34,14 @@
    "date": "2006-03-11"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101101907/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jaakko J. Ilvonen, some rights reserved (CC BY-NC)",
+   "obs": 63037117,
+   "place": "Yuruga QLD 4850, Australia",
+   "date": "2010-10-19"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/397234493/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) BigZ_Aus_herps, some rights reserved (CC BY-NC)",
@@ -50,14 +58,6 @@
    "date": "2021-06-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179434486/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Cemone Hedges, some rights reserved (CC BY-NC)",
-   "obs": 106769767,
-   "place": "Nanum, QLD, AU",
-   "date": "2022-02-15"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/471467965/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Graham Armstrong, some rights reserved (CC BY-NC)",
@@ -66,12 +66,12 @@
    "date": "2025-02-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/417156055/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179434486/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Ray Turnbull, some rights reserved (CC BY-NC)",
-   "obs": 234635525,
-   "place": "Lake Proserpine QLD 4800, Australia",
-   "date": "2024-07-24"
+   "attribution": "(c) Cemone Hedges, some rights reserved (CC BY-NC)",
+   "obs": 106769767,
+   "place": "Nanum, QLD, AU",
+   "date": "2022-02-15"
   }
  ],
  "wiki": {

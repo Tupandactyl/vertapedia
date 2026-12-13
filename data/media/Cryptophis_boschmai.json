@@ -1,10 +1,10 @@
 {
  "sci": "Cryptophis boschmai",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 318660,
   "name": "Cryptophis boschmai",
-  "observations": 120,
+  "observations": 124,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Cryptophis_boschmai",
   "common": "Carpentaria Small-eyed Snake"
  },
@@ -34,12 +34,12 @@
    "date": "2020-03-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/349630789/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 198374455,
-   "place": "Bouldercombe QLD 4702, Australia",
-   "date": "2024-02-04"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/720585183/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) spirrowhack, some rights reserved (CC BY-NC)",
+   "obs": 393149275,
+   "place": "Deeragun QLD 4818, Australia",
+   "date": "2026-08-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/90865690/{size}.jpg",
@@ -50,14 +50,6 @@
    "date": "2020-08-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/635070645/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jasmine Vink, some rights reserved (CC BY-NC)",
-   "obs": 348233705,
-   "place": "Westbrook, QLD, AU",
-   "date": "2020-11-07"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/632216853/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Nanjian Xiao, some rights reserved (CC BY-NC)",
@@ -66,12 +58,20 @@
    "date": "2026-04-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/720585183/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/635070645/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) spirrowhack, some rights reserved (CC BY-NC)",
-   "obs": 393149275,
-   "place": "Deeragun QLD 4818, Australia",
-   "date": "2026-08-21"
+   "attribution": "(c) Jasmine Vink, some rights reserved (CC BY-NC)",
+   "obs": 348233705,
+   "place": "Westbrook, QLD, AU",
+   "date": "2020-11-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/349630789/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 198374455,
+   "place": "Bouldercombe QLD 4702, Australia",
+   "date": "2024-02-04"
   }
  ],
  "wiki": {

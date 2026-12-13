@@ -1,14 +1,22 @@
 {
  "sci": "Coronelaps lepidus",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 539505,
   "name": "Coronelaps lepidus",
-  "observations": 4,
+  "observations": 5,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Coronelaps",
   "common": "Minas Gerais Snake"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/773763652/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ivan Sazima, some rights reserved (CC BY-NC)",
+   "obs": 419819685,
+   "place": "Serra da Bocaina - Paraty, Rio de Janeiro, 23970-000, Brazil",
+   "date": "1992-04-19"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/468324959/{size}.jpg",
    "license": "cc-by",
@@ -32,14 +40,6 @@
    "obs": 188554325,
    "place": "Una - State of Bahia, Brazil",
    "date": "2023-10-09"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484583295/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) luccask, some rights reserved (CC BY-NC)",
-   "obs": 269508757,
-   "place": "Nova Lima, MG, Brasil",
-   "date": "2024-04-08"
   }
  ],
  "wiki": {

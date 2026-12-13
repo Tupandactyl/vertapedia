@@ -1,14 +1,30 @@
 {
  "sci": "Scincella balluca",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 1652300,
   "name": "Scincella balluca",
-  "observations": 6,
+  "observations": 7,
   "wikipedia_url": null,
   "common": null
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/535807466/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) ayuwat, some rights reserved (CC BY-NC)",
+   "obs": 297510472,
+   "place": "Dalat, Lam Dong, Vietnam",
+   "date": "2025-02-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605827679/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) quy_hoang, some rights reserved (CC BY-NC)",
+   "obs": 333697950,
+   "place": "Vườn Quốc gia Bidoup Núi Bà, Tiểu khu 97, Lạc Dương, Lâm Đồng, Việt Nam",
+   "date": "2025-11-04"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/626728569/{size}.jpg",
    "license": "cc-by",
@@ -19,7 +35,5 @@
   }
  ],
  "wiki": null,
- "curated": [],
- "commons": [],
- "commons_checked": "2026-11-16"
+ "curated": []
 }

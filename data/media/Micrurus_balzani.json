@@ -1,16 +1,32 @@
 {
  "sci": "Micrurus balzani",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 1689031,
-  "name": "Micrurus balzanii",
+  "name": "Micrurus balzani",
   "observations": 2,
   "wikipedia_url": null,
   "common": null
  },
- "photos": [],
+ "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/448143007/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Omar Miranda B., some rights reserved (CC BY-NC)",
+   "obs": 250558809,
+   "place": "Irupana, Bolivia",
+   "date": "2024-11-04"
+  }
+ ],
  "wiki": null,
- "curated": [],
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/448143007/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Omar Miranda B., some rights reserved (CC BY-NC), uploaded by Omar Miranda B.",
+   "photo": 448143007
+  }
+ ],
  "commons": [],
  "commons_checked": "2026-11-16"
 }

@@ -1,10 +1,10 @@
 {
  "sci": "Atractus zebrinus",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 94888,
   "name": "Atractus zebrinus",
-  "observations": 58,
+  "observations": 62,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Atractus_zebrinus",
   "common": null
  },
@@ -42,6 +42,14 @@
    "date": "2025-09-18"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761671878/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Luka Fortes, some rights reserved (CC BY-NC)",
+   "obs": 413810707,
+   "place": "Delfim Moreira, MG, 37514-000, Brasil",
+   "date": "2026-09-26"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/662443317/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Júlio César Espíndola, some rights reserved (CC BY-NC)",
@@ -64,20 +72,12 @@
    "obs": 178796071,
    "place": "Delfim Moreira, MG, 37514-000",
    "date": "2015-11-09"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/266846835/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Sergio R Porto, some rights reserved (CC BY-NC)",
-   "obs": 154435410,
-   "place": "Resende, RJ, BR",
-   "date": "2023-04-11"
   }
  ],
  "wiki": {
   "title": "Atractus zebrinus",
   "url": "https://en.wikipedia.org/wiki/Atractus_zebrinus",
-  "revision": 1362977179,
+  "revision": 1381228195,
   "sections": [
    {
     "h": null,
@@ -91,7 +91,7 @@
     "level": 2,
     "paras": [
      "Atractus zebrinus is a smaller snake with adult females reaching up to 60 cm (24 in) and males up to 45.7 cm (18.0 in).",
-     "Its dorsum is cream-red with irregular transverse black blotches bordered with white, the venter and underside of the tail are creamish white. Juviniles tend to be paler, with narrower blotches and lacking the white borders."
+     "Its dorsum is cream-red with irregular transverse black blotches bordered with white, the venter and underside of the tail are creamish white. Juveniles tend to be paler, with narrower blotches and lacking the white borders."
     ]
    }
   ]

@@ -1,10 +1,10 @@
 {
  "sci": "Ramphotyphlops ligatus",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 539285,
   "name": "Anilios ligatus",
-  "observations": 45,
+  "observations": 46,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Robust_blind_snake",
   "common": "Robust Blind Snake"
  },
@@ -42,22 +42,6 @@
    "date": "2020-02-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/588207298/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) lewisloncar, some rights reserved (CC BY-NC)",
-   "obs": 324926136,
-   "place": "Lake Cct, Yarrie Lake, NSW, AU",
-   "date": "2025-10-09"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/600734471/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) brother-nature, some rights reserved (CC BY-NC)",
-   "obs": 331183317,
-   "place": "Bimblebox Nature Refuge, Alpha QLD 4724, Australia",
-   "date": "2021-10-10"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/168190951/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Ollie Scully, some rights reserved (CC BY-NC)",
@@ -72,6 +56,22 @@
    "obs": 145115273,
    "place": "Dalrymple, AU-QL, AU",
    "date": "2022-09-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/588207298/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) lewisloncar, some rights reserved (CC BY-NC)",
+   "obs": 324926136,
+   "place": "Lake Cct, Yarrie Lake, NSW, AU",
+   "date": "2025-10-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/600734471/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) brother-nature, some rights reserved (CC BY-NC)",
+   "obs": 331183317,
+   "place": "Bimblebox Nature Refuge, Alpha QLD 4724, Australia",
+   "date": "2021-10-10"
   }
  ],
  "wiki": {

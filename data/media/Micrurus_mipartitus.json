@@ -1,22 +1,14 @@
 {
  "sci": "Micrurus mipartitus",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 30544,
   "name": "Micrurus mipartitus",
-  "observations": 658,
+  "observations": 681,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Micrurus_mipartitus",
   "common": "Redtail Coralsnake"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27160326/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Maribel Alzate, some rights reserved (CC BY)",
-   "obs": 17799986,
-   "place": "Carrera 124A 5-100–5-2, Jamundí, Valle Del Cauca, CO",
-   "date": "2018-10-24"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98345313/{size}.jpeg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 61455029,
    "place": "Isla Gorgona, Guapí, Cauca, Colombia",
    "date": "2019-08-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27160326/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Maribel Alzate, some rights reserved (CC BY)",
+   "obs": 17799986,
+   "place": "Carrera 124A 5-100–5-2, Jamundí, Valle Del Cauca, CO",
+   "date": "2018-10-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/209556025/{size}.jpg",
@@ -42,12 +42,12 @@
    "date": "2021-06-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/65978255/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444874465/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) inaincastaneda, some rights reserved (CC BY-NC)",
-   "obs": 41584204,
-   "place": "Caldera Arriba, Garagoa, Boyacá, Colombia",
-   "date": "2020-04-06"
+   "attribution": "(c) s_gomez36, some rights reserved (CC BY-NC)",
+   "obs": 248924392,
+   "place": "Pasto, Nariño, Colombia",
+   "date": "2024-10-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/279147236/{size}.jpg",
@@ -58,12 +58,12 @@
    "date": "2023-05-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444874465/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/65978255/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) s_gomez36, some rights reserved (CC BY-NC)",
-   "obs": 248924392,
-   "place": "Pasto, Nariño, Colombia",
-   "date": "2024-10-04"
+   "attribution": "(c) inaincastaneda, some rights reserved (CC BY-NC)",
+   "obs": 41584204,
+   "place": "Caldera Arriba, Garagoa, Boyacá, Colombia",
+   "date": "2020-04-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/590551282/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Micrurus mipartitus",
   "url": "https://en.wikipedia.org/wiki/Micrurus_mipartitus",
-  "revision": 1366202794,
+  "revision": 1388982605,
   "sections": [
    {
     "h": null,

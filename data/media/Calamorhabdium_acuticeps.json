@@ -1,14 +1,23 @@
 {
  "sci": "Calamorhabdium acuticeps",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 27428,
   "name": "Calamorhabdium acuticeps",
-  "observations": 0,
+  "observations": 1,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Calamorhabdium_acuticeps",
   "common": "Sulawesi Iridescent Snake"
  },
- "photos": [],
+ "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757966619/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Noah Strycker, some rights reserved (CC BY-NC)",
+   "obs": 411978846,
+   "place": "Tomohon City, North Sulawesi, Indonesia",
+   "date": "2026-10-05"
+  }
+ ],
  "wiki": {
   "title": "Calamorhabdium acuticeps",
   "url": "https://en.wikipedia.org/wiki/Calamorhabdium_acuticeps",
@@ -23,7 +32,14 @@
    }
   ]
  },
- "curated": [],
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757966619/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Noah Strycker, some rights reserved (CC BY-NC), uploaded by Noah Strycker",
+   "photo": 757966619
+  }
+ ],
  "commons": [],
  "commons_checked": "2026-11-16"
 }

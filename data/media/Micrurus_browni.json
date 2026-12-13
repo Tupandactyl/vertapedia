@@ -1,10 +1,10 @@
 {
  "sci": "Micrurus browni",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 30600,
   "name": "Micrurus browni",
-  "observations": 227,
+  "observations": 234,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Micrurus_browni",
   "common": "Brown's Coralsnake"
  },
@@ -26,20 +26,20 @@
    "date": "2020-01-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/632986409/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Leonardo M. Martínez-Campos, some rights reserved (CC BY-NC)",
-   "obs": 347178824,
-   "place": "Nayarit, MX",
-   "date": "2026-04-03"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/602117687/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) hgmargot, some rights reserved (CC BY-NC)",
    "obs": 331858224,
    "place": "Nayarit, MX",
    "date": "2025-12-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/632986409/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Leonardo M. Martínez-Campos, some rights reserved (CC BY-NC)",
+   "obs": 347178824,
+   "place": "Nayarit, MX",
+   "date": "2026-04-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/229648737/{size}.jpg",
@@ -59,8 +59,8 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/184421768/{size}.jpeg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Diana Fuentes, some rights reserved (CC BY-SA)",
+   "license": "cc-by-nc",
+   "attribution": "(c) Diana Fuentes, some rights reserved (CC BY-NC)",
    "obs": 109426627,
    "place": "Oaxaca, MX",
    "date": "2022-03-07"

@@ -1,10 +1,10 @@
 {
  "sci": "Micrurus tener",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 30494,
   "name": "Micrurus tener",
-  "observations": 4980,
+  "observations": 5085,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Micrurus_tener",
   "common": "Texas Coralsnake"
  },
@@ -34,20 +34,20 @@
    "date": "2008-05-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/56805492/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) dhardy, some rights reserved (CC BY-NC)",
-   "obs": 35976885,
-   "place": "Morgan's Point Resort",
-   "date": "2019-10-05"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/662273082/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) jbevolo, some rights reserved (CC BY-NC)",
    "obs": 362839809,
    "place": "Big Thicket National Preserve, Kountze, TX, US",
    "date": "2026-05-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/56805492/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) dhardy, some rights reserved (CC BY-NC)",
+   "obs": 35976885,
+   "place": "Morgan's Point Resort",
+   "date": "2019-10-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15101050/{size}.jpg",
@@ -58,20 +58,20 @@
    "date": "2011-09-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/39793780/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2913232/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) poonchum81, some rights reserved (CC BY-NC)",
-   "obs": 25674616,
-   "place": "Big Thicket National Preserve, Kountze, TX, US",
-   "date": "2019-05-19"
+   "attribution": "(c) Chris Harrison, some rights reserved (CC BY-NC)",
+   "obs": 2466210,
+   "place": "Val Verde County",
+   "date": "2005-05-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624578356/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Shreybae, some rights reserved (CC BY-NC)",
-   "obs": 342932297,
-   "place": "Texas, USA",
-   "date": "2025-07-01"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/147290243/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Reid Hardin, some rights reserved (CC BY)",
+   "obs": 89208027,
+   "place": "Texas, US",
+   "date": "2021-07-30"
   }
  ],
  "wiki": {
@@ -176,22 +176,22 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769200794/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jason Guo 郭紫宸, some rights reserved (CC BY-NC), uploaded by Jason Guo 郭紫宸",
+   "photo": 769200794
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2913232/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Chris Harrison, some rights reserved (CC BY-NC), uploaded by Chris Harrison",
+   "photo": 2913232
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4732250/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Ryan Collister, some rights reserved (CC BY-NC), uploaded by Ryan Collister",
    "photo": 4732250
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55999838/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Kory Roberts, some rights reserved (CC BY-NC), uploaded by Kory Roberts",
-   "photo": 55999838
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4184659/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ashley Wahlberg, some rights reserved (CC BY-NC), uploaded by Ashley Wahlberg",
-   "photo": 4184659
   }
  ]
 }

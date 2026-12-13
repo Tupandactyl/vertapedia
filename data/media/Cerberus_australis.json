@@ -1,10 +1,10 @@
 {
  "sci": "Cerberus australis",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 97040,
   "name": "Cerberus australis",
-  "observations": 52,
+  "observations": 54,
   "wikipedia_url": null,
   "common": "Australian Bockadam"
  },
@@ -26,12 +26,28 @@
    "date": "2019-02-09"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/641232281/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Leo Di Vita Morris, some rights reserved (CC BY-NC)",
+   "obs": 351384844,
+   "place": "Nemarluk Dr, Ludmilla, NT, AU",
+   "date": "2026-03-10"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/478513722/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) callumjpaul, some rights reserved (CC BY-NC)",
    "obs": 266330243,
    "place": "Mandorah, NT, AU",
    "date": "2025-03-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/763758233/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Peter de Jongh, some rights reserved (CC BY-NC)",
+   "obs": 414838863,
+   "place": "Tiwi, NT, AU",
+   "date": "2026-08-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/636463980/{size}.jpg",
@@ -56,22 +72,6 @@
    "obs": 326461850,
    "place": "East Point, NT, AU",
    "date": "2025-11-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568968996/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) mledmonds84, some rights reserved (CC BY-NC)",
-   "obs": 313717603,
-   "place": "East Point NT 0820, Australia",
-   "date": "2025-09-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/480595851/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) jordan_a_mulder, some rights reserved (CC BY-NC)",
-   "obs": 267431537,
-   "place": "Casuraina Coastal Reserve, Tiwi, NT, AU",
-   "date": "2025-03-29"
   }
  ],
  "wiki": null,

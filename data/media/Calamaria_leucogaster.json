@@ -1,14 +1,22 @@
 {
  "sci": "Calamaria leucogaster",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 96414,
   "name": "Calamaria leucogaster",
-  "observations": 10,
+  "observations": 11,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Calamaria_leucogaster",
   "common": "Ampat Lawang Dwarf Snake"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769107634/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Junyoung Lee, some rights reserved (CC BY-NC)",
+   "obs": 417532359,
+   "place": "Sabah, MY",
+   "date": "2023-12-28"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254007787/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,14 +32,6 @@
    "obs": 347482657,
    "place": "Kabupaten Deli Serdang, North Sumatra, ID",
    "date": "2026-04-05"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/146744654/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Shivaram Rasu, some rights reserved (CC BY-NC)",
-   "obs": 88901579,
-   "place": "Kubah National Park",
-   "date": "2019-12-23"
   }
  ],
  "wiki": {
@@ -48,12 +48,5 @@
    }
   ]
  },
- "curated": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/146744654/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Shivaram Rasu, some rights reserved (CC BY-NC), uploaded by Shivaram Rasu",
-   "photo": 146744654
-  }
- ]
+ "curated": []
 }

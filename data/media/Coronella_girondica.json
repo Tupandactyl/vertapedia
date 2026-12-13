@@ -1,10 +1,10 @@
 {
  "sci": "Coronella girondica",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 26888,
   "name": "Coronella girondica",
-  "observations": 3135,
+  "observations": 3222,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Coronella_girondica",
   "common": "Southern Smooth Snake"
  },
@@ -26,6 +26,38 @@
    "date": "2015-04-21"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/107101072/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Karim Haddad, some rights reserved (CC BY)",
+   "obs": 66436823,
+   "place": "Algeria",
+   "date": "2018-06-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768510891/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) eduardmarques, some rights reserved (CC BY-NC)",
+   "obs": 417224246,
+   "place": "Garriguella, Girona, Espanya",
+   "date": "2026-11-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/199274714/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Matras, some rights reserved (CC BY-NC)",
+   "obs": 117968266,
+   "place": "24210 La Bachellerie, France",
+   "date": "2022-05-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/375214074/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) pierpaolo_pessano, some rights reserved (CC BY-NC)",
+   "obs": 212318456,
+   "place": "Finale Ligure, Liguria, IT",
+   "date": "2024-04-14"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/507359984/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Loïc Chalmandrier, some rights reserved (CC BY)",
@@ -40,38 +72,6 @@
    "obs": 184087971,
    "place": "2755 Alcabideche, Portugal",
    "date": "2022-11-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/107101072/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Karim Haddad, some rights reserved (CC BY)",
-   "obs": 66436823,
-   "place": "Djimla, Algérie",
-   "date": "2018-06-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/516031382/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) hacklemesh, some rights reserved (CC BY-NC)",
-   "obs": 287007812,
-   "place": "Gibraltar Nature Reserve, Gibraltar",
-   "date": "2025-06-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8005796/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) franciscodocampo, some rights reserved (CC BY)",
-   "obs": 6350127,
-   "place": "Teis, Vigo, Pontevedra, España",
-   "date": "2016-10-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605364621/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Lucas Benaiche, some rights reserved (CC BY-SA)",
-   "obs": 333443594,
-   "place": "2710 Sintra, Portugal",
-   "date": "2024-02-28"
   }
  ],
  "wiki": {
@@ -119,10 +119,10 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/307480848/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jean Nicolas, some rights reserved (CC BY-NC), uploaded by Jean Nicolas",
-   "photo": 307480848
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/352277391/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Álvaro Alemany, some rights reserved (CC BY-NC-SA), uploaded by Álvaro Alemany",
+   "photo": 352277391
   },
   {
    "url": "https://static.inaturalist.org/photos/1396840/{size}.jpg",
@@ -131,10 +131,10 @@
    "photo": 1396840
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/352277391/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Álvaro Alemany, some rights reserved (CC BY-NC-SA), uploaded by Álvaro Alemany",
-   "photo": 352277391
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/307480848/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jean Nicolas, some rights reserved (CC BY-NC), uploaded by Jean Nicolas",
+   "photo": 307480848
   }
  ]
 }

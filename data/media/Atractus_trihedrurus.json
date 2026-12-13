@@ -1,14 +1,22 @@
 {
  "sci": "Atractus trihedrurus",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 27799,
   "name": "Atractus trihedrurus",
-  "observations": 15,
+  "observations": 16,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Atractus_trihedrurus",
   "common": "Southern Ground Snake"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1253125/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jo Bernardes, some rights reserved (CC BY-NC)",
+   "obs": 1020119,
+   "place": "Juquitiba - São Paulo",
+   "date": "2014-10-12"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/352059900/{size}.jpeg",
    "license": "cc-by-nc",
@@ -16,6 +24,14 @@
    "obs": 199619683,
    "place": "Itatuba, São Lourenço da Serra - SP, 06890-000, Brasil",
    "date": "2024-02-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764505586/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 415204165,
+   "place": "Turvinho, São Miguel Arcanjo - SP, 18230-000, Brasil",
+   "date": "2026-11-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/453845432/{size}.jpeg",
@@ -56,28 +72,12 @@
    "obs": 1020381,
    "place": "Juquitiba - São Paulo",
    "date": "2013-12-17"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/651598007/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) LeonardoMarquesBrondani, some rights reserved (CC BY-NC)",
-   "obs": 357267756,
-   "place": "Quatro Barras, PR, Brasil",
-   "date": "2026-05-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/186878815/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Karina Avila, some rights reserved (CC BY-NC)",
-   "obs": 110749082,
-   "place": "Parque Estadual Carlos Botelho",
-   "date": "2018-11-25"
   }
  ],
  "wiki": {
   "title": "Atractus trihedrurus",
   "url": "https://en.wikipedia.org/wiki/Atractus_trihedrurus",
-  "revision": 1330220371,
+  "revision": 1385846899,
   "sections": [
    {
     "h": null,

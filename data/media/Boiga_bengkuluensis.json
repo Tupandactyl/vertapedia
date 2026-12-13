@@ -1,10 +1,10 @@
 {
  "sci": "Boiga bengkuluensis",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 95861,
   "name": "Boiga bengkuluensis",
-  "observations": 151,
+  "observations": 162,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Boiga_bengkuluensis",
   "common": "Green-headed Cat Snake"
  },
@@ -27,8 +27,8 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/394486537/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) lunarjade, some rights reserved (CC BY-NC)",
+   "license": "cc-by",
+   "attribution": "(c) lunarjade, some rights reserved (CC BY)",
    "obs": 222685230,
    "place": "Malaysia",
    "date": "2024-05-26"
@@ -42,14 +42,6 @@
    "date": "2025-10-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341869085/{size}.jpeg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Chris Oldnall, some rights reserved (CC BY-SA)",
-   "obs": 194481827,
-   "place": "PR36+JGM, Khao Pu, Si Banphot District, Phatthalung 93190, Thailand",
-   "date": "2023-12-21"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/636400172/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Katarina Wilson, some rights reserved (CC BY-NC)",
@@ -58,20 +50,28 @@
    "date": "2026-04-08"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767524067/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) rachcmy, some rights reserved (CC BY-NC)",
+   "obs": 416731658,
+   "place": "Bukit Fraser, 49000 Bukit Fraser, Pahang, Malaysia",
+   "date": "2026-08-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341869085/{size}.jpeg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Chris Oldnall, some rights reserved (CC BY-SA)",
+   "obs": 194481827,
+   "place": "PR36+JGM, Khao Pu, Si Banphot District, Phatthalung 93190, Thailand",
+   "date": "2023-12-21"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347089014/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) muangpaisuetrong, some rights reserved (CC BY-NC)",
    "obs": 197114942,
    "place": "Thailand",
    "date": "2024-01-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/713177585/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Shaway Liu, some rights reserved (CC BY-NC)",
-   "obs": 389353354,
-   "place": null,
-   "date": "2026-02-02"
   }
  ],
  "wiki": {

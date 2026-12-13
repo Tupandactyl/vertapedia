@@ -1,14 +1,22 @@
 {
  "sci": "Amnisiophis amoenus",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 1439526,
   "name": "Amnisiophis amoenus",
-  "observations": 11,
+  "observations": 14,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Amnisiophis",
   "common": null
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/758232270/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ivan Sazima, some rights reserved (CC BY-NC)",
+   "obs": 412106318,
+   "place": "Parque Estadual Serra do Mar - Núcleo Caraguatatuba - R. Horto Florestal, 1200 - Rio do Ouro, Caraguatatuba - SP, 11675-730, Brazil",
+   "date": "1991-01-09"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247415491/{size}.jpeg",
    "license": "cc-by-nc",
@@ -16,6 +24,14 @@
    "obs": 144183339,
    "place": "Santa Bárbara do Monte Verde, MG, Brasil",
    "date": "2022-12-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766684257/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) lucasvasconcellos, some rights reserved (CC BY-NC)",
+   "obs": 416311110,
+   "place": "Lumiar, Nova Friburgo - RJ, Brasil",
+   "date": "2026-11-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/682255495/{size}.jpg",
@@ -79,5 +95,12 @@
    }
   ]
  },
- "curated": []
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/758232270/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ivan Sazima, alguns direitos reservados (CC BY-NC), carregado por Ivan Sazima",
+   "photo": 758232270
+  }
+ ]
 }

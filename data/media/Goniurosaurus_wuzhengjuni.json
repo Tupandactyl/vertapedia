@@ -1,57 +1,84 @@
 {
  "sci": "Goniurosaurus wuzhengjuni",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 1701567,
   "name": "Goniurosaurus wuzhengjuni",
-  "observations": 1,
-  "wikipedia_url": null,
+  "observations": 5,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Goniurosaurus_wuzhengjuni",
   "common": "Wu’s Cave Gecko"
  },
- "photos": [],
- "wiki": null,
- "curated": [],
- "commons": [
+ "photos": [
   {
-   "src": "commons",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Goniurosaurus_wuzhengjuni_female_1.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Goniurosaurus_wuzhengjuni_female_1.jpg",
-   "license": "CC BY 4.0",
-   "artist": "Zening Chen and Hanzhang Cai",
-   "title": "Goniurosaurus wuzhengjuni female 1.jpg"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/763183794/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Haocong_Cat, some rights reserved (CC BY)",
+   "obs": 414557204,
+   "place": "中国广西壮族自治区桂林市永福县",
+   "date": "2026-10-02"
   },
   {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Goniurosaurus_wuzhengjuni_female_2.jpg/960px-Goniurosaurus_wuzhengjuni_female_2.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Goniurosaurus_wuzhengjuni_female_2.jpg",
-   "license": "CC BY 4.0",
-   "artist": "Zening Chen and Hanzhang Cai",
-   "title": "Goniurosaurus wuzhengjuni female 2.jpg"
-  },
-  {
-   "src": "commons",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Goniurosaurus_wuzhengjuni_female_3.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Goniurosaurus_wuzhengjuni_female_3.jpg",
-   "license": "CC BY 4.0",
-   "artist": "Zening Chen and Hanzhang Cai",
-   "title": "Goniurosaurus wuzhengjuni female 3.jpg"
-  },
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Goniurosaurus_wuzhengjuni_male.jpg/960px-Goniurosaurus_wuzhengjuni_male.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Goniurosaurus_wuzhengjuni_male.jpg",
-   "license": "CC BY 4.0",
-   "artist": "Zening Chen and Hanzhang Cai",
-   "title": "Goniurosaurus wuzhengjuni male.jpg"
-  },
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Goniurosaurus_wuzhengjuni.jpg/960px-Goniurosaurus_wuzhengjuni.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Goniurosaurus_wuzhengjuni.jpg",
-   "license": "CC BY 4.0",
-   "artist": "Zening Chen and Hanzhang Cai",
-   "title": "Goniurosaurus wuzhengjuni.jpg"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/763183410/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Haocong_Cat, some rights reserved (CC BY)",
+   "obs": 414557195,
+   "place": "中国广西壮族自治区柳州市鹿寨县",
+   "date": "2026-10-02"
   }
  ],
- "commons_checked": "2026-11-16"
+ "wiki": {
+  "title": "Goniurosaurus wuzhengjuni",
+  "url": "https://en.wikipedia.org/wiki/Goniurosaurus_wuzhengjuni",
+  "revision": 1348268658,
+  "sections": [
+   {
+    "h": null,
+    "level": 1,
+    "paras": [
+     "Goniurosaurus wuzhengjuni is a species of gecko that belongs to the family Eublepharidae (eyelid geckos). It is native to the Guangxi province of China."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "The dorsal regions of the head and body are grayish-white. The limbs are of similar color but densely covered in irregular black blotches."
+    ]
+   },
+   {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
+     "It belongs to the suborder Gekkota and more specifically a member of the family Eublepharidae, also known as the eyelid geckos. Phylogenetic analyses of this species show that it is part of the a G. luii species group with species G. araneus being the sister species."
+    ]
+   },
+   {
+    "h": "Discovery",
+    "level": 2,
+    "paras": [
+     "The species was described on 2026 with the holotype being GXNU 2025101603, an adult male. They were collected at 25.0636°N, 109.7391°E which is located in the Baishou Nature Reserve in Yongfu County of the Guangxi Zhuang Autonomous Region, China. Also collected were three adult female paratypes."
+    ]
+   }
+  ]
+ },
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/763183437/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Haocong_Cat, some rights reserved (CC BY), uploaded by Haocong_Cat",
+   "photo": 763183437
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/763183546/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Haocong_Cat, some rights reserved (CC BY), uploaded by Haocong_Cat",
+   "photo": 763183546
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/763183743/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Haocong_Cat, some rights reserved (CC BY), uploaded by Haocong_Cat",
+   "photo": 763183743
+  }
+ ]
 }

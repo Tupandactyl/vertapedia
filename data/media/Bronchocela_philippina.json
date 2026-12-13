@@ -1,16 +1,86 @@
 {
  "sci": "Bronchocela philippina",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 1715018,
   "name": "Bronchocela philippina",
-  "observations": 0,
+  "observations": 51,
   "wikipedia_url": null,
   "common": "Philippine Bloodsucker"
  },
- "photos": [],
+ "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15170610/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gerson Kim Penetrante, some rights reserved (CC BY-NC)",
+   "obs": 10827220,
+   "place": "Silago, Southern Leyte, Philippines",
+   "date": "2018-02-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13306925/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Forest Botial-Jarvis, some rights reserved (CC BY)",
+   "obs": 9726783,
+   "place": "Davao City, Davao del Sur, Philippines",
+   "date": "2017-06-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/728321739/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) The Green Iguana, some rights reserved (CC BY-NC)",
+   "obs": 397115728,
+   "place": "FP6P+6MH, Hindang, Leyte, Philippines",
+   "date": "2026-09-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/227860479/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Larry Chen, some rights reserved (CC BY-NC)",
+   "obs": 133744050,
+   "place": "Camiguin Island, Mambajao, Camiguin, PH",
+   "date": "2022-09-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/292479536/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) guydutson, some rights reserved (CC BY-NC)",
+   "obs": 168743331,
+   "place": "Paranas, Samar, Philippines",
+   "date": "2023-05-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/382463795/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) kevinpearce, some rights reserved (CC BY-NC)",
+   "obs": 216266544,
+   "place": "Zamboanga, Philippines",
+   "date": "2023-11-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20492774/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Forest Botial-Jarvis, some rights reserved (CC BY)",
+   "obs": 13879189,
+   "place": "Kuden, Sultan Kudarat, Philippines",
+   "date": "2018-05-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469911612/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) jet, some rights reserved (CC BY-NC)",
+   "obs": 261552141,
+   "place": "Buhangin, Davao City, Davao del Sur, Philippines",
+   "date": "2025-02-09"
+  }
+ ],
  "wiki": null,
- "curated": [],
- "commons": [],
- "commons_checked": "2026-11-16"
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/291971425/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Kai Squires, some rights reserved (CC BY), uploaded by Kai Squires",
+   "photo": 291971425
+  }
+ ]
 }

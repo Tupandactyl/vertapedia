@@ -1,10 +1,10 @@
 {
  "sci": "Elaphe quatuorlineata",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 30237,
   "name": "Elaphe quatuorlineata",
-  "observations": 1691,
+  "observations": 1706,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Four-lined_snake",
   "common": "Four-lined Snake"
  },
@@ -50,14 +50,6 @@
    "date": "2020-06-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/555073340/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Roberto Sindaco, some rights reserved (CC BY-NC-SA)",
-   "obs": 307715221,
-   "place": "Italy",
-   "date": "2011-06-20"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/651979869/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Ivo Radetić, some rights reserved (CC BY-NC)",
@@ -66,12 +58,20 @@
    "date": "2026-05-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/628976945/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/555073340/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Roberto Sindaco, some rights reserved (CC BY-NC-SA)",
+   "obs": 307715221,
+   "place": "Italy",
+   "date": "2011-06-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/658995589/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Gergely Buday, some rights reserved (CC BY-NC)",
-   "obs": 345157836,
-   "place": "Oštrobradić, Croatia",
-   "date": "2025-06-08"
+   "attribution": "(c) cjs1990, some rights reserved (CC BY-NC)",
+   "obs": 361105849,
+   "place": "Peloponnese, Western Greece and the Ionian Islands, GR",
+   "date": "2026-05-12"
   }
  ],
  "wiki": {

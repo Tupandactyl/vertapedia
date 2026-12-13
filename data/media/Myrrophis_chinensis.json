@@ -1,10 +1,10 @@
 {
  "sci": "Myrrophis chinensis",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 318724,
   "name": "Myrrophis chinensis",
-  "observations": 313,
+  "observations": 325,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Chinese_water_snake",
   "common": "Chinese Water Snake"
  },
@@ -18,12 +18,28 @@
    "date": "2020-04-18"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/730136361/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) 新北市生態服務給付(上傳), some rights reserved (CC BY-NC)",
+   "obs": 398044643,
+   "place": "New Taipei, TW-NT-TP, TW",
+   "date": "2026-08-22"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/128025638/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Edward, some rights reserved (CC BY-NC)",
    "obs": 78244155,
    "place": "大嶼山, 新界, HK",
    "date": "2018-11-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/743030449/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) 新北市生態服務給付(上傳), some rights reserved (CC BY-NC)",
+   "obs": 404597188,
+   "place": "Taiwan",
+   "date": "2026-09-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345716897/{size}.jpg",
@@ -34,28 +50,12 @@
    "date": "2023-11-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/590352909/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) 新北市生態服務給付(上傳), some rights reserved (CC BY-NC)",
-   "obs": 326003995,
-   "place": "Taiwan",
-   "date": "2025-10-29"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/318831215/{size}.jpg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) 渔喵, some rights reserved (CC BY-NC-SA)",
    "obs": 182820109,
    "place": "中国福建省厦门市湖里区",
    "date": "2023-09-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/582788599/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) 新北市生態服務給付(上傳), some rights reserved (CC BY-NC)",
-   "obs": 322183877,
-   "place": "Taiwan",
-   "date": "2025-09-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/658564919/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Chinese water snake",
   "url": "https://en.wikipedia.org/wiki/Chinese_water_snake",
-  "revision": 1335890224,
+  "revision": 1390342807,
   "sections": [
    {
     "h": null,

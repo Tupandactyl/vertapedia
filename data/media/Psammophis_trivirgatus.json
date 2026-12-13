@@ -1,10 +1,10 @@
 {
  "sci": "Psammophis trivirgatus",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
-  "id": 28972,
-  "name": "Psammophis punctulatus trivirgatus",
-  "observations": 6,
+  "id": 1719136,
+  "name": "Psammophis trivirgatus",
+  "observations": 54,
   "wikipedia_url": null,
   "common": null
  },
@@ -18,43 +18,75 @@
    "date": "2020-01-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/81925572/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/567744865/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) mwct, some rights reserved (CC BY-NC)",
-   "obs": 51558639,
-   "place": "Loitokitok, Kenya",
-   "date": "2020-06-19"
+   "attribution": "(c) mylesawayfromthefield, some rights reserved (CC BY-NC)",
+   "obs": 314336081,
+   "place": "Rukinga Wildlife Sactuary",
+   "date": "2025-07-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/37362652/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) nelson_crocuta, some rights reserved (CC BY-NC)",
-   "obs": 24159937,
-   "place": "Isiolo County, Kenya",
-   "date": "2017-11-15"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/74927848/{size}.jpeg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Thomas Becker, some rights reserved (CC BY-NC-SA)",
+   "obs": 47243996,
+   "place": "Lake Chala, Tansania",
+   "date": "2020-05-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/37362665/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/34656519/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) nelson_crocuta, some rights reserved (CC BY-NC)",
-   "obs": 24159939,
-   "place": "Isiolo County, Kenya",
-   "date": "2017-11-15"
+   "attribution": "(c) Lorenzo Vinciguerra, some rights reserved (CC BY-NC)",
+   "obs": 22376556,
+   "place": "Monduli, Tansania",
+   "date": "2002-11-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/745013174/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) andrecora_wildlife, some rights reserved (CC BY-NC)",
+   "obs": 405591133,
+   "place": "Samburu County, Quênia",
+   "date": "2022-08-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/119988984/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Wyclife Agumba Oluoch, some rights reserved (CC BY-NC)",
+   "obs": 73491852,
+   "place": "Lomeyan, Kenya",
+   "date": "2021-04-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/231476155/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Don Roberson, some rights reserved (CC BY-NC)",
+   "obs": 135695472,
+   "place": "Baringo Lodge, Lake Baringo, Kenya",
+   "date": "1981-11-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/628507620/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) wicus leeuwner, some rights reserved (CC BY-NC)",
+   "obs": 344924981,
+   "place": "Waso, Kenya",
+   "date": "2026-02-06"
   }
  ],
  "wiki": null,
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59496529/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) michelemenegon, some rights reserved (CC BY-NC), uploaded by michelemenegon",
-   "photo": 59496529
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/37362665/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) nelson_crocuta, some rights reserved (CC BY-NC), uploaded by nelson_crocuta",
    "photo": 37362665
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59496529/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) michelemenegon, some rights reserved (CC BY-NC), uploaded by michelemenegon",
+   "photo": 59496529
   }
  ]
 }

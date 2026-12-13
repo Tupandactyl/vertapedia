@@ -1,10 +1,10 @@
 {
  "sci": "Achalinus spinalis",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 27581,
   "name": "Achalinus spinalis",
-  "observations": 126,
+  "observations": 130,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Achalinus_spinalis",
   "common": "Peters' Odd-scaled Snake"
  },
@@ -50,20 +50,12 @@
    "date": "2023-06-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/393596171/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/220008953/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) kylejohnston, some rights reserved (CC BY-NC)",
-   "obs": 222208089,
-   "place": "THE HAKONE OPEN-AIR MUSEUM, Hakone, Kanagawa, JP",
-   "date": "2024-06-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/127268543/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) ong-siau-kun, some rights reserved (CC BY-NC)",
-   "obs": 77802023,
-   "place": "China",
-   "date": "2021-05-03"
+   "attribution": "(c) 通通, some rights reserved (CC BY-NC)",
+   "obs": 129462340,
+   "place": "中国湖北省神农架林区",
+   "date": "2022-07-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/671528997/{size}.jpg",
@@ -72,6 +64,14 @@
    "obs": 367703340,
    "place": "Fuji-Hakone-Izu National Park, Fujikawaguchiko, Yamanashi, JP",
    "date": "2026-05-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/127268543/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) ong-siau-kun, some rights reserved (CC BY-NC)",
+   "obs": 77802023,
+   "place": "China",
+   "date": "2021-05-03"
   }
  ],
  "wiki": {
@@ -89,5 +89,12 @@
    }
   ]
  },
- "curated": []
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/674993523/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Leo Deighton, some rights reserved (CC BY-NC), uploaded by Leo Deighton",
+   "photo": 674993523
+  }
+ ]
 }

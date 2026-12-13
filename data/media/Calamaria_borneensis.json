@@ -1,10 +1,10 @@
 {
  "sci": "Calamaria borneensis",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 27533,
   "name": "Calamaria borneensis",
-  "observations": 24,
+  "observations": 23,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Calamaria_borneensis",
   "common": "Bornean Reed Snake"
  },
@@ -42,22 +42,6 @@
    "date": "2023-06-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/615666059/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Bob Zakaria, some rights reserved (CC BY-NC)",
-   "obs": 338528709,
-   "place": "Sarawak, MY",
-   "date": "2026-02-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/713600196/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Dhivvian Tharmasegaran, some rights reserved (CC BY-NC)",
-   "obs": 389568491,
-   "place": "Kota Kinabalu District, Sabah, Malaysia",
-   "date": "2025-03-04"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172478232/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Mohamad Jakaria, some rights reserved (CC BY-NC)",
@@ -72,6 +56,22 @@
    "obs": 285009369,
    "place": "Marudi, Sarawak, Malaysia",
    "date": "2025-05-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/615666059/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Bob Zakaria, some rights reserved (CC BY-NC)",
+   "obs": 338528709,
+   "place": "Sarawak, MY",
+   "date": "2026-02-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/713600196/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dhivvian Tharmasegaran, some rights reserved (CC BY-NC)",
+   "obs": 389568491,
+   "place": "Kota Kinabalu District, Sabah, Malaysia",
+   "date": "2025-03-04"
   }
  ],
  "wiki": {

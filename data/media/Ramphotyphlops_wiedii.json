@@ -1,14 +1,22 @@
 {
  "sci": "Ramphotyphlops wiedii",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 539304,
   "name": "Anilios wiedii",
-  "observations": 31,
+  "observations": 35,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Brown-snouted_blind_snake",
   "common": "Brown-snouted Blind Snake"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/122494211/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Kent Warner, some rights reserved (CC BY-NC)",
+   "obs": 74911281,
+   "place": "Elsmore NSW 2360, Australia",
+   "date": "2021-04-22"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249829772/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,14 +32,6 @@
    "obs": 325631613,
    "place": "Nandewar St, Narrabri, NSW, AU",
    "date": "2025-11-09"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/122494211/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Kent Warner, some rights reserved (CC BY-NC)",
-   "obs": 74911281,
-   "place": "Elsmore NSW 2360, Australia",
-   "date": "2021-04-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/227249161/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Brown-snouted blind snake",
   "url": "https://en.wikipedia.org/wiki/Brown-snouted_blind_snake",
-  "revision": 1355036604,
+  "revision": 1389791706,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Gonyosoma oxycephalum",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 29992,
   "name": "Gonyosoma oxycephalum",
-  "observations": 1153,
+  "observations": 1197,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Gonyosoma_oxycephalum",
   "common": "Red-tailed Green Ratsnake"
  },
@@ -26,6 +26,14 @@
    "date": "2020-01-29"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617264026/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Edgar Clavero, some rights reserved (CC BY)",
+   "obs": 339327743,
+   "place": "Krabi, TH",
+   "date": "2025-11-15"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/19643161/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) James Maughn, some rights reserved (CC BY-NC)",
@@ -34,12 +42,12 @@
    "date": "2018-06-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617264026/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Edgar Clavero, some rights reserved (CC BY)",
-   "obs": 339327743,
-   "place": "Krabi, TH",
-   "date": "2025-11-15"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/85471457/{size}.jpeg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Rohit Chakravarty, some rights reserved (CC BY-NC-SA)",
+   "obs": 53731591,
+   "place": "Swaraj Dweep, Andaman and Nicobar Islands 744211",
+   "date": "2013-11-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/18106309/{size}.jpg",
@@ -62,14 +70,6 @@
    "license": "cc-by-nc",
    "attribution": "(c) Phakawat Kittikhunodom, some rights reserved (CC BY-NC)",
    "obs": 217458170,
-   "place": "ตำบล ทับไทร อำเภอโป่งน้ำร้อน จันทบุรี ประเทศไทย",
-   "date": "2024-05-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/385437434/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Phakawat Kittikhunodom, some rights reserved (CC BY-NC)",
-   "obs": 217846278,
    "place": "ตำบล ทับไทร อำเภอโป่งน้ำร้อน จันทบุรี ประเทศไทย",
    "date": "2024-05-20"
   }
@@ -152,8 +152,8 @@
  "curated": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472815371/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Lawrence Hylton, some rights reserved (CC BY), uploaded by Lawrence Hylton",
+   "license": "cc-by-nc",
+   "attribution": "(c) Lawrence Hylton, some rights reserved (CC BY-NC), uploaded by Lawrence Hylton",
    "photo": 472815371
   },
   {

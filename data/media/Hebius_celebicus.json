@@ -1,14 +1,23 @@
 {
  "sci": "Hebius celebicus",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 539772,
   "name": "Hebius celebicus",
-  "observations": 0,
+  "observations": 1,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Hebius_celebicus",
   "common": "Sulawesi Keelback"
  },
- "photos": [],
+ "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768891774/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Najla Maiza Ahmad, some rights reserved (CC BY-NC)",
+   "obs": 417413912,
+   "place": "4Q4X+RJ, Kanuna, Kinovaro, Sigi Regency, Central Sulawesi 94227, Indonesia",
+   "date": "2026-11-28"
+  }
+ ],
  "wiki": {
   "title": "Hebius celebicus",
   "url": "https://en.wikipedia.org/wiki/Hebius_celebicus",
@@ -23,7 +32,14 @@
    }
   ]
  },
- "curated": [],
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768891774/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Najla Maiza Ahmad, some rights reserved (CC BY-NC), uploaded by Najla Maiza Ahmad",
+   "photo": 768891774
+  }
+ ],
  "commons": [],
  "commons_checked": "2026-11-16"
 }

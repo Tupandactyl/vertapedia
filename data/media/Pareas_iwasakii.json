@@ -1,10 +1,10 @@
 {
  "sci": "Pareas iwasakii",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 29139,
   "name": "Pareas iwasakii",
-  "observations": 8,
+  "observations": 9,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Iwasaki's_snail-eater",
   "common": "Iwasaki's Snail-eater"
  },
@@ -24,6 +24,14 @@
    "obs": 169220795,
    "place": "Okinawa, JP",
    "date": "2023-06-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772324706/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) sazanami, some rights reserved (CC BY-NC)",
+   "obs": 419117234,
+   "place": "日本、〒907-0004 沖縄県石垣市登野城２３８９−５２４",
+   "date": "2026-06-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/520624536/{size}.jpg",
@@ -104,7 +112,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/293354113/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) orthoptera-jp, いくつかの権利を保有 (CC BY-NC), orthoptera-jp によって投稿されました",
+   "attribution": "(c) orthoptera-jp, some rights reserved (CC BY-NC), uploaded by orthoptera-jp",
    "photo": 293354113
   }
  ]

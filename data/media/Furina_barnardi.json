@@ -1,14 +1,22 @@
 {
  "sci": "Furina barnardi",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 35251,
   "name": "Furina barnardi",
-  "observations": 27,
+  "observations": 29,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Yellow-naped_snake",
   "common": "Yellow-naped Snake"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/630842921/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) cwiley, some rights reserved (CC BY-NC)",
+   "obs": 346103734,
+   "place": "Elgin Rd, Frankfield, QLD, AU",
+   "date": "2026-03-23"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/195189359/{size}.jpeg",
    "license": "cc-by-nc",
@@ -24,14 +32,6 @@
    "obs": 186825037,
    "place": "Dalrymple, AU-QL, AU",
    "date": "2023-10-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/630842921/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) cwiley, some rights reserved (CC BY-NC)",
-   "obs": 346103734,
-   "place": "Elgin Rd, Frankfield, QLD, AU",
-   "date": "2026-03-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624916889/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Yellow-naped snake",
   "url": "https://en.wikipedia.org/wiki/Yellow-naped_snake",
-  "revision": 1355109473,
+  "revision": 1390786255,
   "sections": [
    {
     "h": null,

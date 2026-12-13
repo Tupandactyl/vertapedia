@@ -1,10 +1,10 @@
 {
  "sci": "Chironius fuscus",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 27236,
   "name": "Chironius fuscus",
-  "observations": 936,
+  "observations": 978,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Brown_sipo",
   "common": "Brown Sipo"
  },
@@ -42,12 +42,12 @@
    "date": "2022-04-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/439223340/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/471792182/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Lucas Coral, some rights reserved (CC BY-NC)",
-   "obs": 246073505,
-   "place": "Vila Muriqui, Mangaratiba - RJ, Brasil",
-   "date": "2024-10-06"
+   "attribution": "(c) Gabriel Silva Guimarães, some rights reserved (CC BY-NC)",
+   "obs": 262701345,
+   "place": "Unidade Regional de Governo Centro - URG I, Nova Iguaçu - RJ, Brasil",
+   "date": "2025-02-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/428729450/{size}.jpeg",
@@ -58,12 +58,12 @@
    "date": "2024-09-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/471792182/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/439223340/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Gabriel Silva Guimarães, some rights reserved (CC BY-NC)",
-   "obs": 262701345,
-   "place": "Unidade Regional de Governo Centro - URG I, Nova Iguaçu - RJ, Brasil",
-   "date": "2025-02-21"
+   "attribution": "(c) Lucas Coral, some rights reserved (CC BY-NC)",
+   "obs": 246073505,
+   "place": "Vila Muriqui, Mangaratiba - RJ, Brasil",
+   "date": "2024-10-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/610834358/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Brown sipo",
   "url": "https://en.wikipedia.org/wiki/Brown_sipo",
-  "revision": 1355353790,
+  "revision": 1387339005,
   "sections": [
    {
     "h": null,
@@ -97,6 +97,12 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/741886978/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) henio, some rights reserved (CC BY-NC), uploaded by henio",
+   "photo": 741886978
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177693343/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Marco Aurelio de Sena, some rights reserved (CC BY-NC), uploaded by Marco Aurelio de Sena",
@@ -107,12 +113,6 @@
    "license": "cc-by-nc",
    "attribution": "(c) Tjalle Boorsma, some rights reserved (CC BY-NC), uploaded by Tjalle Boorsma",
    "photo": 110307019
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67132244/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Mario Humberto Yánez-Muñoz, some rights reserved (CC BY-NC), uploaded by Mario Humberto Yánez-Muñoz",
-   "photo": 67132244
   }
  ]
 }

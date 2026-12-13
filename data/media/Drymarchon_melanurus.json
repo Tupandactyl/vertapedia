@@ -1,10 +1,10 @@
 {
  "sci": "Drymarchon melanurus",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 73766,
   "name": "Drymarchon melanurus",
-  "observations": 4247,
+  "observations": 4366,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Middle_American_indigo_snake",
   "common": "Central American Indigo Snake"
  },
@@ -34,6 +34,22 @@
    "date": "2017-11-18"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598621992/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dan Hayes, some rights reserved (CC BY-NC)",
+   "obs": 330156324,
+   "place": "Texas, US",
+   "date": "2025-11-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/48919539/{size}.jpeg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Michelle Monge-Velazquez, some rights reserved (CC BY-NC-SA)",
+   "obs": 31265522,
+   "place": "Provincia de Guanacaste, Costa Rica",
+   "date": "2019-08-21"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/136826587/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Daniel García, some rights reserved (CC BY-NC)",
@@ -50,69 +66,53 @@
    "date": "2018-05-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/48919539/{size}.jpeg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Michelle Monge-Velazquez, some rights reserved (CC BY-NC-SA)",
-   "obs": 31265522,
-   "place": "Provincia de Guanacaste, Costa Rica",
-   "date": "2019-08-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598621992/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27942045/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Dan Hayes, some rights reserved (CC BY-NC)",
-   "obs": 330156324,
-   "place": "Texas, US",
-   "date": "2025-11-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/596564657/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Mauricio L, some rights reserved (CC BY-NC)",
-   "obs": 329139539,
-   "place": "Vallecillo, N.L., MX",
-   "date": "2025-11-29"
+   "attribution": "(c) o3javo, some rights reserved (CC BY-NC)",
+   "obs": 18289392,
+   "place": "Gómez Farías, MX-TM, MX",
+   "date": "2017-10-15"
   }
  ],
  "wiki": {
   "title": "Middle American indigo snake",
   "url": "https://en.wikipedia.org/wiki/Middle_American_indigo_snake",
-  "revision": 1354659084,
+  "revision": 1385847075,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The Middle American indigo snake (Drymarchon melanurus), also known commonly as the blacktail cribo, is a species of large, nonvenomous, snake in the family Colubridae. The species is native to the southwestern United States, Mexico, Central America, and northern South America. In addition to the nominate subspecies, it has four other recognized subspecies, including D. m. erebennus, commonly known as the Texas indigo snake."
+     "The Middle American indigo snake (Drymarchon melanurus), also known commonly as the blacktail cribo, is a species of large, nonvenomous snake in the family Colubridae. The species is native to the Southwestern United States, Mexico, Central America, and northern South America. In addition to the nominate subspecies, it has four other recognized subspecies, including D. m. erebennus, commonly known as the Texas indigo snake."
     ]
    },
    {
     "h": "Description",
     "level": 2,
     "paras": [
-     "D. melanurus is a large species that can grow to a total length (including tail) of 1.80 m (6 ft) to over 2.40 m (8 ft). This species has predominantly olive-brown glossy dorsal scales evolving to black at the tail. The underside is a lighter olive-yellow, olive-tan color.",
-     "D. melanurus has distinctive dark markings round the eyes, a vertical dark slash just behind the jaw. and a heavy diagonal dark slash on both sides of the neck.",
-     "The subspecies D. m. erebennus is predominantly solid black, though there can be lighter shaded variations."
+     "D. melanurus is a large species that can grow to a total length (including tail) from 1.80 m (6 ft) to over 2.40 m (8 ft). This species has predominantly olive-brown, glossy dorsal scales changing to black at the tail. The underside is a lighter olive-yellow to olive-tan color.",
+     "D. melanurus has distinctive dark markings around the eyes, with a vertical dark slash just behind the jaw and a heavy diagonal dark slash on both sides of the neck.",
+     "The subspecies D. m. erebennus is predominantly solid black, though lighter-shaded variations occur."
     ]
    },
    {
     "h": "Geographic range and habitat",
     "level": 2,
     "paras": [
-     "The geographic range of D. melanurus extends from southern Texas southwards through the Gulf Coast of Mexico, the Yucatán Peninsula, Guatemala and Belize. On the Pacific coast, its range extends from Sinaloa in Mexico, southward to Guatemala, as far south as Colombia, Venezuela and Ecuador. Its elevational distribution goes from near sea level up to around 1,900 m asl (6,230 feet).",
-     "The subspecies D. m. erebennus is found in southern Texas and southwards into Mexico as far as Veracruz."
+     "The geographic range of D. melanurus extends from southern Texas southwards through the Gulf Coast of Mexico, the Yucatán Peninsula, Guatemala, and Belize. On the Pacific Coast, its range extends from Sinaloa in Mexico, southward to Guatemala, as far south as Colombia, Venezuela, and Ecuador. It is found at elevations from near sea level up to around 1,900 m (6,230 feet) above mean sea level.",
+     "The subspecies D. m. erebennus is found in South Texas and southwards into Mexico as far as Veracruz."
     ]
    },
    {
     "h": "Subspecies",
     "level": 2,
     "paras": [
-     "There are five subspecies of D. melanurus which are recognized as being valid, including the nominate subspecies.",
-     "Drymarchon melanurus erebennus  (Cope, 1860)",
-     "Drymarchon melanurus melanurus (A.M.C. Dumeril, Bibron & A.H.A. Dumeril, 1854)",
-     "Drymarchon melanurus orizabensis (Dugès, 1905)",
-     "Drymarchon melanurus rubidus H.M. Smith, 1941",
-     "Drymarchon melanurus unicolor H.M. Smith, 1941",
+     "Five subspecies of D. melanurus are recognized:",
+     "Drymarchon melanurus erebennus (Texas indigo snake) (Cope, 1860)",
+     "D. m. melanurus (black-tailed cribo) (A.M.C. Dumeril, Bibron & A.H.A. Dumeril, 1854)",
+     "D. m. orizabensis (Dugès, 1905)",
+     "D. m. rubidus (Mexican West Coast indigo) H.M. Smith, 1941",
+     "D. m. unicolor (unicolor cribo) H.M. Smith, 1941",
      "Nota bene: A trinomial authority in parentheses indicates that the subspecies was originally described in a genus other than Drymarchon."
     ]
    }
@@ -126,16 +126,16 @@
    "photo": 466293249
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769909000/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Yinan Li, some rights reserved (CC BY-NC), uploaded by Yinan Li",
+   "photo": 769909000
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/152033058/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) geomamba, some rights reserved (CC BY-NC)",
    "photo": 152033058
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114429898/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Rodrigo Arrazola, some rights reserved (CC BY-NC), uploaded by Rodrigo Arrazola",
-   "photo": 114429898
   }
  ]
 }

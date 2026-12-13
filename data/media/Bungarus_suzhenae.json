@@ -1,10 +1,10 @@
 {
  "sci": "Bungarus suzhenae",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 1250246,
   "name": "Bungarus suzhenae",
-  "observations": 24,
+  "observations": 28,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Bungarus_suzhenae",
   "common": "Suzhen’s Krait"
  },
@@ -50,28 +50,28 @@
    "date": "2024-03-16"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/754251606/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) 遊星, some rights reserved (CC BY-NC)",
+   "obs": 410142782,
+   "place": "Yunnan, CN",
+   "date": "2026-10-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/754250264/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) 遊星, some rights reserved (CC BY-NC)",
+   "obs": 410142131,
+   "place": "Yunnan, CN",
+   "date": "2026-10-02"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/671203409/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) haifeng Tang, some rights reserved (CC BY-NC)",
    "obs": 367536489,
    "place": "Yunnan, CN",
    "date": "2026-05-25"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/747377338/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) esoue, some rights reserved (CC BY-NC)",
-   "obs": 406759215,
-   "place": "China",
-   "date": "2026-10-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/558478903/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) lizhimin, some rights reserved (CC BY-NC)",
-   "obs": 309485681,
-   "place": "财富新城, 临沧市, 云南省, CN",
-   "date": "2025-06-28"
   }
  ],
  "wiki": {
@@ -117,18 +117,5 @@
    }
   ]
  },
- "curated": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/195269856/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) 通通, some rights reserved (CC BY-NC), uploaded by 通通",
-   "photo": 195269856
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/195430403/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) 通通, some rights reserved (CC BY-NC), uploaded by 通通",
-   "photo": 195430403
-  }
- ]
+ "curated": []
 }

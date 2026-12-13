@@ -1,10 +1,10 @@
 {
  "sci": "Crotaphopeltis hotamboeia",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 82808,
   "name": "Crotaphopeltis hotamboeia",
-  "observations": 2432,
+  "observations": 2556,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Crotaphopeltis_hotamboeia",
   "common": "Red-lipped Snake"
  },
@@ -12,7 +12,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253358937/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Bionerds, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Bionerds PTY Ltd, some rights reserved (CC BY-NC)",
    "obs": 147256970,
    "place": "Robertson, 6705, South Africa",
    "date": "2023-01-24"
@@ -50,14 +50,6 @@
    "date": "2023-05-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11632242/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Alex Rebelo, some rights reserved (CC BY-NC)",
-   "obs": 8681504,
-   "place": "Boiling Point, Mazeppa Bay, South Africa",
-   "date": "2017-10-06"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/454933298/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Luke Kemp, some rights reserved (CC BY-NC)",
@@ -66,12 +58,20 @@
    "date": "2020-10-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/499710938/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11632242/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Liam Botha, some rights reserved (CC BY-NC)",
-   "obs": 278300691,
-   "place": "Centurion, Centurion, Gauteng, ZA",
-   "date": "2023-03-24"
+   "attribution": "(c) Alex Rebelo, some rights reserved (CC BY-NC)",
+   "obs": 8681504,
+   "place": "Boiling Point, Mazeppa Bay, South Africa",
+   "date": "2017-10-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41627355/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gert Jan Verspui, some rights reserved (CC BY-NC)",
+   "obs": 26794234,
+   "place": "Sila, Tsjaad",
+   "date": "2008-10-23"
   }
  ],
  "wiki": {

@@ -1,22 +1,14 @@
 {
  "sci": "Liasis mackloti",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 104563,
   "name": "Liasis mackloti",
-  "observations": 58,
+  "observations": 60,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Liasis_mackloti",
   "common": "Macklot's Python"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252062094/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Vojtěch Víta, some rights reserved (CC BY-NC)",
-   "obs": 146592306,
-   "place": "Sabu Raijua Regency, East Nusa Tenggara, Indonésie",
-   "date": "2020-02-02"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/65779911/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 41465687,
    "place": "Maluku Barat Daya Regency, Maluku, Indonesia",
    "date": "2014-07-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252062094/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Vojtěch Víta, some rights reserved (CC BY-NC)",
+   "obs": 146592306,
+   "place": "Sabu Raijua Regency, East Nusa Tenggara, Indonésie",
+   "date": "2020-02-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346988316/{size}.jpg",
@@ -42,20 +42,20 @@
    "date": "2023-01-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597936230/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jafet Potenzo Lopes, some rights reserved (CC BY-NC)",
-   "obs": 329820264,
-   "place": "East Timor",
-   "date": "2025-11-26"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458530348/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Jafet Potenzo Lopes, some rights reserved (CC BY-NC)",
    "obs": 255818172,
    "place": "Ira-Onu, Lautem, Timor-Leste",
    "date": "2024-12-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597936230/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jafet Potenzo Lopes, some rights reserved (CC BY-NC)",
+   "obs": 329820264,
+   "place": "East Timor",
+   "date": "2025-11-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/352913350/{size}.jpeg",

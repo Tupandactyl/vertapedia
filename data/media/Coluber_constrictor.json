@@ -1,10 +1,10 @@
 {
  "sci": "Coluber constrictor",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 27137,
   "name": "Coluber constrictor",
-  "observations": 59681,
+  "observations": 60833,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Coluber_constrictor",
   "common": "North American Racer"
  },
@@ -77,13 +77,14 @@
  "wiki": {
   "title": "Eastern racer",
   "url": "https://en.wikipedia.org/wiki/Eastern_racer",
-  "revision": 1373963146,
+  "revision": 1387339813,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The eastern racer, or North American racer (Coluber constrictor), is a species of nonvenomous snake in the subfamily Colubrinae of the family Colubridae. The species is native to North America and Central America. Eleven subspecies, including the nominotypical subspecies, are recognized, which as a group are commonly referred to as the eastern racers. The species is monotypic in the genus Coluber."
+     "The eastern racer, or North American racer (Coluber constrictor), is a species of nonvenomous snake in the subfamily Colubrinae of the family Colubridae. The species is native to North America and Central America.",
+     "Eleven subspecies, including the nominotypical subspecies, are recognized, which as a group are commonly referred to as the eastern racers. The species nowadays considered the only member of genus Coluber, with the other species formerly included here moved to other (usually Colubridae) genera."
     ]
    },
    {
@@ -141,16 +142,16 @@
    "photo": 1988371
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27186323/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Dean Hester, some rights reserved (CC BY), uploaded by Dean Hester",
+   "photo": 27186323
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30598522/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) johnwilliams, some rights reserved (CC BY-NC), uploaded by johnwilliams",
    "photo": 30598522
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/17329931/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) ColinDJones, some rights reserved (CC BY-NC), uploaded by ColinDJones",
-   "photo": 17329931
   }
  ]
 }

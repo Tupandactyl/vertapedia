@@ -1,10 +1,10 @@
 {
  "sci": "Boaedon virgatus",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 29752,
   "name": "Boaedon virgatus",
-  "observations": 10,
+  "observations": 11,
   "wikipedia_url": null,
   "common": "Hallowell's House Snake"
  },
@@ -58,6 +58,14 @@
    "date": "2021-04-17"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/754089829/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Guillaume Tessereau, some rights reserved (CC BY-NC)",
+   "obs": 410063237,
+   "place": "Goekorpa, Libéria",
+   "date": "2026-09-10"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/182964652/{size}.jpg",
    "license": "cc0",
    "attribution": "no rights reserved",
@@ -69,6 +77,12 @@
  "wiki": null,
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/754089826/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Guillaume Tessereau, some rights reserved (CC BY-NC), uploaded by Guillaume Tessereau",
+   "photo": 754089826
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/182901708/{size}.jpg",
    "license": "cc0",
    "attribution": "no rights reserved, uploaded by Marius Burger",
@@ -79,12 +93,6 @@
    "license": "cc0",
    "attribution": "no rights reserved, uploaded by Marius Burger",
    "photo": 182901584
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/121546027/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Stefaneakame, some rights reserved (CC BY-NC), uploaded by Stefaneakame",
-   "photo": 121546027
   }
  ]
 }

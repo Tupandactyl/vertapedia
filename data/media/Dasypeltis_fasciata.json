@@ -1,14 +1,22 @@
 {
  "sci": "Dasypeltis fasciata",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 26734,
   "name": "Dasypeltis fasciata",
-  "observations": 27,
+  "observations": 29,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Central_African_egg-eating_snake",
   "common": "Central African Egg-eating Snake"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114740160/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dr Anh Galat-Luong, some rights reserved (CC BY-NC)",
+   "obs": 70564253,
+   "place": "Mare aux Hippopotames de Bala, Réserve de Biosphère, Houet, Burkina Faso",
+   "date": "2004-10-25"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/573861986/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +32,14 @@
    "obs": 74123374,
    "place": "Centre, CM",
    "date": "2021-04-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767584741/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) liam0066, some rights reserved (CC BY)",
+   "obs": 416766547,
+   "place": "Kartong, The Gambia",
+   "date": "2025-05-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/573487241/{size}.jpg",
@@ -56,22 +72,6 @@
    "obs": 9624220,
    "place": "Benso Oil Palm Plantation, Western Region, Ghana",
    "date": "2006-08-30"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585336307/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Alex Rebelo, some rights reserved (CC BY-NC)",
-   "obs": 323487965,
-   "place": "Bolo Plantation",
-   "date": "2025-05-05"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629172499/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) yannapis, some rights reserved (CC BY-NC)",
-   "obs": 345252424,
-   "place": "Sebe-Brikolo, Gabon",
-   "date": "2026-03-17"
   }
  ],
  "wiki": {

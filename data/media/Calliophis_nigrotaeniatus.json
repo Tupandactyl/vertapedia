@@ -1,10 +1,10 @@
 {
  "sci": "Calliophis nigrotaeniatus",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 1223353,
   "name": "Calliophis nigrotaeniatus",
-  "observations": 72,
+  "observations": 73,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Calliophis_nigrotaeniatus",
   "common": null
  },
@@ -50,14 +50,6 @@
    "date": "2023-12-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/447942486/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) francoismordant, some rights reserved (CC BY-NC)",
-   "obs": 250459845,
-   "place": "Kabupaten de Karo, Sumatra du Nord, Indonésie",
-   "date": "2024-09-03"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/225692482/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Chris Ellis, some rights reserved (CC BY-NC)",
@@ -66,12 +58,20 @@
    "date": "2022-08-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/312545730/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/447942486/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) jamesmifan, some rights reserved (CC BY-NC)",
-   "obs": 179516570,
-   "place": "Ranau, Sabah, Malaysia",
-   "date": "2023-07-09"
+   "attribution": "(c) francoismordant, some rights reserved (CC BY-NC)",
+   "obs": 250459845,
+   "place": "Kabupaten de Karo, Sumatra du Nord, Indonésie",
+   "date": "2024-09-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/181764067/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) NIDZAM DORIOUS, some rights reserved (CC BY-NC)",
+   "obs": 108007736,
+   "place": "88400 Kota Kinabalu, Sabah, Malaysia",
+   "date": "2022-02-09"
   }
  ],
  "wiki": {

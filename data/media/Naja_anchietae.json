@@ -1,10 +1,10 @@
 {
  "sci": "Naja anchietae",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 30481,
   "name": "Naja anchietae",
-  "observations": 92,
+  "observations": 98,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Anchieta's_cobra",
   "common": "Anchieta's Cobra"
  },
@@ -155,16 +155,22 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/116159282/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Dr. Thomas Dörner, some rights reserved (CC BY-SA), uploaded by Dr. Thomas Dörner",
-   "photo": 116159282
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/90067445/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Grant Reed, some rights reserved (CC BY-NC), uploaded by Grant Reed",
    "photo": 90067445
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/90067427/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Grant Reed, some rights reserved (CC BY-NC), uploaded by Grant Reed",
+   "photo": 90067427
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/116159282/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Dr. Thomas Dörner, some rights reserved (CC BY-SA), uploaded by Dr. Thomas Dörner",
+   "photo": 116159282
   }
  ]
 }

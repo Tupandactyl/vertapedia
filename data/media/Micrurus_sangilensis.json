@@ -1,10 +1,10 @@
 {
  "sci": "Micrurus sangilensis",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 30521,
   "name": "Micrurus sangilensis",
-  "observations": 58,
+  "observations": 60,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Micrurus_sangilensis",
   "common": "Santander Coralsnake"
  },
@@ -26,6 +26,22 @@
    "date": "2026-01-24"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347333346/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Luis Brown, some rights reserved (CC BY-NC)",
+   "obs": 197235899,
+   "place": "Boyacá, CO",
+   "date": "2018-05-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/185180414/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Omar Daniel Leon-Alvarado, some rights reserved (CC BY-NC)",
+   "obs": 109829526,
+   "place": "Santander, CO",
+   "date": "2022-03-29"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12006382/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) amcuervo, some rights reserved (CC BY-NC)",
@@ -42,14 +58,6 @@
    "date": "2023-11-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347333346/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Luis Brown, some rights reserved (CC BY-NC)",
-   "obs": 197235899,
-   "place": "Boyacá, CO",
-   "date": "2018-05-18"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298994692/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) caoscope, some rights reserved (CC BY-NC)",
@@ -64,14 +72,6 @@
    "obs": 110850874,
    "place": "Santander, CO",
    "date": "2022-04-09"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/648942173/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) JFSO, some rights reserved (CC BY-NC)",
-   "obs": 355857306,
-   "place": "Santander, CO",
-   "date": "2021-11-11"
   }
  ],
  "wiki": {

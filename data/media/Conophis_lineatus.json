@@ -1,10 +1,10 @@
 {
  "sci": "Conophis lineatus",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 26946,
   "name": "Conophis lineatus",
-  "observations": 557,
+  "observations": 574,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Conophis_lineatus",
   "common": "Road Guarder"
  },
@@ -26,6 +26,22 @@
    "date": "2023-01-08"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45467071/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jose Abelardo Sánchez, some rights reserved (CC BY-NC)",
+   "obs": 29141082,
+   "place": "Totogalpa, Nicaragua",
+   "date": "2019-07-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/693780757/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Diego Sánchez, some rights reserved (CC BY-NC)",
+   "obs": 379337519,
+   "place": "Yucatán, MX",
+   "date": "2026-04-22"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/116429344/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Anibal Díaz de la Vega, some rights reserved (CC BY-NC)",
@@ -42,22 +58,6 @@
    "date": "2014-03-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45467071/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jose Abelardo Sánchez, some rights reserved (CC BY-NC)",
-   "obs": 29141082,
-   "place": "Totogalpa, Nicaragua",
-   "date": "2019-07-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/542934048/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Diego Sánchez, some rights reserved (CC BY-NC)",
-   "obs": 301304969,
-   "place": "Mérida, Yuc., México",
-   "date": "2025-03-30"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/559459652/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Daniel Juarez Santiago, some rights reserved (CC BY-NC)",
@@ -66,12 +66,12 @@
    "date": "2025-07-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/693780757/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/542934048/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Diego Sánchez, some rights reserved (CC BY-NC)",
-   "obs": 379337519,
-   "place": "Yucatán, MX",
-   "date": "2026-04-22"
+   "obs": 301304969,
+   "place": "Mérida, Yuc., México",
+   "date": "2025-03-30"
   }
  ],
  "wiki": {

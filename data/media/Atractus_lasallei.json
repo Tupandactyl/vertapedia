@@ -1,22 +1,14 @@
 {
  "sci": "Atractus lasallei",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 27896,
   "name": "Atractus lasallei",
-  "observations": 162,
+  "observations": 188,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Atractus_lasallei",
   "common": "Lasalle's Ground Snake"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/561542804/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Melissa, some rights reserved (CC BY-NC)",
-   "obs": 311093296,
-   "place": "7GPR+PR, Guarne, Antioquia, Colombia",
-   "date": "2025-06-16"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/291635893/{size}.jpeg",
    "license": "cc-by-nc",
@@ -26,9 +18,17 @@
    "date": "2023-06-09"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/561542804/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Melissa, some rights reserved (CC BY-NC)",
+   "obs": 311093296,
+   "place": "7GPR+PR, Guarne, Antioquia, Colombia",
+   "date": "2025-06-16"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/737172481/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Un Colombiano en Colombia acosando a la fauna Colombiana, llamen a la policía., some rights reserved (CC BY-NC)",
+   "attribution": "(c) Sebastián Andrés Osorio Pérez, some rights reserved (CC BY-NC)",
    "obs": 401626426,
    "place": "Poleal, San Jerónimo, Antioquia, Colombia",
    "date": "2026-08-28"
@@ -36,18 +36,10 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/708124400/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Un Colombiano en Colombia acosando a la fauna Colombiana, llamen a la policía., some rights reserved (CC BY-NC)",
+   "attribution": "(c) Sebastián Andrés Osorio Pérez, some rights reserved (CC BY-NC)",
    "obs": 386742092,
    "place": "Poleal, San Jerónimo, Antioquia, Colombia",
    "date": "2026-07-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/259398677/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Daniel Mesa, some rights reserved (CC BY)",
-   "obs": 150435524,
-   "place": "Rionegro, Antioquia, Colombia",
-   "date": "2022-10-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/108130251/{size}.jpg",
@@ -58,6 +50,14 @@
    "date": "2020-12-22"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/259398677/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Daniel Mesa, some rights reserved (CC BY)",
+   "obs": 150435524,
+   "place": "Rionegro, Antioquia, Colombia",
+   "date": "2022-10-25"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36557926/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Marta Luz Uribe, some rights reserved (CC BY-NC)",
@@ -66,18 +66,18 @@
    "date": "2019-04-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/614452147/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/466454295/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) juanes0812, some rights reserved (CC BY-NC)",
-   "obs": 337940925,
-   "place": "Santa Catalina, Envigado, Antioquia, CO",
-   "date": "2026-02-08"
+   "attribution": "(c) @gonzalezduran, some rights reserved (CC BY-NC)",
+   "obs": 259803093,
+   "place": "Salamina - San Félix, Salamina, Caldas, CO",
+   "date": "2025-01-27"
   }
  ],
  "wiki": {
   "title": "Atractus lasallei",
   "url": "https://en.wikipedia.org/wiki/Atractus_lasallei",
-  "revision": 1368526871,
+  "revision": 1385846876,
   "sections": [
    {
     "h": null,
@@ -132,7 +132,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/689214432/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Un Colombiano en Colombia acosando a la fauna Colombiana, llamen a la policía., some rights reserved (CC BY-NC), uploaded by Un Colombiano en Colombia acosando a la fauna Colombiana, llamen a la policía.",
+   "attribution": "(c) Sebastián Andrés Osorio Pérez, some rights reserved (CC BY-NC), uploaded by Sebastián Andrés Osorio Pérez",
    "photo": 689214432
   }
  ]

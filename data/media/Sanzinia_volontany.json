@@ -1,10 +1,10 @@
 {
  "sci": "Sanzinia volontany",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 540186,
   "name": "Sanzinia volontany",
-  "observations": 176,
+  "observations": 180,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Nosy_Komba_ground_boa",
   "common": "Nosy Komba ground boa"
  },
@@ -18,14 +18,6 @@
    "date": "2025-12-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/419275285/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Marco Briguori, some rights reserved (CC BY-NC)",
-   "obs": 235735135,
-   "place": "Nosy-Be, Madagascar",
-   "date": "2024-08-14"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338051469/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Royle Safaris, some rights reserved (CC BY-NC)",
@@ -34,12 +26,12 @@
    "date": "2022-11-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/317597708/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/419275285/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) pfaucher, some rights reserved (CC BY-NC)",
-   "obs": 182180190,
-   "place": "Antsalova, Madagascar",
-   "date": "2023-09-05"
+   "attribution": "(c) Marco Briguori, some rights reserved (CC BY-NC)",
+   "obs": 235735135,
+   "place": "Nosy-Be, Madagascar",
+   "date": "2024-08-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/457484722/{size}.jpg",
@@ -50,9 +42,17 @@
    "date": "2024-11-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/436441994/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/317597708/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) bewambay, some rights reserved (CC BY-NC)",
+   "attribution": "(c) pfaucher, some rights reserved (CC BY-NC)",
+   "obs": 182180190,
+   "place": "Antsalova, Madagascar",
+   "date": "2023-09-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/436441994/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) bewambay, some rights reserved (CC BY)",
    "obs": 244653578,
    "place": "Ambohitra, Madagascar",
    "date": "2024-09-01"

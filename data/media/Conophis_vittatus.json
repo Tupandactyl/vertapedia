@@ -1,10 +1,10 @@
 {
  "sci": "Conophis vittatus",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 26954,
   "name": "Conophis vittatus",
-  "observations": 128,
+  "observations": 131,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Conophis_vittatus",
   "common": "Striped Road Guarder"
  },
@@ -42,6 +42,14 @@
    "date": "2023-11-10"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11406060/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Diana Fuentes, some rights reserved (CC BY-NC)",
+   "obs": 8539065,
+   "place": "La Huerta, Jal., México",
+   "date": "2017-10-12"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/434082864/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) David Gustavo R Bonastre, some rights reserved (CC BY-NC)",
@@ -64,14 +72,6 @@
    "obs": 340117905,
    "place": "Juchitán de Zaragoza, Oax., MX",
    "date": "2026-02-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11406060/{size}.jpeg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Diana Fuentes, some rights reserved (CC BY-SA)",
-   "obs": 8539065,
-   "place": "La Huerta, Jal., México",
-   "date": "2017-10-12"
   }
  ],
  "wiki": {
@@ -112,8 +112,8 @@
  "curated": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11406060/{size}.jpeg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Diana Fuentes, some rights reserved (CC BY-SA), uploaded by Diana Fuentes",
+   "license": "cc-by-nc",
+   "attribution": "(c) Diana Fuentes, some rights reserved (CC BY-NC), uploaded by Diana Fuentes",
    "photo": 11406060
   },
   {

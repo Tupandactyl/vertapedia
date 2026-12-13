@@ -1,14 +1,22 @@
 {
  "sci": "Helicops danieli",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 29978,
   "name": "Helicops danieli",
-  "observations": 136,
+  "observations": 139,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Helicops_danieli",
   "common": "Daniel's Keelback"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/696586927/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) brand2330, some rights reserved (CC BY-NC)",
+   "obs": 380740514,
+   "place": "Mutatá, CO-AN, CO",
+   "date": "2026-07-12"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/17197328/{size}.jpeg",
    "license": "cc-by-nc",
@@ -16,6 +24,30 @@
    "obs": 12002594,
    "place": "Barrancabermeja, CO-ST, CO",
    "date": "2018-05-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/545030887/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Deisy Joana Acero Agudelo, some rights reserved (CC BY-NC)",
+   "obs": 302427845,
+   "place": "Turbo, Antioquia, Colombia",
+   "date": "2025-03-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579547606/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jesús Tejada, some rights reserved (CC BY-NC)",
+   "obs": 320532964,
+   "place": "Cotorra, Córdoba, Colombia",
+   "date": "2024-12-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/119581684/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Miguel Diaz Anaya, some rights reserved (CC BY-NC)",
+   "obs": 73256487,
+   "place": "Galeras, Sucre, Colombia",
+   "date": "2021-04-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/732312119/{size}.jpg",
@@ -26,12 +58,12 @@
    "date": "2023-12-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/696586927/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32649580/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) brand2330, some rights reserved (CC BY-NC)",
-   "obs": 380740514,
-   "place": "Mutatá, CO-AN, CO",
-   "date": "2026-07-12"
+   "attribution": "(c) José Luis Pérez, some rights reserved (CC BY-NC)",
+   "obs": 21124450,
+   "place": "Lorica, Córdoba, Colombia",
+   "date": "2019-03-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/660089686/{size}.jpg",
@@ -40,50 +72,53 @@
    "obs": 361679834,
    "place": "Chimichagua, Cesar, Colombia",
    "date": "2025-12-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/285343047/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) GabrielRodríguezOvalle, some rights reserved (CC BY-NC)",
-   "obs": 164884341,
-   "place": "Mahates, Bolívar, Colombia",
-   "date": "2023-04-13"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/286566321/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Juanita Aldana Dominguez, some rights reserved (CC BY-NC)",
-   "obs": 165542711,
-   "place": "Colombia",
-   "date": "2023-06-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/234916733/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Arley O. Gallardo, some rights reserved (CC BY-NC)",
-   "obs": 137536504,
-   "place": "Barrancabermeja, Santander, Colombia",
-   "date": "2022-10-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246773515/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) jhoncalderon72, some rights reserved (CC BY-NC)",
-   "obs": 143849057,
-   "place": "Arjona, Arjona, Bolívar, CO",
-   "date": "2022-11-08"
   }
  ],
  "wiki": {
   "title": "Helicops danieli",
   "url": "https://en.wikipedia.org/wiki/Helicops_danieli",
-  "revision": 1368526050,
+  "revision": 1384067191,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "Helicops danieli, Daniel's keelback,  is a species of snake in the family Colubridae. It is found in Colombia."
+     "Helicops danieli, also known commonly as Daniel's keelback, is a species of snake in the subfamily Dipsadinae of the family Colubridae. The species is endemic to Colombia."
+    ]
+   },
+   {
+    "h": "Etymology",
+    "level": 2,
+    "paras": [
+     "The specific name, danieli, is in honor of Colombian monk Brother Daniel Gonzalez Patiño (1909–1988), who was Director of the Museo de Storia Natural, Instituto de La Salle in Bogotá."
+    ]
+   },
+   {
+    "h": "Geographic distribution",
+    "level": 2,
+    "paras": [
+     "Helicops danieli is found in northwestern Colombia."
+    ]
+   },
+   {
+    "h": "Habitat",
+    "level": 2,
+    "paras": [
+     "The preferred natural habitat of Helicops danieli is forest, at elevations from near sea level to 500 m (1,600 ft)."
+    ]
+   },
+   {
+    "h": "Behavior",
+    "level": 2,
+    "paras": [
+     "Helicops danieli is terrestrial and semi-aquatic."
+    ]
+   },
+   {
+    "h": "Reproduction",
+    "level": 2,
+    "paras": [
+     "Helicops danieli is ovoviviparous."
     ]
    }
   ]

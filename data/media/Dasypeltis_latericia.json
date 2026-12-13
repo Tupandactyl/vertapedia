@@ -1,10 +1,10 @@
 {
  "sci": "Dasypeltis latericia",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 200342,
   "name": "Dasypeltis latericia",
-  "observations": 1,
+  "observations": 2,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Dasypeltis_latericia",
   "common": null
  },
@@ -32,7 +32,20 @@
    }
   ]
  },
- "curated": [],
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/749434402/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Alex Rebelo, some rights reserved (CC BY-NC), uploaded by Alex Rebelo",
+   "photo": 749434402
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/749434600/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Alex Rebelo, some rights reserved (CC BY-NC), uploaded by Alex Rebelo",
+   "photo": 749434600
+  }
+ ],
  "commons": [],
  "commons_checked": "2026-11-16"
 }

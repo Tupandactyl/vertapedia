@@ -1,10 +1,10 @@
 {
  "sci": "Chrysopelea ornata",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 27207,
   "name": "Chrysopelea ornata",
-  "observations": 3032,
+  "observations": 3179,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Chrysopelea_ornata",
   "common": "Golden Tree Snake"
  },
@@ -50,6 +50,14 @@
    "date": "2021-11-05"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/360260162/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Kavee Sirichantakul, some rights reserved (CC BY-NC)",
+   "obs": 203866894,
+   "place": "แขวงวังใหม่ เขตปทุมวัน กรุงเทพมหานคร 10330 ประเทศไทย",
+   "date": "2024-03-25"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/334775788/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Wich’yanan (Jay) Limparungpatthanakij, some rights reserved (CC BY-NC)",
@@ -64,14 +72,6 @@
    "obs": 189208796,
    "place": "Saen Monourom, Cambodia ",
    "date": "2023-10-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/217350094/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Soumya Patra, some rights reserved (CC BY-NC)",
-   "obs": 127825462,
-   "place": "Buxa Tiger Reserve",
-   "date": "2022-07-25"
   }
  ],
  "wiki": {
@@ -202,22 +202,16 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/642850801/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) 藜梓柠, some rights reserved (CC BY-NC), uploaded by 藜梓柠",
-   "photo": 642850801
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/283685664/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Navapol Komanasin, some rights reserved (CC BY), uploaded by Navapol Komanasin",
+   "photo": 283685664
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/163576071/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/496666/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) chintan sheth, some rights reserved (CC BY-NC), uploaded by chintan sheth",
-   "photo": 163576071
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/169549196/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Manjunath Acharya, some rights reserved (CC BY-NC), uploaded by Manjunath Acharya",
-   "photo": 169549196
+   "attribution": "(c) blou7sai, some rights reserved (CC BY-NC)",
+   "photo": 496666
   }
  ]
 }

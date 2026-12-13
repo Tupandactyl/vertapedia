@@ -1,21 +1,29 @@
 {
  "sci": "Achalinus jinggangensis",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 27593,
   "name": "Achalinus jinggangensis",
-  "observations": 15,
+  "observations": 16,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Achalinus_jinggangensis",
   "common": "Zong's Odd-scaled Snake"
  },
  "photos": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/405433819/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Lawrence Hylton, some rights reserved (CC BY)",
+   "license": "cc-by-nc",
+   "attribution": "(c) Lawrence Hylton, some rights reserved (CC BY-NC)",
    "obs": 228556540,
    "place": "Qingyuan, CN-GD, CN",
    "date": "2024-07-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/754886078/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) 南天竹, some rights reserved (CC BY-NC)",
+   "obs": 410451798,
+   "place": "Yichun, CN-JX, CN",
+   "date": "2026-10-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/516908169/{size}.jpg",
@@ -64,14 +72,6 @@
    "obs": 66729530,
    "place": "中国广东省韶关市始兴县",
    "date": "2018-06-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/508291550/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) qiqiya, some rights reserved (CC BY-NC)",
-   "obs": 282897410,
-   "place": "峰山国家森林公园, 赣州市, 江西省, CN",
-   "date": "2025-05-18"
   }
  ],
  "wiki": {

@@ -1,14 +1,23 @@
 {
  "sci": "Pseudoboodon abyssinicus",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 1439401,
   "name": "Pseudoboodon abyssinicus",
-  "observations": 0,
+  "observations": 1,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Abyssinian_house_snake",
   "common": "Ethiopian House Snake"
  },
- "photos": [],
+ "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/754697893/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Frederic Griesbaum, some rights reserved (CC BY-NC)",
+   "obs": 410136019,
+   "place": "Illubabor, Ethiopia",
+   "date": "2026-10-22"
+  }
+ ],
  "wiki": {
   "title": "Abyssinian house snake",
   "url": "https://en.wikipedia.org/wiki/Abyssinian_house_snake",
@@ -37,7 +46,14 @@
    }
   ]
  },
- "curated": [],
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/754697893/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Frederic Griesbaum, some rights reserved (CC BY-NC), uploaded by Frederic Griesbaum",
+   "photo": 754697893
+  }
+ ],
  "commons": [],
  "commons_checked": "2026-11-16"
 }

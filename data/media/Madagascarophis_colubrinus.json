@@ -1,10 +1,10 @@
 {
  "sci": "Madagascarophis colubrinus",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 29456,
   "name": "Madagascarophis colubrinus",
-  "observations": 561,
+  "observations": 612,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Madagascarophis_colubrinus",
   "common": "Common Madagascar Cat Snake"
  },
@@ -50,14 +50,6 @@
    "date": "2025-07-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252605800/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Piotr Lukasik, some rights reserved (CC BY)",
-   "obs": 146868051,
-   "place": "Ranomafana, Madagascar",
-   "date": "2023-01-15"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298338073/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) John Sullivan, some rights reserved (CC BY-NC)",
@@ -66,12 +58,20 @@
    "date": "2023-05-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/584784123/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252605800/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Piotr Lukasik, some rights reserved (CC BY)",
+   "obs": 146868051,
+   "place": "Ranomafana, Madagascar",
+   "date": "2023-01-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254530439/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) dschok, some rights reserved (CC BY-NC)",
-   "obs": 323190452,
-   "place": "Madagascar, Antsiranana, MG",
-   "date": "2025-10-25"
+   "attribution": "(c) Laurence Ramon, some rights reserved (CC BY-NC)",
+   "obs": 147872256,
+   "place": "Betioky-Atsimo, Madagascar",
+   "date": "2020-10-15"
   }
  ],
  "wiki": {

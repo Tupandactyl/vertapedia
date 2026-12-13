@@ -1,10 +1,10 @@
 {
  "sci": "Micrurus psyches",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 30523,
   "name": "Micrurus psyches",
-  "observations": 34,
+  "observations": 36,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Micrurus_psyches",
   "common": "Carib Coralsnake"
  },
@@ -34,20 +34,20 @@
    "date": "2026-07-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/447348464/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Théo Bourgoin, some rights reserved (CC BY-NC)",
-   "obs": 250166746,
-   "place": "Régina, GF",
-   "date": "2024-11-02"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/303136702/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Arnaud Aury, some rights reserved (CC BY-NC)",
    "obs": 174487781,
    "place": "Roura 97352, French Guiana",
    "date": "2023-04-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/447348464/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Théo Bourgoin, some rights reserved (CC BY-NC)",
+   "obs": 250166746,
+   "place": "Régina, GF",
+   "date": "2024-11-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/447965307/{size}.jpeg",
@@ -142,16 +142,22 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598001638/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) augustinbussac, some rights reserved (CC BY-NC)",
+   "photo": 598001638
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/303136702/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Arnaud Aury, some rights reserved (CC BY-NC), uploaded by Arnaud Aury",
    "photo": 303136702
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339243430/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/447420756/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) augustinbussac, some rights reserved (CC BY-NC)",
-   "photo": 339243430
+   "attribution": "(c) nicolas burnel, some rights reserved (CC BY-NC), uploaded by nicolas burnel",
+   "photo": 447420756
   }
  ]
 }

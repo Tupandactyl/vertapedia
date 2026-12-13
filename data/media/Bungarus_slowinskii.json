@@ -1,10 +1,10 @@
 {
  "sci": "Bungarus slowinskii",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 96227,
   "name": "Bungarus slowinskii",
-  "observations": 8,
+  "observations": 9,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Red_River_krait",
   "common": "Red River Krait"
  },
@@ -32,6 +32,14 @@
    "obs": 392587449,
    "place": "Thailand",
    "date": "2022-11-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/771895605/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) tamdo, some rights reserved (CC BY-NC)",
+   "obs": 418911205,
+   "place": "Vietnam",
+   "date": "2026-12-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339694305/{size}.jpeg",
@@ -86,10 +94,22 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/719488748/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Alexander Gregory Mason, some rights reserved (CC BY-NC), uploaded by Alexander Gregory Mason",
+   "photo": 719488748
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20118581/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) bangtran, some rights reserved (CC BY-NC), uploaded by bangtran",
    "photo": 20118581
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/365634006/{size}.jpeg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Chris Oldnall, some rights reserved (CC BY-SA), uploaded by Chris Oldnall",
+   "photo": 365634006
   }
  ]
 }

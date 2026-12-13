@@ -1,10 +1,10 @@
 {
  "sci": "Boiga kraepelini",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 27673,
   "name": "Boiga kraepelini",
-  "observations": 1671,
+  "observations": 1765,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Boiga_kraepelini",
   "common": "Kelung Cat Snake"
  },
@@ -16,6 +16,14 @@
    "obs": 116865458,
    "place": "寶慶路168巷, 冬山鄉, TW",
    "date": "2022-05-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/637514920/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) 釋法可, some rights reserved (CC BY-NC)",
+   "obs": 349471639,
+   "place": "237台灣新北市三峽區成福國小",
+   "date": "2026-04-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/261362400/{size}.jpeg",
@@ -50,28 +58,20 @@
    "date": "2022-01-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/277779466/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) sandcarve, some rights reserved (CC BY-NC)",
-   "obs": 160738630,
-   "place": "Hainan, CN-HA, CN",
-   "date": "2023-05-08"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/343721926/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) 张艺言, some rights reserved (CC BY-NC)",
-   "obs": 195387670,
-   "place": "中国贵州省黔南布依族苗族自治州荔波县茂兰国家级自然保护区",
-   "date": "2023-07-30"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328131118/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) JIN Pin-Tsen, some rights reserved (CC BY-NC)",
    "obs": 187609581,
    "place": "中坡山森林公园, 宁波市, 浙江省, CN",
    "date": "2023-10-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/277779466/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) sandcarve, some rights reserved (CC BY-NC)",
+   "obs": 160738630,
+   "place": "Hainan, CN-HA, CN",
+   "date": "2023-05-08"
   }
  ],
  "wiki": {

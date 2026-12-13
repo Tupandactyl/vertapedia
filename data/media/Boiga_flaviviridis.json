@@ -1,10 +1,10 @@
 {
  "sci": "Boiga flaviviridis",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-13",
  "inat": {
   "id": 539400,
   "name": "Boiga flaviviridis",
-  "observations": 86,
+  "observations": 89,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Boiga_flaviviridis",
   "common": "Yellow-green Cat Snake"
  },
@@ -26,6 +26,14 @@
    "date": "2022-05-22"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/765306098/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Patrick Brabant, some rights reserved (CC BY-NC)",
+   "obs": 415601713,
+   "place": "Anjanadri Betta, Koppal, KA, IN",
+   "date": "2026-11-19"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/178420453/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Karthik, some rights reserved (CC BY-NC)",
@@ -34,20 +42,20 @@
    "date": "2005-01-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/56098897/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Karthik, some rights reserved (CC BY-NC)",
-   "obs": 35569006,
-   "place": "Karnataka, IN",
-   "date": "2007-01-05"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/192882056/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) chintan sheth, some rights reserved (CC BY-NC)",
    "obs": 114206601,
    "place": "Karnataka 562109, India",
    "date": "2022-05-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/56098897/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Karthik, some rights reserved (CC BY-NC)",
+   "obs": 35569006,
+   "place": "Karnataka, IN",
+   "date": "2007-01-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/169979185/{size}.jpeg",
@@ -64,14 +72,6 @@
    "obs": 161058009,
    "place": "Karnataka, IN",
    "date": "2020-10-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/176149245/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Chayant Gonsalves, some rights reserved (CC BY)",
-   "obs": 105040989,
-   "place": "Karnataka, IN",
-   "date": "2021-11-25"
   }
  ],
  "wiki": {
