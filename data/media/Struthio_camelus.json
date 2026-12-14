@@ -1,22 +1,14 @@
 {
  "sci": "Struthio camelus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 20526,
   "name": "Struthio camelus",
-  "observations": 15816,
+  "observations": 16785,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Common_ostrich",
   "common": "Common Ostrich"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28859999/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) quiteaquail, some rights reserved (CC BY-NC)",
-   "obs": 18839747,
-   "place": "Okaukuejo, Namibia",
-   "date": "2018-11-10"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/391207805/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 220935196,
    "place": "7780 Castro Verde, Portugal",
    "date": "2024-05-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28859999/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) quiteaquail, some rights reserved (CC BY-NC)",
+   "obs": 18839747,
+   "place": "Okaukuejo, Namibia",
+   "date": "2018-11-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55506762/{size}.jpg",
@@ -58,26 +58,26 @@
    "date": "2023-03-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13605564/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) copper, some rights reserved (CC BY-NC)",
-   "obs": 9918414,
-   "place": "Kgalagadi NP",
-   "date": "2017-05-25"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617659378/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Marcus Hooker, some rights reserved (CC BY-NC)",
    "obs": 339522141,
    "place": "State Line Rd, Death Valley, CA, US",
    "date": "2026-02-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13605564/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) copper, some rights reserved (CC BY-NC)",
+   "obs": 9918414,
+   "place": "Kgalagadi NP",
+   "date": "2017-05-25"
   }
  ],
  "wiki": {
   "title": "Common ostrich",
   "url": "https://en.wikipedia.org/wiki/Common_ostrich",
-  "revision": 1376762774,
+  "revision": 1391447428,
   "sections": [
    {
     "h": null,

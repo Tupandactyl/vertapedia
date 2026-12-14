@@ -1,10 +1,10 @@
 {
  "sci": "Hemiprocne longipennis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 6536,
   "name": "Hemiprocne longipennis",
-  "observations": 902,
+  "observations": 939,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Grey-rumped_treeswift",
   "common": "Grey-rumped Treeswift"
  },
@@ -42,6 +42,14 @@
    "date": "2019-02-09"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465698403/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Richard Chong, some rights reserved (CC BY-NC)",
+   "obs": 259427353,
+   "place": "Taman Melawati, Kuala Lumpur, Selangor, Malaysia",
+   "date": "2019-11-30"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63256018/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Bagus C. Hermawan, some rights reserved (CC BY-NC)",
@@ -64,14 +72,6 @@
    "obs": 112966800,
    "place": null,
    "date": "2022-04-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249306526/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Aditya Dimas Pramudya, some rights reserved (CC BY-NC)",
-   "obs": 145156477,
-   "place": "5J5V+3HQ, Mekarwangi, Lembang, West Bandung Regency, West Java 40391, Indonesia",
-   "date": "2022-01-22"
   }
  ],
  "wiki": {

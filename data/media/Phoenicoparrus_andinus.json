@@ -1,10 +1,10 @@
 {
  "sci": "Phoenicoparrus andinus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 73220,
   "name": "Phoenicoparrus andinus",
-  "observations": 1174,
+  "observations": 1284,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Andean_flamingo",
   "common": "Andean Flamingo"
  },
@@ -16,6 +16,14 @@
    "obs": 241022900,
    "place": "Potosí, BO",
    "date": "2024-09-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109461170/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Martín Ferrari, some rights reserved (CC BY-NC)",
+   "obs": 67707293,
+   "place": "Sud Lípez, BO-PO, BO",
+   "date": "2013-01-11"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/364681325/{size}.jpg",
@@ -64,20 +72,12 @@
    "obs": 257126350,
    "place": "El Loa, CL-AN, CL",
    "date": "2024-12-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36106283/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) jorgeiriberri47, some rights reserved (CC BY-NC)",
-   "obs": 23303913,
-   "place": "Buenos Aires, AR",
-   "date": "2009-08-02"
   }
  ],
  "wiki": {
   "title": "Andean flamingo",
   "url": "https://en.wikipedia.org/wiki/Andean_flamingo",
-  "revision": 1335187001,
+  "revision": 1384663581,
   "sections": [
    {
     "h": null,

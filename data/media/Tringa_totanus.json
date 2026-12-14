@@ -1,22 +1,14 @@
 {
  "sci": "Tringa totanus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 3879,
   "name": "Tringa totanus",
-  "observations": 46607,
+  "observations": 48540,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Common_redshank",
   "common": "Common Redshank"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72123848/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Игорь Двуреков, some rights reserved (CC BY-NC)",
-   "obs": 45482245,
-   "place": "Ленинградская обл., Россия",
-   "date": "2020-04-22"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/56719010/{size}.jpeg",
    "license": "cc-by-nc",
@@ -26,12 +18,28 @@
    "date": "2016-08-30"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72123848/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Игорь Двуреков, some rights reserved (CC BY-NC)",
+   "obs": 45482245,
+   "place": "Ленинградская обл., Россия",
+   "date": "2020-04-22"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/128167815/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
    "obs": 78323731,
    "place": "85459 Berglern, Deutschland",
    "date": "2021-05-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604737887/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Luís Cunha Avelar, some rights reserved (CC BY-NC)",
+   "obs": 333133655,
+   "place": "Alcochete, Portugal",
+   "date": "2025-12-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/33181833/{size}.jpeg",
@@ -64,20 +72,12 @@
    "obs": 345634446,
    "place": "Московский р-н, Тверь, Тверская обл., Россия",
    "date": "2026-03-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/343277908/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Сергей Кукуев, some rights reserved (CC BY-NC)",
-   "obs": 195169867,
-   "place": "Пушкинский р-н, Санкт-Петербург, Россия",
-   "date": "2023-06-18"
   }
  ],
  "wiki": {
   "title": "Common redshank",
   "url": "https://en.wikipedia.org/wiki/Common_redshank",
-  "revision": 1378761113,
+  "revision": 1387990553,
   "sections": [
    {
     "h": null,

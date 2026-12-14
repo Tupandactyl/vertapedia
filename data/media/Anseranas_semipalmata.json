@@ -1,10 +1,10 @@
 {
  "sci": "Anseranas semipalmata",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 6905,
   "name": "Anseranas semipalmata",
-  "observations": 5560,
+  "observations": 5985,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Magpie_goose",
   "common": "Magpie Goose"
  },
@@ -42,6 +42,14 @@
    "date": "2023-11-27"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251414991/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) rodgerp, some rights reserved (CC BY-NC)",
+   "obs": 146258672,
+   "place": "Melbourne VIC, Australia",
+   "date": "2023-01-10"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/543385060/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) l2367698, some rights reserved (CC BY-NC)",
@@ -58,26 +66,18 @@
    "date": "2022-12-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/384663706/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/626942099/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) stevennoyes, some rights reserved (CC BY-NC)",
-   "obs": 217435515,
-   "place": "Port Douglas QLD 4877, Australia",
-   "date": "2024-05-22"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/394332979/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Terry, some rights reserved (CC BY-NC)",
-   "obs": 222599168,
-   "place": "Lara VIC 3212, Australia",
-   "date": "2024-06-10"
+   "attribution": "(c) violetd, some rights reserved (CC BY-NC)",
+   "obs": 344107466,
+   "place": "Killaloe, QLD, AU",
+   "date": "2026-02-04"
   }
  ],
  "wiki": {
   "title": "Magpie goose",
   "url": "https://en.wikipedia.org/wiki/Magpie_goose",
-  "revision": 1372315454,
+  "revision": 1387810637,
   "sections": [
    {
     "h": null,
@@ -99,7 +99,7 @@
     "paras": [
      "This species is placed in the order Anseriformes, having the characteristic bill structure, but is considered to be distinct from the other species in this taxon. The related and extant families, Anhimidae (screamers) and Anatidae (ducks, geese, and swans), contain all the other taxa. The magpie goose is contained in the genus Anseranas and family Anseranatidae, which are monotypic now.",
      "A cladistic study of the morphology of waterfowl found that the magpie goose was an early and distinctive offshoot, diverging after screamers and before all other ducks, geese, and swans.",
-     "This family is quite old, a living fossil, having apparently diverged before the Cretaceous–Paleogene extinction event—the relative Vegavis iaai lived some 68–67 million years ago. The fossil record is limited, nonetheless. The enigmatic genus Anatalavis (Hornerstown Late Cretaceous or Early Paleocene of New Jersey, US - London Clay Early Eocene of Walton-on-the-Naze, England) is sometimes considered to be the earliest known. Other Paleogene birds sometimes considered magpie-geese are the genera Geranopsis from the Hordwell Formation Late Eocene to the Early Oligocene of England and Anserpica from the Late Oligocene of Billy-Créchy (France).",
+     "This family is quite old, having apparently diverged before the Cretaceous–Paleogene extinction event—the relative Vegavis iaai lived some 68–67 million years ago. The fossil record is limited, nonetheless. The enigmatic genus Anatalavis (Hornerstown Late Cretaceous or Early Paleocene of New Jersey, US - London Clay Early Eocene of Walton-on-the-Naze, England) is sometimes considered to be the earliest known. Other Paleogene birds sometimes considered magpie-geese are the genera Geranopsis from the Hordwell Formation Late Eocene to the Early Oligocene of England and Anserpica from the Late Oligocene of Billy-Créchy (France).",
      "The earliest known member of the group in Australia is Eoanseranas represented by fossils found in the late Oligocene Carl Creek Limestone of Queensland. Additional fossils from North America and Europe suggest that the family was spread across the globe during the late Paleogene period."
     ]
    },

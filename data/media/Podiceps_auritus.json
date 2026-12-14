@@ -1,10 +1,10 @@
 {
  "sci": "Podiceps auritus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4209,
   "name": "Podiceps auritus",
-  "observations": 34259,
+  "observations": 35719,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Horned_grebe",
   "common": "Horned Grebe"
  },
@@ -50,20 +50,20 @@
    "date": "2026-07-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/510085429/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) egorbirder, some rights reserved (CC BY)",
-   "obs": 283857048,
-   "place": "Владимирский пруд, Электродная ул., 3Г, Москва, Россия, 111524",
-   "date": "2025-05-22"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609668187/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Абузяров Рушан, some rights reserved (CC BY-NC)",
    "obs": 335585535,
    "place": "Восточный административный округ, Москва, Россия",
    "date": "2025-05-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/510085429/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) egorbirder, some rights reserved (CC BY)",
+   "obs": 283857048,
+   "place": "Владимирский пруд, Электродная ул., 3Г, Москва, Россия, 111524",
+   "date": "2025-05-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/660739068/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Horned grebe",
   "url": "https://en.wikipedia.org/wiki/Horned_grebe",
-  "revision": 1365097959,
+  "revision": 1386478338,
   "sections": [
    {
     "h": null,

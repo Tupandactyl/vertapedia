@@ -1,10 +1,10 @@
 {
  "sci": "Coeligena orina",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 72748,
   "name": "Coeligena orina",
-  "observations": 40,
+  "observations": 41,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Dusky_starfrontlet",
   "common": "Dusky Starfrontlet"
  },
@@ -18,20 +18,20 @@
    "date": "2024-02-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608763102/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jim Greulich, some rights reserved (CC BY-NC)",
-   "obs": 335138366,
-   "place": "Colombia",
-   "date": "2025-12-20"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/398748153/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Mike Melton, some rights reserved (CC BY-NC)",
    "obs": 224944341,
    "place": "Colombia",
    "date": "2023-11-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608763102/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jim Greulich, some rights reserved (CC BY-NC)",
+   "obs": 335138366,
+   "place": "Colombia",
+   "date": "2025-12-20"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/503050531/{size}.jpeg",
@@ -66,12 +66,12 @@
    "date": "2021-07-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568572389/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/739666619/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) alejo_suarez, some rights reserved (CC BY-NC)",
-   "obs": 314780413,
+   "attribution": "(c) Santiago Cañaveral Suárez, some rights reserved (CC BY-NC)",
+   "obs": 402891185,
    "place": null,
-   "date": "2024-07-24"
+   "date": "2018-12-13"
   }
  ],
  "wiki": {
@@ -152,5 +152,48 @@
    }
   ]
  },
- "curated": []
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608763102/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jim Greulich, some rights reserved (CC BY-NC), uploaded by Jim Greulich",
+   "photo": 608763102,
+   "pos": 0
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608763343/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jim Greulich, some rights reserved (CC BY-NC), uploaded by Jim Greulich",
+   "photo": 608763343,
+   "pos": 2
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/398748153/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Mike Melton, some rights reserved (CC BY-NC), uploaded by Mike Melton",
+   "photo": 398748153,
+   "pos": 4
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/623802375/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved, uploaded by Russ Namitz",
+   "photo": 623802375,
+   "pos": 5
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/623899321/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved, uploaded by Russ Namitz",
+   "photo": 623899321,
+   "pos": 8
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/726745215/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Fundacion ProAves, some rights reserved (CC BY-NC), uploaded by Fundacion ProAves",
+   "photo": 726745215,
+   "pos": 9
+  }
+ ]
 }

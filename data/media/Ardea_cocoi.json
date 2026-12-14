@@ -1,10 +1,10 @@
 {
  "sci": "Ardea cocoi",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4952,
   "name": "Ardea cocoi",
-  "observations": 15502,
+  "observations": 16281,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Cocoi_heron",
   "common": "Cocoi Heron"
  },
@@ -18,20 +18,20 @@
    "date": "2023-09-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/150223547/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Paul Donahue, some rights reserved (CC BY-NC)",
-   "obs": 90868359,
-   "place": "Fazenda Santa Tereza, Mato Grosso, Brazil",
-   "date": "2011-02-10"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/499014305/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) pegiasfabula, some rights reserved (CC BY-NC)",
    "obs": 277912151,
    "place": "Reserva Ecológica de Guapiaçu--Alagados (wetlands)Rio de Janeiro, Brazil",
    "date": "2019-11-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/150223547/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Paul Donahue, some rights reserved (CC BY-NC)",
+   "obs": 90868359,
+   "place": "Fazenda Santa Tereza, Mato Grosso, Brazil",
+   "date": "2011-02-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611522976/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Cocoi heron",
   "url": "https://en.wikipedia.org/wiki/Cocoi_heron",
-  "revision": 1376239481,
+  "revision": 1386473852,
   "sections": [
    {
     "h": null,

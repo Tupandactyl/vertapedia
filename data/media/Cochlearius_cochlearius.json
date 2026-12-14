@@ -1,10 +1,10 @@
 {
  "sci": "Cochlearius cochlearius",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 5036,
   "name": "Cochlearius cochlearius",
-  "observations": 5558,
+  "observations": 5806,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Boat-billed_heron",
   "common": "Boat-billed Heron"
  },
@@ -32,6 +32,14 @@
    "obs": 301352070,
    "place": "Poconé - State of Mato Grosso, 78175-000, Brazil",
    "date": "2025-07-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/765222625/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jason, some rights reserved (CC BY-NC)",
+   "obs": 415559491,
+   "place": "GFRX+36H, Limón Province, Tortuguero, Costa Rica",
+   "date": "2026-11-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/588706060/{size}.jpg",
@@ -64,20 +72,12 @@
    "obs": 287379219,
    "place": "Golfito, CR-PU, CR",
    "date": "2025-05-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240098587/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Pete Siminski, some rights reserved (CC BY-NC)",
-   "obs": 140277780,
-   "place": "95870 Catemaco, Ver., Mexico",
-   "date": "2022-10-23"
   }
  ],
  "wiki": {
   "title": "Boat-billed heron",
   "url": "https://en.wikipedia.org/wiki/Boat-billed_heron",
-  "revision": 1345721047,
+  "revision": 1386473220,
   "sections": [
    {
     "h": null,

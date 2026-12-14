@@ -1,10 +1,10 @@
 {
  "sci": "Glaucis hirsutus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 6389,
   "name": "Glaucis hirsutus",
-  "observations": 1194,
+  "observations": 1241,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Rufous-breasted_hermit",
   "common": "Rufous-breasted Hermit"
  },
@@ -26,20 +26,20 @@
    "date": "2019-08-31"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/534513818/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) ronaldo_alves1, some rights reserved (CC BY-NC)",
-   "obs": 296828832,
-   "place": "Rio Largo - AL, Brasil",
-   "date": "2025-04-08"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41546448/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Anthony Giardenelli, some rights reserved (CC BY-NC)",
    "obs": 26744829,
    "place": "Otorongo Amazon River Lodge",
    "date": "2019-06-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/534513818/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) ronaldo_alves1, some rights reserved (CC BY-NC)",
+   "obs": 296828832,
+   "place": "Rio Largo - AL, Brasil",
+   "date": "2025-04-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/710267216/{size}.jpg",
@@ -50,14 +50,6 @@
    "date": "2026-07-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/100434716/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Helio Lourencini, some rights reserved (CC BY)",
-   "obs": 62660973,
-   "place": "Zona rural de Paudalho - Pernambuco",
-   "date": "2015-07-27"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/720472062/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Abraão Arthur N.S, some rights reserved (CC BY-NC)",
@@ -66,18 +58,26 @@
    "date": "2026-08-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/635412165/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/100434716/{size}.jpeg",
    "license": "cc-by",
-   "attribution": "(c) Thomaz de Carvalho Callado, some rights reserved (CC BY)",
-   "obs": 348409504,
-   "place": "Areia - PB, Brasil",
-   "date": "2026-04-04"
+   "attribution": "(c) Helio Lourencini, some rights reserved (CC BY)",
+   "obs": 62660973,
+   "place": "Zona rural de Paudalho - Pernambuco",
+   "date": "2015-07-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30131031/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Chris Harrison, some rights reserved (CC BY-NC)",
+   "obs": 19574069,
+   "place": "Western Tobago, Trinidad and Tobago",
+   "date": "2019-01-04"
   }
  ],
  "wiki": {
   "title": "Rufous-breasted hermit",
   "url": "https://en.wikipedia.org/wiki/Rufous-breasted_hermit",
-  "revision": 1349961321,
+  "revision": 1391088620,
   "sections": [
    {
     "h": null,

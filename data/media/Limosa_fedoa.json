@@ -1,10 +1,10 @@
 {
  "sci": "Limosa fedoa",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 3954,
   "name": "Limosa fedoa",
-  "observations": 29534,
+  "observations": 30931,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Marbled_godwit",
   "common": "Marbled Godwit"
  },
@@ -34,6 +34,14 @@
    "date": "2026-08-18"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111796073/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) new_hanover_nc, some rights reserved (CC BY-NC)",
+   "obs": 68962747,
+   "place": "New Hanover County, US-NC, US",
+   "date": "2021-01-31"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456518701/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) cjmatheson, some rights reserved (CC BY-NC)",
@@ -50,14 +58,6 @@
    "date": "2022-10-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/622300940/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Michael Hochstetler, some rights reserved (CC BY-NC)",
-   "obs": 341797116,
-   "place": "Fort De Soto(North Beach)",
-   "date": "2026-03-05"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/243134022/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Hawk T., some rights reserved (CC BY)",
@@ -66,18 +66,18 @@
    "date": "2022-11-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111690093/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Ken-ichi Ueda, some rights reserved (CC BY)",
-   "obs": 68906340,
-   "place": "Eden Landing Ecological Reserve, Alameda County, CA, USA",
-   "date": "2021-01-30"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/622300940/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Michael Hochstetler, some rights reserved (CC BY-NC)",
+   "obs": 341797116,
+   "place": "Fort De Soto(North Beach)",
+   "date": "2026-03-05"
   }
  ],
  "wiki": {
   "title": "Marbled godwit",
   "url": "https://en.wikipedia.org/wiki/Marbled_godwit",
-  "revision": 1352447641,
+  "revision": 1387263327,
   "sections": [
    {
     "h": null,

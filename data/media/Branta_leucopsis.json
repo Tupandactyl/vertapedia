@@ -1,10 +1,10 @@
 {
  "sci": "Branta leucopsis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 7101,
   "name": "Branta leucopsis",
-  "observations": 20793,
+  "observations": 21668,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Barnacle_goose",
   "common": "Barnacle Goose"
  },
@@ -34,20 +34,20 @@
    "date": "2018-05-22"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/349276143/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dennis Falkenstrøm, some rights reserved (CC BY-NC)",
+   "obs": 198198512,
+   "place": "4874 Gedser, Danmark",
+   "date": "2024-01-27"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/337870354/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Ольга Панина, some rights reserved (CC BY-NC)",
    "obs": 192463695,
    "place": "Юго-Восточный административный округ, Москва, Россия",
    "date": "2023-11-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470778577/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) seabirder, some rights reserved (CC BY-NC)",
-   "obs": 261991709,
-   "place": "Ballymuldorry, Co. Sligo, Ireland",
-   "date": "2025-02-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/488092022/{size}.jpg",
@@ -58,26 +58,26 @@
    "date": "2023-04-04"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470778577/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) seabirder, some rights reserved (CC BY-NC)",
+   "obs": 261991709,
+   "place": "Ballymuldorry, Co. Sligo, Ireland",
+   "date": "2025-02-17"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/586932557/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) whinaem, some rights reserved (CC BY-NC)",
    "obs": 324295075,
    "place": "Dumfries and Galloway, UK",
    "date": "2025-10-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345667608/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) mariula92, some rights reserved (CC BY-NC)",
-   "obs": 196351942,
-   "place": "проспект Андропова, Москва, Москва, RU",
-   "date": "2024-01-09"
   }
  ],
  "wiki": {
   "title": "Barnacle goose",
   "url": "https://en.wikipedia.org/wiki/Barnacle_goose",
-  "revision": 1369802615,
+  "revision": 1382146944,
   "sections": [
    {
     "h": null,
@@ -98,7 +98,7 @@
     "h": "Distribution and population size",
     "level": 2,
     "paras": [
-     "There are three original populations of barnacle geese, with separate breeding and wintering ranges. Since the 1960s, two new breeding populations have established themselves, both located along migration routes of two of the original populations. The five populations are:",
+     "The three original populations of barnacle geese have separate breeding and wintering ranges. Since the 1960s, two new breeding populations have established themselves, both located along migration routes of two of the original populations. The five populations are:",
      "Breeding in eastern Greenland, wintering on the Hebrides of western Scotland and in western Ireland. Population increased from about 7,000 individuals in the 1960s to 44,000 in 2011.",
      "A recently established population, derived from the Greenland population, has bred more-or-less regularly in Iceland since 1964. The population has rapidly increased in the last few decades, with more than 4000 breeding pairs in 2024. They winter in the same area as Greenland population.",
      "Breeding on Svalbard, Norway, and wintering almost entirely in Solway Firth on the England/Scotland border, with small numbers elsewhere in the region, particularly around Budle Bay in Northumberland. This population increased from a few hundred individuals in the 1940s to about 34,000 in 2004, and 40,000 by the start of the 2020s.",
@@ -120,7 +120,7 @@
     "h": "Ecology, behaviour, and life history",
     "level": 2,
     "paras": [
-     "Barnacle geese nest either on small islands, or high on mountain cliffs at heights of up to 200–300 m above the surrounding terrain, where they are more safe from predators (primarily Arctic foxes and polar bears), but also up to a kilometre away from their feeding areas in lakes and rivers. Like all geese, the goslings are not fed by the adults; instead of bringing food to the newly hatched goslings, the goslings follow the parents in their first day of life to good feeding areas. Unable to fly, the goslings jump off the cliff and fall; their small size, feathery down, and very light weight normally protects them from injury when they hit the rocks below, but some may die from the impact. Arctic foxes are attracted by the noise made by the parent geese during this time, and capture any dead or injured goslings. The foxes also stalk the young as they are led by the parents to wetland feeding areas. Due to these hardships only 50% of the chicks survive the first month."
+     "Barnacle geese nest either on small islands, or high on mountain cliffs at heights of up to 200–300 m above the surrounding terrain, where they are safer from predators (primarily Arctic foxes and polar bears), but also up to a kilometre away from their feeding areas in lakes and rivers. Like all geese, the goslings are not fed by the adults; instead of bringing food to the newly hatched goslings, the goslings follow the parents in their first day of life to good feeding areas. Unable to fly, the goslings jump off the cliff and fall; their small size, feathery down, and very light weight normally protects them from injury when they hit the rocks below, but some may die from the impact. Arctic foxes are attracted by the noise made by the parent geese during this time, so capture any dead or injured goslings. The foxes also stalk the young as they are led by the parents to wetland feeding areas. Due to these hardships only 50% of the chicks survive the first month."
     ]
    },
    {
@@ -152,42 +152,42 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1954722/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools",
+   "attribution": "(с) Paul Cools, некоторые права защищены (CC BY-NC), загрузил Paul Cools",
    "photo": 1954722,
    "pos": 0
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/94321188/{size}.jpeg",
    "license": "cc-by",
-   "attribution": "(c) Christoph Moning, some rights reserved (CC BY), uploaded by Christoph Moning",
+   "attribution": "(с) Christoph Moning, некоторые права защищены (CC BY), загрузил Christoph Moning",
    "photo": 94321188,
    "pos": 2
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/19580277/{size}.png",
    "license": "cc-by",
-   "attribution": "(c) Karen (with occasional help from Mike), some rights reserved (CC BY), uploaded by Karen (with occasional help from Mike)",
+   "attribution": "(с) Karen (with occasional help from Mike), некоторые права защищены (CC BY), загрузил Karen (with occasional help from Mike)",
    "photo": 19580277,
    "pos": 3
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98751511/{size}.jpeg",
    "license": "cc-by",
-   "attribution": "(c) Christoph Moning, some rights reserved (CC BY), uploaded by Christoph Moning",
+   "attribution": "(с) Christoph Moning, некоторые права защищены (CC BY), загрузил Christoph Moning",
    "photo": 98751511,
    "pos": 4
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/19580325/{size}.png",
    "license": "cc-by",
-   "attribution": "(c) Karen (with occasional help from Mike), some rights reserved (CC BY), uploaded by Karen (with occasional help from Mike)",
+   "attribution": "(с) Karen (with occasional help from Mike), некоторые права защищены (CC BY), загрузил Karen (with occasional help from Mike)",
    "photo": 19580325,
    "pos": 5
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/127379042/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) acanthis, some rights reserved (CC BY-NC)",
+   "attribution": "(с) acanthis, некоторые права защищены (CC BY-NC)",
    "photo": 127379042,
    "pos": 6
   }

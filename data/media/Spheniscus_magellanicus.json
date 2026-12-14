@@ -1,10 +1,10 @@
 {
  "sci": "Spheniscus magellanicus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 3812,
   "name": "Spheniscus magellanicus",
-  "observations": 9020,
+  "observations": 9410,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Magellanic_penguin",
   "common": "Magellanic Penguin"
  },
@@ -34,20 +34,20 @@
    "date": "2024-11-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341382441/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Sebastián Lescano, some rights reserved (CC BY-NC)",
-   "obs": 194242366,
-   "place": "Océano Pacífico, Región de Los Lagos, CL",
-   "date": "2023-12-17"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458090750/{size}.jpeg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) Murielle Moya, some rights reserved (CC BY-NC-SA)",
    "obs": 255603412,
    "place": "Punta Arenas, Magallanes y la Antártica Chilena, Chile",
    "date": "2024-12-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341382441/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sebastián Lescano, some rights reserved (CC BY-NC)",
+   "obs": 194242366,
+   "place": "Océano Pacífico, Región de Los Lagos, CL",
+   "date": "2023-12-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/417719861/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Magellanic penguin",
   "url": "https://en.wikipedia.org/wiki/Magellanic_penguin",
-  "revision": 1363047025,
+  "revision": 1387538878,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Tyto javanica",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 370399,
   "name": "Tyto javanica",
-  "observations": 3633,
+  "observations": 3892,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Eastern_barn_owl",
   "common": "Eastern Barn Owl"
  },
@@ -16,6 +16,14 @@
    "obs": 183283609,
    "place": "Arapohue, New Zealand",
    "date": "2023-05-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458956392/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) khalebyordan, some rights reserved (CC BY-NC)",
+   "obs": 256035893,
+   "place": "Maluku Utara, ID",
+   "date": "2024-12-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/106248063/{size}.jpg",
@@ -58,14 +66,6 @@
    "date": "2022-01-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/320803210/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) ꦥꦤ꧀ꦗꦶꦒꦸꦱ꧀ꦠꦶꦄꦏ꧀ꦧꦂ, some rights reserved (CC BY)",
-   "obs": 183844604,
-   "place": "Indonesia",
-   "date": "2023-09-17"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/157027621/{size}.jpg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) Ashley Anderson, some rights reserved (CC BY-NC-SA)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Eastern barn owl",
   "url": "https://en.wikipedia.org/wiki/Eastern_barn_owl",
-  "revision": 1364144905,
+  "revision": 1383565700,
   "sections": [
    {
     "h": null,

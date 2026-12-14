@@ -1,10 +1,10 @@
 {
  "sci": "Mareca sibilatrix",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 558442,
   "name": "Mareca sibilatrix",
-  "observations": 4054,
+  "observations": 4313,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Chiloé_wigeon",
   "common": "Chiloe Wigeon"
  },
@@ -36,18 +36,10 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350635723/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Eliot Stein-Deffarges J., some rights reserved (CC BY-NC)",
+   "attribution": "(c) eliot13, some rights reserved (CC BY-NC)",
    "obs": 198887758,
    "place": "06250 Mougins, France",
    "date": "2011-03-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253300821/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nicolás Cesarini, some rights reserved (CC BY-NC)",
-   "obs": 147229058,
-   "place": "Río Pinturas, Santa Cruz, Argentina",
-   "date": "2023-01-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/643056188/{size}.jpg",
@@ -56,6 +48,14 @@
    "obs": 352328405,
    "place": "Aartswoud, Netherlands",
    "date": "2026-04-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253300821/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nicolás Cesarini, some rights reserved (CC BY-NC)",
+   "obs": 147229058,
+   "place": "Río Pinturas, Santa Cruz, Argentina",
+   "date": "2023-01-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/423986285/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Chiloé wigeon",
   "url": "https://en.wikipedia.org/wiki/Chilo%C3%A9_wigeon",
-  "revision": 1369386212,
+  "revision": 1380658671,
   "sections": [
    {
     "h": null,

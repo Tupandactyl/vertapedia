@@ -1,10 +1,10 @@
 {
  "sci": "Cygnus cygnus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 6916,
   "name": "Cygnus cygnus",
-  "observations": 23833,
+  "observations": 25141,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Whooper_swan",
   "common": "Whooper Swan"
  },
@@ -34,14 +34,6 @@
    "date": "2022-01-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174509207/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Наталия, some rights reserved (CC BY-NC)",
-   "obs": 104162417,
-   "place": "Алтайский край, Россия, 659545",
-   "date": "2022-01-01"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72459515/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Ирина Скороходова, some rights reserved (CC BY-NC)",
@@ -50,9 +42,17 @@
    "date": "2020-05-10"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174509207/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Наталия, some rights reserved (CC BY-NC)",
+   "obs": 104162417,
+   "place": "Алтайский край, Россия, 659545",
+   "date": "2022-01-01"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/648181650/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Lucía, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Lucía HS, some rights reserved (CC BY-NC)",
    "obs": 355427269,
    "place": "79 Freiburg im Breisgau-West, Germany",
    "date": "2026-04-26"
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Whooper swan",
   "url": "https://en.wikipedia.org/wiki/Whooper_swan",
-  "revision": 1366800487,
+  "revision": 1386485372,
   "sections": [
    {
     "h": null,

@@ -1,6 +1,6 @@
 {
  "sci": "Treron floris",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 3399,
   "name": "Treron floris",
@@ -9,6 +9,22 @@
   "common": "Flores Green-Pigeon"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/737403922/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Bruce Wedderburn, some rights reserved (CC BY-NC)",
+   "obs": 401742862,
+   "place": "Nusa Tenggara Timur, ID",
+   "date": "2026-09-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/737364026/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Bruce Wedderburn, some rights reserved (CC BY-NC)",
+   "obs": 401722754,
+   "place": "Manggarai, ID-NT, ID",
+   "date": "2026-09-20"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/330682703/{size}.jpg",
    "license": "cc-by",
@@ -21,7 +37,7 @@
  "wiki": {
   "title": "Flores green pigeon",
   "url": "https://en.wikipedia.org/wiki/Flores_green_pigeon",
-  "revision": 1339560035,
+  "revision": 1385814444,
   "sections": [
    {
     "h": null,
@@ -42,24 +58,5 @@
    "photo": 330682703,
    "pos": 0
   }
- ],
- "commons": [
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Naturalis_Biodiversity_Center_-_ZMA.AVES.56882_-_Treron_floris_Wallace%2C_1864_-_Columbidae_-_skin_specimen.jpeg/960px-Naturalis_Biodiversity_Center_-_ZMA.AVES.56882_-_Treron_floris_Wallace%2C_1864_-_Columbidae_-_skin_specimen.jpeg",
-   "page": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_ZMA.AVES.56882_-_Treron_floris_Wallace,_1864_-_Columbidae_-_skin_specimen.jpeg",
-   "license": "CC BY-SA 3.0",
-   "artist": "Wallace, 1864",
-   "title": "Naturalis Biodiversity Center - ZMA.AVES.56882 - Treron floris Wallace, 1864 - Columbidae - skin specimen.jpeg"
-  },
-  {
-   "src": "commons",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Flores_green_pigeon_%28Treron_floris%29.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Flores_green_pigeon_(Treron_floris).jpg",
-   "license": "CC BY 4.0",
-   "artist": "desertnaturalist",
-   "title": "Flores green pigeon (Treron floris).jpg"
-  }
- ],
- "commons_checked": "2026-11-16"
+ ]
 }

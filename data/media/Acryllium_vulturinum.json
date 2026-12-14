@@ -1,10 +1,10 @@
 {
  "sci": "Acryllium vulturinum",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1449,
   "name": "Acryllium vulturinum",
-  "observations": 881,
+  "observations": 945,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Vulturine_guineafowl",
   "common": "Vulturine Guineafowl"
  },
@@ -50,14 +50,6 @@
    "date": "2012-07-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/163226039/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Douglas J. Long, some rights reserved (CC BY-NC)",
-   "obs": 98078329,
-   "place": "Tsavo N. Park, Kenya",
-   "date": "2021-09-22"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/703166019/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) wicus leeuwner, some rights reserved (CC BY-NC)",
@@ -66,12 +58,20 @@
    "date": "2026-02-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354882350/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/163226039/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) billyschofield, some rights reserved (CC BY-NC)",
-   "obs": 201077076,
-   "place": "Samburu National Reserve, Kenya",
-   "date": "2024-02-11"
+   "attribution": "(c) Douglas J. Long, some rights reserved (CC BY-NC)",
+   "obs": 98078329,
+   "place": "Tsavo N. Park, Kenya",
+   "date": "2021-09-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/75545753/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
+   "obs": 47628842,
+   "place": "Waso, Kenya",
+   "date": "2011-11-15"
   }
  ],
  "wiki": {

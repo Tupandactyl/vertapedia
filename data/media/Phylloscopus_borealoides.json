@@ -1,10 +1,10 @@
 {
  "sci": "Phylloscopus borealoides",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 117009,
   "name": "Phylloscopus borealoides",
-  "observations": 507,
+  "observations": 537,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Sakhalin_leaf_warbler",
   "common": "Sakhalin Leaf Warbler"
  },
@@ -18,20 +18,12 @@
    "date": "2022-06-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/555073920/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444802429/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Vyacheslav Luzanov, some rights reserved (CC BY-NC)",
-   "obs": 307715993,
-   "place": "г. Южно-Сахалинск, Сахалинская обл., Россия",
-   "date": "2024-06-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/201086570/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Валерия Ковалева, some rights reserved (CC BY)",
-   "obs": 118980570,
-   "place": "Южно-Сахалінськ, Сахалінська область, Росія",
-   "date": "2022-05-27"
+   "attribution": "(c) Tan Kok Hui, some rights reserved (CC BY-NC)",
+   "obs": 248887216,
+   "place": "Petai Trail, Singapore",
+   "date": "2021-11-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/197159566/{size}.jpeg",
@@ -42,26 +34,18 @@
    "date": "2021-01-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444802429/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Tan Kok Hui, some rights reserved (CC BY-NC)",
-   "obs": 248887216,
-   "place": "Petai Trail, Singapore",
-   "date": "2021-11-27"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/201086570/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Валерия Ковалева, some rights reserved (CC BY)",
+   "obs": 118980570,
+   "place": "Южно-Сахалінськ, Сахалінська область, Росія",
+   "date": "2022-05-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/395383525/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Татьяна Косых, some rights reserved (CC BY-NC)",
-   "obs": 223164387,
-   "place": "Сахалинская обл., Россия, 693010",
-   "date": "2024-06-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/555073934/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/555073920/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Vyacheslav Luzanov, some rights reserved (CC BY-NC)",
-   "obs": 307715992,
+   "obs": 307715993,
    "place": "г. Южно-Сахалинск, Сахалинская обл., Россия",
    "date": "2024-06-02"
   },
@@ -72,20 +56,42 @@
    "obs": 292288213,
    "place": "г. Южно-Сахалинск, Сахалинская обл., Россия",
    "date": "2025-05-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/555073934/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Vyacheslav Luzanov, some rights reserved (CC BY-NC)",
+   "obs": 307715992,
+   "place": "г. Южно-Сахалинск, Сахалинская обл., Россия",
+   "date": "2024-06-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/395383525/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Татьяна Косых, some rights reserved (CC BY-NC)",
+   "obs": 223164387,
+   "place": "Сахалинская обл., Россия, 693010",
+   "date": "2024-06-16"
   }
  ],
  "wiki": {
   "title": "Sakhalin leaf warbler",
   "url": "https://en.wikipedia.org/wiki/Sakhalin_leaf_warbler",
-  "revision": 1315296697,
+  "revision": 1388319202,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The Sakhalin leaf warbler (Phylloscopus borealoides) is a species of Old World warbler in the family Phylloscopidae.",
-     "It is found in Sakhalin, the Kuril Islands and Japan; it winters to the Amami and Okinawa islands and Indochina.",
-     "Its natural habitat is temperate forests."
+     "The Sakhalin leaf warbler (Phylloscopus borealoides) is a species of Old World warbler in the family Phylloscopidae. It is a migratory bird, spending summers breeding in in Sakhalin, the Kuril Islands and Japan down to Honshu and winters in southern Japan and Southeast Asia. It is closely related to and difficult to distinguish from the pale-legged leaf warbler, but can be identified by its lower-pitched vocalizations and slightly more greenish upperparts."
+    ]
+   },
+   {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
+     "The Sakhalin leaf warbler was first described by Leonid Aleksandrovich Portenko in 1950, then as a subspecies of the pale-legged leaf warbler (P. tenellipes), with the type locality being \"Kunashir, southern Kuril Islands\"; it was subsequently elevated to the status of a species in its own right. The specific name borealoides is derived from the specific name of the Arctic warbler, borealis, and the Greek suffix oidēs 'resembling'.",
+     "A 2018 molecular phylogenetics study of the leaf warblers recovered the species as part of a clade consisting of it, P. borealis, P. examinandus, P. xanthodryas and P. tenellipes, the latter of which (the pale-legged leaf warbler) is a sister taxon of the Sakhalin leaf warbler."
     ]
    },
    {
@@ -93,14 +99,15 @@
     "level": 2,
     "paras": [
      "It has a long white supercilium and broad, dark brown eye-stripes. Its crown, upper parts, and bill are also dark brown. It has greenish-brown cheeks and its ear-coverts are mottled. Its bill has a pink base that extends to the lower mandible. Its legs are pale pinkish-brown.",
-     "It is easily confused with the pale-legged leaf warbler. One possible distinguishing feature is that its upperparts are slightly more greenish. It is more easily distinguished by its lower-pitched vocalizations, but some overlap does exist in the species' pitch ranges."
+     "It is easily confused with the pale-legged leaf warbler. One possible distinguishing feature is that its upperparts are slightly more greenish. It is more easily distinguished by its lower-pitched vocalizations, but some overlap does exist in the species' pitch ranges; it is especially hard to distinguish between the two outside of the breeding season, when they are silent.",
+     "It nests in shrubs."
     ]
    },
    {
-    "h": "Breeding",
+    "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "It nests in shrubs."
+     "The Sakhalin leaf warbler is a migratory bird, with a breeding range spanning Sakhalin, the Kuril Islands and the many islands of Japan down to and including Honshu. Its non-breeding range remains somewhat enigmatic due to the difficulty of distinguishing the species from the pale-legged leaf warbler when they are silent, but it is known that most individuals winter in Southeast Asia, as far south down the Malay Peninsula as Singapore, although some individuals winter in southern Japan."
     ]
    }
   ]

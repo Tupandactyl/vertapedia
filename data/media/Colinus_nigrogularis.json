@@ -1,10 +1,10 @@
 {
  "sci": "Colinus nigrogularis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1321,
   "name": "Colinus nigrogularis",
-  "observations": 605,
+  "observations": 627,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Yucatan_bobwhite",
   "common": "Black-throated Bobwhite"
  },
@@ -26,14 +26,6 @@
    "date": "2015-11-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/24673235/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Alvaro Monter Pozos, some rights reserved (CC BY-NC)",
-   "obs": 16403164,
-   "place": "Dzemul, Yuc., México",
-   "date": "2018-08-14"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/80903490/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Alvaro Monter Pozos, some rights reserved (CC BY-NC)",
@@ -48,6 +40,14 @@
    "obs": 354559378,
    "place": "Calle 44, Tizimín, Yuc., MX",
    "date": "2026-04-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/24673235/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Alvaro Monter Pozos, some rights reserved (CC BY-NC)",
+   "obs": 16403164,
+   "place": "Dzemul, Yuc., México",
+   "date": "2018-08-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/697977449/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Yucatan bobwhite",
   "url": "https://en.wikipedia.org/wiki/Yucatan_bobwhite",
-  "revision": 1315358827,
+  "revision": 1379735166,
   "sections": [
    {
     "h": null,

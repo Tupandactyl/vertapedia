@@ -1,14 +1,22 @@
 {
  "sci": "Nomonyx dominicus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 7172,
   "name": "Nomonyx dominicus",
-  "observations": 1117,
+  "observations": 1140,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Masked_duck",
   "common": "Masked Duck"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451098410/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) joseluisblazquez, some rights reserved (CC BY-NC)",
+   "obs": 252039221,
+   "place": "Av. Dr. Tristán Achával Rodríguez 1550, C1768 CABA, Argentina",
+   "date": "2024-11-15"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/535422249/{size}.jpg",
    "license": "cc-by-nc",
@@ -16,14 +24,6 @@
    "obs": 297306375,
    "place": "Barra Nova, Mal. Deodoro - AL, 57160-000, Brasil",
    "date": "2025-05-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/691780239/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) eduardovieira17, some rights reserved (CC BY-NC)",
-   "obs": 378252156,
-   "place": "Barra Nova, Mal. Deodoro - AL, 57160-000, Brasil",
-   "date": "2026-07-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/512138678/{size}.jpg",
@@ -34,12 +34,12 @@
    "date": "2025-05-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451098410/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/691780239/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) joseluisblazquez, some rights reserved (CC BY-NC)",
-   "obs": 252039221,
-   "place": "Av. Dr. Tristán Achával Rodríguez 1550, C1768 CABA, Argentina",
-   "date": "2024-11-15"
+   "attribution": "(c) eduardovieira17, some rights reserved (CC BY-NC)",
+   "obs": 378252156,
+   "place": "Barra Nova, Mal. Deodoro - AL, 57160-000, Brasil",
+   "date": "2026-07-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/631996550/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Masked duck",
   "url": "https://en.wikipedia.org/wiki/Masked_duck",
-  "revision": 1335015793,
+  "revision": 1387263406,
   "sections": [
    {
     "h": null,

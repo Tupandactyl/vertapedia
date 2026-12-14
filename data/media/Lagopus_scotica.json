@@ -1,10 +1,10 @@
 {
  "sci": "Lagopus scotica",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1580323,
   "name": "Lagopus scotica",
-  "observations": 1181,
+  "observations": 1242,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Red_grouse",
   "common": "Red Grouse"
  },
@@ -16,6 +16,14 @@
    "obs": 119403573,
    "place": "Lancashire, UK",
    "date": "2022-05-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/191063916/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Gergely Nigg, some rights reserved (CC BY)",
+   "obs": 113084767,
+   "place": "Highland Council, UK",
+   "date": "2022-04-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/214581873/{size}.jpeg",
@@ -64,20 +72,12 @@
    "obs": 97568162,
    "place": "Glossop SK13 1HY, UK",
    "date": "2021-10-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/18115731/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jeremy Barker, some rights reserved (CC BY-NC)",
-   "obs": 12541838,
-   "place": "Aberdeenshire, UK",
-   "date": "1998-05-09"
   }
  ],
  "wiki": {
   "title": "Red grouse",
   "url": "https://en.wikipedia.org/wiki/Red_grouse",
-  "revision": 1366236220,
+  "revision": 1388316754,
   "sections": [
    {
     "h": null,
@@ -161,7 +161,9 @@
     "h": "Scientific study",
     "level": 2,
     "paras": [
-     "Red grouse have been the subject of extensive scientific study due to their economic and social importance as well as their unusual lifecycle and biological traits. They were the subject of some of the earliest studies of population biology in birds, as detailed in The Grouse in Health and in Disease by Lord Lovat in 1911. Since the mid-20th century they have been the focus of ongoing research by numerous organisations and individuals. Significant contributions have been made by the Institute of Terrestrial Ecology in the eastern Cairngorms, and by the Game & Wildlife Conservation Trust in the Central Highlands. Contemporary research continues to explore diverse aspects of grouse biology, with a substantial corpus of published literature available."
+     "An example of red grouse early scientific literature is found in Charles Darwin's On the Origin of Species (1859). The British red grouse is mentioned as a variety of the Norwegian species, with Darwin remarking there is a greater number of British red grouse (throwing the claim of the British as the variety and not the Norwegian into question). Today, the Norwegian red grouse Darwin referred to is actually the willow ptarmigan.",
+     "Red grouse have been the subject of extensive scientific study due to their economic and social importance as well as their unusual lifecycle and biological traits. They were the subject of some of the earliest studies of population biology in birds, as detailed in The Grouse in Health and in Disease by Lord Lovat in 1911. One of the individuals who worked on this inquiry was the polar explorer and ornithologist Edward Wilson, who suspected that the disease plaguing the red grouse population was caused by a threadworm.",
+     "Since the mid-20th century they have been the focus of ongoing research by numerous organisations and individuals. Significant contributions have been made by the Institute of Terrestrial Ecology in the eastern Cairngorms, and by the Game & Wildlife Conservation Trust in the Central Highlands. Contemporary research continues to explore diverse aspects of grouse biology, with a substantial corpus of published literature available."
     ]
    },
    {

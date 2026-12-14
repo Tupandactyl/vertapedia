@@ -1,10 +1,10 @@
 {
  "sci": "Pterodroma inexpectata",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4037,
   "name": "Pterodroma inexpectata",
-  "observations": 304,
+  "observations": 331,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Mottled_petrel",
   "common": "Mottled Petrel"
  },
@@ -50,14 +50,6 @@
    "date": "2022-05-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3105686/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) C Yasuda, some rights reserved (CC BY-NC)",
-   "obs": 2748235,
-   "place": "Tasman Sea",
-   "date": "2016-01-11"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/257645435/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Bert Filemyr, some rights reserved (CC BY-NC)",
@@ -72,12 +64,20 @@
    "obs": 336300098,
    "place": null,
    "date": "2026-01-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/616483698/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) David Vander Pluym, some rights reserved (CC BY-NC)",
+   "obs": 338946300,
+   "place": null,
+   "date": "2017-12-01"
   }
  ],
  "wiki": {
   "title": "Mottled petrel",
   "url": "https://en.wikipedia.org/wiki/Mottled_petrel",
-  "revision": 1314819508,
+  "revision": 1387515350,
   "sections": [
    {
     "h": null,

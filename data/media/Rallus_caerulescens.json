@@ -1,10 +1,10 @@
 {
  "sci": "Rallus caerulescens",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 248,
   "name": "Rallus caerulescens",
-  "observations": 295,
+  "observations": 302,
   "wikipedia_url": "http://en.wikipedia.org/wiki/African_rail",
   "common": "African Rail"
  },
@@ -42,14 +42,6 @@
    "date": "2026-07-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32335908/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) daniellelouw, some rights reserved (CC BY-NC)",
-   "obs": 20946439,
-   "place": "George, George, WC, ZA",
-   "date": "2019-01-27"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59608959/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Colin Ralston, some rights reserved (CC BY-NC)",
@@ -58,12 +50,12 @@
    "date": "2020-01-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/86935163/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 54629842,
-   "place": "Campher's Drift, George, 6529, South Africa",
-   "date": "2020-03-21"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32335908/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) daniellelouw, some rights reserved (CC BY-NC)",
+   "obs": 20946439,
+   "place": "George, George, WC, ZA",
+   "date": "2019-01-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/173565988/{size}.jpeg",
@@ -72,6 +64,14 @@
    "obs": 103671190,
    "place": "Borrowdale Brook, Harare, Zimbabwe",
    "date": "2021-12-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/86935163/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 54629842,
+   "place": "Campher's Drift, George, 6529, South Africa",
+   "date": "2020-03-21"
   }
  ],
  "wiki": {

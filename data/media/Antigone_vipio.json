@@ -1,14 +1,22 @@
 {
  "sci": "Antigone vipio",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 508057,
   "name": "Antigone vipio",
-  "observations": 1462,
+  "observations": 1584,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-naped_crane",
   "common": "White-naped Crane"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/295866011/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) ZhenningLiu, some rights reserved (CC BY-NC)",
+   "obs": 170573558,
+   "place": "Chifeng, CN-NM, CN",
+   "date": "2023-06-24"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611830126/{size}.jpg",
    "license": "cc-by-nc",
@@ -34,14 +42,6 @@
    "date": "2024-02-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/295866011/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) ZhenningLiu, some rights reserved (CC BY-NC)",
-   "obs": 170573558,
-   "place": "Chifeng, CN-NM, CN",
-   "date": "2023-06-24"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612832179/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Anton Sasin, some rights reserved (CC BY-NC)",
@@ -50,20 +50,20 @@
    "date": "2026-01-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174893109/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Leslie Hurteau, some rights reserved (CC BY-NC)",
-   "obs": 104384086,
-   "place": "Gangwon-do, KR",
-   "date": "2022-01-01"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27603575/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) cranesave, some rights reserved (CC BY-NC)",
    "obs": 18053350,
    "place": "Gyeongsangbuk-do, KR",
    "date": "2018-10-31"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174893109/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Leslie Hurteau, some rights reserved (CC BY-NC)",
+   "obs": 104384086,
+   "place": "Gangwon-do, KR",
+   "date": "2022-01-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/466376052/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "White-naped crane",
   "url": "https://en.wikipedia.org/wiki/White-naped_crane",
-  "revision": 1378199602,
+  "revision": 1387117179,
   "sections": [
    {
     "h": null,

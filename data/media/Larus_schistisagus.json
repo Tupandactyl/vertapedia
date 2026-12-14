@@ -1,10 +1,10 @@
 {
  "sci": "Larus schistisagus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4366,
   "name": "Larus schistisagus",
-  "observations": 3835,
+  "observations": 4051,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Slaty-backed_gull",
   "common": "Slaty-backed Gull"
  },
@@ -18,12 +18,36 @@
    "date": "2018-08-28"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/762781230/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) k1tsuneudon, some rights reserved (CC BY-NC)",
+   "obs": 414359722,
+   "place": "Hokkaido, JP",
+   "date": "2024-07-21"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111528388/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Liam Singh, some rights reserved (CC BY-NC)",
    "obs": 68819894,
    "place": "Royston, BC, Canada",
    "date": "2020-03-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772141049/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Philip Rößler, some rights reserved (CC BY-NC)",
+   "obs": 419031541,
+   "place": "Kawartha Lakes, ON, Canada",
+   "date": "2026-12-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456948900/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Markus K. Legzdins, some rights reserved (CC BY-NC)",
+   "obs": 255033178,
+   "place": "Kawartha Lakes, ON K9V 5K7, Canada",
+   "date": "2024-12-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/330920492/{size}.jpg",
@@ -48,36 +72,12 @@
    "obs": 149852360,
    "place": "Wendy Park, 2800 Whiskey Island Dr, Cleveland, OH 44102, USA",
    "date": "2023-02-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469647648/{size}.jpeg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Woochan Seo, some rights reserved (CC BY-NC-SA)",
-   "obs": 261420152,
-   "place": "Donghae-daero, Toseong-myeon, Goseong-gun, Gangwon-do, South Korea",
-   "date": "2025-01-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59541493/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) hdmiller, some rights reserved (CC BY-NC)",
-   "obs": 37546276,
-   "place": "Chitose, Hokkaido, Japan",
-   "date": "2019-10-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/187457712/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Валерия Ковалева, some rights reserved (CC BY)",
-   "obs": 111071191,
-   "place": "Рыболовецкий Колхоз Им. Ленина, Петропавловск-Камчатский, Камчатский край, Росія, 683905",
-   "date": "2022-04-11"
   }
  ],
  "wiki": {
   "title": "Slaty-backed gull",
   "url": "https://en.wikipedia.org/wiki/Slaty-backed_gull",
-  "revision": 1353450998,
+  "revision": 1380726292,
   "sections": [
    {
     "h": null,

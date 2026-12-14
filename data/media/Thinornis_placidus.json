@@ -1,14 +1,22 @@
 {
  "sci": "Thinornis placidus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1580337,
   "name": "Thinornis placidus",
-  "observations": 2866,
+  "observations": 2982,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Long-billed_plover",
   "common": "Long-billed Plover"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/773251530/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Nat Panda, some rights reserved (CC BY-NC-SA)",
+   "obs": 419566539,
+   "place": "Opposite Golf Course, Wudang District, Guiyang, Guizhou, China",
+   "date": "2026-11-27"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/291766189/{size}.jpeg",
    "license": "cc-by-nc",
@@ -64,20 +72,12 @@
    "obs": 140852894,
    "place": "Барабашское, Приморский край, Россия, 692723",
    "date": "2022-05-22"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/229677075/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 134716837,
-   "place": "Морская улица, Ольгинский район, Приморский край, RU",
-   "date": "2022-09-12"
   }
  ],
  "wiki": {
   "title": "Long-billed plover",
   "url": "https://en.wikipedia.org/wiki/Long-billed_plover",
-  "revision": 1358917611,
+  "revision": 1385154805,
   "sections": [
    {
     "h": null,

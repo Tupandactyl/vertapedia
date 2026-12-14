@@ -1,10 +1,10 @@
 {
  "sci": "Bambusicola fytchii",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1206,
   "name": "Bambusicola fytchii",
-  "observations": 105,
+  "observations": 110,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Mountain_bamboo_partridge",
   "common": "Mountain Bamboo-Partridge"
  },
@@ -34,14 +34,6 @@
    "date": "2018-02-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363353411/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Uday Agashe, some rights reserved (CC BY-NC)",
-   "obs": 205490443,
-   "place": "Phawngpui National Park, Mizoram 796810, India",
-   "date": "2024-03-26"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598254521/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Sajee Kongsuwan, some rights reserved (CC BY-NC)",
@@ -50,12 +42,12 @@
    "date": "2025-12-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/548764927/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Rejoice Gassah, some rights reserved (CC BY)",
-   "obs": 304407861,
-   "place": "Farkawn, Mizoram 796320, India",
-   "date": "2025-04-26"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363353411/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Uday Agashe, some rights reserved (CC BY-NC)",
+   "obs": 205490443,
+   "place": "Phawngpui National Park, Mizoram 796810, India",
+   "date": "2024-03-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612570970/{size}.jpg",
@@ -64,6 +56,14 @@
    "obs": 337024051,
    "place": "Ton Phueng Tai, Fang District, Chiang Mai 50110, Tailandia",
    "date": "2026-01-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/548764927/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Rejoice Gassah, some rights reserved (CC BY)",
+   "obs": 304407861,
+   "place": "Farkawn, Mizoram 796320, India",
+   "date": "2025-04-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/259795954/{size}.jpeg",
@@ -77,19 +77,74 @@
  "wiki": {
   "title": "Mountain bamboo partridge",
   "url": "https://en.wikipedia.org/wiki/Mountain_bamboo_partridge",
-  "revision": 1314773784,
+  "revision": 1390492960,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The mountain bamboo partridge (Bambusicola fytchii) is a species of bird in the family Phasianidae. It is found in Bangladesh, Tibet, India, Laos, Myanmar, Thailand, and Vietnam.",
-     "The binomial commemorates Major-General Albert Fytche.",
-     "Their plumage is a mix of browns, cream and grey. They have distinctive black and white eye stripes and their breast and abdomen is pale with brown speckles.",
-     "Mountain bamboo partridges live close to water in bamboo scrub forest, tall grassland and degraded forest areas with bamboo groves. They remain under shrub cover for much of the day, moving into the open in the early morning and late evening to feed. They will only fly when threatened, returning to cover quickly.",
-     "Breeding occurs in the summer months between March and September. The nest is a simple scraped out dip in the ground lined with grass. The female incubates the eggs for 18 to 19 days. The male meanwhile stays close to the nest and feeds the female and, once hatched, the chicks.",
-     "The diet of the mountain bamboo partridge is primarily tender, young bamboo shoots and the fresh, young foliage, but also includes a wide variety of seeds, berries, shoots and invertebrates.",
-     "The mountain bamboo partridge is fairly common throughout its range. However, population numbers do appear to be declining. Areas of the bamboo partridges' habitat is cleared for agriculture but they have been seen living on the cultivated land. There is some evidence of hunting in parts of their range."
+     "The binomial commemorates Major-General Albert Fytche. The Conservation status according to the IUCN is least concern."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "Adult male: The crown, nape and upper mantle are rufous-brown. A white supercilium contrasts with a black postocular band. The throat, lower ear-coverts and fore neck are rich buff, while the breast is broadly spotted and streaked with dark rufous. The whitish flanks are conspicuously marked with large, black, heart-shaped spots, whereas the central belly and undertail-coverts are largely unmarked buff. The upperparts are greyish olive-brown, with prominent black and chestnut spotting on the mantle, scapulars and wing-coverts. The rump, back and upper tail-coverts are grey and vermiculated. The primaries and secondaries are rufous. The outer tail feathers are rufous with brown barring, while the central tail feathers are barred buff and brown.",
+     "Adult female: Similar to the male, but differs in having a rufous, rather than blackish, postocular band.",
+     "Juvenile: Resembles the adult female but has a paler rufous crown and upperparts that are more buff-grey and less rufous. The breast is greyer and exhibits some dark barring."
+    ]
+   },
+   {
+    "h": "Habitat",
+    "level": 2,
+    "paras": [
+     "The mountain bamboo partridge inhabits a variety of open and scrub-dominated environments at elevations of approximately 500–3,000 metres. Its preferred habitats include bamboo thickets, tall grassland, particularly in damp areas, open scrub, mixed vegetation and woodland containing oak and willow. It is also found in degraded forest and areas of secondary growth.",
+     "The species is frequently associated with areas near water and is sometimes recorded in scrubland and patches of woodland close to villages, including on partially cleared hillsides.",
+     "Mountain bamboo partridges spend much of the day concealed beneath shrubs and dense vegetation, generally emerging into more open areas to forage during the early morning and late evening. They are predominantly terrestrial and usually take flight only when disturbed or threatened, quickly returning to dense cover."
+    ]
+   },
+   {
+    "h": "Distribution",
+    "level": 2,
+    "paras": [
+     "The mountain bamboo partridge (Bambusicola fytchii) is a species of bird in the family Phasianidae. It is native to South and Southeast Asia, with a distribution extending across Bangladesh, China, India, Laos, Myanmar, Thailand and Vietnam. It also occurs in Tibet."
+    ]
+   },
+   {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
+     "The genus contains two subspecies: the nominate Bambusicola fytchii fytchii and B. f. hopkinsoni."
+    ]
+   },
+   {
+    "h": "Behaviour",
+    "level": 2,
+    "paras": []
+   },
+   {
+    "h": "Vocalizations",
+    "level": 3,
+    "paras": [
+     "The mountain bamboo partridge produces loud, resonant vocalizations consisting of rapidly repeated two-note calls, described as similar to those of the black francolin but less shrill. The call has been transcribed as \"che-chiree-che-chiree\", followed by repeated \"chiree\" notes. It has also been described as a continuous, chattering \"pishup, pishup, pishup\". When calling in groups, the combined vocalizations can create the impression of an entire covey calling simultaneously. Flushed birds produce loud screams, while females have been reported to make discordant squawking calls."
+    ]
+   },
+   {
+    "h": "Diet",
+    "level": 3,
+    "paras": [
+     "The mountain bamboo partridge feeds primarily on tender bamboo shoots and young foliage. Its diet also includes a variety of seeds, berries, other plant shoots and invertebrates."
+    ]
+   },
+   {
+    "h": "Reproduction",
+    "level": 3,
+    "paras": [
+     "Mountain bamboo partridges are often observed in groups believed to consist of family units. These groups remain together throughout the winter before dispersing around March.",
+     "During the breeding season, males become particularly vocal. They typically call from elevated positions before descending to the ground. The breeding season generally begins in April in China and may follow a similar pattern in Myanmar. Breeding activity rarely extends beyond July.",
+     "The nest is a shallow scrape on the ground, usually situated among scrub, bamboo or grassland vegetation and lined with grass and leaves. The typical clutch consists of four to six eggs, although clutches of up to eight have been recorded in captivity. The eggs are finely textured, unspotted and vary in colour from creamy buff to deep buff.",
+     "Incubation lasts approximately 18–19 days and is undertaken by the female alone. The male is believed to assist in caring for the chicks after hatching."
     ]
    }
   ]

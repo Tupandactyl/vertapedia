@@ -1,14 +1,22 @@
 {
  "sci": "Patagioenas picazuro",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 3102,
   "name": "Patagioenas picazuro",
-  "observations": 13144,
+  "observations": 13772,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Picazuro_pigeon",
   "common": "Picazuro Pigeon"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727864953/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Wallace Carneiro Almeida, some rights reserved (CC BY)",
+   "obs": 396882903,
+   "place": "Núcleo Rural Córrego Urubu - Lago Norte, Brasília - DF, Brasil",
+   "date": "2026-09-03"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/137954473/{size}.jpeg",
    "license": "cc-by",
@@ -16,6 +24,14 @@
    "obs": 83966805,
    "place": "Jardim Barbacena, Cotia - SP, Brasil",
    "date": "2012-12-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757638566/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Wallace Carneiro Almeida, some rights reserved (CC BY)",
+   "obs": 411811881,
+   "place": "Núcleo Rural Córrego Urubu - Lago Norte, Brasília - DF, Brasil",
+   "date": "2026-10-30"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/565054306/{size}.jpg",
@@ -42,14 +58,6 @@
    "date": "2023-02-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9068746/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jorge Schlemmer, some rights reserved (CC BY-NC)",
-   "obs": 7063597,
-   "place": "Yerba Buena, Tucumán, Argentina",
-   "date": "2017-07-08"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/529350707/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Gabriel Bezerra Almeida, some rights reserved (CC BY-NC)",
@@ -58,26 +66,18 @@
    "date": "2025-06-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/577582001/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9068746/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Sergio Luiz Morais Filho, some rights reserved (CC BY-NC)",
-   "obs": 319514746,
-   "place": "Parque Ecológico Francisco Lins do Rêgo (Parque Ecológico da Pampulha) - Av. Otacílio Negrão de Lima, 7111 - Pampulha, Belo Horizonte - MG, 31365-450, Brasil",
-   "date": "2025-08-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/489712616/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Wagner d'Oliveira Alvim, some rights reserved (CC BY-NC)",
-   "obs": 272207616,
-   "place": "Jardim Parque do Sabia - Tibery, Uberlândia - MG, Brasil",
-   "date": "2025-04-22"
+   "attribution": "(c) Jorge Schlemmer, some rights reserved (CC BY-NC)",
+   "obs": 7063597,
+   "place": "Yerba Buena, Tucumán, Argentina",
+   "date": "2017-07-08"
   }
  ],
  "wiki": {
   "title": "Picazuro pigeon",
   "url": "https://en.wikipedia.org/wiki/Picazuro_pigeon",
-  "revision": 1339068084,
+  "revision": 1385827527,
   "sections": [
    {
     "h": null,

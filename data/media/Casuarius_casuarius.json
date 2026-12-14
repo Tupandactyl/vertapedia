@@ -1,10 +1,10 @@
 {
  "sci": "Casuarius casuarius",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 20500,
   "name": "Casuarius casuarius",
-  "observations": 3637,
+  "observations": 3886,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Southern_cassowary",
   "common": "Southern Cassowary"
  },
@@ -24,6 +24,14 @@
    "obs": 29265859,
    "place": "Tarzali QLD 4885, Australia",
    "date": "2019-06-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/748175672/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) dodobird77, some rights reserved (CC BY-NC)",
+   "obs": 407160215,
+   "place": "Etty Bay Rd, Etty Bay, QLD, AU",
+   "date": "2025-05-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/415762966/{size}.jpg",
@@ -58,26 +66,18 @@
    "date": "2023-12-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/161203172/{size}.png",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 96985521,
-   "place": "Kuranda QLD 4881, Australia",
-   "date": "2018-10-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/165097525/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) bennypenny, some rights reserved (CC BY-NC)",
-   "obs": 99080427,
-   "place": "Cape Tribulation, QLD, AU",
-   "date": "2021-10-23"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346814420/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Oscar Dove, some rights reserved (CC BY)",
+   "obs": 196978347,
+   "place": "Cape Tribulation QLD 4873, Australia",
+   "date": "2023-09-13"
   }
  ],
  "wiki": {
   "title": "Southern cassowary",
   "url": "https://en.wikipedia.org/wiki/Southern_cassowary",
-  "revision": 1377246335,
+  "revision": 1390270246,
   "sections": [
    {
     "h": null,
@@ -88,14 +88,12 @@
     ]
    },
    {
-    "h": "Taxonomy",
+    "h": "Taxonomy and evolution",
     "level": 2,
     "paras": [
-     "Presently, most authorities consider the southern cassowary monotypic, but several subspecies have been described. It has proven very difficult to confirm the validity of these due to individual variations, age-related variations, the relatively few available specimens (and the bright skin of the head and neck – the basis upon which several subspecies have been described – fades in specimens), and that locals are known to have traded live cassowaries for hundreds, if not thousands of years, some of which are likely to have escaped/been deliberately introduced to regions away from their origin.",
-     "Cassowaries are the sister lineage of emus, both being in the family casuariidae.",
-     "The binomial name Casuarius casuarius is derived from its Malay name kesuari. The southern cassowary was first described by Carl Linnaeus, in his 18th-century work Systema Naturae, as Struthio casuarius, from a specimen from Seram, in 1758. It is now the type species of the genus Casuarius.",
-     "Common names for the species include southern cassowary, double-wattled cassowary, Australian cassowary, and two-wattled cassowary.",
-     "The southern cassowary has been described under a large number of scientific names, all of which are now considered taxonomic synonyms for the species."
+     "Presently, most authorities consider the southern cassowary monotypic, but several subspecies have been described. It has proven very difficult to confirm the validity of these due to individual variations, age-related variations, the relatively few available specimens (and the fact that the bright skin of the head and neck – the basis upon which several subspecies have been described – fades in specimens), and that locals are known to have traded live cassowaries for hundreds, if not thousands of years, some of which are likely to have escaped/been deliberately introduced to regions away from their origin. Cassowaries are the sister lineage of emus, both being in the family casuariidae.",
+     "The binomial name Casuarius casuarius is derived from its Malay name kesuari. The southern cassowary was first described by Carl Linnaeus, in his 18th-century work Systema Naturae, as Struthio casuarius, from a specimen from Seram, in 1758. It is now the type species of the genus Casuarius. Common names for the species include southern cassowary, double-wattled cassowary, Australian cassowary, and two-wattled cassowary. The southern cassowary has been described under a large number of scientific names, all of which are now considered taxonomic synonyms for the species.",
+     "The following cladogram of phylogeny was generated from DNA sequences of eight cassowary specimens and one emu specimen by Naish and Perron (2014)."
     ]
    },
    {
@@ -103,16 +101,18 @@
     "level": 2,
     "paras": [
      "The adult southern cassowary has stiff, bristly black plumage, a blue face and a long neck, red on the cape and two red wattles measuring up to 18 cm (7.1 in) in length hanging down around its throat. A horn-like brown casque, measuring 13 to 20 cm (5.1 to 7.9 in) high, sits atop the head. The bill can range from 9.8 to 19 cm (3.9 to 7.5 in). The plumage is sexually monomorphic, but the female is dominant and larger with a longer casque, larger bill and brighter-coloured bare parts. Plumage of the southern cassowary develops as it grows, juveniles with soft, fuzzy and striped plumage for the first few months. Immature birds are covered in hair-like brown plumage, and as they grow, the feathers darken.",
-     "The three-toed feet are thick and powerful, equipped with a lethal dagger-like claw up to 12 cm (4.7 in) on the inner toe. Southern cassowaries are among the largest living birds, only being lighter on average than ostriches, the largest contemporary individuals have been recorded around 85 kg (187 lb) and 2 m (6 ft 6+1⁄2 in) tall. Typically, the bird stands 1.5–1.8 m (4.9–5.9 ft) in height. Male southern cassowaries are lighter than the females, weighing between 29.2–55 kg (64–121 lb). Adult female birds can weigh from 46.7 kg (103 lb) to 76 kg (168 lb).",
-     "From 1870 to 1894, Archibald Meston, Robert Johnstone, and others had shot, weighed, and documented southern cassowaries in Queensland that far exceeded typical mass. These specimens ranged in mass from 168–263 lb (76–119 kg). In 1889, Meston claimed the specimen shot by John Nairne was weighed at 263 lb (119 kg), saying it was probably the largest ever killed. He later cited the figure as 280 lb (130 kg) and 250 lb (110 kg). Meston had written, \"there is no reason to suppose that was the largest living specimen\" in reference to this specimen.",
-     "With powerful legs, the southern cassowary can run at speeds of up to 50 km/h (31 mph) and jump nearly 2 m (6.6 ft) vertically. They are strong swimmers capable of moving across rivers and streams."
+     "The three-toed feet are thick and powerful, equipped with a dagger-like claw up to 12 cm (4.7 in) on the inner toe. Southern cassowaries are among the largest living birds, only being lighter on average than ostriches, the largest contemporary individuals have been recorded around 85 kg (187 lb) and 2 m (6 ft 6+1⁄2 in) tall. Typically, the bird stands 1.5–1.8 m (4.9–5.9 ft) in height. Male southern cassowaries are lighter than the females, weighing between 29.2–55 kg (64–121 lb). Adult female birds can weigh from 46.7 kg (103 lb) to 76 kg (168 lb).",
+     "With powerful legs, the southern cassowary can run at speeds of up to 50 km/h (31 mph) and jump nearly 2 m (6.6 ft) vertically. They are strong swimmers capable of moving across rivers and streams.",
+     "In 2026, scientists discovered that southern cassowary casques glow under ultraviolet light, and in different patterns than northern cassowary casques."
     ]
    },
    {
-    "h": "Research",
+    "h": "Historical claims and observations",
     "level": 3,
     "paras": [
-     "In 2026, scientists discovered that southern cassowary casques glow under ultraviolet light, and in different patterns than northern cassowary casques."
+     "From 1870 to 1894, Archibald Meston, Robert Johnstone, and others had shot, weighed, and documented southern cassowaries in Queensland that far exceeded typical mass. These specimens ranged in mass from 168–263 lb (76–119 kg). In 1889, Meston claimed the specimen shot by John Nairne was weighed at 263 lb (119 kg), saying it was \"probably the largest ever killed.\" He later cited the figure as 280 lb (130 kg) and 250 lb (110 kg), Meston had written, \"there is no reason to suppose that was the largest living specimen\" when referring to this individual bird.",
+     "Reportedly, there have been observations of southern cassowaries jumping nearly to over 8 ft (2.4 m) over a fence in a single bound.",
+     "Archibald Meston claimed to have seen and reported a sighting of a white cassowary which he thought to be albino on Mulgrave River in Queensland, in 1885. He described the bird as lacking wattles or the typical bright colors on its neck."
     ]
    },
    {

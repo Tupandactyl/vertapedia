@@ -1,10 +1,10 @@
 {
  "sci": "Ammoperdix griseogularis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1049,
   "name": "Ammoperdix griseogularis",
-  "observations": 106,
+  "observations": 107,
   "wikipedia_url": "http://en.wikipedia.org/wiki/See-see_partridge",
   "common": "See-see Partridge"
  },
@@ -16,6 +16,14 @@
    "obs": 374860764,
    "place": "Kizilkuyu Koyu Yolu, Eyyubiye, Şanlıurfa, TR",
    "date": "2026-06-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/751670165/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Vahid_Ashrafi, some rights reserved (CC BY-NC)",
+   "obs": 408877289,
+   "place": "Mashhad, IR-KV, IR",
+   "date": "2026-10-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166331561/{size}.jpg",
@@ -42,12 +50,12 @@
    "date": "2016-04-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338799908/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) موسی مزینانیان Mousa Mazinanian, some rights reserved (CC BY)",
-   "obs": 192928319,
-   "place": "Qom, IR-QM-QM, IR",
-   "date": "2023-12-03"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/187645387/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ahmadmohmmadiravesh, some rights reserved (CC BY-NC)",
+   "obs": 111173231,
+   "place": "Hendijan",
+   "date": "2022-03-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/279727839/{size}.jpg",
@@ -58,38 +66,53 @@
    "date": "2023-05-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/353521419/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Houman Doroudi, some rights reserved (CC BY-NC)",
-   "obs": 200379174,
-   "place": "Garmsar, Semnan Province, Iran",
-   "date": "2024-02-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/353521361/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Houman Doroudi, some rights reserved (CC BY-NC)",
-   "obs": 200379175,
-   "place": "Garmsar, IR-SM, IR",
-   "date": "2024-02-23"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338799908/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) موسی مزینانیان Mousa Mazinanian, some rights reserved (CC BY)",
+   "obs": 192928319,
+   "place": "Qom, IR-QM-QM, IR",
+   "date": "2023-12-03"
   }
  ],
  "wiki": {
   "title": "See-see partridge",
   "url": "https://en.wikipedia.org/wiki/See-see_partridge",
-  "revision": 1315272608,
+  "revision": 1388866168,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The see-see partridge (Ammoperdix griseogularis) is a gamebird in the pheasant family Phasianidae of the order Galliformes, gallinaceous birds.",
-     "This partridge has its main native range from southeast Turkey through Syria and Iraq east to Iran and Pakistan. It is closely related and similar to its counterpart in Egypt and Arabia, the sand partridge, Ammoperdix heyi.",
-     "This 22–25 cm bird is a resident breeder in dry, open and often hilly country. It nests in a scantily lined ground scrape laying 8-16 eggs. The see-see partridge takes a wide variety of seeds and some insect food.",
-     "See-see partridge is a rotund bird, mainly sandy-brown with wavy white and brown flank stripes.  The male has a grey head with a black stripe through the eye and a white cheek patch. The neck sides are speckled with white. The head pattern is the best distinction from sand partridge.",
-     "The female is a very washed-out version of the male, and is more difficult to distinguish from its relative due to the weak head pattern.",
-     "Usually it is seen in pairs or, at the most, in flocks of two to four birds. But flocks of more than fifty birds have also been seen.",
-     "When disturbed, see-see partridge prefers to run rather than fly, but if necessary it flies a short distance on rounded wings. The song is a whistled hwit-hwit-hwit."
+     "The see-see partridge (Ammoperdix griseogularis) is a species of bird belonging to the family Phasianidae, which includes the pheasants, partridges, grouse and related species, within the order Galliformes, the gallinaceous birds. This partridge is found in the Middle East and southern Central Asia,"
+    ]
+   },
+   {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
+     "The see-see partridge was first formally described as Perdix griseogularis in 1843 by the German-Russian naturalist Johann Friedrich von Brandt with its type locality given as Persia and Turkmenia. It is now classified in the genus Ammoperdix, alongside the closely related German-Russian )A. heyi. This genus is classified in the tribe Coturnicini, in the \"non-erectile\" clade of the subfamily Phasianinae in the pheasant family Phasianidae."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "The see-see partridge is a small partridge. The males have a black supercilium, a white ear patch and a vivid orange bill with contrasting stripes on the flanks. The females are duller, with a pale version of the plumage pattern of the males."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "The see-see partridge is found in the Middle East and southern Central Asia. They are found in Afghanistan, Azerbaijan, India, Iran, Iraq, Kazakhstan, Pakistan, Syria, Tajikistan, Turkmenistan, Turkey and Uzbekistan. This partridge is typically found on dry and stony foothills with sparse or no vegetation, sometmes on plateaux up to approximately 2,000 m (6,600 ft), showing a preference for flatter ground, frequently in the vicinity of water and avoids narrow ravines, crags or thick tree cover."
+    ]
+   },
+   {
+    "h": "Biology",
+    "level": 2,
+    "paras": [
+     "The see-see partridge is usually seen in pairs or, at the most, in flocks of two to four birds. But flocks of more than fifty birds have also been seen. When disturbed, see-see partridge prefers to run rather than fly, but if necessary it flies a short distance on rounded wings. The song is a whistled hwit-hwit-hwit.",
+     "The see-see partridge makes its nest on exposed ground with some protection from grass or rocks. The nest is sometimes placed in a small hollow and may be lined with grass. This partridge feeds on shoots, leaves, seeds and berries as well as insects. This is normally a sedentary species."
     ]
    }
   ]

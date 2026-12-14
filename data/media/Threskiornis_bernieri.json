@@ -1,14 +1,22 @@
 {
  "sci": "Threskiornis bernieri",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 114114,
   "name": "Threskiornis bernieri",
-  "observations": 67,
+  "observations": 77,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Malagasy_sacred_ibis",
   "common": "Malagasy Sacred Ibis"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/282360931/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC)",
+   "obs": 163260122,
+   "place": null,
+   "date": "2023-05-19"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/687965305/{size}.jpg",
    "license": "cc-by-nc",
@@ -16,6 +24,14 @@
    "obs": 376279187,
    "place": "Boeny, MG-MA, MG",
    "date": "2026-06-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/747237183/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Mackenzie Goldthwait, some rights reserved (CC BY-NC)",
+   "obs": 406688090,
+   "place": "Boeny, MG-MA, MG",
+   "date": "2025-10-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/452245661/{size}.jpeg",
@@ -34,6 +50,14 @@
    "date": "2019-11-05"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/750715224/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) David Graham, some rights reserved (CC BY-NC)",
+   "obs": 408402345,
+   "place": "Boeny, MG-MA, MG",
+   "date": "2022-10-24"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/47307216/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) subhashc, some rights reserved (CC BY-NC)",
@@ -42,36 +66,12 @@
    "date": "2016-11-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/602493586/{size}.jpg",
+   "url": "https://static.inaturalist.org/photos/464166905/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Pierre Malan, some rights reserved (CC BY-NC)",
-   "obs": 332040961,
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC)",
+   "obs": 258675673,
    "place": null,
-   "date": "2025-03-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/590262857/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Darrell Parsons, some rights reserved (CC BY-NC)",
-   "obs": 325960499,
-   "place": "Boeny, MG-MA, MG",
-   "date": "2025-09-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/626848696/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
-   "obs": 344061210,
-   "place": "Boeny, MG-MA, MG",
-   "date": "2025-10-30"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246802432/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Bert Harris, some rights reserved (CC BY-NC)",
-   "obs": 143864400,
-   "place": "Boeny, MG-MA, MG",
-   "date": "2022-11-28"
+   "date": "2025-01-16"
   }
  ],
  "wiki": {

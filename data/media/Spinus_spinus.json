@@ -1,14 +1,30 @@
 {
  "sci": "Spinus spinus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 145303,
   "name": "Spinus spinus",
-  "observations": 41891,
+  "observations": 43668,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Eurasian_siskin",
   "common": "Eurasian Siskin"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248610060/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Andrew Simon, some rights reserved (CC BY)",
+   "obs": 144803267,
+   "place": "Ivankivs'kyi district, Kyiv Oblast, Ukraine",
+   "date": "2022-12-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/256282448/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Michael Butler, some rights reserved (CC BY-NC)",
+   "obs": 148786470,
+   "place": "Marathon, ON, Canada",
+   "date": "2010-04-12"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177544237/{size}.jpg",
    "license": "cc-by-nc",
@@ -56,28 +72,12 @@
    "obs": 330725119,
    "place": "Дзержинский р-н, Пермь, Пермский край, Россия",
    "date": "2025-05-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727310866/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) wsyxbcl, some rights reserved (CC BY-NC)",
-   "obs": 396611580,
-   "place": "中国青海省西宁市大通回族土族自治县",
-   "date": "2026-08-30"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/661652864/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) whale_nerd, some rights reserved (CC BY-NC)",
-   "obs": 362514209,
-   "place": "Argyll Terrace, Tobermory, Isle of Mull PA75 6NT, UK",
-   "date": "2026-05-17"
   }
  ],
  "wiki": {
   "title": "Eurasian siskin",
   "url": "https://en.wikipedia.org/wiki/Eurasian_siskin",
-  "revision": 1377649894,
+  "revision": 1386476430,
   "sections": [
    {
     "h": null,
@@ -181,7 +181,7 @@
      "Poland, Gibraltar, Benin and Belgium have all issued postage stamps bearing the image of the siskin.",
      "In Saint Petersburg there is a statue of a siskin, as its colours match those of the uniform worn by the students at an elite school in the city. These students have come to be known by the sobriquet siskin, Russian: Чиж. This term was popularised in the Russian song \"Chizhik-Pyzhik\". There has been a statue of a siskin on the embankment by the First Engineer Bridge since 1994, though it has been stolen and replaced multiple times.",
      "There is a Czech folk song/dance/game \"Čížečku, čížečku\", in which the siskin is the source of the lore on what happens with the poppy.",
-     "In the novel Three Daughters of Eve, Elif Shafak mentionS a siskin in a pivotal scene in which the heroine, Peri, meets the charismatic and controversial Professor Azur. Upon entering Professor Azur's office, Peri finds a siskin with yellow-green feathers and a forked tail trapped amid the shelves and stacks of books."
+     "In the novel Three Daughters of Eve, Elif Shafak mentions a siskin in a pivotal scene in which the heroine, Peri, meets the charismatic and controversial Professor Azur. Upon entering Professor Azur's office, Peri finds a siskin with yellow-green feathers and a forked tail trapped amid the shelves and stacks of books."
     ]
    }
   ]

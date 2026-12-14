@@ -1,22 +1,14 @@
 {
  "sci": "Curruca curruca",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1289484,
   "name": "Curruca curruca",
-  "observations": 18502,
+  "observations": 18954,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Lesser_whitethroat",
   "common": "Lesser Whitethroat"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/374104083/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Helen Bovill, some rights reserved (CC BY)",
-   "obs": 211628017,
-   "place": "Hull, UK",
-   "date": "2024-04-29"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/229657931/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 134706878,
    "place": "Switzerland",
    "date": "2022-09-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/374104083/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Helen Bovill, some rights reserved (CC BY)",
+   "obs": 211628017,
+   "place": "Hull, UK",
+   "date": "2024-04-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/106501585/{size}.jpg",
@@ -34,12 +34,28 @@
    "date": "2020-06-30"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769332758/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) ant-yamert, some rights reserved (CC BY-NC)",
+   "obs": 417635392,
+   "place": "Тюмень, Тюменская обл., Россия, 625022",
+   "date": "2026-11-29"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344286470/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Val Milek, some rights reserved (CC BY-NC)",
    "obs": 195666367,
    "place": "1230 Domžale, Slovenija",
    "date": "2022-04-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/753371091/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Татьяна Гилязова, some rights reserved (CC BY-NC)",
+   "obs": 409706092,
+   "place": "Kremlin and Historical Center, Kazan, Republic of Tatarstan, Россия",
+   "date": "2026-10-20"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105772920/{size}.png",
@@ -56,28 +72,12 @@
    "obs": 164284949,
    "place": "Back Strand, Dunmore East, Co. Waterford, IE",
    "date": "2023-05-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/734303484/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David Tan, some rights reserved (CC BY-NC)",
-   "obs": 400179683,
-   "place": "Benghazi 31, Amman, Jordan",
-   "date": "2026-09-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/645680809/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Fionn Ó Marcaigh, some rights reserved (CC BY)",
-   "obs": 353928664,
-   "place": "Great Saltee Island, Co. Wexford, Ireland",
-   "date": "2026-04-23"
   }
  ],
  "wiki": {
   "title": "Lesser whitethroat",
   "url": "https://en.wikipedia.org/wiki/Lesser_whitethroat",
-  "revision": 1351805039,
+  "revision": 1386478949,
   "sections": [
    {
     "h": null,

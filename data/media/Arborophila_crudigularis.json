@@ -1,10 +1,10 @@
 {
  "sci": "Arborophila crudigularis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 742,
   "name": "Arborophila crudigularis",
-  "observations": 328,
+  "observations": 344,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Taiwan_partridge",
   "common": "Taiwan Partridge"
  },
@@ -42,14 +42,6 @@
    "date": "2023-06-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/652487919/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) 長鬃山羊, some rights reserved (CC BY-NC)",
-   "obs": 357724116,
-   "place": "312台灣新竹縣橫山鄉",
-   "date": "2026-04-24"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20439570/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Hidy Tsang, some rights reserved (CC BY-NC)",
@@ -58,20 +50,28 @@
    "date": "2018-05-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/108980315/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ben Tsai蔡維哲, some rights reserved (CC BY-NC)",
-   "obs": 67450635,
-   "place": "新福圳,桃園大溪, Daxi, Taoyuan City, Taiwan",
-   "date": "2021-01-02"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/279621576/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) hsp, some rights reserved (CC BY-NC)",
    "obs": 161755361,
    "place": "424台灣台中市和平區雪山路18號",
    "date": "2021-02-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/652487919/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) 長鬃山羊, some rights reserved (CC BY-NC)",
+   "obs": 357724116,
+   "place": "312台灣新竹縣橫山鄉",
+   "date": "2026-04-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/108980315/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ben Tsai蔡維哲, some rights reserved (CC BY-NC)",
+   "obs": 67450635,
+   "place": "新福圳,桃園大溪, Daxi, Taoyuan City, Taiwan",
+   "date": "2021-01-02"
   }
  ],
  "wiki": {

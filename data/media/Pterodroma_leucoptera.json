@@ -1,10 +1,10 @@
 {
  "sci": "Pterodroma leucoptera",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4035,
   "name": "Pterodroma leucoptera",
-  "observations": 86,
+  "observations": 87,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Gould's_petrel",
   "common": "Gould's Petrel"
  },
@@ -34,20 +34,12 @@
    "date": "2026-01-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/562964585/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335864962/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) EcoNeighbour_, some rights reserved (CC BY-NC)",
-   "obs": 311839109,
-   "place": "New South Wales, AU",
-   "date": "2018-11-22"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/160101197/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) manatok, some rights reserved (CC BY-NC)",
-   "obs": 96375962,
-   "place": null,
-   "date": "2017-01-23"
+   "attribution": "(c) Oscar Thomas, some rights reserved (CC BY-NC)",
+   "obs": 191452132,
+   "place": "South Pacific Ocean",
+   "date": "2023-11-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462382969/{size}.jpeg",
@@ -58,26 +50,34 @@
    "date": "2024-11-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335864962/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Oscar Thomas, some rights reserved (CC BY-NC)",
-   "obs": 191452132,
-   "place": "South Pacific Ocean",
-   "date": "2023-11-09"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598725845/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) cyndastorm, some rights reserved (CC BY-NC)",
    "obs": 330207990,
    "place": null,
    "date": "2025-12-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/160101197/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) manatok, some rights reserved (CC BY-NC)",
+   "obs": 96375962,
+   "place": null,
+   "date": "2017-01-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/562964585/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) EcoNeighbour_, some rights reserved (CC BY-NC)",
+   "obs": 311839109,
+   "place": "New South Wales, AU",
+   "date": "2018-11-22"
   }
  ],
  "wiki": {
   "title": "Gould's petrel",
   "url": "https://en.wikipedia.org/wiki/Gould%27s_petrel",
-  "revision": 1377164146,
+  "revision": 1379776496,
   "sections": [
    {
     "h": null,
@@ -147,7 +147,7 @@
      "In the early 1990s the breeding population of the Australian subspecies was fewer than 250 pairs. Breeding success was less than 20% and fewer than 50 young fledged each year. Each year, more adults died than chicks fledged successfully. In 1992, scientists estimated that the population had declined by 26% over the previous 22 years.",
      "Research revealed that the major problems threatening processes were:",
      "sticky fruit of the birdlime tree (Pisonia umbellifera) which immobilised birds;",
-     "predation by pied currawongs (Strepera graculina) ;",
+     "predation by pied currawongs (Strepera graculina);",
      "habitat degradation caused by grazing of European rabbits (Oryctolagus cuniculus). Rabbits had eaten the undergrowth, allowing sticky birdlime fruit to fall to the ground, so birds, both adults and chicks, were exposed to fruit which would otherwise have been entangled in shrubbery."
     ]
    },

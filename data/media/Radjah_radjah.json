@@ -1,14 +1,22 @@
 {
  "sci": "Radjah radjah",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 792869,
   "name": "Radjah radjah",
-  "observations": 2559,
+  "observations": 2726,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Radjah_shelduck",
   "common": "Radjah Shelduck"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/214993820/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Bill Pranty, some rights reserved (CC BY-NC)",
+   "obs": 126695124,
+   "place": "Florida, Miami-Dade, Key Biscayne, Crandon Park, old zoo area",
+   "date": "2008-02-10"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/482902317/{size}.jpeg",
    "license": "cc-by-nc",
@@ -24,14 +32,6 @@
    "obs": 246127245,
    "place": "Pulau Mansuar Kecil (Kri, Yenbuba, Meos Mansar, Raja Ampat Regency, West Papua, Indonesien",
    "date": "2016-02-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/455417924/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) xavierpiron, some rights reserved (CC BY-NC)",
-   "obs": 254275774,
-   "place": "Howard Springs NT 0835, Australie",
-   "date": "2024-11-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/323846402/{size}.jpg",
@@ -50,20 +50,20 @@
    "date": "2023-06-30"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/455417924/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) xavierpiron, some rights reserved (CC BY-NC)",
+   "obs": 254275774,
+   "place": "Howard Springs NT 0835, Australie",
+   "date": "2024-11-29"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/349964646/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Alec Karcz, some rights reserved (CC BY-NC)",
    "obs": 198542875,
    "place": "Hartley's Crocodile Adventures, Wangetti, QLD, AU",
    "date": "2024-02-05"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/202361180/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Marguerite B, some rights reserved (CC BY-NC)",
-   "obs": 119688947,
-   "place": "Water Garden Town Park, Batemans Bay, NSW, AU",
-   "date": "2022-06-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/200185339/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Radjah shelduck",
   "url": "https://en.wikipedia.org/wiki/Radjah_shelduck",
-  "revision": 1361791937,
+  "revision": 1385812577,
   "sections": [
    {
     "h": null,

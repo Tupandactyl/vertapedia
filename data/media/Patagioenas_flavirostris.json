@@ -1,10 +1,10 @@
 {
  "sci": "Patagioenas flavirostris",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 3117,
   "name": "Patagioenas flavirostris",
-  "observations": 6655,
+  "observations": 6854,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Red-billed_pigeon",
   "common": "Red-billed Pigeon"
  },
@@ -15,14 +15,6 @@
    "attribution": "(c) James M. Maley, some rights reserved (CC BY)",
    "obs": 26821609,
    "place": "Catemaco, Ver., Mexico",
-   "date": "2019-06-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41670446/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) James M. Maley, some rights reserved (CC BY)",
-   "obs": 26821613,
-   "place": "Centro, 95870 Catemaco, Ver., Mexico",
    "date": "2019-06-04"
   },
   {
@@ -40,6 +32,14 @@
    "obs": 20260422,
    "place": "27700 FM 1472, Laredo, TX 78045, USA",
    "date": "2018-02-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41670446/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) James M. Maley, some rights reserved (CC BY)",
+   "obs": 26821613,
+   "place": "Centro, 95870 Catemaco, Ver., Mexico",
+   "date": "2019-06-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66769573/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Red-billed pigeon",
   "url": "https://en.wikipedia.org/wiki/Red-billed_pigeon",
-  "revision": 1370167704,
+  "revision": 1380702089,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Gactornis enarratus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 201065,
   "name": "Gactornis enarratus",
-  "observations": 170,
+  "observations": 185,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Collared_nightjar",
   "common": "Collared Nightjar"
  },
@@ -42,20 +42,20 @@
    "date": "2008-09-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/216698522/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jacobus Retief, some rights reserved (CC BY-NC)",
-   "obs": 127629480,
-   "place": "Moramanga District, Madagascar",
-   "date": "2017-10-01"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342252554/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Attila Steiner, some rights reserved (CC BY-NC)",
    "obs": 194671835,
    "place": "Moramanga, Madagascar",
    "date": "2023-11-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/216698522/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Jacobus Retief, some rights reserved (CC BY)",
+   "obs": 127629480,
+   "place": "Moramanga District, Madagascar",
+   "date": "2017-10-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444925812/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Collared nightjar",
   "url": "https://en.wikipedia.org/wiki/Collared_nightjar",
-  "revision": 1376327090,
+  "revision": 1381599415,
   "sections": [
    {
     "h": null,
@@ -96,7 +96,7 @@
     ]
    },
    {
-    "h": "Apparence",
+    "h": "Appearance",
     "level": 2,
     "paras": [
      "Collared nightjars are 24cm long, with females weighing around 57 g (2.0 oz) and males around 48 g (1.7 oz). Otherwise sexes are similar."
@@ -125,7 +125,7 @@
     "h": "Vocal behaviour",
     "level": 3,
     "paras": [
-     "Adult alarm calls near the nest consist of liquid, repetitive notes of \"kow\" or \"keeow\". Adults also make gutteral hissings while doing threatening or defensive displays. Chicks produce soft 'chic' sounds."
+     "Adult alarm calls near the nest consist of liquid, repetitive notes of \"kow\" or \"keeow\". Adults also make guttural hissings while doing threatening or defensive displays. Chicks produce soft 'chic' sounds."
     ]
    },
    {

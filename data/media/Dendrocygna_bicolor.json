@@ -1,10 +1,10 @@
 {
  "sci": "Dendrocygna bicolor",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 6899,
   "name": "Dendrocygna bicolor",
-  "observations": 8540,
+  "observations": 8845,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Fulvous_whistling_duck",
   "common": "Fulvous Whistling-Duck"
  },
@@ -26,6 +26,14 @@
    "date": "2025-05-07"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/662368574/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) RenataNeder, some rights reserved (CC BY-NC)",
+   "obs": 362887809,
+   "place": "Alameda Von Martius, São Paulo, SP, BR",
+   "date": "2026-05-17"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/373601096/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Ricardo Betancourt Sánchez, some rights reserved (CC BY)",
@@ -34,12 +42,12 @@
    "date": "2024-04-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/662368574/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/107746100/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) RenataNeder, some rights reserved (CC BY-NC)",
-   "obs": 362887809,
-   "place": "Alameda Von Martius, São Paulo, SP, BR",
-   "date": "2026-05-17"
+   "attribution": "(c) marylusk, some rights reserved (CC BY-NC)",
+   "obs": 66787577,
+   "place": "2850 Lust Rd, Apopka, FL 32703, USA",
+   "date": "2020-12-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/151609456/{size}.jpeg",
@@ -58,14 +66,6 @@
    "date": "2019-04-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/107746100/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) marylusk, some rights reserved (CC BY-NC)",
-   "obs": 66787577,
-   "place": "2850 Lust Rd, Apopka, FL 32703, USA",
-   "date": "2020-12-19"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248363518/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Fulvous whistling duck",
   "url": "https://en.wikipedia.org/wiki/Fulvous_whistling_duck",
-  "revision": 1342665190,
+  "revision": 1387275444,
   "sections": [
    {
     "h": null,

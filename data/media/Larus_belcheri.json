@@ -1,10 +1,10 @@
 {
  "sci": "Larus belcheri",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4371,
   "name": "Larus belcheri",
-  "observations": 2655,
+  "observations": 2816,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Belcher's_gull",
   "common": "Belcher's Gull"
  },
@@ -26,14 +26,6 @@
    "date": "2015-01-31"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/498034886/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) florromero97, some rights reserved (CC BY-NC)",
-   "obs": 277363393,
-   "place": "Avenida Emmel, Departamento de Arequipa, PE",
-   "date": "2025-03-19"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/185455094/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Francisco Riquelme Tapia, some rights reserved (CC BY-NC)",
@@ -42,12 +34,20 @@
    "date": "2022-03-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/308554187/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/498034886/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) florromero97, some rights reserved (CC BY-NC)",
+   "obs": 277363393,
+   "place": "Avenida Emmel, Departamento de Arequipa, PE",
+   "date": "2025-03-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179042797/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Francisco Riquelme Tapia, some rights reserved (CC BY-NC)",
-   "obs": 177411653,
-   "place": "1800018 Coquimbo, Chile",
-   "date": "2023-07-29"
+   "obs": 106566873,
+   "place": "La Higuera, Coquimbo, Chile",
+   "date": "2022-02-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/623900443/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Belcher's gull",
   "url": "https://en.wikipedia.org/wiki/Belcher%27s_gull",
-  "revision": 1355044563,
+  "revision": 1385823336,
   "sections": [
    {
     "h": null,

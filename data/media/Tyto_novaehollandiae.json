@@ -1,12 +1,12 @@
 {
  "sci": "Tyto novaehollandiae",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 20425,
   "name": "Tyto novaehollandiae",
-  "observations": 386,
+  "observations": 411,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Australian_masked_owl",
-  "common": "Australian Masked Owl"
+  "common": "Australasian Masked-Owl"
  },
  "photos": [
   {
@@ -28,7 +28,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253353472/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) jakeh2022, some rights reserved (CC BY-NC)",
+   "attribution": "(c) thewyldbornes, some rights reserved (CC BY-NC)",
    "obs": 147254108,
    "place": "Ludlow WA 6280, Australia",
    "date": "2023-01-23"
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Australian masked owl",
   "url": "https://en.wikipedia.org/wiki/Australian_masked_owl",
-  "revision": 1376717967,
+  "revision": 1383564651,
   "sections": [
    {
     "h": null,
@@ -91,12 +91,15 @@
     "level": 2,
     "paras": [
      "Described subspecies of Tyto novaehollandiae include:",
+     "T. n. almae (Jønsson et al., 2013) Seram masked owl (Seram Island)",
      "T. n. calabyi I.J. Mason, 1983, (southern New Guinea)",
      "T. n. castanops (Gould, 1837), Tasmanian masked owl (Tasmania and introduced to Lord Howe Island)",
      "T. n. galei Mathews, 1914, (Cape York Peninsula)",
+     "T. n. manusi (Rothschild & Hartert, 1914) Manus masked owl (Manus Island)",
      "T. n. kimberli (Mathews, 1912), Northern masked owl (northern mainland Australia)",
      "T. n. melvillensis Mathews, 1912, (Tiwi Islands)",
      "T. n. novaehollandiae (Stephens, 1826), (southern mainland Australia)",
+     "T. n. sororcula (Sclater, PL, 1883) Moluccan masked owl (south Moluccas)",
      "T. n. troughtoni N.W. Cayley, 1931,  cave-nesting masked owl (Nullarbor Plain, validity doubtful)"
     ]
    },

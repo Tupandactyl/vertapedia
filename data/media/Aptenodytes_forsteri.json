@@ -1,22 +1,14 @@
 {
  "sci": "Aptenodytes forsteri",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 3820,
   "name": "Aptenodytes forsteri",
-  "observations": 632,
+  "observations": 689,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Emperor_penguin",
   "common": "Emperor Penguin"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/454470872/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) jenarricale, some rights reserved (CC BY-NC)",
-   "obs": 253779797,
-   "place": "Antarctica",
-   "date": "2024-11-30"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6000054/{size}.jpg",
    "license": "cc-by-nc",
@@ -34,14 +26,6 @@
    "date": "2005-02-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/220181/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC)",
-   "obs": 163456,
-   "place": "Antarctica",
-   "date": "2001-12-04"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251293817/{size}.jpg",
    "license": "cc-by-sa",
    "attribution": "(c) mattward, some rights reserved (CC BY-SA)",
@@ -50,12 +34,28 @@
    "date": "2011-06-22"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/220181/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC)",
+   "obs": 163456,
+   "place": "Antarctica",
+   "date": "2001-12-04"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341096778/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Noah Strycker, some rights reserved (CC BY-NC)",
    "obs": 194101841,
    "place": "Antarctica",
    "date": "2023-11-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624159331/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) John Turner Cambridge, some rights reserved (CC BY-NC)",
+   "obs": 342723309,
+   "place": null,
+   "date": "1989-01-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2912286/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Emperor penguin",
   "url": "https://en.wikipedia.org/wiki/Emperor_penguin",
-  "revision": 1377089235,
+  "revision": 1391130781,
   "sections": [
    {
     "h": null,
@@ -142,7 +142,7 @@
     "h": "Conservation status",
     "level": 3,
     "paras": [
-     "In 2012, the emperor penguin was downgraded from a species of least concern to near threatened by the IUCN. Along with nine other species of penguin, it is currently under consideration for inclusion under the US Endangered Species Act. The primary causes for an increased risk of species endangerment are declining food availability, due to the effects of climate change and industrial fisheries on the crustacean and fish populations. Other reasons for the species's placement on the Endangered Species Act's list include disease, habitat destruction, and disturbance at breeding colonies by humans. Of particular concern is the impact of tourism. One study concluded that emperor penguin chicks in a crèche become more apprehensive following a helicopter approach to 1,000 m (3,300 ft).",
+     "In 2012, the emperor penguin was downgraded from a species of least concern to near threatened by the IUCN. In December 2026, the IUCN officially reclassified the conservation status of the emperor penguin as endangered. The assessment cited projections that its population would halve by the 2080s, primarily because of the loss and early break-up of Antarctic sea ice. Along with nine other species of penguin, it is currently under consideration for inclusion under the US Endangered Species Act. The primary causes for an increased risk of species endangerment are declining food availability, due to the effects of climate change and industrial fisheries on the crustacean and fish populations. Other reasons for the species's placement on the Endangered Species Act's list include disease, habitat destruction, and disturbance at breeding colonies by humans. Of particular concern is the impact of tourism. One study concluded that emperor penguin chicks in a crèche become more apprehensive following a helicopter approach to 1,000 m (3,300 ft).",
      "Population declines of 50% in the Terre Adélie region were observed due to an increased death rate among adult birds, especially males, during an abnormally prolonged warm period in the late 1970s, which resulted in reduced sea-ice coverage. On the other hand, egg hatching success rates declined when the sea-ice extent increased; chick deaths also increased; the species is therefore considered to be highly sensitive to climatic changes. In 2009, the Dion Islands colony, which had been extensively studied since 1948, was reported to have completely disappeared at some point over the previous decade, the fate of the birds unknown. This was the first confirmed loss of an entire colony.  Beginning in September 2015, a strong El Niño, strong winds, and record low amounts of sea ice resulted in \"almost total breeding failure\" with the deaths of thousands of emperor chicks for three consecutive years within the Halley Bay colony, the second largest emperor penguin colony in the world. Concomitantly,  there was immigration of breeding penguins to the Dawson-Lambton colony 55 km (34 mi) south, in which a tenfold population increase was observed between 2016 and 2018. However, this increase was much smaller than the total number of breeding adults lost from the Halley Bay colony.",
      "In January 2009, a study from the Woods Hole Oceanographic Institution concluded that global climate change could push the emperor penguin to the brink of extinction by the year 2100. The study constructed a mathematical model to predict how the loss of sea ice from climate warming would affect a big colony of emperor penguins at Terre Adélie, Antarctica. The study forecasted an 87% decline in the colony's population, from three thousand breeding pairs in 2009 to four hundred breeding pairs in 2100.",
      "Another study by the Woods Hole Oceanographic Institution in 2014 again concluded that emperor penguins are at risk from global warming, which is melting the sea ice. This study predicted that by 2100 all colonies of emperor penguins will be declining in numbers, mostly due to loss of habitat. Loss of ice reduces the supply of krill, which is a primary food for emperor penguins. A 2023 study found that more than 90% of emperor penguin colonies could face \"quasi-extinction\" from \"catastrophic breeding failure\" due to the loss of sea ice caused by climate change."
@@ -177,7 +177,7 @@
      "The female penguin lays one 460–470 g (16–17 oz) egg in May or early June; it is vaguely pear-shaped, pale greenish-white, and measures around 12 cm × 8 cm (4.7 in × 3.1 in). It represents just 2.3% of its mother's body weight, making it one of the smallest eggs relative to the maternal weight in any bird species. 15.7% of the weight of an emperor penguin egg is shell; like those of other penguin species, the shell is relatively thick, which helps minimise risk of breakage.",
      "After laying, the mother's food reserves are exhausted. She carefully transfers the egg to the male and then returns to the sea for two months to feed. The transfer of the egg can be awkward and difficult, especially for first-time parents, and many couples drop or crack the egg in the process. When this happens, the chick inside is quickly lost, as the egg cannot withstand the sub-freezing temperatures on the icy ground for more than one to two minutes. When a couple loses an egg in this manner, their relationship is ended and both walk back to the sea. They will return to the colony next year to try mating again. After a successful transfer of the egg to the male penguin, the female departs for the sea and the male spends the dark, stormy winter incubating the egg against his brood patch, a patch of skin without feathers. There he balances it on the tops of his feet, engulfing it with loose skin and feathers for around 65–75 days until hatching. The emperor is the only penguin species where the male alone incubates; in all other penguin species both parents take shifts incubating. By the time the egg hatches, the male will have fasted for around 120 days since arriving at the colony. To survive the cold and savage winds of up to 200 km/h (120 mph), the males huddle together, taking turns in the middle of the huddle. They have also been observed with their backs to the wind to conserve body heat. In the four months of travel, courtship, and incubation, the male may lose as much as 20 kg (44 lb), dropping from a total mass of 38 to 18 kg (84 to 40 lb).",
      "Hatching may take as long as two or three days to complete, as the shell of the egg is thick. Newly hatched chicks are semi-altricial, covered with only a thin layer of down and entirely dependent on their parents for food and warmth. The chick usually hatches before the mother's return, and the father feeds it a curd-like substance composed of 59% protein and 28% lipid, which is secreted by a gland in his oesophagus. This ability to produce \"crop milk\" in birds is only found in pigeons, flamingos and male emperor penguins. After the chick hatches, the father is able to secrete this crop milk for only 3 to 7 days; this will temporarily sustain the chick until the mother returns to the colony with food from fishing at sea to properly feed the chick. If the mother penguin's arrival is delayed, the chick will die. Research indicates that 10–20% of female emperor penguins do not return to their colony from foraging at sea, most victims of the harsh winter weather conditions or predators. The young chick is brooded in what is called the \"guard phase\", spending time balanced on its parent's feet and kept warm by the brood patch.",
-     "The female penguin returns at any time from hatching up to ten days afterwards, from mid-July to early August. She finds her mate among the hundreds of fathers by his vocal call and takes over caring for the chick, feeding it by regurgitating the partially digested fish, squid and krill that she has stored in her stomach. The male is often reluctant to surrender the chick he has been caring for all winter to its mother, but he soon leaves to take his turn at sea, spending 3 to 4 weeks feeding there before returning. The parents then take turns, one brooding while the other forages at sea. If either parent is delayed or fails to return to the colony, the lone parent will return to the sea to feed, leaving the chick to die. Abandoned eggs do not hatch and orphaned chicks never survive.",
+     "The female penguin returns at any time from hatching up to ten days afterwards, from mid-July to early August. She finds her mate among the hundreds of fathers by his vocal call and takes over caring for the chick, feeding it by regurgitating the partially digested fish, squid and krill that she has stored in her stomach. The male is often reluctant to surrender the chick he has been caring for all winter to its mother, but he soon leaves to take his turn at sea, spending 3 to 4 weeks feeding there before returning. The parents then take turns, one brooding while the other forages at sea. If either parent is delayed or fails to return to the colony, the lone parent will return to the sea to feed, leaving the chick to die.",
      "Female emperors who failed to find a mate to breed with or have lost their own chick may attempt to adopt a stray chick or steal the chick of another female. The mother of the chick and neighboring females will fight to protect the chick, or to reclaim it if it has been successfully stolen. These scuffles involving several birds often result in the chick being smothered or trampled to death.  Chicks which have been adopted or stolen are quickly abandoned once again, as it is impossible for the female to feed and care for the chick alone. The orphaned chicks wander around the colony attempting to seek food and protection from other adults. They will even try to shelter themselves in an adult bird's brood patch already occupied by its own chick. These stray chicks are brusquely driven away by the adults and their chicks. All orphaned chicks will rapidly become weaker and die of starvation, or freeze to death.",
      "About 45–50 days after hatching, the chicks form a crèche, huddling together for warmth and protection. During this time, both parents forage at sea and return periodically to feed their chicks. A crèche may consist of from around a dozen to up to several thousand chicks densely packed together and is essential for surviving the low Antarctic temperatures.",
      "From early November, chicks begin moulting into juvenile plumage, which takes up to two months and is usually not completed by the time they leave the colony. Adults cease feeding them during this time. All birds make the considerably shorter trek to the sea in December and January. The birds spend the rest of the summer feeding there."

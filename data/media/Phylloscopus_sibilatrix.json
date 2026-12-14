@@ -1,10 +1,10 @@
 {
  "sci": "Phylloscopus sibilatrix",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 117048,
   "name": "Phylloscopus sibilatrix",
-  "observations": 9069,
+  "observations": 9200,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Wood_warbler",
   "common": "Wood Warbler"
  },
@@ -16,6 +16,14 @@
    "obs": 301160865,
    "place": "Γαύδος, Γαύδος, Κρήτη, GR",
    "date": "2025-05-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/197733321/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+   "obs": 117103568,
+   "place": "85290 Geisenfeld, Deutschland",
+   "date": "2022-05-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7995042/{size}.jpeg",
@@ -48,14 +56,6 @@
    "obs": 352855946,
    "place": "8125 Quarteira, Portugal",
    "date": "2026-04-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/399541858/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Иван Абрамов, some rights reserved (CC BY-NC)",
-   "obs": 225369214,
-   "place": "Неманский р-н, Калининградская обл., Россия",
-   "date": "2024-06-20"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/286450856/{size}.jpg",
@@ -144,8 +144,8 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/195097543/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Светлана Шавыкина, some rights reserved (CC BY-NC), uploaded by Светлана Шавыкина",
+   "license": "cc-by-sa",
+   "attribution": "(c) Светлана Шавыкина, some rights reserved (CC BY-SA), uploaded by Светлана Шавыкина",
    "photo": 195097543,
    "pos": 5
   },

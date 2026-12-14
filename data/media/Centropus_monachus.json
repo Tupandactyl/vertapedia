@@ -1,14 +1,22 @@
 {
  "sci": "Centropus monachus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1653,
   "name": "Centropus monachus",
-  "observations": 293,
+  "observations": 299,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Blue-headed_coucal",
   "common": "Blue-headed Coucal"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/758309312/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Luc Claes, some rights reserved (CC BY-NC)",
+   "obs": 412143148,
+   "place": "Etimboue, Gabon",
+   "date": "2026-10-04"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15080459/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,28 +34,12 @@
    "date": "2025-07-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/384681641/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) alex16103, some rights reserved (CC BY-NC)",
-   "obs": 217444456,
-   "place": "Wuse, Abuja, Federal Capital Territory, Nigeria",
-   "date": "2024-05-22"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/113388904/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Attila Steiner, some rights reserved (CC BY-NC)",
    "obs": 69823198,
    "place": "Awassa, Etiópia",
    "date": "2018-11-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579702116/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Sergey_Cher, some rights reserved (CC BY-NC)",
-   "obs": 320610617,
-   "place": "Бахр-Дар, Эфиопия",
-   "date": "2008-05-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/602683760/{size}.jpg",
@@ -58,26 +50,34 @@
    "date": "2025-12-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/384769298/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Mahomed Desai, some rights reserved (CC BY)",
-   "obs": 217518819,
-   "place": "Rusizi, Rwanda",
-   "date": "2024-05-14"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579702116/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sergey_Cher, some rights reserved (CC BY-NC)",
+   "obs": 320610617,
+   "place": "Бахр-Дар, Эфиопия",
+   "date": "2008-05-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354233867/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 200746130,
-   "place": "Sagyimase, Ghana",
-   "date": "2024-02-28"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/384681641/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) alex16103, some rights reserved (CC BY-NC)",
+   "obs": 217444456,
+   "place": "Wuse, Abuja, Federal Capital Territory, Nigeria",
+   "date": "2024-05-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/660451862/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) avocat, some rights reserved (CC BY)",
+   "obs": 361874485,
+   "place": "Sanaga-Maritime, Cameroon",
+   "date": "2026-04-03"
   }
  ],
  "wiki": {
   "title": "Blue-headed coucal",
   "url": "https://en.wikipedia.org/wiki/Blue-headed_coucal",
-  "revision": 1313802658,
+  "revision": 1383420029,
   "sections": [
    {
     "h": null,

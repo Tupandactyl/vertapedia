@@ -1,10 +1,10 @@
 {
  "sci": "Zonotrichia leucophrys",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 9176,
   "name": "Zonotrichia leucophrys",
-  "observations": 157306,
+  "observations": 163938,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-crowned_sparrow",
   "common": "White-crowned Sparrow"
  },
@@ -34,12 +34,28 @@
    "date": "2022-11-13"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/454483285/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Caleb Stroh, some rights reserved (CC BY-NC)",
+   "obs": 253786660,
+   "place": "Davis County, UT, USA",
+   "date": "2024-12-01"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30905201/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) uzun, some rights reserved (CC BY-NC)",
    "obs": 20021301,
    "place": "Imperial Beach, CA, USA",
    "date": "2019-02-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170917741/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 102269276,
+   "place": "Adams County, PA, USA",
+   "date": "2021-11-30"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41224821/{size}.jpg",
@@ -56,28 +72,12 @@
    "obs": 371404862,
    "place": "Albany, CA, USA",
    "date": "2026-06-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/454656716/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jim Gain, some rights reserved (CC BY-NC)",
-   "obs": 253873367,
-   "place": "Newport Beach, CA, USA",
-   "date": "2024-11-30"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251050332/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) mikephelps, some rights reserved (CC BY-NC)",
-   "obs": 146072043,
-   "place": "Cherokee County, GA, USA",
-   "date": "2023-01-07"
   }
  ],
  "wiki": {
   "title": "White-crowned sparrow",
   "url": "https://en.wikipedia.org/wiki/White-crowned_sparrow",
-  "revision": 1376035511,
+  "revision": 1385035191,
   "sections": [
    {
     "h": null,
@@ -97,7 +97,7 @@
     "h": "Description",
     "level": 2,
     "paras": [
-     "Adults have black and white stripes on their head, a gray face, brown streaked upper parts and a long tail. The wings are brown with bars and the underparts are gray. Their bill is pink or yellow. They are similar in appearance to the white-throated sparrow, but do not have the white throat markings or yellow lores.",
+     "Adults have black and white stripes on their head, a gray face, brown streaked upper parts and a long tail. The wings are brown with bars and the underparts are gray. Their bill is pink or yellow. Juveniles have rusty-brown, tan, or auburn-brown stripes alternating with grayish or buff stripes on the head. White-crowned sparrows are similar in appearance to the white-throated sparrow, but do not have the white throat markings or yellow lores.",
      "Measurements:",
      "Length: 5.9–6.3 in (15–16 cm)",
      "Weight: 0.9–1.0 oz (25–28 g)",
@@ -115,7 +115,7 @@
     "h": "Distribution",
     "level": 2,
     "paras": [
-     "Their breeding habitat is brushy areas across northern Canada and the western United States.",
+     "Their breeding habitat is open or bushy areas across northern Canada and the western United States, including tundra, high alpine meadows, and forest edges. Thickets, weedy fields, agricultural areas, roadsides, and backyards are important habitat to these birds during migration and over the winter.",
      "The white-crowned sparrow is a very rare vagrant to western Europe. It has been sighted in England, Scotland, Ireland, and Norway. In 2008 a white-crowned sparrow was spotted in Cley next the Sea in Norfolk, England. To commemorate the event an image of the bird was included in a window at St Margaret's Church."
     ]
    },

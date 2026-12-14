@@ -1,18 +1,18 @@
 {
  "sci": "Tachymarptis melba",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 72516,
   "name": "Tachymarptis melba",
-  "observations": 7457,
+  "observations": 7652,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Alpine_swift",
   "common": "Alpine Swift"
  },
  "photos": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/189480813/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Paulo Caseirito, some rights reserved (CC BY-NC)",
+   "license": "cc0",
+   "attribution": "no rights reserved",
    "obs": 112188135,
    "place": "Vau, 8500 Portimão, Portugal",
    "date": "2022-04-18"
@@ -50,20 +50,20 @@
    "date": "2022-07-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/116205025/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) G. VIGO, some rights reserved (CC BY-NC)",
-   "obs": 71378770,
-   "place": "Fès, Maroc",
-   "date": "2016-03-13"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/86036471/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) denisovich, some rights reserved (CC BY-NC)",
    "obs": 54082974,
    "place": "Malashevtsi, Sofia, Sofia, BG",
    "date": "2020-07-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/116205025/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) G. VIGO, some rights reserved (CC BY-NC)",
+   "obs": 71378770,
+   "place": "Fès, Maroc",
+   "date": "2016-03-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/290021827/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Alpine swift",
   "url": "https://en.wikipedia.org/wiki/Alpine_swift",
-  "revision": 1369099051,
+  "revision": 1386455838,
   "sections": [
    {
     "h": null,

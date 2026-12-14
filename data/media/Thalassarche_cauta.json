@@ -1,10 +1,10 @@
 {
  "sci": "Thalassarche cauta",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4088,
   "name": "Thalassarche cauta",
-  "observations": 4187,
+  "observations": 4514,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Shy_albatross",
   "common": "Shy Albatross"
  },
@@ -34,12 +34,28 @@
    "date": "2021-05-08"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766545307/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) greghadley1, some rights reserved (CC BY-NC)",
+   "obs": 414584023,
+   "place": "South Pacific Ocean, Northland, NZ",
+   "date": "2026-11-12"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/445600049/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) rg333, some rights reserved (CC BY-NC)",
    "obs": 249289263,
    "place": "Lilli Pilli NSW 2536, Australia",
    "date": "2024-10-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/681959697/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) William Harland, some rights reserved (CC BY)",
+   "obs": 373168651,
+   "place": "Canterbury Region, New Zealand",
+   "date": "2026-06-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/508608040/{size}.jpg",
@@ -56,22 +72,6 @@
    "obs": 331889683,
    "place": "Australia",
    "date": "2025-08-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/210780158/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Justin Ponder, some rights reserved (CC BY)",
-   "obs": 124359451,
-   "place": null,
-   "date": "2022-06-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/483427507/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) joaniabalone, some rights reserved (CC BY-NC)",
-   "obs": 268909700,
-   "place": "Tathra Bermagui Rd, Cuttagee, NSW, AU",
-   "date": "2025-04-02"
   }
  ],
  "wiki": {

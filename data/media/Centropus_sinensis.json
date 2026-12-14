@@ -1,10 +1,10 @@
 {
  "sci": "Centropus sinensis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1677,
   "name": "Centropus sinensis",
-  "observations": 11070,
+  "observations": 11614,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Greater_coucal",
   "common": "Greater Coucal"
  },
@@ -34,14 +34,6 @@
    "date": "2023-04-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102576972/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Daniel V Raju, some rights reserved (CC BY-NC)",
-   "obs": 63867038,
-   "place": "Mararikulam, Kerala, India",
-   "date": "2015-06-26"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/290525490/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Sameer Shaik, some rights reserved (CC BY)",
@@ -50,12 +42,20 @@
    "date": "2022-03-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/182290018/{size}.png",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102576972/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Jesse Zhang, some rights reserved (CC BY-NC)",
-   "obs": 108285515,
-   "place": "Nong Chom, San Sai District, Chiang Mai, Thailand",
-   "date": "2022-03-10"
+   "attribution": "(c) Daniel V Raju, some rights reserved (CC BY-NC)",
+   "obs": 63867038,
+   "place": "Mararikulam, Kerala, India",
+   "date": "2015-06-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761515137/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Rajib Rudra Tariang, some rights reserved (CC BY-NC)",
+   "obs": 413725611,
+   "place": "Upper Assam Division, Assam, India",
+   "date": "2026-11-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26884616/{size}.jpg",
@@ -66,18 +66,18 @@
    "date": "2018-10-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/562167100/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/182290018/{size}.png",
    "license": "cc-by-nc",
-   "attribution": "(c) Lucas Scott de Marcos, some rights reserved (CC BY-NC)",
-   "obs": 311415943,
-   "place": "Hoi An, Quang Nam, VN",
-   "date": "2025-09-04"
+   "attribution": "(c) Jesse Zhang, some rights reserved (CC BY-NC)",
+   "obs": 108285515,
+   "place": "Nong Chom, San Sai District, Chiang Mai, Thailand",
+   "date": "2022-03-10"
   }
  ],
  "wiki": {
   "title": "Greater coucal",
   "url": "https://en.wikipedia.org/wiki/Greater_coucal",
-  "revision": 1333015153,
+  "revision": 1384626342,
   "sections": [
    {
     "h": null,

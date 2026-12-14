@@ -1,10 +1,10 @@
 {
  "sci": "Megapodius layardi",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 2027,
   "name": "Megapodius layardi",
-  "observations": 6,
+  "observations": 8,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Vanuatu_megapode",
   "common": "Vanuatu Megapode"
  },
@@ -24,12 +24,20 @@
    "obs": 335916198,
    "place": "Vanuatu",
    "date": "2025-10-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761510827/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Oscar Thomas, some rights reserved (CC BY-NC)",
+   "obs": 413724260,
+   "place": "Vanuatu",
+   "date": "2026-11-06"
   }
  ],
  "wiki": {
   "title": "Vanuatu megapode",
   "url": "https://en.wikipedia.org/wiki/Vanuatu_megapode",
-  "revision": 1350628737,
+  "revision": 1388825434,
   "sections": [
    {
     "h": null,
@@ -43,6 +51,13 @@
     "level": 2,
     "paras": [
      "Two syntype specimens of Megapodius layardi Tristram (Ibis, 1879, p. 194.) are held in the collections of National Museums Liverpool at World Museum, with accession numbers T9758 (male adult) and T9759 (female adult). The specimens were collected in Vate Island (Efate) in July 1877 and September 1877, respectively, by Edgar Leopold Layard and came to the Liverpool national collection via Canon Henry Baker Tristram's collection which was purchased in 1896. There are three further syntypes in the bird collection at the Natural History Museum at Tring."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "Vanuatu megapodes are medium-sized birds, reaching an average size of 42–45 cm (17–18 in). Their plumage is entirely lead black to dark brown, except on the face. The face is mostly devoid of feathers and instead has pale reddish-pink skin, contrasting with the brown iris of the eye and the light yellow bill. The extent of the bare skin on the face is greater in the Vanuatu megapode than other species in its genus. The legs are also yellow. Immature birds have more washed out and browner plumage, as well as a brown wash on the yellow legs and bill."
     ]
    }
   ]
@@ -69,48 +84,5 @@
    "photo": 476159254,
    "pos": 3
   }
- ],
- "commons": [
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/LayardsMegapode.jpg/960px-LayardsMegapode.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:LayardsMegapode.jpg",
-   "license": "Public domain",
-   "artist": "Ogilvie-Grant, W. R. (William Robert)",
-   "title": "LayardsMegapode.jpg"
-  },
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/LayardsMegapode_%28cropped%29.jpg/960px-LayardsMegapode_%28cropped%29.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:LayardsMegapode_(cropped).jpg",
-   "license": "Public domain",
-   "artist": "Ogilvie-Grant, W. R. (William Robert)",
-   "title": "LayardsMegapode (cropped).jpg"
-  },
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Megapodius_layardi_-_Euan_Moore_-_610334799.jpeg/960px-Megapodius_layardi_-_Euan_Moore_-_610334799.jpeg",
-   "page": "https://commons.wikimedia.org/wiki/File:Megapodius_layardi_-_Euan_Moore_-_610334799.jpeg",
-   "license": "CC BY 4.0",
-   "artist": "Euan Moore",
-   "title": "Megapodius layardi - Euan Moore - 610334799.jpeg"
-  },
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Megapodius_layardi_Tristram%2C_1879_egg.png/960px-Megapodius_layardi_Tristram%2C_1879_egg.png",
-   "page": "https://commons.wikimedia.org/wiki/File:Megapodius_layardi_Tristram,_1879_egg.png",
-   "license": "CC BY 4.0",
-   "artist": "",
-   "title": "Megapodius layardi Tristram, 1879 egg.png"
-  },
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Spreparowany_okaz_Megapodius_layardi.png/960px-Spreparowany_okaz_Megapodius_layardi.png",
-   "page": "https://commons.wikimedia.org/wiki/File:Spreparowany_okaz_Megapodius_layardi.png",
-   "license": "CC BY 4.0",
-   "artist": "",
-   "title": "Spreparowany okaz Megapodius layardi.png"
-  }
- ],
- "commons_checked": "2026-11-16"
+ ]
 }

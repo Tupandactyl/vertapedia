@@ -1,14 +1,22 @@
 {
  "sci": "Collocalia isonota",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 558474,
   "name": "Collocalia isonota",
-  "observations": 38,
+  "observations": 41,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Ridgetop_swiftlet",
   "common": "Ridgetop Swiftlet"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/124309777/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Casey Clark G. Sumalinog, some rights reserved (CC BY)",
+   "obs": 75973779,
+   "place": "Marilog, Davao City, Davao Del Sur, PH",
+   "date": "2021-04-30"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/667635488/{size}.jpg",
    "license": "cc-by-nc",
@@ -18,17 +26,9 @@
    "date": "2026-05-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/124309777/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Vreni Gem O. Caasi, some rights reserved (CC BY)",
-   "obs": 75973779,
-   "place": "Marilog, Davao City, Davao Del Sur, PH",
-   "date": "2021-04-30"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/355182646/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) kenny_well, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Martin Kennewell, some rights reserved (CC BY-NC)",
    "obs": 201229178,
    "place": "Brgy. Tagbalogo, Naawan, Misamis Oriental, Philippines",
    "date": "2024-02-17"
@@ -36,7 +36,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/355182608/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) kenny_well, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Martin Kennewell, some rights reserved (CC BY-NC)",
    "obs": 201229176,
    "place": "Brgy. Tagbalogo, Naawan, Misamis Oriental, Philippines",
    "date": "2024-02-17"
@@ -61,7 +61,7 @@
  "wiki": {
   "title": "Ridgetop swiftlet",
   "url": "https://en.wikipedia.org/wiki/Ridgetop_swiftlet",
-  "revision": 1378798648,
+  "revision": 1389752599,
   "sections": [
    {
     "h": null,

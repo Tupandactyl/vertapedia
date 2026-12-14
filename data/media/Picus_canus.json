@@ -1,14 +1,22 @@
 {
  "sci": "Picus canus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 18301,
   "name": "Picus canus",
-  "observations": 16405,
+  "observations": 17357,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Grey-headed_woodpecker",
   "common": "Grey-headed Woodpecker"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/622027504/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) alexander_semenov, some rights reserved (CC BY-NC)",
+   "obs": 341659331,
+   "place": "Восточный административный округ, Москва, Россия",
+   "date": "2026-01-11"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/476073531/{size}.jpg",
    "license": "cc-by-nc",
@@ -18,12 +26,12 @@
    "date": "2025-03-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/622027504/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/355914844/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) alexander_semenov, some rights reserved (CC BY-NC)",
-   "obs": 341659331,
-   "place": "Восточный административный округ, Москва, Россия",
-   "date": "2026-01-11"
+   "attribution": "(c) Erik Eckstein, some rights reserved (CC BY-NC)",
+   "obs": 201608348,
+   "place": "Sachsen, DE",
+   "date": "2024-03-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611472727/{size}.jpg",
@@ -64,14 +72,6 @@
    "obs": 325690711,
    "place": "Родники, Московская обл., Россия",
    "date": "2025-11-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114912612/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Mikhail Ezdakov, some rights reserved (CC BY-NC)",
-   "obs": 70660472,
-   "place": "Восточный административный округ, Москва, Россия",
-   "date": "2021-03-06"
   }
  ],
  "wiki": {

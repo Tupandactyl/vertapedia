@@ -1,10 +1,10 @@
 {
  "sci": "Carpococcyx renauldi",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1994,
   "name": "Carpococcyx renauldi",
-  "observations": 49,
+  "observations": 54,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Coral-billed_ground_cuckoo",
   "common": "Coral-billed Ground-Cuckoo"
  },
@@ -34,10 +34,26 @@
    "date": "2025-04-05"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768859045/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Saran Pluemjit, some rights reserved (CC BY-NC)",
+   "obs": 417397066,
+   "place": "Nakhon Ratchasima, TH",
+   "date": "2026-11-28"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/691957107/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Peter Ericsson, some rights reserved (CC BY-NC)",
    "obs": 378343307,
+   "place": "Thailand",
+   "date": "2009-01-31"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/691957099/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Peter Ericsson, some rights reserved (CC BY-NC)",
+   "obs": 378343305,
    "place": "Thailand",
    "date": "2009-01-31"
   },
@@ -50,34 +66,18 @@
    "date": "2009-02-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/691957099/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Peter Ericsson, some rights reserved (CC BY-NC)",
-   "obs": 378343305,
-   "place": "Thailand",
-   "date": "2009-01-31"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/480161307/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) lonelyshrimp, some rights reserved (CC BY-NC)",
    "obs": 267203337,
    "place": "Thailand",
    "date": "2014-03-05"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/634366000/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Wich’yanan (Jay) Limparungpatthanakij, some rights reserved (CC BY-NC)",
-   "obs": 347882417,
-   "place": "Thailand",
-   "date": "2026-03-28"
   }
  ],
  "wiki": {
   "title": "Coral-billed ground cuckoo",
   "url": "https://en.wikipedia.org/wiki/Coral-billed_ground_cuckoo",
-  "revision": 1354295354,
+  "revision": 1380577989,
   "sections": [
    {
     "h": null,

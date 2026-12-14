@@ -1,22 +1,14 @@
 {
  "sci": "Pernis ptilorhynchus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 144458,
   "name": "Pernis ptilorhynchus",
-  "observations": 13892,
+  "observations": 15489,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Crested_honey_buzzard",
   "common": "Oriental Honey-buzzard"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/107322174/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) ladyrobyn, some rights reserved (CC BY-NC)",
-   "obs": 66558356,
-   "place": "Perth WA, Australia",
-   "date": "2020-12-14"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/97757434/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,12 +18,28 @@
    "date": "2020-09-04"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/107322174/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) ladyrobyn, some rights reserved (CC BY-NC)",
+   "obs": 66558356,
+   "place": "Perth WA, Australia",
+   "date": "2020-12-14"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/117050457/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) marcelfinlay, some rights reserved (CC BY-NC)",
    "obs": 71852447,
    "place": "Lim Chu Kang, Singapore",
    "date": "2021-03-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/56695267/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Md Jusri, some rights reserved (CC BY-NC)",
+   "obs": 35914338,
+   "place": "Ang Mo Kio Town Garden West, Singapore",
+   "date": "2019-11-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/144866192/{size}.jpeg",
@@ -64,14 +72,6 @@
    "obs": 131607794,
    "place": "Смоленский р-н, Алтайский край, Россия",
    "date": "2022-08-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/382625966/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Муртаза Снегирёв, some rights reserved (CC BY-NC)",
-   "obs": 216355785,
-   "place": "Илишевский р-н, Респ. Башкортостан, Россия",
-   "date": "2024-05-17"
   }
  ],
  "wiki": {

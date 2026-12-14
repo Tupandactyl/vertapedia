@@ -1,10 +1,10 @@
 {
  "sci": "Acridotheres tristis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 204454,
   "name": "Acridotheres tristis",
-  "observations": 71834,
+  "observations": 75670,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Common_myna",
   "common": "Common Myna"
  },
@@ -24,6 +24,14 @@
    "obs": 45609929,
    "place": "Dubai - United Arab Emirates",
    "date": "2017-10-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/439048606/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Irina Kalashnikova, some rights reserved (CC BY-NC)",
+   "obs": 245987794,
+   "place": "Алатауский район, Алматы, Казахстан",
+   "date": "2024-10-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/104102953/{size}.jpeg",
@@ -58,26 +66,18 @@
    "date": "2024-06-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/452819137/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612632260/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) amke369, some rights reserved (CC BY-NC)",
-   "obs": 252930317,
-   "place": "Lake Wakatipu, Queenstown-Wakatipu Ward, Otago, NZ",
-   "date": "2024-11-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/40176800/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Joshua Doby, some rights reserved (CC BY-NC)",
-   "obs": 25922656,
-   "place": "Florida City, FL, USA",
-   "date": "2019-05-26"
+   "attribution": "(c) funerea, some rights reserved (CC BY-NC)",
+   "obs": 337053564,
+   "place": "Pennant Hills High School, Pennant Hills, NSW, AU",
+   "date": "2026-02-02"
   }
  ],
  "wiki": {
   "title": "Common myna",
   "url": "https://en.wikipedia.org/wiki/Common_myna",
-  "revision": 1378526374,
+  "revision": 1387389559,
   "sections": [
    {
     "h": null,
@@ -109,7 +109,7 @@
     "paras": [
      "Two subspecies are recognised:",
      "the Indian myna (A. t. tristis) (Linnaeus, 1766) – It is found from southern Kazakhstan, Turkmenistan and eastern Iran to southern China, Indochina, the Malay Peninsula and southern India. It has also been introduced to Hawai‘i and North America. Populations from the northwest of its range have sometimes been separated as a distinct subspecies, A. t. neumanni, while populations from Nepal and Myanmar have been described as A. t. tristoides.",
-     "the Sri Lankan myna (A. t. melanosternus) Legge, 1879 – Sri Lanka",
+     "the Sri Lankan common myna (A. t. melanosternus) Legge, 1879 – Sri Lanka",
      "The Sri Lankan subspecies melanosternus is darker than the Indian subspecies tristis and has half-black and half-white primary coverts and a larger yellow cheek-patch."
     ]
    },
@@ -132,7 +132,7 @@
     "h": "Characteristics",
     "level": 3,
     "paras": [
-     "The common myna has clear sexual dimorphism in weight, with males having an average weight of 109.8g, and females weighing from 120g-138g. Despite females on average being heavier, male common mynas are longer than females, with an average weight of 23.82cm compared to a females average length of 22.97cm."
+     "The common myna has clear sexual dimorphism in weight, with males having an average weight of 109.8g, and females weighing from 120g-138g. Despite females on average being heavier, male common mynas are longer than females, with an average length of 23.82cm compared to a females average length of 22.97cm."
     ]
    },
    {
@@ -261,7 +261,10 @@
     "h": "Control",
     "level": 3,
     "paras": [
-     "The common myna, being a major agricultural pest and posing a threat to native species in non-native countries, is controlled by various factors. Mynas are either killed or chased away as control. Poison, shooting, cage traps, and bird-scaring devices are currently used for control."
+     "The common myna, being a major agricultural pest and posing a threat to native species in non-native countries, is controlled by various factors. Mynas are either killed or chased away as control. Poison, shooting, cage traps, and bird-scaring devices are currently used for control.",
+     "Control measures for common mynas have varied according to the location and objectives of management programmes. Trapping has been the most frequently used method in eradication and control programmes on oceanic islands. A review of 17 such programmes found that trapping was considerably more common than mist-netting.",
+     "An eradication programme on Denis Island in the Seychelles removed 1,186 common mynas over five years. Decoy trapping was the most effective capture method, although it also resulted in the capture of non-target species. It was also suggested that habitat management, including the removal of short-mown grass, could improve eradication efforts.",
+     "The effectiveness and ecological justification of lethal control have also been debated. The Royal Society for the Prevention of Cruelty to Animals (RSPCA) Australia has argued that evidence of the species' overall impact on native bird populations is insufficient to justify indiscriminate culling. It has advocated habitat restoration and urban habitat management as alternative approaches, while recommending that necessary lethal control be conducted under appropriate supervision and animal-welfare guidelines."
     ]
    },
    {

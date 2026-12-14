@@ -1,14 +1,30 @@
 {
  "sci": "Streptoprocne rutila",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 6607,
   "name": "Streptoprocne rutila",
-  "observations": 493,
+  "observations": 505,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Chestnut-collared_swift",
   "common": "Chestnut-collared Swift"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629238174/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Clément panisse, some rights reserved (CC BY-NC)",
+   "obs": 345287185,
+   "place": "Mera, Province de Pastaza, EC",
+   "date": "2026-03-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/665152126/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jana Václavíková, some rights reserved (CC BY-NC)",
+   "obs": 364360981,
+   "place": "Guamani, Ekvádor",
+   "date": "2026-05-06"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/681312249/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,22 +40,6 @@
    "obs": 372828369,
    "place": "Veracruz, MX",
    "date": "2026-06-17"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629238174/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Clément panisse, some rights reserved (CC BY-NC)",
-   "obs": 345287185,
-   "place": "Mera, Province de Pastaza, EC",
-   "date": "2026-03-25"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/698726337/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Corey Callaghan, some rights reserved (CC BY-NC)",
-   "obs": 381843236,
-   "place": "Oxapampa Province, Peru",
-   "date": "2026-07-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/149766568/{size}.jpg",
@@ -58,12 +58,12 @@
    "date": "2016-07-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/355178715/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/698726337/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Fredy Ramón C., some rights reserved (CC BY-NC)",
-   "obs": 201225821,
-   "place": "Valladolid, Ecuador",
-   "date": "2023-12-13"
+   "attribution": "(c) Corey Callaghan, some rights reserved (CC BY-NC)",
+   "obs": 381843236,
+   "place": "Oxapampa Province, Peru",
+   "date": "2026-07-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/368336205/{size}.jpeg",

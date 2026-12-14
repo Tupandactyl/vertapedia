@@ -1,10 +1,10 @@
 {
  "sci": "Turdus naumanni",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 203818,
   "name": "Turdus naumanni",
-  "observations": 2014,
+  "observations": 2109,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Naumann's_thrush",
   "common": "Naumann's Thrush"
  },
@@ -16,6 +16,14 @@
    "obs": 107940907,
    "place": "Надеждинский р-н, Приморский край, Россия",
    "date": "2022-03-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470700501/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) andrey19780619, some rights reserved (CC BY-NC)",
+   "obs": 261966078,
+   "place": "Хянсан, Пхёнан-Пукто, Корейская Народно-Демократическая Республика",
+   "date": "2019-01-30"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/614111871/{size}.jpg",
@@ -34,20 +42,20 @@
    "date": "2024-10-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354345198/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) jitensha2021, some rights reserved (CC BY-NC)",
-   "obs": 200802185,
-   "place": "Honkomagome, Bunkyo City, Tokyo 113-0021, Japan",
-   "date": "2024-02-29"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363717152/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) bloodlesshunting, some rights reserved (CC BY)",
    "obs": 205685690,
    "place": "沙河水库",
    "date": "2024-03-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354345198/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) jitensha2021, some rights reserved (CC BY-NC)",
+   "obs": 200802185,
+   "place": "Honkomagome, Bunkyo City, Tokyo 113-0021, Japan",
+   "date": "2024-02-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2766281/{size}.jpg",
@@ -64,20 +72,12 @@
    "obs": 319540225,
    "place": "Mo'ron, Khentii, Mongolië",
    "date": "2025-05-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/623636648/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Геннадий, some rights reserved (CC BY-NC)",
-   "obs": 342457842,
-   "place": "г. Владивосток, Приморский край, Россия",
-   "date": "2026-01-12"
   }
  ],
  "wiki": {
   "title": "Naumann's thrush",
   "url": "https://en.wikipedia.org/wiki/Naumann%27s_thrush",
-  "revision": 1315024233,
+  "revision": 1385827456,
   "sections": [
    {
     "h": null,

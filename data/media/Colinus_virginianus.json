@@ -1,10 +1,10 @@
 {
  "sci": "Colinus virginianus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1280,
   "name": "Colinus virginianus",
-  "observations": 11449,
+  "observations": 11651,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Northern_bobwhite",
   "common": "Northern Bobwhite"
  },
@@ -50,6 +50,14 @@
    "date": "2023-05-31"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/195517487/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 115843412,
+   "place": "Columbia Bottom Conservation Area, 801 Strodtman Rd, St. Louis, MO 63138, USA",
+   "date": "2022-05-01"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/206921532/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Henry Meade, some rights reserved (CC BY-NC)",
@@ -64,20 +72,12 @@
    "obs": 103348595,
    "place": "Ochiltree, Texas, United States",
    "date": "2021-12-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346266379/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Tobin Brown, some rights reserved (CC BY-NC)",
-   "obs": 196709312,
-   "place": "Branched Oak Lake",
-   "date": "2024-01-14"
   }
  ],
  "wiki": {
   "title": "Northern bobwhite",
   "url": "https://en.wikipedia.org/wiki/Northern_bobwhite",
-  "revision": 1375249002,
+  "revision": 1387263487,
   "sections": [
    {
     "h": null,

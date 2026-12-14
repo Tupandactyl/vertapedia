@@ -1,14 +1,22 @@
 {
  "sci": "Turdus chrysolaus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 12741,
   "name": "Turdus chrysolaus",
-  "observations": 2160,
+  "observations": 2274,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Brown-headed_thrush",
   "common": "Brown-headed Thrush"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766469652/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Twain Glas, some rights reserved (CC BY-NC)",
+   "obs": 416205291,
+   "place": "Nara, Nara, JP",
+   "date": "2026-11-19"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/267029403/{size}.jpeg",
    "license": "cc-by-nc",
@@ -20,7 +28,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/202112423/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) 廖子荃, some rights reserved (CC BY-NC)",
+   "attribution": "(c) 毛茸茸絨毛鮋, some rights reserved (CC BY-NC)",
    "obs": 119551336,
    "place": "974台灣花蓮縣壽豐鄉壽豐",
    "date": "2022-04-10"
@@ -42,12 +50,12 @@
    "date": "2024-11-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60616935/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/243642567/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) 戴任詔, some rights reserved (CC BY-NC)",
-   "obs": 38165783,
-   "place": "台灣新竹市東區新竹",
-   "date": "2020-02-01"
+   "attribution": "(c) Pavel Shukov, some rights reserved (CC BY-NC)",
+   "obs": 142138753,
+   "place": "г. Южно-Сахалинск, Сахалинская обл., Россия",
+   "date": "2022-06-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/660051862/{size}.jpg",
@@ -56,14 +64,6 @@
    "obs": 361659366,
    "place": "г. Южно-Сахалинск, Сахалинская обл., Россия",
    "date": "2025-05-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/243642567/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Pavel Shukov, some rights reserved (CC BY-NC)",
-   "obs": 142138753,
-   "place": "г. Южно-Сахалинск, Сахалинская обл., Россия",
-   "date": "2022-06-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/548373465/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Brown-headed thrush",
   "url": "https://en.wikipedia.org/wiki/Brown-headed_thrush",
-  "revision": 1314086205,
+  "revision": 1385826806,
   "sections": [
    {
     "h": null,

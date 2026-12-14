@@ -1,10 +1,10 @@
 {
  "sci": "Aegolius funereus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 20359,
   "name": "Aegolius funereus",
-  "observations": 2131,
+  "observations": 2201,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Boreal_owl",
   "common": "Boreal Owl"
  },
@@ -16,6 +16,30 @@
    "obs": 51334880,
    "place": "United States",
    "date": "2020-06-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/43710040/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Геннадий Колотин, some rights reserved (CC BY-NC)",
+   "obs": 28056503,
+   "place": "Советский р-н, Нижний Новгород, Нижегородская обл., Россия",
+   "date": "2019-03-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/349103633/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Вотинцевы Елена и Сергей, some rights reserved (CC BY-NC)",
+   "obs": 198112415,
+   "place": "г. Киров, Кировская обл., Россия",
+   "date": "2024-01-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/760013492/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Valia Pavlou, some rights reserved (CC BY-NC)",
+   "obs": 412983300,
+   "place": "Ethniko Parko Oroseiras Rodopis Perioches Eidikis Diachirisis C1 C2 C5, Σιδηρόνερο, Ανατολική Μακεδονία και Θράκη, GR",
+   "date": "2026-10-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629139253/{size}.jpg",
@@ -34,12 +58,12 @@
    "date": "2019-02-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/43710040/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57556694/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Геннадий, some rights reserved (CC BY-NC)",
-   "obs": 28056503,
-   "place": "Советский р-н, Нижний Новгород, Нижегородская обл., Россия",
-   "date": "2019-03-14"
+   "attribution": "(c) Adrien Mauss, some rights reserved (CC BY-NC)",
+   "obs": 36412567,
+   "place": "France",
+   "date": "2016-04-30"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28622414/{size}.jpeg",
@@ -48,43 +72,19 @@
    "obs": 18694859,
    "place": "с. Заковряшино Алтайский край, Россия, 658743",
    "date": "2018-11-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/349103633/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Вотинцевы Елена и Сергей, some rights reserved (CC BY-NC)",
-   "obs": 198112415,
-   "place": "г. Киров, Кировская обл., Россия",
-   "date": "2024-01-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254435177/{size}.jpeg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Елена Устюжанина, some rights reserved (CC BY-NC-SA)",
-   "obs": 147823567,
-   "place": "Пригородный р-н, Свердловская обл., Россия",
-   "date": "2023-02-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28652790/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Геннадий, some rights reserved (CC BY-NC)",
-   "obs": 18712588,
-   "place": "Левино, Нижегородская обл., Россия, 606559",
-   "date": "2017-02-10"
   }
  ],
  "wiki": {
   "title": "Boreal owl",
   "url": "https://en.wikipedia.org/wiki/Boreal_owl",
-  "revision": 1372695257,
+  "revision": 1387892872,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
      "The boreal owl or Tengmalm's owl (Aegolius funereus) is a small owl in the \"true owl\" family Strigidae. It is known as the boreal owl or, more rarely, Richardson's owl after Sir John Richardson, in North America, and as Tengmalm's owl in Europe and Asia, after the Swedish naturalist Peter Gustaf Tengmalm.",
-     "Due to its nocturnal habits and preferred inaccessible taiga forest habitat, it is rarely seen by humans; when met with, it is often extremely confident, showing little or no fear of people, only flying off if approached to within 3–5 metres."
+     "Due to its nocturnal habits and preferred inaccessible taiga forest habitat, it is rarely seen by humans; when met with, it is often extremely confiding, showing little or no fear of people, only flying off if approached to within 3–5 metres."
     ]
    },
    {
@@ -102,7 +102,7 @@
      "New World",
      "A. f. richardsoni (Bonaparte, 1838) – Alaska, northern Canada and north United States",
      "Old World",
-     "A. f funereus (Linnaeus, 1758) – nominate subspecies, from Scandinavia down south to the Pyrenees and east to the Urals, but not the Caucasus Mountains",
+     "A. f. funereus (Linnaeus, 1758) – nominate subspecies, from Scandinavia down south to the Pyrenees and east to the Urals, but not the Caucasus Mountains",
      "A. f. magnus (Buturlin, 1907) – northeast Siberia",
      "A. f. sibiricus (Buturlin, 1910) – southeast and south Siberia",
      "A. f. pallens (Schalow, 1908) – west and central Siberia, south to the central Asian mountains in Kyrgyzstan",

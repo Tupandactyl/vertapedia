@@ -1,10 +1,10 @@
 {
  "sci": "Vanellus vanellus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4857,
   "name": "Vanellus vanellus",
-  "observations": 69769,
+  "observations": 71897,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Northern_lapwing",
   "common": "Northern Lapwing"
  },
@@ -42,22 +42,6 @@
    "date": "2017-11-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255304265/{size}.jpeg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Zhuofei Lu, some rights reserved (CC BY-NC-SA)",
-   "obs": 148275009,
-   "place": "East Lothian Council, UK",
-   "date": "2022-10-08"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/129072272/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Игорь Щербаков, some rights reserved (CC BY-NC)",
-   "obs": 78839708,
-   "place": "Ленинский р-н, Тульская обл., Россия",
-   "date": "2021-05-15"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/189856988/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) vyatka, some rights reserved (CC BY-NC)",
@@ -66,18 +50,34 @@
    "date": "2022-04-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341314721/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255304265/{size}.jpeg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Zhuofei Lu, some rights reserved (CC BY-NC-SA)",
+   "obs": 148275009,
+   "place": "East Lothian Council, UK",
+   "date": "2022-10-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769320628/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) yury-redkin, some rights reserved (CC BY-NC)",
-   "obs": 194208382,
-   "place": "Октябрьский р-н, Челябинская обл., Россия",
-   "date": "2019-07-25"
+   "attribution": "(c) Ирина Шиварутина, some rights reserved (CC BY-NC)",
+   "obs": 417628682,
+   "place": "Местоположение: 54,547362, 36,086466",
+   "date": "2026-11-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/129072272/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Игорь Щербаков, some rights reserved (CC BY-NC)",
+   "obs": 78839708,
+   "place": "Ленинский р-н, Тульская обл., Россия",
+   "date": "2021-05-15"
   }
  ],
  "wiki": {
   "title": "Northern lapwing",
   "url": "https://en.wikipedia.org/wiki/Northern_lapwing",
-  "revision": 1359049934,
+  "revision": 1386481694,
   "sections": [
    {
     "h": null,

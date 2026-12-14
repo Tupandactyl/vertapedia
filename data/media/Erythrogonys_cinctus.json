@@ -1,22 +1,14 @@
 {
  "sci": "Erythrogonys cinctus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4880,
   "name": "Erythrogonys cinctus",
-  "observations": 1491,
+  "observations": 1589,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Red-kneed_dotterel",
   "common": "Red-kneed Dotterel"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/304039238/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) mmike78, some rights reserved (CC BY-NC)",
-   "obs": 174972118,
-   "place": "Altona Coastal Park, Altona, VIC, AU",
-   "date": "2023-04-29"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58727969/{size}.jpeg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 37082542,
    "place": "Jawbone Reserve,  Williamstown, VIC, Australia",
    "date": "2019-12-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/304039238/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) mmike78, some rights reserved (CC BY-NC)",
+   "obs": 174972118,
+   "place": "Altona Coastal Park, Altona, VIC, AU",
+   "date": "2023-04-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/39713847/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Red-kneed dotterel",
   "url": "https://en.wikipedia.org/wiki/Red-kneed_dotterel",
-  "revision": 1378582315,
+  "revision": 1379734505,
   "sections": [
    {
     "h": null,

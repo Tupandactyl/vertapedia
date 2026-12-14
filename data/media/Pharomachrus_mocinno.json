@@ -1,22 +1,14 @@
 {
  "sci": "Pharomachrus mocinno",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 20856,
   "name": "Pharomachrus mocinno",
-  "observations": 4755,
+  "observations": 4884,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Resplendent_quetzal",
   "common": "Resplendent Quetzal"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/121236569/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) yoley, some rights reserved (CC BY-NC)",
-   "obs": 74196681,
-   "place": "Matagalpa, NI",
-   "date": "2021-04-14"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111321224/{size}.jpg",
    "license": "cc-by",
@@ -24,6 +16,14 @@
    "obs": 68706945,
    "place": "Costa Rica",
    "date": "2018-11-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/121236569/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) yoley, some rights reserved (CC BY-NC)",
+   "obs": 74196681,
+   "place": "Matagalpa, NI",
+   "date": "2021-04-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14398768/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Resplendent quetzal",
   "url": "https://en.wikipedia.org/wiki/Resplendent_quetzal",
-  "revision": 1370716141,
+  "revision": 1380702386,
   "sections": [
    {
     "h": null,

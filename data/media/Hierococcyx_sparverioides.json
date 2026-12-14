@@ -1,10 +1,10 @@
 {
  "sci": "Hierococcyx sparverioides",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 567164,
   "name": "Hierococcyx sparverioides",
-  "observations": 955,
+  "observations": 968,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Large_hawk-cuckoo",
   "common": "Large Hawk-Cuckoo"
  },
@@ -34,20 +34,20 @@
    "date": "2026-06-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/16509569/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Kevin Laurie, some rights reserved (CC BY-NC)",
-   "obs": 11560894,
-   "place": "Discovery Bay, Hong Kong",
-   "date": "2018-04-28"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/207028013/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) akw123, some rights reserved (CC BY-NC)",
    "obs": 122285658,
    "place": "獅子會自然教育中心",
    "date": "2022-06-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/16509569/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Kevin Laurie, some rights reserved (CC BY-NC)",
+   "obs": 11560894,
+   "place": "Discovery Bay, Hong Kong",
+   "date": "2018-04-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/89876557/{size}.jpg",
@@ -77,35 +77,37 @@
  "wiki": {
   "title": "Large hawk-cuckoo",
   "url": "https://en.wikipedia.org/wiki/Large_hawk-cuckoo",
-  "revision": 1361102050,
+  "revision": 1388306125,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The large hawk-cuckoo (Hierococcyx sparverioides) is a species of cuckoo in the family Cuculidae. It has a wide breeding distribution from temperate Asia along the Himalayas extending to East Asia. Many populations winter further south. They are known for their loud and repetitive calls which are similar to that of the common hawk-cuckoo but do not rise in crescendo. They are also somewhat larger and adults can be readily told apart from the smaller common hawk-cuckoo by the black patch on the chin. They are brood-parasites of babblers and laughing-thrushes."
+     "The large hawk-cuckoo (Hierococcyx sparverioides) is a species of cuckoo in the family Cuculidae. It has a wide breeding distribution going along the Himalayas, down into Indochina and onto Taiwan, and travels south to a range stretching from southern India to Indochina for winters. It primarily feeds on invertebrates, and is a brood parasite of babblers and laughing-thrushes."
     ]
    },
    {
-    "h": "Distribution",
+    "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "It is found in Bangladesh, Bhutan, Cambodia, China, India, Indonesia, Laos, Malaysia, Myanmar, Nepal, Pakistan, the Philippines, Singapore, Taiwan, Thailand, and Vietnam. Found as a vagrant on Christmas Island. The subspecies H. s. bocki of the Malay Peninsula, Sumatra and Borneo is usually considered a separate species, the dark hawk-cuckoo."
-    ]
-   },
-   {
-    "h": "Habitats",
-    "level": 2,
-    "paras": [
-     "Its natural habitats are temperate forest and subtropical or tropical mangrove forest."
+     "The species was first described in by Nicholas Aylward Vigors in 1832, then as Cuculus sparverioïdes; it was later moved from Cuculus to Hierococcyx and had the \"ï\" emended to an \"i\". The type locality is the Himalayas. The specific name sparverioides is derived from the Medieval Latin sparverius 'sparrowhawk' and the Greek -oidēs 'resembling'.",
+     "The dark hawk-cuckoo (Hierococcyx bocki) of the Malay Peninsula, Sumatra and Borneo was previously considered a subspecies of the large hawk-cuckoo."
     ]
    },
    {
     "h": "Behaviour",
     "level": 2,
     "paras": [
-     "They call in summer and calling goes on well after dusk. In their winter grounds, they tend to be silent.",
-     "Like many other cuckoos, this species is a brood parasite. Many laughing-thrushes (example Pterorhinus sannio) are capable of detecting the eggs of the cuckoo and remove them. The cuckoos lay eggs that mimic those of their hosts."
+     "The large hawk-cuckoos diet consists primarily of invertebrates, and is supplemented by fruits and various miscellaneous sources of energy.",
+     "Like many other cuckoos, it is a brood parasite. Many laughing-thrushes (example Pterorhinus sannio) are capable of detecting the eggs of the cuckoo and remove them. The cuckoos lay eggs that mimic those of their hosts."
+    ]
+   },
+   {
+    "h": "Distribution",
+    "level": 2,
+    "paras": [
+     "It is found in Bangladesh, Bhutan, Cambodia, China, India, Indonesia, Laos, Malaysia, Myanmar, Nepal, Pakistan, the Philippines, Singapore, Taiwan, Thailand, and Vietnam, and as a vagrant on Christmas Island.",
+     "Its breeding (summer) range stretches from the Himalayas in Pakistan to the hills south of the Brahmaputra, southern China, Indochina and to Taiwan. Its non-breeding (winter) range stretches from the Western and Eastern Ghats in southern India to the lowlands of Indochina."
     ]
    }
   ]

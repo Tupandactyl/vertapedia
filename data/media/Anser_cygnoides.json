@@ -1,22 +1,14 @@
 {
  "sci": "Anser cygnoides",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 7014,
   "name": "Anser cygnoides",
-  "observations": 19729,
+  "observations": 20496,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Swan_goose",
   "common": "Swan Goose"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/167251156/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Walter Welss, some rights reserved (CC BY-NC)",
-   "obs": 100228057,
-   "place": "Heßdorf, Deutschland",
-   "date": "2021-10-17"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/118718899/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 72776657,
    "place": "Ιλίου, Ιλίου, Αττική, GR",
    "date": "2021-04-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/167251156/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Walter Welss, some rights reserved (CC BY-NC)",
+   "obs": 100228057,
+   "place": "Heßdorf, Deutschland",
+   "date": "2021-10-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/327340129/{size}.jpg",
@@ -34,20 +34,20 @@
    "date": "2004-03-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/414671690/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Phil Calvert, some rights reserved (CC BY-NC)",
-   "obs": 233338804,
-   "place": "South Los Angeles, Los Angeles, CA, USA",
-   "date": "2024-08-02"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463327809/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) 小铖/Smalltown, some rights reserved (CC BY-NC)",
    "obs": 258271865,
    "place": "江西省九江市永修县永吴公路",
    "date": "2025-01-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/414671690/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Phil Calvert, some rights reserved (CC BY-NC)",
+   "obs": 233338804,
+   "place": "South Los Angeles, Los Angeles, CA, USA",
+   "date": "2024-08-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105027812/{size}.jpg",
@@ -58,26 +58,26 @@
    "date": "2020-11-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/479827075/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Yishen Xiao, some rights reserved (CC BY-NC)",
-   "obs": 267028921,
-   "place": "中国北京市大兴区",
-   "date": "2025-03-26"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/81513333/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Steven Kurniawidjaja, some rights reserved (CC BY-NC)",
    "obs": 51313395,
    "place": "750 S Santa Anita Ave, South El Monte, CA 91733, USA",
    "date": "2020-06-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/479827075/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Yishen Xiao, some rights reserved (CC BY-NC)",
+   "obs": 267028921,
+   "place": "中国北京市大兴区",
+   "date": "2025-03-26"
   }
  ],
  "wiki": {
   "title": "Swan goose",
   "url": "https://en.wikipedia.org/wiki/Swan_goose",
-  "revision": 1360403245,
+  "revision": 1387265699,
   "sections": [
    {
     "h": null,
@@ -91,17 +91,35 @@
     "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "The swan goose was formally described in 1758 by the Swedish naturalist Carl Linnaeus in the tenth edition of his Systema Naturae under the binomial name Anas cygnoid. The original spelling of \"cygnoid.\" (with a fullstop, suggesting an abbreviation) is widely treated as an orthographic error to be corrected to \"cygnoides\", but some authors regard cygnoid (without the fullstop) to be the correct original spelling which should be used, citing the comparable case, universally accepted, of the spelling of the name Estrilda astrild. As of early 2025, this dispute over the spelling remains unresolved.",
-     "It is now one of 11 species placed in the genus Anser that was described by the French zoologist Mathurin Jacques Brisson in 1760. The specific epithet combines the Latin cygnus meaning \"swan\" with Ancient Greek -oidēs meaning \"resembling\". The species is monotypic, with no subspecies recognised."
+     "The swan goose was formally described in 1758 by the Swedish naturalist Carl Linnaeus in the tenth edition of his Systema Naturae under the binomial name Anser cygnoides. The word \"cygnoides\" first appears in the margin abbreviated as \"cygnoid.\" and appears in full two lines under it, but some authors erroneously regard cygnoid (without the fullstop) to be the correct original Latin spelling, erroneously comparing it to the spelling of the name Estrilda astrild.",
+     "It is now one of 11 species placed in the genus Anser that was described by the French zoologist Mathurin Jacques Brisson in 1760. The specific epithet combines the Latin cygnus, from Ancient Greek κύκνος kúknos meaning \"swan\", with the interfix -o- and the suffix -īdēs, from Ancient Greek -ειδής -eidēs meaning \"-like, resembling\". The species is monotypic, with no subspecies recognised."
     ]
    },
    {
     "h": "Description",
     "level": 2,
+    "paras": []
+   },
+   {
+    "h": "Physical",
+    "level": 3,
     "paras": [
-     "The swan goose is large and long-necked for its genus, wild birds being 81–94 cm (32–37 in) long (the longest Anser goose) and weighing 2.8–3.5 kg (6.2–7.7 lb) or more (the second-heaviest Anser, after the greylag goose A. anser). The sexes are similar, although the male is larger, with a proportionally longer bill and neck; in fact, the largest females are barely as large as the smallest males. Typical measurements of the wing are 45–46 cm (18–18 in) in males, 37.5–44 cm (14.8–17.3 in) in females; the bill is about 8.7–9.8 cm (3.4–3.9 in) long in males and 7.5–8.5 cm (3.0–3.3 in) in females. The tarsus of males measures around 8.1 cm (3.2 in). The wingspan of adult geese is 160–185 cm (63–73 in).",
-     "The upperparts are greyish-brown, with thin light fringes to the larger feathers and a maroon hindneck and cap (reaching just below the eye).  The remiges are blackish, as are the entire underwing and the white-tipped rectrices, while the upper- and undertail coverts are white. A thin white stripe surrounds the bill base. Apart from darker streaks on the belly and flanks, the underside is pale buff, being especially light on the lower head and foreneck which are sharply delimited against the maroon. In flight, the wings appear dark, with no conspicuous pattern. Uniquely among its genus, the long, heavy bill is completely black; the legs and feet, on the other hand, are orange as in most of its relatives. The eyes' irides are maroon. Juveniles are duller than adult birds, and lack the white bill base and dark streaks on the underside.",
-     "The voice is a loud, drawn-out and ascending honking aang. As a warning call, a similar but more barking honk is given two or three times in short succession.",
+     "The swan goose is large and long-necked for its genus, wild birds being up to 81–94 cm (32–37 in) long (the longest Anser goose) and weighing 2.8–3.5 kg (6.2–7.7 lb) or more. It is the second-heaviest Anser, after the greylag goose (A. anser). They are generally sexually dimorphic both physically and behaviorally. Males are typically larger, with a heavier frame and distinguishable voice characteristics.",
+     "In fact, the largest females are barely as large as the smallest males. Typical measurements of the wing are 45–46 cm (18–18 in) in males, 37.5–44 cm (14.8–17.3 in) in females; the bill is about 8.7–9.8 cm (3.4–3.9 in) long in males and 7.5–8.5 cm (3.0–3.3 in) in females. The tarsus of males measures around 8.1 cm (3.2 in). The wingspan of adult geese is 160–185 cm (63–73 in).",
+     "The upperparts are greyish-brown, with thin light fringes to the larger feathers and a maroon hindneck and cap (reaching just below the eye).  The remiges are blackish, as are the entire underwing and the white-tipped rectrices, while the upper- and undertail coverts are white. A thin white stripe surrounds the bill base. Apart from darker streaks on the belly and flanks, the underside is pale buff, being especially light on the lower head and foreneck which are sharply delimited against the maroon. In flight, the wings appear dark, with no conspicuous pattern. Uniquely among its genus, the long, heavy bill is completely black; the legs and feet, on the other hand, are orange as in most of its relatives. The eyes' irides are maroon. Juveniles are duller than adult birds, and lack the white bill base and dark streaks on the underside."
+    ]
+   },
+   {
+    "h": "Auditory",
+    "level": 3,
+    "paras": [
+     "The voice of the hen and gander differ, ganders lean toward a higher pitch and will carry a tone longer than the hen. They use variations in pitch, tone, and length to convey information to each other.  A piercing cry, typical of males, can be used for contact calls with a territorial warning call becoming long and drawn-out and with a honk that ascends in pitch. Females speak in shorter tones, they can exhibit a similar but more barking honk upon the arrival of members or acknowledgement of happenings. A hens call is generally more raspy and lower pitched comparatively."
+    ]
+   },
+   {
+    "h": "Genomic",
+    "level": 3,
+    "paras": [
      "The karyotype of the swan goose is 2n=80, consisting of four pairs of macrochromosomes, 35 pairs of microchromosomes, and a pair of sex chromosomes. The two largest macrochromosome pairs as well as the Z (female) chromosome are submetacentric, while the third-largest chromosome pair is acrocentric and the fourth-largest is metacentric. The W chromosomes are acrocentric too, as are the larger microchromosomes, the smaller ones probably being telocentric. Compared to the greylag goose, there seems to have been some rearrangement on the fourth-largest chromosome pair."
     ]
    },
@@ -117,7 +135,8 @@
     "h": "Domestication",
     "level": 2,
     "paras": [
-     "Though the majority of domestic geese are descended from the greylag goose (A. anser), two breeds are direct descendants of the swan goose, the Chinese goose and the African goose. These breeds have been domesticated since at least the mid-18th century – perhaps even (in China) since around 1000 BC. They vary considerably from their wild parent in appearance, temperament, and ability to produce meat and eggs; the most conspicuous feature is the prominent bill knob and upright posture.",
+     "While a large majority of domestic geese are descendants of greylag goose (A. anser), there are two breeds are direct descendants of the swan goose, the Chinese goose and the African goose. These breeds have been domesticated since at least the mid-18th century – perhaps even (in China) since around 1000 BC. They vary considerably from their wild parent in appearance, temperament, and ability to produce meat and eggs; the most conspicuous feature is the prominent bill knob and upright posture.",
+     "The swan goose has been a popular choice for farms due to its preference for a forage-heavy diet. They are often employed as weeding and guard geese, and can reduce labor and feed costs for producers. Hand-raised individuals can become very friendly and affectionate adults, leading to many years of content relationships between a caregiver and the long-lived fowl (up to 20 years in captivity.) These geese function best in pairs as their species is heavily dependent on social interaction. A gander will often guard the flock from predators through active observation and posturing, while the hen will look out for the other members to ensure they are present and included in flock activities.",
      "Charles Darwin studied goose breeds as part of his work on the theory of evolution. He noted that the external differences between Chinese geese and breeds descended from the Greylag goose belied a rather close relationship:",
      "\"The hybrids from the common and Chinese geese (A. cygnoides), species which are so different that they are generally ranked in distinct genera, have often bred in this country with either pure parent, and in one single instance they have bred inter se.\""
     ]

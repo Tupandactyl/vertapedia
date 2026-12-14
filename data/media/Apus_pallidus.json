@@ -1,14 +1,22 @@
 {
  "sci": "Apus pallidus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 6643,
   "name": "Apus pallidus",
-  "observations": 4868,
+  "observations": 4923,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Pallid_swift",
   "common": "Pallid Swift"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/131199009/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Denis Ivanov, some rights reserved (CC BY-NC)",
+   "obs": 80068036,
+   "place": "Zelenodol'skiy rayon, RU-TT, RU",
+   "date": "2021-05-23"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/192796753/{size}.jpg",
    "license": "cc-by-nc",
@@ -28,18 +36,10 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/122201266/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Aliados Alados, some rights reserved (CC BY-NC)",
+   "attribution": "(c) kasikog, some rights reserved (CC BY-NC)",
    "obs": 74745528,
    "place": "Pueblar",
    "date": "2017-07-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/131199009/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Denis Ivanov, some rights reserved (CC BY-NC)",
-   "obs": 80068036,
-   "place": "Zelenodol'skiy rayon, RU-TT, RU",
-   "date": "2021-05-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/51661709/{size}.jpg",
@@ -66,12 +66,12 @@
    "date": "2024-05-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/516095223/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/587174881/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) maximilian_mayr, some rights reserved (CC BY-NC)",
-   "obs": 287042800,
-   "place": "Braga, Norte, PT",
-   "date": "2025-05-21"
+   "attribution": "(c) Rui Daniel Ferreira, some rights reserved (CC BY-NC)",
+   "obs": 324416641,
+   "place": "Vila Nova de Gaia, Portugal",
+   "date": "2025-06-16"
   }
  ],
  "wiki": {

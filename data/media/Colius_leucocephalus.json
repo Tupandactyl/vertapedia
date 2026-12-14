@@ -1,10 +1,10 @@
 {
  "sci": "Colius leucocephalus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 3723,
   "name": "Colius leucocephalus",
-  "observations": 132,
+  "observations": 139,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-headed_mousebird",
   "common": "White-headed Mousebird"
  },
@@ -34,28 +34,12 @@
    "date": "2026-04-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/519624239/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463314474/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Catherine Grenfell, some rights reserved (CC BY-NC)",
-   "obs": 288921174,
-   "place": "Central, Kenya",
-   "date": "2025-04-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/529859790/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Linde Muller, some rights reserved (CC BY-NC)",
-   "obs": 294377839,
-   "place": "Samburu National Reserve, Samburu, Samburu, KE",
-   "date": "2025-07-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342356956/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) jakeh2022, some rights reserved (CC BY-NC)",
-   "obs": 194722178,
-   "place": "Same, Tanzania",
-   "date": "2023-11-15"
+   "attribution": "(c) richardturner254, some rights reserved (CC BY-NC)",
+   "obs": 258248533,
+   "place": "Samburu East, Samburu, Samburu, KE",
+   "date": "2025-01-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458500098/{size}.jpeg",
@@ -66,18 +50,34 @@
    "date": "2024-11-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463314474/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/529859790/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) richardturner254, some rights reserved (CC BY-NC)",
-   "obs": 258248533,
-   "place": "Samburu East, Samburu, Samburu, KE",
-   "date": "2025-01-10"
+   "attribution": "(c) Linde Muller, some rights reserved (CC BY-NC)",
+   "obs": 294377839,
+   "place": "Samburu National Reserve, Samburu, Samburu, KE",
+   "date": "2025-07-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/519624239/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Catherine Grenfell, some rights reserved (CC BY-NC)",
+   "obs": 288921174,
+   "place": "Central, Kenya",
+   "date": "2025-04-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342356956/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) thewyldbornes, some rights reserved (CC BY-NC)",
+   "obs": 194722178,
+   "place": "Same, Tanzania",
+   "date": "2023-11-15"
   }
  ],
  "wiki": {
   "title": "White-headed mousebird",
   "url": "https://en.wikipedia.org/wiki/White-headed_mousebird",
-  "revision": 1315194504,
+  "revision": 1380595693,
   "sections": [
    {
     "h": null,

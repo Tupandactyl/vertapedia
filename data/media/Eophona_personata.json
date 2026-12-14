@@ -1,10 +1,10 @@
 {
  "sci": "Eophona personata",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 10535,
   "name": "Eophona personata",
-  "observations": 1823,
+  "observations": 1858,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Japanese_grosbeak",
   "common": "Japanese Grosbeak"
  },
@@ -28,10 +28,18 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/317824145/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Геннадий, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Геннадий Колотин, some rights reserved (CC BY-NC)",
    "obs": 182298616,
    "place": "Хасанский р-н, Приморский край, Россия",
    "date": "2023-05-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/709001913/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) awakening_ofi, some rights reserved (CC BY-NC)",
+   "obs": 387199476,
+   "place": "山东省泰安市东平县银山镇 ",
+   "date": "2026-07-20"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341420774/{size}.jpeg",
@@ -51,8 +59,8 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/627072714/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) 莲子, some rights reserved (CC BY-NC)",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) 莲子, some rights reserved (CC BY-NC-SA)",
    "obs": 344174814,
    "place": "中国山东省济南市长清区",
    "date": "2026-03-21"
@@ -64,20 +72,12 @@
    "obs": 141532310,
    "place": "Спасский р-н, Приморский край, Россия",
    "date": "2022-05-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/606125698/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) 蔡志偉, some rights reserved (CC BY-NC)",
-   "obs": 333843651,
-   "place": "Ozato, Aso, Kumamoto 869-2307日本",
-   "date": "2026-01-02"
   }
  ],
  "wiki": {
   "title": "Japanese grosbeak",
   "url": "https://en.wikipedia.org/wiki/Japanese_grosbeak",
-  "revision": 1315119096,
+  "revision": 1385827234,
   "sections": [
    {
     "h": null,

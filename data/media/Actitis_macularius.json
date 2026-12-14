@@ -1,10 +1,10 @@
 {
  "sci": "Actitis macularius",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 72458,
   "name": "Actitis macularius",
-  "observations": 90346,
+  "observations": 92928,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Spotted_sandpiper",
   "common": "Spotted Sandpiper"
  },
@@ -34,6 +34,14 @@
    "date": "2018-04-19"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/131308007/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 80133181,
+   "place": "Division No. 11, SK, Canada",
+   "date": "2021-05-23"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/427289897/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) eduardovieira17, some rights reserved (CC BY-NC)",
@@ -50,34 +58,26 @@
    "date": "2021-06-14"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/533743832/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Travis Bonovsky, some rights reserved (CC BY-NC)",
+   "obs": 296423161,
+   "place": "41 Northern Stacks Dr, Fridley, MN 55421, USA",
+   "date": "2025-07-08"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/325854313/{size}.gif",
    "license": "cc-by-nc",
    "attribution": "(c) terence zahner, some rights reserved (CC BY-NC)",
    "obs": 186459034,
    "place": "Fort Bay - Saba, Caribbean Netherlands",
    "date": "2023-08-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/203007959/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Owen Woodhouse, some rights reserved (CC BY-NC)",
-   "obs": 120053542,
-   "place": "Montrose Point Bird Sanctuary",
-   "date": "2022-05-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/131308007/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 80133181,
-   "place": "Division No. 11, SK, Canada",
-   "date": "2021-05-23"
   }
  ],
  "wiki": {
   "title": "Spotted sandpiper",
   "url": "https://en.wikipedia.org/wiki/Spotted_sandpiper",
-  "revision": 1373989244,
+  "revision": 1386633154,
   "sections": [
    {
     "h": null,
@@ -150,7 +150,7 @@
     "h": "Etymology",
     "level": 2,
     "paras": [
-     "The word Actitis comes from the Greek word for \"coast-dweller\", while the word macularius comes from the Latin word for \"spotted\"."
+     "Actitis comes from aktítēs, meaning \"coast-dweller\" in ancient Greek, while macularius comes from the Latin word for \"spotted\"."
     ]
    }
   ]

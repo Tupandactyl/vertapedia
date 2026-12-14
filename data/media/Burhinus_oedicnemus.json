@@ -1,14 +1,30 @@
 {
  "sci": "Burhinus oedicnemus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4923,
   "name": "Burhinus oedicnemus",
-  "observations": 4590,
+  "observations": 4726,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Eurasian_stone-curlew",
   "common": "Eurasian Stone-curlew"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/416669939/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Геннадий Колотин, some rights reserved (CC BY-NC)",
+   "obs": 234386960,
+   "place": "Astrakhan', RU",
+   "date": "2024-05-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/654482053/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Галина Катанова, some rights reserved (CC BY-NC)",
+   "obs": 358752064,
+   "place": "Заберезник, Вологодская обл., Россия, 162165",
+   "date": "2020-05-13"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/235775038/{size}.jpg",
    "license": "cc-by-nc",
@@ -16,14 +32,6 @@
    "obs": 137993603,
    "place": "Gradina, Roumanie",
    "date": "2022-05-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/416669939/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Геннадий, some rights reserved (CC BY-NC)",
-   "obs": 234386960,
-   "place": "Astrakhan', RU",
-   "date": "2024-05-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247524057/{size}.jpeg",
@@ -64,20 +72,12 @@
    "obs": 90076877,
    "place": "Niedersachsen, DE",
    "date": "2021-06-05"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/588389519/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) lanius2016, some rights reserved (CC BY-NC)",
-   "obs": 325016816,
-   "place": "Città Metropolitana di Cagliari, Italia",
-   "date": "2021-07-07"
   }
  ],
  "wiki": {
   "title": "Eurasian stone-curlew",
   "url": "https://en.wikipedia.org/wiki/Eurasian_stone-curlew",
-  "revision": 1364968626,
+  "revision": 1386476540,
   "sections": [
    {
     "h": null,
@@ -90,7 +90,7 @@
     "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "The Eurasian stone-curlew was formally described by the Swedish naturalist Carl Linnaeus in 1758 in the tenth edition of his Systema Naturae under the binomial name Charadrius oedicnemus. He specified the locality as England. The name Oedicnemus had been used earlier by the French naturalist Pierre Belon in 1655. The species is now placed in the genus Burhinus that was introduced by the German zoologist Johann Karl Wilhelm Illiger in 1811. The genus name combines the Greek bous meaning \"ox\" with rhis meaning \"nose\". The species name oedicnemus combines the Greek oidio meaning \"to swell\", and kneme meaning \"shin\" or \"leg\", referring to the bird's prominent tibiotarsal joints, which also give it the common name of \"thick-knee\". This is an abbreviated form of Thomas Pennant's 1776 coinage \"thick-kneed bustard\".",
+     "The Eurasian stone-curlew was formally named by the Swedish naturalist Carl Linnaeus in 1758 in the tenth edition of his Systema Naturae under the binomial name Charadrius oedicnemus. He specified the type locality as England. The name Oedicnemus had been used earlier as the genus name of the species by the French naturalist Pierre Belon in 1555. The species is now placed in the genus Burhinus that was introduced by the German zoologist Johann Karl Wilhelm Illiger in 1811. The genus name combines the Greek bous meaning \"ox\" with rhis meaning \"nose\". The species name oedicnemus combines the Greek oidio meaning \"to swell\", and kneme meaning \"shin\" or \"leg\", referring to the bird's prominent tibiotarsal joints, which also give it the common name of \"thick-knee\". This is an abbreviated form of Thomas Pennant's 1776 coinage \"thick-kneed bustard\".",
      "The name \"stone curlew\" was recorded by Francis Willughby in 1678 as a \"third sort of Godwit, which in Cornwall they call the Stone-Curlew, differing from the precedent in that it hath a much shorter and slenderer Bill than either of them\". It derives from the bird's nocturnal calls sounding like the only distantly related Eurasian curlew Numenius arquata and its preference for barren stony heaths.",
      "Five subspecies are recognised:",
      "B. o. oedicnemus (Linnaeus, 1758) – west, south Europe to the Balkans, Ukraine and Caucasus",

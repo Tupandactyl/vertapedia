@@ -1,10 +1,10 @@
 {
  "sci": "Haematopus longirostris",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4846,
   "name": "Haematopus longirostris",
-  "observations": 11690,
+  "observations": 12455,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Pied_oystercatcher",
   "common": "Pied Oystercatcher"
  },
@@ -34,6 +34,22 @@
    "date": "2025-11-26"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/445596852/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) clayt_, some rights reserved (CC BY-NC)",
+   "obs": 249287804,
+   "place": "Western Port, French Island, VIC, AU",
+   "date": "2024-10-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/295848605/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Graeme Rigg, some rights reserved (CC BY-NC)",
+   "obs": 170564571,
+   "place": "Mud Islands, Victoria, Australia",
+   "date": "2004-11-24"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/212142046/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Melissa Allen, some rights reserved (CC BY-NC)",
@@ -42,12 +58,12 @@
    "date": "2015-12-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354034044/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240519549/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) lrathbone, some rights reserved (CC BY-NC)",
-   "obs": 200642654,
-   "place": "Mornington P'sula - East, Victoria, Australia",
-   "date": "2024-02-23"
+   "attribution": "(c) John Bromilow, some rights reserved (CC BY-NC)",
+   "obs": 140504371,
+   "place": "Ulladulla NSW 2539, Australia",
+   "date": "2022-10-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248803605/{size}.jpeg",
@@ -56,22 +72,6 @@
    "obs": 144901148,
    "place": "Narooma NSW 2546, Australia",
    "date": "2017-07-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248805417/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 144901976,
-   "place": "Rhyll",
-   "date": "2022-12-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240519549/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) John Bromilow, some rights reserved (CC BY-NC)",
-   "obs": 140504371,
-   "place": "Ulladulla NSW 2539, Australia",
-   "date": "2022-10-26"
   }
  ],
  "wiki": {

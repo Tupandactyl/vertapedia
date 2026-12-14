@@ -1,22 +1,14 @@
 {
  "sci": "Gymnogyps californianus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4778,
   "name": "Gymnogyps californianus",
-  "observations": 7242,
+  "observations": 7387,
   "wikipedia_url": "http://en.wikipedia.org/wiki/California_condor",
   "common": "California Condor"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72571397/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) ungerlord, some rights reserved (CC BY-NC)",
-   "obs": 45757770,
-   "place": "Monterey County, US-CA, US",
-   "date": "2020-05-10"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/37991536/{size}.jpeg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 24567882,
    "place": "Ensenada, Baja California, Mexico",
    "date": "2017-06-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72571397/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) ungerlord, some rights reserved (CC BY-NC)",
+   "obs": 45757770,
+   "place": "Monterey County, US-CA, US",
+   "date": "2020-05-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/192946/{size}.jpg",
@@ -77,13 +77,13 @@
  "wiki": {
   "title": "California condor",
   "url": "https://en.wikipedia.org/wiki/California_condor",
-  "revision": 1377927526,
+  "revision": 1391243137,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The California condor (Gymnogyps californianus) is a New World vulture and the largest North American land bird. It became extinct in the wild in 1987 when all remaining wild individuals were captured, but has since been reintroduced to northern Arizona and southern Utah (including the Grand Canyon area and Zion National Park), the coastal mountains of California, and northern Baja California in Mexico. It is the only surviving member of the genus Gymnogyps, although four extinct members of the genus are also known. The species is listed by IUCN as critically endangered, and similarly considered Critically Imperiled by NatureServe.",
+     "The California condor (Gymnogyps californianus) is a New World vulture and the largest North American land bird. It became extinct in the wild in 1987 when all remaining wild individuals were captured, but has since been reintroduced to northern Arizona and southern Utah (including the Grand Canyon area and Zion National Park), the coastal mountains of California, and northern Baja California in Mexico. It is the only surviving member of the genus Gymnogyps; four extinct members of the genus are also known. The species is listed by IUCN as critically endangered, and similarly considered Critically Imperiled by NatureServe.",
      "The plumage is black with patches of white on the underside of the wings; the head is largely bald, with skin color ranging from gray on young birds to yellow and bright orange on breeding adults. Its 3.0 m (9.8 ft) wingspan is the widest of any North American bird, and its weight of up to 14 kg (31 lb) nearly equals that of the trumpeter swan, the heaviest among native North American bird species. The condor is a scavenger and eats large amounts of carrion. It is one of the world's longest-living birds, with a lifespan of up to 60 years.",
      "Condor numbers dramatically declined in the 20th century due to agricultural chemicals (DDT), poaching, lead poisoning, and habitat destruction. A conservation plan put in place by the United States government led to the capture of all the remaining wild condors by 1987, with a total population of 27 individuals. These surviving birds were bred at the San Diego Wild Animal Park and the Los Angeles Zoo. Numbers rose through captive breeding, and beginning in 1991, condors were reintroduced into the wild. Since then, their population has grown, but the California condor remains one of the world's rarest bird species. In December 2025, the Fish and Wildlife Service updated the world population to 607. The condor is a significant bird to many Californian Native American groups and plays an important role in several of their traditional myths."
     ]
@@ -93,7 +93,7 @@
     "level": 2,
     "paras": [
      "The California condor was described by English naturalist George Shaw in 1797 as Vultur californianus; Archibald Menzies collected the type specimen \"from the coast of California\" during the Vancouver Expedition. It was originally classified in the same genus as the Andean condor (V. gryphus), but, due to the Andean condor's slightly different markings, slightly longer wings, and tendency to kill small animals to eat, the California condor has been placed in its own monotypic genus. The generic name Gymnogyps is derived from the Greek gymnos/γυμνος \"naked\" or \"bare\", and gyps/γυψ \"vulture\", while the specific name californianus comes from its location in California. The word condor itself is derived from the Quechua word kuntur.",
-     "The exact taxonomic placement of the California condor and the other six species of New World vultures remains unclear. Though similar in appearance and ecological roles to Old World vultures, the New World vultures evolved from a different ancestor in a different part of the world. Just how different the two are is under debate, with some earlier authorities suggesting that the New World vultures are more closely related to storks. More recent authorities maintain their overall position in the order Falconiformes along with the Old World vultures or place them in their own order, Cathartiformes. The South American Classification Committee has removed the New World vultures from Ciconiiformes and instead placed them in Incertae sedis, but notes that a move to Falconiformes or Cathartiformes is possible.",
+     "The exact taxonomic placement of the California condor and the other six species of New World vultures remains unclear. Though similar in appearance and ecological roles to Old World vultures, the New World vultures evolved from a different ancestor in a different part of the world. The scale of differences between the two is debated, with some earlier authorities suggesting that the New World vultures are more closely related to storks. More recent experts maintain the birds' overall position in the order Falconiformes along with the Old World vultures or place them in their own order, Cathartiformes. The South American Classification Committee has removed the New World vultures from Ciconiiformes and instead placed them in Incertae sedis, but notes that a move to Falconiformes or Cathartiformes is possible.",
      "As of the 51st Supplement (2010) of the American Ornithologists' Union, the California condor is in the family Cathartidae of the order Cathartiformes."
     ]
    },
@@ -172,7 +172,7 @@
     "paras": [
      "As the condor's population continued to decline, discussion began about starting a captive breeding program for the birds. Opponents to this plan argued that the condors had the right to freedom and that capturing all of the condors would change the species' habits forever, and that the cost was too great. The project received the approval of the United States government, and the U.S. Fish and Wildlife service established the California Condor Recovery Program in 1979. The capture of the remaining wild condors was completed on Easter Sunday 1987, when AC-9, the last wild condor, was captured. At that point, there were only 22 surviving condors, all of them in captivity. The goal of the California Condor Recovery Plan was to establish two geographically separate populations, one in California and the other in Arizona, each with 150 birds and at least 15 breeding pairs.",
      "The study and capture of the remaining California condors was made possible through the efforts of Jan Hamber, an ornithologist with the Santa Barbara Museum of Natural History. Hamber personally captured AC-9, the final wild California condor, and her dedication to the bird's conservation led her to compile decades of field notes into the Condor Archives, a searchable database focused on condor biology and conservation.",
-     "The captive breeding program, led by the San Diego Wild Animal Park and Los Angeles Zoo, and later joined by the Oregon Zoo, and The Peregrine Fund World Center for Birds of Prey in Boise, ID , got off to a slow start due to the condor's mating habits. However, utilizing the bird's ability to double clutch, biologists began removing the first egg from the nest and raising it with puppets (or other parent condors) allowing the parents to lay another egg.",
+     "The captive breeding program, led by the San Diego Wild Animal Park and Los Angeles Zoo, and later joined by the Oregon Zoo, and The Peregrine Fund World Center for Birds of Prey in Boise, ID, got off to a slow start due to the condor's mating habits. However, utilizing the bird's ability to double clutch, biologists began removing the first egg from the nest and raising it with puppets (or other parent condors) allowing the parents to lay another egg.",
      "Aside from breeding programs, the Condor Recovery Center at Oakland Zoo treats condors that are ill from lead poisoning."
     ]
    },
@@ -180,7 +180,8 @@
     "h": "Reintroduction to the wild",
     "level": 3,
     "paras": [
-     "In 1988, the United States Fish and Wildlife Service began a reintroduction experiment involving the release of captive Andean condors into the wild in California. Only females were released, to eliminate the possibility of accidentally introducing a South American species into the United States. The experiment was a success, and all the Andean condors were recaptured and re-released in South America. California condors were released in 1991 and 1992 in California at Big Sur, Pinnacles National Park and Bitter Creek National Wildlife Refuge and in 1996 at the Vermilion Cliffs release site in Arizona near the Grand Canyon. The Fish and Wildlife Service designated the Arizona condors as an experimental, nonessential animal so they would not affect land regulations or development as ranchers were concerned they could be charged with an offense if any birds were injured on their property after the release. Though the birth rate remains low in the wild, their numbers are increasing steadily through regular releases of captive-reared adolescents."
+     "In 1988, the United States Fish and Wildlife Service began a reintroduction experiment involving the release of captive Andean condors into the wild in California. Only females were released, to eliminate the possibility of accidentally introducing a South American species into the United States. The experiment was a success, and all the Andean condors were recaptured and re-released in South America. California condors were released in 1991 and 1992 in California at Big Sur, Pinnacles National Park and Bitter Creek National Wildlife Refuge and in 1996 at the Vermilion Cliffs release site in Arizona near the Grand Canyon.",
+     "The Fish and Wildlife Service designated the Arizona condors as an experimental, nonessential animal so they would not affect land regulations or development as ranchers were concerned they could be charged with an offense if any birds were injured on their property after the release. Though the birth rate remains low in the wild, their numbers are increasing steadily through regular releases of captive-reared adolescents."
     ]
    },
    {
@@ -195,7 +196,7 @@
     "h": "Reproduction",
     "level": 4,
     "paras": [
-     "Its low clutch size (one young per nest) and late age of sexual maturity (≈ 6 years) make the bird vulnerable to artificial population decline.",
+     "Its low clutch size of one egg and late age of sexual maturity (≈ 6 years) make the bird vulnerable to artificial population decline.",
      "Inbreeding may be causing increased incidence of fatal chondrodystrophic dwarfism in wild condors, as well as a syndrome presenting with 14 rather than the typical 12 tail feathers. A 2021 study found a surprising degree of genomic diversity in condors, however. Such data allow refinement to conservation strategies, helping mitigate the effects of inbreeding. One of the study's authors hopes to complete genomic analysis of all 22 individuals from which all living condors descend."
     ]
    },
@@ -203,7 +204,7 @@
     "h": "Lead poisoning",
     "level": 4,
     "paras": [
-     "Lead poisoning is a significant threat to condors and other avian and terrestrial scavengers Fragmented lead ammunition in large game waste is highly problematic for condors due to their extremely strong digestive juices. Blood-lead analysis of wild condors showed lead isotope signature matches to ammunition purchased by researchers near the range of the affected condors. In California, the Ridley-Tree Condor Preservation Act went into effect July 1, 2008, requiring that hunters use non-lead ammunition when hunting in the condor's range. Blood lead levels in golden eagles as well as turkey vultures has declined with the implementation of the Ridley-Tree Condor Preservation Act, demonstrating that the legislation has helped reduce other species' lead exposures aside from the California condor. There is no comparable anti-lead-bullet legislation in the other states in which the condor  resides.",
+     "Lead poisoning is a significant threat to condors and other avian and terrestrial scavengers. Fragmented lead ammunition in large game waste is highly problematic for condors due to their extremely strong digestive juices. Blood-lead analysis of wild condors showed lead isotope signature matches to ammunition purchased by researchers near the range of the affected condors. In California, the Ridley-Tree Condor Preservation Act went into effect July 1, 2008, requiring that hunters use non-lead ammunition when hunting in the condor's range. Blood lead levels in golden eagles as well as turkey vultures has declined with the implementation of the Ridley-Tree Condor Preservation Act, demonstrating that the legislation has helped reduce other species' lead exposures aside from the California condor. There is no comparable anti-lead-bullet legislation in the other states in which the condor  resides.",
      "In 2015, Bruce Rideout, director of the wildlife disease laboratories for San Diego Zoo Global, indicated that lead poisoning is the most common cause of death for juvenile and adult condors in the wild. Among wild deaths with known causes between 1992 and 2013, over 60% (excluding chicks and fledglings) have been as a result of lead poisoning. Due to condors' long lifespan (over 50 years) and relatively late age of sexual maturity (≈ 6 years), and small clutch size in the wild (one egg every year or two), the population is very poorly suited to withstand  the neurotoxic effects of lead exposure.\"",
      "According to epidemiologist Terra Kelly, until all natural food sources are free from lead-based ammunition, \"lead poisoning will threaten recovery of naturally sustaining populations of condors in the wild\". While researchers and veterinarians involved in the condor recovery program note that hunters who use lead-free ammunition actually provide critical sources of food for condors and other scavengers, they caution that using lead ammunition presents a serious and preventable threat to condors and other wildlife."
     ]
@@ -252,8 +253,9 @@
     "level": 3,
     "paras": [
      "In 2014, Condor #597, also known as \"Lupine\", was spotted near Pescadero, a coastal community south of San Francisco. Lupine had been routinely seen at Pinnacles National Park after having been released into the wild at Big Sur the previous year. Younger birds of the central California population are seeking to expand their territory, which could mean that a new range expansion is possible for the more than 60 condors flying free in central California. Also in 2014 the first successful breeding in Utah was reported. A pair of condors that had been released in Arizona, nested in Zion National Park and the hatching of one chick was confirmed. The 1,000th chick since recovery efforts began hatched in Zion in May 2019. The California condor was seen for the first time in nearly 50 years in Sequoia National Park in late May 2020.",
-     "As part of an effort headed by the Yurok tribe to reintroduce the condor (Yurok name 'prey-go-neesh') to the coastal redwoods of northern California, birds hatched at the Oregon Zoo and the World Center for Birds of Prey were released at Redwood National Park in 2022. The first condor brought to the Yurok site was called Paaytoqin from the Nez Perce language meaning 'Come back'; he is also known as 'Mentor' or #736. He was brought to the site, but not released, to help instruct the younger condors how to behave \"because of his calm nature and good disposition\". Mentor condors are used to serve as a role model and establish a social hierarchy within a flock as an essential part of its survival.",
-     "The first condor to be released was called Poy'-we-son (Yurok for \"the one who goes ahead\"), followed by Nes-kwe-chokw (\"He returns\"), Ney-gem' 'Ne-chweenkah' (\"She carries our prayers\") and 'Hlow Hoo-let' (\"At last I (or we) fly!\"). The youngsters felt at home with one another having lived together at other facilities. As of March 2024, 11 birds (4 females and 7 males) have been successfully introduced, with another 5 or more being released that year. An article in the North Coast Journal from November 2023 describes the 11 birds with their names and translations. By the end of November 2024, 18 condors have been released at the site. One of the birds, named B9, was seen flying in southern Oregon on May 12, 2026, marking the first time in over 120 years of a wild condor being seen in the state."
+     "As part of an effort headed by the Yurok tribe to reintroduce the condor (Yurok name 'prey-go-neesh') to the coastal redwoods of northern California, birds hatched at the Oregon Zoo and the World Center for Birds of Prey were released at Redwood National Park in 2022. The first condor brought to the Yurok site was called Paaytoqin from the Nez Perce language meaning 'Come back'; he is also known as 'Mentor' or #736. He was brought to the site, but not released, to help instruct the younger condors how to behave \"because of his calm nature and good disposition\". Mentor condors are used to serve as a role model and establish a social hierarchy within a flock as an essential part of its survival. By October 2026, 33 birds were flying free.",
+     "The first condor to be released was called Poy'-we-son (Yurok for \"the one who goes ahead\"), followed by Nes-kwe-chokw (\"He returns\"), Ney-gem' 'Ne-chweenkah' (\"She carries our prayers\") and 'Hlow Hoo-let' (\"At last I (or we) fly!\"). The youngsters felt at home with one another having lived together at other facilities. As of March 2024, 11 birds (4 females and 7 males) have been successfully introduced, with another 5 or more being released that year. An article in the North Coast Journal from November 2023 describes the 11 birds with their names and translations. By the end of November 2024, 18 condors have been released at the site. One of the birds, named B9, was seen flying in southern Oregon on May 12, 2026, marking the first time in over 120 years of a wild condor being seen in the state.",
+     "In early March 2026, Ney-gem' 'Ne-chweenkah' and 'Hlow Hoo-let' were found to be incubating an egg in an old growth redwood nest in Yurok territory, marking the first time in over a century that condors have bred on Yurok lands. The nest failed to produce a chick; however, this is common for first-time incubators, and the pair will have a higher chance of succeeding in future years. The Yurok tribe expects more mated pairs to begin forming over the next few years, which should result in a growing population of wild-hatched condors."
     ]
    },
    {

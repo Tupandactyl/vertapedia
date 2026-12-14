@@ -1,10 +1,10 @@
 {
  "sci": "Opisthocomus hoazin",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1626,
   "name": "Opisthocomus hoazin",
-  "observations": 4387,
+  "observations": 4653,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Hoatzin",
   "common": "Hoatzin"
  },
@@ -34,6 +34,14 @@
    "date": "2017-03-09"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60989651/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ben Zerante, some rights reserved (CC BY-NC)",
+   "obs": 38379920,
+   "place": "Garzacoha, Ecuador",
+   "date": "2019-03-25"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/741050313/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Alexander Naumov, some rights reserved (CC BY-NC)",
@@ -58,26 +66,18 @@
    "date": "2021-07-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240861208/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) desertnaturalist, some rights reserved (CC BY)",
-   "obs": 140688255,
-   "place": "Machuhuassy Lagoon, Manú Province, Peru",
-   "date": "2022-10-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60989651/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12100210/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Ben Zerante, some rights reserved (CC BY-NC)",
-   "obs": 38379920,
-   "place": "Garzacoha, Ecuador",
-   "date": "2019-03-25"
+   "attribution": "(c) ColinDJones, some rights reserved (CC BY-NC)",
+   "obs": 8972562,
+   "place": "Mahaica River, Demerara-Mahaica, Guyana",
+   "date": "2012-01-06"
   }
  ],
  "wiki": {
   "title": "Hoatzin",
   "url": "https://en.wikipedia.org/wiki/Hoatzin",
-  "revision": 1368075032,
+  "revision": 1390731921,
   "sections": [
    {
     "h": null,
@@ -147,7 +147,14 @@
     "h": "Relationship with humans",
     "level": 2,
     "paras": [
-     "In Brazil, indigenous peoples sometimes collect the eggs for food, and the adults are occasionally hunted, but consumption of mature birds is rare, as hoatzin meat is reputed to have a bad taste. Its preferred habitats of forests and inland wetlands are threatened by Amazonian deforestation. The hoatzin is believed to remain fairly common in a large part of its range, but its population is likely decreasing due to habitat loss. The hoatzin is the national bird of Guyana."
+     "In Brazil, indigenous peoples sometimes collect the eggs for food, and the adults are occasionally hunted, but consumption of mature birds is rare, as hoatzin meat is reputed to have a bad taste. Its preferred habitats of forests and inland wetlands are threatened by Amazonian deforestation. The hoatzin is believed to remain fairly common in a large part of its range, but its population is likely decreasing due to habitat loss. The hoatzin is also the national bird of Guyana."
+    ]
+   },
+   {
+    "h": "Conservation Status",
+    "level": 2,
+    "paras": [
+     "According to a recent survey done by the IUCN Red List in 2024, the hoatzin is classified as a Least-concern species. Despite the fact that the population tends to be in decrease, it is not believed to be causing a major effect on the population in general. Nonetheless, in the past four generations, the best estimate of reduction is 11-14%."
     ]
    }
   ]

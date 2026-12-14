@@ -1,10 +1,10 @@
 {
  "sci": "Cypseloides cherriei",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 6674,
   "name": "Cypseloides cherriei",
-  "observations": 77,
+  "observations": 78,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Spot-fronted_swift",
   "common": "Spot-fronted Swift"
  },
@@ -42,20 +42,20 @@
    "date": "2025-06-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/667389830/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Anthony Batista, some rights reserved (CC BY)",
-   "obs": 365540646,
-   "place": null,
-   "date": "2026-05-22"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/192388609/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) cju2196, some rights reserved (CC BY-NC)",
    "obs": 113903412,
    "place": "Costa Rica",
    "date": "2022-04-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/667389830/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Anthony Batista, some rights reserved (CC BY)",
+   "obs": 365540646,
+   "place": null,
+   "date": "2026-05-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336216029/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Spot-fronted swift",
   "url": "https://en.wikipedia.org/wiki/Spot-fronted_swift",
-  "revision": 1341682423,
+  "revision": 1380596265,
   "sections": [
    {
     "h": null,

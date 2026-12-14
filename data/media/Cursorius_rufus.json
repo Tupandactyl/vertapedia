@@ -1,10 +1,10 @@
 {
  "sci": "Cursorius rufus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4592,
   "name": "Cursorius rufus",
-  "observations": 145,
+  "observations": 157,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Burchell's_courser",
   "common": "Burchell's Courser"
  },
@@ -26,6 +26,38 @@
    "date": "2018-10-15"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/260197482/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) cotinga, some rights reserved (CC BY-NC)",
+   "obs": 150857634,
+   "place": "Tankwa Karoo",
+   "date": "2015-11-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/616913893/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Julien Bottinelli, some rights reserved (CC BY-NC)",
+   "obs": 339158519,
+   "place": "Hardap, Namibie",
+   "date": "2013-07-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609675477/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Yolande Oelsen, some rights reserved (CC BY-NC)",
+   "obs": 335589417,
+   "place": "Greylingstad, Mpumalanga, ZA",
+   "date": "2016-07-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/537023284/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) jambobwana, some rights reserved (CC BY-NC)",
+   "obs": 298153134,
+   "place": "Namib Naukluft National Park, area Tumas view, Erongo, Namibia",
+   "date": "2025-07-14"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/310322199/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) moxcalvitiumtorgos, some rights reserved (CC BY-NC)",
@@ -40,44 +72,12 @@
    "obs": 99683497,
    "place": "Amajuba, South Africa",
    "date": "2020-09-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/260197482/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) cotinga, some rights reserved (CC BY-NC)",
-   "obs": 150857634,
-   "place": "Tankwa Karoo",
-   "date": "2015-11-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/537023284/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) jambobwana, some rights reserved (CC BY-NC)",
-   "obs": 298153134,
-   "place": "Namib Naukluft National Park, area Tumas view, Erongo, Namibia",
-   "date": "2025-07-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609675477/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Yolande Oelsen, some rights reserved (CC BY-NC)",
-   "obs": 335589417,
-   "place": "Greylingstad, Mpumalanga, ZA",
-   "date": "2016-07-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/616913893/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Julien Bottinelli, some rights reserved (CC BY-NC)",
-   "obs": 339158519,
-   "place": "Hardap, Namibie",
-   "date": "2013-07-23"
   }
  ],
  "wiki": {
   "title": "Burchell's courser",
   "url": "https://en.wikipedia.org/wiki/Burchell%27s_courser",
-  "revision": 1376327040,
+  "revision": 1380254179,
   "sections": [
    {
     "h": null,

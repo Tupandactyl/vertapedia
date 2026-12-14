@@ -1,10 +1,10 @@
 {
  "sci": "Chloephaga hybrida",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 7113,
   "name": "Chloephaga hybrida",
-  "observations": 1668,
+  "observations": 1820,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Kelp_goose",
   "common": "Kelp Goose"
  },
@@ -50,14 +50,6 @@
    "date": "2026-01-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/316950323/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Kenneth Roberts, some rights reserved (CC BY-NC)",
-   "obs": 181847238,
-   "place": "Ushuaia, AR-TF, AR",
-   "date": "2023-07-22"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/83307636/{size}.jpeg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) Gustavo Fernando Durán, some rights reserved (CC BY-NC-SA)",
@@ -66,18 +58,26 @@
    "date": "2015-02-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/476343192/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/765179863/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Luis Michael, some rights reserved (CC BY-NC)",
-   "obs": 265214763,
+   "attribution": "(c) Carina Gsottbauer, some rights reserved (CC BY-NC)",
+   "obs": 415538925,
+   "place": "Carcass Island, FIQQ 1ZZ, Falkland Islands (Islas Malvinas)",
+   "date": "2026-11-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/316950323/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Kenneth Roberts, some rights reserved (CC BY-NC)",
+   "obs": 181847238,
    "place": "Ushuaia, AR-TF, AR",
-   "date": "2025-02-17"
+   "date": "2023-07-22"
   }
  ],
  "wiki": {
   "title": "Kelp goose",
   "url": "https://en.wikipedia.org/wiki/Kelp_goose",
-  "revision": 1325799971,
+  "revision": 1386643823,
   "sections": [
    {
     "h": null,

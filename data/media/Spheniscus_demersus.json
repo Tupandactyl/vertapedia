@@ -1,10 +1,10 @@
 {
  "sci": "Spheniscus demersus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 3813,
   "name": "Spheniscus demersus",
-  "observations": 6673,
+  "observations": 7024,
   "wikipedia_url": "http://en.wikipedia.org/wiki/African_penguin",
   "common": "African Penguin"
  },
@@ -18,12 +18,28 @@
    "date": "2022-06-30"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/603869507/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) marshallm7, some rights reserved (CC BY-NC)",
+   "obs": 332714637,
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "date": "2025-05-01"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/37529473/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Rémi Cardinael, some rights reserved (CC BY-NC)",
    "obs": 24268710,
    "place": "False Bay, Simon's Town, Le Cap, Afrique du Sud",
    "date": "2019-04-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/408626865/{size}.png",
+   "license": "cc-by-nc",
+   "attribution": "(c) Katherine, some rights reserved (CC BY-NC)",
+   "obs": 230162112,
+   "place": "Simon's Town, Cape Town, 7975, South Africa",
+   "date": "2023-10-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245254722/{size}.jpg",
@@ -42,22 +58,6 @@
    "date": "2023-12-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/408626865/{size}.png",
-   "license": "cc-by-nc",
-   "attribution": "(c) Katherine, some rights reserved (CC BY-NC)",
-   "obs": 230162112,
-   "place": "Simon's Town, Cape Town, 7975, South Africa",
-   "date": "2023-10-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/359568130/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) campc, some rights reserved (CC BY-NC)",
-   "obs": 203505710,
-   "place": "False Bay, WC, ZA",
-   "date": "2023-12-19"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/68384796/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) René Hodges, some rights reserved (CC BY-NC)",
@@ -66,18 +66,18 @@
    "date": "2020-04-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/572768315/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/359568130/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Sandra Ruffner, some rights reserved (CC BY-NC)",
-   "obs": 316995706,
-   "place": "171 McFarlane Road Boulders, Simon's Town, Cape Town, 7975, South Africa",
-   "date": "2025-09-27"
+   "attribution": "(c) campc, some rights reserved (CC BY-NC)",
+   "obs": 203505710,
+   "place": "False Bay, WC, ZA",
+   "date": "2023-12-19"
   }
  ],
  "wiki": {
   "title": "African penguin",
   "url": "https://en.wikipedia.org/wiki/African_penguin",
-  "revision": 1376229001,
+  "revision": 1386485591,
   "sections": [
    {
     "h": null,

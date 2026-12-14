@@ -1,10 +1,10 @@
 {
  "sci": "Treron apicauda",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 3380,
   "name": "Treron apicauda",
-  "observations": 223,
+  "observations": 239,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Pin-tailed_green_pigeon",
   "common": "Pin-tailed Green-Pigeon"
  },
@@ -34,20 +34,28 @@
    "date": "2014-12-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/421920678/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nico Vromant, some rights reserved (CC BY-NC)",
-   "obs": 237103415,
-   "place": "Kon Plông District, Kon Tum, Vietnam",
-   "date": "2024-08-09"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605597994/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Jürgen Schneider, some rights reserved (CC BY-NC)",
    "obs": 333557976,
    "place": "Bardiya, Nepal",
    "date": "2025-11-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/438252050/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Vandan Jhaveri, some rights reserved (CC BY-NC)",
+   "obs": 245578680,
+   "place": "784182",
+   "date": "2018-03-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/207295320/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) emskakoon, some rights reserved (CC BY-NC)",
+   "obs": 122433734,
+   "place": "Chiang Dao, Chiang Dao District, Chiang Mai 50170, Thailand",
+   "date": "2019-02-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607629475/{size}.jpg",
@@ -64,20 +72,12 @@
    "obs": 396148636,
    "place": "中国德宏傣族景颇族自治州瑞丽市莫里热带雨林景区",
    "date": "2026-01-18"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/207295320/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) emskakoon, some rights reserved (CC BY-NC)",
-   "obs": 122433734,
-   "place": "Chiang Dao, Chiang Dao District, Chiang Mai 50170, Thailand",
-   "date": "2019-02-10"
   }
  ],
  "wiki": {
   "title": "Pin-tailed green pigeon",
   "url": "https://en.wikipedia.org/wiki/Pin-tailed_green_pigeon",
-  "revision": 1378734690,
+  "revision": 1384760949,
   "sections": [
    {
     "h": null,
@@ -134,8 +134,8 @@
     "paras": [
      "Three subspecies are recognised:",
      "Treron apicauda apicauda Blyth, E, 1846. Found in Bangladesh, Bhutan, southwestern China, northern India (foothills of the Himalaya), Myanmar, and Nepal.",
-     "Treron apicauda laotianus (Delacour, JT, 1926)  Previously misspelt laotinus. Found in the mountains of Laos and northern Vietnam.",
-     "Treron apicauda lowei (Delacour, JT; Jabouille, P, 1924)  Found in the mountains of Thailand, central Laos, and central Vietnam."
+     "Treron apicauda laotianus (Delacour, JT, 1926) Previously misspelt laotinus. Found in the mountains of Laos and northern Vietnam.",
+     "Treron apicauda lowei (Delacour, JT; Jabouille, P, 1924) Found in the mountains of Thailand, central Laos, and central Vietnam."
     ]
    },
    {
@@ -145,7 +145,7 @@
      "The first formal description of the pin-tailed green pigeon credits Edward Blyth with its identification in 1846. Blyth included the bird when he mentioned it in his paper \"Drafts for a Fauna Indica. No. 1. The Columbidae, or Pigeons and Doves\", published in the Journal of the Asiatic Society of Bengal, volume 14, part 2, on page 854.",
      "However, the history of its first documentation is considerably earlier. The earliest surviving evidence that can be verified is from John McClelland's Assam collection of 1836. The British Library preserves two watercolours of the species, NHD6/931 and NHD6/932, both dated 1836. NHD6/931 was originally labeled Columba longicauda mihi and later received the annotation Treron apicauda Hodg., while NHD6/932 is annotated Treron apicauda Hodg., and bears the specific notation \"Assam Collection. 16 Sept 1836 McClelland. Prestd. Aug. 1856\". This establishes that the bird was being documented in McClelland's material in 1836, although the original name attached to the first drawing was Columba longicauda, not Treron apicauda.",
      "A detailed study of the McClelland collection by ornithological historian Edward C. Dickinson confirms that McClelland brought back specimens and drawings from his 1835-1836 Assam survey and that his collection was substantially underreported in the published account of the expedition. Dickinson specifically identifies the NHD6/931 drawing as Treron apicauda and argues that, had Thomas Horsfield examined this portion of McClelland's collection before preparing his 1840 account, he would probably have recognised the bird as a new species.",
-     "The species was also associated with Brian Houghton Hodgson, a British naturalist who had collected it in Nepal recorded the species under the name apicauda in his manuscript. The historical British Museum catalogue records Vinago apicauda, Hodgs. MS in 1844 and then Treron apicauda, which was curated by G. R. Gray. Multiple independent sources had identified the bird as a new species prior to Blyth.",
+     "The species was also associated with Brian Houghton Hodgson, a British naturalist who had collected it in Nepal recorded the species under the name apicauda in his manuscript. The historical British Museum catalogue records Vinago apicauda, Hodgs. MS in 1844 and then Treron apicauda, which was curated by G.R. Gray. Multiple independent sources had identified the bird as a new species prior to Blyth.",
      "However, while McClelland and Hodgson had recorded the species before Blyth did, they did not formally establish the species in zoological nomenclature. Blyth's official description of the pin-tailed green pigeon ascribed it the name Treron apicauda in the paper he published on the pigeons and doves native to the Indian subcontinent. The later name Sphenocerus apicaudus was introduced by Charles Lucien Bonaparte in 1854, several years after Blyth's description."
     ]
    },

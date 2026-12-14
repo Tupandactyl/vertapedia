@@ -1,14 +1,22 @@
 {
  "sci": "Callipepla californica",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1409,
   "name": "Callipepla californica",
-  "observations": 53025,
+  "observations": 54368,
   "wikipedia_url": "http://en.wikipedia.org/wiki/California_quail",
   "common": "California Quail"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/358008826/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Tom Rickman, some rights reserved (CC BY-NC)",
+   "obs": 202692024,
+   "place": "Lassen County, CA, USA",
+   "date": "2024-03-16"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/148825399/{size}.jpg",
    "license": "cc-by",
@@ -26,12 +34,12 @@
    "date": "2021-03-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/358008826/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624293338/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Tom Rickman, some rights reserved (CC BY-NC)",
-   "obs": 202692024,
-   "place": "Lassen County, CA, USA",
-   "date": "2024-03-16"
+   "attribution": "(c) dalemeister, some rights reserved (CC BY-NC)",
+   "obs": 342791082,
+   "place": "Santa Rosa and San Jacinto Mountains National Monument, Mountain Center, CA, US",
+   "date": "2026-03-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253090215/{size}.jpeg",
@@ -40,14 +48,6 @@
    "obs": 147116944,
    "place": "Lassen County, CA, USA",
    "date": "2023-01-22"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624293338/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) dalemeister, some rights reserved (CC BY-NC)",
-   "obs": 342791082,
-   "place": "Santa Rosa and San Jacinto Mountains National Monument, Mountain Center, CA, US",
-   "date": "2026-03-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474039155/{size}.jpeg",
@@ -77,13 +77,13 @@
  "wiki": {
   "title": "California quail",
   "url": "https://en.wikipedia.org/wiki/California_quail",
-  "revision": 1378709401,
+  "revision": 1383063883,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The California quail (Callipepla californica), also known as the California valley quail or Valley quail, is a small ground-dwelling bird in the New World quail family, inhabiting western North America. It is the state bird of California."
+     "The California quail (Callipepla californica) is formally known as (Lophortyx californicus californicus) and also known as the California valley quail or Valley quail. It is a small ground-dwelling bird in the New World quail family and inhabits much of western North America. The California quail was established as the state bird of California in 1931."
     ]
    },
    {
@@ -116,16 +116,21 @@
     "h": "Description",
     "level": 2,
     "paras": [
+     "The Valley California quail has the former trinomial latin name of Lophortyx californicus californicus. The scientific name was changed to Callipepla californica by the American Ornithologists Union after 1973.",
      "These birds have a curving crest, plume or topknot, longer in males than females. Adult males are gray and brown colored, with a black face outlined by white stripes. Females are a plainer brown color and do not have the facial stripes. In terms of size, this bird typically measures 24–27 cm (9.4–10.6 in) in length, 32–37 cm (13–15 in) in wingspan, and weigh 140–230 g (4.9–8.1 oz)."
     ]
    },
    {
-    "h": "Behavior",
+    "h": "Behavior and population",
     "level": 2,
     "paras": [
-     "The California quail is a highly sociable bird that often gathers in small flocks known as \"coveys\". One of their daily communal activities is a dust bath. A group of quail will select an area where the ground has been newly turned or is soft, and using their underbellies, will burrow downward into the soil some one to two inches. They then wriggle about in the indentations they have created, flapping their wings and ruffling their feathers, causing dust to rise in the air. They seem to prefer sunny places in which to create these dust baths. An ornithologist is able to detect the presence of quail in an area by spotting the circular indentations left behind in the soft dirt, some 7–15 cm (2.8–5.9 in) in diameter.",
-     "They are year-round residents. Although this bird coexists well at the edges of urban areas, it is declining in some areas as human populations increase. They were originally found mainly in the southwestern United States but they have been introduced into other areas including British Columbia, Hawaii, Chile, Uruguay, Brazil, Argentina, Peru, South Africa, New Zealand, and to Norfolk Island and King Island in Australia.",
-     "These birds forage on the ground, often scratching at the soil. They can sometimes be seen feeding at the sides of roads. Their diet consists mainly of seeds and leaves, but they also eat some berries and insects; for example, Toyon berries are a common food source. If startled, these birds explode into short rapid flight, called \"flushing\". Given a choice, they will normally escape on foot."
+     "The California quail is a highly sociable bird that usually gathers in flocks of 40 and \"coveys\" in the fall and winter. These flocks preserve their social bonds while also providing mutual protection. They are the most temperate adapted species in the entire Odontophoridae family.",
+     "If startled, these birds explode into short rapid flight, called \"flushing\". Given a choice, they will normally escape on foot. The California quail has 11 distinct bird calls for various situations. Aggregation and contact calls include: Cu-ca-cow (assembly call), and Ut-ut (conversational), Tu-tu (food call). Alarm calls include: Pit-pit (alarm note), Kurr (fright), Pseu-pseu (distress), and Put-put (warning). Agonistic and sexual calls include: Cow (male mating), Sneeze (hostility), Wip-wip (male aggression). Parental calls include: Mo-mo-mo (calling to scattered chicks).",
+     "The California quail forages on the ground, often scratching at the soil. They can sometimes be seen feeding at the sides of roads. Their diet consists mainly of seeds and leaves, but they also eat some berries and insects; for example, Toyon berries are a common food source.",
+     "The California quail can survive indefinitely without water if the majority of their food is succulent, but consistent consumption of dried seeds may cause them to lose weight.",
+     "These quails are year-round residents. Although this bird coexists well at the edges of urban areas, it is declining in some areas as human populations increase. This quail is historically hunted, and therefore less common than it once was (prior to the 1970s).",
+     "They were originally found mainly in the southwestern United States but they have been introduced into other areas including British Columbia, Hawaii, Chile, Uruguay, Brazil, Argentina, Peru, South Africa, New Zealand, and to Norfolk Island and King Island in Australia. The California Quail is now mainly found scattered throughout the more temperate climates of North America. The vast ancestral range of this quail extends just above 1300 miles north to south and 300 miles west to east. This range results in distinctive eco-types and different adaptations of the California quail to different habitats.",
+     "Due to their historic desert living, the California quail can adapt to short term body temperature increase of up to four degrees centigrade above normal levels of toleration. This bird is unable to withstand the absence of the warmth and dryness found in their native desert territory."
     ]
    },
    {
@@ -133,9 +138,12 @@
     "level": 2,
     "paras": [
      "Their breeding habitat is shrubby areas and open woodlands in western North America. The nest is a shallow scrape lined with vegetation on the ground beneath a shrub or other cover.",
+     "In March, this quail can get particularly hostile during pair-forming or pair-bonding leading up to copulation. In the beginning of May, separation into pairs becomes evident and fights between and within the female and male genders of the California Quail may occur until pairs are finalized for breeding. Excess unmated males often remain after pairing, so they make loud \"cow\" calls. These calls are common among other species of Callipepla, like the Grey partridge. New World Quails make calls for territorial purposes, unlike Old World Quails.",
+     "Unfavorable breeding seasons for the California Quail usually occur in North America's more temperate zones causing dry years where no breeding occurs. These periodic non-breeding seasons occur within other species of Callipepla as well.",
+     "During the breeding months of spring all the way into late summer, it is probable that the California Quail will make up to three nesting attempts. This quail averages 1.1–1.4 days per egg.",
      "The female usually lays 12–16 eggs, measuring 3.2 cm (1.3 in) in length and 2.5 cm (0.98 in) in width.",
-     "Once hatched, the young associate with both adults. Often, families group together, into multifamily \"communal broods\" which include at least two females, multiple males and many offspring. Males associated with families are not always the genetic fathers. In good years, females will lay more than one clutch, leaving the hatched young with the associated male and laying a new clutch, often with a different associated male.",
-     "They have a variety of vocalizations including the social \"chicago\" call, contact \"pips\" and warning \"pips\". During the breeding season, males utter the agonistic \"squill\" and will often interrupt their social mate's \"chicago\" call with a \"squill,\" a possible form of antiphonal calling."
+     "There are firm social groupings within the California quail families. When the young emerge, they remain bonded to their parents  until they are able to reproduce. The California quail matures during their first year with the early attainment of their adult plumages.",
+     "Double-brooding within the captive or wild California quail may occur once or twice per decade in highly favorable breeding summers. This may be due to the fact that the male California quail participates largely in the rearing of their young. The male California quail often aids in the incubation of their unhatched eggs, even if the female is unable to help."
     ]
    },
    {

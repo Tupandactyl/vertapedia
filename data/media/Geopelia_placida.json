@@ -1,22 +1,14 @@
 {
  "sci": "Geopelia placida",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 3603,
   "name": "Geopelia placida",
-  "observations": 7021,
+  "observations": 7422,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Peaceful_dove",
   "common": "Peaceful Dove"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/411205104/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) brewmaster, some rights reserved (CC BY-NC)",
-   "obs": 231518460,
-   "place": "Cairns QLD, Australia",
-   "date": "2023-06-03"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/243856481/{size}.jpg",
    "license": "cc-by",
@@ -24,6 +16,14 @@
    "obs": 142256249,
    "place": "Lakefield QLD 4892, Australia",
    "date": "2022-09-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/411205104/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) brewmaster, some rights reserved (CC BY-NC)",
+   "obs": 231518460,
+   "place": "Cairns QLD, Australia",
+   "date": "2023-06-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/405642416/{size}.jpeg",
@@ -50,14 +50,6 @@
    "date": "2024-10-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/407139412/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ian Becker, some rights reserved (CC BY-NC)",
-   "obs": 229371353,
-   "place": "Cairns Esplanade Lagoon, 52/54 Esplanade, Cairns City QLD 4870, Australia",
-   "date": "2024-07-06"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/370404131/{size}.jpg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) Gary Leavens, some rights reserved (CC BY-NC-SA)",
@@ -66,12 +58,20 @@
    "date": "2017-07-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/490542510/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/407139412/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Scott Plume, some rights reserved (CC BY-NC)",
-   "obs": 272658307,
-   "place": "Bulman Weemol NT 0852, Australia",
-   "date": "2025-02-22"
+   "attribution": "(c) Ian Becker, some rights reserved (CC BY-NC)",
+   "obs": 229371353,
+   "place": "Cairns Esplanade Lagoon, 52/54 Esplanade, Cairns City QLD 4870, Australia",
+   "date": "2024-07-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/468198958/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) louviggo, some rights reserved (CC BY-NC)",
+   "obs": 260686620,
+   "place": "Cairns Botanic Gardens, Edge Hill, QLD, AU",
+   "date": "2025-01-11"
   }
  ],
  "wiki": {

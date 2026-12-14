@@ -1,10 +1,10 @@
 {
  "sci": "Centropus cupreicaudus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1691,
   "name": "Centropus cupreicaudus",
-  "observations": 442,
+  "observations": 466,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Coppery-tailed_coucal",
   "common": "Coppery-tailed Coucal"
  },
@@ -50,14 +50,6 @@
    "date": "2018-06-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15276346/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Wynand Uys, some rights reserved (CC BY)",
-   "obs": 10879030,
-   "place": "Shakawe, Okavango Panhandle",
-   "date": "2013-10-17"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/233309090/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Gigi Laidler, some rights reserved (CC BY-NC)",
@@ -72,12 +64,20 @@
    "obs": 56177427,
    "place": "Ngamiland East, Botswana",
    "date": "2010-05-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/49668286/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Wynand Uys, some rights reserved (CC BY)",
+   "obs": 31716550,
+   "place": "Mutemwa, Upper Zambezi, Zambia",
+   "date": "2019-08-24"
   }
  ],
  "wiki": {
   "title": "Coppery-tailed coucal",
   "url": "https://en.wikipedia.org/wiki/Coppery-tailed_coucal",
-  "revision": 1316948919,
+  "revision": 1380595129,
   "sections": [
    {
     "h": null,

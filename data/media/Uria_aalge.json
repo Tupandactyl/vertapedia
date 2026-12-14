@@ -1,10 +1,10 @@
 {
  "sci": "Uria aalge",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4519,
   "name": "Uria aalge",
-  "observations": 27708,
+  "observations": 30388,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Common_murre",
   "common": "Common Murre"
  },
@@ -50,20 +50,20 @@
    "date": "2007-06-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/586792587/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Tser, some rights reserved (CC BY)",
-   "obs": 324225235,
-   "place": "Island County, WA, USA",
-   "date": "2025-10-24"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/349231658/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) cassiia, some rights reserved (CC BY-NC)",
    "obs": 187552501,
    "place": "Capital, BC, Canada",
    "date": "2023-10-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/586792587/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Tser, some rights reserved (CC BY)",
+   "obs": 324225235,
+   "place": "Island County, WA, USA",
+   "date": "2025-10-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/136686941/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Common murre",
   "url": "https://en.wikipedia.org/wiki/Common_murre",
-  "revision": 1376996157,
+  "revision": 1384611764,
   "sections": [
    {
     "h": null,

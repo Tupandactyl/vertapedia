@@ -1,14 +1,22 @@
 {
  "sci": "Halcyon pileata",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 2353,
   "name": "Halcyon pileata",
-  "observations": 1494,
+  "observations": 1629,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black-capped_kingfisher",
   "common": "Black-capped Kingfisher"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769779962/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) 선봉, some rights reserved (CC BY-NC)",
+   "obs": 417859394,
+   "place": "대한민국 인천광역시 강화군",
+   "date": "2022-07-03"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/183352618/{size}.jpg",
    "license": "cc-by-nc",
@@ -64,20 +72,12 @@
    "obs": 66608299,
    "place": "Lantau Island, Hong Kong",
    "date": "2020-12-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/207280797/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) emskakoon, some rights reserved (CC BY-NC)",
-   "obs": 122426169,
-   "place": "Ongjin-gun, Incheon, South Korea",
-   "date": "2021-05-20"
   }
  ],
  "wiki": {
   "title": "Black-capped kingfisher",
   "url": "https://en.wikipedia.org/wiki/Black-capped_kingfisher",
-  "revision": 1358875632,
+  "revision": 1390559597,
   "sections": [
    {
     "h": null,
@@ -99,7 +99,7 @@
     "paras": [
      "This kingfisher is about 28 centimetres (11 in) long. The adult has purple-blue wings and back, black head and shoulders, white neck collar and throat, and rufous underparts. The large bill and legs are bright red. In flight, large white patches or \"mirrors\" at the base of the primaries are visible on the blue and black wings. Sexes are similar, but juveniles are a duller version of the adult and show streaks on the throat. The call of this kingfisher is a cackling ki-ki-ki-ki-ki.",
      "Usually seen on coastal waters and especially in mangroves, it is easily disturbed. It perches conspicuously and dives to catch fish, and also feeds on large insects. The flight of the black-capped kingfisher is rapid and direct, the short rounded wings whirring.",
-     "The breeding season is in summer. The nest is a tunnel in an earth bank. A single clutch of 4-5 round, white eggs is typical.",
+     "The breeding season is in summer. The nest is a tunnel in an earth bank. A single clutch of 4–5 round, white eggs is typical.",
      "A subspecies palawanensis has been described, but the species is considered to be monotypic with no clear plumage differences across its range."
     ]
    },

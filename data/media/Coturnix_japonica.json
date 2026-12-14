@@ -1,10 +1,10 @@
 {
  "sci": "Coturnix japonica",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 791,
   "name": "Coturnix japonica",
-  "observations": 939,
+  "observations": 1045,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Japanese_quail",
   "common": "Japanese Quail"
  },
@@ -18,20 +18,20 @@
    "date": "2024-01-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/543309499/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) aie-sha, some rights reserved (CC BY-NC)",
-   "obs": 301503063,
-   "place": "Bahawalpur, Pakistan",
-   "date": "2023-04-25"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/241272235/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Nora Penhollow, some rights reserved (CC BY-NC)",
    "obs": 140905283,
    "place": "Binghamton University State University of New York, Vestal, NY, US",
    "date": "2022-10-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/543309499/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) aie-sha, some rights reserved (CC BY-NC)",
+   "obs": 301503063,
+   "place": "Bahawalpur, Pakistan",
+   "date": "2023-04-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/276964621/{size}.jpeg",
@@ -58,26 +58,26 @@
    "date": "2026-03-08"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/327877328/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Maryse, some rights reserved (CC BY-NC)",
+   "obs": 187481479,
+   "place": "Key West, Floride, États-Unis",
+   "date": "2013-07-01"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/340365334/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) David Pereira, some rights reserved (CC BY-NC)",
    "obs": 193738166,
    "place": "Avis, 7480 Avis, Portugal",
    "date": "2023-12-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/424949309/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) phluorine, some rights reserved (CC BY-NC)",
-   "obs": 238672437,
-   "place": "35th St S, Saint Petersburg, FL, US",
-   "date": "2023-06-29"
   }
  ],
  "wiki": {
   "title": "Japanese quail",
   "url": "https://en.wikipedia.org/wiki/Japanese_quail",
-  "revision": 1357612448,
+  "revision": 1385827246,
   "sections": [
    {
     "h": null,
@@ -116,8 +116,8 @@
     "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "Populations of the Japanese quail are known to mainly inhabit East Asia and Russia. This includes India, Korea, Japan, and China. Though several resident populations of this quail have been shown to winter in Japan, most migrate south to areas such as Vietnam, Cambodia, Laos, and southern China. This quail has also been found to reside in many parts of Africa, including Tanzania, Malawi, Kenya, Namibia, Madagascar, and the area of the Nile River Valley extending from Kenya to Egypt.",
-     "Breeding sites of the Japanese quail are largely localized to East and Central Asia, in such areas as  Manchuria, southeastern Siberia, northern Japan, and the Korean Peninsula. However, it has also been observed to breed in some regions of Europe, as well as Turkey.",
+     "Populations of the Japanese quail are known to mainly inhabit East Asia and Russia. This includes India, Korea, Japan, and China. Though several resident populations of this quail have been shown to winter in Japan, most migrate south to areas such as Vietnam, Cambodia, Laos, and southern China.",
+     "Breeding sites of the Japanese quail are largely localized to East and Central Asia, in such areas as  Manchuria, southeastern Siberia, northern Japan, and the Korean Peninsula.",
      "The Japanese quail is primarily a ground-living species that tends to stay within areas of dense vegetation in order to take cover and evade predation. Thus, its natural habitats include grassy fields, bushes along the banks of rivers, and agricultural fields that have been planted with crops such as oats, rice, and barley. It has also been reported to prefer open habitats such as steppes, meadows, and mountain slopes near a water source."
     ]
    },

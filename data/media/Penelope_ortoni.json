@@ -1,14 +1,22 @@
 {
  "sci": "Penelope ortoni",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 2070,
   "name": "Penelope ortoni",
-  "observations": 67,
+  "observations": 72,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Baudo_guan",
   "common": "Baudó Guan"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/711448609/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Fundacion ProAves, some rights reserved (CC BY-NC)",
+   "obs": 388465585,
+   "place": "Nariño, CO",
+   "date": "2026-07-14"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/62421133/{size}.jpg",
    "license": "cc-by-nc",
@@ -18,12 +26,20 @@
    "date": "2020-02-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/711448609/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/176989445/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Fundacion ProAves, some rights reserved (CC BY-NC)",
-   "obs": 388465585,
-   "place": "Nariño, CO",
-   "date": "2026-07-14"
+   "attribution": "(c) Gemma Nydia, some rights reserved (CC BY-NC)",
+   "obs": 105481630,
+   "place": "Esmeraldas, EC",
+   "date": "2021-09-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244158837/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Eamon Corbett, some rights reserved (CC BY-NC)",
+   "obs": 142418628,
+   "place": "Valle del Cauca, CO",
+   "date": "2022-07-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/294997457/{size}.jpeg",
@@ -34,12 +50,12 @@
    "date": "2023-06-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244158837/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/759322048/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Eamon Corbett, some rights reserved (CC BY-NC)",
-   "obs": 142418628,
+   "attribution": "(c) Juan F. Escobar, some rights reserved (CC BY-NC)",
+   "obs": 412640576,
    "place": "Valle del Cauca, CO",
-   "date": "2022-07-24"
+   "date": "2026-10-11"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/400629696/{size}.jpg",
@@ -56,28 +72,12 @@
    "obs": 152792397,
    "place": "Valle del Cauca, CO",
    "date": "2017-03-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/306281692/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Edwin Múnera Chavarría, some rights reserved (CC BY-NC)",
-   "obs": 176188909,
-   "place": "Antioquia, CO",
-   "date": "2023-07-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/40392605/{size}.jpeg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Gabriel Camilo Jaramillo Giraldo, some rights reserved (CC BY-NC-SA)",
-   "obs": 26036004,
-   "place": "Chocó, CO",
-   "date": "2019-05-01"
   }
  ],
  "wiki": {
   "title": "Baudo guan",
   "url": "https://en.wikipedia.org/wiki/Baudo_guan",
-  "revision": 1351381673,
+  "revision": 1386219401,
   "sections": [
    {
     "h": null,
@@ -112,7 +112,7 @@
     "h": "Classification",
     "level": 2,
     "paras": [
-     "Its closest living relatives are the Band-tailed Guan (Penelope argyrotis), Cauca Guan (Penelope perspicax), Dusky-legged Guan (Penelope obscura), White-crested Guan (Penelope pileata) and the White-browed Guan (Penelope jacucaca). All of these species can also be found in South America, ranging between Columbia and Brazil.",
+     "Its closest living relatives are the Band-tailed Guan (Penelope argyrotis), Cauca Guan (Penelope perspicax), Dusky-legged Guan (Penelope obscura), White-crested Guan (Penelope pileata) and the White-browed Guan (Penelope jacucaca). All of these species can also be found in South America, ranging between Colombia and Brazil.",
      "It was previously considered a subspecies of the Andean Guan, but discovery of overlapping populations in western Colombia and southwest Ecuador with no evidence for introgression has led to specific treatment more recently.",
      "The scientific name commemorates the United States naturalist James Orton."
     ]

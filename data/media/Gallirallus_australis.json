@@ -1,10 +1,10 @@
 {
  "sci": "Gallirallus australis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 436,
   "name": "Gallirallus australis",
-  "observations": 8559,
+  "observations": 8853,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Weka",
   "common": "Weka"
  },
@@ -34,6 +34,14 @@
    "date": "2026-01-20"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465039685/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gen C, some rights reserved (CC BY-NC)",
+   "obs": 259105961,
+   "place": "Tasman, New Zealand",
+   "date": "2025-01-03"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/708707614/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Jake Osborne, some rights reserved (CC BY)",
@@ -50,12 +58,12 @@
    "date": "2024-11-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465039685/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/360917084/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Gen C, some rights reserved (CC BY-NC)",
-   "obs": 259105961,
-   "place": "Tasman, New Zealand",
-   "date": "2025-01-03"
+   "attribution": "(c) nicolafinney, some rights reserved (CC BY-NC)",
+   "obs": 204209613,
+   "place": "University of Otago - Dunedin Central Campus, Dunedin, Otago, NZ",
+   "date": "2024-03-20"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/523753724/{size}.jpg",
@@ -64,20 +72,12 @@
    "obs": 291116200,
    "place": "Ulva Island/Te Wharawhara walking tracks, Southland 9818, New Zealand",
    "date": "2018-06-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3169501/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Mark, some rights reserved (CC BY)",
-   "obs": 2792813,
-   "place": "Nelson, NZ-NE, NZ",
-   "date": "2016-03-17"
   }
  ],
  "wiki": {
   "title": "Weka",
   "url": "https://en.wikipedia.org/wiki/Weka",
-  "revision": 1374578439,
+  "revision": 1389447375,
   "sections": [
    {
     "h": null,

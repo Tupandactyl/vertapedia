@@ -1,10 +1,10 @@
 {
  "sci": "Urocolius indicus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 3689,
   "name": "Urocolius indicus",
-  "observations": 2322,
+  "observations": 2419,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Red-faced_mousebird",
   "common": "Red-faced Mousebird"
  },
@@ -16,6 +16,14 @@
    "obs": 72619984,
    "place": "Colchester, Gqeberha, South Africa",
    "date": "2021-03-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463461805/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Dan Vickers, some rights reserved (CC BY)",
+   "obs": 258332470,
+   "place": "R6RR+HPX, Mapessapessene, Mozambique",
+   "date": "2018-06-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255367860/{size}.jpg",
@@ -50,34 +58,26 @@
    "date": "2026-02-24"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/734739832/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Paolo Candotti, some rights reserved (CC BY-NC)",
+   "obs": 400390688,
+   "place": "Doornlaagte Loop, Griekwastad, Northern Cape, ZA",
+   "date": "2026-08-30"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/526877840/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Tom Field, some rights reserved (CC BY)",
    "obs": 292773643,
    "place": "Erongo Region, Namibia",
    "date": "2023-11-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/315747183/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Royle Safaris, some rights reserved (CC BY-NC)",
-   "obs": 181190055,
-   "place": "ZF Mgcawu District Municipality, South Africa",
-   "date": "2015-08-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/518253467/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Daryl de Beer, some rights reserved (CC BY-NC)",
-   "obs": 288197007,
-   "place": "Cape Point, Cape Town, South Africa",
-   "date": "2025-06-09"
   }
  ],
  "wiki": {
   "title": "Red-faced mousebird",
   "url": "https://en.wikipedia.org/wiki/Red-faced_mousebird",
-  "revision": 1362175037,
+  "revision": 1379919979,
   "sections": [
    {
     "h": null,

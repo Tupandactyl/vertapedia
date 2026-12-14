@@ -1,10 +1,10 @@
 {
  "sci": "Geopelia striata",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 3607,
   "name": "Geopelia striata",
-  "observations": 30761,
+  "observations": 32273,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Zebra_dove",
   "common": "Zebra Dove"
  },
@@ -50,20 +50,20 @@
    "date": "2023-11-06"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/99178252/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 61941628,
+   "place": "8650 Budens, Portugal",
+   "date": "2020-10-06"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/156337472/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Harvey Perkins, some rights reserved (CC BY-NC)",
    "obs": 94257877,
    "place": "Marina South, Singapore",
    "date": "2017-08-25"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/22982913/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Liu JimFood, some rights reserved (CC BY-NC)",
-   "obs": 15342824,
-   "place": "台灣高雄市",
-   "date": "2018-08-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/169410948/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Zebra dove",
   "url": "https://en.wikipedia.org/wiki/Zebra_dove",
-  "revision": 1333912786,
+  "revision": 1390564123,
   "sections": [
    {
     "h": null,

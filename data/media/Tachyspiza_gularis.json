@@ -1,10 +1,10 @@
 {
  "sci": "Tachyspiza gularis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1582884,
   "name": "Tachyspiza gularis",
-  "observations": 2309,
+  "observations": 2621,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Japanese_sparrowhawk",
   "common": "Japanese Sparrowhawk"
  },
@@ -16,6 +16,22 @@
    "obs": 144465613,
    "place": "Иркутский р-н, Иркутская обл., Россия",
    "date": "2011-09-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/96784999/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Игорь Поспелов, some rights reserved (CC BY-NC)",
+   "obs": 60519817,
+   "place": "Таймырский Долгано-Ненецкий р-н, Красноярский край, Россия",
+   "date": "2020-08-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/621127388/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Diep Dai Tung, some rights reserved (CC BY-NC)",
+   "obs": 341223238,
+   "place": "Vietnam",
+   "date": "2026-02-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/268922744/{size}.jpg",
@@ -50,34 +66,18 @@
    "date": "2025-10-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114828572/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY)",
-   "obs": 70614902,
-   "place": "Johor, Malaysia",
-   "date": "2018-03-18"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/169077208/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) tkp123, some rights reserved (CC BY-NC)",
    "obs": 101253618,
    "place": "香港大帽山甲龍林徑",
    "date": "2021-11-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/314552972/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) 雲一百香果, some rights reserved (CC BY)",
-   "obs": 180566482,
-   "place": "Shuri, 1 Chome Shuritonokuracho, Naha, Okinawa, 日本",
-   "date": "2023-08-25"
   }
  ],
  "wiki": {
   "title": "Japanese sparrowhawk",
   "url": "https://en.wikipedia.org/wiki/Japanese_sparrowhawk",
-  "revision": 1376368434,
+  "revision": 1385827250,
   "sections": [
    {
     "h": null,

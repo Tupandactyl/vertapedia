@@ -1,10 +1,10 @@
 {
  "sci": "Centropus senegalensis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1670,
   "name": "Centropus senegalensis",
-  "observations": 1822,
+  "observations": 1909,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Senegal_coucal",
   "common": "Senegal Coucal"
  },
@@ -36,7 +36,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/130679089/{size}.jpeg",
    "license": "cc-by",
-   "attribution": "(c) Lucky Okpanachi Atabo, some rights reserved (CC BY)",
+   "attribution": "(c) Lucky Atabo, some rights reserved (CC BY)",
    "obs": 79767075,
    "place": "Oworo, Nigeria",
    "date": "2021-05-22"
@@ -50,20 +50,20 @@
    "date": "2016-07-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/81273342/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Arthur Chapman, some rights reserved (CC BY-NC-SA)",
-   "obs": 51163737,
-   "place": "Shorobe, North-West, Botswana",
-   "date": "2018-06-17"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/242391329/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Marc Henrion, some rights reserved (CC BY-NC)",
    "obs": 141480244,
    "place": "Machinga, Malawi",
    "date": "2022-11-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/81273342/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Arthur Chapman, some rights reserved (CC BY-NC-SA)",
+   "obs": 51163737,
+   "place": "Shorobe, North-West, Botswana",
+   "date": "2018-06-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/153191757/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Senegal coucal",
   "url": "https://en.wikipedia.org/wiki/Senegal_coucal",
-  "revision": 1316948841,
+  "revision": 1387265071,
   "sections": [
    {
     "h": null,

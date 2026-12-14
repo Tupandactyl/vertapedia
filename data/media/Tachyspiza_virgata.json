@@ -1,10 +1,10 @@
 {
  "sci": "Tachyspiza virgata",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1582842,
   "name": "Tachyspiza virgata",
-  "observations": 1232,
+  "observations": 1333,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Besra",
   "common": "Besra"
  },
@@ -50,14 +50,6 @@
    "date": "2025-08-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67491875/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Marina Nikonorova, some rights reserved (CC BY-NC)",
-   "obs": 40587919,
-   "place": "Амбаголлапатана, Шри-Ланка",
-   "date": "2019-08-31"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/671461749/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) mitradaneshvar, some rights reserved (CC BY-NC)",
@@ -66,9 +58,17 @@
    "date": "2026-01-27"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67491875/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Marina Nikonorova, some rights reserved (CC BY-NC)",
+   "obs": 40587919,
+   "place": "Амбаголлапатана, Шри-Ланка",
+   "date": "2019-08-31"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252657007/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Lawrence Hylton, some rights reserved (CC BY)",
+   "license": "cc-by-nc",
+   "attribution": "(c) Lawrence Hylton, some rights reserved (CC BY-NC)",
    "obs": 146893805,
    "place": null,
    "date": "2023-01-19"
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Besra",
   "url": "https://en.wikipedia.org/wiki/Besra",
-  "revision": 1374022381,
+  "revision": 1385826731,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Coccyzus vetula",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 72746,
   "name": "Coccyzus vetula",
-  "observations": 58,
+  "observations": 60,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Jamaican_lizard_cuckoo",
   "common": "Jamaican Lizard-Cuckoo"
  },
@@ -16,22 +16,6 @@
    "obs": 149690146,
    "place": "St. Andrew Parish, Jamaica",
    "date": "2012-02-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363301889/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Chris G Earley, some rights reserved (CC BY-NC)",
-   "obs": 205468602,
-   "place": "JM - Starlight Chalet - close - St. Andrew Parish, Jamaica",
-   "date": "2020-03-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/360584315/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David Chernack, some rights reserved (CC BY-NC)",
-   "obs": 204067478,
-   "place": "Portland Parish, Jamaica",
-   "date": "2024-02-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31117107/{size}.jpeg",
@@ -48,6 +32,22 @@
    "obs": 32581299,
    "place": "Jamaica",
    "date": "2017-10-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/360584315/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) David Chernack, some rights reserved (CC BY-NC)",
+   "obs": 204067478,
+   "place": "Portland Parish, Jamaica",
+   "date": "2024-02-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363301889/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Chris G Earley, some rights reserved (CC BY-NC)",
+   "obs": 205468602,
+   "place": "JM - Starlight Chalet - close - St. Andrew Parish, Jamaica",
+   "date": "2020-03-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/742180460/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Jamaican lizard cuckoo",
   "url": "https://en.wikipedia.org/wiki/Jamaican_lizard_cuckoo",
-  "revision": 1314718105,
+  "revision": 1387261919,
   "sections": [
    {
     "h": null,

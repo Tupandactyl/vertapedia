@@ -1,10 +1,10 @@
 {
  "sci": "Coua olivaceiceps",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1583319,
   "name": "Coua olivaceiceps",
-  "observations": 157,
+  "observations": 172,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Olive-capped_coua",
   "common": "Olive-capped Coua"
  },
@@ -18,36 +18,12 @@
    "date": "2011-05-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351019337/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) afonsomaleitas, some rights reserved (CC BY-NC)",
-   "obs": 199081578,
-   "place": "Antsokay Arboretum, Província de Toliara, MG",
-   "date": "2023-11-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/678316505/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) cwlonie6626, some rights reserved (CC BY-NC)",
-   "obs": 371265311,
-   "place": "Toliara, MG",
-   "date": "2026-06-13"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28908140/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Prash, some rights reserved (CC BY-NC)",
-   "obs": 18867178,
-   "place": "RN7, Madagascar",
-   "date": "2018-12-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31301781/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) gab_bertin, some rights reserved (CC BY-NC)",
-   "obs": 20277215,
-   "place": "Village des Tortues, Mangily (Madagascar)",
-   "date": "2018-10-22"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608908659/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Julien Renoult, some rights reserved (CC BY)",
+   "obs": 335215046,
+   "place": "Toliary-II, Madagascar",
+   "date": "2007-12-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13411933/{size}.jpg",
@@ -58,12 +34,28 @@
    "date": "2017-10-31"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608908659/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Julien Renoult, some rights reserved (CC BY)",
-   "obs": 335215046,
-   "place": "Toliary-II, Madagascar",
-   "date": "2007-12-18"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31301781/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) gab_bertin, some rights reserved (CC BY-NC)",
+   "obs": 20277215,
+   "place": "Village des Tortues, Mangily (Madagascar)",
+   "date": "2018-10-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28908140/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Prash, some rights reserved (CC BY-NC)",
+   "obs": 18867178,
+   "place": "RN7, Madagascar",
+   "date": "2018-12-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/678316505/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) cwlonie6626, some rights reserved (CC BY-NC)",
+   "obs": 371265311,
+   "place": "Toliara, MG",
+   "date": "2026-06-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/654115127/{size}.jpg",
@@ -72,6 +64,14 @@
    "obs": 358572595,
    "place": "Toliary-II, Madagascar",
    "date": "2026-02-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/721945213/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Frank Hartmann, some rights reserved (CC BY-NC)",
+   "obs": 393847224,
+   "place": "Toliary-II, Madagaskar",
+   "date": "2026-07-19"
   }
  ],
  "wiki": {

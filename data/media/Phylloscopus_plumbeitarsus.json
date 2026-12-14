@@ -1,14 +1,22 @@
 {
  "sci": "Phylloscopus plumbeitarsus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 367658,
   "name": "Phylloscopus plumbeitarsus",
-  "observations": 596,
+  "observations": 664,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Two-barred_warbler",
   "common": "Two-barred Warbler"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/744265195/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) elegy-of-the-unchartedstar, some rights reserved (CC BY-NC)",
+   "obs": 405216241,
+   "place": "中国(上海)自由贸易试验区临港新片区, 上海市, CN",
+   "date": "2026-10-02"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/740783501/{size}.jpg",
    "license": "cc-by-nc",
@@ -50,14 +58,6 @@
    "date": "2023-09-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/163641711/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Samuel Büttler, some rights reserved (CC BY-NC)",
-   "obs": 98274345,
-   "place": "29242 Ouessant, Frankreich",
-   "date": "2021-10-11"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/178691598/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) 靛电鳗鳗子, some rights reserved (CC BY-NC)",
@@ -66,12 +66,12 @@
    "date": "2020-11-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245891025/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Donald Davesne, some rights reserved (CC BY)",
-   "obs": 143383566,
-   "place": "Bang Kachao, Phra Pradaeng District, Samut Prakan, Thaïlande",
-   "date": "2022-11-06"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/163641711/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Samuel Büttler, some rights reserved (CC BY-NC)",
+   "obs": 98274345,
+   "place": "29242 Ouessant, Frankreich",
+   "date": "2021-10-11"
   }
  ],
  "wiki": {

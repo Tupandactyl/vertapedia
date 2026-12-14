@@ -1,12 +1,12 @@
 {
  "sci": "Hierococcyx bocki",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 558467,
   "name": "Hierococcyx bocki",
-  "observations": 82,
+  "observations": 48,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Dark_hawk-cuckoo",
-  "common": "Dark Hawk-Cuckoo"
+  "common": "Bock's Hawk-Cuckoo"
  },
  "photos": [
   {
@@ -26,36 +26,12 @@
    "date": "2023-10-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/427384762/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Bruce Wedderburn, some rights reserved (CC BY-NC)",
-   "obs": 239926439,
-   "place": "Ba'kelalan, Sarawak, Malaysia",
-   "date": "2024-09-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/265817014/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Tim Forrester, some rights reserved (CC BY-NC)",
-   "obs": 153873733,
-   "place": "Mt Kinabalu National Park, Kinabalu Park, 89300 Ranau, Sabah, Malaysia",
-   "date": "2019-03-13"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/516425566/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) matt2800, some rights reserved (CC BY-NC)",
    "obs": 287219184,
    "place": "Jalan Lady Maxwell, Raub, Pahang, MY",
    "date": "2025-06-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102411807/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
-   "obs": 63775922,
-   "place": "Selangor, Malaysia",
-   "date": "2016-08-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11264525/{size}.jpg",
@@ -72,25 +48,49 @@
    "obs": 324855959,
    "place": "Peretak, Selangor, Malaysia",
    "date": "2025-11-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/450069560/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 251525658,
+   "place": "Bukit Fraser--Taman Awam Bukit Fraser, 49000 Bukit Fraser, Pahang, Malaysia",
+   "date": "2024-10-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102411807/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+   "obs": 63775922,
+   "place": "Selangor, Malaysia",
+   "date": "2016-08-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444324258/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Joren van Schie, some rights reserved (CC BY-NC)",
+   "obs": 248648362,
+   "place": "Nagan Raya Regency, Aceh, Indonesia",
+   "date": "2024-07-15"
   }
  ],
  "wiki": {
-  "title": "Dark hawk-cuckoo",
-  "url": "https://en.wikipedia.org/wiki/Dark_hawk-cuckoo",
-  "revision": 1313914570,
+  "title": "Bock's hawk-cuckoo",
+  "url": "https://en.wikipedia.org/wiki/Bock%27s_hawk-cuckoo",
+  "revision": 1383584450,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The dark hawk-cuckoo (Hierococcyx bocki) is a bird in the family Cuculidae formerly considered conspecific with the large hawk-cuckoo (Hierococcyx sparverioides) and placed in the genus Cuculus."
+     "Bock's hawk-cuckoo or the dark hawk-cuckoo (Hierococcyx bocki) is a bird in the family Cuculidae formerly considered conspecific with the large hawk-cuckoo (Hierococcyx sparverioides) and placed in the genus Cuculus."
     ]
    },
    {
     "h": "Geographic Range",
     "level": 2,
     "paras": [
-     "In Malaysia it occurs in upper Malaya, northern Sarawak and Sabah. In Indonesia it is found on Sumatra and in Kalimantan. It is also found in Brunei."
+     "In Malaysia it occurs in upper Malaya. In Indonesia it is found on Sumatra."
     ]
    }
   ]

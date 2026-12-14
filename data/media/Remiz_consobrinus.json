@@ -1,10 +1,10 @@
 {
  "sci": "Remiz consobrinus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 13678,
   "name": "Remiz consobrinus",
-  "observations": 875,
+  "observations": 912,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Chinese_penduline_tit",
   "common": "Chinese Penduline-Tit"
  },
@@ -12,10 +12,18 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/419289345/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Геннадий, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Геннадий Колотин, some rights reserved (CC BY-NC)",
    "obs": 235740470,
    "place": "Хасанский р-н, Приморский край, Россия",
    "date": "2024-05-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/681428926/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) 韩一墨, some rights reserved (CC BY-NC)",
+   "obs": 372890353,
+   "place": null,
+   "date": "2026-06-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2740067/{size}.jpg",
@@ -40,14 +48,6 @@
    "obs": 278306988,
    "place": "未来科学城(建设中), 北京市, CN",
    "date": "2025-05-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/681428926/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) 韩一墨, some rights reserved (CC BY-NC)",
-   "obs": 372890353,
-   "place": null,
-   "date": "2026-06-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470022900/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Chinese penduline tit",
   "url": "https://en.wikipedia.org/wiki/Chinese_penduline_tit",
-  "revision": 1334535967,
+  "revision": 1383341312,
   "sections": [
    {
     "h": null,

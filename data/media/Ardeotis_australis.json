@@ -1,10 +1,10 @@
 {
  "sci": "Ardeotis australis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 108,
   "name": "Ardeotis australis",
-  "observations": 2018,
+  "observations": 2138,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Australian_bustard",
   "common": "Australian Bustard"
  },
@@ -26,20 +26,20 @@
    "date": "2016-10-08"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/748609264/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Art_PAS, some rights reserved (CC BY-NC)",
+   "obs": 407376650,
+   "place": "Alice River QLD 4817, Australia",
+   "date": "2026-10-10"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166690318/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) quintis, some rights reserved (CC BY-NC)",
    "obs": 99926351,
    "place": "Florina NT 0852, Australia",
    "date": "2021-10-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/257090708/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Steve Murray, some rights reserved (CC BY-NC)",
-   "obs": 149215943,
-   "place": "Prairie QLD 4816, Australia",
-   "date": "2020-09-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52321484/{size}.jpeg",
@@ -50,14 +50,6 @@
    "date": "2014-07-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/417954631/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Phil Barron, some rights reserved (CC BY-NC)",
-   "obs": 235045566,
-   "place": "Stuarts Creek, SA, AU",
-   "date": "2024-08-10"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701965870/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Simon Banks, some rights reserved (CC BY-NC)",
@@ -66,18 +58,26 @@
    "date": "2026-07-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/162113778/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/257090708/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Gavin Goodyear, some rights reserved (CC BY-NC)",
-   "obs": 97473645,
-   "place": "Ban Ban QLD 4625, Australia",
-   "date": "2018-12-08"
+   "attribution": "(c) Steve Murray, some rights reserved (CC BY-NC)",
+   "obs": 149215943,
+   "place": "Prairie QLD 4816, Australia",
+   "date": "2020-09-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/417954631/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Phil Barron, some rights reserved (CC BY-NC)",
+   "obs": 235045566,
+   "place": "Stuarts Creek, SA, AU",
+   "date": "2024-08-10"
   }
  ],
  "wiki": {
   "title": "Australian bustard",
   "url": "https://en.wikipedia.org/wiki/Australian_bustard",
-  "revision": 1375664689,
+  "revision": 1389365750,
   "sections": [
    {
     "h": null,
@@ -137,7 +137,8 @@
      "Individual range has been studied by tracking of the birds, via satellite and tagging or community derived surveys, indicating that local populations in wetter regions are more permanent and localised than the greater range of those inhabiting more arid regions.",
      "The birds may become locally abundant after land clearing or during outbreaks of grasshoppers. The greatest fidelity to a local region is reported in areas of high rainfall in the north and northwest of Australia.",
      "The habitat favoured by the species is open grasslands, perhaps with some trees, spinifex plains and low shrublands. This bustard will enter denser areas of vegetation after fire, and is observed on artificial cleared areas such as golf courses and farmland.",
-     "The historical range in Southwest Australia included the dunes and alluvial flats of the Swan Coastal Plain, as far south as Busselton, and at the interior in what became the Wheatbelt. Vagrants were seen in other areas associated with the higher rainfall forest of the southwest region, although the species avoided forest and densely vegetated areas. Anecdotal reports from residents of the region stated that the species avoided human habitation and pastoral activities, and that over-hunting or land clearing rather than foxes were responsible for their local disappearance. The incidence of historical occurrence in southwest Australia was year round, and sometimes in large flocks."
+     "The historical range in Southwest Australia included the dunes and alluvial flats of the Swan Coastal Plain, as far south as Busselton, and at the interior in what became the Wheatbelt. Vagrants were seen in other areas associated with the higher rainfall forest of the southwest region, although the species avoided forest and densely vegetated areas. Anecdotal reports from residents of the region stated that the species avoided human habitation and pastoral activities, and that over-hunting or land clearing rather than foxes were responsible for their local disappearance. The incidence of historical occurrence in southwest Australia was year round, and sometimes in large flocks.",
+     "Approximately 69.7% of Australia's land area is currently classified as suitable habitat for the Australian bustard, with suitable areas occurring predominantly in arid and semi-arid regions. Climate projections indicate a contraction of suitable habitat, particularly in coastal and semi-arid regions of southern Australia, while inland arid areas are expected to remain comparatively stable. Protected areas, including Indigenous Protected Areas, are projected to retain suitable habitat under future climate scenarios."
     ]
    },
    {

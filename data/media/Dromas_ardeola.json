@@ -1,10 +1,10 @@
 {
  "sci": "Dromas ardeola",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4616,
   "name": "Dromas ardeola",
-  "observations": 704,
+  "observations": 752,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Crab-plover",
   "common": "Crab-Plover"
  },
@@ -34,22 +34,6 @@
    "date": "2013-11-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3467/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Vishal Bhave, some rights reserved (CC BY-NC-SA)",
-   "obs": 2591,
-   "place": "Pirotan, gujarat",
-   "date": "2007-11-30"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/106058598/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Navaneeth Sini George, some rights reserved (CC BY)",
-   "obs": 65850964,
-   "place": "Kerala 691303, India",
-   "date": "2019-10-18"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/230604597/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Bird Explorers, some rights reserved (CC BY-NC)",
@@ -66,6 +50,22 @@
    "date": "2025-09-23"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/106058598/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Navaneeth Sini George, some rights reserved (CC BY)",
+   "obs": 65850964,
+   "place": "Kerala 691303, India",
+   "date": "2019-10-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3467/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Vishal Bhave, some rights reserved (CC BY-NC-SA)",
+   "obs": 2591,
+   "place": "Pirotan, gujarat",
+   "date": "2007-11-30"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/149841529/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) titi-uu, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Crab-plover",
   "url": "https://en.wikipedia.org/wiki/Crab-plover",
-  "revision": 1372600385,
+  "revision": 1379735896,
   "sections": [
    {
     "h": null,

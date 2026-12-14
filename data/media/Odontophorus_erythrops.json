@@ -1,22 +1,14 @@
 {
  "sci": "Odontophorus erythrops",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1354,
   "name": "Odontophorus erythrops",
-  "observations": 48,
+  "observations": 49,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Rufous-fronted_wood_quail",
   "common": "Rufous-fronted Wood-Quail"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/50362568/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) nmoorhatch, some rights reserved (CC BY)",
-   "obs": 32129870,
-   "place": "Metropolitan District of Quito, Ecuador",
-   "date": "2016-06-06"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611036516/{size}.jpg",
    "license": "cc-by",
@@ -24,6 +16,14 @@
    "obs": 336269428,
    "place": "Camilo Ponce Enriquez, Ecuador",
    "date": "2025-11-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/50362568/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) nmoorhatch, some rights reserved (CC BY)",
+   "obs": 32129870,
+   "place": "Metropolitan District of Quito, Ecuador",
+   "date": "2016-06-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/671550577/{size}.jpg",
@@ -42,20 +42,20 @@
    "date": "2022-11-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64324861/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Mike Ellis, some rights reserved (CC BY-NC)",
-   "obs": 40585439,
-   "place": "Jama, Ecuador",
-   "date": "2012-09-12"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/113106615/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Wavell Fogleman, some rights reserved (CC BY-NC)",
    "obs": 69675088,
    "place": "Quito, Ecuador",
    "date": "2013-02-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64324861/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Mike Ellis, some rights reserved (CC BY-NC)",
+   "obs": 40585439,
+   "place": "Jama, Ecuador",
+   "date": "2012-09-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/103890302/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Rufous-fronted wood quail",
   "url": "https://en.wikipedia.org/wiki/Rufous-fronted_wood_quail",
-  "revision": 1338803158,
+  "revision": 1379734553,
   "sections": [
    {
     "h": null,

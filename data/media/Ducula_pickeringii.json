@@ -1,26 +1,26 @@
 {
  "sci": "Ducula pickeringii",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 3234,
   "name": "Ducula pickeringii",
-  "observations": 24,
+  "observations": 25,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Grey_imperial_pigeon",
   "common": "Grey Imperial Pigeon"
  },
  "photos": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/317360063/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) lunarjade, some rights reserved (CC BY-NC)",
+   "license": "cc-by",
+   "attribution": "(c) lunarjade, some rights reserved (CC BY)",
    "obs": 182058711,
    "place": "Sabah, MY",
    "date": "2023-08-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/321350937/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) lunarjade, some rights reserved (CC BY-NC)",
+   "license": "cc-by",
+   "attribution": "(c) lunarjade, some rights reserved (CC BY)",
    "obs": 184125574,
    "place": "Sabah, MY",
    "date": "2023-08-16"
@@ -50,6 +50,14 @@
    "date": "2018-05-09"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/747841677/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Alfuil, some rights reserved (CC BY-NC)",
+   "obs": 407038426,
+   "place": "Sabah, MY",
+   "date": "2026-05-26"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/452561407/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Marc Thibault, some rights reserved (CC BY-NC)",
@@ -64,20 +72,12 @@
    "obs": 326014660,
    "place": "Sangihe Talaud, ID-SW, ID",
    "date": "2025-11-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27157892/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Subir B. Shakya, some rights reserved (CC BY)",
-   "obs": 17798470,
-   "place": "Berau, ID-KI, ID",
-   "date": "2016-11-19"
   }
  ],
  "wiki": {
   "title": "Grey imperial pigeon",
   "url": "https://en.wikipedia.org/wiki/Grey_imperial_pigeon",
-  "revision": 1356748169,
+  "revision": 1383078200,
   "sections": [
    {
     "h": null,
@@ -98,7 +98,7 @@
      "Three subspecies are recognized:",
      "D. p. pickeringii – Found on islets off of North and Northeast Borneo and the islets in the Sulu Sea from Balabac, Cagayancillo and Sulu Island.",
      "D. p. langhornei – Found on West Bolod, East Bolod and Loran; paler with a more defined white ring around eye.",
-     "D. p. palmasensis – Found on Miangas and Talaud Islands ;  paler and less pink on underparts"
+     "D. p. palmasensis – Found on Miangas and Talaud Islands;  paler and less pink on underparts"
     ]
    },
    {

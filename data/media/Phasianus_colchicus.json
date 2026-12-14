@@ -1,10 +1,10 @@
 {
  "sci": "Phasianus colchicus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 981,
   "name": "Phasianus colchicus",
-  "observations": 75798,
+  "observations": 78789,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Common_pheasant",
   "common": "Ring-necked Pheasant"
  },
@@ -26,6 +26,14 @@
    "date": "2022-04-15"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/285964976/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Weston Barker, some rights reserved (CC BY-NC)",
+   "obs": 165215414,
+   "place": "Monhegan Island, Monhegan, ME, US",
+   "date": "2023-05-14"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13264942/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC)",
@@ -34,12 +42,12 @@
    "date": "2018-02-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/285964976/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/619689026/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Weston Barker, some rights reserved (CC BY-NC)",
-   "obs": 165215414,
-   "place": "Monhegan Island, Monhegan, ME, US",
-   "date": "2023-05-14"
+   "attribution": "(c) pecked_by_an_ibis, some rights reserved (CC BY-NC)",
+   "obs": 340519132,
+   "place": "Wildboarclough, Macclesfield SK11 0BB, UK",
+   "date": "2024-08-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/195859378/{size}.jpg",
@@ -58,14 +66,6 @@
    "date": "2018-12-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/619689026/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) pecked_by_an_ibis, some rights reserved (CC BY-NC)",
-   "obs": 340519132,
-   "place": "Wildboarclough, Macclesfield SK11 0BB, UK",
-   "date": "2024-08-03"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/104145335/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) John Krampl, some rights reserved (CC BY)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Common pheasant",
   "url": "https://en.wikipedia.org/wiki/Common_pheasant",
-  "revision": 1378564141,
+  "revision": 1390642792,
   "sections": [
    {
     "h": null,
@@ -94,7 +94,7 @@
     "level": 2,
     "paras": [
      "Common pheasants are native to Asia and parts of Europe, their original range extending from the eastern Black Sea and the Caspian Sea to Manchuria, Siberia, Korea, Mainland China, and Taiwan.",
-     "Southern Caucasian pheasants (P. c. colchicus) were common in Greece during the classical period and it is a widespread myth that the Greeks took pheasants to the Balkans when they colonised Colchis in the Caucasus. This colonisation happened during the 6th century BC, but pheasant archaeological remains in the Balkans are much older dating to 6th millennium BC. This fact indicates that probably pheasants reached the area naturally. Additionally it seems that they had a continuous range in Turkey from the Sea of Marmara on the edge of the Balkans, across the northern shore of the country till Caucasus. The last remnants of the Balkan population survive in the Kotza-Orman riparian forest of Nestos, in Greece with an estimated population of 100–200 adult birds. In Bulgaria they were lost in the 1970s because they hybridised with introduced eastern subspecies.",
+     "Southern Caucasian pheasants (P. c. colchicus) were common in Greece during the classical period and it is a widespread myth that the Greeks took pheasants to the Balkans when they colonised Colchis in the Caucasus. This colonisation happened during the 6th century BC, but pheasant archaeological remains in the Balkans are much older dating to 6th millennium BC. This fact indicates that probably pheasants reached the area naturally. Additionally, it seems that they had a continuous range in Turkey from the Sea of Marmara on the edge of the Balkans, across the northern shore of the country till Caucasus. The last remnants of the Balkan population survive in the Kotza-Orman riparian forest of Nestos, in Greece with an estimated population of 100–200 adult birds. In Bulgaria they were lost in the 1970s because they hybridised with introduced eastern subspecies.",
      "Besides the Balkans the species lives in Europe in the area north of Caucasus where the local subspecies P. c. septentrionalis survives pure around the lower reaches of the Samur River. Reintroduction efforts in the rest of the north Caucasian range may include hybrid birds."
     ]
    },
@@ -127,7 +127,7 @@
     "level": 2,
     "paras": [
      "There are many colour forms of the male common pheasant, ranging in colour from nearly white to almost black in some melanistic examples. These are due to captive breeding and hybridisation between subspecies and with the green pheasant, reinforced by continual releases of stock from varying sources to the wild. For example, the \"ring-necked pheasants\" common in Europe, North America and Australia do not pertain to any specific taxon, they rather represent a stereotyped hybrid swarm. Body weight can range from 0.5 to 3 kg (1 to 7 lb), with males averaging 1.2 kg (2 lb 10 oz) and females averaging 0.9 kg (2 lb 0 oz). Wingspan ranges from 56–86 cm (22–34 in).",
-     "The adult male common pheasant of the nominate subspecies Phasianus colchicus colchicus is 60–89 cm (23+1⁄2–35 in) in length with a long brown streaked black tail, accounting for almost 50 cm (20 in) of the total length. The body plumage is barred bright gold or fiery copper-red and chestnut-brown plumage with iridescent sheen of green and purple; but rump uniform is sometimes blue.  The wing coverage is white or cream and black-barred markings are common on the tail.  The head is bottle green with a small crest and distinctive red wattle. P. c. colchicus and some other races lack a white neck ring. Behind the face are two ear-tufts, that make the pheasant appear more alert.",
+     "The adult male common pheasant of the nominate subspecies Phasianus colchicus colchicus is 60–89 cm (23+1⁄2–35 in) in length with a long brown streaked black tail, accounting for almost 50 cm (20 in) of the total length. The body plumage is barred bright gold or fiery copper-red and chestnut-brown plumage with iridescent sheen of green and purple; but rump uniform is sometimes blue.  The wing coverage is white or cream and black-barred markings are common on the tail.  The head is an iridescent bottle green with blue/purple hues &  a small crest and distinctive red wattle. P. c. colchicus and some other races lack a white neck ring. Behind the face are two ear-tufts, that make the pheasant appear more alert.",
      "The female (hen) and juveniles are much less showy, with a duller mottled brown plumage all over and measuring 50–63 cm (19+1⁄2–25 in) long including a tail of around 20 cm (8 in). Juvenile birds have the appearance of the female with a shorter tail until young males begin to grow characteristic bright feathers on the breast, head and back at about 10 weeks after hatching.",
      "The green pheasant (P. versicolor) is very similar, and hybridisation often makes the identity of individual farmed birds difficult to determine. Green pheasant males on average have a shorter tail than the common pheasant and have darker plumage that is uniformly bottle-green on the breast and belly; they always lack a neck ring. Green pheasant females are darker, with many black dots on the breast and belly.",
      "In addition, various colour mutations are commonly encountered, mainly melanistic (black) and flavistic (isabelline or fawn) specimens. The former are rather commonly released in some areas and are named \"tenebrosus pheasant\" or simply \"melanistic mutant\"."
@@ -140,7 +140,7 @@
      "These birds are found in woodland, farmland, scrub, and wetlands. In their natural habitat, common pheasants live in grassland near water with small copses of trees, and are tolerant of both dry and humid soils. Extensively cleared farmland, however, is marginal habitat that cannot maintain self-sustaining populations for long.",
      "Common pheasants are gregarious birds and outside the breeding season form loose flocks. However, captive bred common pheasants can show strong sexual segregation, in space and time, with sex differences in the use of feeding stations throughout the day. Wherever they are hunted they are always timid once they associate humans with danger, and will quickly retreat for safety after hearing the arrival of hunting parties in the area.",
      "They eat a wide variety of animal and vegetable type-food. Vegetable forage includes fruit, seeds, grain, mast, berries and leaves, while animal food includes a wide range of invertebrates, such as slugs, earthworms, leatherjackets, ant eggs, wireworms, caterpillars, grasshoppers and other insects. Small vertebrates like lizards, field voles, other small mammals, and small birds are occasionally taken.",
-     "While common pheasants are able short-distance fliers, they prefer to run. If startled however, they can suddenly burst upwards at great speed, with a distinctive \"whirring\" wing sound and often giving kok kok kok calls to alert conspecifics. Their flight speed is only 43–61 km/h (23–33 kn) when cruising but when chased they can fly up to 90 km/h (49 kn)."
+     "While common pheasants are able short-distance fliers, they prefer to run. If startled however, they can suddenly burst upwards at great speed, with a distinctive \"whirring\" wing sound and often giving kok kok kok calls to alert conspecifics. Their flight speed is only 43–61 km/h (27–38 mph) when cruising but when chased they can fly up to 90 km/h (56 mph)."
     ]
    },
    {
@@ -166,7 +166,7 @@
     "paras": [
      "This species was first scientifically described by Carl Linnaeus in his landmark 1758 10th edition of Systema Naturae under its modern scientific name. The common pheasant is distinct enough from any other species known to Linnaeus for a laconic [Phasianus] rufus, capîte caeruleo, \"a red pheasant with blue head\", to serve as entirely sufficient description. The bird had been extensively discussed before Linnaeus established binomial nomenclature so was already well-known. His sources are the Ornithologia of Ulisse Aldrovandi, Giovanni Pietro Olina's Uccelliera, John Ray's Synopsis methodica Avium & Piscium, and A Natural History of the Birds by Eleazar Albin. Therein—essentially the bulk of the ornithology textbooks of his day—the species is simply named \"the pheasant\" in the books' respective languages. Whereas in most other species, Linnaeus felt it warranted to cite plumage details from his sources, in the common pheasant's case he simply referred to the reason of the bird's fame: principum mensis dicatur.",
      "The type locality is given simply as \"Africa, Asia\". However, the bird does not occur in Africa, except perhaps in Linnaeus's time in Mediterranean coastal areas where they might have been introduced during the Roman Empire. The type locality was later fixed to the Rioni River in western Georgia, known as Phasis to the Ancient Greeks. These birds, until the modern era, constituted the bulk of the introduced stock in parts of Europe that was not already present; the birds described by Linnaeus's sources, though typically belonging to such early introductions, would certainly have more alleles in common with the transcaucasian population than with others. The scientific name is Latin for \"pheasant from Colchis\", colchicus referring to the west of modern-day Georgia; the Ancient Greek term corresponding to the English \"pheasant\" is Phasianos ornis (Φασιανὸς ὂρνις), \"bird of the river Phasis\". Although Linnaeus included many Galliformes in his genus Phasianius such as the domestic chicken and its wild ancestor the red junglefowl (Gallus gallus), only the common and the green pheasant have since been placed in this genus. As the latter was not known to Linnaeus in 1758, the common pheasant is treated as the type species of Phasianus.",
-     "In the US, common pheasants are widely known as \"ring-necked pheasants\". One North American writer called them \"chinks\" or, in Montana, \"phezzens\". In China, meanwhile, the species is properly called zhi ji (雉鸡), \"pheasant-fowl\", essentially implying the same as the English name \"common pheasant\". As elsewhere, P. colchicus is such a familiar bird in China that it is usually just referred to as shan ji (山雞), \"mountain chicken\", a Chinese term for pheasants in general.",
+     "In the US, common pheasants are widely known as \"ring-necked pheasants\". One North American writer called them \"chinks\" or, in Montana, \"phezzens\". In China, meanwhile, the species is properly called zhì jī (雉鸡), \"pheasant-fowl\", essentially implying the same as the English name \"common pheasant\". As elsewhere, P. colchicus is such a familiar bird in China that it is usually just referred to as shān jī (山雞), \"mountain chicken\", a Chinese term for pheasants in general.",
      "As of 2005, it had the smallest known genome of all living amniotes, only 0.97 pg (970 million base pairs), roughly one-third of the human genome's size; however, the black-chinned hummingbird has the smallest known amniote genome."
     ]
    },
@@ -186,7 +186,7 @@
     "h": "Relation to humans",
     "level": 2,
     "paras": [
-     "The indigenous Paiwan people of Taiwan adorn motifs of the bird (tiativ in their language) on beams of their homes. Pheasant feathers are worn by commoners including skilled hunters even as far as elected politicians among Paiwan commoners in modern times, in contrast to mountain hawk-eagle feathers reserved for hereditary chiefs (mamazangilan)."
+     "The indigenous Paiwan people of Taiwan adorn motifs of the common pheasant (tiativ) on the beams of their homes. Pheasant feathers are worn by commoners including skilled hunters even as far as elected politicians among Paiwan commoners in modern times, in contrast to mountain hawk-eagle feathers reserved for hereditary chiefs (mamazangilan)."
     ]
    },
    {

@@ -1,14 +1,22 @@
 {
  "sci": "Arborophila gingica",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 787,
   "name": "Arborophila gingica",
-  "observations": 46,
+  "observations": 53,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-necklaced_partridge",
   "common": "White-necklaced Partridge"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/715401693/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) 餘余🐰, some rights reserved (CC BY-NC)",
+   "obs": 390487961,
+   "place": "Qingyuan, CN-GD, CN",
+   "date": "2026-08-10"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/595415555/{size}.jpg",
    "license": "cc-by-nc",
@@ -34,6 +42,22 @@
    "date": "2025-07-25"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/670109149/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) softsignal, some rights reserved (CC BY-NC)",
+   "obs": 366960364,
+   "place": "Fuzhou, CN-FJ, CN",
+   "date": "2026-05-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/763115760/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) elegy-of-the-unchartedstar, some rights reserved (CC BY-NC)",
+   "obs": 414521956,
+   "place": "Fujian, CN",
+   "date": "2026-11-13"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/557809957/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) 魔笛, some rights reserved (CC BY-NC)",
@@ -42,42 +66,18 @@
    "date": "2025-08-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/671428407/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) apple98, some rights reserved (CC BY-NC)",
-   "obs": 367647658,
-   "place": "Quanzhou, CN-FJ, CN",
-   "date": "2026-06-01"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/721925982/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Herpihiko Komatsu, some rights reserved (CC BY-NC)",
    "obs": 393836459,
    "place": "Fuzhou, CN-FJ, CN",
    "date": "2026-04-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/670834209/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) huixin ye, some rights reserved (CC BY-NC)",
-   "obs": 367340165,
-   "place": "Fuzhou, CN-FJ, CN",
-   "date": "2026-05-17"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/655795261/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) leekelai, some rights reserved (CC BY-NC)",
-   "obs": 359436458,
-   "place": "Fujian, CN",
-   "date": "2026-04-27"
   }
  ],
  "wiki": {
   "title": "White-necklaced partridge",
   "url": "https://en.wikipedia.org/wiki/White-necklaced_partridge",
-  "revision": 1318826910,
+  "revision": 1390035584,
   "sections": [
    {
     "h": null,
@@ -90,7 +90,7 @@
     "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "The white-necklaced partridge was formally described in 1789 by the German naturalist Johann Friedrich Gmelin in his revised and expanded edition of Carl Linnaeus's Systema Naturae. He placed it with the other partridge like birds in the genus Tetrao and coined the binomial name Tetrao gingicus. Gmelin based his description \"La perdrix de Gingi\" that had been described by the French naturalist Pierre Sonnerat's in 1782 in his Voyage aux Indes orientales et a la Chine.",
+     "The white-necklaced partridge was formally described in 1789 by the German naturalist Johann Friedrich Gmelin in his revised and expanded edition of Carl Linnaeus's Systema Naturae. He placed it with the other partridge like birds in the genus Tetrao and coined the binomial name Tetrao gingicus. Gmelin based his description \"La perdrix de Gingi\" that had been described by the French naturalist Pierre Sonnerat in 1782 in his Voyage aux Indes orientales et a la Chine.",
      "Gmelin specified the type locality as \"Gingi in Coromandel\". This is an error, the species is found in southeast China. The white-necklaced partridge is now one of around twenty species placed in the genus Arborophila that was introduced in 1837 by Brian Houghton Hodgson. The genus name combines the Latin arbor, arboris meaning \"tree\" with the Ancient Greek philos meaning \"-loving\". The specific epithet gingicus is from the toponym \"Gingi\".",
      "The white-necklaced partridge has two recognized subspecies:",
      "A. g. gingica (Gmelin J.F., 1789) - southeastern China",

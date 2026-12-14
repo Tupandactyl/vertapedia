@@ -1,10 +1,10 @@
 {
  "sci": "Aythya australis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 7051,
   "name": "Aythya australis",
-  "observations": 7572,
+  "observations": 8489,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Hardhead",
   "common": "Hardhead"
  },
@@ -50,6 +50,14 @@
    "date": "2020-11-25"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/532798522/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Pete Petinatos, some rights reserved (CC BY-NC)",
+   "obs": 295929352,
+   "place": "Melbourne VIC, Australia",
+   "date": "2025-07-07"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/389835434/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Pete Petinatos, some rights reserved (CC BY-NC)",
@@ -64,14 +72,6 @@
    "obs": 223240657,
    "place": "Melbourne VIC, Australia",
    "date": "2024-06-15"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/532798522/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Pete Petinatos, some rights reserved (CC BY-NC)",
-   "obs": 295929352,
-   "place": "Melbourne VIC, Australia",
-   "date": "2025-07-07"
   }
  ],
  "wiki": {

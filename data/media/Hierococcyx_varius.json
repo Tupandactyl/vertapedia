@@ -1,22 +1,14 @@
 {
  "sci": "Hierococcyx varius",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 144575,
   "name": "Hierococcyx varius",
-  "observations": 2384,
+  "observations": 2489,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Common_hawk-cuckoo",
   "common": "Common Hawk-Cuckoo"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/649072277/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) GURSEWAK SINGH, some rights reserved (CC BY-NC)",
-   "obs": 355924952,
-   "place": "Punjab Agricultural University, 6/13, Punjab Agricultural University, Ludhiana, Punjab 141001, India",
-   "date": "2026-04-24"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/34637029/{size}.jpeg",
    "license": "cc-by-nc",
@@ -50,14 +42,6 @@
    "date": "2025-04-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/691821191/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) GURSEWAK SINGH, some rights reserved (CC BY-NC)",
-   "obs": 378273020,
-   "place": "Dehlon, Punjab 141118, India",
-   "date": "2026-07-05"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/87795610/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Seth Miller, some rights reserved (CC BY-NC)",
@@ -72,12 +56,28 @@
    "obs": 242243803,
    "place": "Thalangama Lake, Sri Lanka",
    "date": "2024-09-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28134047/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Anil Kumar Verma, some rights reserved (CC BY-NC)",
+   "obs": 18406297,
+   "place": "Haridwar, Uttarakhand, India",
+   "date": "2018-11-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/637042779/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sreejith Aditya Jaddu, some rights reserved (CC BY-NC)",
+   "obs": 349234440,
+   "place": "CCFF+9V2, Kasu Brahmananda Reddy National Park, Jubilee Hills, Hyderabad, Telangana 500034, India",
+   "date": "2026-04-12"
   }
  ],
  "wiki": {
   "title": "Common hawk-cuckoo",
   "url": "https://en.wikipedia.org/wiki/Common_hawk-cuckoo",
-  "revision": 1361627690,
+  "revision": 1379599799,
   "sections": [
    {
     "h": null,
@@ -92,8 +92,13 @@
     "paras": [
      "The common hawk-cuckoo is a medium- to large-sized cuckoo, about the size of a pigeon (ca. 34 cm).  The plumage is ashy grey above; whitish below, cross-barred with brown. The tail is broadly barred. The sexes are alike. They have a distinctive yellow eye ring. Subadults have the breast streaked, similar to the immature shikra, and there are large brown chevron marks on the belly. At first glance they can be mistaken for a hawk. When flying they use a flap and glide style that resembles that of sparrowhawks (especially the shikra) and flying upwards and landing on a perch they shake their tails from side to side. Many small birds and squirrels raise the alarm just as they would in the presence of a hawk. The sexes are alike, but males tend to be larger.",
      "They can be confused with the large hawk-cuckoo, which, however, has dark streaks on the throat and breast. Young birds have a pale chin, but young large hawk-cuckoos have a black chin.",
-     "During summer months, before the monsoons, the males are easily detected by their repeated calls but can be difficult to spot. The call is a loud screaming three-note call, repeated 5 or 6 times, rising in crescendo and ending abruptly. It is heard throughout the day and frequently during moonlit nights. The calls of females are a series of grating notes. Common hawk-cuckoos feed mainly on insects and are specialised feeders that can handle hairy caterpillars. Caterpillar guts often contain toxins and like many cuckoos they remove the guts by pressing the caterpillar and rubbing it on a branch before swallowing it. The hairs are swallowed with the caterpillar and are separated in the stomach and regurgitated as a pellet.",
-     "Print==Taxonomy and systematics==",
+     "During summer months, before the monsoons, the males are easily detected by their repeated calls but can be difficult to spot. The call is a loud screaming three-note call, repeated 5 or 6 times, rising in crescendo and ending abruptly. It is heard throughout the day and frequently during moonlit nights. The calls of females are a series of grating notes. Common hawk-cuckoos feed mainly on insects and are specialised feeders that can handle hairy caterpillars. Caterpillar guts often contain toxins and like many cuckoos they remove the guts by pressing the caterpillar and rubbing it on a branch before swallowing it. The hairs are swallowed with the caterpillar and are separated in the stomach and regurgitated as a pellet."
+    ]
+   },
+   {
+    "h": "Taxonomy and systematics",
+    "level": 2,
+    "paras": [
      "The type locality of the species is Tranquebar in Tamil Nadu, once a Danish settlement and from where a specimen reached Martin Hendriksen Vahl who described the species in 1797. This species is placed under the genus Hierococcyx, which includes other hawk-cuckoos, but is sometimes included in the genus Cuculus.",
      "There are two subspecies, the nominate from India and ciceliae of the hill regions of Sri Lanka. The Indian population has paler plumage than ciceliae."
     ]

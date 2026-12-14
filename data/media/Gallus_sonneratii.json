@@ -1,10 +1,10 @@
 {
  "sci": "Gallus sonneratii",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 880,
   "name": "Gallus sonneratii",
-  "observations": 879,
+  "observations": 926,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Grey_junglefowl",
   "common": "Grey Junglefowl"
  },
@@ -42,6 +42,14 @@
    "date": "2015-06-12"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/760735479/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Navaneeth Krshnan, some rights reserved (CC BY-NC)",
+   "obs": 413343091,
+   "place": "Bandipur National Park, Karnataka, India",
+   "date": "2017-02-26"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/239658620/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) MABOOBJAN A, some rights reserved (CC BY-NC)",
@@ -64,27 +72,19 @@
    "obs": 172628809,
    "place": "Tadoba, Maharashtra, India",
    "date": "2014-06-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/222836263/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Morten Ross, some rights reserved (CC BY)",
-   "obs": 130986057,
-   "place": "Halemagge, Karnataka 571114, India",
-   "date": "2018-08-24"
   }
  ],
  "wiki": {
   "title": "Grey junglefowl",
   "url": "https://en.wikipedia.org/wiki/Grey_junglefowl",
-  "revision": 1343872060,
+  "revision": 1390972149,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
      "The grey junglefowl (Gallus sonneratii), also known as Sonnerat's junglefowl, is one of the wild ancestors of the domestic chicken together with the red junglefowl and other junglefowls.",
-     "The species epithet commemorates the French explorer Pierre Sonnerat. Local names include Komri in Rajasthan, Geera kur or Parda komri in Gondi, Jangli Murghi in Hindi, Raan kombdi in Marathi, Kattu Kozhi in Tamil and Malayalam, Kaadu koli in Kannada and Tella adavi kodi in Telugu."
+     "The species epithet commemorates the French explorer Pierre Sonnerat. Local names include komri in Rajasthan, geera kur or parda komri in Gondi, jaṅglī murgī (जंगली मुर्गी) in Hindi, rān koṃbaḍī (रान कोंबडी) in Marathi, kāṭṭuk kōḻi (காட்டுக் கோழி) in Tamil, kāṭṭukōḻi (കാട്ടുകോഴി) in Malayalam, kāḍu kōḷi (ಕಾಡು ಕೋಳಿ) in Kannada, and tella aḍavi kōḍi (తెల్ల అడవి కోడి) in Telugu."
     ]
    },
    {
@@ -99,7 +99,7 @@
     "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "This species is endemic to India, and even today it is found mainly in peninsular India and towards the northern boundary. They are found in thickets, on the forest floor and open scrub. The species occurs mainly in the Indian Peninsula, but extends into Gujarat, Madhya Pradesh and southern Rajasthan. The red junglefowl is found more along the foothills of the Himalayas; a region of overlap occurs in the Aravalli range. although the ranges are largely non-overlapping."
+     "This species is endemic to India, and even today it is found mainly in peninsular India and towards the northern boundary. They are found in thickets, on the forest floor and open scrub. The species occurs mainly in the Indian Peninsula, but extends into Gujarat, Madhya Pradesh, and southern Rajasthan. The red junglefowl is found more along the foothills of the Himalayas; a region of overlap occurs in the Aravalli range, although the ranges are largely non-overlapping."
     ]
    },
    {

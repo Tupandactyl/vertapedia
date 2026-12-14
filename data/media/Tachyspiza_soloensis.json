@@ -1,10 +1,10 @@
 {
  "sci": "Tachyspiza soloensis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1582890,
   "name": "Tachyspiza soloensis",
-  "observations": 1832,
+  "observations": 1971,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Chinese_sparrowhawk",
   "common": "Chinese Sparrowhawk"
  },
@@ -66,18 +66,18 @@
    "date": "2022-05-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/232492364/{size}.jpeg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Kuan-Chieh (Chuck) Hung, some rights reserved (CC BY-NC-SA)",
-   "obs": 136240605,
-   "place": "Taiwan, TW",
-   "date": "2022-09-21"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/479759113/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) M Nur Yahya, some rights reserved (CC BY-NC)",
+   "obs": 266995132,
+   "place": "Jawa Tengah, ID",
+   "date": "2025-03-26"
   }
  ],
  "wiki": {
   "title": "Chinese sparrowhawk",
   "url": "https://en.wikipedia.org/wiki/Chinese_sparrowhawk",
-  "revision": 1317481821,
+  "revision": 1379852221,
   "sections": [
    {
     "h": null,
@@ -118,39 +118,46 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/68367040/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) 尹若宇, 일부 권리 보유 (CC BY-SA), uploaded by 尹若宇",
+   "photo": 68367040,
+   "pos": 0
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15811956/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Tan Kok Hui, some rights reserved (CC BY-NC), uploaded by Tan Kok Hui",
+   "attribution": "(c) Tan Kok Hui, 일부 권리 보유 (CC BY-NC), uploaded by Tan Kok Hui",
    "photo": 15811956,
-   "pos": 0
+   "pos": 1
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52731117/{size}.jpeg",
    "license": "cc-by",
-   "attribution": "(c) anukma, some rights reserved (CC BY), uploaded by anukma",
+   "attribution": "(c) anukma, 일부 권리 보유 (CC BY), uploaded by anukma",
    "photo": 52731117,
-   "pos": 2
+   "pos": 3
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102598290/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) angelineooi, some rights reserved (CC BY-NC)",
+   "attribution": "(c) angelineooi, 일부 권리 보유 (CC BY-NC)",
    "photo": 102598290,
-   "pos": 3
+   "pos": 4
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/22003386/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Allen Lyu, some rights reserved (CC BY-NC), uploaded by Allen Lyu",
+   "attribution": "(c) Allen Lyu, 일부 권리 보유 (CC BY-NC), uploaded by Allen Lyu",
    "photo": 22003386,
-   "pos": 4
+   "pos": 5
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/264221122/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) 范姜士豪, some rights reserved (CC BY-NC), uploaded by 范姜士豪",
+   "attribution": "(c) 范姜士豪, 일부 권리 보유 (CC BY-NC), uploaded by 范姜士豪",
    "photo": 264221122,
-   "pos": 6
+   "pos": 7
   }
  ]
 }

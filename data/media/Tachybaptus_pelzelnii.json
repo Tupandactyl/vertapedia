@@ -1,10 +1,10 @@
 {
  "sci": "Tachybaptus pelzelnii",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4238,
   "name": "Tachybaptus pelzelnii",
-  "observations": 58,
+  "observations": 59,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Madagascan_grebe",
   "common": "Madagascar Grebe"
  },
@@ -34,22 +34,6 @@
    "date": "2017-11-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54891385/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Robin Gwen Agarwal, some rights reserved (CC BY-NC)",
-   "obs": 34847065,
-   "place": "Alaotra-Mangoro, MG-TM, MG",
-   "date": "2019-10-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/242260360/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) lappuggla, some rights reserved (CC BY-NC)",
-   "obs": 141413829,
-   "place": "Alaotra-Mangoro, MG-TM, MG",
-   "date": "2013-10-31"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/575794027/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) sapayoa, some rights reserved (CC BY-NC)",
@@ -66,18 +50,34 @@
    "date": "2015-10-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/712198647/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Fionn Ó Marcaigh, some rights reserved (CC BY)",
-   "obs": 388852927,
-   "place": "Boeny, MG-MA, MG",
-   "date": "2018-06-20"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54891385/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Robin Gwen Agarwal, some rights reserved (CC BY-NC)",
+   "obs": 34847065,
+   "place": "Alaotra-Mangoro, MG-TM, MG",
+   "date": "2019-10-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/242260360/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) lappuggla, some rights reserved (CC BY-NC)",
+   "obs": 141413829,
+   "place": "Alaotra-Mangoro, MG-TM, MG",
+   "date": "2013-10-31"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/752083659/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) David Graham, some rights reserved (CC BY-NC)",
+   "obs": 409080283,
+   "place": "Alaotra-Mangoro, MG-TM, MG",
+   "date": "2022-11-10"
   }
  ],
  "wiki": {
   "title": "Madagascar grebe",
   "url": "https://en.wikipedia.org/wiki/Madagascar_grebe",
-  "revision": 1376995658,
+  "revision": 1379847575,
   "sections": [
    {
     "h": null,

@@ -1,14 +1,22 @@
 {
  "sci": "Larus armenicus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 144523,
   "name": "Larus armenicus",
-  "observations": 1744,
+  "observations": 1850,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Armenian_gull",
   "common": "Armenian Gull"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/771297788/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) talyairi, some rights reserved (CC BY-NC)",
+   "obs": 418615195,
+   "place": "Ashdod, Southern District, IL",
+   "date": "2025-01-11"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568639858/{size}.jpg",
    "license": "cc-by-nc",
@@ -18,20 +26,20 @@
    "date": "2025-09-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/485402793/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Donsky, some rights reserved (CC BY)",
-   "obs": 269935975,
-   "place": "Vake-Saburtalo, Tbilisi, Georgia",
-   "date": "2025-04-11"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/317593007/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) alexander_abuladze, some rights reserved (CC BY-NC)",
    "obs": 182177917,
    "place": "Rustavi, Georgia",
    "date": "2021-10-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/485402793/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Donsky, some rights reserved (CC BY)",
+   "obs": 269935975,
+   "place": "Vake-Saburtalo, Tbilisi, Georgia",
+   "date": "2025-04-11"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/33962603/{size}.jpeg",
@@ -56,14 +64,6 @@
    "obs": 130047677,
    "place": "Shirak Province, Armenia",
    "date": "2022-08-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/168964659/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) walidbasha, some rights reserved (CC BY-NC)",
-   "obs": 101190319,
-   "place": "Jenin- Palestine",
-   "date": "2021-11-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/182177851/{size}.jpeg",

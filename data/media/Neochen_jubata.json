@@ -1,22 +1,14 @@
 {
  "sci": "Neochen jubata",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 514125,
   "name": "Oressochen jubatus",
-  "observations": 816,
+  "observations": 873,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Orinoco_goose",
   "common": "Orinoco Goose"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/384219559/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Manuel R Popp, some rights reserved (CC BY)",
-   "obs": 217203386,
-   "place": "Presidente Figueiredo, BR-AM, BR",
-   "date": "2024-05-20"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/554726805/{size}.jpg",
    "license": "cc-by",
@@ -24,6 +16,14 @@
    "obs": 307539431,
    "place": "England, GB",
    "date": "2025-08-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/384219559/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Manuel R Popp, some rights reserved (CC BY)",
+   "obs": 217203386,
+   "place": "Presidente Figueiredo, BR-AM, BR",
+   "date": "2024-05-20"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10622152/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Orinoco goose",
   "url": "https://en.wikipedia.org/wiki/Orinoco_goose",
-  "revision": 1379014018,
+  "revision": 1380717166,
   "sections": [
    {
     "h": null,

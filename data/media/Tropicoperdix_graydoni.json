@@ -1,10 +1,10 @@
 {
  "sci": "Tropicoperdix graydoni",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1434947,
   "name": "Tropicoperdix graydoni",
-  "observations": 146,
+  "observations": 162,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Sabah_partridge",
   "common": "Sabah Partridge"
  },
@@ -34,28 +34,20 @@
    "date": "2024-10-22"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767425986/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nicole Andrews, some rights reserved (CC BY-NC)",
+   "obs": 416681605,
+   "place": "Sepilok, 90000 Sandakan, Sabah, Malaysia",
+   "date": "2026-10-06"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/641403570/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Wich’yanan (Jay) Limparungpatthanakij, some rights reserved (CC BY-NC)",
    "obs": 351474276,
    "place": "Rainforest Discovery Centre",
    "date": "2026-04-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/433144713/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Cheesemans' Ecology Safaris, some rights reserved (CC BY-NC)",
-   "obs": 242945075,
-   "place": "Lahad Datu, Sabah, Malaysia",
-   "date": "2024-05-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/231204096/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) desertnaturalist, some rights reserved (CC BY)",
-   "obs": 135548759,
-   "place": "Lahad Datu, Sabah, Malaysia",
-   "date": "2022-07-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/312132247/{size}.jpg",
@@ -72,6 +64,14 @@
    "obs": 381901871,
    "place": "Rainforest Discovery Centre (RDC), Jalan Fabia, Sepilok, 90715 Sandakan, Sabah, Malaysia",
    "date": "2024-08-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/231204096/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) desertnaturalist, some rights reserved (CC BY)",
+   "obs": 135548759,
+   "place": "Lahad Datu, Sabah, Malaysia",
+   "date": "2022-07-17"
   }
  ],
  "wiki": {

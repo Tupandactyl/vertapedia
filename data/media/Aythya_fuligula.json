@@ -1,10 +1,10 @@
 {
  "sci": "Aythya fuligula",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 7046,
   "name": "Aythya fuligula",
-  "observations": 86333,
+  "observations": 90259,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Tufted_duck",
   "common": "Tufted Duck"
  },
@@ -16,6 +16,14 @@
    "obs": 113122597,
    "place": "Палласовский р-н, Волгоградская обл., Россия",
    "date": "2022-04-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31536247/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jeremy Gatten, some rights reserved (CC BY-NC)",
+   "obs": 20424394,
+   "place": "View Royal, BC, Canada",
+   "date": "2019-02-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617729931/{size}.jpg",
@@ -34,20 +42,12 @@
    "date": "2022-03-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31536247/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/343320671/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Jeremy Gatten, some rights reserved (CC BY-NC)",
-   "obs": 20424394,
-   "place": "View Royal, BC, Canada",
-   "date": "2019-02-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/661448872/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) yury-redkin, some rights reserved (CC BY-NC)",
-   "obs": 362405344,
-   "place": "г. Златоуст, Челябинская обл., Россия",
-   "date": "2026-05-17"
+   "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC)",
+   "obs": 195193400,
+   "place": "Pichling, 4030 Linz, Austria",
+   "date": "2023-12-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32559340/{size}.jpg",
@@ -58,12 +58,12 @@
    "date": "2013-04-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/343320671/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/661448872/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC)",
-   "obs": 195193400,
-   "place": "Pichling, 4030 Linz, Austria",
-   "date": "2023-12-27"
+   "attribution": "(c) yury-redkin, some rights reserved (CC BY-NC)",
+   "obs": 362405344,
+   "place": "г. Златоуст, Челябинская обл., Россия",
+   "date": "2026-05-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8378119/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Tufted duck",
   "url": "https://en.wikipedia.org/wiki/Tufted_duck",
-  "revision": 1358561151,
+  "revision": 1386484889,
   "sections": [
    {
     "h": null,

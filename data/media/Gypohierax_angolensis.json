@@ -1,10 +1,10 @@
 {
  "sci": "Gypohierax angolensis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 5418,
   "name": "Gypohierax angolensis",
-  "observations": 2548,
+  "observations": 2688,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Palm-nut_vulture",
   "common": "Palm-nut Vulture"
  },
@@ -42,6 +42,22 @@
    "date": "2007-06-06"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1932506/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Paul Cools, some rights reserved (CC BY-NC)",
+   "obs": 1560906,
+   "place": "Upper Baddibu, GM-NB, GM",
+   "date": "2011-02-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/571489081/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Tobin Sparling (he/him), some rights reserved (CC BY-NC)",
+   "obs": 316314825,
+   "place": "Msambweni, Kwale, Kenya",
+   "date": "2025-07-17"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/160805562/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC)",
@@ -56,34 +72,18 @@
    "obs": 20382572,
    "place": "Lake Manyara National Park",
    "date": "2016-09-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/279068237/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Lynne Correia, some rights reserved (CC BY-NC)",
-   "obs": 161474308,
-   "place": "Rubondo Island, Tanzania",
-   "date": "2020-02-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/555439362/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Andrea Bovolo, some rights reserved (CC BY-NC)",
-   "obs": 307902696,
-   "place": "Nebbi, Uganda",
-   "date": "2024-11-29"
   }
  ],
  "wiki": {
   "title": "Palm-nut vulture",
   "url": "https://en.wikipedia.org/wiki/Palm-nut_vulture",
-  "revision": 1370461280,
+  "revision": 1389102717,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The palm-nut vulture (Gypohierax angolensis) or vulturine fish eagle, is a large bird of prey in the family Accipitridae (which also includes many other diurnal raptors such as kites, buzzards and harriers, vultures, and eagles). It is the only member of the genus Gypohierax.",
+     "The palm-nut vulture (Gypohierax angolensis) or vulturine fish eagle is a large bird of prey in the family Accipitridae (which also includes many other diurnal raptors such as kites, buzzards and harriers, vultures, and eagles). It is the only member of the genus Gypohierax.",
      "This bird is an Old World vulture (only distantly related to the New World vultures, which are in a separate family, the Cathartidae).",
      "It breeds in forest and savannah across sub-Saharan Africa, usually near water, its range coinciding with that of the oil and Raffia palms. It is quite approachable, like many African vultures, and can be seen near habitation, even on large hotel lawns in the tourist areas of countries such as the Gambia."
     ]

@@ -1,10 +1,10 @@
 {
  "sci": "Chauna torquata",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 6910,
   "name": "Chauna torquata",
-  "observations": 6774,
+  "observations": 7106,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Southern_screamer",
   "common": "Southern Screamer"
  },
@@ -18,6 +18,14 @@
    "date": "2019-03-30"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/243841799/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) quiltedquetzal, some rights reserved (CC BY-NC)",
+   "obs": 142248635,
+   "place": "Pantanal - Poconé, State of Mato Grosso, 78175-000, Brazil",
+   "date": "2022-09-12"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244230211/{size}.jpg",
    "license": "cc0",
    "attribution": "no rights reserved",
@@ -26,12 +34,12 @@
    "date": "2009-06-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/243841799/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/709366036/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) quiltedquetzal, some rights reserved (CC BY-NC)",
-   "obs": 142248635,
-   "place": "Pantanal - Poconé, State of Mato Grosso, 78175-000, Brazil",
-   "date": "2022-09-12"
+   "attribution": "(c) Anna Luna Vesprini, some rights reserved (CC BY-NC)",
+   "obs": 387392581,
+   "place": "Mercedes, Corrientes, Argentina",
+   "date": "2026-07-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/242180420/{size}.jpg",
@@ -50,14 +58,6 @@
    "date": "2023-04-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/423986044/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Fernando Vilariño, some rights reserved (CC BY-NC)",
-   "obs": 238172711,
-   "place": "30000 Villa Serrana, Departamento de Lavalleja, Uruguay",
-   "date": "2024-08-25"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/499628726/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) pabloscazzina, some rights reserved (CC BY-NC)",
@@ -66,24 +66,24 @@
    "date": "2025-04-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/709366036/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/423986044/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Anna Luna Vesprini, some rights reserved (CC BY-NC)",
-   "obs": 387392581,
-   "place": "Mercedes, Corrientes, Argentina",
-   "date": "2026-07-07"
+   "attribution": "(c) Fernando Vilariño, some rights reserved (CC BY-NC)",
+   "obs": 238172711,
+   "place": "30000 Villa Serrana, Departamento de Lavalleja, Uruguay",
+   "date": "2024-08-25"
   }
  ],
  "wiki": {
   "title": "Southern screamer",
   "url": "https://en.wikipedia.org/wiki/Southern_screamer",
-  "revision": 1367470159,
+  "revision": 1391206257,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The southern screamer (Chauna torquata) is a species of bird in family Anhimidae of the waterfowl order Anseriformes. It is found in Argentina, Bolivia, Brazil, Paraguay, Peru, and Uruguay."
+     "The southern screamer (Chauna torquata), also known as the crested screamer, is a species of bird in family Anhimidae of the waterfowl order Anseriformes. It is found in Argentina, Bolivia, Brazil, Paraguay, Peru, and Uruguay."
     ]
    },
    {
@@ -123,7 +123,7 @@
     "h": "Locomotion",
     "level": 3,
     "paras": [
-     "The southern screamer is a good swimmer but prefers to move on the ground. It is an excellent flier and soarer."
+     "The southern screamer moves primarily on foot, yet is capable of swimming. It is also a strong flier."
     ]
    },
    {

@@ -1,10 +1,10 @@
 {
  "sci": "Ptilinopus eugeniae",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 2776,
   "name": "Ptilinopus eugeniae",
-  "observations": 9,
+  "observations": 11,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-headed_fruit_dove",
   "common": "White-headed Fruit Dove"
  },
@@ -34,6 +34,14 @@
    "date": "2013-05-14"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761504008/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Oscar Thomas, some rights reserved (CC BY-NC)",
+   "obs": 413720696,
+   "place": "Santa Ana, Solomon Islands",
+   "date": "2026-11-03"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/236703290/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Bird Explorers, some rights reserved (CC BY-NC)",
@@ -48,19 +56,27 @@
    "obs": 255052019,
    "place": "Bauro West, Solomon Islands",
    "date": "2024-11-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761504012/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Oscar Thomas, some rights reserved (CC BY-NC)",
+   "obs": 413720697,
+   "place": "Santa Ana, Solomon Islands",
+   "date": "2026-11-03"
   }
  ],
  "wiki": {
   "title": "White-headed fruit dove",
   "url": "https://en.wikipedia.org/wiki/White-headed_fruit_dove",
-  "revision": 1378739178,
+  "revision": 1390454635,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
      "The white-headed fruit dove (Ptilinopus eugeniae) is a species of bird in the pigeon family, Columbidae. It was described by the English ornithologist John Gould in 1856, and the specific name eugeniae honours the French empress Eugénie de Montijo. Adults of the species have white heads, a purplish-red breast patch, a grey shoulder patch, olive-green upperparts, greenish underparts with a blue tinge, and a yellowish vent. Juveniles have green heads with the white restricted to the forehead and upper throat, a much smaller grey shoulder patch, and the red breast patch restricted to the centre of the breast.",
-     "The species is endemic to Makira and the nearby islands of Ugi and Malaupaina in Solomon Islands. It inhabits lowland, hill, and ridge forest, along with neighbouring agricultural areas, and is especially common in foothills. Its diet consists of small-seeded fruits and berries. The International Union for Conservation of Nature considers it least concern. Although it can adapt to disturbed habitat, it is threatened by deforestation and habitat loss."
+     "The species is endemic to Makira and the nearby islands of Ugi and Malaupaina in Solomon Islands. It inhabits lowland, hill, and ridge forest, along with neighbouring agricultural areas, and is especially common in foothills. Its diet consists of small-seeded fruits and berries. The International Union for Conservation of Nature considers it to be a species of least concern. Although it can adapt to disturbed habitat, it is threatened by deforestation and habitat loss."
     ]
    },
    {
@@ -82,7 +98,7 @@
     ]
    },
    {
-    "h": "Behavior and ecology",
+    "h": "Behaviour and ecology",
     "level": 2,
     "paras": [
      "The white-headed fruit dove is endemic to Solomon Islands, where it is found on the islands of Makira, Ugi, and Malaupaina. It inhabits lowland, hill, and ridge forest, along with neighbouring agricultural areas, up to elevations of 700 m (2,300 ft). It is especially numerous in foothills and may prefer hill forest. It also shows the ability to adapt to disturbed habitat, with a 2015 survey of Makira showing that it appeared to prefer human-modified areas like secondary forest, gardens, and cocoa plantations.",
@@ -93,7 +109,7 @@
     "h": "Conservation",
     "level": 2,
     "paras": [
-     "It is considered least concern by the International Union for Conservation of Nature (IUCN) on the IUCN Red List."
+     "It is considered to be a species of least concern by the International Union for Conservation of Nature (IUCN) on the IUCN Red List."
     ]
    }
   ]

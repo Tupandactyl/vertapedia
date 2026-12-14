@@ -1,10 +1,10 @@
 {
  "sci": "Chaetura pelagica",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 6571,
   "name": "Chaetura pelagica",
-  "observations": 15137,
+  "observations": 15279,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Chimney_swift",
   "common": "Chimney Swift"
  },
@@ -16,6 +16,14 @@
    "obs": 32393490,
    "place": "Hunters Pass, Austin, TX, US",
    "date": "2019-09-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1591710/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Nigel Voaden, some rights reserved (CC BY)",
+   "obs": 1268258,
+   "place": "Maker, England, United Kingdom",
+   "date": "1999-10-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/143746829/{size}.jpg",
@@ -50,14 +58,6 @@
    "date": "2024-05-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1591710/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Nigel Voaden, some rights reserved (CC BY)",
-   "obs": 1268258,
-   "place": "Maker, England, United Kingdom",
-   "date": "1999-10-22"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/84015059/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) libbyplayford, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Chimney swift",
   "url": "https://en.wikipedia.org/wiki/Chimney_swift",
-  "revision": 1325656283,
+  "revision": 1387171420,
   "sections": [
    {
     "h": null,
@@ -118,7 +118,7 @@
     "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "A widespread breeding visitor to much of the eastern half of the United States and the southern reaches of eastern Canada, the chimney swift migrates to South America for the winter. It is a rare summer visitor to the western U.S, and has been recorded as a vagrant in Anguilla, Barbados, Greenland, Jamaica, Portugal, the United Kingdom and the U.S. Virgin Islands. It is found over open country, savanna, wooded slopes and humid forests.",
+     "A widespread breeding visitor to much of the eastern half of the United States and the southern reaches of eastern Canada, the chimney swift migrates to South America for the winter. It is a rare summer visitor to the western U.S., and has been recorded as a vagrant in Anguilla, Barbados, Greenland, Jamaica, Portugal, the United Kingdom and the U.S. Virgin Islands. It is found over open country, savanna, wooded slopes and humid forests.",
      "The chimney swift's wintering grounds were only discovered in 1944, when bands from birds banded (ringed) in North America were recovered in Peru. An indigenous Peruvian had been wearing the bands as a necklace."
     ]
    },

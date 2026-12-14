@@ -1,10 +1,10 @@
 {
  "sci": "Sternula saundersi",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 144534,
   "name": "Sternula saundersi",
-  "observations": 120,
+  "observations": 125,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Saunders's_tern",
   "common": "Saunders's Tern"
  },
@@ -26,20 +26,20 @@
    "date": "2025-06-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/208413940/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Afsar Nayakkan, some rights reserved (CC BY)",
-   "obs": 123049125,
-   "place": "Mappila Bay",
-   "date": "2020-08-15"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/390729542/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Shrikey, some rights reserved (CC BY-NC)",
    "obs": 220676925,
    "place": "Umluj Saudi Arabia",
    "date": "2024-04-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/208413940/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Afsar Nayakkan, some rights reserved (CC BY)",
+   "obs": 123049125,
+   "place": "Mappila Bay",
+   "date": "2020-08-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/278810121/{size}.jpg",
@@ -77,50 +77,105 @@
  "wiki": {
   "title": "Saunders's tern",
   "url": "https://en.wikipedia.org/wiki/Saunders%27s_tern",
-  "revision": 1315363652,
+  "revision": 1389675442,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "Saunders's tern (Sternula saundersi), sometimes known as the black-shafted tern, is a species of bird in the family Laridae.",
-     "It is sparsely resident along the shores of the north-western Indian Ocean (namely southern Somalia, Arabian Peninsula, Socotra, Pakistan, Andaman and Nicobar Islands and northern Sri Lanka).",
-     "It is a close relative of the little tern, least tern, yellow-billed tern, and Peruvian tern. In non-breeding plumages, the Saunder's tern and the little tern may be almost indistinguishable. The two have been considered by some to be conspecific."
-    ]
-   },
-   {
-    "h": "Description",
-    "level": 2,
-    "paras": [
-     "Saunders's tern shares many of the features of its close relative, the little tern, including a white body, a black-tipped yellow bill, and a black cap with a white forehead patch. In its breeding plumage, it distinguishes itself with a straight-bordered forehead patch, possessing more black outer primaries, and duskier colored legs and feet in comparison to the bright yellow legs of the little tern. In non-breeding plumage, the two are very similar.",
-     "Saunders's tern is 20–28 cm (8–11 in) long, weighs 40–45 grams (1.4–1.6 oz), and possesses a wingspan of 50–55 cm (20–22 in). It has an average wing length of 16.6 cm (6.5 in), an average bill length of 2.8 cm (1.1 in), and a tail fork depth of about 2.8 cm (1.1 in) on average."
+     "Saunders's tern (Sternula saundersi), sometimes known as the black-shafted tern, is a species of bird in the family Laridae. It is sparsely resident along the shores of the northwestern Indian Ocean (namely southern Somalia, Arabian Peninsula, Socotra, Pakistan, Andaman and Nicobar Islands, and northern Sri Lanka).",
+     "It is a close relative of the little tern (S. albifrons), least tern (S. antillarum), yellow-billed tern (S. superciliaris), and Peruvian tern (S. lorata). In Depending on their plumage, Saunders's tern, little tern, and least tern may be almost indistinguishable, a similarity that has caused significant confusion in historical records. Like many seabirds, Saunders’s terns are ground-nesting, and demonstrate biparental care of their semi-precocial chicks. Moreover, they are opportunistic predators that feed on a wide variety of prey.",
+     "Saunders’s tern is ranked as \"least concern\" on the IUCN Red List, though insufficient population data makes this designation debatable."
     ]
    },
    {
     "h": "Taxonomy",
     "level": 2,
     "paras": [
+     "Terns are seabirds related to gulls and skimmers, belonging together in the family Laridae within the order Charadriiformes. They are classified under the tribe Sternini, with the majority of larger terns falling within the genus Sterna, and Saunders’s tern under the smaller genus of white terns, Sternula. Saunders’s tern is most closely related to its sister species, the least tern, with the two being differentiated by their unique geographic distributions and plumages.",
      "Saunders's tern was first described in 1877 by British botanist and ornithologist Allan Octavian Hume during his stay in British India as part of the Imperial Civil Service. It was originally given the name black-shafted ternlet (Sterna saundersi) by Hume, which was later changed to its present name.",
-     "It is considered by some to be a subspecies of Sternula albifrons, potentially of a larger species group, or otherwise conspecific."
+     "Saunders's tern was previously considered to be a Red Sea subspecies of the little tern under the trinomial name S. a. saundersi. However, genetic analysis revealed Saunders's tern to be a single, monotypic species, and they are now considered to be separate."
     ]
    },
    {
-    "h": "Behavior",
+    "h": "Description",
     "level": 2,
     "paras": []
+   },
+   {
+    "h": "Morphology",
+    "level": 3,
+    "paras": [
+     "Saunders’s terns share the general morphology of other terns within Sternidae. They have a streamlined, aerodynamic shape with wings that end in pointed tips. Their wings are longer and more slender in proportion to their body than gulls'. Saunders's tern is 20–28 cm (8–11 in) long, weighs 40–45 grams (1.4–1.6 oz), and possesses a wingspan of 50–55 cm (20–22 in). It has an average wing length of 16.6 cm (6.5 in), bill length of 2.8 cm (1.1 in), and a forked tail with a depth of about 2.8 cm (1.1 in). Males and females are nearly indistinguishable in both morphology and plumage."
+    ]
+   },
+   {
+    "h": "Plumage and similar species",
+    "level": 3,
+    "paras": [
+     "The adult Saunders's tern closely resembles the little tern, featuring a white body, a black-tipped yellow bill, and a black cap. However, its white forehead patch does not extend above or behind the eye, distinguishing it from the little tern. In its breeding plumage, it distinguishes itself with a straight-bordered forehead patch, possessing more black outer primaries, and duskier colored legs and feet in comparison to the bright yellow legs of the little tern. When standing, the flight feathers on their folded wings form a distinct dark wedge.",
+     "Non-breeding Saunders’s terns have more blackish legs, messier or speckled head markings, and darker bills. Juveniles are generally pale, and have an almost-white top of the head with limited grey shading or streaking. The rest of their upperparts are also weakly marked, contrasting the adults’ solid white or pale-grey body. Though slightly lighter than in adults, juveniles maintain a darker line through the eye.",
+     "Saunders's terns' non-breeding and juvenile plumages are most similar to the least tern’s, yet the Saunders’s tern generally has a paler appearance, whiter crown, indistinct white eyebrow, and more prominent white border on its primaries."
+    ]
+   },
+   {
+    "h": "Moult",
+    "level": 3,
+    "paras": [
+     "Like the majority of birds belonging to the Sterinae family, Saunders’s tern exhibits waves of moult: unlike birds that replace their flight feathers once yearly, many terns replace a variable number of their inner primary and outer secondary feathers multiple times in an annual cycle; though the number of waves of these moults has yet to be determined for Saunders’s tern. They are observed in a range of plumages throughout all months, from non-breeding to full breeding."
+    ]
+   },
+   {
+    "h": "Vocalisations",
+    "level": 3,
+    "paras": [
+     "The Saunders’s tern’s calls consist of sharp kips or wips. Their vocalisations closely resemble those of the little tern; however, it is described as being less intense and \"lacking the same urgency\"."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "Saunders’s terns breed in small colonies along the coasts of the Middle East, in the southeastern part of the Western Palearctic. Though the Saunders’s tern range and migratory behaviours are not yet fully resolved, they appear to range from locally resident to long-distance migrants.",
+     "Their wintering range likely includes the Central Indian Ocean, Seychelles, Madagascar, the West coast of India, and the Cocos (Keeling) Islands, which represent their southeastern limit. Small numbers have also been noted in the Comoros, Mauritius, and Rodrigues. Their breeding range is large and encompasses the coasts of the Red Sea and the Persian Gulf to southwest India, Sri Lanka, and the Maldives. Some populations of Saunders’s terns found in the southern Red Sea, Somalia, and Socotra are considered to be resident, where they are thought to remain in the same geographic region and breed year-round.",
+     "Saunders’s terns are rarely found nesting inland, instead choosing to remain on beaches. Their populations are found in marine coastal environments, preferring to nest in bare sandy patches."
+    ]
+   },
+   {
+    "h": "Behavior and ecology",
+    "level": 2,
+    "paras": []
+   },
+   {
+    "h": "Breeding",
+    "level": 3,
+    "paras": [
+     "Saunders’s terns breed annually, nesting either on flat ground or in sand mounds. They nest in small, loose colonies of five to 30 pairs, and their nests are commonly spaced 20–100 m apart.",
+     "Each female lays a small clutch of one to two eggs, and the breeding male and female pair show biparental care; while one parent remains at the nest to incubate the eggs, the other will bring food for its mate10. If the incubating parent experiences high risks of predation of extreme ambient temperatures, then may abandon their eggs, and the nest will fail.",
+     "When the eggs hatch, their chicks are born semi-precocial, and they rely heavily on the parents for care and feeding. As such, the parents will continue to tend to the nest after hatching, feeding their chicks and defending the nest from predation until the offspring gain full independence. In the presence of predators, chicks will display evasive behaviours by moving between vegetation and other protective structures to evade capture."
+    ]
    },
    {
     "h": "Feeding",
     "level": 3,
     "paras": [
-     "The majority of the Saunders's tern's diet consists of various marine animals, including small fish, crustaceans, and mollusks. It will also eat several varieties of insects. An individual will hover above the water for a sizable amount of time, before making a plunge dive to catch fish."
+     "The majority of the Saunders's tern's diet consists of various marine animals, including small fish, crustaceans, and mollusks. It will also eat several varieties of insects. When foraging, an individual will hover above the water for a sizable amount of time, before making a plunge dive to catch fish."
+    ]
+   },
+   {
+    "h": "Threats",
+    "level": 3,
+    "paras": [
+     "Saunders’s terns breed in harsh coastal environments where their nests any cover, meaning they entirely exposed to extreme environmental and ecological stressors. As such, their nests are susceptible to predation by mammals and other birds of prey, as well as exposure to extreme heat. Anthropogenic stressors, including vehicle movement, vehicle noises, and predation from feral cats, also directly cause nest failure. Moreover, like many tern species, Saunders’s terns are also vulnerable to egg collection by humans.",
+     "At larger scales, Saunders's terns are vulnerable to many of the same threats that impact other coastal bird species, including habitat degradation and loss—notably through coastal and wetland development—introduced predators, declines in prey species, accidental capture during fishing, intensifying severe weather, and pollution."
     ]
    },
    {
     "h": "Status",
     "level": 2,
     "paras": [
-     "It is a widely distributed species, and although population numbers are estimated to be small to large and even showing signs of decline, the species is not assessed as being close to the threshold of vulnerability, and its conservation status has been assessed as \"least concern\" on the IUCN Red List."
+     "Saunders's tern is a widely distributed species, and is not assessed as being close to the threshold of vulnerability. Its conservation status has thus been assessed as \"least concern\" on the IUCN Red List. However, their population numbers vary from small to large depending on the region, and some show signs of decline due to disturbance and predation at nesting sites.",
+     "Population data for the Saunders's tern is scarce, and historical accounts of the species are often inaccurate due to the systematic misrecording of little terns and least terns as Saunders's terns. Therefore, population sizes and ranges for the Saunders's tern are overestimated, and their listed conservation status is likely misrepresentative of their true populations' abundances and trends."
     ]
    }
   ]

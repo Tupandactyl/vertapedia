@@ -1,10 +1,10 @@
 {
  "sci": "Perdicula asiatica",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 728,
   "name": "Perdicula asiatica",
-  "observations": 334,
+  "observations": 353,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Jungle_bush_quail",
   "common": "Jungle Bush-Quail"
  },
@@ -50,6 +50,14 @@
    "date": "2024-09-29"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/774170466/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Cane and Camera, some rights reserved (CC BY-NC)",
+   "obs": 420018900,
+   "place": "Rajasthan, IN",
+   "date": "2026-11-29"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/692462108/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Kapish Garg, some rights reserved (CC BY-NC)",
@@ -64,26 +72,19 @@
    "obs": 69810155,
    "place": "Tamil Nadu, IN",
    "date": "2020-02-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/536753547/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Mridul Vaibhav, some rights reserved (CC BY-NC)",
-   "obs": 298011278,
-   "place": "GMC5+75W, Lohagal, Rajasthan 305004, India",
-   "date": "2023-03-17"
   }
  ],
  "wiki": {
   "title": "Jungle bush quail",
   "url": "https://en.wikipedia.org/wiki/Jungle_bush_quail",
-  "revision": 1376327271,
+  "revision": 1384967221,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The jungle bush quail (Perdicula asiatica) is a species of quail in the family Phasianidae. It is native to the Indian subcontinent, where it is found in peninsular India and Sri Lanka. It has also been reported from Nepal but has not been seen there since the 19th century, and an introduced population exists on the island of Réunion. A small species of quail 15–18 cm (5.9–7.1 in) long and weighing 57–82 g (2.0–2.9 oz), it shows significant sexual dimorphism. Males have brown upperparts with blackish and buff marking and whitish underparts with black barring. The face is mainly dark reddish-brown, with brown ear-coverts, a buffy-white moustachial stripe, and the supercilium turning whitish towards the back of the neck. Females have a similar pattern, but with pinkish-brown underparts, more uniform wings, and duller moustachial stripes.",
+     "The jungle bush quail (Perdicula asiatica) is a species of quail in the family Phasianidae. It is native to the Indian subcontinent, where it is found in peninsular India and Sri Lanka. It has also been reported from Nepal but has not been seen there since the 19th century, and an introduced population exists on the island of Réunion.",
+     "A small species of quail 15–18 cm (5.9–7.1 in) long and weighing 57–82 g (2.0–2.9 oz), it shows significant sexual dimorphism. Males have brown upperparts with blackish and buff marking and whitish underparts with black barring. The face is mainly dark reddish-brown, with brown ear-coverts, a buffy-white moustachial stripe, and the supercilium turning whitish towards the back of the neck. Females have a similar pattern, but with pinkish-brown underparts, more uniform wings, and duller moustachial stripes.",
      "The species inhabits dry areas with shrubby or rocky cover in a variety of habitats. It feeds on seeds and small insects, typically in small groups of 6–25 birds. Breeding starts at the end of the rains and lasts until the end of the cold season, with the exact timing varying across its range. It nests in shallow scrapes in cover and lays clutches of 4–8 eggs. Incubation is only done by the female. The International Union for Conservation of Nature considers the jungle bush quail to be of least concern due to its large range and stable population."
     ]
    },
@@ -170,7 +171,7 @@
     "h": "Status",
     "level": 2,
     "paras": [
-     "The jungle bush quail is listed as being of least concern by the International Union for Conservation of Nature (IUCN) on the IUCN Red List due to its large range and stable population. It is generally common throughout India, although it is reported to be uncommon in Kerala, and locally in extinct in parts of Gujarat and in Uttara Kannada, Karnataka. In Sri Lanka, it was reportedly common until the 1950s, but is now only locally plentiful in the hills of the Uva Province. It has not been reported from Nepal since the 19th century, and reports from there and Cachar in Assam may be erroneous. The introduced population on Réunion is declining but still locally common, while the one on Mauritius is extinct. The jungle bush quail is hunted for food in rural regions."
+     "The jungle bush quail is listed as being of least concern by the International Union for Conservation of Nature (IUCN) on the IUCN Red List due to its large range and stable population. It is generally common throughout India, although it is reported to be uncommon in Kerala, and locally extinct in parts of Gujarat and in Uttara Kannada, Karnataka. In Sri Lanka, it was reportedly common until the 1950s, but is now only locally plentiful in the hills of the Uva Province. It has not been reported from Nepal since the 19th century, and reports from there and Cachar in Assam may be erroneous. The introduced population on Réunion is declining but still locally common, while the one on Mauritius is extinct. The jungle bush quail is hunted for food in rural regions."
     ]
    }
   ]

@@ -1,10 +1,10 @@
 {
  "sci": "Emberiza leucocephalos",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 9210,
   "name": "Emberiza leucocephalos",
-  "observations": 2770,
+  "observations": 2937,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Pine_bunting",
   "common": "Pine Bunting"
  },
@@ -50,20 +50,20 @@
    "date": "2026-01-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/116399927/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Luca Boscain, some rights reserved (CC BY-NC)",
-   "obs": 71488162,
-   "place": "Province of Treviso, Italy",
-   "date": "2021-02-25"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/572595772/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Евгений Маринкин, some rights reserved (CC BY)",
    "obs": 316899079,
    "place": "Карабаш, Челябинская обл., Россия",
    "date": "2025-09-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/116399927/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Luca Boscain, some rights reserved (CC BY-NC)",
+   "obs": 71488162,
+   "place": "Province of Treviso, Italy",
+   "date": "2021-02-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/139532236/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Pine bunting",
   "url": "https://en.wikipedia.org/wiki/Pine_bunting",
-  "revision": 1314927786,
+  "revision": 1379729640,
   "sections": [
    {
     "h": null,

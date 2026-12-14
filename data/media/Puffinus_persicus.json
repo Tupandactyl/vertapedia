@@ -1,10 +1,10 @@
 {
  "sci": "Puffinus persicus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 144444,
   "name": "Puffinus persicus",
-  "observations": 53,
+  "observations": 57,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Persian_shearwater",
   "common": "Persian Shearwater"
  },
@@ -42,14 +42,6 @@
    "date": "2025-10-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338617850/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) abcdefgewing, some rights reserved (CC BY-NC)",
-   "obs": 192840048,
-   "place": "Mirbat, Oman",
-   "date": "2023-11-23"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/507289940/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) kartik balasubramaniam, some rights reserved (CC BY-NC)",
@@ -58,12 +50,20 @@
    "date": "2025-05-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451093141/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338617850/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Marc Thibault, some rights reserved (CC BY-NC)",
-   "obs": 252048418,
-   "place": "Marbat, OM-JA, OM",
-   "date": "2023-10-28"
+   "attribution": "(c) abcdefgewing, some rights reserved (CC BY-NC)",
+   "obs": 192840048,
+   "place": "Mirbat, Oman",
+   "date": "2023-11-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/616396950/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Steve Parr, some rights reserved (CC BY-NC)",
+   "obs": 338902048,
+   "place": "Diba, OM-MU, OM",
+   "date": "2013-05-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/185313974/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Persian shearwater",
   "url": "https://en.wikipedia.org/wiki/Persian_shearwater",
-  "revision": 1324073769,
+  "revision": 1388738898,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Threskiornis molucca",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 3740,
   "name": "Threskiornis molucca",
-  "observations": 34551,
+  "observations": 36620,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Australian_white_ibis",
   "common": "Australian Ibis"
  },
@@ -24,6 +24,14 @@
    "obs": 280632425,
    "place": "North Garden Reserve, Lake Wendouree, VIC, AU",
    "date": "2017-12-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601661561/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sylvia Felicity Ann Haworth, some rights reserved (CC BY-NC)",
+   "obs": 331634601,
+   "place": "Brisbane QLD, Australia",
+   "date": "2025-12-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250766358/{size}.jpg",
@@ -50,14 +58,6 @@
    "date": "2021-03-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456992683/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) keiry_reynoso08, some rights reserved (CC BY-NC)",
-   "obs": 255055207,
-   "place": "East Los Angeles, CA, USA",
-   "date": "2024-07-05"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/89862064/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) leitchbird, some rights reserved (CC BY-NC)",
@@ -77,14 +77,20 @@
  "wiki": {
   "title": "Australian white ibis",
   "url": "https://en.wikipedia.org/wiki/Australian_white_ibis",
-  "revision": 1378044437,
+  "revision": 1390618583,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The Australian white ibis (Threskiornis molucca) , commonly known as the bin chicken, is a wading bird of the family Threskiornithidae. It is widespread across much of Australia. It has a predominantly white plumage with a bare, black head, long downcurved bill, and black legs. While it is closely related to the African sacred ibis, the Australian white ibis is a native Australian bird. Contrary to urban myth, it is not a feral species introduced to Australia by people, and it does not come from Egypt.",
-     "Historically rare in urban areas, the Australian white ibis has established in urban areas of the east coast in increasing numbers since the late 1970s; it is now commonly seen in Wollongong, Sydney, Melbourne, Adelaide, Darwin, the Gold Coast, Brisbane and Townsville. In recent years, the bird has also become increasingly common in Perth, Western Australia, and surrounding towns in south-western Australia. Populations have disappeared from natural breeding areas such as the Macquarie Marshes in northern New South Wales. Management plans have been introduced to control problematic urban populations in Sydney.",
+     "The Australian white ibis (Threskiornis molucca) is a wading bird of the family Threskiornithidae. It is widespread across much of Australia. It has a predominantly white plumage with a bare, black head, long downcurved bill, and black legs. While it is closely related to the African sacred ibis, the Australian white ibis is a native Australian bird. Contrary to urban myth, it is not a feral species introduced to Australia by people, and it does not come from Egypt.",
+     "Historically rare in urban areas, the Australian white ibis has established in urban areas of the east coast in increasing numbers since the late 1970s; it is now commonly seen in Wollongong, Sydney, Melbourne, Adelaide, Darwin, the Gold Coast, Brisbane and Townsville. In recent years, the bird has also become increasingly common in Perth, Western Australia, and surrounding towns in south-western Australia. Populations have disappeared from natural breeding areas such as the Macquarie Marshes in northern New South Wales. Management plans have been introduced to control problematic urban populations in Sydney."
+    ]
+   },
+   {
+    "h": "Etymology",
+    "level": 2,
+    "paras": [
      "Due to their commonness in urban areas, and their habit of rummaging in outside garbage, the species has acquired a variety of names, including  \"tip turkey\" and \"bin chicken\"."
     ]
    },
@@ -170,7 +176,7 @@
      "In 1987 and 1989, respectively, the City of Griffith in the NSW Riverina region and the Municipality of Hunter's Hill on Sydney Harbour, both adopted a coat of arms granted by the College of Arms which feature two ibis birds as supporters.",
      "In December 2017, the ibis placed second in Guardian Australia's inaugural Bird of the Year poll, a nationwide competition for Australia's favourite native bird. The ibis led the poll for much of the voting, but lost to the magpie by 843 votes (19,926 votes to 19,083).",
      "In April 2022, Queensland sports minister Stirling Hinchliffe suggested the ibis as a potential mascot for the 2032 Olympic Games which are scheduled to be held in Brisbane.",
-     "In Brisbane, the Bin Chicken Trail is a sculpture trail by local artist Ryan Forster. It consists of a number of sculptures of bin chickens placed in various outdoor settings across Brisbane. Some of the sculputures have been stolen."
+     "In Brisbane, the Bin Chicken Trail is a sculpture trail by local artist Ryan Forster. It consists of a number of sculptures of bin chickens placed in various outdoor settings across Brisbane. Some of the sculptures have been stolen."
     ]
    },
    {

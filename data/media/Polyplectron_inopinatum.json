@@ -1,22 +1,14 @@
 {
  "sci": "Polyplectron inopinatum",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1193,
   "name": "Polyplectron inopinatum",
-  "observations": 139,
+  "observations": 145,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Mountain_peacock-pheasant",
   "common": "Mountain Peacock-Pheasant"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/99373688/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ben Tsai蔡維哲, some rights reserved (CC BY-NC)",
-   "obs": 62053713,
-   "place": "Pahang, MY",
-   "date": "2017-07-07"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/47163671/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 30197310,
    "place": "Pahang, MY",
    "date": "2018-08-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/99373688/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ben Tsai蔡維哲, some rights reserved (CC BY-NC)",
+   "obs": 62053713,
+   "place": "Pahang, MY",
+   "date": "2017-07-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/385040599/{size}.jpg",
@@ -34,20 +34,28 @@
    "date": "2024-05-11"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/83932668/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Attila Steiner, some rights reserved (CC BY-NC)",
+   "obs": 52786640,
+   "place": "Pahang, MY",
+   "date": "2018-08-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/410101415/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) cirolana, some rights reserved (CC BY-NC)",
+   "obs": 230935003,
+   "place": "Pahang, MY",
+   "date": "2014-01-11"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/420690449/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Mohd Syafiq Sivakumaran Bin Abdullah, some rights reserved (CC BY-NC)",
    "obs": 236463861,
    "place": "Pahang, MY",
    "date": "2024-07-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102582616/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) owling, some rights reserved (CC BY-NC)",
-   "obs": 63870015,
-   "place": "Malaysia",
-   "date": "2020-07-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/149168495/{size}.jpg",
@@ -58,26 +66,18 @@
    "date": "2019-09-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/547347396/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102582616/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Premala Arulampalam, some rights reserved (CC BY-NC)",
-   "obs": 303664018,
-   "place": "Pahang, MY",
-   "date": "2025-01-25"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/83932668/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Attila Steiner, some rights reserved (CC BY-NC)",
-   "obs": 52786640,
-   "place": "Pahang, MY",
-   "date": "2018-08-11"
+   "attribution": "(c) owling, some rights reserved (CC BY-NC)",
+   "obs": 63870015,
+   "place": "Malaysia",
+   "date": "2020-07-26"
   }
  ],
  "wiki": {
   "title": "Mountain peacock-pheasant",
   "url": "https://en.wikipedia.org/wiki/Mountain_peacock-pheasant",
-  "revision": 1378598960,
+  "revision": 1385822176,
   "sections": [
    {
     "h": null,

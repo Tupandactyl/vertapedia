@@ -1,10 +1,10 @@
 {
  "sci": "Tyto furcata",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1578502,
   "name": "Tyto furcata",
-  "observations": 19057,
+  "observations": 19749,
   "wikipedia_url": "https://en.wikipedia.org/wiki/American_barn_owl",
   "common": "American Barn Owl"
  },
@@ -26,20 +26,20 @@
    "date": "2020-12-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472781666/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) ceoliver2006, some rights reserved (CC BY-NC)",
-   "obs": 263194476,
-   "place": "Rotella St, Thousand Oaks, CA, US",
-   "date": "2025-02-26"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102811743/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Andria E. Hernandez, some rights reserved (CC BY-NC)",
    "obs": 63999351,
    "place": "Vernalis, CA, US",
    "date": "2020-10-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472781666/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) ceoliver2006, some rights reserved (CC BY-NC)",
+   "obs": 263194476,
+   "place": "Rotella St, Thousand Oaks, CA, US",
+   "date": "2025-02-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/432672876/{size}.jpeg",
@@ -58,33 +58,33 @@
    "date": "2022-08-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112269441/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) frogoz, some rights reserved (CC BY-NC)",
-   "obs": 69217395,
-   "place": "Provincia de Alajuela, Orotina, Costa Rica",
-   "date": "2021-01-27"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170406670/{size}.jpeg",
    "license": "cc0",
    "attribution": "no rights reserved",
    "obs": 101991292,
    "place": "California, US",
    "date": "2021-11-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462243608/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jon McIntyre, some rights reserved (CC BY-NC)",
+   "obs": 257657704,
+   "place": "Texas, US",
+   "date": "2025-01-06"
   }
  ],
  "wiki": {
   "title": "American barn owl",
   "url": "https://en.wikipedia.org/wiki/American_barn_owl",
-  "revision": 1376505423,
+  "revision": 1390272452,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
      "The American barn owl (Tyto furcata) is usually considered a subspecies group and together with the western barn owl group, the eastern barn owl group, and sometimes the Andaman masked owl, make up the barn owl, cosmopolitan in range.  The barn owl is recognized by most taxonomic authorities. A few (including the International Ornithologists' Union) separate them into distinct species, as is done here. The American barn owl is native to North and South America, and has been introduced to Hawaii.",
-     "The ashy-faced owl (T. glaucops) was for some time included in T. alba, and by some authors its populations from the Lesser Antilles still are. Based on DNA evidence, König, Weick & Becking (2009) recognised the American barn owl (T. furcata) and the Curaçao barn owl (T. bargei) as separate species, though the latter is now considered a subspecies of the American barn owl (T. furcata bargei; see #Subspecies, below)."
+     "The ashy-faced owl (T. glaucops) was for some time included in T. alba, and by some authors its populations from the Lesser Antilles still are. Based on DNA evidence, König, Weick & Becking (2009) recognised the American barn owl (T. furcata) and the Curaçao barn owl (T. bargei) as separate species, though the latter is now considered a subspecies of the American barn owl (T. furcata bargei)."
     ]
    },
    {
@@ -102,7 +102,7 @@
     "level": 2,
     "paras": [
      "Like most owls, it is nocturnal, relying on its acute sense of hearing when hunting in complete darkness. It often becomes active shortly before dusk and can sometimes be seen during the day when relocating from one roosting site to another. Barn owls are not particularly territorial but have a home range inside which they forage.  Female home ranges largely coincide with that of their mates. Outside the breeding season, males and females usually roost separately, each one having about three favoured sites in which to conceal themselves by day, and which are also visited for short periods during the night. Roosting sites include holes in trees, fissures in cliffs, disused buildings, chimneys and haysheds and are often small in comparison to nesting sites. As the breeding season approaches, the birds move back to the vicinity of the chosen nest to roost.",
-     "It is a bird of open country such as farmland or grassland with some interspersed woodland, usually at altitudes below 2,000 metres (6,600 ft) but occasionally as high as 3,000 metres (9,800 ft) in the tropics. This owl prefers to hunt along the edges of woods or in rough grass strips adjoining pasture. It has an effortless wavering flight as it quarters the ground, alert to the sounds made by potential prey. Like most owls, the barn owl flies silently; tiny serrations on the leading edges of its flight feathers and a hairlike fringe to the trailing edges help to break up the flow of air over the wings, thereby reducing turbulence and the noise that accompanies it. Hairlike extensions to the barbules of its feathers, which give the plumage a soft feel, also minimise noise produced during wingbeats."
+     "It is a bird of open country such as farmland or grassland with some interspersed woodland, usually at altitudes below 2,000 metres (6,600 ft) but occasionally as high as 3,000 metres (9,800 ft) in the tropics. This owl prefers to hunt along the edges of woods or in rough grass strips adjoining pasture. It has an effortless wavering flight as it quarters the ground, alert to the sounds made by potential prey. Like most owls, the barn owl flies silently; tiny serrations on the leading edges of its flight feathers and a hairlike fringe to the trailing edges help to break up the flow of air over the wings, thereby reducing turbulence and the noise that accompanies it. Hairlike extensions to the barbules of its feathers, which give the plumage a soft feel, also minimize noise produced during wingbeats."
     ]
    },
    {
@@ -163,7 +163,7 @@
     "h": "Status and conservation",
     "level": 2,
     "paras": [
-     "Barn owls are relatively common throughout most of their range and not considered globally threatened. However, locally severe declines from organochlorine (e.g., DDT) poisoning in the mid-20th century and rodenticides in the late 20th century have affected some populations, particularly in North America. Intensification of agricultural practices often means that the rough grassland that provides the best foraging habitat is lost. While barn owls are prolific breeders and able to recover from short-term population decreases, many areas in the United States have experienced population decline, with the Midwest experiencing the most dramatic decrease in barn owl populations.",
+     "Barn owls are relatively common throughout most of their range and not considered globally threatened. However, locally severe declines from organochlorine (e.g., DDT) poisoning in the mid-20th century and rodenticides in the late 20th century have affected some populations, particularly in North America. The intensification of agricultural practices across much of North America has often meant that the rough grassland that provides the best foraging habitat is lost. While barn owls are prolific breeders and able to recover from short-term population decreases, many areas in the United States have experienced population decline, with the Midwest experiencing the most dramatic decrease in barn owl populations. This species is considered locally endangered in Iowa and Wisconsin.",
      "Multiple factors are thought to contribute to the decline of barn owl populations, though habitat loss may be the most damaging. Grassland habitats suitable for the species have been severely reduced in some areas largely due to agricultural development. Collisions with vehicles, rodenticide use, and predation by great horned owls can all present as obstacles to population recovery.",
      "An insufficiency of suitable nesting sites may be another factor limiting barn owl numbers. The provision of nest boxes under the eaves of buildings and in other locations can be very successful in increasing the local population. Nest boxes may also assist in pest control as the barn owl's predation of small mammals can reduce the need for rodenticide use.",
      "Common names such as \"demon owl\", \"death owl\", or \"ghost owl\" show that traditionally, rural populations in many places considered barn owls to be birds of evil omen."

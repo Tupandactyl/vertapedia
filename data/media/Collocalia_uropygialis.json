@@ -1,10 +1,10 @@
 {
  "sci": "Collocalia uropygialis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 558477,
   "name": "Collocalia uropygialis",
-  "observations": 37,
+  "observations": 42,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Satin_swiftlet",
   "common": "Satin Swiftlet"
  },
@@ -42,6 +42,14 @@
    "date": "2010-09-30"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761046710/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Oscar Thomas, some rights reserved (CC BY-NC)",
+   "obs": 413495565,
+   "place": "Arawa AROB, Papua New Guinea",
+   "date": "2026-10-30"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/329841009/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) colettesheppard, some rights reserved (CC BY-NC)",
@@ -64,20 +72,12 @@
    "obs": 2558826,
    "place": "Île des Pins",
    "date": "2015-12-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608845309/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jemaine Mulcahy, some rights reserved (CC BY-NC)",
-   "obs": 335177498,
-   "place": "Lifou, New Caledonia",
-   "date": "2026-01-14"
   }
  ],
  "wiki": {
   "title": "Satin swiftlet",
   "url": "https://en.wikipedia.org/wiki/Satin_swiftlet",
-  "revision": 1355359035,
+  "revision": 1389753405,
   "sections": [
    {
     "h": null,

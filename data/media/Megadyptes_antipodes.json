@@ -1,10 +1,10 @@
 {
  "sci": "Megadyptes antipodes",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 3831,
   "name": "Megadyptes antipodes",
-  "observations": 1305,
+  "observations": 1366,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Yellow-eyed_penguin",
   "common": "Yellow-eyed Penguin"
  },
@@ -58,26 +58,26 @@
    "date": "1984-01-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/113537806/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Oscar Thomas, some rights reserved (CC BY-NC)",
-   "obs": 69903139,
-   "place": "Enderby Island, New Zealand",
-   "date": "2021-02-08"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/551776284/{size}.jpg",
    "license": "cc-by-sa",
    "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA)",
    "obs": 305998047,
    "place": "Harington Point 9077, New Zealand",
    "date": "2017-01-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459761210/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Julia Palmer, some rights reserved (CC BY)",
+   "obs": 256429177,
+   "place": "Sandymount 9077, New Zealand",
+   "date": "2024-12-27"
   }
  ],
  "wiki": {
   "title": "Yellow-eyed penguin",
   "url": "https://en.wikipedia.org/wiki/Yellow-eyed_penguin",
-  "revision": 1378658576,
+  "revision": 1388940930,
   "sections": [
    {
     "h": null,
@@ -130,7 +130,7 @@
     "paras": [
      "The yellow-eyed penguin (M. a. antipodes) is most easily identified by the band of pale yellow feathers surrounding its eyes and encircling the back of its head. Its forehead, crown and the sides of its face are slate grey flecked with golden yellow. Its eye is yellow. The foreneck and sides of the head are light brown. The back and tail are slate blue-black. Its chest, stomach, thighs and the underside of its flippers are white in colour. Juvenile birds have a greyer head with no yellow band around their eyes.",
      "It is the largest living penguin to breed on the mainland of New Zealand and the fourth or fifth heaviest living penguin by body mass. It stands 62–79 centimetres (24–31 in) tall and weighs  3–8.5 kilograms (6.6–18.7 lb). Weight varies throughout the year, with penguins being heaviest just before moulting, during which they may lose 3–4 kilograms in weight. Males at around 5.53 kg (12.2 lb) on average are somewhat heavier than females at an average of 5.13 kg (11.3 lb).",
-     "The yellow-eyed penguin may be long lived, with some individuals reaching 20 years of age. Males are generally longer lived than females, leading to a sex ratio of 2:1 around the age of 10–12 years.",
+     "The yellow-eyed penguin may be long lived, with some individuals reaching 25 years of age. Males are generally longer lived than females, leading to a sex ratio of 2:1 around the age of 10–12 years.",
      "The yellow-eyed penguin is mostly silent. It makes a shrill bray-like call at nest and breeding sites."
     ]
    },
@@ -197,9 +197,10 @@
      "Populations of yellow-eyed penguins are threatened by multiple factors.",
      "A risk assessment published in November 2025 indicated the biggest threats to the species are malnutrition, predation, disease, other trauma/unidentifiable sources, and fishing. Sea surface temperature has also been shown to influence the survival of both adults and fledglings.",
      "The northern population is declining as a result of recurring poor breeding seasons and ongoing high adult mortality. Threats at sea include poor foraging success, and becoming caught in fisheries equipment. Chicks are often lost at sea, with only 20% projected to make it back to land for nesting, and only 5% expected to breed. The use of gillnets has been identified as a particular threat to the species.",
-     "Studies carried out during the 1980s showed that red cod is a key part of their diet, however red cod populations have since declined, and more recent investigation has found that the penguins are feeding on blue cod instead, which provide less suitable nutrition.",
+     "Studies carried out during the 1980s showed that red cod is a key part of their diet, however red cod populations have since declined, and more recent investigation has found that the penguins are feeding on blue cod instead, which provide less suitable nutrition. The diet of the penguins has changed from around 24 species in the 1990s to just two.",
      "Disease also poses a key threat to the species, which poor nutrition makes them more vulnerable to. A previously undescribed disease killed off 60% of yellow-eyed penguin chicks on the Otago Peninsula and in North Otago in 2004. The disease has been described as diphtheritic stomatitis, caused by  infection of Corynebacterium, a genus of bacteria that also causes diphtheria in humans. A similar problem has affected the Stewart Island population.",
-     "In 2023, a novel Gyrovirus was identified as the likely cause of the mysterious and fatal respiratory illness which had killed roughly a quarter of the yellow-eyed penguin chicks from the mainland during the 2021 November to December hatching season. The disease has a mortality rate of more than 90%. It was estimated in 2023 around 320 individuals died. Severe disease appears to be concentrated in the mainland population, and research suggests this may be due to their unique evolutionary history, identifying genes associated with susceptibility to disease."
+     "In 2023, a novel Gyrovirus was identified as the likely cause of the mysterious and fatal respiratory illness which had killed roughly a quarter of the yellow-eyed penguin chicks from the mainland during the 2021 November to December hatching season. The virus has a mortality rate of more than 90% and is almost instantly fatal, capable of killing the chicks within hours.",
+     "It was estimated in 2023 around 320 individuals died. Severe disease appears to be concentrated in the mainland population, and research suggests this may be due to their unique evolutionary history, identifying genes associated with susceptibility to disease."
     ]
    },
    {
@@ -207,7 +208,7 @@
     "level": 3,
     "paras": [
      "A reserve protecting more than 10% of the mainland population was established at Long Point in the Catlins in November 2007 by the Department of Conservation and the Yellow-eyed Penguin Trust. The species was granted protection under the U.S. Endangered Species Act in 2010.",
-     "Due to the extreme disease outbreak and subsequent mortality, the Dunedin Wildlife Hospital began treating chicks with disease symptoms or weight loss. In 2022, the hospital successfully incubated and hatched eggs for the first time. The following year, the hospital hand-reared 214 chicks, as it was estimated that 50 to 70% of chicks would have died without intervention."
+     "Due to the extreme disease outbreak and subsequent mortality, the Dunedin Wildlife Hospital began treating chicks with disease symptoms or weight loss. In 2022, the hospital successfully incubated and hatched eggs for the first time. The following year, the hospital hand-reared 214 chicks, as it was estimated that 50 to 70% of chicks would have died without intervention. Research is underway into finding a vaccine for the virus."
     ]
    },
    {

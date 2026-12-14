@@ -1,22 +1,14 @@
 {
  "sci": "Pelecanoides urinatrix",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4130,
   "name": "Pelecanoides urinatrix",
-  "observations": 655,
+  "observations": 711,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Common_diving_petrel",
   "common": "Common Diving Petrel"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/392190132/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Caiden, some rights reserved (CC BY-NC)",
-   "obs": 221460559,
-   "place": "Southland, New Zealand",
-   "date": "2024-01-21"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338692271/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 192875630,
    "place": "Auckland, New Zealand",
    "date": "2023-11-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/392190132/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Caiden, some rights reserved (CC BY-NC)",
+   "obs": 221460559,
+   "place": "Southland, New Zealand",
+   "date": "2024-01-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/487330194/{size}.jpg",
@@ -50,20 +50,20 @@
    "date": "2023-09-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/143781528/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Krystal, some rights reserved (CC BY)",
-   "obs": 87230079,
-   "place": "Bay of Plenty, New Zealand",
-   "date": "2021-07-15"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112660395/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Noah Fenwick, some rights reserved (CC BY-NC)",
    "obs": 69436058,
    "place": "Southland, New Zealand",
    "date": "2021-02-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/143781528/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Krystal, some rights reserved (CC BY)",
+   "obs": 87230079,
+   "place": "Bay of Plenty, New Zealand",
+   "date": "2021-07-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/200704007/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Common diving petrel",
   "url": "https://en.wikipedia.org/wiki/Common_diving_petrel",
-  "revision": 1356825104,
+  "revision": 1389197347,
   "sections": [
    {
     "h": null,
@@ -90,7 +90,7 @@
     "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "The common diving petrel was formally described in 1777 by the German naturalist Johann Reinhold Forster. He placed it with the other petrels in the genus Procellaria and coined the binomial name Procellaria tridactyla. Gmelin based his description on the \"diving petrel\" that had been described in 1785 by the English ornithologist John Latham in the second volume of his A General Synopsis of Birds. Latham reported that they were found in great numbers in Queen Charlotte Sound at the northern end of South Island, New Zealand. The common diving petrel is now one of four petrels placed in the genus Pelecanoides that was introduced in 1799 by the French naturalist Bernard Germain de Lacépède. The genus name, Pelecanoides, means \"Pelican-resembling\", which was assigned to the diving petrels on account of their expandable throat pouches that they use to carry food. Its specific name, urinatrix, is derived from the Latin term, urinator, which means \"diver\". Its subspecies' names include chathamensis, referring to the Chatham Islands, exsul, meaning \"isolated\" or \"remote\", dacunhae, referring to the Tristan da Cunha Islands, berard, honoring French navigator Auguste Bérard, and coppingeri, which honors Royal Navy surgeon and naturalist Richard William Coppinger.",
+     "The common diving petrel was formally described in 1789 by the German naturalist Johann Friedrich Gmelin. He placed it with the other petrels in the genus Procellaria and coined the binomial name Procellaria urinatrix. Gmelin based his description on the \"diving petrel\" that had been described in 1785 by the English ornithologist John Latham in the second volume of his A General Synopsis of Birds. Latham reported that they were found in great numbers in Queen Charlotte Sound at the northern end of South Island, New Zealand. The common diving petrel is now one of four petrels placed in the genus Pelecanoides that was introduced in 1799 by the French naturalist Bernard Germain de Lacépède. The genus name, Pelecanoides, means \"Pelican-resembling\", which was assigned to the diving petrels on account of their expandable throat pouches that they use to carry food. Its specific name, urinatrix, is derived from the Latin term, urinator, which means \"diver\". Its subspecies' names include chathamensis, referring to the Chatham Islands, exsul, meaning \"isolated\" or \"remote\", dacunhae, referring to the Tristan da Cunha Islands, berard, honoring French navigator Auguste Bérard, and coppingeri, which honors Royal Navy surgeon and naturalist Richard William Coppinger.",
      "There are six subspecies (also listed above), which vary in body measurements, particularly bill size:",
      "P. u. urinatrix (J. F. Gmelin, 1789): Australia, Tasmania and North Island, New Zealand.",
      "P. u. chathamensis (Murphy & Harper, 1916): Stewart, Snares, and Chatham Islands of New Zealand.",

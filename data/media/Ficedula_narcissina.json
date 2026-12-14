@@ -1,14 +1,22 @@
 {
  "sci": "Ficedula narcissina",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 13128,
   "name": "Ficedula narcissina",
-  "observations": 3740,
+  "observations": 3879,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Narcissus_flycatcher",
   "common": "Narcissus Flycatcher"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767002378/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) asioflammeus, some rights reserved (CC BY-NC)",
+   "obs": 416470605,
+   "place": "台灣桃園市大園區",
+   "date": "2026-10-28"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/645002575/{size}.jpg",
    "license": "cc-by-nc",
@@ -16,6 +24,14 @@
    "obs": 353510423,
    "place": "日本、神奈川県相模原市緑区",
    "date": "2026-04-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/759815519/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) cgllen, some rights reserved (CC BY-NC)",
+   "obs": 412887744,
+   "place": "中央公園, 宜蘭市, 宜蘭縣, TW",
+   "date": "2026-11-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/201091629/{size}.jpeg",
@@ -43,35 +59,19 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/175461055/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Lawrence Hylton, some rights reserved (CC BY)",
+   "license": "cc-by-nc",
+   "attribution": "(c) Lawrence Hylton, some rights reserved (CC BY-NC)",
    "obs": 104683150,
    "place": null,
    "date": "2020-04-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/263253360/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) akw123, some rights reserved (CC BY-NC)",
-   "obs": 152491830,
-   "place": null,
-   "date": "2023-03-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/677029753/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Paul Ha, some rights reserved (CC BY-NC)",
-   "obs": 370592970,
-   "place": "대한민국 전북특별자치도 군산시 옥도면",
-   "date": "2026-05-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/630431584/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) KragiKuak, some rights reserved (CC BY-NC)",
-   "obs": 345893869,
-   "place": "香港采石山",
-   "date": "2026-03-29"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/758378031/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 412190700,
+   "place": "Shanghai, Shanghai, China",
+   "date": "2026-11-01"
   }
  ],
  "wiki": {

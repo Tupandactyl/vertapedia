@@ -1,10 +1,10 @@
 {
  "sci": "Pterocles quadricinctus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 117090,
   "name": "Pterocles quadricinctus",
-  "observations": 192,
+  "observations": 202,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Four-banded_sandgrouse",
   "common": "Four-banded Sandgrouse"
  },
@@ -42,14 +42,6 @@
    "date": "2021-11-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593352431/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) lucapassalacqua, some rights reserved (CC BY-NC)",
-   "obs": 327508283,
-   "place": "Fulladu West, Gambia",
-   "date": "2025-11-04"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/399764121/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Luke Smith, some rights reserved (CC BY-NC)",
@@ -66,18 +58,26 @@
    "date": "2023-02-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469508967/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593352431/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Franco Colnago, some rights reserved (CC BY-NC)",
-   "obs": 261348779,
-   "place": "Upper Fuladu West, Gambia",
-   "date": "2025-01-03"
+   "attribution": "(c) lucapassalacqua, some rights reserved (CC BY-NC)",
+   "obs": 327508283,
+   "place": "Fulladu West, Gambia",
+   "date": "2025-11-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/256603056/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) ONG OeBenin, some rights reserved (CC BY-NC)",
+   "obs": 148955743,
+   "place": "Tanguiéta, Benin",
+   "date": "2018-04-10"
   }
  ],
  "wiki": {
   "title": "Four-banded sandgrouse",
   "url": "https://en.wikipedia.org/wiki/Four-banded_sandgrouse",
-  "revision": 1351772731,
+  "revision": 1385827041,
   "sections": [
    {
     "h": null,

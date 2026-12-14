@@ -1,10 +1,10 @@
 {
  "sci": "Leucosarcia melanoleuca",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 3677,
   "name": "Leucosarcia melanoleuca",
-  "observations": 2896,
+  "observations": 3133,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Wonga_pigeon",
   "common": "Wonga Pigeon"
  },
@@ -26,6 +26,14 @@
    "date": "2022-07-09"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613544729/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sharon Pearson, some rights reserved (CC BY-NC)",
+   "obs": 337497940,
+   "place": "Mystery Bay NSW 2546, Australia",
+   "date": "2026-02-06"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/426622983/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Grace Bryant, some rights reserved (CC BY-NC)",
@@ -40,14 +48,6 @@
    "obs": 232784792,
    "place": "Victoria, AU",
    "date": "2024-07-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613544729/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Sharon Pearson, some rights reserved (CC BY-NC)",
-   "obs": 337497940,
-   "place": "Mystery Bay NSW 2546, Australia",
-   "date": "2026-02-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/438864445/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Wonga pigeon",
   "url": "https://en.wikipedia.org/wiki/Wonga_pigeon",
-  "revision": 1358078096,
+  "revision": 1389582717,
   "sections": [
    {
     "h": null,

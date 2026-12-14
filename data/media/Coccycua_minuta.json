@@ -1,10 +1,10 @@
 {
  "sci": "Coccycua minuta",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 72740,
   "name": "Coccycua minuta",
-  "observations": 572,
+  "observations": 591,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Little_cuckoo",
   "common": "Little Cuckoo"
  },
@@ -16,6 +16,14 @@
    "obs": 23182056,
    "place": "Meerzorg, SR-CM, SR",
    "date": "2019-04-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/144842243/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Paul Donahue, some rights reserved (CC BY-NC)",
+   "obs": 87824884,
+   "place": "Corixo Negro, Parque Estadual Encontro das Aguas, State of Mato Grosso, Brazil",
+   "date": "2017-08-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253782055/{size}.jpeg",
@@ -34,30 +42,6 @@
    "date": "2022-06-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/535411873/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) dushenkov, some rights reserved (CC BY-NC)",
-   "obs": 297300047,
-   "place": "Napo Wildlife Center",
-   "date": "2025-06-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/492406780/{size}.jpg",
-   "license": "cc-by-nd",
-   "attribution": "(c) Judd Nathan, some rights reserved (CC BY-ND)",
-   "obs": 273835114,
-   "place": "Elías Escobar, Ecuador",
-   "date": "2025-04-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341497823/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Pat, some rights reserved (CC BY-NC)",
-   "obs": 194299428,
-   "place": "Pedro Vicente Maldonado, Ecuador",
-   "date": "2023-12-01"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/615275226/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) lina marcela restrepo, some rights reserved (CC BY-NC)",
@@ -66,12 +50,28 @@
    "date": "2026-02-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/144842243/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609439387/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Paul Donahue, some rights reserved (CC BY-NC)",
-   "obs": 87824884,
-   "place": "Corixo Negro, Parque Estadual Encontro das Aguas, State of Mato Grosso, Brazil",
-   "date": "2017-08-22"
+   "attribution": "(c) paul10011993, some rights reserved (CC BY-NC)",
+   "obs": 335471599,
+   "place": "Weg naar Zee, Paramaribo, Paramaribo, SR",
+   "date": "2026-01-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/535411873/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) dushenkov, some rights reserved (CC BY-NC)",
+   "obs": 297300047,
+   "place": "Napo Wildlife Center",
+   "date": "2025-06-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/586488298/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ruben D. Layme, some rights reserved (CC BY-NC)",
+   "obs": 324072563,
+   "place": "Vaca Diez, Bolivia",
+   "date": "2025-10-26"
   }
  ],
  "wiki": {
@@ -108,35 +108,35 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27065467/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) guyincognito, some rights reserved (CC BY-NC), uploaded by guyincognito",
+   "attribution": "(c) guyincognito, certains droits réservés (CC BY-NC), publiées par guyincognito",
    "photo": 27065467,
    "pos": 0
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/35926681/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools",
+   "attribution": "(c) Paul Cools, certains droits réservés (CC BY-NC), publiées par Paul Cools",
    "photo": 35926681,
    "pos": 1
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6327/{size}.jpg",
    "license": "cc-by-nc-sa",
-   "attribution": "(c) Jerry Oldenettel, some rights reserved (CC BY-NC-SA)",
+   "attribution": "(c) Jerry Oldenettel, certains droits réservés (CC BY-NC-SA)",
    "photo": 6327,
    "pos": 2
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/17512/{size}.jpg",
    "license": "cc-by-nc-sa",
-   "attribution": "(c) Jerry Oldenettel, some rights reserved (CC BY-NC-SA)",
+   "attribution": "(c) Jerry Oldenettel, certains droits réservés (CC BY-NC-SA)",
    "photo": 17512,
    "pos": 3
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253782055/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Anderson Sandro, some rights reserved (CC BY-NC), uploaded by Anderson Sandro",
+   "attribution": "(c) Anderson Sandro, certains droits réservés (CC BY-NC), publiées par Anderson Sandro",
    "photo": 253782055,
    "pos": 6
   }

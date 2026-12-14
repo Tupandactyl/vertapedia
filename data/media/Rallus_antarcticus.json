@@ -1,10 +1,10 @@
 {
  "sci": "Rallus antarcticus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 216,
   "name": "Rallus antarcticus",
-  "observations": 10,
+  "observations": 13,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Austral_rail",
   "common": "Austral Rail"
  },
@@ -42,6 +42,14 @@
    "date": "2018-11-13"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/749113070/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Mario Galileo Anton Enríquez, some rights reserved (CC BY-NC)",
+   "obs": 407623254,
+   "place": "Lago Buenos Aires, AR-SC, AR",
+   "date": "2026-10-06"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/71244187/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Francisco González Táboas, some rights reserved (CC BY-NC)",
@@ -53,7 +61,7 @@
  "wiki": {
   "title": "Austral rail",
   "url": "https://en.wikipedia.org/wiki/Austral_rail",
-  "revision": 1314122403,
+  "revision": 1379904155,
   "sections": [
    {
     "h": null,

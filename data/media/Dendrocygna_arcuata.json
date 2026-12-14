@@ -1,10 +1,10 @@
 {
  "sci": "Dendrocygna arcuata",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 6896,
   "name": "Dendrocygna arcuata",
-  "observations": 2005,
+  "observations": 2159,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Wandering_whistling_duck",
   "common": "Wandering Whistling-Duck"
  },
@@ -26,12 +26,20 @@
    "date": "2019-02-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/150870146/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/763484504/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Donna Schakelaar, some rights reserved (CC BY-NC)",
-   "obs": 91229298,
-   "place": "Kakadu NT 0822, Australia",
-   "date": "2021-08-03"
+   "attribution": "(c) Richard Ropero Cahilig, some rights reserved (CC BY-NC)",
+   "obs": 414707741,
+   "place": "Lawa-an, New Washington, Aklan, Philippines",
+   "date": "2026-02-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/771366273/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 418650023,
+   "place": "Townsville QLD, Australia",
+   "date": "2026-12-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/488167675/{size}.jpeg",
@@ -42,12 +50,12 @@
    "date": "2025-02-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64082806/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/150870146/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) gillbsydney, some rights reserved (CC BY-NC)",
-   "obs": 40346292,
-   "place": "Ingham QLD 4850, Australia",
-   "date": "2019-09-21"
+   "attribution": "(c) Donna Schakelaar, some rights reserved (CC BY-NC)",
+   "obs": 91229298,
+   "place": "Kakadu NT 0822, Australia",
+   "date": "2021-08-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/150192037/{size}.jpeg",
@@ -58,26 +66,18 @@
    "date": "2020-08-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/637603858/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64082806/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Paleoraptor_, some rights reserved (CC BY-NC)",
-   "obs": 349517433,
-   "place": "Indonesia",
-   "date": "2026-04-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/376452548/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Gary Leavens, some rights reserved (CC BY-NC-SA)",
-   "obs": 213021778,
-   "place": "Four Mile Beach, Queensland, Australia",
-   "date": "2017-07-29"
+   "attribution": "(c) gillbsydney, some rights reserved (CC BY-NC)",
+   "obs": 40346292,
+   "place": "Ingham QLD 4850, Australia",
+   "date": "2019-09-21"
   }
  ],
  "wiki": {
   "title": "Wandering whistling duck",
   "url": "https://en.wikipedia.org/wiki/Wandering_whistling_duck",
-  "revision": 1361673594,
+  "revision": 1379852492,
   "sections": [
    {
     "h": null,
@@ -125,45 +125,45 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251408973/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Forest Botial-Jarvis, some rights reserved (CC BY), uploaded by Forest Botial-Jarvis",
+   "photo": 251408973,
+   "pos": 1
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/25925/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Marj Kibby, some rights reserved (CC BY-NC)",
    "photo": 25925,
-   "pos": 2
+   "pos": 3
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/25926/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Marj Kibby, some rights reserved (CC BY-NC)",
    "photo": 25926,
-   "pos": 3
+   "pos": 4
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/320515785/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Dixon Lau, some rights reserved (CC BY-NC), uploaded by Dixon Lau",
    "photo": 320515785,
-   "pos": 4
+   "pos": 5
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/213604588/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Peter Rowland, some rights reserved (CC BY-NC), uploaded by Peter Rowland",
    "photo": 213604588,
-   "pos": 5
+   "pos": 6
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/529035252/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) David White, some rights reserved (CC BY-NC), uploaded by David White",
    "photo": 529035252,
-   "pos": 6
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61942681/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) sdoug7405, some rights reserved (CC BY-NC)",
-   "photo": 61942681,
    "pos": 7
   }
  ]

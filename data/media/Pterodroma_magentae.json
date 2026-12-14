@@ -1,6 +1,6 @@
 {
  "sci": "Pterodroma magentae",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4053,
   "name": "Pterodroma magentae",
@@ -9,6 +9,14 @@
   "common": "Magenta Petrel"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/385097482/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 217667997,
+   "place": "Waitangi, NZ-CI, NZ",
+   "date": "2011-10-24"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1251791/{size}.",
    "license": "cc-by",
@@ -32,14 +40,6 @@
    "obs": 331598332,
    "place": null,
    "date": "2025-12-15"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/385097482/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 217667997,
-   "place": "Waitangi, NZ-CI, NZ",
-   "date": "2011-10-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/622784441/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Magenta petrel",
   "url": "https://en.wikipedia.org/wiki/Magenta_petrel",
-  "revision": 1314817888,
+  "revision": 1387691326,
   "sections": [
    {
     "h": null,

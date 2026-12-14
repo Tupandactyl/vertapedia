@@ -1,22 +1,14 @@
 {
  "sci": "Spheniscus mendiculus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 3815,
   "name": "Spheniscus mendiculus",
-  "observations": 2365,
+  "observations": 2499,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Galapagos_penguin",
   "common": "Galápagos Penguin"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351069990/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Serge Arias, some rights reserved (CC BY-NC-SA)",
-   "obs": 199108091,
-   "place": "Bahía Sullivan, Santiago, Galapagos, EC",
-   "date": "2023-10-08"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/236392867/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 138320221,
    "place": "Pacific Ocean, Isabela, Galapagos, EC",
    "date": "2022-08-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351069990/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Serge Arias, some rights reserved (CC BY-NC-SA)",
+   "obs": 199108091,
+   "place": "Bahía Sullivan, Santiago, Galapagos, EC",
+   "date": "2023-10-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/118349448/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Galapagos penguin",
   "url": "https://en.wikipedia.org/wiki/Galapagos_penguin",
-  "revision": 1370403374,
+  "revision": 1388727121,
   "sections": [
    {
     "h": null,
@@ -97,14 +97,14 @@
     "h": "History",
     "level": 2,
     "paras": [
-     "Many years ago, the Humboldt Current is believed to have brought the penguins from mainland South America to the Galápagos Islands, where they have evolved in isolation into a separate species. Islands such as Isabela Island contained cold and nutrient-rich waters that provided abundant food, ensuring the survival and reproduction of penguins. Over millions of years, the penguins underwent adaptations, developing unique features that enabled their existence and allowed them to thrive under such an ecological niche. Today, the Galápagos penguins are among the smallest penguin species."
+     "The Galápagos penguin is believed to have originated from ancestral banded penguins 1.8 million years ago that dispersed from mainland South America to the Galápagos Islands via the Humboldt current. Geographic isolation within the archipelago allowed the population to evolve into a distinct species. Islands such as Isabela Island contained cold and nutrient-rich waters that provided abundant food, ensuring survival and reproduction of the penguins. The cool waters of the Humboldt Current and Cromwell Current continue to provide the nutrients that support the marine food web Galápagos penguins depend on. Over time, the species developed behavioral and physical adaptations that allow it to survive in a tropical environment, including specialized thermoregulation strategies and a strong dependence on cool ocean currents. Today, the Galápagos penguins are among the smallest penguins species."
     ]
    },
    {
     "h": "Distribution",
     "level": 2,
     "paras": [
-     "Ninety percent of Galápagos penguins live on Fernandina Island and the west coast of Isabela Island, in the western part of the archipelago, but small populations also occur on Santiago, Bartolomé, northern Santa Cruz, and Floreana. The northern tip of Isabela crosses the equator, meaning that some Galápagos penguins live in the Northern Hemisphere, the only penguins to do so."
+     "Approximately 95% of the Galapagos penguin population occurs on Fernandina Island and the western coast of Isabela Island, in the western part of the Galapagos archipelago. These islands are influenced by the Cromwell Current, which brings cold, nutrient-rich water to the surface and supports the marine food web on which the penguins depend. The remaining population is distributed among smaller breeding sites elsewhere in the archipelago. The species' distribution is closely associated with the availability of suitable coastal habitat and food, both of which can vary with oceanographic conditions."
     ]
    },
    {

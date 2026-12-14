@@ -1,14 +1,22 @@
 {
  "sci": "Aythya novaeseelandiae",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 7058,
   "name": "Aythya novaeseelandiae",
-  "observations": 5556,
+  "observations": 5907,
   "wikipedia_url": "http://en.wikipedia.org/wiki/New_Zealand_scaup",
   "common": "New Zealand Scaup"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/743480615/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) dawdling, some rights reserved (CC BY-NC)",
+   "obs": 404823440,
+   "place": "Bridge of Remembrance, Christchurch Central City, Christchurch, New Zealand",
+   "date": "2026-09-30"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/441173064/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,12 +34,12 @@
    "date": "2026-07-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/743480615/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772069098/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) dawdling, some rights reserved (CC BY-NC)",
-   "obs": 404823440,
-   "place": "Bridge of Remembrance, Christchurch Central City, Christchurch, New Zealand",
-   "date": "2026-09-30"
+   "attribution": "(c) Rick Barricklow, some rights reserved (CC BY-NC)",
+   "obs": 418998096,
+   "place": "Queenstown-Lakes District, Otago Region, New Zealand",
+   "date": "2026-11-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/441173029/{size}.jpg",
@@ -64,14 +72,6 @@
    "obs": 334140646,
    "place": "Leeston, Canterbury, NZ",
    "date": "2026-01-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67390167/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ian Simpson, some rights reserved (CC BY-NC)",
-   "obs": 42441493,
-   "place": "Lake Tarawera, New Zealand",
-   "date": "2020-03-25"
   }
  ],
  "wiki": {

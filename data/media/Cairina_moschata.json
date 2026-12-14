@@ -1,22 +1,14 @@
 {
  "sci": "Cairina moschata",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 7120,
   "name": "Cairina moschata",
-  "observations": 100433,
+  "observations": 104229,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Muscovy_duck",
   "common": "Muscovy Duck"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9455880/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) davy, some rights reserved (CC BY-NC)",
-   "obs": 7305938,
-   "place": "Yucatán, MX",
-   "date": "2017-07-16"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/419868006/{size}.jpeg",
    "license": "cc-by-nc",
@@ -26,20 +18,28 @@
    "date": "2024-07-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/39068614/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Oliver Komar, some rights reserved (CC BY-NC)",
-   "obs": 25237726,
-   "place": "Zamorano University, San Antonio de Oriente, Honduras",
-   "date": "2019-05-12"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64729548/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) lonnyholmes, some rights reserved (CC BY-NC)",
    "obs": 40830946,
    "place": "Las Vegas, NV, USA",
    "date": "2020-03-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9455880/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) davy, some rights reserved (CC BY-NC)",
+   "obs": 7305938,
+   "place": "Yucatán, MX",
+   "date": "2017-07-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/39068614/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Oliver Komar, some rights reserved (CC BY-NC)",
+   "obs": 25237726,
+   "place": "Zamorano University, San Antonio de Oriente, Honduras",
+   "date": "2019-05-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/332958949/{size}.jpeg",
@@ -58,26 +58,26 @@
    "date": "2022-05-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31569747/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Arthur Windsor, some rights reserved (CC BY-NC)",
-   "obs": 20446535,
-   "place": "My Backyard, Greenacres, FL, USA",
-   "date": "2018-11-05"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/22966936/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Eridan Xharahi, some rights reserved (CC BY)",
    "obs": 15334402,
    "place": "fort lauderdale",
    "date": "2018-08-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31569747/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Arthur Windsor, some rights reserved (CC BY-NC)",
+   "obs": 20446535,
+   "place": "My Backyard, Greenacres, FL, USA",
+   "date": "2018-11-05"
   }
  ],
  "wiki": {
   "title": "Muscovy duck",
   "url": "https://en.wikipedia.org/wiki/Muscovy_duck",
-  "revision": 1376327856,
+  "revision": 1390117810,
   "sections": [
    {
     "h": null,
@@ -92,7 +92,7 @@
     "paras": [
      "It is a large duck, with the males significantly larger than the females. The males are 76–84 cm (30–33 in) long and weigh up to 3–4 kg (6.6–8.8 lb); females are 71–76 cm (28–30 in) long and 1.25 kg (2.8 lb) weight, roughly half the weight of the males. The wingspan is from 137 to 152 cm (54 to 60 in). The plumage is predominantly black, with large white patches on the wing; the back and wing feathers being iridescent and glossy in males, while the females are more drab. Muscovy ducks have long claws on their feet and a wide, flat tail.",
      "On the head, the male has a short crest on the nape. The bill is black with a speckling of pale pink. A blackish or dark red knob can be seen at the bill base, which is similar in colour to the bare skin of the face. The eyes are yellowish-brown. The legs and webbed feet are blackish. The female is similar in plumage, but smaller, with a feathered face and lacking the prominent knob. The juvenile is duller overall, with little or no white on the wing.",
-     "The drake has a low breathy call, and the hen a quiet trilling coo.",
+     "The drake (male duck) has a low breathy call, and the hen a quiet trilling coo.",
      "The Domestic Muscovy duck is commonly known in Spanish as the pato criollo. They have been bred since pre-Columbian times by Native Americans and are heavier and less able to fly long distances than wild birds. Their plumage is also more variable, often with extensive white. Although the Muscovy duck is a tropical bird, it adapts well to cooler climates, thriving in weather as cold as −12 °C (10 °F) and able to survive even colder conditions. In general, Barbary duck is the term used for C. moschata in a culinary context."
     ]
    },
@@ -162,7 +162,7 @@
     "h": "Ecology",
     "level": 2,
     "paras": [
-     "This non-migratory species normally inhabits forested swamps, lakes, streams and nearby grassland and farm crops, and often roosts in trees at night. The diet consists of plant material (such as the roots, stems, leaves, and seeds of aquatic plants and grasses, as well as terrestrial plants, including agricultural crops) obtained by grazing or dabbling in shallow water, and small fish, amphibians, reptiles, crustaceans, spiders, insects, millipedes, and worms. It is an aggressive duck; males often fight over food, territory or mates. The females fight with each other less often. Some adults will peck at the ducklings if they are eating at the same food source.",
+     "This non-migratory species normally inhabits forested swamps, lakes, streams and nearby grassland and farm crops, and often roosts in trees at night. The diet consists of plant material (such as the roots, stems, leaves, and seeds of aquatic plants and grasses, as well as terrestrial plants, including agricultural crops) obtained by grazing or dabbling in shallow water, and small fish, amphibians, reptiles, crustaceans, spiders, insects, millipedes, and worms.",
      "The Muscovy duck has benefited from nest boxes in Mexico, but it is somewhat uncommon in much of the eastern part of its range due to excessive hunting. It is not considered a globally threatened species by the IUCN, however, as it is widely distributed."
     ]
    },

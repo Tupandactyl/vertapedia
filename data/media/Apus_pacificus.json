@@ -1,14 +1,22 @@
 {
  "sci": "Apus pacificus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 202491,
   "name": "Apus pacificus",
-  "observations": 2916,
+  "observations": 2983,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Pacific_swift",
   "common": "Pacific Swift"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/760377531/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Harry LeGrand, some rights reserved (CC BY-NC)",
+   "obs": 413164779,
+   "place": "Dare County, NC, USA",
+   "date": "2026-11-04"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/337788022/{size}.jpg",
    "license": "cc0",
@@ -26,28 +34,12 @@
    "date": "2020-07-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/619694235/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) emilybeckmann, some rights reserved (CC BY-NC)",
-   "obs": 340521772,
-   "place": "The Grove Way, Salisbury East, SA, AU",
-   "date": "2026-02-28"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/75856627/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Kym Nicolson, some rights reserved (CC BY)",
    "obs": 47818779,
    "place": "Tolderol SA 5256, Australia",
    "date": "2019-04-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/417509200/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Валерия Ковалева, some rights reserved (CC BY)",
-   "obs": 234815350,
-   "place": "Камчатский край, Россия, 683012",
-   "date": "2024-08-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/726797649/{size}.jpg",
@@ -58,12 +50,20 @@
    "date": "2026-08-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/413014337/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/619694235/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) budneva, some rights reserved (CC BY-NC)",
-   "obs": 232471116,
-   "place": "Правобережный округ, Иркутск, Иркутская обл., Россия",
-   "date": "2024-07-29"
+   "attribution": "(c) emilybeckmann, some rights reserved (CC BY-NC)",
+   "obs": 340521772,
+   "place": "The Grove Way, Salisbury East, SA, AU",
+   "date": "2026-02-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/417509200/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Валерия Ковалева, some rights reserved (CC BY)",
+   "obs": 234815350,
+   "place": "Камчатский край, Россия, 683012",
+   "date": "2024-08-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/508232138/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Pacific swift",
   "url": "https://en.wikipedia.org/wiki/Pacific_swift",
-  "revision": 1354820325,
+  "revision": 1380541737,
   "sections": [
    {
     "h": null,
@@ -92,7 +92,6 @@
     "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "The swifts form the bird family Apodidae, which is divided into several genera. The Pacific swift is in the Old World genus Apus, which is characterised by dark, glossy plumage, a forked tail and sharply pointed wings. Until recently, the Pacific swift was considered to have five subspecies, but three have now been elevated to full species status as part of a \"fork-tailed swift\" superspecies. The proposed name of the superspecies was formerly a synonym for the Pacific swift.",
      "A 2011 study proposed the following treatment. The long-tailed birds from the Tibetan Plateau with a narrow white throat patch are separated as Salim Ali's swift, A. salimali, the small swifts with narrow white rumps from the Himalayas of India, Nepal and Bhutan become Blyth's swift, A. leuconyx, and the population that breeds in limestone caves in northern Southeast Asia, characterised by a green iridescence and shallow tail fork, is split as Cook's swift, A. cooki. The remaining subspecies are the nominate A. p. pacificus and the southern race A. p. kanoi (formerly known as kurodae). This arrangement has been accepted by the International Ornithological Committee (IOC), but not the International Union for Conservation of Nature. A 2012 paper showed that cooki is closely related to the dark-rumped swift, A. acuticauda, which should therefore be included in the pacificus clade, but made no further taxonomic recommendations.",
      "This swift was first described by John Latham in 1801 as Hirundo pacifica.",
      "Scopoli separated the swifts from the swallows as the genus Apus in 1777. Apus, like Apodidae, is derived from the Greek απους, apous, meaning \"without feet\", a reference to the small, weak legs of these most aerial of birds, and pacificus refers to the Pacific Ocean."

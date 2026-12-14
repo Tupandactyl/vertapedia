@@ -1,10 +1,10 @@
 {
  "sci": "Mycteria leucocephala",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4743,
   "name": "Mycteria leucocephala",
-  "observations": 10382,
+  "observations": 10966,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Painted_stork",
   "common": "Painted Stork"
  },
@@ -16,6 +16,14 @@
    "obs": 338992287,
    "place": "Shreenagar Rural, Rajasthan, India",
    "date": "2025-11-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772240594/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Vinay Herle G, some rights reserved (CC BY-NC)",
+   "obs": 419078808,
+   "place": "Madhure Kere, Karnataka 561203",
+   "date": "2026-11-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/182962489/{size}.jpeg",
@@ -40,14 +48,6 @@
    "obs": 277298585,
    "place": "Singapore, SG, SG",
    "date": "2025-05-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/332352956/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) pelagicgraf, some rights reserved (CC BY-NC)",
-   "obs": 189683488,
-   "place": "Sultanpur, Gurugram, Haryana, Indien",
-   "date": "2023-10-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/181405080/{size}.jpeg",
@@ -77,13 +77,13 @@
  "wiki": {
   "title": "Painted stork",
   "url": "https://en.wikipedia.org/wiki/Painted_stork",
-  "revision": 1368886770,
+  "revision": 1388541202,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The painted stork (Mycteria leucocephala) is a large wader  in the stork family. It is found in the wetlands of the plains of tropical Asia south of the Himalayas in the Indian subcontinent and extending into Southeast Asia. Their distinctive pink tertial feathers of the adults give them their name. They forage in flocks in shallow waters along rivers or lakes. They immerse their half open beaks in water and sweep them from side to side and snap up their prey of small fish that are sensed by touch. As they wade along they also stir the water with their feet to flush hiding fish. They nest colonially in trees, often along with other waterbirds. The only sounds they produce are weak moans or bill clattering at the nest. They are not migratory and only make short-distance movements in some parts of their range in response to changes in weather or food availability or for breeding. Like other storks, they are often seen soaring on thermals."
+     "The painted stork (Mycteria leucocephala) is a large wader  in the stork family. It is found in the wetlands of the plains of tropical Asia south of the Himalayas in the Indian subcontinent and extending into Southeast Asia. The distinctive pink tertial feathers of the adults give them their name. They forage in flocks in shallow waters along rivers or lakes. They immerse their half open beaks in water and sweep them from side to side and snap up their prey of small fish that are sensed by touch. As they wade along they also stir the water with their feet to flush hiding fish. They nest colonially in trees, often along with other waterbirds. The only sounds they produce are weak moans or bill clattering at the nest. They are not long-distance migrants and only make short-distance movements in some parts of their range in response to changes in weather or food availability or for breeding. Like other storks, they are often seen soaring on thermals."
     ]
    },
    {
@@ -107,7 +107,7 @@
     "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "The painted stork is widely distributed over the plains of Asia. They are found south of the Himalayan ranges and are bounded on the west by the Indus River system where they are rare and extend eastwards into Southeast Asia. They are absent from very dry or desert regions, dense forests and the higher hill regions. They are rare in most of Kerala and the species appears to have expanded into that region only in the 1990s. They prefer freshwater wetlands in all seasons, but also use irrigation canals and crop fields, particularly flooded rice fields during the monsoon. They are resident in most regions but make seasonal movements. Young birds may disperse far from their breeding sites as demonstrated by a juvenile ringed at a nest in Keoladeo National Park that was recovered 800 kilometres away at Chilka in eastern India. Breeding is always on large trees, usually in areas where nesting trees are secured over long periods of time, including in wetland reserves, along community-managed village ponds and lakes, inside villages when protection is also afforded to nesting birds like in Kokrebellur, protected tree patches in urban locations such as zoos, and on islands in urban wetlands."
+     "The painted stork is widely distributed over the plains of Asia. They are found south of the Himalayan ranges and are bounded on the west by the Indus River system where they are rare and extend eastwards into Southeast Asia. They are absent from very dry or desert regions, dense forests and the higher hill regions. They are rare in most of Kerala and the species appears to have expanded into that region only in the 1990s. They prefer freshwater wetlands in all seasons, but also use irrigation canals and crop fields, particularly flooded rice fields during the monsoon and fallow fields during the summer. They are resident in most regions but make seasonal movements. Young birds may disperse far from their breeding sites as demonstrated by a juvenile ringed at a nest in Keoladeo National Park that was recovered 800 kilometres away at Chilka in eastern India. Breeding is always on large trees, usually in areas where nesting trees are secured over long periods of time, including in wetland reserves, along community-managed village ponds and lakes, inside villages when protection is also afforded to nesting birds like in Kokrebellur, protected tree patches in urban locations such as zoos, and on islands in urban wetlands."
     ]
    },
    {

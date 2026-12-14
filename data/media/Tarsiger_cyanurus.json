@@ -1,14 +1,22 @@
 {
  "sci": "Tarsiger cyanurus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 210941,
   "name": "Tarsiger cyanurus",
-  "observations": 6302,
+  "observations": 6719,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Red-flanked_bluetail",
   "common": "Red-flanked Bluetail"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766293183/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Matt Felperin, some rights reserved (CC BY)",
+   "obs": 415702640,
+   "place": "Great Falls Park, McLean, VA, US",
+   "date": "2026-11-19"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458898007/{size}.jpeg",
    "license": "cc-by-nc",
@@ -24,6 +32,14 @@
    "obs": 72419119,
    "place": "New Westminster, BC, Canada",
    "date": "2013-03-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/529212643/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) anna_efimova, some rights reserved (CC BY-NC)",
+   "obs": 294042652,
+   "place": "Вохомский р-н, Костромская обл., Россия",
+   "date": "2021-07-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342748075/{size}.jpg",
@@ -56,28 +72,12 @@
    "obs": 193246659,
    "place": "Crestwood Village, Manchester Township, NJ 08759, USA",
    "date": "2023-12-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/331679055/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Михаил Голомысов, some rights reserved (CC BY)",
-   "obs": 189350884,
-   "place": "Юго-Западный административный округ, Москва, Россия",
-   "date": "2023-10-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/321901985/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Юрий Янкевич, some rights reserved (CC BY-NC)",
-   "obs": 184413607,
-   "place": "Лоухский р-н, Респ. Карелия, Россия",
-   "date": "2017-08-19"
   }
  ],
  "wiki": {
   "title": "Red-flanked bluetail",
   "url": "https://en.wikipedia.org/wiki/Red-flanked_bluetail",
-  "revision": 1362922850,
+  "revision": 1387752583,
   "sections": [
    {
     "h": null,
@@ -107,7 +107,7 @@
     "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "The red-flanked bluetail breeds in mixed coniferous forests with undergrowth in northeastern Europe, from northern Sweden east across Siberia to Kamchatka and south to Japan. It winters mainly in southeastern Asia, in the Indian subcontinent, the Himalayas, Taiwan, and northern Indochina. The breeding range is slowly expanding westwards through Finland (where up to 500 pairs now breed), and it is a rare but increasing vagrant to Western Europe, mainly to Great Britain. There have also been a few records in North America, mostly in western Alaska as well as one on San Clemente Island off the southern California coast and one overwintering on the Central California coast in Santa Cruz, California, in 2023. One was also spotted in New Jersey in December 2023."
+     "The red-flanked bluetail breeds in mixed coniferous forests with undergrowth in northeastern Europe, from northern Sweden east across Siberia to Kamchatka and south to Japan. It winters mainly in southeastern Asia, in the Indian subcontinent, the Himalayas, Taiwan, and northern Indochina. Sometimes a specimen, especially if it is young, goes off course and is spotted in a rare locale. For example, unlike most migratory birds which winter in Africa, it does not fly over Israel, and yet one was spotted in the Negev desert, drawing photographers and birdwatchers from across the country. The breeding range is slowly expanding westwards through Finland (where up to 500 pairs now breed), and it is a rare but increasing vagrant to Western Europe, mainly to Great Britain. There have also been a few records in North America, mostly in western Alaska as well as one on San Clemente Island off the southern California coast and one overwintering on the Central California coast in Santa Cruz, California, in 2023. One was also spotted in New Jersey in December 2023."
     ]
    }
   ]

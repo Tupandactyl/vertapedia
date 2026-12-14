@@ -1,10 +1,10 @@
 {
  "sci": "Passer montanus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 13851,
   "name": "Passer montanus",
-  "observations": 159568,
+  "observations": 166802,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Eurasian_tree_sparrow",
   "common": "Eurasian Tree Sparrow"
  },
@@ -26,6 +26,14 @@
    "date": "2023-10-29"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/188286629/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ксения Соварцева, some rights reserved (CC BY-NC)",
+   "obs": 111529913,
+   "place": "Аксиньино, Московская обл., Россия, 143031",
+   "date": "2020-02-04"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/131640080/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Simon Williams, some rights reserved (CC BY-NC)",
@@ -42,42 +50,34 @@
    "date": "2021-10-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/188286629/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ксения Соварцева, some rights reserved (CC BY-NC)",
-   "obs": 111529913,
-   "place": "Аксиньино, Московская обл., Россия, 143031",
-   "date": "2020-02-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/501843299/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) yuys, some rights reserved (CC BY-NC)",
-   "obs": 279464563,
-   "place": "Connaught Rd West, Sheung Wan, Hong Kong Island, HK",
-   "date": "2025-05-08"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/473148953/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Елена Левкина, some rights reserved (CC BY-NC)",
-   "obs": 263381806,
-   "place": "Центральный округ, Тюмень, Тюменская обл., Россия",
-   "date": "2025-02-28"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608112754/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Radu Teodoreanu, some rights reserved (CC BY)",
    "obs": 334819518,
    "place": "Mosoaia, RO-AG, RO",
    "date": "2026-01-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/501843299/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Yu Yangsheng, some rights reserved (CC BY-NC)",
+   "obs": 279464563,
+   "place": "Connaught Rd West, Sheung Wan, Hong Kong Island, HK",
+   "date": "2025-05-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772213414/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Chanaphon Sroiprasert, some rights reserved (CC BY-NC)",
+   "obs": 419063955,
+   "place": "Kasetsart University",
+   "date": "2026-12-06"
   }
  ],
  "wiki": {
   "title": "Eurasian tree sparrow",
   "url": "https://en.wikipedia.org/wiki/Eurasian_tree_sparrow",
-  "revision": 1371443274,
+  "revision": 1390516643,
   "sections": [
    {
     "h": null,
@@ -126,7 +126,7 @@
      "The tree sparrow's natural breeding range comprises most of temperate Europe and Asia south of about latitude 68°N (north of this the summers are too cold, with July average temperatures below 12 °C (54 °F)) and through Southeast Asia to Java and Bali. It formerly bred in the Faroes, Malta and Gozo. In South Asia it is found mainly in the temperate zone. It is sedentary over most of its extensive range, but northernmost breeding populations migrate south for the winter, and small numbers leave southern Europe for North Africa and the Middle East. The eastern subspecies P. m. dilutus reaches coastal Pakistan in winter and thousands of birds of this race move through eastern China in autumn.",
      "The tree sparrow has been introduced outside its native range but has not always become established, possibly due to competition with the house sparrow. It was introduced successfully to Sardinia, eastern Indonesia, the Philippines and Micronesia, but introductions to New Zealand and Bermuda did not take root. Ship-carried birds colonised Borneo. This sparrow has occurred as a natural vagrant to Gibraltar, Tunisia, Algeria, Egypt, Israel, the United Arab Emirates, Morocco and Iceland.",
      "In North America, a population of about 15,000 birds has become established around St. Louis and neighbouring parts of Illinois and southeastern Iowa. These sparrows are descended from 20 birds (or 12 pairs, depending on the source) imported from Germany and released in late April 1870, probably by members of an acclimatisation society.",
-     "Within its limited US range of about 22,000 square kilometres (8,500 sq mi), the tree sparrow has to compete with the house sparrow in urban centres, and is therefore mainly found in parks, farms and rural woods. It has been suggested that one factor limiting the spread of tree sparrows in North America is the species' higher neophobia (novelty aversion) compared to house sparrows; one study specifically found that captive tree sparrows showed lower willingness to eat novel foods and habituated more slowly to novel objects than house sparrows. The American population is sometimes referred to as the \"German sparrow\", to distinguish it from both the native American tree sparrow species and the much more widespread \"English\" house sparrow. American birds have developed differences in size, genetics, and song from Old World populations as a result of prolonged isolation.",
+     "Within its limited US range of about 22,000 square kilometres (8,500 sq mi), the tree sparrow has to compete with the house sparrow in urban centres, and is therefore mainly found in parks, farms and rural woods. It has been suggested that one factor limiting the spread of tree sparrows in North America is the species' higher neophobia (novelty aversion) compared to house sparrows; one study specifically found that captive tree sparrows showed lower willingness to eat novel foods and habituated more slowly to novel objects than house sparrows. The American population is sometimes referred to as the \"German sparrow\" to distinguish it from the native American tree sparrow as well as the house sparrow, which is occasionally referred to as   the \"English sparrow.\" American birds have developed differences in size, genetics, and song from Old World populations as a result of prolonged isolation.",
      "In Australia, the tree sparrow is present in Melbourne, towns in central and northern Victoria and some centres in the Riverina region of New South Wales. It is a prohibited species in Western Australia, where it often arrives on ships from Southeast Asia.",
      "Despite its scientific name, Passer montanus, this is not typically a mountain species, and only reaches 700 m (2,300 ft) in Switzerland, although it has bred at 1,700 m (5,600 ft) in the northern Caucasus and as high as 4,270 m (14,010 ft) in Nepal. In Europe, it is frequently found on coasts with cliffs, in empty buildings, in pollarded willows along slow water courses, or in open countryside with small isolated patches of woodland. The tree sparrow shows a strong preference for nest-sites near wetland habitats and avoids breeding on intensively managed mixed farmland.",
      "When the tree sparrow and the larger house sparrow are found in the same area, the house sparrow usually breeds in urban areas, while the smaller tree sparrow nests in the countryside. Where trees are scarce, as in Mongolia, both species may use man-made structures for nesting. The tree sparrow is a rural bird in Europe, but is an urban bird in eastern Asia. In southern and central Asia, both species of the genus Passer may be found around towns and villages. In parts of the Mediterranean, such as Italy, both the tree and the Italian or Spanish sparrows may be found in settlements. In Australia, the tree sparrow is largely an urban bird, whereas the house sparrow uses more natural habitats."
@@ -152,7 +152,7 @@
     "h": "Feeding",
     "level": 3,
     "paras": [
-     "The tree sparrow is a bird that predominantly eats seeds and grains. It feeds on the ground in flocks, often alongside house sparrows, finches, or buntings. Its diet includes weed seeds, such as chickweeds and goosefoot, spilled grain, and it may also visit feeding stations, especially for peanuts. During the breeding season, when the young are fed mainly on animal food, it will also feed on invertebrates, such as insects, woodlice, millipedes, centipedes, spiders and harvestmen.",
+     "The tree sparrow is a bird that predominantly eats seeds and grains. It feeds on the ground in flocks, often alongside house sparrows, finches, or buntings. Its diet includes weed seeds, such as chickweeds and goosefoot, spilled grain, and it may also visit bird feeders, especially for peanuts. During the breeding season, when the young are fed mainly on animal food, it will also feed on invertebrates, such as insects, woodlice, millipedes, centipedes, spiders and harvestmen.",
      "Adults use a variety of wetlands when foraging for invertebrate prey to feed their young. Aquatic sites play a key role in providing the adequate diversity and availability of suitable invertebrate prey necessary for the successful rearing of chicks throughout the long breeding season of this multi-brooded species. However, large areas of formerly occupied farmland no longer provide these invertebrate resources due to the effects of intensive farming. The availability of supplementary seed food within 1 kilometre (0.62 mi) of the nest site does not influence nest-site choice, or affect the number of young raised.",
      "In winter, seed resources are most likely to be a key limiting factor. At this time of year, individuals in a flock establish linear dominance hierarchies, but the size of the throat patch does not strongly correlate with position in the hierarchy. This is in contrast to the house sparrow, in which fights to establish dominance are reduced by displaying the throat patch. The size of this patch acts as a signalling \"badge\" of fitness.  Although there is evidence that the black throat patch of male, but not female, tree sparrows predicts fighting success in foraging flocks.",
      "The risk of predation affects feeding strategies. One study showed that when the distance between shelter and food sources increased, birds visited feeders in smaller flocks, spent less time there, and became more vigilant when far from shelter. Sparrows can feed as \"producers\", searching for food directly, or as \"scroungers\", just joining other flock members who have already found food. Scrounging was 30% more likely at exposed feeding sites, although this was not due to increased anti-predator vigilance. One possible explanation is that individuals with lower fat reserves use riskier places."

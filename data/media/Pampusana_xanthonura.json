@@ -1,10 +1,10 @@
 {
  "sci": "Pampusana xanthonura",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1505946,
   "name": "Pampusana xanthonura",
-  "observations": 122,
+  "observations": 126,
   "wikipedia_url": "https://en.wikipedia.org/wiki/White-throated_ground_dove",
   "common": "White-throated Ground Dove"
  },
@@ -42,20 +42,20 @@
    "date": "2019-04-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/524918428/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) kaeliswift, some rights reserved (CC BY-NC)",
-   "obs": 291733768,
-   "place": "Commonwealth of the Northern Mariana Islands",
-   "date": "2025-06-14"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/43315938/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Andria Kroner, some rights reserved (CC BY-NC)",
    "obs": 27814384,
    "place": null,
    "date": "2013-10-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/524918428/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) kaeliswift, some rights reserved (CC BY-NC)",
+   "obs": 291733768,
+   "place": "Commonwealth of the Northern Mariana Islands",
+   "date": "2025-06-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/48162268/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "White-throated ground dove",
   "url": "https://en.wikipedia.org/wiki/White-throated_ground_dove",
-  "revision": 1356772132,
+  "revision": 1390172791,
   "sections": [
    {
     "h": null,
@@ -109,11 +109,25 @@
     ]
    },
    {
-    "h": "Habitat and Distribution",
+    "h": "Habitat and distribution",
     "level": 2,
     "paras": [
-     "The dove is frequent appearing in its natural undisturbed environment which mainly consists of native forest, it can also be found in introduced plantations or secondary forests. The dove does not migrate.",
-     "The white-throated ground dove is found on Yap and in the Northern Mariana Islands. It once inhabited Guam but the Guam population was made extinct from the predation of the introduced brown tree snake Boiga irregularis."
+     "The dove is found in undisturbed native forest, although it can also be found in introduced plantations or secondary forests. It is found in low densities in Tangan-tangan. The dove does not migrate. The white-throated ground dove is found on Yap and in the Northern Mariana Islands. It once inhabited Guam, but the Guam population became extinct from the predation of the introduced brown tree snake Boiga irregularis.",
+     "Among bird species on Tinian Island, the white-throated ground dove was the least common from the late 20th to early 21st centuries. Its population is trended upwards between 1984 and 2013. Its total population is estimated to be between 10,000 – 19,999 mature individuals."
+    ]
+   },
+   {
+    "h": "Threats",
+    "level": 3,
+    "paras": [
+     "The species can still be legally hunted in the Northern Mariana Islands. The white-throated ground dove is also affected by habitat loss and the unnatural predation from introduced species, such as the brown tree snake."
+    ]
+   },
+   {
+    "h": "Conservation",
+    "level": 3,
+    "paras": [
+     "A conservation effort was started by the Commonwealth of the Northern Mariana Islands. It aims to monitor populations and restrict hunting in the most affected areas. The conservation effort is also setting aside land and creating barriers and setting up devices to stop invasive species from affecting population.  Future captive-breeding plans are underway."
     ]
    },
    {
@@ -124,31 +138,10 @@
     ]
    },
    {
-    "h": "Population",
-    "level": 2,
-    "paras": [
-     "As of 2023, the population trend is unknown. Total population is estimated to be between 10,000 – 19,999 mature individuals."
-    ]
-   },
-   {
     "h": "Voice",
     "level": 2,
     "paras": [
-     "A deep moaning sound that gets louder in the middle of the call."
-    ]
-   },
-   {
-    "h": "Threats",
-    "level": 2,
-    "paras": [
-     "The species can still be legally hunted in the Northern Mariana Islands, the white-throated ground dove is also affected by habitat loss and the unnatural predation from introduced species."
-    ]
-   },
-   {
-    "h": "Conservation",
-    "level": 2,
-    "paras": [
-     "A conservation effort was started by the Commonwealth of the Northern Mariana Islands. It aims to monitor populations and restrict hunting in the most affected areas. The conservation effort is also setting aside land and creating barriers and setting up devices to stop invasive species from affecting population.  Future captive-breeding plans are underway."
+     "The dove's call is a deep moaning sound that gets louder in the middle."
     ]
    }
   ]

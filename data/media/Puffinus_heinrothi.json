@@ -1,10 +1,10 @@
 {
  "sci": "Puffinus heinrothi",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4113,
   "name": "Puffinus heinrothi",
-  "observations": 9,
+  "observations": 11,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Heinroth's_shearwater",
   "common": "Heinroth's Shearwater"
  },
@@ -18,9 +18,17 @@
    "date": "2024-12-14"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761046589/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Oscar Thomas, some rights reserved (CC BY-NC)",
+   "obs": 413495544,
+   "place": null,
+   "date": "2026-10-30"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446196729/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) kenny_well, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Martin Kennewell, some rights reserved (CC BY-NC)",
    "obs": 249590792,
    "place": null,
    "date": "2024-10-21"
@@ -60,7 +68,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446196786/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) kenny_well, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Martin Kennewell, some rights reserved (CC BY-NC)",
    "obs": 249590793,
    "place": null,
    "date": "2024-10-21"
@@ -69,7 +77,7 @@
  "wiki": {
   "title": "Heinroth's shearwater",
   "url": "https://en.wikipedia.org/wiki/Heinroth%27s_shearwater",
-  "revision": 1355299563,
+  "revision": 1380595268,
   "sections": [
    {
     "h": null,

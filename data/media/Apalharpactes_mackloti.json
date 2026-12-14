@@ -1,22 +1,14 @@
 {
  "sci": "Apalharpactes mackloti",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1506112,
   "name": "Apalharpactes mackloti",
-  "observations": 95,
+  "observations": 97,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Sumatran_trogon",
   "common": "Sumatran Trogon"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/547888221/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) John Sterling, some rights reserved (CC BY-NC)",
-   "obs": 303948416,
-   "place": "Kabupaten Kerinci, Jambi, ID",
-   "date": "2025-08-03"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/262513785/{size}.jpeg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 152093393,
    "place": "Sungai Penuh City, Jambi, Indonesia",
    "date": "2022-06-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/547888221/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) John Sterling, some rights reserved (CC BY-NC)",
+   "obs": 303948416,
+   "place": "Kabupaten Kerinci, Jambi, ID",
+   "date": "2025-08-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/414085935/{size}.jpg",
@@ -42,12 +42,20 @@
    "date": "2023-02-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2004959/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/720945216/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) khalebyordan, some rights reserved (CC BY)",
+   "obs": 393333076,
+   "place": "Kerinci Seblat National Park, Kabupaten Kerinci, Jambi, ID",
+   "date": "2026-08-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/438898802/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Tan Kok Hui, some rights reserved (CC BY-NC)",
-   "obs": 1634583,
-   "place": "Tapan Road, Sumatra",
-   "date": "2013-03-19"
+   "attribution": "(c) Remco Hofland, some rights reserved (CC BY-NC)",
+   "obs": 245907997,
+   "place": "Sungai Penuh City, Jambi, Indonesia",
+   "date": "2024-07-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339650766/{size}.jpg",
@@ -64,27 +72,19 @@
    "obs": 260524817,
    "place": "Kerinci Seblat, ID",
    "date": "2024-07-22"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/420991793/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Mohd Syafiq Sivakumaran Bin Abdullah, some rights reserved (CC BY-NC)",
-   "obs": 236625215,
-   "place": "Kerinci Seblat National Park, Sungai Penuh, Jambi, ID",
-   "date": "2024-06-04"
   }
  ],
  "wiki": {
   "title": "Sumatran trogon",
   "url": "https://en.wikipedia.org/wiki/Sumatran_trogon",
-  "revision": 1337206017,
+  "revision": 1387644303,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
      "The Sumatran trogon (Apalharpactes mackloti) is a species of bird in the family Trogonidae. It was formerly considered conspecific with the Javan trogon under the common name blue-tailed trogon.",
-     "It is endemic to the Indonesian island of Sumatra. Its natural habitat is subtropical or tropical moist montane forest.  The 12 species of Asian trogons inhabit forests throughout the southern Asian mainland and the Greater Sunda and Philippine islands. No trogons are present on the Sundaic island of Palawan, and none have succeeded in colonizing islands east of Wallace's Line."
+     "It is endemic to the Indonesian island of Sumatra. Its natural habitat is subtropical or tropical moist montane forest. The 12 species of Asian trogons inhabit forests throughout the southern Asian mainland and the Greater Sunda and Philippine islands. No trogons are present on the Sundaic island of Palawan, and none have succeeded in colonizing islands east of Wallace's Line."
     ]
    },
    {
@@ -100,7 +100,7 @@
     "level": 2,
     "paras": [
      "All species of Asian trogons used to be placed in the genus Harpactes, but morphological difference such as iridescent plumage and bare skin around the eye led to the Javan and Sumatran trogon being placed in a new genus Apalharpactes. The two species were previously considered to only be populations of a single species. Morphological differences were noted, including that the Javan trogan is 30% larger than the Sumatran trogan, a size difference that is larger than that between any other subspecies group in Trogonidae, and that it does not have the chestnut band on the rump of males. This led to the two populations being split into different species. This also supported then desire to consider the Javan Trogon, a vulnerable species, as a separate unit for conservation efforts than Sumatran population, which is not vulnerable.",
-     "All current genetic studies agree that Apalharpactes is a distinct linage of trogons, but there is disagreement about where it should be placed in relation to other taxa. Hosner et al. (2010) placed Apalharpactes as a sister taxa to the African trogons instead of the Asian trogons. However a more recent study in 2019 found most support for the Asian trogons (Apalharpactes and Harpactes) being monophyletic, albeit on rather weak support."
+     "All current genetic studies agree that Apalharpactes is a distinct lineage of trogons, but there is disagreement about where it should be placed in relation to other taxa. Hosner et al. (2010) placed Apalharpactes as a sister taxa to the African trogons instead of the Asian trogons. However a more recent study in 2019 found most support for the Asian trogons (Apalharpactes and Harpactes) being monophyletic, albeit on rather weak support."
     ]
    },
    {

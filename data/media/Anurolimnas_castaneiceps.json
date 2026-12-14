@@ -1,10 +1,10 @@
 {
  "sci": "Anurolimnas castaneiceps",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 261,
   "name": "Anurolimnas castaneiceps",
-  "observations": 26,
+  "observations": 30,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Chestnut-headed_crake",
   "common": "Chestnut-headed Crake"
  },
@@ -42,36 +42,36 @@
    "date": "2026-01-17"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/754815294/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Glenn Perelson, some rights reserved (CC BY-NC)",
+   "obs": 410419030,
+   "place": "Amarun Pakcha Lodging &Nature Tours, 150103 Wawa, Ecuador",
+   "date": "2026-08-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757885533/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nelson Apolo, some rights reserved (CC BY-NC)",
+   "obs": 411934560,
+   "place": "Archidona, Napo, EC",
+   "date": "2026-10-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/685493603/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Douglas J. Long, some rights reserved (CC BY-NC)",
+   "obs": 375004380,
+   "place": "Archidona Canton, Ecuador",
+   "date": "2026-04-18"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/591909170/{size}.jpg",
    "license": "cc0",
    "attribution": "no rights reserved",
    "obs": 326787103,
    "place": "Rio Branco - AC, Brasil",
    "date": "2025-10-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/303763866/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Centro Ecológico Zanja Arajuno, some rights reserved (CC BY-NC)",
-   "obs": 174824291,
-   "place": "M49F+778, Puyo, Ecuador",
-   "date": "2019-12-22"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/692047875/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Kevin Metcalf, some rights reserved (CC BY-NC)",
-   "obs": 378392133,
-   "place": "Archidona Canton, Ecuador",
-   "date": "2026-04-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/683601559/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Emma Oxford, some rights reserved (CC BY)",
-   "obs": 374026247,
-   "place": "Napo, EC",
-   "date": "2026-06-21"
   }
  ],
  "wiki": {
@@ -145,5 +145,20 @@
    }
   ]
  },
- "curated": []
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/731401131/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Marcia Morris, some rights reserved (CC BY-NC), uploaded by Marcia Morris",
+   "photo": 731401131,
+   "pos": 0
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/303763866/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Centro Ecológico Zanja Arajuno, some rights reserved (CC BY-NC), uploaded by Centro Ecológico Zanja Arajuno",
+   "photo": 303763866,
+   "pos": 2
+  }
+ ]
 }

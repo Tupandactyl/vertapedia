@@ -1,12 +1,12 @@
 {
  "sci": "Sternula nereis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 144532,
   "name": "Sternula nereis",
-  "observations": 690,
+  "observations": 758,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Fairy_tern",
-  "common": "Australasian Fairy Tern"
+  "common": "Fairy Tern"
  },
  "photos": [
   {
@@ -42,6 +42,14 @@
    "date": "2024-01-25"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764932445/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Kirsty Sadler, some rights reserved (CC BY-NC)",
+   "obs": 415401456,
+   "place": "Western Australia, AU",
+   "date": "2026-11-16"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613145977/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Jack Rogers, some rights reserved (CC BY-NC)",
@@ -64,26 +72,18 @@
    "obs": 195641144,
    "place": "Northland, New Zealand",
    "date": "2024-01-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/427435488/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) caliginous, some rights reserved (CC BY-NC)",
-   "obs": 239957980,
-   "place": "Point Wilson VIC 3212, Australia",
-   "date": "2024-09-03"
   }
  ],
  "wiki": {
   "title": "Fairy tern",
   "url": "https://en.wikipedia.org/wiki/Fairy_tern",
-  "revision": 1374113935,
+  "revision": 1389630978,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The fairy tern (Sternula nereis) is a small tern which is native to the southwestern Pacific. It is listed as vulnerable by the IUCN and the New Zealand subspecies is critically endangered. Fairy terns live in colonies along the coastlines and estuaries of Australia, New Zealand, and New Caledonia, feeding largely on small, epipelagic schooling fishes, breeding in areas close to their feeding sites. They have a monogamous mating system, forming breeding pairs in which they mate, nest, and care for offspring.",
+     "The fairy tern (Sternula nereis) is a small tern which is native to the southwestern Pacific. It is listed as Near Threatened by the IUCN, though the New Zealand subspecies is considered Nationally Critical by the New Zealand Threat Classification System. Fairy terns live in colonies along the coastlines and estuaries of Australia, New Zealand, and New Caledonia, feeding largely on small, epipelagic schooling fishes, breeding in areas close to their feeding sites. They have a monogamous mating system, forming breeding pairs in which they mate, nest, and care for offspring.",
      "There are three subspecies:",
      "Australian fairy tern, Sternula nereis nereis (Gould, 1843) – breeds in Australia",
      "New Caledonian fairy tern, Sternula nereis exsul (Mathews, 1912) – breeds in New Caledonia",
@@ -102,7 +102,7 @@
     "h": "Status",
     "level": 2,
     "paras": [
-     "Formerly classified as a species of least concern by the IUCN, recent research shows that its numbers have been decreasing rapidly throughout its range; the New Zealand subspecies has been on the brink of extinction for decades. The fairy tern was consequently uplisted to vulnerable status in 2008. The New Zealand fairy tern has numerous breeding areas, largely incorporating the upper-north region of the North Island. In 2011, there were only about 42 known individuals. With a breeding program in place by the New Zealand Department of Conservation, the population was estimated in 2020 at 40. Since then, their breeding sites have been reduced to only four consistent locations, limited to the South of the Northland Peninsula. In 2023, less than 40 individuals and 9 breeding pairs of the New Zealand fairy tern remained, the subspecies becoming a high priority for conservation."
+     "Formerly classified as a species of least concern by the IUCN, recent research shows that its numbers have been decreasing rapidly throughout its range; the New Zealand subspecies has been on the brink of extinction for decades. The fairy tern was later listed as vulnerable status in 2008, and as Near Threatened in 2026. The New Zealand fairy tern has numerous breeding areas, largely incorporating the upper-north region of the North Island. In 2011, there were only about 42 known individuals. With a breeding program in place by the New Zealand Department of Conservation, the population was estimated in 2020 at 40. Since then, their breeding sites have been reduced to only four consistent locations, limited to the South of the Northland Peninsula. In 2023, less than 40 individuals and 9 breeding pairs of the New Zealand fairy tern remained, the subspecies becoming a high priority for conservation."
     ]
    },
    {
@@ -114,7 +114,7 @@
     "h": "Feeding",
     "level": 3,
     "paras": [
-     "Fairy terns are surface plungers, feeding on fish that shoal just under the water surface. To forage, fairy terns hover between 5 and 15 metres above the water to search for prey, then carrying out a descending aerial dive beak-first towards the water. They then spread their wings and tails just above the water surface, submerging only their bills and heads to catch their prey. This foraging technique means that they catch prey no deeper than around eight centimetres under the water surface, allowing them to make use of shallow waters, such as tidal pools. Fairy terns seldom go far out to sea but are often to be seen where predatory fish are feeding on shoals of small fish.",
+     "Fairy terns are surface plungers, feeding on fish that shoal just under the water surface. To forage, fairy terns hover between 5 and 15 metres above the water to search for prey, then carrying out a descending aerial dive beak-first towards the water. They then spread their wings and tails just above the water surface, submerging only their bills and heads to catch their prey. This foraging technique means that they catch prey no deeper than around eight centimetres under the water surface, allowing them to make use of shallow waters, such as tidal pools. Fairy terns seldom go far out to sea but are often seen where predatory fish are feeding on shoals of small fish.",
      "Fairy tern diets consist predominantly of pelagic schooling fishes. For instance, Australian fairy terns mostly eat blue sprat, hardyheads, and garfishes. Similarly, New Zealand fairy terns have a diet made up of common estuarine fish, namely gobies and flounders, responsible for most of their consumed biomass, as well as shrimps, comprising up to 21% of their diet. Little research has been done on the diet of New Caledonian fairy terns, but given their foraging technique, it is likely that they too forage for small marine fish that school just below the water surface. Fairy terns also consume crustaceans, molluscs and some plant material. Diets may vary according to location, time of day, developmental stage and breeding season."
     ]
    },

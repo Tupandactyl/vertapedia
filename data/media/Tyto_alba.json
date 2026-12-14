@@ -1,10 +1,10 @@
 {
  "sci": "Tyto alba",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 20445,
   "name": "Tyto alba",
-  "observations": 8470,
+  "observations": 8879,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Western_barn_owl",
   "common": "Western Barn Owl"
  },
@@ -26,14 +26,6 @@
    "date": "2019-01-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/648232/{size}.JPG",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ahmed Waheed, some rights reserved (CC BY-NC)",
-   "obs": 509033,
-   "place": "Al-'Arish 1, EG-SS, EG",
-   "date": "2013-11-03"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/454911327/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC)",
@@ -48,6 +40,14 @@
    "obs": 135581170,
    "place": "Be'er Sheva, Israel",
    "date": "2016-08-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/648232/{size}.JPG",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ahmed Waheed, some rights reserved (CC BY-NC)",
+   "obs": 509033,
+   "place": "Al-'Arish 1, EG-SS, EG",
+   "date": "2013-11-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/614250426/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Western barn owl",
   "url": "https://en.wikipedia.org/wiki/Western_barn_owl",
-  "revision": 1378246348,
+  "revision": 1389864382,
   "sections": [
    {
     "h": null,
@@ -93,7 +93,7 @@
     "level": 2,
     "paras": [
      "The western barn owl was formally described in 1769 by the Italian naturalist Giovanni Antonio Scopoli under the binomial name Strix alba. The type locality is the Friuli area of northeast Italy. The specific epithet is from Latin albus meaning \"white\"; the species being much more extensively white than other owls known to Scopoli. This owl is now placed in the genus Tyto that was introduced in 1828 by the Swedish naturalist Gustaf Johan Billberg.",
-     "Until 2016–2018, the species Tyto alba was treated in a much broader sense, including barn owls throughout much of the world, but this arrangement was found by two studies to show deep genetic divergences and to be paraphyletic with respect to some other members of the genus, notably the ashy-faced owl Tyto glaucops from the Caribbean. This led to the breakup of the former broad view of Tyto alba into four species, now distinguished separately as the western barn owl T. alba (sensu stricto), the American barn owl T. furcata, the eastern barn owl T. javanica, and the Andaman masked owl T. deroepsdorffi.",
+     "Until 2016–2018, the species Tyto alba was treated in a much broader sense, including barn owls throughout much of the world, but this arrangement was found by two studies to show deep genetic divergences and to be paraphyletic with respect to some other members of the genus, notably the ashy-faced owl Tyto glaucops from the Caribbean. This led to the breakup of the former broad view of Tyto alba into four species, now distinguished separately as the western barn owl T. alba (sensu stricto), the American barn owl T. furcata, the eastern barn owl T. javanica, and the Andaman masked owl T. deroepstorffi. A 2026 phylogeny study estimated that the western barn owl split off from the lineage leading to the American barn owl and the ashy-faced owl about 5 million years ago.",
      "The bird is known by many common names that refer to its appearance, call, habitat, or its eerie, silent flight: white owl, silver owl, demon owl, ghost owl, death owl, night owl, rat owl, church owl, cave owl, stone owl, monkey-faced owl, hissing owl, hobgoblin or hobby owl, dobby owl, white-breasted owl, golden owl, screech owl, straw owl, barnyard owl, and delicate owl. \"Golden owl\" might also refer to the related golden masked owl (T. aurantia). \"Hissing owl\" and, particularly in the UK, \"screech owl\" refer to the piercing calls of these birds. The latter name is also applied to a different group of birds, the screech owls in the genus Megascops."
     ]
    },
@@ -103,7 +103,7 @@
     "paras": [
      "The western barn owl is a medium-sized, pale-coloured owl with long wings and a short, squarish tail. The shape of the tail is a means of distinguishing the barn owl from true owls when seen in the air. Other distinguishing features are the undulating flight pattern and the dangling, feathered legs, which improves its ability to forage among dense foliage or beneath the snow and gives it a wide spread of talons when attacking prey. There is some size variation across the subspecies, with a typical specimen measuring about 33 to 35 cm (13 to 14 in) in overall length, with a wingspan of 80 to 95 cm (31 to 37 in). The sexes are broadly similar in weight, with females on average slightly heavier than males (typically about 10% heavier), but with considerable overlap. Compared to other owls of similar size, the western barn owl has a much higher metabolic rate, requiring relatively more food. The western barn owl flies silently; tiny serrations on the leading edges of its flight feathers and a hairlike fringe to the trailing edges help to break up the flow of air over the wings, thereby reducing turbulence and the noise that accompanies it. Hairlike extensions to the barbules of its feathers, which give the plumage a soft feel, also minimise noise produced during wingbeats.",
      "The face with its heart shape and black eyes gives the flying bird a distinctive appearance, with oversized, oblique black eye-slits, the ridge of feathers above the bill somewhat resembling a nose. The species has acute hearing, with ears placed asymmetrically. This improves detection of sound position and distance and the bird does not require sight to hunt. The facial disc plays a part in this process, as is shown by the fact that with the ruff feathers removed, the bird can still locate the source in azimuth but fails to do so in elevation. On average within any one population, males tend to have fewer spots on the underside and are paler in colour than females. It is hypothesised plumage spottiness in female barn owls may signal parasite resistance. Species such as ectoparasitic flies and carnus hemapterus seem to be less abundant on young raised by more heavily spotted females, and is often a trait a male may seek for.  In an experiment where clutches were cross-fostered between nests, the amount of the flies collected on nestlings was negatively correlated with the genetic mother's plumage spots. Nestlings are covered in white down, but the heart-shaped facial disk becomes visible soon after hatching. Both leucistic and melanistic western barn owls have been recorded in the wild and in captivity, with melanistic individuals estimated to occur with odds of 1 out of every 100,000 birds.",
-     "Contrary to popular belief, the westernbarn owl does not hoot, but produces a characteristic piercing shree scream, an eerie, long-drawn-out shriek. Males in courtship give a shrill twitter. Both young and old can hiss like a snake to scare away intruders. Other sounds produced include a purring chirrup, denoting pleasure, and a \"kee-yak\", which resembles one of the vocalisations of the tawny owl. When captured or cornered, the western barn owl throws itself on its back and flails with sharp-taloned feet, making for an effective defence. In such situations, it may emit rasping sounds or clicking snaps, produced probably by the bill but possibly by the tongue."
+     "Contrary to popular belief, the western barn owl does not hoot, but produces a characteristic piercing shree scream, an eerie, long-drawn-out shriek. Males in courtship give a shrill twitter. Both young and old can hiss like a snake to scare away intruders. Other sounds produced include a purring chirrup, denoting pleasure, and a \"kee-yak\", which resembles one of the vocalisations of the tawny owl. When captured or cornered, the western barn owl throws itself on its back and flails with sharp-taloned feet, making for an effective defence. In such situations, it may emit rasping sounds or clicking snaps, produced probably by the bill but possibly by the tongue."
     ]
    },
    {
@@ -184,7 +184,7 @@
     "level": 2,
     "paras": [
      "The western barn owl is relatively common throughout most of its range and is not considered globally threatened. While barn owls are prolific breeders and able to recover from short-term population decreases, they are not as common in some areas as they used to be. A 1995–1997 survey put their British population at between 3,000 and 5,000 breeding pairs, out of an average of about 150,000 pairs in the whole of Europe. In the European Community they are considered a Species of European Concern. Genetically diverse populations allow the species to be more climate change adaptive and allow the species to fill a broader niche in the environment. Collisions with cars is a cause of mortality, and may result when the bird is foraging on mown road verges; fledglings are at a greater risk than adults.",
-     "Modern agricultural mechanisation has affected the barn owl from less numbers of hedgerows to intensive grazing on rough grassland decreasing the numbers of small prey. Local declines from organochlorine pesticide like DDT poisoning in the mid-20th century and second hand exposure from rodenticides in the late 20th century onwards. In a 12 year monitoring study conducted in the United Kingdom, around 85% of barn owls carry very low amounts of rodenticides. In May 2012, it was revealed that farmers in Israel and Jordan had replaced pesticides with barn owls in a joint conservation venture called \"Project Barn Owl\" over a period of ten years. From 1999 to 2012, Populations from East Poland farms disappeared alongside Athene noctua. The most common factors leading to the decline was the demolition of the buildings the owl occupied and abandonment of animal production by farmers. This effect was seen more greatly on farms where residential and industrial infrastructure occupied a smaller area. However, the provision of nest boxes under the eaves of buildings and in other locations can be very successful in increasing the local population. For example, in the United Kingdom, the \"Barn Owl Nest Box Scheme\" is promoted by the World Owl Trust, This scheme has many participants in local areas such as Somerset, where a webcam has been set up inside a nest box in which seven young were reared in 2014. Other factors can lead to individual fatalities such as collisions with electrical wires, drowning in water containers, or entrapment in vertical hollow objects or buildings.",
+     "Modern agricultural mechanisation has affected the barn owl from less numbers of hedgerows to intensive grazing on rough grassland decreasing the numbers of small prey. Local declines from organochlorine pesticide like DDT poisoning in the mid-20th century and second hand exposure from rodenticides in the late 20th century onwards. In a 12 year monitoring study conducted in the United Kingdom, around 85% of barn owls carry very low amounts of rodenticides. In May 2012, it was revealed that farmers in Israel and Jordan had replaced pesticides with barn owls in a joint conservation venture called \"Project Barn Owl\" over a period of ten years. This project has also been adapted by the Palestinian Authority, Egypt, Morocco, Cyprus, and Greece, promoting regional cooperation via a shared environmental goal. Rodents make up almost all of the western barn owl's diet, making them the perfect \"exterminators.\" This also benefits other birds, since pesticides are toxic and deadly to many nesting species. From 1999 to 2012, Populations from East Poland farms disappeared alongside Athene noctua. The most common factors leading to the decline was the demolition of the buildings the owl occupied and abandonment of animal production by farmers. This effect was seen more greatly on farms where residential and industrial infrastructure occupied a smaller area. However, the provision of nest boxes under the eaves of buildings and in other locations can be very successful in increasing the local population. For example, in the United Kingdom, the \"Barn Owl Nest Box Scheme\" is promoted by the World Owl Trust, This scheme has many participants in local areas such as Somerset, where a webcam has been set up inside a nest box in which seven young were reared in 2014. Other factors can lead to individual fatalities such as collisions with electrical wires, drowning in water containers, or entrapment in vertical hollow objects or buildings.",
      "The Canary barn owl is particularly at risk, and as late as 1975, hunting by fearful locals limited the population on Fuerteventura left only a few pairs left. On Lanzarote a somewhat larger number of these birds still seem to exist, but altogether this particular subspecies is precariously rare. Due to their assignment to the nominate subspecies, which is commonly found in mainland Spain, the western Canary Islands population is not classified as threatened."
     ]
    },

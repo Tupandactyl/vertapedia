@@ -1,10 +1,10 @@
 {
  "sci": "Thinornis melanops",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1580333,
   "name": "Thinornis melanops",
-  "observations": 6117,
+  "observations": 6719,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Black-fronted_dotterel",
   "common": "Black-fronted Dotterel"
  },
@@ -42,6 +42,14 @@
    "date": "2025-04-12"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/749391091/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) corybas1, some rights reserved (CC BY-NC)",
+   "obs": 407756708,
+   "place": "Little River 7591, New Zealand",
+   "date": "2026-10-12"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/417497099/{size}.jpeg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) Michael Keogh, some rights reserved (CC BY-NC-SA)",
@@ -64,20 +72,12 @@
    "obs": 192403312,
    "place": "Karkarook Lake, Heatherton, VIC, AU",
    "date": "2023-11-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/272346408/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nav, some rights reserved (CC BY-NC)",
-   "obs": 157519847,
-   "place": "Mount Martha VIC 3934, Australia",
-   "date": "2023-04-29"
   }
  ],
  "wiki": {
   "title": "Black-fronted dotterel",
   "url": "https://en.wikipedia.org/wiki/Black-fronted_dotterel",
-  "revision": 1363111331,
+  "revision": 1379078153,
   "sections": [
    {
     "h": null,
@@ -152,21 +152,21 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8482057/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Daniel, some rights reserved (CC BY-NC), uploaded by Daniel",
+   "attribution": "(c) Daniel Kurek, some rights reserved (CC BY-NC), uploaded by Daniel Kurek",
    "photo": 8482057,
    "pos": 3
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8482050/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Daniel, some rights reserved (CC BY-NC), uploaded by Daniel",
+   "attribution": "(c) Daniel Kurek, some rights reserved (CC BY-NC), uploaded by Daniel Kurek",
    "photo": 8482050,
    "pos": 4
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8482058/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Daniel, some rights reserved (CC BY-NC), uploaded by Daniel",
+   "attribution": "(c) Daniel Kurek, some rights reserved (CC BY-NC), uploaded by Daniel Kurek",
    "photo": 8482058,
    "pos": 5
   }

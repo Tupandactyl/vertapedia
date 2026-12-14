@@ -1,10 +1,10 @@
 {
  "sci": "Vanellus spinosus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4866,
   "name": "Vanellus spinosus",
-  "observations": 6147,
+  "observations": 6499,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Spur-winged_lapwing",
   "common": "Spur-winged Lapwing"
  },
@@ -18,20 +18,20 @@
    "date": "2021-04-27"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/737051028/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Carlo, some rights reserved (CC BY-NC)",
+   "obs": 401562260,
+   "place": "Mulika River, Kenya",
+   "date": "2026-08-08"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/128674804/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Oleksandr Gaidash, some rights reserved (CC BY-NC)",
    "obs": 78612950,
    "place": "Катлабух озеро, Першотравневое, Одесская область, UA",
    "date": "2020-05-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/301408447/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) krishy, some rights reserved (CC BY-NC)",
-   "obs": 173552188,
-   "place": "Nairobi National Park, Langata, Nairobi, KE",
-   "date": "2023-07-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/207151046/{size}.jpg",
@@ -42,22 +42,6 @@
    "date": "2022-06-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348339901/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Efi Zilbertzan, some rights reserved (CC BY-NC)",
-   "obs": 197736063,
-   "place": "פארק רידינג, תל אביב-יפו, ישראל",
-   "date": "2020-09-17"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/637923515/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Chaym Turak, some rights reserved (CC BY-SA)",
-   "obs": 349681506,
-   "place": "צומת צריפין, Rishon LeZion, Israel",
-   "date": "2026-04-13"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/197808479/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) sivanmr, some rights reserved (CC BY-NC)",
@@ -66,18 +50,34 @@
    "date": "2022-05-13"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348339901/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Efi Zilbertzan, some rights reserved (CC BY-NC)",
+   "obs": 197736063,
+   "place": "פארק רידינג, תל אביב-יפו, ישראל",
+   "date": "2020-09-17"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/379451446/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) wehoyarou, some rights reserved (CC BY-NC)",
    "obs": 214664086,
    "place": "Kandi, BJ-AL, BJ",
    "date": "2024-05-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/301408447/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) krishy, some rights reserved (CC BY-NC)",
+   "obs": 173552188,
+   "place": "Nairobi National Park, Langata, Nairobi, KE",
+   "date": "2023-07-16"
   }
  ],
  "wiki": {
   "title": "Spur-winged lapwing",
   "url": "https://en.wikipedia.org/wiki/Spur-winged_lapwing",
-  "revision": 1357345928,
+  "revision": 1386484614,
   "sections": [
    {
     "h": null,

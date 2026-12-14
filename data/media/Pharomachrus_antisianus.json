@@ -1,10 +1,10 @@
 {
  "sci": "Pharomachrus antisianus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 20852,
   "name": "Pharomachrus antisianus",
-  "observations": 226,
+  "observations": 236,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Crested_quetzal",
   "common": "Crested Quetzal"
  },
@@ -16,6 +16,14 @@
    "obs": 221036392,
    "place": "Paucartambo Province, Peru",
    "date": "2024-05-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/771676992/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Edwin Múnera Chavarría, some rights reserved (CC BY-NC)",
+   "obs": 418804239,
+   "place": "Yarumal, Antioquia, Colombia",
+   "date": "2020-01-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/50009988/{size}.jpeg",
@@ -64,20 +72,12 @@
    "obs": 144534240,
    "place": "Owlet Lodge, Amazonas",
    "date": "2022-10-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341488511/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Pat, some rights reserved (CC BY-NC)",
-   "obs": 194293966,
-   "place": "Metropolitan District of Quito, Ecuador",
-   "date": "2023-12-07"
   }
  ],
  "wiki": {
   "title": "Crested quetzal",
   "url": "https://en.wikipedia.org/wiki/Crested_quetzal",
-  "revision": 1314450704,
+  "revision": 1388726203,
   "sections": [
    {
     "h": null,
@@ -90,8 +90,8 @@
     "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "French naturalist Alcide d'Orbigny described the crested quetzal in 1837 as Trogon antisianus. The species name is derived from Antis, a Latinised version of the Andes, ultimately from anti, an Incan word for copper. It is closely related to the resplendent quetzal (P. mocinno).",
-     "It is one of five species of the genus Pharomachrus known as quetzals. The term \"quetzal\" was originally used for just the resplendent quetzal, but is now applied to all members of the genera Pharomachrus and Euptilotis."
+     "The crested quetzal was formally described in 1838 by the French naturalist Alcide d'Orbigny based on a specimen that he had collected in the Yungas region of Bolivia. He coined the binomial name Trogon antisianus where the specific epithet is from Modern Latin Antisianus meaning \"Andean\" or \"of the Andes Mountains\", ultimately from the Inca language anti meaning \"copper\". The crested quetzal is now one of five species placed in the genus Pharomachrus that was introduced in 1832 by the Mexican naturalist Pablo de La Llave. The species is monotypic: no subspecies are recognised. The crested quetzal is closely related to the resplendent quetzal (P. mocinno).",
+     "The five species of the genus Pharomachrus are known as quetzals. The term \"quetzal\" was originally used for just the resplendent quetzal, but is now applied to all members of the genera Pharomachrus and Euptilotis."
     ]
    },
    {

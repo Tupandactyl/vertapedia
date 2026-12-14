@@ -1,10 +1,10 @@
 {
  "sci": "Nycticorax caledonicus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4988,
   "name": "Nycticorax caledonicus",
-  "observations": 7531,
+  "observations": 8359,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Nankeen_night_heron",
   "common": "Nankeen Night Heron"
  },
@@ -42,6 +42,14 @@
    "date": "2023-10-26"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/709429897/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 387421798,
+   "place": "Adelaide SA, Australia",
+   "date": "2026-08-01"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/479742951/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Jamie Pratt, some rights reserved (CC BY-NC)",
@@ -64,20 +72,12 @@
    "obs": 13290176,
    "place": "Upokongaro, New Zealand",
    "date": "2018-06-09"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608343420/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) kenja, some rights reserved (CC BY-NC)",
-   "obs": 334931436,
-   "place": "Yan Yean Reservoir Park (Parks Victoria), Recreation Rd, Yan Yean VIC 3755, Australia",
-   "date": "2025-05-18"
   }
  ],
  "wiki": {
   "title": "Nankeen night heron",
   "url": "https://en.wikipedia.org/wiki/Nankeen_night_heron",
-  "revision": 1351286197,
+  "revision": 1386357306,
   "sections": [
    {
     "h": null,

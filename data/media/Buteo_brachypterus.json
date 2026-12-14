@@ -1,10 +1,10 @@
 {
  "sci": "Buteo brachypterus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 5222,
   "name": "Buteo brachypterus",
-  "observations": 352,
+  "observations": 389,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Madagascar_buzzard",
   "common": "Madagascar Buzzard"
  },
@@ -42,12 +42,20 @@
    "date": "2019-10-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/639379284/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/697351763/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) James Bailey, some rights reserved (CC BY-NC)",
-   "obs": 350427569,
-   "place": "Taolagnaro, Madagascar",
-   "date": "2026-01-07"
+   "attribution": "(c) Andrianiaina Angelo, some rights reserved (CC BY-NC)",
+   "obs": 381138725,
+   "place": "Diana, Antsiranana, Madagascar",
+   "date": "2026-07-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/770179637/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Tom Heijnen, some rights reserved (CC BY)",
+   "obs": 418060813,
+   "place": "Ifanadiana, Madagascar",
+   "date": "2026-11-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12422193/{size}.jpg",
@@ -56,14 +64,6 @@
    "obs": 9179871,
    "place": "Alaotra-Mangoro, Madagascar",
    "date": "2017-12-13"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/697351763/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Andrianiaina Angelo, some rights reserved (CC BY-NC)",
-   "obs": 381138725,
-   "place": "Diana, Antsiranana, Madagascar",
-   "date": "2026-07-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/587673406/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Madagascar buzzard",
   "url": "https://en.wikipedia.org/wiki/Madagascar_buzzard",
-  "revision": 1362076790,
+  "revision": 1379847567,
   "sections": [
    {
     "h": null,

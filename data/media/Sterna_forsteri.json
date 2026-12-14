@@ -1,10 +1,10 @@
 {
  "sci": "Sterna forsteri",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4457,
   "name": "Sterna forsteri",
-  "observations": 36511,
+  "observations": 37713,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Forster's_tern",
   "common": "Forster's Tern"
  },
@@ -26,6 +26,22 @@
    "date": "2021-01-03"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/632393611/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Emily Marcum, some rights reserved (CC BY-NC)",
+   "obs": 346888514,
+   "place": "S Hopkins Ave/ South St (NW Corner), Titusville, FL 32796, USA",
+   "date": "2026-04-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/674379307/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Kaleb Brinegar, some rights reserved (CC BY-NC)",
+   "obs": 369202071,
+   "place": "East Bloomington, Bloomington, MN, USA",
+   "date": "2026-05-09"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/176296270/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Bill Levine, some rights reserved (CC BY)",
@@ -42,14 +58,6 @@
    "date": "2018-11-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/46842840/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) mwbirdco, some rights reserved (CC BY-NC)",
-   "obs": 29998164,
-   "place": "1155–1699 S 1325 W, Farmington, UT, US",
-   "date": "2019-05-26"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/35605055/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Bert Filemyr, some rights reserved (CC BY-NC)",
@@ -58,26 +66,18 @@
    "date": "2019-04-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/719845771/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/46842840/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Andrea Carpio, some rights reserved (CC BY-NC)",
-   "obs": 392774342,
-   "place": "Bolsa Chica Ecological Reserve",
-   "date": "2026-04-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/242224282/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Maryse, some rights reserved (CC BY-NC)",
-   "obs": 141395746,
-   "place": "Chatham, Massachusetts 02633, États-Unis",
-   "date": "2016-07-26"
+   "attribution": "(c) mwbirdco, some rights reserved (CC BY-NC)",
+   "obs": 29998164,
+   "place": "1155–1699 S 1325 W, Farmington, UT, US",
+   "date": "2019-05-26"
   }
  ],
  "wiki": {
   "title": "Forster's tern",
   "url": "https://en.wikipedia.org/wiki/Forster%27s_tern",
-  "revision": 1376735020,
+  "revision": 1380680716,
   "sections": [
    {
     "h": null,

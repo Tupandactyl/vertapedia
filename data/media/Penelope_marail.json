@@ -1,10 +1,10 @@
 {
  "sci": "Penelope marail",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 2064,
   "name": "Penelope marail",
-  "observations": 103,
+  "observations": 115,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Marail_guan",
   "common": "Marail Guan"
  },
@@ -18,12 +18,12 @@
    "date": "2019-07-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/220179732/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766781464/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Sébastien SANT, some rights reserved (CC BY-NC)",
-   "obs": 129553491,
-   "place": "Saül, Guyane française, savane-roche Dachine, zone coeur du Parc Amazonien de Guyane",
-   "date": "2017-06-24"
+   "attribution": "(c) coraline973, some rights reserved (CC BY-NC)",
+   "obs": 416359166,
+   "place": "Cayenne, GF",
+   "date": "2026-11-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/395205153/{size}.jpg",
@@ -32,6 +32,30 @@
    "obs": 223066939,
    "place": "Brownsweg, Suriname",
    "date": "2023-10-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/220179732/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sébastien SANT, some rights reserved (CC BY-NC)",
+   "obs": 129553491,
+   "place": "Saül, Guyane française, savane-roche Dachine, zone coeur du Parc Amazonien de Guyane",
+   "date": "2017-06-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/635280513/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Glenn Perelson, some rights reserved (CC BY-NC)",
+   "obs": 348341759,
+   "place": "Kurukukari, Guyana",
+   "date": "2026-02-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/744367625/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) nicoledieperink, some rights reserved (CC BY-NC)",
+   "obs": 405270284,
+   "place": "Coeroenie, Suriname",
+   "date": "2026-09-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342116950/{size}.jpeg",
@@ -48,36 +72,12 @@
    "obs": 242152286,
    "place": "Réserve des Nouragues, Régina, French Guiana",
    "date": "2024-09-08"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/635280513/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Glenn Perelson, some rights reserved (CC BY-NC)",
-   "obs": 348341759,
-   "place": "Kurukukari, Guyana",
-   "date": "2026-02-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/473240763/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nicolas Delarue, some rights reserved (CC BY-NC)",
-   "obs": 263429451,
-   "place": "8MF6+2GJ, Route De Belizon, Roura 97352, Guyane française",
-   "date": "2025-01-25"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/618250110/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) christian marty, some rights reserved (CC BY-NC)",
-   "obs": 339817938,
-   "place": "Saül 97314, Guyane française",
-   "date": "2026-02-19"
   }
  ],
  "wiki": {
   "title": "Marail guan",
   "url": "https://en.wikipedia.org/wiki/Marail_guan",
-  "revision": 1339390425,
+  "revision": 1380565828,
   "sections": [
    {
     "h": null,
@@ -156,7 +156,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12763038/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Mike G. Rutherford, some rights reserved (CC BY-NC), uploaded by Mike G. Rutherford",
+   "attribution": "(c) Mike G. Rutherford, certains droits réservés (CC BY-NC), publiées par Mike G. Rutherford",
    "photo": 12763038,
    "pos": 1
   }

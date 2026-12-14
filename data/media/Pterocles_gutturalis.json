@@ -1,10 +1,10 @@
 {
  "sci": "Pterocles gutturalis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 117084,
   "name": "Pterocles gutturalis",
-  "observations": 439,
+  "observations": 459,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Yellow-throated_sandgrouse",
   "common": "Yellow-throated Sandgrouse"
  },
@@ -42,6 +42,14 @@
    "date": "2017-02-14"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/749007536/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Lynne Correia, some rights reserved (CC BY-NC)",
+   "obs": 407572256,
+   "place": "Mumbwa, Zambia",
+   "date": "2026-05-16"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166913786/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC)",
@@ -58,26 +66,18 @@
    "date": "2025-04-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/577810094/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/723998004/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Richard Johnstone, some rights reserved (CC BY-NC)",
-   "obs": 319638082,
-   "place": "Hwange, Zimbabwe",
-   "date": "2025-09-25"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/539455006/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) chloeebeebe, some rights reserved (CC BY-NC)",
-   "obs": 299435647,
-   "place": "Itilima, Serengeti National Park, TZ-SI, TZ",
-   "date": "2025-07-18"
+   "attribution": "(c) Reginald Tshepo, some rights reserved (CC BY-NC)",
+   "obs": 394887658,
+   "place": "Thabazimbi Local Municipality, South Africa",
+   "date": "2026-08-27"
   }
  ],
  "wiki": {
   "title": "Yellow-throated sandgrouse",
   "url": "https://en.wikipedia.org/wiki/Yellow-throated_sandgrouse",
-  "revision": 1321666601,
+  "revision": 1380727115,
   "sections": [
    {
     "h": null,
@@ -90,7 +90,7 @@
     "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "Pterocles gutturalis is one of the 16 species in Pteroclidae, the only family in the order Pterocliformes. Early morphological analyses placed the group at an intermediate position between fowls and pigeons (Columbiformes).  However, a later study on feather structure suggest a closer evolutionary connection with shorebirds (Charadriiformes).",
+     "Pterocles gutturalis is one of the 16 species in Pteroclidae, the only family in the order Pterocliformes. Early morphological analyses placed the group at an intermediate position between fowls and pigeons (Columbiformes). However, a later study on feather structure suggest a closer evolutionary connection with shorebirds (Charadriiformes).",
      "Molecular and behavioural analyses support that the yellow-throated sandgrouse is part of the short-tailed clade, which also includes  the Madagascar sandgrouse (P. personatus), and the crowned sandgrouse (P. coronatus).  Genetic assessments indicate that P. personatus, a species found only in Madagascar, is the sister species of the yellow-throated sandgrouse. The species was divided into two subspecies with the description of subspecies P. g. saturatior in 1900."
     ]
    },

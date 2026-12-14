@@ -1,10 +1,10 @@
 {
  "sci": "Centropus milo",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1635,
   "name": "Centropus milo",
-  "observations": 17,
+  "observations": 21,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Buff-headed_coucal",
   "common": "Buff-headed Coucal"
  },
@@ -42,6 +42,14 @@
    "date": "2004-07-06"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/750810559/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Oscar Thomas, some rights reserved (CC BY-NC)",
+   "obs": 408448262,
+   "place": "Mount Austen, Solomon Islands",
+   "date": "2025-03-23"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/705065924/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) narelle_wilson, some rights reserved (CC BY-NC)",
@@ -64,20 +72,12 @@
    "obs": 155973666,
    "place": "Mount Austen, Solomon Islands",
    "date": "2023-04-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/156632051/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Bird Explorers, some rights reserved (CC BY-NC)",
-   "obs": 94423547,
-   "place": "Mbelaha, Solomon Islands",
-   "date": "2004-07-06"
   }
  ],
  "wiki": {
   "title": "Buff-headed coucal",
   "url": "https://en.wikipedia.org/wiki/Buff-headed_coucal",
-  "revision": 1354934653,
+  "revision": 1379733708,
   "sections": [
    {
     "h": null,

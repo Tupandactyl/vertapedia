@@ -1,10 +1,10 @@
 {
  "sci": "Odontophorus guttatus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1360,
   "name": "Odontophorus guttatus",
-  "observations": 454,
+  "observations": 467,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Spotted_wood_quail",
   "common": "Spotted Wood-Quail"
  },
@@ -18,12 +18,28 @@
    "date": "2022-03-18"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/622584703/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) ldbruyn, some rights reserved (CC BY-NC)",
+   "obs": 341938386,
+   "place": "J55H+C2Q Parque Nacional Los Quetzales, San José, Santa María, Costa Rica",
+   "date": "2026-03-06"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347353154/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Paul Norwood, some rights reserved (CC BY-NC)",
    "obs": 197252255,
    "place": "San José Province, Dota, Costa Rica",
    "date": "2024-01-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/697495948/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) P_Slichter, some rights reserved (CC BY-NC)",
+   "obs": 381209308,
+   "place": "San José Province, San Gerardo de Dota, Costa Rica",
+   "date": "2019-04-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/116991896/{size}.jpeg",
@@ -56,28 +72,12 @@
    "obs": 329685466,
    "place": "San José Province, Rivas, Costa Rica",
    "date": "2025-09-25"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/587694934/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Dan Fitzgerald (Fitz), some rights reserved (CC BY-NC)",
-   "obs": 324673565,
-   "place": "Nueva California, Provincia de Chiriquí, Panama",
-   "date": "2025-10-25"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177543117/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC)",
-   "obs": 105769900,
-   "place": "San José Province, Dota, Costa Rica",
-   "date": "2022-01-19"
   }
  ],
  "wiki": {
   "title": "Spotted wood quail",
   "url": "https://en.wikipedia.org/wiki/Spotted_wood_quail",
-  "revision": 1315281066,
+  "revision": 1379734702,
   "sections": [
    {
     "h": null,

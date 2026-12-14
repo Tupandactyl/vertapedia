@@ -1,10 +1,10 @@
 {
  "sci": "Hydroprogne caspia",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 144537,
   "name": "Hydroprogne caspia",
-  "observations": 48072,
+  "observations": 49360,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Caspian_tern",
   "common": "Caspian Tern"
  },
@@ -18,28 +18,20 @@
    "date": "2025-06-21"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/684843957/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Владимир Тарасов, some rights reserved (CC BY-NC)",
+   "obs": 372197810,
+   "place": "Бердюжский р-н, Тюменская обл., Россия",
+   "date": "2026-05-24"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/486575116/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Jef-B, some rights reserved (CC BY-NC)",
    "obs": 270553341,
    "place": "Richland, WA, USA",
    "date": "2025-04-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/317834382/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Viktor N. Chekan, some rights reserved (CC BY-NC)",
-   "obs": 182303994,
-   "place": "Кингисеппский р-н, Ленинградская обл., Россия",
-   "date": "2023-09-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250760098/{size}.png",
-   "license": "cc-by-nc",
-   "attribution": "(c) kaynine35, some rights reserved (CC BY-NC)",
-   "obs": 145923817,
-   "place": "Carteret County, NC, USA",
-   "date": "2022-04-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465585399/{size}.jpeg",
@@ -50,12 +42,12 @@
    "date": "2015-07-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/666829308/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Daughter Dad, some rights reserved (CC BY)",
-   "obs": 365245601,
-   "place": "Juab County, UT, USA",
-   "date": "2026-05-21"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/317834382/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Viktor N. Chekan, some rights reserved (CC BY-NC)",
+   "obs": 182303994,
+   "place": "Кингисеппский р-н, Ленинградская обл., Россия",
+   "date": "2023-09-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/353358584/{size}.jpg",
@@ -64,6 +56,14 @@
    "obs": 200298224,
    "place": "г. Сортавала, Респ. Карелия, Россия",
    "date": "2020-06-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250760098/{size}.png",
+   "license": "cc-by-nc",
+   "attribution": "(c) kaynine35, some rights reserved (CC BY-NC)",
+   "obs": 145923817,
+   "place": "Carteret County, NC, USA",
+   "date": "2022-04-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/618322674/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Caspian tern",
   "url": "https://en.wikipedia.org/wiki/Caspian_tern",
-  "revision": 1353553557,
+  "revision": 1380578518,
   "sections": [
    {
     "h": null,

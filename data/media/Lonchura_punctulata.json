@@ -1,14 +1,22 @@
 {
  "sci": "Lonchura punctulata",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 13893,
   "name": "Lonchura punctulata",
-  "observations": 32908,
+  "observations": 34811,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Scaly-breasted_munia",
   "common": "Scaly-breasted Munia"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/402725027/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Sunny Joseph, some rights reserved (CC BY)",
+   "obs": 227037145,
+   "place": "Chengamanad, Kerala, India",
+   "date": "2024-07-03"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/322657811/{size}.jpg",
    "license": "cc-by-nc",
@@ -16,14 +24,6 @@
    "obs": 184812433,
    "place": "M3MQ+JVG ตำบล บางตีนเป็ด อำเภอเมืองฉะเชิงเทรา ฉะเชิงเทรา 24000 ประเทศไทย",
    "date": "2023-09-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/402725027/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) sunnyjosef, some rights reserved (CC BY)",
-   "obs": 227037145,
-   "place": "Chengamanad, Kerala, India",
-   "date": "2024-07-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/531778510/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Scaly-breasted munia",
   "url": "https://en.wikipedia.org/wiki/Scaly-breasted_munia",
-  "revision": 1367060679,
+  "revision": 1388819639,
   "sections": [
    {
     "h": null,

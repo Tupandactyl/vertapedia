@@ -1,14 +1,22 @@
 {
  "sci": "Treron capellei",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 3429,
   "name": "Treron capellei",
-  "observations": 106,
+  "observations": 110,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Large_green_pigeon",
   "common": "Large Green-Pigeon"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/320603937/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Wilson Yau, some rights reserved (CC BY-NC)",
+   "obs": 183740522,
+   "place": "Kinabatangan, MY-SA, MY",
+   "date": "2023-09-02"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/378855474/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +32,22 @@
    "obs": 326073820,
    "place": "Sabah, MY",
    "date": "2013-11-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/747973046/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Alfuil, some rights reserved (CC BY-NC)",
+   "obs": 407060888,
+   "place": "Kinabatangan, MY-SA, MY",
+   "date": "2026-06-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/447837652/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Litty and Philipp, some rights reserved (CC BY-NC)",
+   "obs": 250406877,
+   "place": "Sabah, MY",
+   "date": "2022-12-30"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/536862077/{size}.jpg",
@@ -42,42 +66,18 @@
    "date": "2025-08-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/447837652/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Philipp, some rights reserved (CC BY-NC)",
-   "obs": 250406877,
-   "place": "Sabah, MY",
-   "date": "2022-12-30"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350794743/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Victor Heng, some rights reserved (CC BY)",
-   "obs": 198968725,
-   "place": "Jerantut, MY-PH, MY",
-   "date": "2024-02-06"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/269815802/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Thet Zaw Naing, some rights reserved (CC BY-NC)",
    "obs": 156058768,
    "place": "Myanmar",
    "date": "2015-05-31"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/546169642/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) damiangan, some rights reserved (CC BY-NC)",
-   "obs": 303036825,
-   "place": "Malaysia",
-   "date": "2025-08-02"
   }
  ],
  "wiki": {
   "title": "Large green pigeon",
   "url": "https://en.wikipedia.org/wiki/Large_green_pigeon",
-  "revision": 1314948433,
+  "revision": 1385827345,
   "sections": [
    {
     "h": null,

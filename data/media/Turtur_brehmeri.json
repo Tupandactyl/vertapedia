@@ -1,10 +1,10 @@
 {
  "sci": "Turtur brehmeri",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 3329,
   "name": "Turtur brehmeri",
-  "observations": 112,
+  "observations": 115,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Blue-headed_wood_dove",
   "common": "Blue-headed Wood-Dove"
  },
@@ -16,6 +16,14 @@
    "obs": 135408246,
    "place": "Ogooué et des Lacs, Gabun",
    "date": "2022-07-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/573449748/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) seanbrogan, some rights reserved (CC BY-NC)",
+   "obs": 317357856,
+   "place": "Goualougo",
+   "date": "2024-03-30"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29508642/{size}.jpeg",
@@ -34,14 +42,6 @@
    "date": "2023-12-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/573449748/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) seanbrogan, some rights reserved (CC BY-NC)",
-   "obs": 317357856,
-   "place": "Goualougo",
-   "date": "2024-03-30"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341674235/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) thierry_aebischer_chinko, some rights reserved (CC BY-NC)",
@@ -50,20 +50,20 @@
    "date": "2015-04-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/171725332/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC)",
-   "obs": 102695667,
-   "place": "Jomoro, Ghana",
-   "date": "2021-11-18"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41543898/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Mathias D'haen, some rights reserved (CC BY-NC)",
    "obs": 26743622,
    "place": "Ituri, Democratic Republic of the Congo",
    "date": "2019-06-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/171725332/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC)",
+   "obs": 102695667,
+   "place": "Jomoro, Ghana",
+   "date": "2021-11-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/406125885/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Blue-headed wood dove",
   "url": "https://en.wikipedia.org/wiki/Blue-headed_wood_dove",
-  "revision": 1361686535,
+  "revision": 1379847407,
   "sections": [
    {
     "h": null,

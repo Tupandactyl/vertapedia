@@ -1,10 +1,10 @@
 {
  "sci": "Thalassoica antarctica",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4202,
   "name": "Thalassoica antarctica",
-  "observations": 295,
+  "observations": 370,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Antarctic_petrel",
   "common": "Antarctic Petrel"
  },
@@ -26,20 +26,20 @@
    "date": "2025-12-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/641970423/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Kate E Sutherland, some rights reserved (CC BY-NC)",
-   "obs": 351764367,
-   "place": "Southern Ocean, AQ",
-   "date": "2026-01-21"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/590921073/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Andrew Plant, some rights reserved (CC BY-NC)",
    "obs": 326288820,
    "place": null,
    "date": "2022-11-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/641970423/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Kate E Sutherland, some rights reserved (CC BY-NC)",
+   "obs": 351764367,
+   "place": "Southern Ocean, AQ",
+   "date": "2026-01-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/211589052/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Antarctic petrel",
   "url": "https://en.wikipedia.org/wiki/Antarctic_petrel",
-  "revision": 1354730772,
+  "revision": 1382321952,
   "sections": [
    {
     "h": null,
@@ -108,8 +108,8 @@
     "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "The Antarctic petrel, as its name implies, lives and breeds in the Southern Ocean, and on the Antarctic islands. They nest on snow-free cliffs and rock faces, on the coast or on offshore islands. However, they have been found up to 250 km inland. Another common roosting spot is icebergs. Breeding colonies during the October–November breeding period, can be as large as 200,000 pairs. However, the largest single colony ever observed, Mühlig-Hofmann Mountains, was estimated to be about one million Antartic petrels, presumably including non-breeders and chicks.",
-     "They occasionally migrate to Australia or New Zealand in late winter. Unfortunately, this tends to occur when they're caught in a bad storm."
+     "The Antarctic petrel, as its name implies, lives and breeds in the Southern Ocean, and on the Antarctic islands. They nest on snow-free cliffs and rock faces, on the coast or on offshore islands. However, they have been found up to 250 km inland. Another common roosting spot is icebergs. Breeding colonies during the October–November breeding period, can be as large as 200,000 pairs. However, the largest single colony ever observed, Mühlig-Hofmann Mountains, was estimated to be about one million Antarctic petrels, presumably including non-breeders and chicks.",
+     "They occasionally migrate to Australia or New Zealand in late winter. This tends to occur when they are caught in a bad storm."
     ]
    },
    {

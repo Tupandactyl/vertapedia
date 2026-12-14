@@ -1,10 +1,10 @@
 {
  "sci": "Cepphus carbo",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4414,
   "name": "Cepphus carbo",
-  "observations": 670,
+  "observations": 722,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Spectacled_guillemot",
   "common": "Spectacled Guillemot"
  },
@@ -12,26 +12,10 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/419737416/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Геннадий, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Геннадий Колотин, some rights reserved (CC BY-NC)",
    "obs": 235971384,
    "place": "Подножье, Приморский край, Россия, 690922",
    "date": "2024-05-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/721757775/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Перова Маргарита Дмитриевна, some rights reserved (CC BY-NC)",
-   "obs": 393764315,
-   "place": "Korsakovskiy rayon, RU-SL, RU",
-   "date": "2026-08-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/404637833/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Андрей Семенов, some rights reserved (CC BY-NC)",
-   "obs": 228050082,
-   "place": "Vladivostok gorsovet, RU-PR, RU",
-   "date": "2024-07-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/137116341/{size}.jpg",
@@ -50,12 +34,28 @@
    "date": "2018-08-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/535340516/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Валерия Ковалева, some rights reserved (CC BY)",
-   "obs": 297261120,
-   "place": "Россия",
-   "date": "2025-07-12"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/721757775/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Перова Маргарита Дмитриевна, some rights reserved (CC BY-NC)",
+   "obs": 393764315,
+   "place": "Korsakovskiy rayon, RU-SL, RU",
+   "date": "2026-08-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/755057305/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Anna Shipilova | Анна Шипилова, some rights reserved (CC BY-NC)",
+   "obs": 410546267,
+   "place": "г. Владивосток, Приморский край, Россия",
+   "date": "2026-06-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/404637833/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Андрей Семенов, some rights reserved (CC BY-NC)",
+   "obs": 228050082,
+   "place": "Vladivostok gorsovet, RU-PR, RU",
+   "date": "2024-07-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/393915613/{size}.jpg",
@@ -66,12 +66,12 @@
    "date": "2024-05-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/555511888/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Vyacheslav Luzanov, some rights reserved (CC BY-NC)",
-   "obs": 307940940,
-   "place": "Kuril'skiy rayon, RU-SL, RU",
-   "date": "2024-06-07"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/535340516/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Валерия Ковалева, some rights reserved (CC BY)",
+   "obs": 297261120,
+   "place": "Россия",
+   "date": "2025-07-12"
   }
  ],
  "wiki": {

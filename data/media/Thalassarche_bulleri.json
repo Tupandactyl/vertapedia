@@ -1,10 +1,10 @@
 {
  "sci": "Thalassarche bulleri",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4087,
   "name": "Thalassarche bulleri",
-  "observations": 1407,
+  "observations": 1479,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Buller's_albatross",
   "common": "Buller's Albatross"
  },
@@ -16,14 +16,6 @@
    "obs": 228733717,
    "place": "Papanui Canyon",
    "date": "2024-07-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/565339247/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Genevieve Early, some rights reserved (CC BY)",
-   "obs": 313077116,
-   "place": "Southland Region, New Zealand",
-   "date": "2025-09-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/398788131/{size}.jpg",
@@ -40,6 +32,14 @@
    "obs": 373168647,
    "place": "Canterbury Region, New Zealand",
    "date": "2026-06-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/565339247/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Genevieve Early, some rights reserved (CC BY)",
+   "obs": 313077116,
+   "place": "Southland Region, New Zealand",
+   "date": "2025-09-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/500686898/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Buller's albatross",
   "url": "https://en.wikipedia.org/wiki/Buller%27s_albatross",
-  "revision": 1355295865,
+  "revision": 1385821953,
   "sections": [
    {
     "h": null,

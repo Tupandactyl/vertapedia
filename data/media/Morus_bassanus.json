@@ -1,10 +1,10 @@
 {
  "sci": "Morus bassanus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 3802,
   "name": "Morus bassanus",
-  "observations": 25479,
+  "observations": 26771,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Northern_gannet",
   "common": "Northern Gannet"
  },
@@ -18,20 +18,20 @@
    "date": "2025-09-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/234385469/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) François Libert, some rights reserved (CC BY-NC-SA)",
-   "obs": 137256306,
-   "place": "Percé, Québec, Canada",
-   "date": "2007-09-22"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/309837484/{size}.png",
    "license": "cc-by-nc",
    "attribution": "(c) Erica, some rights reserved (CC BY-NC)",
    "obs": 178094156,
    "place": "Newfoundland and Labrador, Canada",
    "date": "2023-07-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/234385469/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) François Libert, some rights reserved (CC BY-NC-SA)",
+   "obs": 137256306,
+   "place": "Percé, Québec, Canada",
+   "date": "2007-09-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/56534554/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Northern gannet",
   "url": "https://en.wikipedia.org/wiki/Northern_gannet",
-  "revision": 1367669947,
+  "revision": 1386481658,
   "sections": [
    {
     "h": null,

@@ -1,14 +1,22 @@
 {
  "sci": "Haematopus moquini",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4839,
   "name": "Haematopus moquini",
-  "observations": 4744,
+  "observations": 4971,
   "wikipedia_url": "http://en.wikipedia.org/wiki/African_oystercatcher",
   "common": "African Oystercatcher"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769890197/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Martin Etsebeth, some rights reserved (CC BY-NC)",
+   "obs": 417914321,
+   "place": "Overberg District Municipality, South Africa",
+   "date": "2026-11-30"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110668776/{size}.jpeg",
    "license": "cc-by-nc",
@@ -26,20 +34,20 @@
    "date": "2022-04-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/117994229/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Gigi Laidler, some rights reserved (CC BY-NC)",
-   "obs": 72378256,
-   "place": "West Coast National Park",
-   "date": "2012-12-23"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/191636128/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) lillywat, some rights reserved (CC BY-NC)",
    "obs": 113426931,
    "place": "Boland Mountain Complex, WC, ZA",
    "date": "2022-04-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/117994229/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gigi Laidler, some rights reserved (CC BY-NC)",
+   "obs": 72378256,
+   "place": "West Coast National Park",
+   "date": "2012-12-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/215916390/{size}.jpg",
@@ -64,26 +72,18 @@
    "obs": 107463966,
    "place": "Nelson Mandela Bay, ZA-EC, ZA",
    "date": "2022-02-25"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/173720113/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Gareth Bain, some rights reserved (CC BY-NC)",
-   "obs": 103751231,
-   "place": "Macassar WTP--Lower Estuary",
-   "date": "2021-12-27"
   }
  ],
  "wiki": {
   "title": "African oystercatcher",
   "url": "https://en.wikipedia.org/wiki/African_oystercatcher",
-  "revision": 1362501783,
+  "revision": 1388022532,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The African oystercatcher or African black oystercatcher (Haematopus moquini)  is a large charismatic wader resident to the mainland coasts and offshore islands of southern Africa. This oystercatcher has a population of over 6,000 adults, which breed between November and April. The scientific name moquini commemorates the French naturalist Alfred Moquin-Tandon who discovered and named this species before Bonaparte."
+     "The African oystercatcher or African black oystercatcher (Haematopus moquini) is a large charismatic wader resident to the mainland coasts and offshore islands of southern Africa. This oystercatcher has a population of over 6,000 adults, which breed between November and April. The scientific name moquini commemorates the French naturalist Alfred Moquin-Tandon who discovered and named this species before Bonaparte."
     ]
    },
    {
@@ -128,7 +128,7 @@
     "h": "Breeding",
     "level": 3,
     "paras": [
-     "The nest is a bare scrape on pebbles, sand or shingle within about 30 metres (98 ft) of the high-water mark. On rock ledges there may be a rim of shells to keep the eggs in place. The female generally lays two  eggs, but there may be one or three, which are incubated by both adults. The incubation period varies between 27 and 39 days and the young take a further 38 or so days to fledge. Breeding success is greater on offshore islands where there are few predators and less disturbance than mainland sites.",
+     "The nest is a bare scrape on pebbles, sand or shingle within about 30 metres (98 ft) of the high-water mark. On rock ledges there may be a rim of shells to keep the eggs in place. The female generally lays two eggs, but there may be one or three, which are incubated by both adults. The incubation period varies between 27 and 39 days and the young take a further 38 or so days to fledge. Breeding success is greater on offshore islands where there are few predators and less disturbance than mainland sites.",
      "The eggs average about 65 mm (2.6 in) in length, ranging from 45 to 73 mm (1.8 to 2.9 in), and have a breadth of 41 mm (1.6 in), ranging from 34 to 45 cm (13 to 18 in)."
     ]
    },

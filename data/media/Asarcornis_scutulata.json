@@ -1,10 +1,10 @@
 {
  "sci": "Asarcornis scutulata",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 513577,
   "name": "Asarcornis scutulata",
-  "observations": 119,
+  "observations": 130,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-winged_duck",
   "common": "White-winged Duck"
  },
@@ -24,6 +24,14 @@
    "obs": 235495665,
    "place": "Thailand",
    "date": "2019-04-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465310979/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Marc Thibault, some rights reserved (CC BY-NC)",
+   "obs": 259237702,
+   "place": "Assam, IN",
+   "date": "2024-12-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248967679/{size}.jpg",
@@ -58,14 +66,6 @@
    "date": "2022-04-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465310979/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Marc Thibault, some rights reserved (CC BY-NC)",
-   "obs": 259237702,
-   "place": "Assam, IN",
-   "date": "2024-12-14"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170560141/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Avinash Bhagat, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "White-winged duck",
   "url": "https://en.wikipedia.org/wiki/White-winged_duck",
-  "revision": 1370702099,
+  "revision": 1380566672,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Fregata ariel",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4634,
   "name": "Fregata ariel",
-  "observations": 1979,
+  "observations": 2103,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Lesser_frigatebird",
   "common": "Lesser Frigatebird"
  },
@@ -26,12 +26,28 @@
    "date": "2024-03-10"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470794255/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ryan E. Gray, some rights reserved (CC BY-NC)",
+   "obs": 261999650,
+   "place": "Nabire Regency, Papua, Indonesia",
+   "date": "2012-10-18"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/468286421/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) jspaulding, some rights reserved (CC BY-NC)",
    "obs": 260734031,
    "place": "La Jolla Blvd. at Arenas St.",
    "date": "2025-02-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/671339140/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Alexander A. Fomichev, some rights reserved (CC BY)",
+   "obs": 367603532,
+   "place": "Russia, Primorsky Krai, Gamova Cape",
+   "date": "2026-05-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/258321116/{size}.jpg",
@@ -56,28 +72,12 @@
    "obs": 399603365,
    "place": "대한민국 부산광역시 기장군",
    "date": "2026-07-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/671339140/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Alexander A. Fomichev, some rights reserved (CC BY)",
-   "obs": 367603532,
-   "place": "Russia, Primorsky Krai, Gamova Cape",
-   "date": "2026-05-18"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/17252106/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Wnature, some rights reserved (CC BY-NC)",
-   "obs": 12035472,
-   "place": "马来西亚沙巴",
-   "date": "2013-03-02"
   }
  ],
  "wiki": {
   "title": "Lesser frigatebird",
   "url": "https://en.wikipedia.org/wiki/Lesser_frigatebird",
-  "revision": 1368966157,
+  "revision": 1390755179,
   "sections": [
    {
     "h": null,

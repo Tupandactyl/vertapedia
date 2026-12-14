@@ -1,10 +1,10 @@
 {
  "sci": "Buceros rhinoceros",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 5532,
   "name": "Buceros rhinoceros",
-  "observations": 1957,
+  "observations": 2079,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Rhinoceros_hornbill",
   "common": "Rhinoceros Hornbill"
  },
@@ -24,6 +24,14 @@
    "obs": 316271901,
    "place": "Jawa Timur, ID",
    "date": "2025-04-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/740761170/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jet Aitken, some rights reserved (CC BY-NC)",
+   "obs": 403449134,
+   "place": "Kinabatangan, MY-SA, MY",
+   "date": "2025-06-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/99373666/{size}.jpeg",
@@ -58,14 +66,6 @@
    "date": "2026-01-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/153670565/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) owling, some rights reserved (CC BY-NC)",
-   "obs": 92781495,
-   "place": "Pahang, MY",
-   "date": "2019-06-03"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/79339318/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) penterd, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Rhinoceros hornbill",
   "url": "https://en.wikipedia.org/wiki/Rhinoceros_hornbill",
-  "revision": 1373061700,
+  "revision": 1387167363,
   "sections": [
    {
     "h": null,

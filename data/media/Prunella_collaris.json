@@ -1,10 +1,10 @@
 {
  "sci": "Prunella collaris",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 13996,
   "name": "Prunella collaris",
-  "observations": 6697,
+  "observations": 7028,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Alpine_accentor",
   "common": "Alpine Accentor"
  },
@@ -50,14 +50,6 @@
    "date": "2021-08-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/555050848/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Lucija Makuc, some rights reserved (CC BY-NC)",
-   "obs": 307702760,
-   "place": "Srednja Vas v Bohinju, Bohinj, SI",
-   "date": "2025-08-20"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/711181815/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Valia Pavlou, some rights reserved (CC BY-NC)",
@@ -66,18 +58,26 @@
    "date": "2025-08-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55794750/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772265833/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) pelagicgraf, some rights reserved (CC BY-NC)",
-   "obs": 35386963,
-   "place": "61389 Schmitten, Deutschland",
-   "date": "2016-04-08"
+   "attribution": "(c) 김대환, 이선미, some rights reserved (CC BY-NC)",
+   "obs": 419088112,
+   "place": "대한민국 경상남도 양산시 동면",
+   "date": "2008-12-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/555050848/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Lucija Makuc, some rights reserved (CC BY-NC)",
+   "obs": 307702760,
+   "place": "Srednja Vas v Bohinju, Bohinj, SI",
+   "date": "2025-08-20"
   }
  ],
  "wiki": {
   "title": "Alpine accentor",
   "url": "https://en.wikipedia.org/wiki/Alpine_accentor",
-  "revision": 1365957288,
+  "revision": 1389554605,
   "sections": [
    {
     "h": null,
@@ -143,35 +143,35 @@
    "license": "cc-by-nc",
    "attribution": "(c) Attila Steiner, some rights reserved (CC BY-NC), uploaded by Attila Steiner",
    "photo": 475605508,
-   "pos": 1
+   "pos": 2
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2744491/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Kim, Hyun-tae, some rights reserved (CC BY), uploaded by Kim, Hyun-tae",
    "photo": 2744491,
-   "pos": 2
+   "pos": 3
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1806729/{size}.jpg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) Philippe  Garcelon, some rights reserved (CC BY-NC-SA)",
    "photo": 1806729,
-   "pos": 3
+   "pos": 4
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/257324511/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) didierbas, some rights reserved (CC BY-NC)",
    "photo": 257324511,
-   "pos": 4
+   "pos": 5
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2744492/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Kim, Hyun-tae, some rights reserved (CC BY), uploaded by Kim, Hyun-tae",
    "photo": 2744492,
-   "pos": 6
+   "pos": 7
   }
  ]
 }

@@ -1,22 +1,14 @@
 {
  "sci": "Oxyura jamaicensis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 850859,
   "name": "Oxyura jamaicensis",
-  "observations": 60776,
+  "observations": 63342,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Ruddy_duck",
   "common": "Ruddy Duck"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/80394618/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) aguilargm, some rights reserved (CC BY-NC)",
-   "obs": 50626322,
-   "place": "Cd. de México, México",
-   "date": "2019-05-01"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/195474739/{size}.jpeg",
    "license": "cc-by-nc",
@@ -32,6 +24,14 @@
    "obs": 119793335,
    "place": "Zoológico de San Juan de Aragón, 07920 Ciudad de México, CDMX, Mexico",
    "date": "2022-05-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/80394618/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) aguilargm, some rights reserved (CC BY-NC)",
+   "obs": 50626322,
+   "place": "Cd. de México, México",
+   "date": "2019-05-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/364941588/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Ruddy duck",
   "url": "https://en.wikipedia.org/wiki/Ruddy_duck",
-  "revision": 1356932016,
+  "revision": 1386448743,
   "sections": [
    {
     "h": null,

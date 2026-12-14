@@ -1,10 +1,10 @@
 {
  "sci": "Columba malherbii",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 3010,
   "name": "Columba malherbii",
-  "observations": 33,
+  "observations": 34,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Island_bronze-naped_pigeon",
   "common": "São Tomé Pigeon"
  },
@@ -50,14 +50,6 @@
    "date": "2017-09-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611166306/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Vasco Valadares, some rights reserved (CC BY-NC)",
-   "obs": 336334237,
-   "place": null,
-   "date": "2017-09-11"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/468911698/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) William Stephens, some rights reserved (CC BY)",
@@ -66,18 +58,26 @@
    "date": "2025-01-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/65403890/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Thomas Ebner, some rights reserved (CC BY)",
-   "obs": 41239697,
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611166306/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Vasco Valadares, some rights reserved (CC BY-NC)",
+   "obs": 336334237,
    "place": null,
-   "date": "2017-10-19"
+   "date": "2017-09-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9787813/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 7510126,
+   "place": null,
+   "date": "2017-08-06"
   }
  ],
  "wiki": {
   "title": "Island bronze-naped pigeon",
   "url": "https://en.wikipedia.org/wiki/Island_bronze-naped_pigeon",
-  "revision": 1354649345,
+  "revision": 1380739835,
   "sections": [
    {
     "h": null,

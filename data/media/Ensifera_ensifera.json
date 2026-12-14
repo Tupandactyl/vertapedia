@@ -1,14 +1,22 @@
 {
  "sci": "Ensifera ensifera",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 6458,
   "name": "Ensifera ensifera",
-  "observations": 1262,
+  "observations": 1315,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Sword-billed_hummingbird",
   "common": "Sword-billed Hummingbird"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/313301379/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) David Torres, some rights reserved (CC BY-NC)",
+   "obs": 60393393,
+   "place": "Distrito Metropolitano de Quito, Ecuador",
+   "date": "2020-09-20"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344038521/{size}.jpg",
    "license": "cc-by-nc",
@@ -42,14 +50,6 @@
    "date": "2020-11-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/313301379/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David Torres, some rights reserved (CC BY-NC)",
-   "obs": 60393393,
-   "place": "Distrito Metropolitano de Quito, Ecuador",
-   "date": "2020-09-20"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/590932749/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Juan Carlos,Narváez Dobronski, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Sword-billed hummingbird",
   "url": "https://en.wikipedia.org/wiki/Sword-billed_hummingbird",
-  "revision": 1371826450,
+  "revision": 1381380254,
   "sections": [
    {
     "h": null,
@@ -130,7 +130,7 @@
     "h": "Diet and feeding",
     "level": 3,
     "paras": [
-     "The sword-billed hummingbird is a specialist feeder, feeding mainly on the nectar of flowers with long corollas, including Brugsmania sanguinea, Datura stramonium, Passiflora mixta, P. pinnatistiplua, P. mollissima and P. sexflora, along with flowers from the genera Aethanthus, Fuchsia, Salpichroa, and Solanum. It probes flowers from below while feeding, and is a trap-line feeder, visiting a specific series of flowers in a regular, consistent sequence. It also hawks for insects, catching flying insects by keeping the bill open."
+     "The sword-billed hummingbird is a specialist feeder, feeding mainly on the nectar of flowers with long corollas, including Brugmansia sanguinea, Datura stramonium, Passiflora mixta, P. pinnatistiplua, P. mollissima and P. sexflora, along with flowers from the genera Aethanthus, Fuchsia, Salpichroa, and Solanum. It probes flowers from below while feeding, and is a trap-line feeder, visiting a specific series of flowers in a regular, consistent sequence. It also hawks for insects, catching flying insects by keeping the bill open."
     ]
    },
    {

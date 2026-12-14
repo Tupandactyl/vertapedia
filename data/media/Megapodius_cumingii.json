@@ -1,10 +1,10 @@
 {
  "sci": "Megapodius cumingii",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 2019,
   "name": "Megapodius cumingii",
-  "observations": 147,
+  "observations": 166,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Philippine_megapode",
   "common": "Philippine Megapode"
  },
@@ -18,9 +18,17 @@
    "date": "2024-02-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/317348122/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/748856905/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) lunarjade, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Charley Hesse, some rights reserved (CC BY-NC)",
+   "obs": 407495760,
+   "place": "Bitung City, North Sulawesi, Indonesia",
+   "date": "2026-10-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/317348122/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) lunarjade, some rights reserved (CC BY)",
    "obs": 182052936,
    "place": "Pulau Mantanani Besar, Sabah, Malaysia",
    "date": "2023-08-14"
@@ -34,12 +42,20 @@
    "date": "2025-07-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/277154513/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/720127036/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Scott Bowers, some rights reserved (CC BY-NC)",
-   "obs": 160391786,
-   "place": "Kampong Mantanani",
-   "date": "2023-03-18"
+   "attribution": "(c) Sebastian Ow, some rights reserved (CC BY-NC)",
+   "obs": 392916008,
+   "place": "H557+P9V Tangkoko Nature Reserve, Batuputih Atas, Kec. Ranowulu, Kota Bitung, Sulawesi Utara, Indonesia",
+   "date": "2026-08-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/747839434/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Alfuil, some rights reserved (CC BY-NC)",
+   "obs": 407038390,
+   "place": "Kampong Mantanani, Sabah, 马来西亚",
+   "date": "2026-05-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/541207935/{size}.jpg",
@@ -50,34 +66,18 @@
    "date": "2025-07-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/720127036/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/277154513/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Sebastian Ow, some rights reserved (CC BY-NC)",
-   "obs": 392916008,
-   "place": "H557+P9V Tangkoko Nature Reserve, Batuputih Atas, Kec. Ranowulu, Kota Bitung, Sulawesi Utara, Indonesia",
-   "date": "2026-08-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/681418713/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Eng Kai Yeo, some rights reserved (CC BY-NC)",
-   "obs": 372885517,
-   "place": "Sabah, MY",
-   "date": "2026-06-18"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/352565496/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Stephen John Davies, some rights reserved (CC BY-NC)",
-   "obs": 199886944,
-   "place": "Bitung City, North Sulawesi, Indonesia",
-   "date": "2023-11-03"
+   "attribution": "(c) Scott Bowers, some rights reserved (CC BY-NC)",
+   "obs": 160391786,
+   "place": "Kampong Mantanani",
+   "date": "2023-03-18"
   }
  ],
  "wiki": {
   "title": "Philippine megapode",
   "url": "https://en.wikipedia.org/wiki/Philippine_megapode",
-  "revision": 1349136677,
+  "revision": 1379735924,
   "sections": [
    {
     "h": null,

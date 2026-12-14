@@ -1,22 +1,14 @@
 {
  "sci": "Corvus corax",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 8010,
   "name": "Corvus corax",
-  "observations": 193717,
+  "observations": 201548,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Common_raven",
   "common": "Common Raven"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344773724/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Cos van Wermeskerken, some rights reserved (CC BY-NC)",
-   "obs": 195905936,
-   "place": "Nanaimo, BC, Canada",
-   "date": "2018-07-05"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/626577860/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 343921619,
    "place": "PO Box 6398, Sitka, AK 99835, USA",
    "date": "2026-03-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344773724/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Cos van Wermeskerken, some rights reserved (CC BY-NC)",
+   "obs": 195905936,
+   "place": "Nanaimo, BC, Canada",
+   "date": "2018-07-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462471314/{size}.jpg",
@@ -50,20 +50,20 @@
    "date": "2020-04-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/381522855/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Mila C., some rights reserved (CC BY)",
-   "obs": 215780666,
-   "place": "South Rim, Arizona 86023, USA",
-   "date": "2023-07-23"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15529686/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Jonathan Williams, some rights reserved (CC BY-NC)",
    "obs": 11014929,
    "place": "Carlsbad Blvd, Carlsbad, CA, US",
    "date": "2017-07-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/381522855/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Mila C., some rights reserved (CC BY)",
+   "obs": 215780666,
+   "place": "South Rim, Arizona 86023, USA",
+   "date": "2023-07-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/619392125/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Common raven",
   "url": "https://en.wikipedia.org/wiki/Common_raven",
-  "revision": 1378343705,
+  "revision": 1390739129,
   "sections": [
    {
     "h": null,
@@ -107,7 +107,7 @@
     "h": "Subspecies",
     "level": 3,
     "paras": [
-     "Most authorities, including the IOC World Bird List and the Handbook of the Birds of the World, currently accept 11 subspecies, though some only accept eight; of the six subspecies accepted by IOC and HBW in the Western Palearctic region, only four are accepted by Shirihai."
+     "Most authorities, including the IOC World Bird List and the Handbook of the Birds of the World (HBW), currently accept 11 subspecies, though some only accept eight; of the six subspecies accepted by IOC and HBW in the Western Palearctic region, only four are accepted by Shirihai."
     ]
    },
    {
@@ -129,7 +129,7 @@
      "A mature common raven ranges between 54 and 71 cm (21 and 28 in) and has a wingspan of 116 to 153 cm (46 to 60 in). Recorded weights range from 0.69 to 2.250 kg (1.52 to 4.96 lb), thus making the common raven one of the heaviest passerines. Birds from colder regions such as the Himalayas and Greenland are generally larger with slightly larger bills, while those from warmer regions are smaller with proportionally smaller bills. Representative of the size variation in the species, ravens from California weighed an average of 0.784 kg (1.73 lb), those from Alaska weighed an average of 1.135 kg (2.50 lb) and those from Nova Scotia weighed an average of 1.230 kg (2.71 lb). The bill is large and slightly curved, with a culmen length of 5.7 to 8.5 cm (2.2 to 3.3 in), one of the largest bills amongst passerines (only the thick-billed raven and white-necked raven have larger bills). It has a longish, strongly graduated tail, at 20 to 26.3 cm (7.9 to 10.4 in), and mostly iridescent black plumage, and a dark brown iris. The throat feathers are elongated and pointed and the bases of the neck feathers are pale brownish-grey. The legs and feet are stout and strong, with a tarsus length of 6 to 7.2 cm (2.4 to 2.8 in). The juvenile plumage is similar but duller, with a blue-grey iris, and pinkish gape at first.",
      "Apart from its greater size, the common raven differs from related crows by having a larger and heavier black beak, shaggy feathers around the throat, longer bristles above the beak, and a longer, wedge-shaped tail. Flying ravens are distinguished from crows by their tail shape, larger wing area, and more stable soaring style, which generally involves less wing flapping. Despite their bulk, ravens are easily as agile in flight as their smaller cousins. In flight the feathers produce a creaking sound that has been likened to the rustle of silk. The voice of ravens is also quite distinct, its usual call being a deep croak of a much more sonorous quality than a crow's call, though the calls of other ravens like the fan-tailed raven and brown-necked raven can be confused where they occur together with common ravens in parts of southwest Asia and northern Africa; of these two, the fan-tailed raven is more similar in calls but has a very different shape with its broad wings and very short tail, while the brown-necked raven can be very hard to distinguish on plumage, but has somewhat more crow-like calls. In North America, the Chihuahuan raven (C. cryptoleucus) is fairly similar to the relatively small common ravens of the American southwest and is best distinguished by the still relatively smaller size of its bill, beard and body and relatively longer tail. The all-black carrion crow (C. corone) and rook (C. frugilegus) in Europe may suggest a raven due to their largish bill but are still distinctly smaller and have the wing and tail shapes typical of crows.",
      "In the Faroe Islands, a now-extinct pied colour morph of this species existed, known as the pied raven; the ordinary black-coloured common ravens remain widespread in the archipelago. White ravens are occasionally found in the wild. Some in British Columbia lacked the pink eyes of an albino, and were instead leucistic, a condition where an animal lacks any of several different types of pigment, not simply melanin.",
-     "Common ravens have a wide range of vocalizations which are of interest to ornithologists. Gwinner carried out important studies in the early 1960s, recording and photographing his findings in great detail. Fifteen to 30 categories of calls have been recorded for this species, most of which are used for social interaction. Calls recorded include alarm calls, chase calls, and flight calls. The species has a distinctive, deep, resonant prruk-prruk-prruk call, which to experienced listeners is unlike that of any other corvid. Its very wide and complex vocabulary includes a high, knocking toc-toc-toc, a dry, grating kraa, a low guttural rattle and some calls of an almost musical nature.",
+     "Common ravens have a wide range of vocalizations which are of interest to ornithologists. Gwinner carried out important studies in the early 1960s, recording and photographing his findings in great detail. Fifteen to thirty categories of calls have been recorded for this species, most of which are used for social interaction. Calls recorded include alarm calls, chase calls, and flight calls. The species has a distinctive, deep, resonant prruk-prruk-prruk call, which to experienced listeners is unlike that of any other corvid. Its very wide and complex vocabulary includes a high, knocking toc-toc-toc, a dry, grating kraa, a low guttural rattle and some calls of an almost musical nature.",
      "Like other corvids, the common raven can mimic sounds from their environment, including human speech. Non-vocal sounds produced by the common raven include wing whistles and bill snapping. Clapping or clicking has been observed more often in females than in males. If a member of a pair is lost, its mate reproduces the calls of its lost partner to encourage its return."
     ]
    },
@@ -214,7 +214,7 @@
     "paras": [
      "Compared to many smaller Corvus species (such as carrion crow and American crow), ravens prefer undisturbed mountain or forest habitat or rural areas over urban areas. In other areas, their numbers have increased dramatically and they have become agricultural pests. Common ravens can cause damage to crops, such as nuts and grain, or can harm livestock, particularly by killing young goat kids, lambs and calves. Ravens generally attack the faces of young livestock, but the more common raven behaviour of scavenging may be misidentified as predation by ranchers.",
      "In the western Mojave Desert, human settlement and land development have led to an estimated 16-fold increase in the common raven population over 25 years. Towns, landfills, sewage treatment plants and artificial ponds create sources of food and water for scavenging birds. Ravens also find nesting sites in utility poles and ornamental trees, and are attracted to roadkill on highways. The explosion in the common raven population in the Mojave has raised concerns for the desert tortoise, a threatened species. Common ravens prey upon juvenile tortoises, which have soft shells and move slowly. Plans to control the population have included shooting and trapping birds, as well as contacting landfill operators to ask that they reduce the amount of exposed garbage. A hunting bounty as a method of control was historically used in Finland from the mid-18th century until 1923. Culling has taken place to a limited extent in Alaska, where the population increase in common ravens is threatening the vulnerable Steller's eider (Polysticta stelleri).",
-     "Ravens, like other corvids, are definitive hosts of West Nile Virus (WNV). The transmission can be from infected birds to humans via Culex mosquito vectors, and ravens are susceptible to WNV. However, in a 2010 study, it was shown that the California Common Ravens did not have a high positivity rate of WNV."
+     "Ravens, like other corvids, are definitive hosts of West Nile virus (WNV). The transmission can be from infected birds to humans via Culex mosquito vectors, and ravens are susceptible to WNV. However, in a 2010 study, it was shown that the California Common Ravens did not have a high positivity rate of WNV."
     ]
    },
    {

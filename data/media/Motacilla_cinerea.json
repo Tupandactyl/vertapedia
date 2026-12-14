@@ -1,22 +1,14 @@
 {
  "sci": "Motacilla cinerea",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 13688,
   "name": "Motacilla cinerea",
-  "observations": 53128,
+  "observations": 55828,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Grey_wagtail",
   "common": "Grey Wagtail"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/682372222/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Artyom P., some rights reserved (CC BY-NC)",
-   "obs": 373399442,
-   "place": "Gatchinskiy rayon, RU-LN, RU",
-   "date": "2026-05-20"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/44900669/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,12 +18,28 @@
    "date": "2016-09-24"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/682372222/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Artyom P., some rights reserved (CC BY-NC)",
+   "obs": 373399442,
+   "place": "Gatchinskiy rayon, RU-LN, RU",
+   "date": "2026-05-20"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/440608513/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Sylvain Montagner, some rights reserved (CC BY)",
    "obs": 246771836,
    "place": "Saint-Pierre-des-Nids, France",
    "date": "2024-10-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/610148798/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jan Becker, some rights reserved (CC BY-NC)",
+   "obs": 335822631,
+   "place": "Darmstadt-West, Darmstadt, Deutschland",
+   "date": "2026-01-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347327537/{size}.jpg",
@@ -64,20 +72,12 @@
    "obs": 202662883,
    "place": "Γαύδος, Γαύδος, Κρήτη, GR",
    "date": "2024-03-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/618810546/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Natalia Grebenshchikova, some rights reserved (CC BY-NC)",
-   "obs": 340086851,
-   "place": "Гатчинский район, Ленинградская область, RU",
-   "date": "2026-02-23"
   }
  ],
  "wiki": {
   "title": "Grey wagtail",
   "url": "https://en.wikipedia.org/wiki/Grey_wagtail",
-  "revision": 1323720993,
+  "revision": 1387887606,
   "sections": [
    {
     "h": null,

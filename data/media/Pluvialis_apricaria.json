@@ -1,10 +1,10 @@
 {
  "sci": "Pluvialis apricaria",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4889,
   "name": "Pluvialis apricaria",
-  "observations": 10138,
+  "observations": 10758,
   "wikipedia_url": "http://en.wikipedia.org/wiki/European_golden_plover",
   "common": "European Golden-Plover"
  },
@@ -24,6 +24,22 @@
    "obs": 75065271,
    "place": "Московский р-н, Тверь, Тверская обл., Россия",
    "date": "2018-05-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/699635985/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Mathys Pugenger, some rights reserved (CC BY-NC)",
+   "obs": 382315510,
+   "place": "Staffin, Portree, Royaume-Uni",
+   "date": "2026-07-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764254506/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Diego González Dopico, some rights reserved (CC BY)",
+   "obs": 414015886,
+   "place": "Cádiz, España",
+   "date": "2026-11-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/577405436/{size}.jpg",
@@ -56,28 +72,12 @@
    "obs": 405259204,
    "place": "Богородский городской округ, Московская обл., Россия",
    "date": "2026-09-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177380250/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Croftylock, some rights reserved (CC BY-NC)",
-   "obs": 105686417,
-   "place": "Pumlumon Fawr, Aberystwyth SY23 3LE, UK",
-   "date": "2020-09-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629658337/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) theburningones, some rights reserved (CC BY-NC)",
-   "obs": 345501796,
-   "place": "Eure-et-Loir, Centre, FR",
-   "date": "2026-03-27"
   }
  ],
  "wiki": {
   "title": "European golden plover",
   "url": "https://en.wikipedia.org/wiki/European_golden_plover",
-  "revision": 1357302330,
+  "revision": 1386476840,
   "sections": [
    {
     "h": null,

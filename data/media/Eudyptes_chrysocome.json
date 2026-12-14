@@ -1,10 +1,10 @@
 {
  "sci": "Eudyptes chrysocome",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 3827,
   "name": "Eudyptes chrysocome",
-  "observations": 732,
+  "observations": 896,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Southern_rockhopper_penguin",
   "common": "Western Rockhopper Penguin"
  },
@@ -50,6 +50,14 @@
    "date": "2008-12-16"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766406315/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Kim Nesbitt, some rights reserved (CC BY-NC)",
+   "obs": 416172607,
+   "place": "Diego Ramírez Islands, Magallanes and Chilean Antarctica, Chile",
+   "date": "2026-11-18"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/212474233/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) vero-quercia, some rights reserved (CC BY-NC)",
@@ -64,20 +72,12 @@
    "obs": 189290828,
    "place": "Argentina",
    "date": "2023-10-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98118016/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Carlos Schmidtutz, some rights reserved (CC BY-NC)",
-   "obs": 61324094,
-   "place": "Rió Grande, AR-TF, AR",
-   "date": "2016-03-19"
   }
  ],
  "wiki": {
   "title": "Western rockhopper penguin",
   "url": "https://en.wikipedia.org/wiki/Western_rockhopper_penguin",
-  "revision": 1375719085,
+  "revision": 1389771809,
   "sections": [
    {
     "h": null,

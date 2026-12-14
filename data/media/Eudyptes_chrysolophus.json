@@ -1,10 +1,10 @@
 {
  "sci": "Eudyptes chrysolophus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 3825,
   "name": "Eudyptes chrysolophus",
-  "observations": 491,
+  "observations": 544,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Macaroni_penguin",
   "common": "Macaroni Penguin"
  },
@@ -18,20 +18,20 @@
    "date": "2012-02-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58166629/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Marco Pesce, some rights reserved (CC BY-NC)",
-   "obs": 36764089,
-   "place": null,
-   "date": "2019-11-10"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/74692957/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) eliegaget, some rights reserved (CC BY-NC)",
    "obs": 47097379,
    "place": "Kerguelen, TF",
    "date": "2014-10-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347415942/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 197276919,
+   "place": "South Georgia and the South Sandwich Islands",
+   "date": "2024-01-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/504949320/{size}.jpg",
@@ -58,20 +58,20 @@
    "date": "2024-03-14"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58166629/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Marco Pesce, some rights reserved (CC BY-NC)",
+   "obs": 36764089,
+   "place": null,
+   "date": "2019-11-10"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/466892988/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Ryan F. Mandelbaum, some rights reserved (CC BY)",
    "obs": 260030519,
    "place": "South Georgia and the South Sandwich Islands",
    "date": "2024-12-15"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/504942990/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) eloise kerroux, some rights reserved (CC BY)",
-   "obs": 281108953,
-   "place": "Kerguelen, TF",
-   "date": "2024-04-20"
   }
  ],
  "wiki": {

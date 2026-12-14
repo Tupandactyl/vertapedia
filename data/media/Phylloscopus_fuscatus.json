@@ -1,10 +1,10 @@
 {
  "sci": "Phylloscopus fuscatus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 117022,
   "name": "Phylloscopus fuscatus",
-  "observations": 3182,
+  "observations": 3411,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Dusky_warbler",
   "common": "Dusky Warbler"
  },
@@ -16,6 +16,14 @@
    "obs": 130614413,
    "place": "Миропіль, Житомирська область, Україна, 13033",
    "date": "2015-09-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/239521296/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Paul Masters, some rights reserved (CC BY-NC)",
+   "obs": 139975929,
+   "place": "Beach Road, Weston-Super-Mare, England, GB",
+   "date": "2022-10-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/326427509/{size}.jpg",
@@ -32,6 +40,14 @@
    "obs": 148810875,
    "place": "Corte Madera, CA, USA",
    "date": "2021-10-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240517859/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) winnaing-oo, some rights reserved (CC BY-NC)",
+   "obs": 140503473,
+   "place": "Sagaing, MM",
+   "date": "2018-04-20"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41732696/{size}.jpg",
@@ -56,28 +72,12 @@
    "obs": 304476502,
    "place": "Hérault, Languedoc-Roussillon, FR",
    "date": "2015-02-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32918971/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Константин Самодуров, some rights reserved (CC BY-NC)",
-   "obs": 21289661,
-   "place": "Асиновский р-н, Томская обл., Россия",
-   "date": "2018-08-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/442571137/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Gaurav Misra, some rights reserved (CC BY-NC)",
-   "obs": 247759355,
-   "place": "Chakardeo Village, Guwahati, Assam, India",
-   "date": "2024-10-06"
   }
  ],
  "wiki": {
   "title": "Dusky warbler",
   "url": "https://en.wikipedia.org/wiki/Dusky_warbler",
-  "revision": 1337780963,
+  "revision": 1386717411,
   "sections": [
    {
     "h": null,
@@ -88,6 +88,7 @@
      "This is an abundant bird of taiga bogs and wet meadows. The nest is built low in a bush, and 5–6 eggs are laid. Like most Old World warblers, this small passerine is insectivorous.",
      "The dusky warbler is prone to vagrancy as far as western Europe in October, despite a 3000 km distance from its breeding grounds. It has wintered in Great Britain.",
      "This is a warbler similar in size and shape to a chiffchaff. The adult has an unstreaked brown back and buff underparts. There is a prominent whitish supercilium, and the bill is fine and pointed. The sexes are identical, as with most warblers, but young birds are more olive-tinged above. Like most warblers, it is insectivorous, but will take other small food items, including berries.",
+     "The dusky warbler is a strongly migratory species, breeding in northern and eastern Asia, particularly Siberia, Mongolia and northern China. During winter, it migrates south to South and Southeast Asia, including India, Myanmar, Thailand and Malaysia. It typically inhabits dense shrubs, reeds, wet meadows and areas near water. Outside the breeding season, it is usually solitary and forages close to the ground. Its diet consists mainly of insects and larvae, but it may also consume spiders, snails and small seeds. The nest is constructed from dry grasses and fibres, usually in dense vegetation close to the ground, and typically contains four to six eggs.",
      "The song is a monotonous whistle, and the call is a harsh check. The call is often the first clue that this typically skulking species is present, away from the breeding grounds.",
      "An individual of this locally rare species was detected in an urban park and later ringed in December 2025 in Porto, Portugal"
     ]

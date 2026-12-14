@@ -1,14 +1,22 @@
 {
  "sci": "Spatula hottentota",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 558430,
   "name": "Spatula hottentota",
-  "observations": 1220,
+  "observations": 1266,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Blue-billed_teal",
   "common": "Blue-billed Teal"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177730017/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Christopher Rustay, some rights reserved (CC BY-NC)",
+   "obs": 105867395,
+   "place": "Grassy Park, Cape Town, 7941, South Africa",
+   "date": "2011-11-05"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/267267945/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,14 +32,6 @@
    "obs": 74832515,
    "place": "South Cape DC, South Africa",
    "date": "2021-03-30"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177730017/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Christopher Rustay, some rights reserved (CC BY-NC)",
-   "obs": 105867395,
-   "place": "Grassy Park, Cape Town, 7941, South Africa",
-   "date": "2011-11-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446209251/{size}.jpeg",
@@ -50,20 +50,20 @@
    "date": "2024-10-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624987692/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Corrie du Toit, some rights reserved (CC BY-NC)",
-   "obs": 343136549,
-   "place": "Marievale, Nigel, South Africa",
-   "date": "2012-07-23"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/402041653/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Axel Gosseries, some rights reserved (CC BY-NC)",
    "obs": 226675582,
    "place": "Évora, PT",
    "date": "2024-07-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624987692/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Corrie du Toit, some rights reserved (CC BY-NC)",
+   "obs": 343136549,
+   "place": "Marievale, Nigel, South Africa",
+   "date": "2012-07-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/23071604/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Blue-billed teal",
   "url": "https://en.wikipedia.org/wiki/Blue-billed_teal",
-  "revision": 1347137216,
+  "revision": 1386446680,
   "sections": [
    {
     "h": null,
@@ -108,8 +108,7 @@
     "paras": [
      "Adult males have dark brown crown contrasting with paler face, throat, breast and side except for a blackish thumb-shaped patch on the ear region. The back of the neck is spotted with black and this spotting extends down through the neck and become intensively spotted on the breast, the spots appear to be larger and less obvious on the light brown flanks and abdomen, and the posterior underparts and under tail coverts becoming vermiculated with black. The scapulars and tail are dark brown to black, the upper wing surface is blackish as well, with the coverts giving a greenish gloss. An iridescent green speculum exists on the secondaries, bounded posteriorly by narrow black and terminal white bars. The iris is brown, the legs and feet are bluish grey, and the bill is light bluish grey with a blackish culmen and nail.",
      "Females have browner crowns, they have less contrasting facial markings and more rounded scapulars, the under tail coverts are not vermiculated, and the wing is less glossy and colourful than that of the adult male.",
-     "Juveniles resemble adult females but are duller throughout the body and less distinctively marked with spots. Ducklings have greyish brown underparts and yellowish grey below, the cheeks is paler with pinky puff wash and grey-brown ear patch.",
-     "See External Links for duck external anatomy."
+     "Juveniles resemble adult females but are duller throughout the body and less distinctively marked with spots. Ducklings have greyish brown underparts and yellowish grey below, the cheeks is paler with pinky puff wash and grey-brown ear patch."
     ]
    },
    {
@@ -117,12 +116,12 @@
     "level": 3,
     "paras": [
      "The blue-billed teal is one of the smallest ducks in its range in Africa.",
-     "Length: 330–350 mm",
-     "Wingspan: 580-690 mm",
-     "Weight: 53-288 g",
-     "Wing: 147–157 mm",
-     "Tail: 55–66 mm",
-     "Bill: 32–42 mm",
+     "Length: 330–350 mm (13–14 in)",
+     "Wingspan: 580–690 mm (23–27 in)",
+     "Weight: 53–288 g (1.9–10.2 oz)",
+     "Wing: 147–157 mm (5.8–6.2 in)",
+     "Tail: 55–66 mm (2.2–2.6 in)",
+     "Bill: 32–42 mm (1.3–1.7 in)",
      "Eggs: 43×33 mm in average, creamy, 25 g"
     ]
    },
@@ -138,7 +137,7 @@
     "h": "Behaviour",
     "level": 2,
     "paras": [
-     "The blue-billed teal is sedentary in West Africa and Madagascar but partly migratory elsewhere, following regular but unpredictable short-distance migration routes (up to 700 km) in southern and eastern Africa in response to changing water levels."
+     "The blue-billed teal is sedentary in West Africa and Madagascar but partly migratory elsewhere, following regular but unpredictable short-distance migration routes, up to 700 km (430 mi), in southern and eastern Africa in response to changing water levels."
     ]
    },
    {

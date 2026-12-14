@@ -1,12 +1,12 @@
 {
  "sci": "Aerodramus leucophaeus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 144628,
   "name": "Aerodramus leucophaeus",
-  "observations": 34,
+  "observations": 55,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Tahiti_swiftlet",
-  "common": "Tahiti Swiftlet"
+  "common": "Polynesian Swiftlet"
  },
  "photos": [
   {
@@ -34,6 +34,14 @@
    "date": "2025-10-20"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/521026409/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) David Rolla, some rights reserved (CC BY-NC)",
+   "obs": 289673959,
+   "place": "Taioha'e, Nuku Hiva, French Polynesia",
+   "date": "2025-06-02"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/735751118/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) radinis, some rights reserved (CC BY-NC)",
@@ -50,34 +58,26 @@
    "date": "2025-02-07"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335748241/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Rosario Douglas, some rights reserved (CC BY)",
+   "obs": 191392489,
+   "place": "Taioha'e, Nuku Hiva, French Polynesia",
+   "date": "2023-11-15"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/488421557/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
    "obs": 271526436,
    "place": "Tahiti, French Polynesia, PF",
    "date": "2025-04-17"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/614199852/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Eric Knight, some rights reserved (CC BY)",
-   "obs": 337819173,
-   "place": "Puna'auia, French Polynesia",
-   "date": "2026-02-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470281842/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Adam Z. Lendvai, some rights reserved (CC BY-NC)",
-   "obs": 261736530,
-   "place": "Faaa, Francia Polinézia",
-   "date": "2025-02-14"
   }
  ],
  "wiki": {
   "title": "Tahiti swiftlet",
   "url": "https://en.wikipedia.org/wiki/Tahiti_swiftlet",
-  "revision": 1347769959,
+  "revision": 1382648145,
   "sections": [
    {
     "h": null,
@@ -91,7 +91,7 @@
     "h": "Description",
     "level": 2,
     "paras": [
-     "Aerodramus leucophaeus is closely related to the species of the A. Sawtelli. Characteristics include slightly short wings, forked tail, dark brown upperparts, and grey brown underparts. Birds' wings typically get shorter the closer they live to the equator, explaining why these swiflets are located closer to the Southern Island region. This is due to the fact that the bird's short wings are not equipped to travel far distances, causing the bird to remain in relatively restricted areas for most of its life. This bird is about 11 cm with a forked tail.",
+     "Aerodramus leucophaeus is closely related to Aerodramus sawtelli. Characteristics include slightly short wings, forked tail, dark brown upperparts, and grey brown underparts. Birds' wings typically get shorter the closer they live to the equator, explaining why these swiflets are located closer to the Southern Island region. This is due to the fact that the bird's short wings are not equipped to travel far distances, causing the bird to remain in relatively restricted areas for most of its life. This bird is about 11 cm with a forked tail.",
      "They have a dry call with repeated intervals. The call is also heard as insect-like and trilling. The trilling sound is usually associated with high pitched sounds. Birds hear at a much quicker frequency than humans, allowing them to understand this call.",
      "It has been reported that this species has some form of echolocation.",
      "Bird echolocation is limited to a lower frequency, having poorer resolution than that of echolocation in bats and other animals. This low frequency makes the echolocation audible to humans. Birds such as the swiftlet use echolocation to locate their way around dark caves and nesting locations in order to settle safely."

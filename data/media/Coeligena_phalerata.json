@@ -1,22 +1,14 @@
 {
  "sci": "Coeligena phalerata",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 6253,
   "name": "Coeligena phalerata",
-  "observations": 198,
+  "observations": 200,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-tailed_starfrontlet",
   "common": "White-tailed Starfrontlet"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/285501952/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
-   "obs": 164968362,
-   "place": "Magdalena, CO",
-   "date": "2023-03-06"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/280356985/{size}.jpeg",
    "license": "cc-by",
@@ -24,6 +16,14 @@
    "obs": 162156075,
    "place": "Magdalena, CO",
    "date": "2023-03-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/285501952/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+   "obs": 164968362,
+   "place": "Magdalena, CO",
+   "date": "2023-03-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58608263/{size}.jpeg",
@@ -58,20 +58,20 @@
    "date": "2022-06-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/734376568/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) cello caruso-turiello, some rights reserved (CC BY)",
-   "obs": 400216210,
-   "place": "Magdalena, CO",
-   "date": "2026-09-13"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55060403/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Rich Kostecke, some rights reserved (CC BY-NC)",
    "obs": 34943429,
    "place": "Magdalena, CO",
    "date": "2019-09-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/410377189/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sara Burgoa, some rights reserved (CC BY-NC)",
+   "obs": 231088181,
+   "place": "Magdalena, CO",
+   "date": "2024-07-17"
   }
  ],
  "wiki": {

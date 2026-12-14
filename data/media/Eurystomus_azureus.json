@@ -1,12 +1,12 @@
 {
  "sci": "Eurystomus azureus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 2284,
   "name": "Eurystomus azureus",
-  "observations": 15,
+  "observations": 17,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Azure_dollarbird",
-  "common": "Azure Roller"
+  "common": "Azure Dollarbird"
  },
  "photos": [
   {
@@ -50,6 +50,14 @@
    "date": "2023-07-20"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/759370134/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Noah Strycker, some rights reserved (CC BY-NC)",
+   "obs": 412671498,
+   "place": "Maluku Utara, ID",
+   "date": "2026-10-07"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/417659509/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) abcdefgewing, some rights reserved (CC BY-NC)",
@@ -64,14 +72,6 @@
    "obs": 357894704,
    "place": "Maluku Utara, ID",
    "date": "2014-09-25"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/411285784/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) forosix, some rights reserved (CC BY-NC)",
-   "obs": 231557969,
-   "place": "Halmahera Timur, ID-MU, ID",
-   "date": "2024-07-19"
   }
  ],
  "wiki": {

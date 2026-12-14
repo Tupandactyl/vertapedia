@@ -1,10 +1,10 @@
 {
  "sci": "Tauraco schalowi",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 7215,
   "name": "Tauraco schalowi",
-  "observations": 315,
+  "observations": 325,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Schalow's_turaco",
   "common": "Schalow's Turaco"
  },
@@ -24,6 +24,14 @@
    "obs": 105320967,
    "place": "Ngorongoro Conservation Area, Tanzania",
    "date": "2019-04-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/214908708/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Bastien Louboutin, some rights reserved (CC BY-NC)",
+   "obs": 126649349,
+   "place": "Area 43, Lilongwe, Malawi",
+   "date": "2022-03-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/349666420/{size}.jpeg",
@@ -50,14 +58,6 @@
    "date": "2023-11-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/214908708/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Bastien Louboutin, some rights reserved (CC BY-NC)",
-   "obs": 126649349,
-   "place": "Area 43, Lilongwe, Malawi",
-   "date": "2022-03-19"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/130023121/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) gcochrane13, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Schalow's turaco",
   "url": "https://en.wikipedia.org/wiki/Schalow%27s_turaco",
-  "revision": 1375887723,
+  "revision": 1380595525,
   "sections": [
    {
     "h": null,

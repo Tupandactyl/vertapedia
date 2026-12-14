@@ -1,18 +1,18 @@
 {
  "sci": "Rhopophilus pekinensis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 7778,
   "name": "Rhopophilus pekinensis",
-  "observations": 120,
+  "observations": 135,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Beijing_babbler",
   "common": "Beijing Babbler"
  },
  "photos": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/461379209/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) 莲子, some rights reserved (CC BY-NC)",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) 莲子, some rights reserved (CC BY-NC-SA)",
    "obs": 257221545,
    "place": "中国山东省济南市长清区",
    "date": "2025-01-03"
@@ -26,20 +26,20 @@
    "date": "2026-01-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/622344925/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) fangchen, some rights reserved (CC BY-NC)",
-   "obs": 341818890,
-   "place": "未来科学城(建设中), 北京市, CN",
-   "date": "2026-03-08"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/596074469/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) 莲子, some rights reserved (CC BY-NC-SA)",
+   "obs": 328894793,
+   "place": "Jinan, CN-SD, CN",
+   "date": "2025-11-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/43622243/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/589727689/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) 茶棚, some rights reserved (CC BY-NC)",
-   "obs": 28003076,
+   "attribution": "(c) 红梅, some rights reserved (CC BY-NC)",
+   "obs": 325691364,
    "place": "Beijing, Beijing, China",
-   "date": "2019-06-30"
+   "date": "2025-11-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/43005461/{size}.jpeg",
@@ -50,12 +50,20 @@
    "date": "2019-06-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/596074469/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/43622243/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) 莲子, some rights reserved (CC BY-NC)",
-   "obs": 328894793,
-   "place": "Jinan, CN-SD, CN",
-   "date": "2025-11-30"
+   "attribution": "(c) 茶棚, some rights reserved (CC BY-NC)",
+   "obs": 28003076,
+   "place": "Beijing, Beijing, China",
+   "date": "2019-06-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/622344925/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) fangchen, some rights reserved (CC BY-NC)",
+   "obs": 341818890,
+   "place": "未来科学城(建设中), 北京市, CN",
+   "date": "2026-03-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601768312/{size}.jpg",

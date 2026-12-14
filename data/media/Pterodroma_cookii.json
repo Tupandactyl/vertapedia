@@ -1,10 +1,10 @@
 {
  "sci": "Pterodroma cookii",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4027,
   "name": "Pterodroma cookii",
-  "observations": 713,
+  "observations": 755,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Cook's_petrel",
   "common": "Cook's Petrel"
  },
@@ -50,20 +50,20 @@
    "date": "2018-08-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/186520188/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) bkend, some rights reserved (CC BY-NC)",
-   "obs": 110556935,
-   "place": "Hauraki Gulf, Auckland, NZ",
-   "date": "2022-04-05"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32950194/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) James Bailey, some rights reserved (CC BY-NC)",
    "obs": 21307905,
    "place": null,
    "date": "2019-02-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/186520188/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) bkend, some rights reserved (CC BY-NC)",
+   "obs": 110556935,
+   "place": "Hauraki Gulf, Auckland, NZ",
+   "date": "2022-04-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/457302782/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Cook's petrel",
   "url": "https://en.wikipedia.org/wiki/Cook%27s_petrel",
-  "revision": 1374764771,
+  "revision": 1385604982,
   "sections": [
    {
     "h": null,

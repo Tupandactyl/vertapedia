@@ -1,22 +1,14 @@
 {
  "sci": "Pavo cristatus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1204,
   "name": "Pavo cristatus",
-  "observations": 57238,
+  "observations": 60332,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Indian_peafowl",
   "common": "Indian Peafowl"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/93844962/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Carlos Sanchez, some rights reserved (CC BY-NC)",
-   "obs": 58768328,
-   "place": "Madhya Pradesh, India",
-   "date": "2020-01-23"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/17606614/{size}.png",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 12247748,
    "place": "Los Angeles County, US-CA, US",
    "date": "2018-04-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/93844962/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Carlos Sanchez, some rights reserved (CC BY-NC)",
+   "obs": 58768328,
+   "place": "Madhya Pradesh, India",
+   "date": "2020-01-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354821106/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Indian peafowl",
   "url": "https://en.wikipedia.org/wiki/Indian_peafowl",
-  "revision": 1368489236,
+  "revision": 1388817474,
   "sections": [
    {
     "h": null,

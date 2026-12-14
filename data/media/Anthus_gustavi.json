@@ -1,10 +1,10 @@
 {
  "sci": "Anthus gustavi",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 13727,
   "name": "Anthus gustavi",
-  "observations": 216,
+  "observations": 239,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Pechora_pipit",
   "common": "Pechora Pipit"
  },
@@ -42,6 +42,22 @@
    "date": "2025-07-28"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767594866/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Татьяна Косых, some rights reserved (CC BY-NC)",
+   "obs": 416769647,
+   "place": "Анадырский р-н, Чукотский автономный округ, Россия",
+   "date": "2026-07-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767594820/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Татьяна Косых, some rights reserved (CC BY-NC)",
+   "obs": 416769642,
+   "place": "Анадырский р-н, Чукотский автономный округ, Россия",
+   "date": "2026-07-22"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11319791/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) davidhruss, some rights reserved (CC BY-NC)",
@@ -50,34 +66,18 @@
    "date": "2017-10-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/622468746/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Yuxuan Liu, some rights reserved (CC BY-NC)",
-   "obs": 341878350,
-   "place": "中国上海市浦东新区南汇东滩",
-   "date": "2020-05-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/586245395/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) 許慶棠Ray, some rights reserved (CC BY-NC)",
-   "obs": 323947729,
-   "place": "106台灣臺北市大安區大安森林公園",
-   "date": "2025-10-30"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/312164504/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/176655288/{size}.jpg",
    "license": "cc-by",
-   "attribution": "(c) Валерия Ковалева, some rights reserved (CC BY)",
-   "obs": 179318508,
-   "place": "Усть-Камчатск",
-   "date": "2023-08-17"
+   "attribution": "(c) Forest Botial-Jarvis, some rights reserved (CC BY)",
+   "obs": 105306706,
+   "place": "Sablayan, Occidental Mindoro, Philippines",
+   "date": "2022-01-19"
   }
  ],
  "wiki": {
   "title": "Pechora pipit",
   "url": "https://en.wikipedia.org/wiki/Pechora_pipit",
-  "revision": 1314900855,
+  "revision": 1391050618,
   "sections": [
    {
     "h": null,
@@ -110,8 +110,8 @@
     "h": "Etymology",
     "level": 2,
     "paras": [
-     "The genus name Anthus is from Latin and is the name for a small bird of grasslands. The specific gustavi commemorates the Dutch naturalist Gustaaf Schlegel.",
-     "The English name is derived from the Pechora River in northwest Russia, where the first discovery of its breeding grounds was made by Henry Seebohm in 1875. The species was known earlier from its spring passage and wintering grounds, being discovered by Gustaaf Schlegel in Amoy (now Xiamen) in southeast China in the early 1860s."
+     "The genus name Anthus is from Latin and is the name for a small bird of grasslands. The specific gustavi commemorates the Dutch naturalist Gustaaf Schlegel (whose name is sometimes spelled \"Gustavus\"). Schelegel collected a specimen in Amoy (now Xiamen) in southeast China in the early 1860s.",
+     "The English name is derived from the Pechora River in northwest Russia, where the first discovery of its breeding grounds was made by Henry Seebohm in 1875. The species was known earlier from its spring passage and wintering grounds, as it was initially described from a bird shot in Xiamen."
     ]
    }
   ]

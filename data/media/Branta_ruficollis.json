@@ -1,10 +1,10 @@
 {
  "sci": "Branta ruficollis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 7102,
   "name": "Branta ruficollis",
-  "observations": 2473,
+  "observations": 2570,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Red-breasted_goose",
   "common": "Red-breasted Goose"
  },
@@ -50,14 +50,6 @@
    "date": "2021-01-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568624432/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Vasily Kalinichenko, some rights reserved (CC BY-NC)",
-   "obs": 314807565,
-   "place": "Moskva, RU",
-   "date": "2025-05-06"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612136290/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) olyapka_kmv, some rights reserved (CC BY-NC)",
@@ -66,18 +58,26 @@
    "date": "2026-01-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/229818814/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568624432/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) David Cohen, some rights reserved (CC BY-NC)",
-   "obs": 134794462,
-   "place": null,
-   "date": "2022-08-22"
+   "attribution": "(c) Vasily Kalinichenko, some rights reserved (CC BY-NC)",
+   "obs": 314807565,
+   "place": "Moskva, RU",
+   "date": "2025-05-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609533068/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Vyacheslav Luzanov, some rights reserved (CC BY-NC)",
+   "obs": 335518696,
+   "place": "Russia",
+   "date": "2026-01-20"
   }
  ],
  "wiki": {
   "title": "Red-breasted goose",
   "url": "https://en.wikipedia.org/wiki/Red-breasted_goose",
-  "revision": 1368940870,
+  "revision": 1380578678,
   "sections": [
    {
     "h": null,

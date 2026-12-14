@@ -1,10 +1,10 @@
 {
  "sci": "Pygoscelis papua",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 3808,
   "name": "Pygoscelis papua",
-  "observations": 5654,
+  "observations": 6241,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Gentoo_penguin",
   "common": "Gentoo Penguin"
  },
@@ -50,12 +50,20 @@
    "date": "2011-01-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/91528536/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459316872/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) pougeon, some rights reserved (CC BY-NC)",
-   "obs": 57386929,
-   "place": "Kerguelen, TF",
-   "date": "2016-11-30"
+   "attribution": "(c) bs_cheese, some rights reserved (CC BY-NC)",
+   "obs": 256211628,
+   "place": "Antarctica",
+   "date": "2024-12-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607079714/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) pkondrashov, some rights reserved (CC BY-NC)",
+   "obs": 334310562,
+   "place": "Half Moon Island",
+   "date": "2024-12-31"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601579802/{size}.jpg",
@@ -64,26 +72,18 @@
    "obs": 331598292,
    "place": "Isthmus, Macquarie Island, Australia",
    "date": "2025-12-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/590909624/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Andrew Plant, some rights reserved (CC BY-NC)",
-   "obs": 326282693,
-   "place": "Petermann Island, Antarctica",
-   "date": "2022-11-22"
   }
  ],
  "wiki": {
   "title": "Gentoo penguin",
   "url": "https://en.wikipedia.org/wiki/Gentoo_penguin",
-  "revision": 1378810803,
+  "revision": 1384636346,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The gentoo penguin (Pygoscelis papua) is a species complex in the genus Pygoscelis, most closely related to the Adélie penguin (P. adeliae) and the Chinstrap penguin (P. antarcticus). The earliest scientific description was made in 1781 by Johann Reinhold Forster with a type locality in the Falkland Islands. The species calls in a variety of ways, but the most frequently heard is a loud, trumpeting call, emitted with the head thrown back. A new gentoo penguin species, Pygoscelis kerguelensis sp. nov., was discovered in April 2026 in the Kerguelen Islands."
+     "The gentoo penguin (Pygoscelis papua) is a penguin species (and possibly species complex) in the genus Pygoscelis, most closely related to the Adélie penguin (P. adeliae) and the chinstrap penguin (P. antarcticus). The earliest scientific description was made in 1781 by Johann Reinhold Forster with a type locality in the Falkland Islands. The species calls in a variety of ways, but the most frequently heard is a loud, trumpeting call, emitted with the head thrown back."
     ]
    },
    {
@@ -102,16 +102,45 @@
      "The gentoo penguin is one of three species in the genus Pygoscelis. Mitochondrial and nuclear DNA evidence suggests the genus split from other penguins around 38 million years ago (Mya), about 2 million years after the ancestors of the genus Aptenodytes. In turn, the Adélie penguins split from the other members of the genus around 19 Mya, and the chinstrap and gentoo penguins finally diverged around 14 Mya.",
      "There are four subspecies recognized by the International Ornithological Congress:",
      "Although the population on the Kerguelen Islands is tentatively included in taeniata, it may also be a distinct subspecies.",
-     "Before 2021, only two subspecies of the gentoo penguin had been recognised: P. p. papua (subantarctic gentoo) and the smaller P. p. ellsworthi (Antarctic gentoo).  However, a 2020 study suggested that the gentoo penguin be split into a species complex of four morphologically similar but separate species: the northern gentoo penguin (P. papua sensu stricto), the southern gentoo penguin (P. ellsworthi), the eastern gentoo penguin (P. taeniata) and the newly described South Georgia gentoo penguin (P. poncetii). The International Ornithological Congress incorporated the results of this study in 2021, but relegated the newly recognised or newly described species to subspecies of P. papua.",
-     "A 2026 study, based on the genome sequencing of ten colonies proposes recognising four species within Pygoscelis papua:",
-     "Pygoscelis papua in the Falkland Islands and South America;",
-     "Pygoscelis taeniata in several groups of subantarctic islands:",
+     "Before 2021, only two subspecies of the gentoo penguin had been recognised: P. p. papua (subantarctic gentoo) and the smaller P. p. ellsworthi (Antarctic gentoo).  However, a 2020 study suggested that the gentoo penguin be split into a species complex of four morphologically similar but separate species: the northern gentoo penguin (P. papua sensu stricto), the southern gentoo penguin (P. ellsworthi), the eastern gentoo penguin (P. taeniata) and the newly described South Georgia gentoo penguin (P. poncetii). The International Ornithological Congress incorporated the results of this study in 2021, but relegated the newly recognised or newly described species to subspecies of P. papua."
+    ]
+   },
+   {
+    "h": "Noll et al., 2026",
+    "level": 3,
+    "paras": [
+     "A 2026 study, published in the journal Communications Biology by an international research team led by the University of Chile and the University of California, Berkeley, based on the genome sequencing of ten colonies, proposes recognizing four species of gentoo penguin:",
+     "P. papua (northern) in the Falkland Islands and South America;",
+     "P. taeniata (eastern) in several groups of subantarctic islands:",
      "P. t. taeniata on Macquarie Island;",
      "another undescribed subspecies on the Crozet Islands and Marion Island;",
-     "Pygoscelis ellsworthi with two subspecies:",
+     "P. ellsworthi (southern) with two subspecies:",
      "P. e. ellsworthi on the Antarctic Peninsula, the South Orkney Islands, and the South Shetland Islands;",
      "P. e. poncetii on South Georgia;",
-     "Pygoscelis kerguelensis on the Kerguelen Islands and Heard Island."
+     "P. kerguelensis (southeastern) on the Kerguelen Islands and Heard Island.",
+     "This study elevates the first three taxa from subspecies to species, but identifies P. kerguelensis as a new taxon.",
+     "Divergence time estimates indicate that these four species began separating approximately 300,000 to 500,000 years ago during the Pleistocene epoch. This speciation process was driven by geographic isolation, philopatry (the tendency to return to the same nesting site each year), and oceanographic boundaries like the Antarctic Polar Front restricting gene flow between populations.",
+     "Although gentoo penguins were globally classed by the IUCN as Least Concern prior to this, this taxonomic split highlights the specific vulnerabilities of each distinct species. For instance, Species Distribution Modeling (SDM) projections under a moderate climate change scenario (RCP 4.5) for the year 2050 indicate that P. kerguelensis could lose a large portion of suitable marine habitat around the Kerguelen Islands due to rising sea temperatures and shifts in primary productivity. Because of the highly isolated nature of the islands, the species has limited options to relocate or colonise new areas. In addition to climate change, other threats include the potential spread of avian influenza and disturbances from invasive species on land."
+    ]
+   },
+   {
+    "h": "Southeastern (P. kerguelensis)",
+    "level": 4,
+    "paras": [
+     "The southeastern gentoo penguin (Pygoscelis kerguelensis) is a proposed species of penguin in the genus Pygoscelis. This species is endemic to the Kerguelen Islands (hence the specific name) and is also believed to inhabit nearby Heard Island. It is often considered a cryptic species, because its members are morphologically very similar to other gentoo penguins.",
+     "The holotype is AMNH SKIN 525824, an adult male collected by Robert Hall at the Kerguelen Islands on 31 December 1897, housed at the American Museum of Natural History.",
+     "Visually, P. kerguelensis shares an identical plumage pattern with other gentoo penguins, with a black head with a white patch extending across the crown from eye to eye, a dark slate-grey back, a white chest and belly, an orange bill with a black tip, and orange to pink feet.",
+     "P. kerguelensis is intermediate in body size. It is smaller than the northern gentoo penguin (P. papua), larger than the southern gentoo penguin (P. e. ellsworthi), and relatively similar in size to the eastern gentoo penguin (P. taeniata).",
+     "Average morphological measurements for P. kerguelensis include:",
+     "Culmen length: 53.96 mm",
+     "Bill width at base: 15.56 mm",
+     "Bill height at gonys angle: 15.05 mm",
+     "Tarsus length: 31.87 mm",
+     "Middle toe length: 63.64 mm",
+     "Genomic analyses reveal signals of positive selection in P. kerguelensis that support adaptations to a seasonal Subantarctic environment:",
+     "Neural plasticity and muscle adaptation: Enrichment of genes related to synaptic signaling (such as CHRNB3, GRIN2A, MEF2C) as well as muscle structural adaptations (such as BMP4, CACNB2, PDEV4B) supporting efficient movement and foraging behaviour.",
+     "Vocal learning: Selection on glutamate receptor genes (GRM1, GRM8, GRIN2A, CADPS2) involved in avian vocal systems. Differences in calls and vocal behaviour are thought to contribute to reproductive isolation.",
+     "Unlike emperor or Adélie penguins, which have specialised diets, P. kerguelensis and its relatives are dietary generalists, consuming fish, krill, squid, and cuttlefish. Ample local food availability means they do not need to migrate far from breeding colonies, reinforcing genetic isolation between islands."
     ]
    },
    {

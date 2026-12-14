@@ -1,10 +1,10 @@
 {
  "sci": "Cuculus poliocephalus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1902,
   "name": "Cuculus poliocephalus",
-  "observations": 1762,
+  "observations": 1779,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Lesser_cuckoo",
   "common": "Lesser Cuckoo"
  },
@@ -26,20 +26,20 @@
    "date": "2025-05-27"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/651598371/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Jiao Sun (孙娇), some rights reserved (CC BY)",
+   "obs": 357269327,
+   "place": "Yiling District, Yichang, Hubei, China",
+   "date": "2022-06-25"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30310815/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Mikael Bauer, some rights reserved (CC BY-NC)",
    "obs": 19679490,
    "place": "Dirang 790101",
    "date": "2016-05-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/505177115/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Uday Agashe, some rights reserved (CC BY-NC)",
-   "obs": 281231934,
-   "place": "Hilley, Okhrey, Sikkim 737121, India",
-   "date": "2025-05-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4520323/{size}.jpg",
@@ -58,44 +58,56 @@
    "date": "2023-05-17"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/505177115/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Uday Agashe, some rights reserved (CC BY-NC)",
+   "obs": 281231934,
+   "place": "Hilley, Okhrey, Sikkim 737121, India",
+   "date": "2025-05-04"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/447029942/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) m_sato, some rights reserved (CC BY-NC)",
    "obs": 250008832,
    "place": "日本、東京都多摩市桜ヶ丘公園",
    "date": "2016-06-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/515547575/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 286753102,
-   "place": "Tai Lam, Hong Kong",
-   "date": "2025-06-04"
   }
  ],
  "wiki": {
   "title": "Lesser cuckoo",
   "url": "https://en.wikipedia.org/wiki/Lesser_cuckoo",
-  "revision": 1360640775,
+  "revision": 1389671572,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The lesser cuckoo (Cuculus poliocephalus) is a species of cuckoo in the family Cuculidae.",
-     "It is native to East Asia and the Himalayas; it winters to East Africa and Sri Lanka."
+     "The lesser cuckoo (Cuculus poliocephalus) is a species of bird in the family Cuculidae. They are long-distance migrants, spending their summers breeding in the Himalayas and East Asia and wintering primarily in East Africa and to a lesser extent Sri Lanka, although populations residing in Hainan and Taiwan do not appear to migrate."
+    ]
+   },
+   {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
+     "The lesser cuckoo was first described in 1790 by John Latham, with the type locality being India. The specific name poliocephalus is derived from the Greek polios 'grey, grizzled' and -kephalos '-headed' (via kephalē 'head'.",
+     "It was previously thought to be closely related to the Madagascar cuckoo (Cuculus rochii), to the point of occasionally being treated as conspecific, and has also been treated as conspecific with the Sunda cuckoo  (Cuculus lepidus), but genetic evidence does not support either of these treatments."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "The lesser cuckoo is a long-distance migratory bird. It spends summers breeding in a range going from northern Pakistan and Kashmir in the west, across the foothills of the Himalayas, through northern Myanmar to Hainan and up through China into Manchuria and Korea, and across the sea to Taiwan and Japan in the east. For the winter most populations travel to East Africa and, to a lesser extent, Sri Lanka, although the Hainan and Taiwan populations are thought to remain in place.",
+     "In its breeding range, it inhabits broadleaf and pine forests, mostly at elevations of 1,500–3,660 m (4,920–12,010 ft), but in Japan mostly under 1,200 m (3,900 ft)."
     ]
    },
    {
     "h": "In culture",
     "level": 2,
     "paras": [
-     "In Japan, the bird is called hototogisu (ホトトギス/杜鵑) and frequently praised in senryu for its song.",
-     "It has been celebrated by numerous waka poets since the anthology Kokin wakashū (920). Sei Shōnagon in her essay The Pillow Book (1002) mentions a trip she and other courtiers mounted on just to hear this bird, and it was expected of them that they would compose poetry on the occasion. It is also the central image in poem 81 by Tokudaiji Sanesada in the anthology of 100 poems, the Hyakunin Isshu.",
-     "The Japanese haiku magazine Hototogisu takes its name from the bird, and the magazine's mastermind Masaoka Shiki's adopted pen name, Shiki (子規) also refers to the lesser cuckoo; shiki corresponds to the Chinese zǐguī (子規), which is an alias for its standard name dùjuān (杜鵑).",
-     "In Chinese, dùjuān is a generic name and the species' common name is xiāodùjuān (小杜鵑).",
-     "In Korean literature, the song of the lesser cuckoo represents the sound of sadness."
+     "The lesser cuckoo has been celebrated by numerous waka poets since the anthology Kokin wakashū (920). Sei Shōnagon in her essay The Pillow Book (1002) mentions a trip she and other courtiers mounted on just to hear this bird, and it was expected of them that they would compose poetry on the occasion. It is also the central image in poem 81 by Tokudaiji Sanesada in the anthology of 100 poems, the Hyakunin Isshu.",
+     "The Japanese haiku magazine Hototogisu takes its name from the bird, and the magazine's mastermind Masaoka Shiki's adopted pen name, Shiki (子規) also refers to the lesser cuckoo; shiki corresponds to the Chinese zǐguī (子規), which is an alias for its standard name dùjuān (杜鵑)."
     ]
    }
   ]

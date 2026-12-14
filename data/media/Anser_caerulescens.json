@@ -1,10 +1,10 @@
 {
  "sci": "Anser caerulescens",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 558426,
   "name": "Anser caerulescens",
-  "observations": 38480,
+  "observations": 39923,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Snow_goose",
   "common": "Snow Goose"
  },
@@ -18,28 +18,20 @@
    "date": "2023-03-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/215872657/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Tom Field, some rights reserved (CC BY)",
-   "obs": 127173859,
-   "place": "Queen Anne's County, MD, USA",
-   "date": "2022-02-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177387672/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) cpar, some rights reserved (CC BY-NC)",
-   "obs": 105695193,
-   "place": "Saline, Missouri, United States",
-   "date": "2022-01-27"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/257166313/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Marco Zozaya, some rights reserved (CC BY-NC)",
    "obs": 149257301,
    "place": "Casas Municipality, Tamaulipas, Mexico",
    "date": "2023-02-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/215872657/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Tom Field, some rights reserved (CC BY)",
+   "obs": 127173859,
+   "place": "Queen Anne's County, MD, USA",
+   "date": "2022-02-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170389589/{size}.jpg",
@@ -50,6 +42,14 @@
    "date": "2021-11-24"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177387672/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) cpar, some rights reserved (CC BY-NC)",
+   "obs": 105695193,
+   "place": "Saline, Missouri, United States",
+   "date": "2022-01-27"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102246082/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) ornitholarocque, some rights reserved (CC BY-NC)",
@@ -58,26 +58,26 @@
    "date": "2017-04-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/56654025/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 35890541,
-   "place": "Gettysburg, PA 17325, USA",
-   "date": "2019-11-20"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/620113072/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Paul Marcum, some rights reserved (CC BY-NC)",
    "obs": 340727942,
    "place": "Lewistown, IL, US",
    "date": "2026-02-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/56654025/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 35890541,
+   "place": "Gettysburg, PA 17325, USA",
+   "date": "2019-11-20"
   }
  ],
  "wiki": {
   "title": "Snow goose",
   "url": "https://en.wikipedia.org/wiki/Snow_goose",
-  "revision": 1367546718,
+  "revision": 1386484300,
   "sections": [
    {
     "h": null,
@@ -112,8 +112,8 @@
     "level": 2,
     "paras": [
      "Long-term pair bonds are usually formed in the second year, although breeding does not usually start until the third year. Females are strongly philopatric, meaning they return to the place they hatched to breed.",
-     "Snow geese often nest in colonies. Nesting usually begins at the end of May to the first few days of June, depending on snow conditions. The female selects a nest site and builds the nest on an area of high ground. The nest is a shallow depression lined with plant material and may be reused from year to year. After the female lays the first of three to five eggs, she lines the nest with down. Eggs measure 7.9–8.3 cm (3.1–3.3 in) in length and 5.1–5.5 cm (2–2.2 in) in width. The female incubates for 22 to 25 days, and the young leave the nest within a few hours of hatching.",
-     "The young feed themselves, but are protected by both parents. After 42 to 50 days, they can fly, but they remain with their family until they are two to three years old.",
+     "Snow geese often nest in colonies. Nesting usually begins at the end of May to the first few days of June, depending on snow conditions. The female selects a nest site and builds the nest on an area of high ground. The nest is a shallow depression lined with plant material and may be reused from year to year. After the female lays the first of three to five eggs, she lines the nest with down. Eggs measure 7.9–8.3 cm (3.1–3.3 in) in length and 5.1–5.5 cm (2.0–2.2 in) in diameter. The female incubates for 22 to 25 days, and the young leave the nest within a few hours of hatching.",
+     "The young feed themselves, but are protected by both parents. After 42 to 50 days, they can fly, but they remain with their family until they are 2 to 3 years old.",
      "Where snow geese and Ross's geese breed together, as at La Pérouse, they hybridize at times, and hybrids are fertile. Rare hybrids with the greater white-fronted goose, Canada goose, and cackling goose have been observed."
     ]
    },

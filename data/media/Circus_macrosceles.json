@@ -1,10 +1,10 @@
 {
  "sci": "Circus macrosceles",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 97824,
   "name": "Circus macrosceles",
-  "observations": 34,
+  "observations": 38,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Malagasy_harrier",
   "common": "Malagasy Harrier"
  },
@@ -50,14 +50,6 @@
    "date": "2021-09-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/457762636/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) martin ingemansson, some rights reserved (CC BY)",
-   "obs": 255446879,
-   "place": "Analamanga, MG-AV, MG",
-   "date": "2024-11-26"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/610001441/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
@@ -72,12 +64,20 @@
    "obs": 327168240,
    "place": "Sofia, MG-MA, MG",
    "date": "2025-09-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/457762636/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) martin ingemansson, some rights reserved (CC BY)",
+   "obs": 255446879,
+   "place": "Analamanga, MG-AV, MG",
+   "date": "2024-11-26"
   }
  ],
  "wiki": {
   "title": "Malagasy harrier",
   "url": "https://en.wikipedia.org/wiki/Malagasy_harrier",
-  "revision": 1377209964,
+  "revision": 1380573786,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Scleroptila gutturalis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 550887,
   "name": "Scleroptila gutturalis",
-  "observations": 157,
+  "observations": 176,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Orange_River_francolin",
   "common": "Orange River Francolin"
  },
@@ -18,20 +18,28 @@
    "date": "2018-07-07"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/756215407/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Johan Huisamen, some rights reserved (CC BY-NC)",
+   "obs": 411102296,
+   "place": "Lejweleputswa District Municipality, South Africa",
+   "date": "2026-10-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/721395365/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) MFC, some rights reserved (CC BY-NC)",
+   "obs": 393568559,
+   "place": "GRR6+2R Thuli Fakude, South Africa",
+   "date": "2026-08-14"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/737505286/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Christiaan Venter, some rights reserved (CC BY-NC)",
    "obs": 401792335,
    "place": "Pixley ka Seme District Municipality, South Africa",
    "date": "2025-11-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/488232127/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) luisavespires, some rights reserved (CC BY-NC)",
-   "obs": 271423645,
-   "place": "Cunene, Namíbia",
-   "date": "2007-08-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166228826/{size}.jpg",
@@ -42,6 +50,14 @@
    "date": "2020-09-02"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/488232127/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) luisavespires, some rights reserved (CC BY-NC)",
+   "obs": 271423645,
+   "place": "Cunene, Namíbia",
+   "date": "2007-08-13"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/518445375/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) David Graham, some rights reserved (CC BY-NC)",
@@ -50,34 +66,18 @@
    "date": "2019-09-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31206684/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Russ Hoverman, some rights reserved (CC BY-NC)",
-   "obs": 20217280,
-   "place": "Kunene Region, Namibia",
-   "date": "2018-08-27"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/726934500/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Ryan Tippett, some rights reserved (CC BY-NC)",
    "obs": 396390920,
    "place": "Pixley ka Seme District Municipality, South Africa",
    "date": "2026-08-30"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/518445379/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David Graham, some rights reserved (CC BY-NC)",
-   "obs": 288298598,
-   "place": ".Off 6970, N1, Beaufort West, 6970, South Africa",
-   "date": "2019-09-15"
   }
  ],
  "wiki": {
   "title": "Orange River francolin",
   "url": "https://en.wikipedia.org/wiki/Orange_River_francolin",
-  "revision": 1361351893,
+  "revision": 1391326322,
   "sections": [
    {
     "h": null,
@@ -90,7 +90,7 @@
     "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "Scleroptila gutturalis levalliantoides (Smith, 1836) was made available as levalliantoides. The name is probably misspelled, and can easily be confused with Scleroptila levaillantii. Both are likely named after Francois Levaillant."
+     "Scleroptila gutturalis levalliantoides (Smith, 1836) was made available as levalliantoides. The name is probably misspelled, and can easily be confused with Scleroptila levaillantii. Both are likely named after for French naturalist and polymath François Levaillant."
     ]
    }
   ]

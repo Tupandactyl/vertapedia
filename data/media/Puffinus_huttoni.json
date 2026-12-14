@@ -1,10 +1,10 @@
 {
  "sci": "Puffinus huttoni",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4108,
   "name": "Puffinus huttoni",
-  "observations": 359,
+  "observations": 424,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Hutton's_shearwater",
   "common": "Hutton's Shearwater"
  },
@@ -16,6 +16,14 @@
    "obs": 217440293,
    "place": "Kaikoura Flat, Kaikōura, New Zealand",
    "date": "2011-12-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/755851257/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ben Ackerley, some rights reserved (CC BY-NC)",
+   "obs": 410922798,
+   "place": "South Pacific Ocean, Canterbury, NZ",
+   "date": "2026-10-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/614799805/{size}.jpg",
@@ -34,14 +42,6 @@
    "date": "2019-02-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60972592/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Amy Balkin, some rights reserved (CC BY-NC)",
-   "obs": 38369537,
-   "place": "Kaikoura, NZ-CA, NZ",
-   "date": "2009-01-17"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/184523029/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) plattk, some rights reserved (CC BY-NC)",
@@ -50,34 +50,34 @@
    "date": "2022-03-26"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60972592/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Amy Balkin, some rights reserved (CC BY-NC)",
+   "obs": 38369537,
+   "place": "Kaikoura, NZ-CA, NZ",
+   "date": "2009-01-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/650620791/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Peter Ericsson, some rights reserved (CC BY-NC)",
+   "obs": 356756416,
+   "place": "Canterbury Region, New Zealand",
+   "date": "2006-09-28"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/614799246/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) greghadley1, some rights reserved (CC BY-NC)",
    "obs": 338110831,
    "place": "South Island, Kaikōura, Canterbury, NZ",
    "date": "2026-02-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/655316608/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jacob Crisp, some rights reserved (CC BY-NC)",
-   "obs": 359185841,
-   "place": "Richmond Valley Bal, AU-NS, AU",
-   "date": "2023-04-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336463127/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) damienesquerre2, some rights reserved (CC BY-NC)",
-   "obs": 191751549,
-   "place": null,
-   "date": "2022-05-28"
   }
  ],
  "wiki": {
   "title": "Hutton's shearwater",
   "url": "https://en.wikipedia.org/wiki/Hutton%27s_shearwater",
-  "revision": 1374577453,
+  "revision": 1380009294,
   "sections": [
    {
     "h": null,

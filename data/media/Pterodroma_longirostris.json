@@ -1,14 +1,22 @@
 {
  "sci": "Pterodroma longirostris",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4062,
   "name": "Pterodroma longirostris",
-  "observations": 23,
+  "observations": 26,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Stejneger's_petrel",
   "common": "Stejneger's Petrel"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/750742319/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jonathan Newman, some rights reserved (CC BY-NC)",
+   "obs": 408414046,
+   "place": null,
+   "date": "2026-10-01"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252999795/{size}.jpeg",
    "license": "cc-by-nc",
@@ -24,6 +32,14 @@
    "obs": 264994364,
    "place": null,
    "date": "2025-03-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/753389237/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) ecosystem-guides, some rights reserved (CC BY-NC)",
+   "obs": 409715279,
+   "place": "French Polynesia",
+   "date": "2026-10-20"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/745566540/{size}.jpg",
@@ -56,28 +72,12 @@
    "obs": 205312093,
    "place": null,
    "date": "2024-04-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474872994/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jeffrey H. Skevington, some rights reserved (CC BY-NC)",
-   "obs": 264443166,
-   "place": null,
-   "date": "2025-03-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/744634936/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Kyle Klotz, some rights reserved (CC BY-NC)",
-   "obs": 405401900,
-   "place": null,
-   "date": "2026-10-02"
   }
  ],
  "wiki": {
   "title": "Stejneger's petrel",
   "url": "https://en.wikipedia.org/wiki/Stejneger%27s_petrel",
-  "revision": 1354927868,
+  "revision": 1382084433,
   "sections": [
    {
     "h": null,
@@ -90,14 +90,14 @@
     "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "Stejneger's petrel was first formally described as Aestrelata longirostris in 1893 by the Norwegian born American zoologist Leonhard Stejneger with its type locality given as Province of Mutzu, Hondo, Japan. Stejneger's petrel is now classified in the gadfly petrel genus Pterodroma within the petrel and shearwater family Procellariidae within the tubenose order Procellariiformes."
+     "Stejneger's petrel was first formally described as Aestrelata longirostris in 1893 by the Norwegian born American zoologist Leonhard Stejneger, with its type locality given as the Province of Mutzu, Hondo, Japan. Stejneger's petrel is now classified in the gadfly petrel genus Pterodroma within the petrel and shearwater family Procellariidae within the tubenose order Procellariiformes."
     ]
    },
    {
     "h": "Etymology",
     "level": 2,
     "paras": [
-     "Stejneger's Petrel is a member of the genus Pterodroma, a name which is derived from the from Ancient Greek  pteron, \"wing\" and dromos, \"runner\". The specific name, longirostris, means \"long-billed\", Stejneger noted that this bird was longer billed than related species. Its English common name honours its describer",
+     "Stejneger's petrel is a member of the genus Pterodroma, a name which is derived from the from Ancient Greek  pteron, \"wing\" and dromos, \"runner\". The specific name, longirostris, means \"long-billed\"; Stejneger noted that this bird was longer billed than related species. Its English common name honours its describer",
      "Leonhard Hess Stejneger."
     ]
    },
@@ -105,28 +105,30 @@
     "h": "Description",
     "level": 2,
     "paras": [
-     "Stejneger's petrel is a medium-sized, rather elegant seabird. it has greyish upperparts and white underparts. There is a dark \"M\" pattern across the upper wings and body. It has an extensive white forehead contrasting with the dark grey crown, which contrasts with the lighter grey back, there is frequently a white notch at the posterior end of this cap. The underwing is white with  small black marks at the metacarpals and the tail has an extensive black tip."
+     "Stejneger's petrel is a medium-sized, rather elegant seabird. it has greyish upperparts and white underparts. There is a dark \"M\" pattern across the upper wings and body. It has an extensive white forehead contrasting with the dark grey crown, which contrasts with the lighter grey back. There is frequently a white notch at the posterior end of this cap. The underwing is white with small black marks at the metacarpals, and the tail has an extensive black tip."
     ]
    },
    {
     "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "Stejneger's petrel is highly pelagic, rarely approaching land, except to nest and rear young. It occurs in the Pacific Ocean, nesting in the Cerro de Los Inocentes mountain of the Juan Fernández Islands off Chile. Outside the breeding season Stejneger's petrel migrates to the waters of the north-west Pacific off Japan. The migratory route appears to be along a corridor which runs to the south-east of Hawaii between April and June; some birds are recorded as far south as North Island, New Zealand. It is thought that the return migration is a  clockwise route in the northern Pacific in late summer and autumn, and this species has been recorded off California, U.S.A.."
+     "Stejneger's petrel is highly pelagic, rarely approaching land, except to nest and rear young. It occurs in the Pacific Ocean, nesting in the Cerro de Los Inocentes mountain of the Juan Fernández Islands off Chile. Outside the breeding season, Stejneger's petrel migrates to the waters of the north-west Pacific off Japan. The migratory route appears to be along a corridor which runs to the south-east of Hawaii between April and June; some birds are recorded as far south as North Island, New Zealand. It is thought that the return migration is a  clockwise route in the northern Pacific in late summer and autumn, and this species has been recorded off California, United States."
     ]
    },
    {
     "h": "Biology",
     "level": 2,
     "paras": [
-     "Stejneger's petrel nests in burrows located on slopes within tree fern forest, dominated by Dicksonia externa, and adjoining grasslands at heights between  700 and 1,120 m (2,300 and 3,670 ft). The breeding season starts in November and a single egg is laid in late November-early December, this hartches in late January-mid February and the chick fledged in May. Stejneger's petrel and Juan Fernandez petrel (P. externa) form mixed-species colonies, with Stejneger's petrel normally forming small single species groups of burrows in shallow soils within the colonies of the larger bodied Juan Fernandez petrels. This species forages in pelagic waters and its diet is mostly made up of squid and small fish."
+     "Stejneger's petrel nests in burrows located on slopes within tree fern forest, dominated by Dicksonia externa, and adjoining grasslands at heights between 700 and 1,120 m (2,300 and 3,670 ft).",
+     "The breeding season starts in November, and a single egg is laid in late November-early December. This hatches in late January to mid-February, and the chick fledges in May. Stejneger's petrel and Juan Fernandez petrel (P. externa) form mixed-species colonies, with Stejneger's petrel normally forming small, single-species groups of burrows in shallow soils within the colonies of the larger-bodied Juan Fernandez petrels.",
+     "This species forages in pelagic waters, and its diet is mostly made up of squid and small fish."
     ]
    },
    {
     "h": "Conservation status",
     "level": 2,
     "paras": [
-     "Stejneger's petrel is classified as Vulnerable by the International Union for Conservation of Nature. The population is thought to have declined, with the main threat being predation by introduced predators. Feral domestic cats, brown rats and house mice feed on the eggs and chicks and affect the smaller Stejneger's petrels more than they do the larger Juan Fernandez petrels. They are also likely to be threatened by climate change."
+     "Stejneger's petrel is classified as Vulnerable by the International Union for Conservation of Nature. The population is thought to have declined, with the main threat being predation by introduced predators. Feral domestic cats, brown rats and house mice feed on the eggs and chicks, and affect the smaller Stejneger's petrels more than they do the larger Juan Fernandez petrels. They are also likely to be threatened by climate change."
     ]
    }
   ]

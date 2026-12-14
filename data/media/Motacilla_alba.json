@@ -1,10 +1,10 @@
 {
  "sci": "Motacilla alba",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 13695,
   "name": "Motacilla alba",
-  "observations": 207571,
+  "observations": 214246,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White_wagtail",
   "common": "White Wagtail"
  },
@@ -26,20 +26,20 @@
    "date": "2023-06-09"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/491729001/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 273408713,
+   "place": "Anaheim Hills, Anaheim, CA, USA",
+   "date": "2025-04-25"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459284053/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) jackstannard, some rights reserved (CC BY-NC)",
    "obs": 256196432,
    "place": "Aberporth, Cardigan SA43 2DD, UK",
    "date": "2024-12-25"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/120618948/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Mikhail Ezdakov, some rights reserved (CC BY-NC)",
-   "obs": 73847656,
-   "place": "Троицкий Адм. округ, Москва, Россия",
-   "date": "2021-04-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/466061614/{size}.jpg",
@@ -50,6 +50,14 @@
    "date": "2025-01-20"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459729611/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Александра Коломиец, some rights reserved (CC BY-NC)",
+   "obs": 256413765,
+   "place": "Автозаводский р-н, Нижний Новгород, Нижегородская обл., Россия",
+   "date": "2024-12-11"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/337358656/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) annodintsova, some rights reserved (CC BY-NC)",
@@ -58,26 +66,18 @@
    "date": "2023-11-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/454145478/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3330790/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Владимир Джерихов, some rights reserved (CC BY-NC)",
-   "obs": 253614175,
-   "place": "Великий Новгород, Новгородская обл., Россия",
-   "date": "2024-11-30"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/491729001/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 273408713,
-   "place": "Anaheim Hills, Anaheim, CA, USA",
-   "date": "2025-04-25"
+   "attribution": "(c) Dr Caesar Sengupta, some rights reserved (CC BY-NC)",
+   "obs": 2910741,
+   "place": "Kaziranga National Park",
+   "date": "2016-03-28"
   }
  ],
  "wiki": {
   "title": "White wagtail",
   "url": "https://en.wikipedia.org/wiki/White_wagtail",
-  "revision": 1379036598,
+  "revision": 1389589942,
   "sections": [
    {
     "h": null,
@@ -146,7 +146,7 @@
     "level": 2,
     "paras": [
      "This species has a large range, with an estimated extent of more than 10 million square kilometres (3.9 million square miles). The population size is between 130 and 230 million.",
-     "Population trends have not been quantified, but the species is not believed to approach the thresholds for the population decline criterion of the IUCN Red List (i.e. declining more than 30% in ten years or three generations). For these reasons, the species is evaluated to be of least concern. The population in Europe appears to be stable. The species has adapted well to human changes to the environment and has exploited human changes such as human-made structures that are used for nesting sites and increased open areas that are used for foraging. In a number of cities, notably Dublin, large flocks gather in winter to roost. They are therefore rated as of least concern. However, they are caught for sport and then placed into collections. They are also kept as cagebirds and eaten as food. Climate change may be affecting the time of their migration."
+     "Population trends have not been quantified, but the species is not believed to approach the thresholds for the population decline criterion of the IUCN Red List (i.e. declining more than 30% in ten years or three generations). For these reasons, the species is evaluated to be of least concern. The population in Europe appears to be stable. The species has adapted well to human changes to the environment and has exploited human changes such as human-made structures that are used for nesting sites and increased open areas that are used for foraging. In a number of cities, notably Dublin, large flocks gather in winter to roost. They are therefore rated as of least concern. Climate change may be affecting the time of their migration."
     ]
    },
    {

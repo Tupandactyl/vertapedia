@@ -1,22 +1,14 @@
 {
  "sci": "Zonibyx modestus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1505867,
   "name": "Zonibyx modestus",
-  "observations": 1280,
+  "observations": 1311,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Rufous-chested_dotterel",
   "common": "Rufous-chested Dotterel"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63128127/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Darryl Ryan, some rights reserved (CC BY-NC)",
-   "obs": 39770267,
-   "place": "Ushuaia, AR-TF, AR",
-   "date": "2020-02-11"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/614415561/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 337923530,
    "place": "Laguna Los Palos, Punta Arenas, Magallanes and Chilean Antarctica, Chile",
    "date": "2026-02-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63128127/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Darryl Ryan, some rights reserved (CC BY-NC)",
+   "obs": 39770267,
+   "place": "Ushuaia, AR-TF, AR",
+   "date": "2020-02-11"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/224608554/{size}.jpeg",
@@ -50,14 +50,6 @@
    "date": "2023-09-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/283238632/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Adrian Antunez, some rights reserved (CC BY-NC)",
-   "obs": 163742296,
-   "place": "20303 Playa Verde, Departamento de Maldonado, Uruguay",
-   "date": "2023-05-01"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/222598956/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Silvio Montani, some rights reserved (CC BY)",
@@ -66,18 +58,26 @@
    "date": "2022-08-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/263480503/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 152614876,
-   "place": "Puerto Madero, CABA, Argentina",
-   "date": "2006-06-04"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/283238632/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Adrian Antunez, some rights reserved (CC BY-NC)",
+   "obs": 163742296,
+   "place": "20303 Playa Verde, Departamento de Maldonado, Uruguay",
+   "date": "2023-05-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/282664864/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Mónica Soto Barahona, some rights reserved (CC BY-NC)",
+   "obs": 163430419,
+   "place": "La Laguna, Zapallar, Valparaíso, Chile",
+   "date": "2014-04-25"
   }
  ],
  "wiki": {
   "title": "Rufous-chested dotterel",
   "url": "https://en.wikipedia.org/wiki/Rufous-chested_dotterel",
-  "revision": 1334672348,
+  "revision": 1385816210,
   "sections": [
    {
     "h": null,

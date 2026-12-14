@@ -1,14 +1,30 @@
 {
  "sci": "Pternistis swainsonii",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 495984,
   "name": "Pternistis swainsonii",
-  "observations": 2331,
+  "observations": 2474,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Swainson's_spurfowl",
   "common": "Swainson's Spurfowl"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/99078183/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 61883448,
+   "place": "Ehlanzeni, South Africa",
+   "date": "2015-10-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/115620611/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 71053828,
+   "place": "Kruger National Park, Ehlanzeni, South Africa",
+   "date": "2021-02-20"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599175676/{size}.jpg",
    "license": "cc-by-nc",
@@ -42,42 +58,26 @@
    "date": "2024-08-21"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/763540848/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) danpatrick, some rights reserved (CC BY)",
+   "obs": 414734111,
+   "place": "Nhlowa Road, Nkomazi, Mpumalanga, ZA",
+   "date": "2026-11-14"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/122885501/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Paul K Davis, some rights reserved (CC BY-NC)",
    "obs": 75136631,
    "place": "South Africa",
    "date": "2017-11-15"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/457193520/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Sascha Schumann, some rights reserved (CC BY-NC)",
-   "obs": 255154572,
-   "place": "Maruleng, South Africa",
-   "date": "2024-12-13"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/538625549/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Andy Bridges, some rights reserved (CC BY-NC)",
-   "obs": 299000513,
-   "place": "Ngamiland South District, Botswana",
-   "date": "2025-07-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/321800974/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Luca Boscain, some rights reserved (CC BY-NC)",
-   "obs": 184360402,
-   "place": "Mopani District Municipality, South Africa",
-   "date": "2023-08-29"
   }
  ],
  "wiki": {
   "title": "Swainson's spurfowl",
   "url": "https://en.wikipedia.org/wiki/Swainson%27s_spurfowl",
-  "revision": 1374361525,
+  "revision": 1380715807,
   "sections": [
    {
     "h": null,

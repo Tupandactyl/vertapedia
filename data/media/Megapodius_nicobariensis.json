@@ -1,10 +1,10 @@
 {
  "sci": "Megapodius nicobariensis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 2028,
   "name": "Megapodius nicobariensis",
-  "observations": 4,
+  "observations": 5,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Nicobar_megapode",
   "common": "Nicobar Megapode"
  },
@@ -24,12 +24,20 @@
    "obs": 305480296,
    "place": null,
    "date": "2019-12-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757528489/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Avinash Bhagat, some rights reserved (CC BY-NC)",
+   "obs": 411754461,
+   "place": "Andaman and Nicobar, IN",
+   "date": "2026-10-24"
   }
  ],
  "wiki": {
   "title": "Nicobar megapode",
   "url": "https://en.wikipedia.org/wiki/Nicobar_megapode",
-  "revision": 1371969171,
+  "revision": 1380574729,
   "sections": [
    {
     "h": null,

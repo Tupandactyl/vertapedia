@@ -1,10 +1,10 @@
 {
  "sci": "Puffinus opisthomelas",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4105,
   "name": "Puffinus opisthomelas",
-  "observations": 2336,
+  "observations": 2676,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black-vented_shearwater",
   "common": "Black-vented Shearwater"
  },
@@ -50,14 +50,6 @@
    "date": "2009-01-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/440650066/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) tombaxter, some rights reserved (CC BY-NC)",
-   "obs": 246793709,
-   "place": "San Diego County, CA, USA",
-   "date": "2024-10-10"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/232754459/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Gregg McClain, some rights reserved (CC BY-NC)",
@@ -66,18 +58,26 @@
    "date": "2022-09-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/480490273/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/440650066/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Grupo de Ecología y Conservación de Islas, A.C., some rights reserved (CC BY-NC)",
-   "obs": 267382023,
-   "place": "Islas de San Benito, Baja California, México",
-   "date": "2013-11-09"
+   "attribution": "(c) tombaxter, some rights reserved (CC BY-NC)",
+   "obs": 246793709,
+   "place": "San Diego County, CA, USA",
+   "date": "2024-10-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/206197365/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ángel Méndez, some rights reserved (CC BY-NC)",
+   "obs": 121824461,
+   "place": "Ensenada, MX-BN, MX",
+   "date": "2016-05-11"
   }
  ],
  "wiki": {
   "title": "Black-vented shearwater",
   "url": "https://en.wikipedia.org/wiki/Black-vented_shearwater",
-  "revision": 1359377586,
+  "revision": 1390219473,
   "sections": [
    {
     "h": null,

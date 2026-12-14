@@ -1,10 +1,10 @@
 {
  "sci": "Anser rossii",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 558427,
   "name": "Anser rossii",
-  "observations": 7677,
+  "observations": 7976,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Ross's_goose",
   "common": "Ross's Goose"
  },
@@ -50,14 +50,6 @@
    "date": "2018-07-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/576644796/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Stephen Taylor, some rights reserved (CC BY-NC)",
-   "obs": 319025971,
-   "place": "New Hamburg, ON, Canada",
-   "date": "2025-10-05"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/191745748/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Mike King, some rights reserved (CC BY-NC)",
@@ -72,12 +64,20 @@
    "obs": 252731777,
    "place": "Markham, ON, Canada",
    "date": "2024-11-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/576644796/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Stephen Taylor, some rights reserved (CC BY-NC)",
+   "obs": 319025971,
+   "place": "New Hamburg, ON, Canada",
+   "date": "2025-10-05"
   }
  ],
  "wiki": {
   "title": "Ross's goose",
   "url": "https://en.wikipedia.org/wiki/Ross%27s_goose",
-  "revision": 1374718003,
+  "revision": 1380703314,
   "sections": [
    {
     "h": null,

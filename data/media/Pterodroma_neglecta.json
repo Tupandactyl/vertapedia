@@ -1,10 +1,10 @@
 {
  "sci": "Pterodroma neglecta",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4046,
   "name": "Pterodroma neglecta",
-  "observations": 220,
+  "observations": 233,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Kermadec_petrel",
   "common": "Kermadec Petrel"
  },
@@ -26,20 +26,20 @@
    "date": "2011-05-16"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/712011249/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jacob Crisp, some rights reserved (CC BY-NC)",
+   "obs": 388742039,
+   "place": null,
+   "date": "2026-08-02"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1811587/{size}.jpg",
    "license": "cc0",
    "attribution": "no rights reserved",
    "obs": 1461053,
    "place": "Kermadec Islands, northern Kermadec Islands group, The Meyers, North Meyer",
    "date": "2011-05-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/95651748/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Luke Halpin, some rights reserved (CC BY-NC)",
-   "obs": 59843807,
-   "place": "Phillip Island walk, Norfolk Island, NF",
-   "date": "2020-01-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/35893648/{size}.jpg",
@@ -50,12 +50,12 @@
    "date": "2019-04-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/92538091/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/95651748/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Daniel Terrington, some rights reserved (CC BY-NC)",
-   "obs": 57985774,
-   "place": "Phillip Island, 2899, Norfolk Island",
-   "date": "2019-03-28"
+   "attribution": "(c) Luke Halpin, some rights reserved (CC BY-NC)",
+   "obs": 59843807,
+   "place": "Phillip Island walk, Norfolk Island, NF",
+   "date": "2020-01-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/485266179/{size}.jpg",
@@ -66,18 +66,18 @@
    "date": "2025-04-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/491196270/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Simon Speich, some rights reserved (CC BY-NC-SA)",
-   "obs": 273057040,
-   "place": "Lord Howe Island, AU-NS, AU",
-   "date": "2015-10-26"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/92538091/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Terrington, some rights reserved (CC BY-NC)",
+   "obs": 57985774,
+   "place": "Phillip Island, 2899, Norfolk Island",
+   "date": "2019-03-28"
   }
  ],
  "wiki": {
   "title": "Kermadec petrel",
   "url": "https://en.wikipedia.org/wiki/Kermadec_petrel",
-  "revision": 1366795969,
+  "revision": 1390077857,
   "sections": [
    {
     "h": null,

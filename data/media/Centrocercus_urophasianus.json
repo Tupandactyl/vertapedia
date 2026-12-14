@@ -1,10 +1,10 @@
 {
  "sci": "Centrocercus urophasianus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1264,
   "name": "Centrocercus urophasianus",
-  "observations": 2773,
+  "observations": 2815,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Greater_sage-grouse",
   "common": "Greater Sage-Grouse"
  },
@@ -50,20 +50,20 @@
    "date": "2008-03-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/627608973/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) William Harmon, some rights reserved (CC BY)",
-   "obs": 344450024,
-   "place": "Utah, US",
-   "date": "2026-03-22"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/628938874/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Duane A. Dyer, some rights reserved (CC BY-NC)",
    "obs": 345138390,
    "place": "Oneida County, US-ID, US",
    "date": "2026-03-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/627608973/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) William Harmon, some rights reserved (CC BY)",
+   "obs": 344450024,
+   "place": "Utah, US",
+   "date": "2026-03-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613016586/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Greater sage-grouse",
   "url": "https://en.wikipedia.org/wiki/Greater_sage-grouse",
-  "revision": 1372440238,
+  "revision": 1391444261,
   "sections": [
    {
     "h": null,

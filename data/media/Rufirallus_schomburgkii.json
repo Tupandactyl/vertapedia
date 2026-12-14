@@ -1,10 +1,10 @@
 {
  "sci": "Rufirallus schomburgkii",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1506288,
   "name": "Rufirallus schomburgkii",
-  "observations": 106,
+  "observations": 111,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Ocellated_crake",
   "common": "Ocellated Crake"
  },
@@ -16,6 +16,14 @@
    "obs": 34136046,
    "place": "Pompéu - MG, 35640-000, Brasil",
    "date": "2019-09-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/268754037/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 155473403,
+   "place": "Pompéu - MG, 35640-000, Brasil",
+   "date": "2022-09-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110197386/{size}.jpg",
@@ -34,20 +42,20 @@
    "date": "2019-11-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/195369443/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Enrico A. R. Tosto, some rights reserved (CC BY-NC)",
-   "obs": 115755676,
-   "place": "Minas Gerais, BR",
-   "date": "2022-05-06"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/716914669/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Theo Rickert, some rights reserved (CC BY)",
    "obs": 391276729,
    "place": "Provincia de Puntarenas, Buenos Aires, Costa Rica",
    "date": "2026-04-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/195369443/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Enrico A. R. Tosto, some rights reserved (CC BY-NC)",
+   "obs": 115755676,
+   "place": "Minas Gerais, BR",
+   "date": "2022-05-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/148201488/{size}.jpeg",
@@ -64,20 +72,12 @@
    "obs": 259830419,
    "place": "Buenos Aires, Provincia de Puntarenas, Buenos Aires, Costa Rica",
    "date": "2023-12-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246535337/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Leonardo Marujo, some rights reserved (CC BY-NC)",
-   "obs": 143723614,
-   "place": "Pompéu - MG, 35640-000, Brasil",
-   "date": "2022-09-25"
   }
  ],
  "wiki": {
   "title": "Ocellated crake",
   "url": "https://en.wikipedia.org/wiki/Ocellated_crake",
-  "revision": 1377178207,
+  "revision": 1380254578,
   "sections": [
    {
     "h": null,

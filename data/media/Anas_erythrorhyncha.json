@@ -1,10 +1,10 @@
 {
  "sci": "Anas erythrorhyncha",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 6984,
   "name": "Anas erythrorhyncha",
-  "observations": 3646,
+  "observations": 3818,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Red-billed_teal",
   "common": "Red-billed Teal"
  },
@@ -34,14 +34,6 @@
    "date": "2024-10-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/220625527/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jacobus Retief, some rights reserved (CC BY-NC)",
-   "obs": 129794870,
-   "place": "West Coast DC, South Africa",
-   "date": "2022-08-07"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/207360335/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Fiona Hellmann, some rights reserved (CC BY-NC)",
@@ -50,12 +42,12 @@
    "date": "2022-06-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/383263885/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Chris Sanders, some rights reserved (CC BY-NC)",
-   "obs": 216697354,
-   "place": "Greater Nigel, Nigel, 1496, South Africa",
-   "date": "2024-05-13"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/220625527/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Jacobus Retief, some rights reserved (CC BY)",
+   "obs": 129794870,
+   "place": "West Coast DC, South Africa",
+   "date": "2022-08-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/454775701/{size}.jpg",
@@ -66,12 +58,20 @@
    "date": "2024-10-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/194391755/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/383263885/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
-   "obs": 115160681,
-   "place": "Ngorongoro, Tanzania",
-   "date": "2022-04-07"
+   "attribution": "(c) Chris Sanders, some rights reserved (CC BY-NC)",
+   "obs": 216697354,
+   "place": "Greater Nigel, Nigel, 1496, South Africa",
+   "date": "2024-05-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166650658/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC)",
+   "obs": 99906083,
+   "place": "Meru, Tanzania",
+   "date": "2021-10-13"
   }
  ],
  "wiki": {

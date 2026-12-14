@@ -1,22 +1,14 @@
 {
  "sci": "Streptopelia reichenowi",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 2975,
   "name": "Streptopelia reichenowi",
-  "observations": 19,
+  "observations": 20,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-winged_collared_dove",
   "common": "White-winged Collared-Dove"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28301489/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Mikael Bauer, some rights reserved (CC BY)",
-   "obs": 18503507,
-   "place": "Borena, ET-OR, ET",
-   "date": "2015-01-02"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2921124/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 2612301,
    "place": "Oromia, ET",
    "date": "2012-11-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28301489/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Mikael Bauer, some rights reserved (CC BY)",
+   "obs": 18503507,
+   "place": "Borena, ET-OR, ET",
+   "date": "2015-01-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2921118/{size}.jpg",
@@ -50,20 +50,20 @@
    "date": "2013-11-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170330586/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) inlandbirder, some rights reserved (CC BY-NC)",
-   "obs": 101951056,
-   "place": "Borena, ET-OR, ET",
-   "date": "2013-11-03"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/442884987/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Carlo, some rights reserved (CC BY-NC)",
    "obs": 247920716,
    "place": "Borena, ET-OR, ET",
    "date": "2019-12-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170330586/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) inlandbirder, some rights reserved (CC BY-NC)",
+   "obs": 101951056,
+   "place": "Borena, ET-OR, ET",
+   "date": "2013-11-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/569238743/{size}.jpg",

@@ -1,10 +1,10 @@
 {
  "sci": "Calidris himantopus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 3850,
   "name": "Calidris himantopus",
-  "observations": 9865,
+  "observations": 10122,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Stilt_sandpiper",
   "common": "Stilt Sandpiper"
  },
@@ -42,6 +42,14 @@
    "date": "2024-09-08"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/692471539/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) sangregorio, some rights reserved (CC BY-NC)",
+   "obs": 378614193,
+   "place": "Cd. de México, México",
+   "date": "2026-04-17"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/428868099/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC)",
@@ -64,20 +72,12 @@
    "obs": 28946477,
    "place": "Kenora District, ON, Canada",
    "date": "2004-07-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/303112062/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) guyincognito, some rights reserved (CC BY-NC)",
-   "obs": 174473728,
-   "place": "San Bernardino County, CA, USA",
-   "date": "2023-07-22"
   }
  ],
  "wiki": {
   "title": "Stilt sandpiper",
   "url": "https://en.wikipedia.org/wiki/Stilt_sandpiper",
-  "revision": 1354264845,
+  "revision": 1380706569,
   "sections": [
    {
     "h": null,

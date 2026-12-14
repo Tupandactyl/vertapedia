@@ -1,14 +1,22 @@
 {
  "sci": "Lophura inornata",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1089,
   "name": "Lophura inornata",
-  "observations": 22,
+  "observations": 26,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Salvadori's_pheasant",
   "common": "Salvadori's Pheasant"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/763861790/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Mehd Halaouate, some rights reserved (CC BY-NC)",
+   "obs": 414888805,
+   "place": "Indonesia",
+   "date": "2026-10-30"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/83632553/{size}.jpeg",
    "license": "cc-by-nc",
@@ -64,20 +72,12 @@
    "obs": 57890665,
    "place": "Kerinci Seblat, ID",
    "date": "2019-08-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/549741950/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) John Sterling, some rights reserved (CC BY-NC)",
-   "obs": 304923827,
-   "place": "Indonesia",
-   "date": "2025-08-07"
   }
  ],
  "wiki": {
   "title": "Salvadori's pheasant",
   "url": "https://en.wikipedia.org/wiki/Salvadori%27s_pheasant",
-  "revision": 1315194651,
+  "revision": 1380703646,
   "sections": [
    {
     "h": null,
@@ -113,11 +113,32 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/92379538/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) abcdefgewing, some rights reserved (CC BY-NC), uploaded by abcdefgewing",
+   "photo": 92379538,
+   "pos": 0
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/92379660/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) abcdefgewing, some rights reserved (CC BY-NC), uploaded by abcdefgewing",
+   "photo": 92379660,
+   "pos": 1
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336847601/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) boasemmanuel, some rights reserved (CC BY-NC)",
+   "photo": 336847601,
+   "pos": 2
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2004953/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Tan Kok Hui, some rights reserved (CC BY-NC)",
    "photo": 2004953,
-   "pos": 0
+   "pos": 3
   }
  ]
 }

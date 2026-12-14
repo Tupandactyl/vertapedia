@@ -1,10 +1,10 @@
 {
  "sci": "Buteo ventralis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 5193,
   "name": "Buteo ventralis",
-  "observations": 107,
+  "observations": 110,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Rufous-tailed_hawk",
   "common": "Rufous-tailed Hawk"
  },
@@ -42,14 +42,6 @@
    "date": "2025-08-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/648548219/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) @pablo.austral, some rights reserved (CC BY-NC)",
-   "obs": 355630312,
-   "place": "Cautín, CL-AR, CL",
-   "date": "2026-04-25"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/428825576/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Simón Pla García, some rights reserved (CC BY-NC)",
@@ -58,26 +50,34 @@
    "date": "2024-08-12"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/648548219/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) @pablo.austral, some rights reserved (CC BY-NC)",
+   "obs": 355630312,
+   "place": "Cautín, CL-AR, CL",
+   "date": "2026-04-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/602244102/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Martin Pfingsthorn, some rights reserved (CC BY-NC)",
+   "obs": 331918732,
+   "place": "Chiloé, CL-LL, CL",
+   "date": "2024-12-21"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/668083901/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) nleiva, some rights reserved (CC BY)",
    "obs": 365901598,
    "place": "Aisén, CL-AI, CL",
    "date": "2026-05-17"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/543054925/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Ezequiel Racker, some rights reserved (CC BY)",
-   "obs": 301381235,
-   "place": "Villa Nahuel Malal, San Carlos de Bariloche, Río Negro, Argentina",
-   "date": "2025-07-23"
   }
  ],
  "wiki": {
   "title": "Rufous-tailed hawk",
   "url": "https://en.wikipedia.org/wiki/Rufous-tailed_hawk",
-  "revision": 1357659806,
+  "revision": 1382365602,
   "sections": [
    {
     "h": null,

@@ -1,22 +1,14 @@
 {
  "sci": "Phoenicopterus ruber",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4257,
   "name": "Phoenicopterus ruber",
-  "observations": 15273,
+  "observations": 16014,
   "wikipedia_url": "http://en.wikipedia.org/wiki/American_flamingo",
   "common": "American Flamingo"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/316176290/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Audrey Whitlock, some rights reserved (CC BY-NC)",
-   "obs": 181441953,
-   "place": "PINWR--South Pond, Dare Co NC US",
-   "date": "2023-09-02"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459784875/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,12 +18,36 @@
    "date": "2024-12-26"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/316176290/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Audrey Whitlock, some rights reserved (CC BY-NC)",
+   "obs": 181441953,
+   "place": "PINWR--South Pond, Dare Co NC US",
+   "date": "2023-09-02"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/299653140/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Eric Carpenter, some rights reserved (CC BY-NC)",
    "obs": 172600815,
    "place": "Isabela, Ecuador",
    "date": "2023-06-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/314355873/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) gwar, some rights reserved (CC BY)",
+   "obs": 180466740,
+   "place": "Santa Cruz, Ecuador",
+   "date": "2023-08-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/186536361/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 110565632,
+   "place": "Crooked Island and Long Cay, The Bahamas",
+   "date": "2022-03-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/317743816/{size}.jpg",
@@ -56,28 +72,12 @@
    "obs": 218474015,
    "place": "Brunswick, GA, US",
    "date": "2024-05-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/312332927/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Matt and Kaysea Bruce, some rights reserved (CC BY-NC)",
-   "obs": 179407128,
-   "place": "Wakulla County, FL, USA",
-   "date": "2023-08-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345376761/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Chia⚡aka Cory Chiappone, some rights reserved (CC BY-NC)",
-   "obs": 196208377,
-   "place": "Warren County, OH, USA",
-   "date": "2023-09-01"
   }
  ],
  "wiki": {
   "title": "American flamingo",
   "url": "https://en.wikipedia.org/wiki/American_flamingo",
-  "revision": 1362548650,
+  "revision": 1390426630,
   "sections": [
    {
     "h": null,
@@ -149,7 +149,7 @@
     "paras": [
      "The role of osmoregulation—the maintenance of a precise balance of solute and water concentrations within the body—is performed by a number of bodily functions working together. In P. ruber, the kidney, the lower gastrointestinal tract, and the salt glands work together to maintain the homeostasis between ions and fluids. In mammals, the kidneys and urinary bladder are the primary organs used in osmoregulation. Birds, however, lack a urinary bladder and must compensate using these three organs.American flamingos are saltwater birds that ingest food with a high salt content and mostly drink salt water (with an osmolarity of usually 1000), hyperosmotic to the bodies cells . From their high-salt diet, they would lose more water and have a greater salt uptake. One way in which they osmoregulate is through the use of a salt gland, which is found in their beaks. This salt gland helps excrete excess salt from the body through the nasal openings in the flamingo's beaks. When these birds consume salt, the osmolarity increases in the blood plasma through the gut. This causes water to move out of the cells, increasing extracellular fluids. Both these changes, in turn, activate the salt glands of the bird, but before any activity occurs in the salt glands, the kidney has to reabsorb the ingested sodium from the small intestine. As seen in other saltwater birds, the fluid that is excreted has been seen to have an osmolarity greater than that of the salt water, but this varies with salt consumption and body size.",
      "As food and saltwater are ingested, sodium and water absorption begins through the walls of the gut and into the extracellular fluid. Sodium is then circulated to the kidney, where the plasma undergoes filtration by the renal glomerulus. Although birds' kidneys tend to be larger in size, they are inefficient in producing concentrated urine that is significantly hyperosmotic to their blood plasma. This form of secretion would cause dehydration from water loss. Therefore, sodium and water are reabsorbed into the plasma by renal tubules. This increase in osmotic plasma levels causes extracellular fluid volume to increase, which triggers receptors in both the brain and heart. These receptors then stimulate salt gland secretion and sodium is able to efficiently leave the body through the nares while maintaining a high body water level.",
-     "Flamingos, like many other marine birds, have a high saline intake, yet even the glomular filtration rate (GFR) remains unchanged. This is because of the salt glands; high concentrations of sodium are present in the renal filtrate, but can be reabsorbed almost completely where it is excreted in high concentrations in the salt glands. Renal reabsorption can be increased through the output of the antidiuretic hormone called arginine vasotocin (AVT). AVT opens protein channels in the collection ducts of the kidney called aquaporins. Aquaporins increase the membrane permeability to water, as well as causes less water to move from the blood and into the kidney tubules."
+     "Flamingos, like many other marine birds, have a high saline intake, yet even the glomerular filtration rate (GFR) remains unchanged. This is because of the salt glands; high concentrations of sodium are present in the renal filtrate, but can be reabsorbed almost completely where it is excreted in high concentrations in the salt glands. Renal reabsorption can be increased through the output of the antidiuretic hormone called arginine vasotocin (AVT). AVT opens protein channels in the collection ducts of the kidney called aquaporins. Aquaporins increase the membrane permeability to water, as well as causes less water to move from the blood and into the kidney tubules."
     ]
    },
    {

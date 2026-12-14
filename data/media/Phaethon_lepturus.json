@@ -1,10 +1,10 @@
 {
  "sci": "Phaethon lepturus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4314,
   "name": "Phaethon lepturus",
-  "observations": 3332,
+  "observations": 3484,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-tailed_tropicbird",
   "common": "White-tailed Tropicbird"
  },
@@ -50,20 +50,20 @@
    "date": "2025-07-09"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/120778424/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Alvaro Monter Pozos, some rights reserved (CC BY-NC)",
+   "obs": 73935292,
+   "place": "Isla Mujeres, Q.R., México",
+   "date": "2021-04-08"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9637780/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) David R, some rights reserved (CC BY-NC)",
+   "attribution": "(c) David Rolla, some rights reserved (CC BY-NC)",
    "obs": 7417560,
    "place": "Koror, Palau",
    "date": "2017-07-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/242808298/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Stephen John Davies, some rights reserved (CC BY-NC)",
-   "obs": 141698227,
-   "place": "Hawaii, Hawaii, United States",
-   "date": "2022-10-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/480174444/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "White-tailed tropicbird",
   "url": "https://en.wikipedia.org/wiki/White-tailed_tropicbird",
-  "revision": 1356097343,
+  "revision": 1380711911,
   "sections": [
    {
     "h": null,

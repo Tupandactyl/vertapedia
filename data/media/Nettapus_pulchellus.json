@@ -1,10 +1,10 @@
 {
  "sci": "Nettapus pulchellus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 7126,
   "name": "Nettapus pulchellus",
-  "observations": 1168,
+  "observations": 1253,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Green_pygmy_goose",
   "common": "Green Pygmy-Goose"
  },
@@ -12,7 +12,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/242415906/{size}.jpg",
    "license": "cc-by-sa",
-   "attribution": "(c) Yi-Kai Tea, some rights reserved (CC BY-SA)",
+   "attribution": "(c) FGK, some rights reserved (CC BY-SA)",
    "obs": 141492955,
    "place": "Cocos (Keeling) Islands",
    "date": "2022-10-02"
@@ -34,6 +34,14 @@
    "date": "2015-01-13"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344967712/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Benjamin Schwartz, some rights reserved (CC BY-NC)",
+   "obs": 196003397,
+   "place": "Cooktown QLD 4895, Australia",
+   "date": "2023-11-24"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/582117488/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Georges Olioso, some rights reserved (CC BY-NC)",
@@ -48,14 +56,6 @@
    "obs": 192881471,
    "place": "Cairns QLD, Australia",
    "date": "2022-12-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344967712/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Benjamin Schwartz, some rights reserved (CC BY-NC)",
-   "obs": 196003397,
-   "place": "Cooktown QLD 4895, Australia",
-   "date": "2023-11-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/476373310/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Green pygmy goose",
   "url": "https://en.wikipedia.org/wiki/Green_pygmy_goose",
-  "revision": 1361803884,
+  "revision": 1379734105,
   "sections": [
    {
     "h": null,

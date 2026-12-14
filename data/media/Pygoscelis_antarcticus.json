@@ -1,10 +1,10 @@
 {
  "sci": "Pygoscelis antarcticus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 54549,
   "name": "Pygoscelis antarcticus",
-  "observations": 2113,
+  "observations": 2275,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Chinstrap_penguin",
   "common": "Chinstrap Penguin"
  },
@@ -34,20 +34,12 @@
    "date": "2013-11-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/220412/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/122328735/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC)",
-   "obs": 164077,
-   "place": "Deception Island, Antarctica",
-   "date": "2002-01-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109886634/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) renata lepage, some rights reserved (CC BY-NC)",
-   "obs": 67933915,
-   "place": "Half Moon Island, Antártida",
-   "date": "2006-10-29"
+   "attribution": "(c) whale_nerd, some rights reserved (CC BY-NC)",
+   "obs": 74818900,
+   "place": null,
+   "date": "2019-02-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64713561/{size}.jpg",
@@ -66,6 +58,14 @@
    "date": "2026-02-16"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/220412/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Greg Lasley, some rights reserved (CC BY-NC)",
+   "obs": 164077,
+   "place": "Deception Island, Antarctica",
+   "date": "2002-01-29"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13670210/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Cath Dickson, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Chinstrap penguin",
   "url": "https://en.wikipedia.org/wiki/Chinstrap_penguin",
-  "revision": 1378403773,
+  "revision": 1379792075,
   "sections": [
    {
     "h": null,
@@ -113,7 +113,7 @@
     "level": 2,
     "paras": [
      "The diet of the chinstrap penguin consists of small fish, krill, shrimp, and squid, which they swim up to 80 km (50 mi) offshore each day to obtain. The chinstrap penguin's tightly packed feathers provide a waterproof coat, enabling it to swim in freezing waters. Additionally, thick blubber deposits and intricate blood vessels in the flippers and legs help retain heat.",
-     "The main predator of the chinstrap penguin at sea is the leopard seal (Hydrurga leptonyx). Every year, the leopard seal causes the chinstrap's population to decrease by about 5-20%. On land, the brown skua (Stercorarius antarcticus), south polar skua (Stercorarius maccormicki), and southern giant petrel (Macronectes giganteus) are the primary predators of the penguin, most often on eggs and young. The Antarctic fur seal is also known to kill chinstrap penguins occasionally."
+     "The main predator of the chinstrap penguin at sea is the leopard seal (Hydrurga leptonyx). Every year, the leopard seal causes the chinstrap's population to decrease by about 5-20%. On land, the brown skua (Stercorarius antarcticus), south polar skua (Stercorarius maccormicki), and southern giant petrel (Macronectes giganteus) are the primary predators of the penguin, most often preying on eggs and young. The Antarctic fur seal is also known to kill chinstrap penguins occasionally."
     ]
    },
    {
@@ -137,7 +137,8 @@
     "level": 2,
     "paras": [
      "In 2018, the IUCN estimated the chinstrap penguin population at around 8 million individuals. Although it is believed to be decreasing overall, its population is not severely fragmented; it is increasing or stable in many sites. The species is classified as least concern on the IUCN Red List as of 2016, due to its large range and population, following five previous assessments of the same status from 2004 to 2012 and three assessments as \"unknown\" from 1988 to 2000.",
-     "The chinstrap penguin is primarily threatened by climate change. In several parts of its range, climate change decreases the abundance of krill, which likely makes reproduction less successful. For instance, a 2019 expedition to breeding grounds on Elephant Island found a 50% population decline in just under 50 years. Other potential threats include volcanic events and human fishing for krill."
+     "The chinstrap penguin is primarily threatened by climate change. In several parts of its range, climate change decreases the abundance of krill, which likely makes reproduction less successful. For instance, a 2019 expedition to breeding grounds on Elephant Island found a 50% population decline in just under 50 years. A 2026 study found a 63% decline in chinstrap penguin populations on Zavodovski Island, with the colony losing approximately 680,000 individuals. This decline was attributed primarily to climate-induced southwards contraction of krill populations. The study also suggested reclassifying the chinstrap penguin to endangered in light of the discovery.",
+     "Other potential threats include volcanic events and human fishing for krill."
     ]
    }
   ]

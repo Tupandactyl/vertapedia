@@ -1,10 +1,10 @@
 {
  "sci": "Surnia ulula",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 20372,
   "name": "Surnia ulula",
-  "observations": 4534,
+  "observations": 4718,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Northern_hawk-owl",
   "common": "Northern Hawk Owl"
  },
@@ -18,20 +18,28 @@
    "date": "2022-01-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/134369822/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Sergey Gladkevich, some rights reserved (CC BY-NC)",
-   "obs": 81902515,
-   "place": "Chernihiv, UA",
-   "date": "2013-10-14"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/383864907/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) chillside, some rights reserved (CC BY-NC)",
    "obs": 217015015,
    "place": "Vurnarskiy rayon, RU-CV, RU",
    "date": "2024-03-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/733112476/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dmitriewskii, some rights reserved (CC BY-NC)",
+   "obs": 399493615,
+   "place": "Ekaterinburg gorsovet, RU-SV, RU",
+   "date": "2026-09-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/134369822/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sergey Gladkevich, some rights reserved (CC BY-NC)",
+   "obs": 81902515,
+   "place": "Chernihiv, UA",
+   "date": "2013-10-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/400218288/{size}.jpg",
@@ -58,14 +66,6 @@
    "date": "2022-03-31"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/733112476/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Dmitriewskii, some rights reserved (CC BY-NC)",
-   "obs": 399493615,
-   "place": "Ekaterinburg gorsovet, RU-SV, RU",
-   "date": "2026-09-12"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/317080301/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Руденко Наталья, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Northern hawk-owl",
   "url": "https://en.wikipedia.org/wiki/Northern_hawk-owl",
-  "revision": 1377159250,
+  "revision": 1387344000,
   "sections": [
    {
     "h": null,
@@ -142,7 +142,7 @@
     "h": "Food and feeding",
     "level": 2,
     "paras": [
-     "The northern hawk-owl feeds on a variety of prey, which can include small rodents to mammals more robust in size, and a variety of birds — a typical diet for many boreal owls. In Eurasia the northern hawk-owl is known to feed primarily on voles from the Microtus family. These voles usually follow a 3–4 year cycle of abundance. Therefore, S. u. ulula numbers are affected negatively when the numbers of voles are lowest. In North America the subspecies S. u. caparoch also feeds upon microtine voles, but its population is primarily based on the ten-year cycling of the snowshoe hare (Lepus americanus). In Eurasia the northern hawk-owl's biomass consists of about 94% microtine voles, whereas in North America the percentage of biomass contributed by voles can be as low as 20%. Juvenile hares are considerably more important at 40–50%.",
+     "The northern hawk-owl feeds on a variety of prey, which can include small rodents to mammals more robust in size, and a variety of birds — a typical diet for many boreal owls. In Eurasia the northern hawk-owl is known to feed primarily on Microtus voles. These voles usually follow a 3–4 year cycle of abundance. Therefore, S. u. ulula numbers are affected negatively when the numbers of voles are lowest. In North America the subspecies S. u. caparoch also feeds upon microtine voles, but its population is primarily based on the ten-year cycling of the snowshoe hare (Lepus americanus). In Eurasia the northern hawk-owl's biomass consists of about 94% microtine voles, whereas in North America the percentage of biomass contributed by voles can be as low as 20%. Juvenile hares are considerably more important at 40–50%.",
      "Other animals that are important prey items for the northern hawk-owl include the red squirrel (Sciurus vulgaris) which has been documented to contribute as much as 20% to the hawk-owl's biomass. A long list of others includes mice, rats, voles, lemmings, cottontails, shrews, moles, the short-tail weasel (Mustela erminea), partridge, spruce grouse (Canachites canadensis), doves, pileated woodpeckers (Dryocopus pileatus), sparrows, jays, robins, starlings, buntings, grackles, and finches. Frogs and even fish are sometimes taken. In the winter, feeding strategies change; where in summer the main source of food is mammals, in the winter a bigger portion of the hawk-owl's prey biomass consists of ground-dwelling birds, such as ptarmigan and grouse.",
      "The northern hawk-owl is a partially diurnal hunter, although it has been recorded hunting at varying times and does not appear to have a preferred hunting time. Whether the bird resides in Eurasia or North America, the strategy is usually similar. The northern hawk-owl will perch and scour the immediate area for prey. As these owls are considered a search-oriented species, they likely do not stay put for long if the site is not producing prey. The hawk-owl prefers open, forest-type environments when perching. These environments include sphagnum bogs and partially deforested areas. The preferred perching tree of the northern hawk-owl is the spruce tree. When the hawk-owl attacks, it goes from a horizontal posture into a gliding dive. If the prey is further away, the bird will flap its wings a few times during the dive to increase distance. The hawk-owl has exceptional hearing and can plunge into snow to capture rodents below the surface.",
      "The type of prey the hawk-owl catches will determine its eating strategy. For mammalian prey the ritual is generally the same: the northern hawk-owl will eviscerate its prey, eat the head first (especially for prey like the red squirrel, whose head is fairly large), and then, when tackling larger prey, it will eat the organs and cache the remains; with smaller prey, the owl will simply swallow the body whole."

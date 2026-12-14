@@ -1,10 +1,10 @@
 {
  "sci": "Turdus mupinensis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 12755,
   "name": "Turdus mupinensis",
-  "observations": 193,
+  "observations": 206,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Chinese_thrush",
   "common": "Chinese Thrush"
  },
@@ -34,6 +34,14 @@
    "date": "2025-01-18"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772156890/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) 김대환, 이선미, some rights reserved (CC BY-NC)",
+   "obs": 419037983,
+   "place": "대한민국 충청남도 보령시 오천면",
+   "date": "2009-05-03"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/540637054/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Nan Yang, some rights reserved (CC BY-NC)",
@@ -42,36 +50,28 @@
    "date": "2025-07-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629937998/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) alanyip, some rights reserved (CC BY-NC)",
-   "obs": 345593710,
-   "place": "云南省保山市隆阳区芒宽彝族傣族乡王家洼",
-   "date": "2026-03-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/630865377/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) a1k0519, some rights reserved (CC BY-NC)",
-   "obs": 346114840,
-   "place": "Tai'an, CN-SD, CN",
-   "date": "2026-03-30"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597142185/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) observer1891, some rights reserved (CC BY-NC)",
-   "obs": 329425758,
-   "place": "云南省昆明市盘龙区龙泉",
-   "date": "2025-12-04"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608018864/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Kamolnate Junkaew, some rights reserved (CC BY-NC)",
    "obs": 334774126,
    "place": "7204 Highway and Ciba North Road Intersection East 466 Meters, Kunming, Yunnan, CN",
    "date": "2026-01-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/630865377/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) a1ekxs, some rights reserved (CC BY-NC)",
+   "obs": 346114840,
+   "place": "Tai'an, CN-SD, CN",
+   "date": "2026-03-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629937998/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) alanyip, some rights reserved (CC BY-NC)",
+   "obs": 345593710,
+   "place": "云南省保山市隆阳区芒宽彝族傣族乡王家洼",
+   "date": "2026-03-28"
   }
  ],
  "wiki": {

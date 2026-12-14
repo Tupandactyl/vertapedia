@@ -1,22 +1,14 @@
 {
  "sci": "Rhea pennata",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 73338,
   "name": "Rhea pennata",
-  "observations": 2199,
+  "observations": 2310,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Darwin's_rhea",
   "common": "Lesser Rhea"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26650783/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Carmelo López Abad, some rights reserved (CC BY-NC)",
-   "obs": 17514182,
-   "place": "Daniel Campos, BO-PO, BO",
-   "date": "2009-10-18"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/259892199/{size}.jpg",
    "license": "cc-by-nc",
@@ -42,14 +34,6 @@
    "date": "2024-03-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/202409663/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Juan Rodolfo Lillo Lobos, some rights reserved (CC BY-NC)",
-   "obs": 119716812,
-   "place": "Magallanes, CL-MA, CL",
-   "date": "2022-05-29"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45863887/{size}.jpeg",
    "license": "cc0",
    "attribution": "no rights reserved",
@@ -58,12 +42,28 @@
    "date": "2017-02-25"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26650783/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Carmelo López Abad, some rights reserved (CC BY-NC)",
+   "obs": 17514182,
+   "place": "Daniel Campos, BO-PO, BO",
+   "date": "2009-10-18"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/130860683/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) miguelitoP, some rights reserved (CC BY-NC)",
    "obs": 79874689,
    "place": "Neuquén, AR",
    "date": "2021-05-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/583781058/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 322679789,
+   "place": "Florentino Ameghino, AR-CH, AR",
+   "date": "2025-10-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449538080/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Darwin's rhea",
   "url": "https://en.wikipedia.org/wiki/Darwin%27s_rhea",
-  "revision": 1363890360,
+  "revision": 1385640500,
   "sections": [
    {
     "h": null,
@@ -91,6 +91,15 @@
     "level": 2,
     "paras": [
      "The lesser rhea stands at 90 to 100 cm (35–39 in) tall. Length is 92 to 100 cm (36–39 in) and weight is 15 to 28.6 kg (33–63 lb). Like most ratites, it has a small head and a small bill, the latter measuring 6.2 to 9.2 cm (2.4 to 3.6 in), but has long legs and a long neck. It has relatively larger wings than other ratites, enabling it to run particularly well. It can reach speeds of 60 km/h (37 mph), enabling it to outrun predators. The sharp claws on the toes are effective weapons. Their feathers are similar to those of ostriches, in that they have no aftershaft. Their plumage is spotted brown and white, and the upper part of their tarsus is feathered. The tarsus is 28 to 32 cm (11 to 13 in) long and has 18 horizontal plates on the front."
+    ]
+   },
+   {
+    "h": "Discovery",
+    "level": 2,
+    "paras": [
+     "During the second voyage of HMS Beagle, the young naturalist Charles Darwin made many trips on land, and around August 1833 heard from gauchos in the Río Negro area of Northern Patagonia about the existence of a smaller rhea, \"a very rare bird which they called the Avestruz Petise\". He continued searching fruitlessly for this bird, and the Beagle sailed south, putting in at Port Desire in southern Patagonia on 23 December. On the following day, Darwin shot a guanaco (similar to a llama) which provided them with a Christmas meal, and in the first days of January, the artist Conrad Martens shot a rhea which they enjoyed eating before Darwin realised that this was the elusive smaller rhea rather than a juvenile, and preserved the head, neck, legs, one wing, and many of the larger feathers. As with his other collections, these were sent to John Stevens Henslow in Cambridge. On 26 January the Beagle entered the Straits of Magellan, and at St Gregory's Bay Darwin met Patagonians he described as \"excellent practical naturalists\". A half Indian, who had been born in the Northern Provinces, told him that the smaller rheas were the only species this far south, while the larger rheas kept to the north. On an expedition up the Santa Cruz River, they saw several of the smaller rheas, which were too wary to be approached closely or caught.",
+     "In 1837, Darwin's rhea was described as Rhea darwinii (later synonymized with R. pennata) by the ornithologist John Gould in a presentation to the Zoological Society of London, in which he was followed by Darwin reading a paper on the eggs and distribution of the two species of rheas.",
+     "When Gould classified Darwin's rhea and the greater rhea as separate species, he confirmed a serious problem for Darwin. These birds mainly live in different parts of Patagonia, but there is also an overlapping zone where the two species coexist. As every living being had been created in a fixed form, as accepted by the science of his time, they could only change their appearance by a perfect adaptation to their way of life, but would still be the same species. But now he had to deal with two different species. This started to form his idea that species were not fixed at all, but that another mechanism might be at work."
     ]
    },
    {
@@ -124,16 +133,8 @@
     "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "Darwin's rhea lives in areas of open scrub in the grasslands of Patagonia and on the Andean plateau (the Altiplano), through the countries of Argentina, Bolivia, Chile, and Peru. All subspecies prefer grasslands, brushlands and marshland. However, the nominate subspecies prefers elevations less than 1,500 m (4,900 ft), where the other subspecies typically range from 3,000 to 4,500 m (9,800–14,800 ft), but locally down to 1,220 m (4,000 ft) in the south."
-    ]
-   },
-   {
-    "h": "History of the discovery of the genus Rhea",
-    "level": 2,
-    "paras": [
-     "During the second voyage of HMS Beagle, the young naturalist Charles Darwin made many trips on land, and around August 1833 heard from gauchos in the Río Negro area of Northern Patagonia about the existence of a smaller rhea, \"a very rare bird which they called the Avestruz Petise\". He continued searching fruitlessly for this bird, and the Beagle sailed south, putting in at Port Desire in southern Patagonia on 23 December. On the following day, Darwin shot a guanaco (similar to a llama) which provided them with a Christmas meal, and in the first days of January, the artist Conrad Martens shot a rhea which they enjoyed eating before Darwin realised that this was the elusive smaller rhea rather than a juvenile, and preserved the head, neck, legs, one wing, and many of the larger feathers. As with his other collections, these were sent to John Stevens Henslow in Cambridge. On 26 January the Beagle entered the Straits of Magellan, and at St Gregory's Bay Darwin met Patagonians he described as \"excellent practical naturalists\". A half Indian, who had been born in the Northern Provinces, told him that the smaller rheas were the only species this far south, while the larger rheas kept to the north. On an expedition up the Santa Cruz River, they saw several of the smaller rheas, which were too wary to be approached closely or caught.",
-     "In 1837, Darwin's rhea was described as Rhea darwinii (later synonymized with R. pennata) by the ornithologist John Gould in a presentation to the Zoological Society of London, in which he was followed by Darwin reading a paper on the eggs and distribution of the two species of rheas.",
-     "When Gould classified Darwin's rhea and the greater rhea as separate species, he confirmed a serious problem for Darwin. These birds mainly live in different parts of Patagonia, but there is also an overlapping zone where the two species coexist. As every living being had been created in a fixed form, as accepted by the science of his time, they could only change their appearance by a perfect adaptation to their way of life, but would still be the same species. But now he had to deal with two different species. This started to form his idea that species were not fixed at all, but that another mechanism might be at work."
+     "Darwin's rhea lives in areas of open scrub in the grasslands of Patagonia and on the Andean plateau (the Altiplano), through the countries of Argentina, Bolivia, Chile, and Peru.",
+     "All subspecies prefer grasslands, brushlands and marshland. However, the nominate subspecies prefers elevations less than 1,500 m (4,900 ft), where the other subspecies typically range from 3,000 to 4,500 m (9,800–14,800 ft), but locally down to 1,220 m (4,000 ft) in the south."
     ]
    },
    {

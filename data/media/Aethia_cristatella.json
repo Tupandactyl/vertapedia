@@ -1,22 +1,14 @@
 {
  "sci": "Aethia cristatella",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4542,
   "name": "Aethia cristatella",
-  "observations": 366,
+  "observations": 376,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Crested_auklet",
   "common": "Crested Auklet"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/191344339/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Pål A. Olsvik, some rights reserved (CC BY)",
-   "obs": 113244294,
-   "place": "St Paul, AK, USA",
-   "date": "2014-06-17"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2826629/{size}.jpg",
    "license": "cc-by",
@@ -24,6 +16,14 @@
    "obs": 2516094,
    "place": "St. Paul Island, Alaska, United States",
    "date": "2015-05-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/191344339/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Pål A. Olsvik, some rights reserved (CC BY)",
+   "obs": 113244294,
+   "place": "St Paul, AK, USA",
+   "date": "2014-06-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9507217/{size}.jpeg",
@@ -50,20 +50,20 @@
    "date": "2015-06-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/49759036/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Alexander Yakovlev, some rights reserved (CC BY-NC)",
-   "obs": 31769945,
-   "place": "Chukotskiy rayon, RU-CK, RU",
-   "date": "2019-07-30"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/429153978/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) IanLJones, some rights reserved (CC BY-NC)",
    "obs": 240847620,
    "place": "Main Talus, Buldir Island",
    "date": "2014-05-31"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/49759036/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Alexander Yakovlev, some rights reserved (CC BY-NC)",
+   "obs": 31769945,
+   "place": "Chukotskiy rayon, RU-CK, RU",
+   "date": "2019-07-30"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9814332/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Crested auklet",
   "url": "https://en.wikipedia.org/wiki/Crested_auklet",
-  "revision": 1358782665,
+  "revision": 1380660935,
   "sections": [
    {
     "h": null,

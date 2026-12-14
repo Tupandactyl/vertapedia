@@ -1,10 +1,10 @@
 {
  "sci": "Rhynochetos jubatus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 572,
   "name": "Rhynochetos jubatus",
-  "observations": 270,
+  "observations": 296,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Kagu",
   "common": "Kagu"
  },
@@ -50,14 +50,6 @@
    "date": "2021-07-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348560485/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Rosario Douglas, some rights reserved (CC BY)",
-   "obs": 197844847,
-   "place": "Sud, NC",
-   "date": "2024-01-27"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/225346846/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Roger Le Guen, some rights reserved (CC BY-NC)",
@@ -72,12 +64,20 @@
    "obs": 17982095,
    "place": "Sud, NC",
    "date": "2015-11-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2858590/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jakob Fahr, some rights reserved (CC BY-NC)",
+   "obs": 2565006,
+   "place": "Nord, NC",
+   "date": "2015-11-25"
   }
  ],
  "wiki": {
   "title": "Kagu",
   "url": "https://en.wikipedia.org/wiki/Kagu",
-  "revision": 1375838759,
+  "revision": 1386647321,
   "sections": [
    {
     "h": null,
@@ -100,8 +100,8 @@
     "paras": [
      "The generic name Rhynochetos and the family name Rhynochetidae are derived from the Greek ῥίς rhis meaning \"nose\" and χαίτη khaitē meaning \"long hair\", referring to its long, stiff hairs over the nostrils. The specific name jubatus is derived from the Latin iubātus meaning crested.",
      "The kagu's affinities are not well resolved. It was long one of the most enigmatic birds and in more recent times is usually affiliated with the Gruiformes. It was initially classed as a member of the clade Ardeae because of the presence of powder down, similarities in plumage colour and internal anatomy, the colour of the chicks and eggs, and the change in colouration of the chick as it grows.",
-     "When seen as a gruiform, the kagu is generally considered related to the extinct adzebills from New Zealand and the sunbittern from Central and South America. Recent studies do indicate that the sunbittern is the closest living relative of the kagu. For example, Fain & Houde found these to be certainly sister taxa. They and the mesites did not group with traditional Gruiformes in their study, but instead with their proposed clade Metaves, which also includes the hoatzin, pigeons, nightjars, flamingos, tropicbirds, Apodiformes, sandgrouse, and grebes. The internal structure of this group was not well resolvable by their data, although later studies confirmed a close relationship between the kagu and sunbittern.",
-     "The kagu and sunbittern, and possibly the adzebills, seem to form a distinct Gondwanan lineage of birds, either as one order or possibly more. Although the relationships between them and groups previously considered related, such as the mesites and the \"core\" Gruiformes are not yet resolved. The sunbittern and the mesites, notably, possess powder down, too, whereas the \"core\" Gruiformes do not. The ancestors of the kagu are believed to have diverged from the sunbittern in the Oligocene, 45 to 17 million years ago, and colonized New Caledonia 60 to 25 million years ago. In the absence of terrestrial predators, it eventually became flightless.",
+     "When seen as a gruiform, the kagu is generally considered related to the extinct adzebills from New Zealand and the sunbittern from Central and South America. Recent studies do indicate that the sunbittern is the closest living relative of the kagu. For example, Fain and Houde found these to be certainly sister taxa. The mesites and they did not group with traditional Gruiformes in their study, but instead with their proposed clade Metaves, which also includes the hoatzin, pigeons, nightjars, flamingos, tropicbirds, Apodiformes, sandgrouse, and grebes. The internal structure of this group was not well resolvable by their data, although later studies confirmed a close relationship between the kagu and sunbittern.",
+     "The kagu and sunbittern, and possibly the adzebills, seem to form a distinct Gondwanan lineage of birds, either as one order or possibly more, although the relationships between them and groups previously considered related, such as the mesites and the \"core\" Gruiformes are not yet resolved. The sunbittern and the mesites, notably, possess powder down, too, whereas the \"core\" Gruiformes do not. The ancestors of the kagu are believed to have diverged from the sunbittern in the Oligocene, 45 to 17 million years ago, and colonized New Caledonia 60 to 25 million years ago. In the absence of terrestrial predators, it eventually became flightless.",
      "While the kagu is the only living species in the Rhynochetidae, a larger species, the lowland kagu (Rhynochetos orarius), has been described from Holocene subfossil remains. The measurements of this species were 15% bigger than R. jubatus, with no overlap in measurements except those of the forelimbs. Given that the sites from which R. orarius remains have been recovered are all lowland sites, and that no fossils of R. jubatus have been found in these sites, the scientists who described the fossils have suggested that they represent highland and lowland species, respectively. R. orarius is one of many species to have become extinct in New Caledonia after the arrival of humans. The validity of the species has been questioned by some authors, but accepted by others."
     ]
    },
@@ -110,7 +110,7 @@
     "level": 2,
     "paras": [
      "The kagu is a ground-living bird, 55 cm (22 in) in length. The weight can vary considerably by individual and by season, ranging from 700–1,100 g (25–39 oz). Its plumage is unusually bright for a bird of the forest floor; ash-grey and white coloured. Little sexual dimorphism is seen beyond a difference in the amount of barring in the primary feathers. It possesses powder down, which helps keep it dry and insulates it in the extremes of New Caledonia's tropical climate. The crest, which is used to display to other members of the species, is barely noticeable when at rest, but can be erected and fanned out.",
-     "It is nearly flightless, using its wings for displays (its primary wing feathers are patterned) and moving quickly through the forest. It can also use them to glide when fleeing danger. The wings are not reduced in size like in most other flightless birds, and have a span around 77.5 cm (30.5 in), but they lack the musculature for flight. These wings are also used for a \"broken-wing\" display, a behaviour shared with its relative sunbittern, used to fake an injury and draw the attention of a predator away from its chick. It possesses bright red legs which are long and strong, enabling the bird to travel long distances and run quickly.",
+     "It is nearly flightless, using its wings for displays (its primary wing feathers are patterned) and moving quickly through the forest. It can also use them to glide when fleeing danger. The wings are not reduced in size like in most other flightless birds, and have a span around 77.5 cm (30.5 in), but they lack the musculature for flight. These wings are also used for a \"broken-wing\" display, a behaviour shared with its related sunbittern, used to fake an injury and draw the attention of a predator away from its chick. It possesses bright red legs, which are long and strong, enabling the bird to travel long distances and run quickly.",
      "It has large eyes, positioned so that they give good binocular vision, which is helpful in finding prey in the leaf litter and seeing in the gloom of the forest. It possesses nasal corns, structures covering its nostrils, which are a feature not shared by any other bird. These are presumed to prevent particles entering the nostrils when probing in soil during feeding. Another unique characteristic of the species is that it has only one-third as many red blood cells and three times more hemoglobin per red blood cell than is usual in birds."
     ]
    },
@@ -118,7 +118,7 @@
     "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "The kagu is endemic to the forests and shrubland of New Caledonia. Within that island group, it is restricted to the main island of Grande Terre. No evidence has been found that shows that it occurred on the Loyalty Islands, although fossil remains of the extinct lowland form R. orarius have been found on the Isle of Pines. The kagu is a habitat generalist and survives in a range of different forest types if sufficient prey is present, from rain forest to drier lowland forest. It can also feed in some drier shrubland associated with the island's ultramafic rocks, although not in the poorest, low-prey shrubland of this type. It is also absent from areas where extensive ground cover makes foraging difficult, such as grassland or areas with high fern cover, but may pass through such areas to reach other foraging areas. The species has undergone some range contraction due to hunting and predation by introduced species. Its original, prehuman distribution and the extent to which it and its sister species R. orarius coexisted in lowland areas of New Caledonia are still not fully understood and await further research into the subfossil record."
+     "The kagu is endemic to the forests and shrubland of New Caledonia. Within that island group, it is restricted to the main island of Grande Terre. No evidence of its occurrence on the Loyalty Islands has been found, although fossil remains of the extinct lowland form R. orarius have been found on the Isle of Pines. The kagu is a habitat generalist and survives in a range of different forest types if sufficient prey is present, from rain forest to drier lowland forest. It can also feed in some drier shrubland associated with the island's ultramafic rocks, although not in the poorest, low-prey shrubland of this type. It is also absent from areas where extensive ground cover makes foraging difficult, such as grassland or areas with high fern cover, but may pass through such areas to reach other foraging areas. The species has undergone some range contraction due to hunting and predation by introduced species. Its original, prehuman distribution and the extent to which it and its sister species R. orarius coexisted in lowland areas of New Caledonia are still not fully understood and await further research into the subfossil record."
     ]
    },
    {
@@ -142,7 +142,7 @@
     "level": 3,
     "paras": [
      "Kagus are monogamous breeders, generally forming long-term pair bonds that are maintained for many years, even possibly life. They can be long lived, with birds in captivity living over 20 years. A single nesting attempt is made each year, although should the first nesting attempt fail, a second attempt is made that year. A simple nest is constructed, which is little more than a heaped pile of leaves, although in some cases, the egg may be laid directly on the ground. The nest is not concealed, but is usually adjacent to a tree trunk, log, or low vegetation. A single, grey, slightly blotched egg is laid, which weighs 60–75 g. Incubation duties are shared by the parents. Each bird incubates the egg for 24 hours, with the changeover occurring around noon each day. During each incubation stint, the parent remains on the egg the whole time except early in the morning, when the bird briefly moves away to call to its mate and occasionally forage quickly. The incubation period lasts for 33–37 days, which is long for the size of the egg.",
-     "Offspring may remain in their parents' territory for many years after fledging, sometimes up to six years. These chicks do not help in incubating the eggs or raising the chicks, but nevertheless improve the breeding success of the parents. The older offspring do apparently help in territory defence, responding to playback of rivals and also participating in territorial fights, and this likely should be treated as a form of cooperative breeding. The kagu has also been observed adopting an unrelated chick, a behaviour more common in species with low reproductive output, high social organisation, and extensive parental care of the young, all traits shared by the kagu."
+     "Offspring may remain in their parents' territory for up to six years after fledging. These chicks do not help in incubating the eggs or raising the chicks, but nevertheless improve the breeding success of the parents. The older offspring do apparently help in territory defence, responding to playback of rivals and also participating in territorial fights, and this likely should be treated as a form of cooperative breeding. The kagu has also been observed adopting an unrelated chick, a behaviour more common in species with low reproductive output, high social organisation, and extensive parental care of the young, all traits shared by the kagu."
     ]
    },
    {
@@ -151,7 +151,7 @@
     "paras": [
      "The kagu's initial decline was caused by subsistence hunting. The bird was trapped extensively for the European pet trade and for museums and zoos until it was afforded protection. It is threatened by introduced cats, pigs, and dogs. New Caledonia lacked mammals (except for bats) before the arrival of humans, and many of its native species have been negatively affected by introduced mammals. Rats have a big impact on nestlings, accounting for 55% of nestling losses. Kagus also suffer from habitat loss caused by mining and forestry.",
      "Concern was first raised about the future of the kagu in 1904. A visiting American scientist noted in 1948 that the extinction of the species was probable, and identified the many threats the species faced. The first concrete evidence of the impact of dogs came when a New Zealand researcher's study population was quickly exterminated by dogs in the 1990s, although suspicions about the importance of dogs and other predators had been voiced before this and dog-control measures had been enacted in some areas in the 1980s. The kagu is listed as endangered (CITES I) and enjoys full protection in New Caledonia. It has been the subject of dedicated conservation efforts and is receptive to ex-situ conservation, breeding well in Nouméa Zoo. It is also prospering in Rivière Bleue Territorial Park, which has a pest-management programme and has been the site of releases into the wild of captive-bred birds.",
-     "Recent research has shown that naturally occurring heavy metals in the soil may affect kagus through their food supply. Kagus in areas where soil levels of heavy metals were low laid more eggs and had higher numbers of fledglings, as well as having smaller home ranges and higher body mass, than those in areas where the soil was heavy-metal rich. Kagu conservation is likely to be more effective in areas where heavy-metal levels in the soil are low."
+     "Naturally occurring heavy metals in the soil may affect kagus through their food supply. Kagus in areas where soil levels of heavy metals were low laid more eggs and had higher numbers of fledglings, and had smaller home ranges and higher body mass than those in areas where the soil was heavy-metal rich. Kagu conservation is likely to be more effective in areas where heavy-metal levels in the soil are low."
     ]
    },
    {

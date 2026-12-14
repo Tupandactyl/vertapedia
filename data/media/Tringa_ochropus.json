@@ -1,10 +1,10 @@
 {
  "sci": "Tringa ochropus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 3885,
   "name": "Tringa ochropus",
-  "observations": 29075,
+  "observations": 30049,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Green_sandpiper",
   "common": "Green Sandpiper"
  },
@@ -50,6 +50,14 @@
    "date": "2026-03-30"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/560190086/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Vahid_Ashrafi, some rights reserved (CC BY-NC)",
+   "obs": 310389644,
+   "place": "Gonabad, IR-KV, IR",
+   "date": "2025-08-28"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/262067607/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Gabi Rusu, some rights reserved (CC BY-NC)",
@@ -58,26 +66,18 @@
    "date": "2021-04-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/633729403/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11432497/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Matvei Stepanov, some rights reserved (CC BY-NC)",
-   "obs": 347559190,
-   "place": "Калининский р-н, Тверская обл., Россия",
-   "date": "2026-04-05"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345472517/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Dinesh Sharma, some rights reserved (CC BY-NC)",
-   "obs": 196255570,
-   "place": "GOLDEN TULIP, Panchkula, Haryana 134109, India",
-   "date": "2020-01-05"
+   "attribution": "(c) Jeremy Barker, some rights reserved (CC BY-NC)",
+   "obs": 8554963,
+   "place": "Devon, England, United Kingdom",
+   "date": "2007-03-16"
   }
  ],
  "wiki": {
   "title": "Green sandpiper",
   "url": "https://en.wikipedia.org/wiki/Green_sandpiper",
-  "revision": 1349494311,
+  "revision": 1387583389,
   "sections": [
    {
     "h": null,

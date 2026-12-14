@@ -1,10 +1,10 @@
 {
  "sci": "Columba leucomela",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 3069,
   "name": "Columba leucomela",
-  "observations": 3199,
+  "observations": 3363,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-headed_pigeon",
   "common": "White-headed Pigeon"
  },
@@ -50,6 +50,14 @@
    "date": "2026-06-28"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/260097283/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) lrathbone, some rights reserved (CC BY-NC)",
+   "obs": 150800205,
+   "place": "Warburton VIC 3799, Australia",
+   "date": "2023-03-11"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60997585/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Steve Dew, some rights reserved (CC BY-NC)",
@@ -64,14 +72,6 @@
    "obs": 93126231,
    "place": "Nyrang Park, Keiraville, NSW, AU",
    "date": "2021-08-31"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/260097283/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) lrathbone, some rights reserved (CC BY-NC)",
-   "obs": 150800205,
-   "place": "Warburton VIC 3799, Australia",
-   "date": "2023-03-11"
   }
  ],
  "wiki": {

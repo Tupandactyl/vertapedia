@@ -1,10 +1,10 @@
 {
  "sci": "Sittiparus varius",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 518169,
   "name": "Sittiparus varius",
-  "observations": 7724,
+  "observations": 8176,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Varied_tit",
   "common": "Varied Tit"
  },
@@ -50,14 +50,6 @@
    "date": "2025-04-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/468376140/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Terry Townshend, some rights reserved (CC BY-NC)",
-   "obs": 260778270,
-   "place": "China, Bei Jing Shi, Hai Dian Qu, 苏一二村 邮政编码: 100194",
-   "date": "2013-02-01"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/107057515/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
@@ -66,18 +58,26 @@
    "date": "2020-12-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/688834828/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/468376140/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Elliot Blythman, some rights reserved (CC BY-NC)",
-   "obs": 376728838,
-   "place": "Yoyogikamizonocho, Shibuya, Tokyo 151-0052, Japan",
-   "date": "2024-12-12"
+   "attribution": "(c) Terry Townshend, some rights reserved (CC BY-NC)",
+   "obs": 260778270,
+   "place": "China, Bei Jing Shi, Hai Dian Qu, 苏一二村 邮政编码: 100194",
+   "date": "2013-02-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757901510/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) mami_t_t, some rights reserved (CC BY)",
+   "obs": 411942459,
+   "place": "日本 〒206-0021",
+   "date": "2026-10-31"
   }
  ],
  "wiki": {
   "title": "Varied tit",
   "url": "https://en.wikipedia.org/wiki/Varied_tit",
-  "revision": 1376512969,
+  "revision": 1379212283,
   "sections": [
    {
     "h": null,

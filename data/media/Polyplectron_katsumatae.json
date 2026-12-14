@@ -1,10 +1,10 @@
 {
  "sci": "Polyplectron katsumatae",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 110000,
   "name": "Polyplectron katsumatae",
-  "observations": 59,
+  "observations": 65,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Hainan_peacock-pheasant",
   "common": "Hainan Peacock-Pheasant"
  },
@@ -42,14 +42,6 @@
    "date": "2024-01-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612880040/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) abcdefgewing, some rights reserved (CC BY-NC)",
-   "obs": 337178608,
-   "place": "Hainan, CN-HA, CN",
-   "date": "2026-01-14"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608086480/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) alanyip, some rights reserved (CC BY-NC)",
@@ -58,26 +50,34 @@
    "date": "2025-12-26"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612880040/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) abcdefgewing, some rights reserved (CC BY-NC)",
+   "obs": 337178608,
+   "place": "Hainan, CN-HA, CN",
+   "date": "2026-01-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/718282995/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 391973373,
+   "place": "Hainan, CN-HA, CN",
+   "date": "2025-11-21"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/595733066/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) 曦赫, some rights reserved (CC BY-NC)",
    "obs": 328724011,
    "place": "Hainan, CN-HA, CN",
    "date": "2024-08-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/710324274/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) 曦赫, some rights reserved (CC BY-NC)",
-   "obs": 387884353,
-   "place": "Hainan, CN-HA, CN",
-   "date": "2026-07-25"
   }
  ],
  "wiki": {
   "title": "Hainan peacock-pheasant",
   "url": "https://en.wikipedia.org/wiki/Hainan_peacock-pheasant",
-  "revision": 1328118522,
+  "revision": 1385822054,
   "sections": [
    {
     "h": null,
@@ -105,13 +105,6 @@
     "level": 2,
     "paras": [
      "Due to a very low population density in tropical forest and declining population, it is now becoming severely endangered and should be regarded as the rarest species in the order Galliformes in China. Taking more conservation action immediately to protect this endangered island endemic is imperative."
-    ]
-   },
-   {
-    "h": "Literature cited",
-    "level": 2,
-    "paras": [
-     "Burns, Chang; J. Wang; B. Zhang; Y.Y. Liu; Y. Liang; W. Wang; J.C. Shi; H.T. Su; W.B. Zhang, Z.W. (2008). \"Molecular Evidence for Species Status of the Endangered Hainan Peacock-Pheasant\". Zoological Science. 25 (1): 30–35. doi:10.2108/zsj.25.30. PMID 18275243. S2CID 9715464."
     ]
    }
   ]

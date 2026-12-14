@@ -1,10 +1,10 @@
 {
  "sci": "Nettapus coromandelianus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 7128,
   "name": "Nettapus coromandelianus",
-  "observations": 2519,
+  "observations": 2635,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Cotton_pygmy_goose",
   "common": "Cotton Pygmy-Goose"
  },
@@ -42,14 +42,6 @@
    "date": "2022-05-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60891670/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Steve Dew, some rights reserved (CC BY-NC)",
-   "obs": 38323363,
-   "place": "Broadsound, Queensland, Australia",
-   "date": "2019-06-22"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112775859/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Dipika n Bhupesh Kurade, some rights reserved (CC BY-NC)",
@@ -58,20 +50,28 @@
    "date": "2021-02-13"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60891670/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Steve Dew, some rights reserved (CC BY-NC)",
+   "obs": 38323363,
+   "place": "Broadsound, Queensland, Australia",
+   "date": "2019-06-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/753656801/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Sunny Joseph, some rights reserved (CC BY)",
+   "obs": 409846780,
+   "place": "Kannamaly, Kochi, Chellanam, Keralam 682008, India",
+   "date": "2026-10-20"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/215617368/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Peter and Shelly, some rights reserved (CC BY-NC)",
    "obs": 127034548,
    "place": "Bundaberg QLD 4670, Australia",
    "date": "2021-08-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451959207/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) ­이상윤/Sangyoon Lee, some rights reserved (CC BY-NC)",
-   "obs": 252469629,
-   "place": "Heuksan-myeon, Sinan-gun, Jeollanam-do, South Korea",
-   "date": "2024-05-06"
   }
  ],
  "wiki": {

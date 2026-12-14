@@ -1,10 +1,10 @@
 {
  "sci": "Ardea cinerea",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4954,
   "name": "Ardea cinerea",
-  "observations": 267438,
+  "observations": 280232,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Grey_heron",
   "common": "Grey Heron"
  },
@@ -24,6 +24,14 @@
    "obs": 37449241,
    "place": "Gispersleben, Erfurt, Deutschland",
    "date": "2019-12-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/425749560/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) rubenbc, some rights reserved (CC BY-NC)",
+   "obs": 239084934,
+   "place": "Minami Ward, Kyoto, Japón",
+   "date": "2024-07-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617170172/{size}.jpg",
@@ -58,26 +66,18 @@
    "date": "2025-08-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338560150/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) alexey_nesmelov, some rights reserved (CC BY-NC)",
-   "obs": 192808816,
-   "place": "Leningrad, RU",
-   "date": "2023-12-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/194963173/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Michel NOEL, some rights reserved (CC BY-NC)",
-   "obs": 115518784,
-   "place": "lac de Créteil, Créteil, Val-de-Marne, Île-de-France, France",
-   "date": "2022-05-01"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/710435847/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 387938085,
+   "place": "Gojo-ohashi Bridge, Kyoto, Kyoto, JP",
+   "date": "2024-06-11"
   }
  ],
  "wiki": {
   "title": "Grey heron",
   "url": "https://en.wikipedia.org/wiki/Grey_heron",
-  "revision": 1378830909,
+  "revision": 1386699930,
   "sections": [
    {
     "h": null,
@@ -160,7 +160,7 @@
     "level": 3,
     "paras": [
      "In a variety of sources, one can find a common statement that grey herons, by eating large quantities of fish, is a significant pest of fisheries, causing damage to the population of valuable fish both in natural reservoirs and in ponds intended for the cultivation of cultivated fish species.",
-     "For example, in the 1970s, major Soviet experts considered the grey heron to be a harmful species, for example, for fish breeding reservoirs in Ukraine. In particular, it was established that in Ukraine and in general in the southern regions of the USSR, carp and mullet suffered from heron farms (there, in addition, the heron caught fish in the dark, which made it difficult to fight it). It was undoubtedly noted that grey herons, especially in the post-nesting period, when forage migrations begin, gather in significant numbers on fish ponds and then eat many juveniles of cultivated fish species. In the Kuban delta, the share of valuable, specially cultivated species was significant in the hunting of the grey heron, of which 84% were carp, 12% were white carp, and  4%  were bighead carp.",
+     "For example, in the 1970s, major Soviet experts considered the grey heron to be a harmful species, for example, for fish breeding reservoirs in Ukraine. In particular, it was established that in Ukraine and in general in the southern regions of the USSR, carp and mullet suffered from heron farms (there, in addition, the heron caught fish in the dark, which made it difficult to fight it). It was undoubtedly noted that grey herons, especially in the post-nesting period, when forage migrations begin, gather in significant numbers on fish ponds and then eat many juveniles of cultivated fish species. In the Kuban delta, the share of valuable, specially cultivated species was significant in the hunting of the grey heron, of which 84% were carp, 12% were white carp, and  4% were bighead carp.",
      "According to studies at fish ponds in Upper Lusatia in Germany, the grey heron does cause significant damage to fisheries, but the damage caused by eating valuable fish species is balanced by the fact that it eats a large number of fish affected by ligulosis. The undoubted benefit of the heron is also expressed in the fact that it eats a lot of harmful insects. However, in some places, grey herons can serve as a breeding ground for the so-called ink sickness, or postodiplostomosis, a dangerous disease of young cyprinids.",
      "In addition, large colonies of grey herons can have a significant impact on soil biogeochemistry and vegetation. For example, a heron colony in one study site located near the southern edge of the Republic of Tatarstan on a peninsula formed by the confluence of the Volga, the largest and longest river in Europe, and its largest tributary, the Kama, on the banks of the smaller river Myosha (a tributary of the Kama); after settling around 2006, it expanded for 15 years, leading to the intensive deposition of nutrients with faeces, food remains and feathers thereby considerably altering the local soil biogeochemistry. Thus, lower pH levels around 4.5, 10- and 2-fold higher concentrations of phosphorus and nitrogen, as well as 1.2-fold discrepancies in K, Li, Mn, Zn and Co, respectively, compared to the surrounding control forest area could be observed."
     ]

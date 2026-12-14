@@ -1,10 +1,10 @@
 {
  "sci": "Phylloscopus collybita",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 117016,
   "name": "Phylloscopus collybita",
-  "observations": 98320,
+  "observations": 101717,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Common_chiffchaff",
   "common": "Common Chiffchaff"
  },
@@ -16,6 +16,14 @@
    "obs": 393535509,
    "place": "Lisburn, Northern Ireland, GB",
    "date": "2026-08-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/606451616/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Erik Eckstein, some rights reserved (CC BY-NC)",
+   "obs": 334002803,
+   "place": "Sachsen, DE",
+   "date": "2026-01-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/644887054/{size}.jpg",
@@ -58,14 +66,6 @@
    "date": "2022-10-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/636498578/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Анатолий Стрила, some rights reserved (CC BY-NC)",
-   "obs": 348955317,
-   "place": "Балтийский р-н, Калининград, Калининградская обл., Россия",
-   "date": "2026-04-11"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/356106713/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Croftylock, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Common chiffchaff",
   "url": "https://en.wikipedia.org/wiki/Common_chiffchaff",
-  "revision": 1353214873,
+  "revision": 1390455279,
   "sections": [
    {
     "h": null,

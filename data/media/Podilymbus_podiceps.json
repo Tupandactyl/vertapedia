@@ -1,10 +1,10 @@
 {
  "sci": "Podilymbus podiceps",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4246,
   "name": "Podilymbus podiceps",
-  "observations": 98698,
+  "observations": 103569,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Pied-billed_grebe",
   "common": "Pied-billed Grebe"
  },
@@ -50,6 +50,14 @@
    "date": "2022-02-27"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451833569/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Steven McGrath, some rights reserved (CC BY-NC)",
+   "obs": 252405535,
+   "place": "Sydney, NS, Canada",
+   "date": "2024-05-30"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/631821732/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Henry deJong, some rights reserved (CC BY-NC)",
@@ -64,20 +72,12 @@
    "obs": 146094681,
    "place": "Ridgefield, WA, US",
    "date": "2023-01-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/188920524/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Mike Stewart, some rights reserved (CC BY-NC)",
-   "obs": 111878670,
-   "place": "Cullinan Park",
-   "date": "2022-04-13"
   }
  ],
  "wiki": {
   "title": "Pied-billed grebe",
   "url": "https://en.wikipedia.org/wiki/Pied-billed_grebe",
-  "revision": 1354156289,
+  "revision": 1387263786,
   "sections": [
    {
     "h": null,

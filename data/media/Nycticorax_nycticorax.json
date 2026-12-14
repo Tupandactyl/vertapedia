@@ -1,10 +1,10 @@
 {
  "sci": "Nycticorax nycticorax",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4981,
   "name": "Nycticorax nycticorax",
-  "observations": 184979,
+  "observations": 191607,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black-crowned_night_heron",
   "common": "Black-crowned Night Heron"
  },
@@ -50,20 +50,20 @@
    "date": "2025-05-26"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/447299277/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Joshua Chen 陳是語, some rights reserved (CC BY)",
+   "obs": 250141902,
+   "place": "台灣臺北",
+   "date": "2024-11-02"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59830179/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Алина Урусова, some rights reserved (CC BY)",
    "obs": 37706114,
    "place": "Кировский р-н, Волгоград, Волгоградская обл., Россия",
    "date": "2014-08-05"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57762178/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) gregslak, some rights reserved (CC BY-NC)",
-   "obs": 36533930,
-   "place": "Grand Central, Glendale, CA 91201, USA",
-   "date": "2019-12-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/375514683/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Black-crowned night heron",
   "url": "https://en.wikipedia.org/wiki/Black-crowned_night_heron",
-  "revision": 1378491038,
+  "revision": 1386471742,
   "sections": [
    {
     "h": null,
@@ -96,7 +96,8 @@
      "N. n. hoactli (Gmelin, 1789) – southern Canada to northern Argentina and northern Chile; Hawaii",
      "N. n. obscurus (Bonaparte, 1855) – central and southern Chile and southwest Argentina",
      "N. n. falklandicus (Hartert, EJO, 1914) – Falkland Islands",
-     "In the Falkland Islands, the bird is called quark, which is an onomatopoeia similar to its name in many other languages, like qua-bird in English, kwak in Dutch and West Frisian, kvakoš noční in Czech, квак in Ukrainian, кваква in Russian, vạc in Vietnamese, ខ្វែក (kvaik) in Khmer, kowak-malam in Indonesian, hoactli (\"wactli\") in Nahuatl (cf. the scientific name of the New World subspecies), and waqwa in Quechua."
+     "In the Falkland Islands, the bird is called quark, which is an onomatopoeia similar to its name in many other languages, like qua-bird in English, kwak in Dutch and West Frisian, kvakoš noční in Czech, квак in Ukrainian, кваква in Russian, vạc in Vietnamese, ខ្វែក (kvaik) in Khmer, kowak-malam in Indonesian, hoactli (\"wactli\") in Nahuatl (cf. the scientific name of the New World subspecies), and waqwa in Quechua.",
+     "Fossils attributed to this species have been reported from Late Pleistocene deposits on Great Abaco Island in the Bahamas."
     ]
    },
    {

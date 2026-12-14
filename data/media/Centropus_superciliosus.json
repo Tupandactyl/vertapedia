@@ -1,10 +1,10 @@
 {
  "sci": "Centropus superciliosus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1630,
   "name": "Centropus superciliosus",
-  "observations": 2023,
+  "observations": 2123,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-browed_coucal",
   "common": "White-browed Coucal"
  },
@@ -50,14 +50,6 @@
    "date": "2021-10-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/113173038/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David Bishop, some rights reserved (CC BY-NC)",
-   "obs": 69710436,
-   "place": "Meru, Tanzania",
-   "date": "2015-05-14"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607462756/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) tomolsson, some rights reserved (CC BY-NC)",
@@ -66,18 +58,26 @@
    "date": "2026-01-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/168925756/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/113173038/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Stefaneakame, some rights reserved (CC BY-NC)",
-   "obs": 101171701,
-   "place": "Parc national de Mikumi, Région de Morogoro, TZ",
-   "date": "2021-11-14"
+   "attribution": "(c) David Bishop, some rights reserved (CC BY-NC)",
+   "obs": 69710436,
+   "place": "Meru, Tanzania",
+   "date": "2015-05-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/190408647/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY)",
+   "obs": 112720088,
+   "place": "Voi, Kenya",
+   "date": "2022-01-08"
   }
  ],
  "wiki": {
   "title": "White-browed coucal",
   "url": "https://en.wikipedia.org/wiki/White-browed_coucal",
-  "revision": 1315367174,
+  "revision": 1383730757,
   "sections": [
    {
     "h": null,

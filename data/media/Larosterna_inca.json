@@ -1,10 +1,10 @@
 {
  "sci": "Larosterna inca",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4551,
   "name": "Larosterna inca",
-  "observations": 3854,
+  "observations": 4228,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Inca_tern",
   "common": "Inca Tern"
  },
@@ -26,6 +26,14 @@
    "date": "2023-12-08"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/143658416/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ernesto Octavio Guzman Tapia, some rights reserved (CC BY-NC)",
+   "obs": 87162082,
+   "place": "Hotel Neruda / Oriente, Viña del Mar, Valparaíso, Chile",
+   "date": "2021-07-14"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/127075720/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Annette, some rights reserved (CC BY-NC)",
@@ -34,20 +42,20 @@
    "date": "2021-04-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/677789922/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) alejmugi, some rights reserved (CC BY-NC)",
-   "obs": 370985845,
-   "place": "Salinas, Santa Elena, EC",
-   "date": "2026-06-12"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/554481214/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Hernán A. Santibáñez G., some rights reserved (CC BY-NC)",
    "obs": 307410170,
    "place": "2FC3+C8, Viña del Mar, Valparaíso, Chile",
    "date": "2025-08-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/677789922/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) alejmugi, some rights reserved (CC BY-NC)",
+   "obs": 370985845,
+   "place": "Salinas, Santa Elena, EC",
+   "date": "2026-06-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/364182916/{size}.jpeg",
@@ -64,20 +72,12 @@
    "obs": 97511912,
    "place": "Honolulu, HI, USA",
    "date": "2021-10-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/448124046/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Álvaro Alemany, some rights reserved (CC BY-NC-SA)",
-   "obs": 250549004,
-   "place": "Ica, PE-IC, PE",
-   "date": "2024-10-13"
   }
  ],
  "wiki": {
   "title": "Inca tern",
   "url": "https://en.wikipedia.org/wiki/Inca_tern",
-  "revision": 1325656342,
+  "revision": 1389468558,
   "sections": [
    {
     "h": null,

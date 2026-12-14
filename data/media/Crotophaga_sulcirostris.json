@@ -1,22 +1,14 @@
 {
  "sci": "Crotophaga sulcirostris",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1972,
   "name": "Crotophaga sulcirostris",
-  "observations": 21430,
+  "observations": 22086,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Groove-billed_ani",
   "common": "Groove-billed Ani"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166957135/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) ColinDJones, some rights reserved (CC BY-NC)",
-   "obs": 100064973,
-   "place": "Perth County, ON, Canada",
-   "date": "2021-10-26"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32407763/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 20985105,
    "place": "Isla Mujeres, Q.R., México",
    "date": "2019-03-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166957135/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) ColinDJones, some rights reserved (CC BY-NC)",
+   "obs": 100064973,
+   "place": "Perth County, ON, Canada",
+   "date": "2021-10-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/154403402/{size}.jpeg",
@@ -42,14 +42,6 @@
    "date": "2021-05-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5546326/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Gordon Karre, some rights reserved (CC BY-NC)",
-   "obs": 4590125,
-   "place": "Veterans Oasis Park, East Chandler Heights Road, Chandler, AZ, United States",
-   "date": "2016-11-17"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/153044449/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Marco Zozaya, some rights reserved (CC BY-NC)",
@@ -58,20 +50,28 @@
    "date": "2021-08-16"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5546326/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gordon Karre, some rights reserved (CC BY-NC)",
+   "obs": 4590125,
+   "place": "Veterans Oasis Park, East Chandler Heights Road, Chandler, AZ, United States",
+   "date": "2016-11-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/259747609/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 150495655,
+   "place": "28625 Col., México",
+   "date": "2023-02-28"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/62106170/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) rharris70, some rights reserved (CC BY-NC)",
    "obs": 39161861,
    "place": "Big Creek, Bocas del Toro, Panama",
    "date": "2019-11-30"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/600085366/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ronald W Smith, some rights reserved (CC BY-NC)",
-   "obs": 330869787,
-   "place": "Manatee County, FL (Perico Preserve)",
-   "date": "2025-12-14"
   }
  ],
  "wiki": {

@@ -1,10 +1,10 @@
 {
  "sci": "Pterodroma sandwichensis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4061,
   "name": "Pterodroma sandwichensis",
-  "observations": 189,
+  "observations": 199,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Hawaiian_petrel",
   "common": "Hawaiian Petrel"
  },
@@ -24,6 +24,14 @@
    "obs": 387452358,
    "place": "Shizuoka, JP",
    "date": "2026-08-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/261128546/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ryan Shaw, some rights reserved (CC BY-NC)",
+   "obs": 151349832,
+   "place": null,
+   "date": "2013-05-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/353709707/{size}.jpg",
@@ -50,12 +58,12 @@
    "date": "2018-06-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/541386474/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/509194197/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) seabird_fan, some rights reserved (CC BY-NC)",
-   "obs": 300471361,
-   "place": null,
-   "date": "2025-07-02"
+   "attribution": "(c) Kyan Russell, some rights reserved (CC BY-NC)",
+   "obs": 283383677,
+   "place": "California, US",
+   "date": "2025-05-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/519561869/{size}.jpg",
@@ -64,20 +72,12 @@
    "obs": 288888790,
    "place": "Hawaii, US",
    "date": "2025-04-22"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/509194197/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Kyan Russell, some rights reserved (CC BY-NC)",
-   "obs": 283383677,
-   "place": "California, US",
-   "date": "2025-05-22"
   }
  ],
  "wiki": {
   "title": "Hawaiian petrel",
   "url": "https://en.wikipedia.org/wiki/Hawaiian_petrel",
-  "revision": 1314906750,
+  "revision": 1390770907,
   "sections": [
    {
     "h": null,
@@ -118,7 +118,7 @@
     "h": "Status and conservation",
     "level": 2,
     "paras": [
-     "The Hawaiian petrel is an endangered species. In addition to loss of habitat from development, the greatest threats to the petrel are feral cats, small Asian mongooses, and rats, all of which feed on the helpless chicks when they are inside their burrows. In Haleakalā National Park, great efforts are being made to reduce the number of feral animals, to preserve not only the Hawaiian petrel, but also many other rare Hawaiian birds that fall victim to predation. Wires injure the rare petrels and city lights disorient them, contributing to their decline. The Hawaiian petrel was once considered conspecific with the dark-rumped petrel of the Galápagos islands, but was recently split to its own species.",
+     "The Hawaiian petrel is an endangered species. In addition to loss of habitat from development, the greatest threats to the petrel are feral cats, small Asian mongooses, and rats, all of which feed on helpless chicks when they are inside their burrows. In Haleakalā National Park, great efforts are being made to reduce the number of feral animals, to preserve not only the Hawaiian petrel, but also many other rare Hawaiian birds that fall victim to predation. Wires injure the rare petrels and city lights disorient them, contributing to their decline. The Hawaiian petrel was once considered conspecific with the dark-rumped petrel of the Galápagos islands, but was recently split to its own species.",
      "At the recommendation of federal wildlife officials, Hawaiʻi switched to digital television on 15 January 2009, a month ahead of the nationwide FCC mandatory conversion, in order to preserve the nesting season of the ʻuaʻu. Biologists didn't have an accurate count of how many of the species remained, but estimated fewer than 1,000 nested on Haleakalā volcano, their primary nesting area. The earlier digital conversion allowed nearby analog transmission towers to be destroyed without disrupting the nesting season, which begins in February."
     ]
    }

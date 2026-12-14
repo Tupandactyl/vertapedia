@@ -1,10 +1,10 @@
 {
  "sci": "Chroicocephalus brunnicephalus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 144511,
   "name": "Chroicocephalus brunnicephalus",
-  "observations": 3563,
+  "observations": 3774,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Brown-headed_gull",
   "common": "Brown-headed Gull"
  },
@@ -24,6 +24,14 @@
    "obs": 35573921,
    "place": "194201",
    "date": "2019-09-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768819137/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Chandra sekhar, some rights reserved (CC BY-NC)",
+   "obs": 417378507,
+   "place": "Marakkanam, Tamil Nadu 604303, India",
+   "date": "2026-11-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/457635540/{size}.jpg",
@@ -64,14 +72,6 @@
    "obs": 6161767,
    "place": "Dali, Yunnan, China",
    "date": "2017-01-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/589495802/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Valérie, some rights reserved (CC BY-NC)",
-   "obs": 325575110,
-   "place": "CVFG+76M, Naini, Prayagraj, Uttar Pradesh 211008, India",
-   "date": "2025-10-30"
   }
  ],
  "wiki": {
@@ -102,39 +102,39 @@
    "pos": 0
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72507/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Ariful Haque Bhuiyan, some rights reserved (CC BY)",
+   "photo": 72507,
+   "pos": 2
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31516382/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Prajwal J Ullal, some rights reserved (CC BY-NC), uploaded by Prajwal J Ullal",
    "photo": 31516382,
-   "pos": 1
+   "pos": 4
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/89546176/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Uday Agashe, some rights reserved (CC BY-NC), uploaded by Uday Agashe",
    "photo": 89546176,
-   "pos": 2
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72507/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Ariful Haque Bhuiyan, some rights reserved (CC BY)",
-   "photo": 72507,
-   "pos": 3
+   "pos": 5
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/88535359/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Yuwaraj Gurjar, some rights reserved (CC BY-NC), uploaded by Yuwaraj Gurjar",
    "photo": 88535359,
-   "pos": 5
+   "pos": 6
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/235384164/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Jing-Yi Lu, some rights reserved (CC BY-NC), uploaded by Jing-Yi Lu",
    "photo": 235384164,
-   "pos": 6
+   "pos": 7
   }
  ]
 }

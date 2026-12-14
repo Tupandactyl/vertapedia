@@ -1,10 +1,10 @@
 {
  "sci": "Coua cristata",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1865,
   "name": "Coua cristata",
-  "observations": 451,
+  "observations": 498,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Crested_coua",
   "common": "Crested Coua"
  },
@@ -26,14 +26,6 @@
    "date": "2017-07-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/99571470/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) George Williams, some rights reserved (CC BY)",
-   "obs": 62167058,
-   "place": "Amboasary-Atsimo, Madagascar",
-   "date": "1995-10-25"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/90346200/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) CORDENOS Thierry, some rights reserved (CC BY-NC)",
@@ -48,6 +40,14 @@
    "obs": 244478380,
    "place": "Morondava, Madagaskar",
    "date": "2023-11-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/99571470/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) George Williams, some rights reserved (CC BY)",
+   "obs": 62167058,
+   "place": "Amboasary-Atsimo, Madagascar",
+   "date": "1995-10-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/313319714/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Crested coua",
   "url": "https://en.wikipedia.org/wiki/Crested_coua",
-  "revision": 1374824619,
+  "revision": 1387169297,
   "sections": [
    {
     "h": null,

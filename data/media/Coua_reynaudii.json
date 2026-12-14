@@ -1,10 +1,10 @@
 {
  "sci": "Coua reynaudii",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1872,
   "name": "Coua reynaudii",
-  "observations": 106,
+  "observations": 122,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Red-fronted_coua",
   "common": "Red-fronted Coua"
  },
@@ -16,6 +16,22 @@
    "obs": 191941860,
    "place": "Moramanga, Madagascar",
    "date": "2023-11-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/753640833/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jess Hartley-Lowe, some rights reserved (CC BY-NC)",
+   "obs": 409838543,
+   "place": "Madagascar, Fianarantsoa, MG",
+   "date": "2026-10-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/753674458/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) brutledge, some rights reserved (CC BY-NC)",
+   "obs": 409854315,
+   "place": "3CG8+3P, Perinet, Madagascar",
+   "date": "2026-10-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/706519190/{size}.jpg",
@@ -34,12 +50,12 @@
    "date": "2024-11-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/340788160/{size}.jpeg",
+   "url": "https://static.inaturalist.org/photos/305275006/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) thehousebunting, some rights reserved (CC BY-NC)",
-   "obs": 193947303,
-   "place": "Lalangina, Madagascar",
-   "date": "2023-11-29"
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC)",
+   "obs": 175649056,
+   "place": "Ifanadiana, Madagascar",
+   "date": "2005-10-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/289587705/{size}.jpeg",
@@ -50,28 +66,12 @@
    "date": "2023-06-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/627689317/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/340788160/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Andrianiaina Angelo, some rights reserved (CC BY-NC)",
-   "obs": 344492315,
-   "place": "Moramanga, Madagascar",
-   "date": "2026-03-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/369577983/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Александра Ивушкина, some rights reserved (CC BY-NC)",
-   "obs": 208869922,
-   "place": "Дистрих д'Ифанадьяна, Мадагаскар",
-   "date": "2024-02-05"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/646610998/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) niff82, some rights reserved (CC BY-NC)",
-   "obs": 354476414,
-   "place": "Ranomafana National Park, Madagascar",
-   "date": "2023-11-26"
+   "attribution": "(c) thehousebunting, some rights reserved (CC BY-NC)",
+   "obs": 193947303,
+   "place": "Lalangina, Madagascar",
+   "date": "2023-11-29"
   }
  ],
  "wiki": {

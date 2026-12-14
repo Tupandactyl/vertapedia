@@ -1,10 +1,10 @@
 {
  "sci": "Nucifraga caryocatactes",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 204552,
   "name": "Nucifraga caryocatactes",
-  "observations": 10538,
+  "observations": 11566,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Spotted_nutcracker",
   "common": "Northern Nutcracker"
  },
@@ -24,6 +24,14 @@
    "obs": 77973916,
    "place": "Cocknage, Stoke-on-Trent ST3, UK",
    "date": "1991-11-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/118781477/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Игорь Щербаков, some rights reserved (CC BY-NC)",
+   "obs": 72810702,
+   "place": "Ленинский р-н, Тульская обл., Россия",
+   "date": "2008-09-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/461922091/{size}.jpeg",
@@ -58,26 +66,18 @@
    "date": "2025-06-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/118781477/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761942003/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Игорь Щербаков, some rights reserved (CC BY-NC)",
-   "obs": 72810702,
-   "place": "Ленинский р-н, Тульская обл., Россия",
-   "date": "2008-09-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/425887653/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Lena P., some rights reserved (CC BY-NC)",
-   "obs": 239154085,
-   "place": "Central Baltic Sea, Krynica Morska, Pomorskie, PL",
-   "date": "2024-09-01"
+   "attribution": "(c) Alexandru Pintilioaie, some rights reserved (CC BY-NC)",
+   "obs": 413942822,
+   "place": "Stațiunea Zoologică Marină Agigea, România",
+   "date": "2026-11-10"
   }
  ],
  "wiki": {
   "title": "Northern nutcracker",
   "url": "https://en.wikipedia.org/wiki/Northern_nutcracker",
-  "revision": 1370115032,
+  "revision": 1386481721,
   "sections": [
    {
     "h": null,
@@ -132,7 +132,7 @@
     "h": "Breeding",
     "level": 3,
     "paras": [
-     "Nutcracker pairs stay together for life and their territory expands between 20 and 30 hectares. Nesting is always early in this species across its whole range, so as to make the best use of pine nuts stored the previous autumn. The nest is usually built high in a conifer (sometimes broadleaved trees are used) and usually on the sunny side. There are normally 2-4 eggs laid and incubated for 18 days. Both sexes feed the young which are usually fledged by about 23 days and stay with their parents for many months, following them to learn the food storage techniques essential for survival in their harsh environment."
+     "Nutcracker pairs stay together for life and their territory expands between 20 and 30 hectares (49 and 74 acres). Nesting is always early in this species across its whole range, so as to make the best use of pine nuts stored the previous autumn. The nest is usually built high in a conifer (sometimes broadleaved trees are used) and usually on the sunny side. There are normally 2-4 eggs laid and incubated for 18 days. Both sexes feed the young which are usually fledged by about 23 days and stay with their parents for many months, following them to learn the food storage techniques essential for survival in their harsh environment."
     ]
    },
    {
@@ -141,7 +141,7 @@
     "paras": [
      "The northern nutcracker has an extensive range forming a broad swathe east–west from Scandinavia right across northern Europe, Siberia and to eastern Asia, including Japan, inhabiting the huge taiga conifer forests in the north.",
      "Disjunct populations occur in mountain conifer forests further south, in the mountains of central and southeast Europe in the Alps, the Carpathians and the Balkan Peninsula mountains. See subspecies list above for race distributions. Some of the populations can be separated on bill size.",
-     "This species has a large range, extending over 10,000,000 km2 globally. It also has a large global population, with an estimate of between 800,000 and 1,700,000 individuals in Europe.",
+     "This species has a large range, extending over 10,000,000 km2 (3,900,000 sq mi) globally. It also has a large global population, with an estimate of between 800,000 and 1,700,000 individuals in Europe.",
      "Northern nutcrackers are not migratory, but will erupt out of range when a cone crop failure leaves them short of a food supply, the thin-billed eastern race N. c. macrorhynchos being the most likely subspecies to do this. Britain records very sporadic vagrants, but in 1968 over 300 nutcrackers visited Britain as part of a larger irruption into western Europe, probably due to a spell of early cold weather in Siberia."
     ]
    }

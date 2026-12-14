@@ -1,22 +1,14 @@
 {
  "sci": "Chloephaga picta",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 7117,
   "name": "Chloephaga picta",
-  "observations": 5390,
+  "observations": 5969,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Upland_goose",
   "common": "Upland Goose"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451916679/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) mickeydylan, some rights reserved (CC BY-NC)",
-   "obs": 252448338,
-   "place": "Torres del Paine, CL-AI-CP, CL-MA, CL",
-   "date": "2024-11-20"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/316954950/{size}.jpeg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 181849566,
    "place": "Ushuaia, AR-TF, AR",
    "date": "2023-07-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451916679/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) mickeydylan, some rights reserved (CC BY-NC)",
+   "obs": 252448338,
+   "place": "Torres del Paine, CL-AI-CP, CL-MA, CL",
+   "date": "2024-11-20"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/73794221/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Upland goose",
   "url": "https://en.wikipedia.org/wiki/Upland_goose",
-  "revision": 1354641845,
+  "revision": 1386621969,
   "sections": [
    {
     "h": null,

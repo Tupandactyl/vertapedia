@@ -1,10 +1,10 @@
 {
  "sci": "Butorides atricapilla",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1636180,
   "name": "Butorides atricapilla",
-  "observations": 20269,
+  "observations": 21455,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Little_heron",
   "common": "Little Heron"
  },
@@ -18,14 +18,6 @@
    "date": "2017-12-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/108400038/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) fotis-samaritakis, some rights reserved (CC BY-NC)",
-   "obs": 67140105,
-   "place": "Κρήτη, Ελλάδα",
-   "date": "2019-11-16"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166334459/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Ad Konings, some rights reserved (CC BY-NC)",
@@ -34,12 +26,28 @@
    "date": "2021-10-04"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/108400038/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) fotis-samaritakis, some rights reserved (CC BY-NC)",
+   "obs": 67140105,
+   "place": "Κρήτη, Ελλάδα",
+   "date": "2019-11-16"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/468399569/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) johnlerond, some rights reserved (CC BY-NC)",
    "obs": 260789721,
    "place": "Khlong Toei, Bangkok, Thailand",
    "date": "2025-02-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/291654955/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Friso, some rights reserved (CC BY-NC)",
+   "obs": 168299577,
+   "place": "Ehlanzeni District Municipality, South Africa",
+   "date": "2009-12-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14114063/{size}.jpeg",
@@ -64,20 +72,12 @@
    "obs": 3291818,
    "place": "kalba uae",
    "date": "2016-05-15"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/405567110/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Graham McMartin, some rights reserved (CC BY-NC)",
-   "obs": 228543570,
-   "place": "Nudgee Beach QLD 4014, Australia",
-   "date": "2024-07-10"
   }
  ],
  "wiki": {
   "title": "Little heron",
   "url": "https://en.wikipedia.org/wiki/Little_heron",
-  "revision": 1346774489,
+  "revision": 1390262345,
   "sections": [
    {
     "h": null,
@@ -93,7 +93,7 @@
      "The little heron was formally described in 1804 by the Swedish naturalist Adam Afzelius based on a specimen collected in Sierra Leone, West Africa. He placed the new species with the herons in the genus Ardea and coined the binomial name Ardea atricapilla. The specific epithet is Latin meaning \"black-haired\". The little heron is now one of four species placed in the genus Butorides that was introduced in 1852 by the English zoologist Edward Blyth.",
      "The little heron was formerly considered to be conspecific with the striated heron (Butorides striata). A molecular phylogenetic study of the genus Butorides, submitted in 2023 as a master's thesis, found that the striated heron was paraphyletic. To resolve the paraphyly, twenty subspecies of the striated heron were moved to a new species, the little heron, making the striated heron a monotypic species restricted to South America.",
      "Twenty subspecies are recognised:",
-     "B. a. atricapilla (Afzelius, 1804) – Africa south of the Sahara",
+     "B. a. atricapilla (Afzelius, 1804) – Africa south of the Sahara and up the Nile Valley to Faiyum",
      "B. a. brevipes (Hemprich & Ehrenberg, 1833) – Somalia and the Red Sea coasts",
      "B. a. crawfordi Nicoll, 1906 – Aldabra and Amirante groups (south, central Seychelles)",
      "B. a. rhizophorae Salomonsen, 1934 – Comoros",

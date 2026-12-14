@@ -1,10 +1,10 @@
 {
  "sci": "Tauraco violaceus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1585428,
   "name": "Tauraco violaceus",
-  "observations": 538,
+  "observations": 561,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Violet_turaco",
   "common": "Violet Turaco"
  },
@@ -26,6 +26,14 @@
    "date": "2019-10-06"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/742646866/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) John Turner Cambridge, some rights reserved (CC BY-NC)",
+   "obs": 404398872,
+   "place": "F883+P2R, Atlantic Blvd, Serrekunda, The Gambia",
+   "date": "2024-02-01"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/95590632/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
@@ -42,22 +50,6 @@
    "date": "2017-12-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474003946/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) martin ingemansson, some rights reserved (CC BY)",
-   "obs": 263816085,
-   "place": "Forêt Classée du Kou, Burkina Faso",
-   "date": "2009-11-13"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/108228442/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) ONG OeBenin, some rights reserved (CC BY-NC)",
-   "obs": 67052304,
-   "place": "Kérou, Benin",
-   "date": "2017-03-03"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/616358511/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Maksymilian Wojtkiewicz, some rights reserved (CC BY-NC)",
@@ -72,12 +64,20 @@
    "obs": 339726140,
    "place": "Gambia",
    "date": "2026-02-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/454921662/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Luke Smith, some rights reserved (CC BY-NC)",
+   "obs": 254025154,
+   "place": null,
+   "date": "2024-11-29"
   }
  ],
  "wiki": {
   "title": "Violet turaco",
   "url": "https://en.wikipedia.org/wiki/Violet_turaco",
-  "revision": 1369892921,
+  "revision": 1380599394,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Sula variegata",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 3796,
   "name": "Sula variegata",
-  "observations": 3113,
+  "observations": 3313,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Peruvian_booby",
   "common": "Peruvian Booby"
  },
@@ -16,6 +16,14 @@
    "obs": 218740056,
    "place": "Copiapó, Atacama, Chile",
    "date": "2024-04-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/746280885/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ángel Gabriel Manayay Nuñez, some rights reserved (CC BY-NC)",
+   "obs": 406361830,
+   "place": "Playa Monsefú, Santa Rosa, Perú",
+   "date": "2026-09-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/184349137/{size}.jpeg",
@@ -64,20 +72,12 @@
    "obs": 87961866,
    "place": "La Serena, Coquimbo, Chile",
    "date": "2011-11-08"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597216116/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Paola Pino Pugar, some rights reserved (CC BY-NC)",
-   "obs": 329464770,
-   "place": "Limarí, Coquimbo, Chile",
-   "date": "2025-09-06"
   }
  ],
  "wiki": {
   "title": "Peruvian booby",
   "url": "https://en.wikipedia.org/wiki/Peruvian_booby",
-  "revision": 1325671677,
+  "revision": 1387123476,
   "sections": [
    {
     "h": null,
@@ -90,8 +90,7 @@
     "h": "Description",
     "level": 2,
     "paras": [
-     "The Peruvian booby has brown upperparts and a white head and underparts. There is noticeable white mottling on the upper side of the wings. Their wing-coverts are tipped white, creating a scale-like pattern. They have a long, pointed, grey bill and grey webbed feet. This differentiates them from characteristic coloring of the blue-footed and red-footed boobies.",
-     "Female boobies tend to be larger than their male counterparts: their bodies an average of 19% heavier, and their wings 4% larger."
+     "The Peruvian booby has brown upperparts and a white head and underparts. There is noticeable white mottling on the upper side of the wings. Their wing-coverts are tipped white, creating a scale-like pattern. They have a long, pointed, grey bill and grey webbed feet. This differentiates them from characteristic coloring of the blue-footed and red-footed boobies. Female boobies tend to be larger than their male counterparts: their bodies an average of 19% heavier, and their wings 4% larger."
     ]
    },
    {
@@ -103,7 +102,7 @@
     ]
    },
    {
-    "h": "Habitat and Distribution",
+    "h": "Habitat and distribution",
     "level": 2,
     "paras": [
      "The Peruvian booby is confined to the waters of the Humboldt current, off the coast of South America. They can be found off the shores of Peru, south to the middle part of Chile. Their abundance on the islands of Lobos de Tierra and Lobos de Afuera have resulted in a great deal of research being done on the species from these locations.",
@@ -151,14 +150,14 @@
     "h": "Reproduction",
     "level": 3,
     "paras": [
-     "Peruvian boobies breed throughout the year, however the main breeding season occurs during the austral spring-summer period (September to March). Pairs of birds may attempt to breed for a second time during the year depending on food availability. Peruvian boobies clutch size varies from one to four eggs, but clutches most frequently consist of 2–3 eggs. The eggs are pale blue in colour and are incubated for approximately 4 to 5 weeks, with both male and female parents sharing the nest attendance. The rearing period lasts about 3 months. Breeding success depends on food availability and is related to colony location, colony size and timing of breeding, among other variables."
+     "Peruvian boobies breed throughout the year, however the main breeding season occurs during the austral spring–summer period (September to March). Pairs of birds may attempt to breed for a second time during the year depending on food availability. Peruvian boobies clutch size varies from one to four eggs, but clutches most frequently consist of two to three eggs. The eggs are pale blue in colour and are incubated for approximately four to five5 weeks, with both male and female parents sharing the nest attendance. The rearing period lasts about three months. Breeding success depends on food availability and is related to colony location, colony size and timing of breeding, among other variables."
     ]
    },
    {
     "h": "Hybridization",
     "level": 4,
     "paras": [
-     "The Peruvian boobies are thought to have a parapatric relationship with the blue-footed booby, and it is believed that their lineage diverged from 0.25 to 0.45 million years ago. Hybridization between the two species is far from unheard of; with hybrid females successfully able to lay eggs and raise resultant chicks. Hybridization occurs most frequently between female Peruvian boobies and male blue-footed boobies, while the inverse hybridization does still occur. It is speculated that this preference is a result of the more exaggerated sexual display of the male blue-footed booby, possibly causing him to seem a more captivating sexual partner than his Peruvian counterpart."
+     "The Peruvian boobies are thought to have a parapatric relationship with the blue-footed booby, and it is believed that their lineage diverged from 0.25 to 0.45 million years ago. Hybridization between the two species is far from unheard of, with hybrid females successfully able to lay eggs and raise resultant chicks. Hybridization occurs most frequently between female Peruvian boobies and male blue-footed boobies, while the inverse hybridization does still occur. It is speculated that this preference is a result of the more exaggerated sexual display of the male blue-footed booby, possibly causing him to seem a more captivating sexual partner than his Peruvian counterpart."
     ]
    }
   ]

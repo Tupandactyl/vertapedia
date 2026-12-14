@@ -1,10 +1,10 @@
 {
  "sci": "Aix galericulata",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 7106,
   "name": "Aix galericulata",
-  "observations": 27652,
+  "observations": 29045,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Mandarin_duck",
   "common": "Mandarin Duck"
  },
@@ -26,6 +26,22 @@
    "date": "2021-02-09"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459911704/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Mikhail Ezdakov, some rights reserved (CC BY-NC)",
+   "obs": 256502717,
+   "place": "Северо-Восточный административный округ, Москва, Россия",
+   "date": "2024-12-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344426994/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY)",
+   "obs": 195735333,
+   "place": "Berliner Innenstadt, Berlin, Germany",
+   "date": "2024-01-03"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/106740899/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) vadim_shulgin, some rights reserved (CC BY-NC)",
@@ -42,28 +58,12 @@
    "date": "2024-01-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459911704/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Mikhail Ezdakov, some rights reserved (CC BY-NC)",
-   "obs": 256502717,
-   "place": "Северо-Восточный административный округ, Москва, Россия",
-   "date": "2024-12-21"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/361382505/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Diego González Dopico, some rights reserved (CC BY)",
    "obs": 204451732,
    "place": "Cedeira, La Coruña, España",
    "date": "2024-03-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344426994/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Alexis Tinker-Tsavalas, some rights reserved (CC BY)",
-   "obs": 195735333,
-   "place": "Berliner Innenstadt, Berlin, Germany",
-   "date": "2024-01-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/176720049/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Mandarin duck",
   "url": "https://en.wikipedia.org/wiki/Mandarin_duck",
-  "revision": 1375399592,
+  "revision": 1389689139,
   "sections": [
    {
     "h": null,
@@ -105,7 +105,7 @@
     "level": 2,
     "paras": [
      "The mandarin duck is among the smaller species of waterfowl, with a shorter body and smaller overall body size than most dabbling ducks, and is slightly smaller than its American wood duck relative. The adult male has a small red bill, large white crescent above the eye and reddish face and \"whiskers\". The male's breast is purple with two vertical white bars, the flanks ruddy, and has two orange 'sail' feathers at the back (modified 12th secondary flight feathers whose enlarged medial vane sticks up similar to boat sails). The female is similar to the female wood duck, with greyish-brown plumage, and a slender white eye-ring and stripe running back from the eye. The female is paler on the underside, has a small white flank stripe, and a pale tip to its bill.",
-     "Both the males and females have crests, but the purple crest is more pronounced on the male.Like many other species of ducks, the male undergoes a moult after the mating season into eclipse plumage. When in eclipse plumage, the male looks similar to the female, but can be distinguished by its bright yellow-orange or red beak, lack of any crest, and a less pronounced eye-stripe.",
+     "Both the males and females have crests, but the purple crest is more pronounced on the male. Like many other species of ducks, the male undergoes a moult after the mating season into eclipse plumage. When in eclipse plumage, the male looks similar to the female, but can be distinguished by its bright yellow-orange or red beak, lack of any crest, and a less pronounced eye-stripe.",
      "Mandarin duck ducklings are almost identical in appearance to wood duck ducklings, and very similar to mallard ducklings. The ducklings can be distinguished from mallard ducklings because the eye-stripe of mandarin duck ducklings (and wood duck ducklings) stops at the eye, while in mallard ducklings it reaches all the way to the bill."
     ]
    },

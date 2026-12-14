@@ -1,10 +1,10 @@
 {
  "sci": "Phoebastria albatrus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4142,
   "name": "Phoebastria albatrus",
-  "observations": 404,
+  "observations": 428,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Short-tailed_albatross",
   "common": "Short-tailed Albatross"
  },
@@ -50,14 +50,6 @@
    "date": "2011-01-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/149909406/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jefferson Ashby, some rights reserved (CC BY-NC)",
-   "obs": 90693791,
-   "place": "Grays Canyon",
-   "date": "2021-07-10"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/186392615/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
@@ -72,6 +64,14 @@
    "obs": 339595304,
    "place": null,
    "date": "2026-02-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/149909406/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jefferson Ashby, some rights reserved (CC BY-NC)",
+   "obs": 90693791,
+   "place": "Grays Canyon",
+   "date": "2021-07-10"
   }
  ],
  "wiki": {

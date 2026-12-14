@@ -1,10 +1,10 @@
 {
  "sci": "Nyctibius maculosus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 19683,
   "name": "Nyctibius maculosus",
-  "observations": 111,
+  "observations": 121,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Andean_potoo",
   "common": "Andean Potoo"
  },
@@ -51,19 +51,11 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568562033/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Bud Lensing, some rights reserved (CC BY-NC)",
+   "license": "cc0",
+   "attribution": "no rights reserved",
    "obs": 314774897,
    "place": "Parque nacional Sumaco Napo-Galeras, Ecuador",
    "date": "2025-09-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/168035882/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) blackdogto, some rights reserved (CC BY-NC)",
-   "obs": 100661334,
-   "place": "Quijos, Ecuador",
-   "date": "2019-02-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/343958811/{size}.jpg",
@@ -72,6 +64,14 @@
    "obs": 195509487,
    "place": "Quijos, EC-NA, EC",
    "date": "2023-12-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/168035882/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) blackdogto, some rights reserved (CC BY-NC)",
+   "obs": 100661334,
+   "place": "Quijos, Ecuador",
+   "date": "2019-02-06"
   }
  ],
  "wiki": {

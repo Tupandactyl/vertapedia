@@ -1,14 +1,22 @@
 {
  "sci": "Buteo rufofuscus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 5198,
   "name": "Buteo rufofuscus",
-  "observations": 5786,
+  "observations": 6071,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Jackal_buzzard",
   "common": "Jackal Buzzard"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/48240127/{size}.jpeg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Callum Mlungunati Clark, some rights reserved (CC BY-SA)",
+   "obs": 29859689,
+   "place": "Eden, ZA-WC, ZA",
+   "date": "2019-05-12"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/337190988/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +32,14 @@
    "obs": 254252980,
    "place": "Ntulindawo, South Africa",
    "date": "2024-10-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769240382/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) stevemills, some rights reserved (CC BY-NC)",
+   "obs": 417589973,
+   "place": "Grassy Park, Cape Town, 7941, South Africa",
+   "date": "2026-11-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/504877779/{size}.jpg",
@@ -56,22 +72,6 @@
    "obs": 270708448,
    "place": "George, South Africa",
    "date": "2025-03-18"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/165540758/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Shaun Swanepoel, some rights reserved (CC BY)",
-   "obs": 99319366,
-   "place": "Drakensberg District, South Africa",
-   "date": "2021-10-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/381395629/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Colin Ralston, some rights reserved (CC BY-NC)",
-   "obs": 215702960,
-   "place": "Garden Route Botanical Garden",
-   "date": "2024-05-12"
   }
  ],
  "wiki": {

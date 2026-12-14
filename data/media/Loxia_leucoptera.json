@@ -1,10 +1,10 @@
 {
  "sci": "Loxia leucoptera",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 10423,
   "name": "Loxia leucoptera",
-  "observations": 6144,
+  "observations": 6370,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Two-barred_crossbill",
   "common": "White-winged Crossbill"
  },
@@ -42,6 +42,14 @@
    "date": "2024-02-22"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250682672/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Pavel Shukov, some rights reserved (CC BY-NC)",
+   "obs": 145885206,
+   "place": "Вадский р-н, Нижегородская обл., Россия",
+   "date": "2023-01-04"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28431120/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Aleksey Levashkin, some rights reserved (CC BY-NC)",
@@ -64,14 +72,6 @@
    "obs": 42586853,
    "place": "Александровский р-н, Пермский край, Россия",
    "date": "2020-04-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250682672/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Pavel Shukov, some rights reserved (CC BY-NC)",
-   "obs": 145885206,
-   "place": "Вадский р-н, Нижегородская обл., Россия",
-   "date": "2023-01-04"
   }
  ],
  "wiki": {

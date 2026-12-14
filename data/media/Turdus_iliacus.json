@@ -1,22 +1,14 @@
 {
  "sci": "Turdus iliacus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 12749,
   "name": "Turdus iliacus",
-  "observations": 29208,
+  "observations": 30645,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Redwing",
   "common": "Redwing"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247003812/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Patrick Felker, some rights reserved (CC BY-NC)",
-   "obs": 143973410,
-   "place": "Rosemont, Portland, ME, USA",
-   "date": "2021-02-21"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605213920/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,12 +18,12 @@
    "date": "2026-01-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/633258245/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247003812/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Анатолий Стрила, some rights reserved (CC BY-NC)",
-   "obs": 347323433,
-   "place": "Знаменск, Калининградская обл., Россия, 238200",
-   "date": "2026-04-04"
+   "attribution": "(c) Patrick Felker, some rights reserved (CC BY-NC)",
+   "obs": 143973410,
+   "place": "Rosemont, Portland, ME, USA",
+   "date": "2021-02-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/464337844/{size}.jpeg",
@@ -48,6 +40,14 @@
    "obs": 104471021,
    "place": "Vadskiy rayon, RU-NZ, RU",
    "date": "2022-01-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/633258245/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Анатолий Стрила, some rights reserved (CC BY-NC)",
+   "obs": 347323433,
+   "place": "Знаменск, Калининградская обл., Россия, 238200",
+   "date": "2026-04-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456317642/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Redwing",
   "url": "https://en.wikipedia.org/wiki/Redwing",
-  "revision": 1378660307,
+  "revision": 1386483325,
   "sections": [
    {
     "h": null,

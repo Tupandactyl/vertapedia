@@ -1,10 +1,10 @@
 {
  "sci": "Buteo japonicus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 486630,
   "name": "Buteo japonicus",
-  "observations": 7910,
+  "observations": 8681,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Eastern_buzzard",
   "common": "Eastern Buzzard"
  },
@@ -42,14 +42,6 @@
    "date": "2026-02-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/703733916/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Shane Meekin, some rights reserved (CC BY-NC)",
-   "obs": 384443904,
-   "place": "Gijang-gun, Busan, South Korea",
-   "date": "2024-04-27"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/464231545/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Chanwoo Kim, some rights reserved (CC BY-NC)",
@@ -66,6 +58,14 @@
    "date": "2019-02-24"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/703733916/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Shane Meekin, some rights reserved (CC BY-NC)",
+   "obs": 384443904,
+   "place": "Gijang-gun, Busan, South Korea",
+   "date": "2024-04-27"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465323016/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Elena Shnayder, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Eastern buzzard",
   "url": "https://en.wikipedia.org/wiki/Eastern_buzzard",
-  "revision": 1371244165,
+  "revision": 1385826994,
   "sections": [
    {
     "h": null,

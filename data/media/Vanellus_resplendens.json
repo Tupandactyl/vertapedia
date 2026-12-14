@@ -1,10 +1,10 @@
 {
  "sci": "Vanellus resplendens",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4873,
   "name": "Vanellus resplendens",
-  "observations": 1519,
+  "observations": 1586,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Andean_lapwing",
   "common": "Andean Lapwing"
  },
@@ -50,14 +50,6 @@
    "date": "2018-08-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114734716/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) dickcannings, some rights reserved (CC BY-NC)",
-   "obs": 70561871,
-   "place": "Cotopaxi National Park, Ecuador",
-   "date": "2010-10-20"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612916737/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Peter Archdale, some rights reserved (CC BY)",
@@ -66,12 +58,20 @@
    "date": "2026-01-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/103372292/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
-   "obs": 64311213,
-   "place": "PNYC - Santa Bárbara",
-   "date": "2020-08-07"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114734716/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) dickcannings, some rights reserved (CC BY-NC)",
+   "obs": 70561871,
+   "place": "Cotopaxi National Park, Ecuador",
+   "date": "2010-10-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/754230794/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Alexander Naumov, some rights reserved (CC BY-NC)",
+   "obs": 410132766,
+   "place": "Саксайуаман, Перу",
+   "date": "2026-07-19"
   }
  ],
  "wiki": {

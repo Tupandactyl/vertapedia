@@ -1,10 +1,10 @@
 {
  "sci": "Regulus regulus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 793469,
   "name": "Regulus regulus",
-  "observations": 34446,
+  "observations": 36076,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Goldcrest",
   "common": "Goldcrest"
  },
@@ -42,20 +42,20 @@
    "date": "2020-11-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64936950/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Andrey Gulivanov, some rights reserved (CC BY)",
-   "obs": 40955058,
-   "place": "Пискарёвский парк, Санкт-Петербург, Россия",
-   "date": "2020-03-24"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/327701/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Alexandre Roux, some rights reserved (CC BY-NC)",
    "obs": 264765,
    "place": "Rhône, Rhône-Alpes, FR",
    "date": "2013-01-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64936950/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Andrey Gulivanov, some rights reserved (CC BY)",
+   "obs": 40955058,
+   "place": "Пискарёвский парк, Санкт-Петербург, Россия",
+   "date": "2020-03-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28387549/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Goldcrest",
   "url": "https://en.wikipedia.org/wiki/Goldcrest",
-  "revision": 1374367753,
+  "revision": 1391122941,
   "sections": [
    {
     "h": null,

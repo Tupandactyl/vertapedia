@@ -1,22 +1,14 @@
 {
  "sci": "Spatula cyanoptera",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 558434,
   "name": "Spatula cyanoptera",
-  "observations": 34277,
+  "observations": 35321,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Cinnamon_teal",
   "common": "Cinnamon Teal"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/167066140/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Tania Pérez Fiol, some rights reserved (CC BY-NC)",
-   "obs": 100123531,
-   "place": "La Paz, B.C.S., México",
-   "date": "2021-10-31"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/169257315/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 101355944,
    "place": "Santa Rosa, La Pampa, Argentina",
    "date": "2021-02-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/167066140/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Tania Pérez Fiol, some rights reserved (CC BY-NC)",
+   "obs": 100123531,
+   "place": "La Paz, B.C.S., México",
+   "date": "2021-10-31"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/603812409/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Cinnamon teal",
   "url": "https://en.wikipedia.org/wiki/Cinnamon_teal",
-  "revision": 1356797238,
+  "revision": 1384286878,
   "sections": [
    {
     "h": null,
@@ -105,7 +105,7 @@
     "level": 2,
     "paras": [
      "Cinnamon teal are dabbling ducks, taking most of their food at or near the surface of a body of water; a breeding population studied in Arizona ate primarily seeds (especially Carex sp.), aquatic fly larvae, and snails. They mainly eat plants; their diet may also include molluscs and aquatic insects. They can also feed like northern shovelers, following each other in tight groups as they slowly feed across an area.",
-     "Each clutch of consists of 4 to 16 creamy white colored eggs, measuring 4.4–5 cm (1.7–2 in) in length and 3.33–3.5 cm (1.3–1.4 in) in width."
+     "Each clutch consists of 4 to 16 creamy white colored eggs, measuring 4.4–5 cm (1.7–2 in) in length and 3.33–3.5 cm (1.3–1.4 in) in width."
     ]
    },
    {

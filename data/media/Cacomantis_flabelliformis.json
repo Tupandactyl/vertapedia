@@ -1,10 +1,10 @@
 {
  "sci": "Cacomantis flabelliformis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1850,
   "name": "Cacomantis flabelliformis",
-  "observations": 5775,
+  "observations": 6224,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Fan-tailed_cuckoo",
   "common": "Fan-tailed Cuckoo"
  },
@@ -42,6 +42,22 @@
    "date": "2008-10-29"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/256181338/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) kathiemt, some rights reserved (CC BY-NC)",
+   "obs": 148732224,
+   "place": "Olinda VIC 3788, Australia",
+   "date": "2023-02-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255763876/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) george_seagull, some rights reserved (CC BY-NC)",
+   "obs": 148512180,
+   "place": "Inverloch VIC 3996, Australia",
+   "date": "2023-01-19"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/516382371/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Hugo Sun, some rights reserved (CC BY-NC)",
@@ -56,28 +72,12 @@
    "obs": 189618107,
    "place": "Rhyll VIC 3923, Australia",
    "date": "2023-10-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255763876/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) george_seagull, some rights reserved (CC BY-NC)",
-   "obs": 148512180,
-   "place": "Inverloch VIC 3996, Australia",
-   "date": "2023-01-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/386617494/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Matt Campbell, some rights reserved (CC BY-NC)",
-   "obs": 218488477,
-   "place": "Point Wilson VIC 3212, Australia",
-   "date": "2024-05-25"
   }
  ],
  "wiki": {
   "title": "Fan-tailed cuckoo",
   "url": "https://en.wikipedia.org/wiki/Fan-tailed_cuckoo",
-  "revision": 1335058668,
+  "revision": 1379919777,
   "sections": [
    {
     "h": null,

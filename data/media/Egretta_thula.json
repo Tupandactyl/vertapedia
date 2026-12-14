@@ -1,10 +1,10 @@
 {
  "sci": "Egretta thula",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4940,
   "name": "Egretta thula",
-  "observations": 182438,
+  "observations": 189057,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Snowy_egret",
   "common": "Snowy Egret"
  },
@@ -26,14 +26,6 @@
    "date": "2024-08-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/258308451/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Matt Muir, some rights reserved (CC BY)",
-   "obs": 149863921,
-   "place": "Las Caletas",
-   "date": "2023-02-20"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/668982493/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) eleggua, some rights reserved (CC BY-NC)",
@@ -42,12 +34,12 @@
    "date": "2026-04-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/164343320/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Squidpastry, some rights reserved (CC BY-NC)",
-   "obs": 98675229,
-   "place": "424 150th Ave, Madeira Beach, FL 33708, USA",
-   "date": "2021-10-16"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/258308451/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Matt Muir, some rights reserved (CC BY)",
+   "obs": 149863921,
+   "place": "Las Caletas",
+   "date": "2023-02-20"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/485607211/{size}.jpg",
@@ -56,6 +48,14 @@
    "obs": 270058192,
    "place": "12th and Harrison Sts, Downtown Oakland, Oakland, CA, USA",
    "date": "2025-04-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/164343320/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Squidpastry, some rights reserved (CC BY-NC)",
+   "obs": 98675229,
+   "place": "424 150th Ave, Madeira Beach, FL 33708, USA",
+   "date": "2021-10-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/234350293/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Snowy egret",
   "url": "https://en.wikipedia.org/wiki/Snowy_egret",
-  "revision": 1357785659,
+  "revision": 1380782210,
   "sections": [
    {
     "h": null,

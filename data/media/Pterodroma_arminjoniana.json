@@ -1,10 +1,10 @@
 {
  "sci": "Pterodroma arminjoniana",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 485628,
   "name": "Pterodroma arminjoniana",
-  "observations": 71,
+  "observations": 72,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Trindade_petrel",
   "common": "Trindade Petrel"
  },
@@ -18,20 +18,20 @@
    "date": "2011-10-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/656878538/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nicholas Kriegler, some rights reserved (CC BY-NC)",
-   "obs": 360007134,
-   "place": "Espírito Santo, BR",
-   "date": "2022-06-16"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/182246367/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Luke Foster, some rights reserved (CC BY-NC)",
    "obs": 108262061,
    "place": null,
    "date": "2019-02-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/656878538/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nicholas Kriegler, some rights reserved (CC BY-NC)",
+   "obs": 360007134,
+   "place": "Espírito Santo, BR",
+   "date": "2022-06-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/415190020/{size}.jpeg",
@@ -50,6 +50,14 @@
    "date": "2019-01-10"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/311029577/{size}.png",
+   "license": "cc-by-sa",
+   "attribution": "(c) Nodnarb Nedloh, some rights reserved (CC BY-SA)",
+   "obs": 178717325,
+   "place": "Cape Breton, CA-NS, CA",
+   "date": "2022-09-24"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/684315658/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Gabriel Victorino, some rights reserved (CC BY-NC)",
@@ -64,14 +72,6 @@
    "obs": 165648516,
    "place": null,
    "date": "2023-06-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/519521106/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Stephen John Davies, some rights reserved (CC BY-NC)",
-   "obs": 288875886,
-   "place": null,
-   "date": "2025-05-27"
   }
  ],
  "wiki": {

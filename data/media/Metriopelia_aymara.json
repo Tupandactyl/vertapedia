@@ -1,20 +1,44 @@
 {
  "sci": "Metriopelia aymara",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 3323,
   "name": "Metriopelia aymara",
-  "observations": 212,
+  "observations": 217,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Golden-spotted_ground_dove",
   "common": "Golden-spotted Ground Dove"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/376812036/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Pablo Fraire, some rights reserved (CC BY-NC)",
+   "obs": 213227439,
+   "place": "Los Andes Department, Salta Province, Argentina",
+   "date": "2024-04-25"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/662253863/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Carlos Schmidtutz, some rights reserved (CC BY-NC)",
    "obs": 362836359,
    "place": "Cieneguillas, Jujuy, Argentina",
+   "date": "2026-04-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354727566/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Nicolás Villaseca Merino, some rights reserved (CC BY-SA)",
+   "obs": 200995263,
+   "place": "Parinacota, Arica y Parinacota, Chile",
+   "date": "2024-02-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/649730306/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 356287971,
+   "place": "Santa Catalina, Jujuy, Argentina",
    "date": "2026-04-20"
   },
   {
@@ -26,52 +50,28 @@
    "date": "2014-10-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/649730306/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59188074/{size}.jpeg",
    "license": "cc0",
    "attribution": "no rights reserved",
-   "obs": 356287971,
-   "place": "Santa Catalina, Jujuy, Argentina",
-   "date": "2026-04-20"
+   "obs": 37346559,
+   "place": "Cumrbes Calchaquies, Tucumán, Argentina",
+   "date": "2019-12-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/376812036/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59188129/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 37346569,
+   "place": "Cumrbes Calchaquies, Tucumán, Argentina",
+   "date": "2019-12-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/195421522/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Pablo Fraire, some rights reserved (CC BY-NC)",
-   "obs": 213227439,
-   "place": "Los Andes Department, Salta Province, Argentina",
-   "date": "2024-04-25"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354727566/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Nicolás Villaseca Merino, some rights reserved (CC BY-SA)",
-   "obs": 200995263,
-   "place": "Parinacota, Arica y Parinacota, Chile",
-   "date": "2024-02-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/97908066/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Omar Miranda B., some rights reserved (CC BY-NC)",
-   "obs": 61201278,
-   "place": "Pucarani, Bolivia",
-   "date": "2020-09-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/367986435/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Pablo Fraire, some rights reserved (CC BY-NC)",
-   "obs": 208008500,
-   "place": "Yavi Department, Jujuy Province, Argentina",
-   "date": "2024-04-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247804600/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Carmelo López Abad, some rights reserved (CC BY-NC)",
-   "obs": 144390061,
-   "place": "Abra de Lizoite, Jujuy, Argentina",
-   "date": "2022-08-29"
+   "attribution": "(c) Jucumarita, some rights reserved (CC BY-NC)",
+   "obs": 115789377,
+   "place": "Los Andes, Bolivia",
+   "date": "2022-05-02"
   }
  ],
  "wiki": {

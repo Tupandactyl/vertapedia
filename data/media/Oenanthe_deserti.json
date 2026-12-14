@@ -1,14 +1,30 @@
 {
  "sci": "Oenanthe deserti",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 12842,
   "name": "Oenanthe deserti",
-  "observations": 2704,
+  "observations": 2957,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Desert_wheatear",
   "common": "Desert Wheatear"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/750945105/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Maria, some rights reserved (CC BY-NC)",
+   "obs": 408514385,
+   "place": "Nizhegorod, RU",
+   "date": "2026-10-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/755595400/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Svetlana Mikheeva, some rights reserved (CC BY-NC)",
+   "obs": 410799056,
+   "place": "Sergievo-Posadskiy rayon, RU-MS, RU",
+   "date": "2026-10-25"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/257652419/{size}.jpeg",
    "license": "cc-by-nc",
@@ -26,6 +42,14 @@
    "date": "2011-11-15"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772604976/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gary Meaney, some rights reserved (CC BY-NC)",
+   "obs": 419250780,
+   "place": "Sutton South, Dublin, Ireland",
+   "date": "2026-12-06"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/635341556/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) A. Oram, some rights reserved (CC BY-NC)",
@@ -34,50 +58,26 @@
    "date": "2025-12-07"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/755077526/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Вероника Владыкина, some rights reserved (CC BY-NC)",
+   "obs": 410546875,
+   "place": "Спасский р-н, Рязанская обл., Россия",
+   "date": "2026-10-24"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/219092153/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Thomas ARMAND, some rights reserved (CC BY-NC)",
    "obs": 128956510,
    "place": "34570 Montarnaud, France",
    "date": "2018-11-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/630474753/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) alpintist, some rights reserved (CC BY-NC)",
-   "obs": 345915913,
-   "place": "Thaur, Oostenrijk",
-   "date": "2026-03-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470935955/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Илья Уколов, some rights reserved (CC BY-NC)",
-   "obs": 262088094,
-   "place": "Кош-Агачский р-н, Респ. Алтай, Россия",
-   "date": "2012-05-30"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/614139668/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Stephen M., some rights reserved (CC BY-SA)",
-   "obs": 337789763,
-   "place": "Bull Island",
-   "date": "2011-11-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/241745716/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) cog2022, some rights reserved (CC BY-NC)",
-   "obs": 141152236,
-   "place": "Irkhaya farm",
-   "date": "2022-11-05"
   }
  ],
  "wiki": {
   "title": "Desert wheatear",
   "url": "https://en.wikipedia.org/wiki/Desert_wheatear",
-  "revision": 1313826294,
+  "revision": 1387413895,
   "sections": [
    {
     "h": null,
@@ -110,7 +110,7 @@
     "paras": [
      "The eastern race of the desert wheatear breeds in a great swathe of Asia extending from the Middle East and Saudi Arabia through Iran, Baluchistan, Afghanistan, the south Caucasus, Turkestan, the Tarbagatai Mountains, the Altai Mountains and north western Mongolia. Birds from this region migrate southwards to overwinter in northeastern Africa, the Arabian peninsula, Iraq and Pakistan. The western race breeds in North Africa from Morocco and Rio de Oro to the part of Egypt west of the River Nile. This population is largely resident but in Morocco, birds in the south and east part migrate while those in the south west tend not to.",
      "The habitat of the desert wheatear is barren open countryside, steppes, deserts, semi-arid plains, saltpans, dried up river beds and sandy, stony and rocky wasteland. It is found at altitudes of up to 3,500 metres (11,500 ft). During the winter it may also visit cultivated land when this is interspersed with bare areas of countryside.",
-     "The desert wheatear is an occasional vagrant to the United Kingdom, and a female got blown off course in October 2012 during its autumn migration and was seen in a sandpit in Essex. Only a few weeks later, another was seen in the RSPB Loch of Strathbeg reserve in Scotland."
+     "The desert wheatear is an occasional vagrant to the United Kingdom, and a female got blown off course in October 2012 during its autumn migration and was seen in a sandpit in Essex."
     ]
    },
    {

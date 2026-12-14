@@ -1,10 +1,10 @@
 {
  "sci": "Thalasseus bernsteini",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 144544,
   "name": "Thalasseus bernsteini",
-  "observations": 256,
+  "observations": 273,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Chinese_crested_tern",
   "common": "Chinese Crested Tern"
  },
@@ -24,6 +24,14 @@
    "obs": 88637842,
    "place": "South Korea",
    "date": "2017-06-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769783421/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) 선봉, some rights reserved (CC BY-NC)",
+   "obs": 417861093,
+   "place": "South Korea",
+   "date": "2023-03-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/230645262/{size}.jpeg",
@@ -64,20 +72,12 @@
    "obs": 345925562,
    "place": "South Korea",
    "date": "2026-03-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/507146471/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Woochan Seo, some rights reserved (CC BY-NC-SA)",
-   "obs": 282282546,
-   "place": "South Korea",
-   "date": "2025-05-15"
   }
  ],
  "wiki": {
   "title": "Chinese crested tern",
   "url": "https://en.wikipedia.org/wiki/Chinese_crested_tern",
-  "revision": 1374891843,
+  "revision": 1390575624,
   "sections": [
    {
     "h": null,
@@ -90,8 +90,8 @@
     "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "It is most closely related to greater crested tern T. bergii, and has hybridised with it.",
-     "The species was formerly known as Sterna zimmermanni (or Thalasseus zimmermanni), until the rediscovery of the previously lost type specimen of Hermann Schlegel's Sterna bernsteini in 1975 showed that his older name applied to this species, and not to T. bergii as had been thought before."
+     "The Chinese crested tern was formally described in 1864 by the German naturalist Hermann Schlegel as Sterna bernsteini based on a specimen collected by the German naturalist Heinrich Agathon Bernstein at Kaou on the eastern coast of Halmahera, Indonesia. The specific epithet was chosen to honour the collector.  The species is monotypic: no subspecies are recognised. The species was formerly known as Sterna zimmermanni (or Thalasseus zimmermanni), until the rediscovery of the previously lost type specimen of Hermann Schlegel's Sterna bernsteini in 1975 showed that his older name applied to this species, and not to T. bergii as had been thought before.",
+     "It is most closely related to greater crested tern T. bergii, and has hybridised with it."
     ]
    },
    {

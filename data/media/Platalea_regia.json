@@ -1,10 +1,10 @@
 {
  "sci": "Platalea regia",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 3733,
   "name": "Platalea regia",
-  "observations": 14386,
+  "observations": 15223,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Royal_spoonbill",
   "common": "Royal Spoonbill"
  },
@@ -42,20 +42,20 @@
    "date": "2023-12-02"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772866791/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) William Harland, some rights reserved (CC BY)",
+   "obs": 419380248,
+   "place": "Lincoln, New Zealand",
+   "date": "2026-11-19"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/668807209/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) iancoull, some rights reserved (CC BY-NC)",
    "obs": 366277913,
    "place": "Ferrymead, Christchurch, New Zealand",
    "date": "2026-05-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/334283653/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Taylor, some rights reserved (CC BY-NC)",
-   "obs": 190659201,
-   "place": "Underwood Road opp DFO Homebush, Homebush NSW 2140, Australia",
-   "date": "2023-11-11"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/621853445/{size}.jpg",
@@ -66,18 +66,18 @@
    "date": "2026-03-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253432595/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Martin Rady, some rights reserved (CC BY)",
-   "obs": 147296453,
-   "place": "Brisbane QLD, Australia",
-   "date": "2023-01-25"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/334283653/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Taylor, some rights reserved (CC BY-NC)",
+   "obs": 190659201,
+   "place": "Underwood Road opp DFO Homebush, Homebush NSW 2140, Australia",
+   "date": "2023-11-11"
   }
  ],
  "wiki": {
   "title": "Royal spoonbill",
   "url": "https://en.wikipedia.org/wiki/Royal_spoonbill",
-  "revision": 1355666330,
+  "revision": 1379734524,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Trogon mesurus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 73525,
   "name": "Trogon mesurus",
-  "observations": 246,
+  "observations": 260,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Ecuadorian_trogon",
   "common": "Ecuadorian Trogon"
  },
@@ -26,14 +26,6 @@
    "date": "2023-02-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255776541/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
-   "obs": 148518937,
-   "place": "Jaguey Saturnino, Salas, Lambayeque",
-   "date": "2023-02-02"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/139781500/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Nelson Apolo, some rights reserved (CC BY-NC)",
@@ -42,20 +34,28 @@
    "date": "2021-06-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/510982528/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Martha Montero Morales, some rights reserved (CC BY-NC)",
-   "obs": 284335171,
-   "place": "Duran, Ecuador",
-   "date": "2025-05-23"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255776541/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "obs": 148518937,
+   "place": "Jaguey Saturnino, Salas, Lambayeque",
+   "date": "2023-02-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/695008469/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64323963/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Helen Cedeño, some rights reserved (CC BY-NC)",
-   "obs": 379922205,
-   "place": "Pajan, Ecuador",
-   "date": "2026-06-11"
+   "attribution": "(c) Mike Ellis, some rights reserved (CC BY-NC)",
+   "obs": 40585371,
+   "place": "Jama, Ecuador",
+   "date": "2012-08-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/196363104/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) savetheparadise, some rights reserved (CC BY-NC)",
+   "obs": 116333870,
+   "place": "Muisne, Esmeraldas, EC",
+   "date": "2022-05-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59258097/{size}.jpg",
@@ -66,18 +66,18 @@
    "date": "2019-12-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64323963/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/695008469/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Mike Ellis, some rights reserved (CC BY-NC)",
-   "obs": 40585371,
-   "place": "Jama, Ecuador",
-   "date": "2012-08-23"
+   "attribution": "(c) Helen Cedeño, some rights reserved (CC BY-NC)",
+   "obs": 379922205,
+   "place": "Pajan, Ecuador",
+   "date": "2026-06-11"
   }
  ],
  "wiki": {
   "title": "Ecuadorian trogon",
   "url": "https://en.wikipedia.org/wiki/Ecuadorian_trogon",
-  "revision": 1337190094,
+  "revision": 1379849422,
   "sections": [
    {
     "h": null,

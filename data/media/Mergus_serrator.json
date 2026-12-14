@@ -1,10 +1,10 @@
 {
  "sci": "Mergus serrator",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 6996,
   "name": "Mergus serrator",
-  "observations": 58269,
+  "observations": 60706,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Red-breasted_merganser",
   "common": "Red-breasted Merganser"
  },
@@ -34,6 +34,14 @@
    "date": "2019-01-22"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/198415788/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Tatyana Zarubo, some rights reserved (CC BY-NC)",
+   "obs": 117484703,
+   "place": "Ivanovo, RU",
+   "date": "2022-05-13"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/168696797/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) brian stahls, some rights reserved (CC BY-NC)",
@@ -50,20 +58,12 @@
    "date": "2025-07-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/198415788/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/405145351/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Tatyana Zarubo, some rights reserved (CC BY-NC)",
-   "obs": 117484703,
-   "place": "Ivanovo, RU",
-   "date": "2022-05-13"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341283801/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Joanne Muis Redwood, some rights reserved (CC BY-NC)",
-   "obs": 194193263,
-   "place": "Aldershot, Burlington, ON, Canada",
-   "date": "2023-12-15"
+   "attribution": "(c) Татьяна, some rights reserved (CC BY-NC)",
+   "obs": 228320221,
+   "place": "Лахденпохский р-н, Респ. Карелия, Россия",
+   "date": "2024-06-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612632543/{size}.jpg",
@@ -77,13 +77,14 @@
  "wiki": {
   "title": "Red-breasted merganser",
   "url": "https://en.wikipedia.org/wiki/Red-breasted_merganser",
-  "revision": 1356931841,
+  "revision": 1386940504,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The red-breasted merganser (Mergus serrator) is a duck species that is native to much of the temperate to subarctic Northern Hemisphere. The red breast that gives the species its common name is only displayed by males in breeding plumage. Individuals fly rapidly, and feed by diving from the surface to pursue aquatic animals underwater, using serrated bills to capture slippery fish. They migrate each year from breeding sites on lakes and rivers to their mostly coastal wintering areas, making them the most frequent species in the genus Mergus to frequent saltwater regularly. The worldwide population of this species is stable, though it is threatened in some areas by habitat loss and other factors."
+     "The red-breasted merganser (Mergus serrator) is a duck species that is native to much of the temperate to subarctic Northern Hemisphere. The red breast that gives the species its common name is only displayed by males in breeding plumage. Individuals fly rapidly, and feed by diving from the surface to pursue aquatic animals underwater, using serrated bills to capture slippery fish. They migrate each year from breeding sites on lakes and rivers to their mostly coastal wintering areas, making them the most frequent species in the genus Mergus to frequent saltwater regularly. The worldwide population of this species is stable, though it is threatened in some areas by habitat loss and other factors.",
+     "Males have a bottle green head with a double crest and females have a rusty head with a white fore neck and chin."
     ]
    },
    {
@@ -106,7 +107,7 @@
     "paras": [
      "The adult red-breasted merganser is 51–64 cm (20–25 in) long, has a wingspan of 66–74 cm (26–29 in). Males average slightly larger, weighing 950–1,350 g (34–48 oz), compared to female weight of 800–1,100 g (28–39 oz).",
      "It has a spiky crest and long thin red bill with serrated edges. The male has a dark head with a green sheen, a white neck with a rusty breast, a black back, and white underparts. Adult females have a rusty head and a greyish-brown body. Juveniles look similar to females, but have a shorter crest, and marginally smaller white wing patches.",
-     "The range of the red-breasted merganser broadly overlaps with that of the similar and closely related common merganser. The two species can therefore occur in the same place at the same time, though the species often choose different habitats (red-breasted prefers saltwater, common prefers freshwater, but overlap is frequent). Breeding male plumages are fairly distinctive, but other plumages such as those born by females, immatures, and non-breeding males can make the two species hard to distinguish. Female common merganser has more contrast between the darker head and lighter breast, and has a light chin patch not seen on the red-breasted."
+     "The range of the red-breasted merganser broadly overlaps with that of the similar and closely related common merganser. The two species can therefore occur in the same place at the same time, though the species often choose different habitats (red-breasted prefers saltwater, common prefers freshwater, but overlap is frequent). Breeding male plumages are fairly distinctive, but other plumages such as those borne by females, immatures, and non-breeding males can make the two species hard to distinguish. Female common merganser has more contrast between the darker head and lighter breast, and has a light chin patch not seen on the red-breasted."
     ]
    },
    {
@@ -119,20 +120,22 @@
    {
     "h": "Behaviour",
     "level": 2,
-    "paras": []
+    "paras": [
+     "The red-breasted merganser has been noted for its fast flight speed. In a flush of a group by an airplane, a male was clocked at 80 mph (130 km/h) airspeed, 100 mph (160 km/h) over land."
+    ]
    },
    {
     "h": "Display",
     "level": 3,
     "paras": [
-     "Male red-breasted mergansers show a highly stereotypic metronomic courtship display, in which they stretch, bend and contract their necks, often in synchrony by several males together, showing their crests alternately fanned and staight; females watch from nearby to select their preferred mate, and often chase or even attack the males. Display, which takes place while swimming, starts in mid November, and continues until June or rarely July."
+     "Male red-breasted mergansers show a highly stereotypic metronomic courtship display, in which they stretch, bend and contract their necks, often in synchrony by several males together, showing their crests alternately fanned and straight; females watch from nearby to select their preferred mate, and often chase or even attack the males. Display, which takes place while swimming, starts in mid November, and continues until June or rarely July."
     ]
    },
    {
     "h": "Food and feeding",
     "level": 3,
     "paras": [
-     "Red-breasted mergansers dive and swim underwater. They mainly eat small fish, but also consume aquatic insects, worms, crustaceans, and amphibians."
+     "The red-breasted merganser dives and swims underwater. It mainly eats small fish, but also consumes aquatic insects, worms, crustaceans, and amphibians."
     ]
    },
    {

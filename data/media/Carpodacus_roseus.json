@@ -1,10 +1,10 @@
 {
  "sci": "Carpodacus roseus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 9640,
   "name": "Carpodacus roseus",
-  "observations": 758,
+  "observations": 786,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Pallas's_rosefinch",
   "common": "Pallas's Rosefinch"
  },
@@ -32,6 +32,14 @@
    "obs": 112269696,
    "place": "Тункинский р-н, Респ. Бурятия, Россия",
    "date": "2020-10-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769779754/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) 선봉, some rights reserved (CC BY-NC)",
+   "obs": 417859210,
+   "place": "대한민국 인천광역시 강화군",
+   "date": "2023-12-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59265994/{size}.jpg",
@@ -64,26 +72,28 @@
    "obs": 259404083,
    "place": "China",
    "date": "2025-01-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1548003/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Kim, Hyun-tae, some rights reserved (CC BY)",
-   "obs": 1228831,
-   "place": "Gangneung, KR-KW, KR",
-   "date": "2006-01-17"
   }
  ],
  "wiki": {
   "title": "Pallas's rosefinch",
   "url": "https://en.wikipedia.org/wiki/Pallas%27s_rosefinch",
-  "revision": 1355305554,
+  "revision": 1388527192,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "Pallas's rosefinch (Carpodacus roseus) is a species of bird in the finch family Fringillidae. It is found in China, Japan, Kazakhstan, Korea, Mongolia, and Russia. Birds are occasionally reported from further west and there are records from several European regions, including Britain, but the cage-bird trade makes the origin of some such birds hard to assess. Its natural habitats are boreal forests and boreal shrubland."
+     "Pallas's rosefinch (Carpodacus roseus) is a species of bird in the family Fringillidae. A migratory species, it is mostly found in Siberia, far-eastern Russia and East Asia. Male birds have rose red breasts and heads, while female birds are mostly brown, with a reddish-brown head."
+    ]
+   },
+   {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
+     "The species was first described by Peter Simon Pallas in 1776, then as Fringilla rosea, with the type locality being \"Uda and Selenga Rivers, Transbaicalia\"; it was later moved from Fringilla to Carpodacus. The specific name roseus is taken from Latin, meaning 'rosy, roseate, rosaceous'.",
+     "There are two recognized subspecies:",
+     "C. r. roseus (Pallas, 1776) – the nominotypical subspecies; breeds in Siberia and northern Mongolia, winters in northern China",
+     "C. r. portenkoi Browning, 1988 – type locality: \"Chitose, Hokkaido District, Japan;\" breeds on Sakhalin, winters in South Korea and south-central Japan; portenkoi is an eponym honouring Ukrainian ornithologist Leonid Oleksandrovich Portenko"
     ]
    },
    {
@@ -94,10 +104,10 @@
     ]
    },
    {
-    "h": "Range",
+    "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "They're found throughout Central and Southeastern Russia, Mongolia, and China and Japan in the non-breeding season. They rarely travel to Europe or the Americas, but cases have been noted."
+     "Pallas's rosefinches are migratory birds, being found in Siberia, far-eastern Russia and Mongolia during breeding season and wintering in China and Japan.They rarely travel to Europe or the Americas, but cases have been recorded. Their natural habitats are forests and shrublands."
     ]
    }
   ]

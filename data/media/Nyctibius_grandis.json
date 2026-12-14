@@ -1,10 +1,10 @@
 {
  "sci": "Nyctibius grandis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 19680,
   "name": "Nyctibius grandis",
-  "observations": 2837,
+  "observations": 2988,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Great_potoo",
   "common": "Great Potoo"
  },
@@ -34,20 +34,20 @@
    "date": "2025-10-07"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/755604198/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Diogo Luiz, some rights reserved (CC BY)",
+   "obs": 410806161,
+   "place": "Porto Velho, RO, Brasil",
+   "date": "2026-09-19"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/582361776/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Nicolas Bolivar, some rights reserved (CC BY-NC)",
    "obs": 321968778,
    "place": "Tauramena, Casanare, Colombia",
    "date": "2024-07-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/134454885/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Anderson Sandro, some rights reserved (CC BY-NC)",
-   "obs": 81951300,
-   "place": "São Félix do Xingu - PA, 68380-000, Brasil",
-   "date": "2021-06-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72853595/{size}.jpeg",
@@ -58,26 +58,26 @@
    "date": "2020-05-14"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/134454885/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Anderson Sandro, some rights reserved (CC BY-NC)",
+   "obs": 81951300,
+   "place": "São Félix do Xingu - PA, 68380-000, Brasil",
+   "date": "2021-06-05"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/400035487/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Jose Granizo, some rights reserved (CC BY-NC)",
    "obs": 225622751,
    "place": "Tena, Ecuador",
    "date": "2024-06-22"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170922676/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) avocat, some rights reserved (CC BY)",
-   "obs": 102272148,
-   "place": "Los Chiles, Alajuela, Costa Rica",
-   "date": "2021-10-28"
   }
  ],
  "wiki": {
   "title": "Great potoo",
   "url": "https://en.wikipedia.org/wiki/Great_potoo",
-  "revision": 1371906802,
+  "revision": 1385611385,
   "sections": [
    {
     "h": null,
@@ -96,6 +96,15 @@
     ]
    },
    {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "They range from southern Mexico through northeastern Guatemala and through most of Central America down through South America as far as southeastern Brazil and Bolivia.",
+     "In general, the great potoo are distributed from humid to semi-humid forested habitats. While this species is widely spread out geographically, there is little to no variation in their appearance, such as size or plumage. The great potoo is found mostly in dense lowland forests, forest edges, and clearings. It may also range into foothills (up to about 1,500 m elevation), second-growth, open woodlands (including plantations) and is sometimes seen around meadows, but they always require trees-etc., for their camouflaged imitative perch.",
+     "In the day, they are normally found perching or nesting, usually higher than 12 meters (39 ft) above ground level within big trees. The branches they choose to perch on are usually 20 to 30 centimeters (7.9 to 11.8 in) in diameter. At night time, they may go to lower perches 1.5 meters (4.9 ft) above the ground, from which they hunt."
+    ]
+   },
+   {
     "h": "Description",
     "level": 2,
     "paras": [
@@ -104,15 +113,6 @@
      "Range in length: 480 to 600 mm (19 to 24 in)",
      "Range in wingspan: 700 to 804 mm (27.6 to 31.7 in)",
      "Average wingspan: 734.8 mm (28.93 in)"
-    ]
-   },
-   {
-    "h": "Distribution and habitat",
-    "level": 2,
-    "paras": [
-     "They range from southern Mexico through northeastern Guatemala and through most of Central America down through South America as far as southeastern Brazil and Bolivia.",
-     "In general, the great potoo are distributed from humid to semi-humid forested habitats. While this species is widely spread out geographically, there is little to no variation in their appearance, such as size or plumage. The great potoo is found mostly in dense lowland forests, forest edges, and clearings. It may also range into foothills (up to about 1,500 m elevation), second-growth, open woodlands (including plantations) and is sometimes seen around meadows, but they always require trees-etc., for their camouflaged imitative perch.",
-     "In the day, they are normally found perching or nesting, usually higher than 12 meters (39 ft) above ground level within big trees. The branches they choose to perch on are usually 20 to 30 centimeters (7.9 to 11.8 in) in diameter. At night time, they may go to lower perches 1.5 meters (4.9 ft) above the ground, from which they hunt."
     ]
    },
    {
@@ -138,16 +138,10 @@
     ]
    },
    {
-    "h": "Conservation status",
+    "h": "Conservation",
     "level": 2,
     "paras": [
-     "According to the International Union for Conservation of Nature (IUCN), due to its large range, the great potoo is seen as a species of least concern. Although it is normally described as \"uncommon\", it occurs frequently in areas of less disturbed forests and is often found to be rare along the edges of its range. Forest clearing is the only conservation threat known to this bird."
-    ]
-   },
-   {
-    "h": "Effects of humans",
-    "level": 2,
-    "paras": [
+     "According to the International Union for Conservation of Nature (IUCN), due to its large range, the great potoo is seen as a species of least concern. Although it is normally described as \"uncommon\", it occurs frequently in areas of less disturbed forests and is often found to be rare along the edges of its range. Forest clearing is the only conservation threat known to this bird.",
      "The local people in the rural area of Brazil sometimes use potoo as a minor food source, as they do not offer much meat and are hard to locate. In these areas, their feathers are believed to have powers to provide chastity, so they are hunted down for their body parts, which are used to perform ceremonies. It is also believed that parts of their body ward off seduction. Potoos fear most locals due to being hunted."
     ]
    }

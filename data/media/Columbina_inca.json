@@ -1,10 +1,10 @@
 {
  "sci": "Columbina inca",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 3544,
   "name": "Columbina inca",
-  "observations": 52323,
+  "observations": 53788,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Inca_dove",
   "common": "Inca Dove"
  },
@@ -50,6 +50,14 @@
    "date": "2010-02-28"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769304036/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) nicxa, some rights reserved (CC BY-NC)",
+   "obs": 417619412,
+   "place": "Calle Interna Parque Cerro de La Cruz, Antigua Guatemala, Sacatepéquez, GT",
+   "date": "2026-11-27"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/199407633/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Jorge A. Pérez Torres, some rights reserved (CC BY-NC)",
@@ -64,20 +72,12 @@
    "obs": 247392248,
    "place": "Santa María Huatulco, Oax., México",
    "date": "2024-09-30"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/483944355/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Bastian Zarza, some rights reserved (CC BY-NC)",
-   "obs": 269176720,
-   "place": "zona dos extendida, Lazaro, Santiago de Querétaro, Qro., México",
-   "date": "2025-04-07"
   }
  ],
  "wiki": {
   "title": "Inca dove",
   "url": "https://en.wikipedia.org/wiki/Inca_dove",
-  "revision": 1358798390,
+  "revision": 1380685521,
   "sections": [
    {
     "h": null,

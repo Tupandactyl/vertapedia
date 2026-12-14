@@ -1,10 +1,10 @@
 {
  "sci": "Daption capense",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4168,
   "name": "Daption capense",
-  "observations": 2788,
+  "observations": 3196,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Cape_petrel",
   "common": "Pintado Petrel"
  },
@@ -50,20 +50,20 @@
    "date": "2020-02-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/409601133/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) William Harland, some rights reserved (CC BY)",
-   "obs": 230668907,
-   "place": "Canterbury, New Zealand",
-   "date": "2018-07-14"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462336573/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) sonascotia, some rights reserved (CC BY-NC)",
    "obs": 257703146,
    "place": "Antarctic Sound",
    "date": "2025-01-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/409601133/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) William Harland, some rights reserved (CC BY)",
+   "obs": 230668907,
+   "place": "Canterbury, New Zealand",
+   "date": "2018-07-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474678733/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Pintado petrel",
   "url": "https://en.wikipedia.org/wiki/Pintado_petrel",
-  "revision": 1356824593,
+  "revision": 1387263817,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Scolopax bukidnonensis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 73375,
   "name": "Scolopax bukidnonensis",
-  "observations": 8,
+  "observations": 9,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Bukidnon_woodcock",
   "common": "Bukidnon Woodcock"
  },
@@ -24,6 +24,14 @@
    "obs": 156008125,
    "place": "New Bataan, Davao de Oro, Philippines",
    "date": "2023-02-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767753482/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Heber Jr. Belican, some rights reserved (CC BY-NC)",
+   "obs": 416846695,
+   "place": "424M+FWR Maputi Bird Preserve, Malaybalay City, Bukidnon, Philippines",
+   "date": "2026-04-21"
   }
  ],
  "wiki": {
@@ -64,16 +72,13 @@
    }
   ]
  },
- "curated": [],
- "commons": [
+ "curated": [
   {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Bukidnon_Woodcock.jpg/960px-Bukidnon_Woodcock.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Bukidnon_Woodcock.jpg",
-   "license": "CC BY-SA 4.0",
-   "artist": "Aimee Valencia",
-   "title": "Bukidnon Woodcock.jpg"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767753482/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Heber Jr. Belican, some rights reserved (CC BY-NC), uploaded by Heber Jr. Belican",
+   "photo": 767753482,
+   "pos": 0
   }
- ],
- "commons_checked": "2026-11-16"
+ ]
 }

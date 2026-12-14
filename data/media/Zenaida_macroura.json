@@ -1,22 +1,14 @@
 {
  "sci": "Zenaida macroura",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 3454,
   "name": "Zenaida macroura",
-  "observations": 312605,
+  "observations": 319580,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Mourning_dove",
   "common": "Mourning Dove"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/270945016/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) lauren w., some rights reserved (CC BY-NC)",
-   "obs": 156675283,
-   "place": "Holmes Golf Course, Lincoln, NE, US",
-   "date": "2023-04-25"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/266737193/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,12 +18,12 @@
    "date": "2023-04-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/665112466/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/270945016/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) MK, some rights reserved (CC BY-NC)",
-   "obs": 364347162,
-   "place": "Little Rock, AR, USA",
-   "date": "2026-05-21"
+   "attribution": "(c) lauren w., some rights reserved (CC BY-NC)",
+   "obs": 156675283,
+   "place": "Holmes Golf Course, Lincoln, NE, US",
+   "date": "2023-04-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/349952461/{size}.jpeg",
@@ -40,6 +32,14 @@
    "obs": 198537121,
    "place": "Greenbelt, Ottawa, ON, Canada",
    "date": "2024-01-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/665112466/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) MK, some rights reserved (CC BY-NC)",
+   "obs": 364347162,
+   "place": "Little Rock, AR, USA",
+   "date": "2026-05-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/75017955/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Mourning dove",
   "url": "https://en.wikipedia.org/wiki/Mourning_dove",
-  "revision": 1378648826,
+  "revision": 1389580476,
   "sections": [
    {
     "h": null,
@@ -128,7 +128,7 @@
     "level": 2,
     "paras": [
      "The mourning dove has a large range of nearly 11,000,000 km2 (4,200,000 sq mi). The species is resident throughout the Greater Antilles, most of Mexico, the Continental United States, southern Canada, and the Atlantic archipelago of Bermuda. Much of the Canadian prairie sees these birds in summer only, and southern Central America sees them in winter only.  The species is a vagrant in northern Canada, Alaska, and South America. It has occurred as a vagrant at least nine times in the Western Palearctic with records from the British Isles (5), Sweden (2), the Azores (1), and Iceland (1). The mourning dove also appeared on Socorro Island, off the western coast of Mexico, in 1988, sixteen years after the Socorro dove was extirpated from that island.",
-     "The mourning dove occupies a wide variety of open and semi-open habitats, such as urban areas, farms, prairie, grassland, and lightly wooded areas. It avoids swamps and thick forest."
+     "The mourning dove occupies a wide variety of open and semi-open habitats, such as urban areas, farms, prairie, grassland, and lightly wooded areas. It avoids swamps and thick forest. As a generalist species, the mourning dove thrives in human-adapted landscapes, both rural and urban."
     ]
    },
    {
@@ -165,7 +165,7 @@
      "Incubation takes two weeks. The hatched young, called squabs, are strongly altricial, being helpless at hatching and covered with down. Both parents feed the squabs crop milk for the first 3–4 days of life. Thereafter, the crop milk is gradually augmented by seeds. Fledging takes place in about 11–15 days, before the squabs are fully grown but after they are capable of digesting adult food. They stay nearby to be fed by their father for up to two weeks after fledging.",
      "Mourning doves are prolific breeders. In warmer areas, the birds may raise up to six broods in a season. This fast breeding is essential because mortality is high. Each year, mortality can reach 58% a year for adults and 69% for the young.",
      "The mourning dove is generally monogamous and forms strong pair bonds.",
-     "Hybridization with other pigeon and dove species is rare, though genetic research has found evidence of gene flow with introduced feral pigeons and Eurasian collared doves as well as the native white-winged dove. Though gene flow between these species appears to be minimal, anecdotal reports of hybrid birds suggest interspecific pairings occur both in captivity as well as in the wild. Hybridization with the Eurasian collared dove has been recorded across North America since the species first became established in the 1980s, and it is possible that interbreeding white-winged doves could become more frequent as the species expands into areas within the mourning dove's range. Though gene flow between these species appears to be minimal, it is possible that interbreeding the white-winged dove could become more frequent as the species expands into areas within the mourning dove's range. It is unclear how hybridization with other species could impact the status of the mourning dove long-term."
+     "Hybridization with other pigeon and dove species is rare, though genetic research has found evidence of gene flow with introduced feral pigeons and Eurasian collared doves as well as the native white-winged dove. Though gene flow between these species appears to be minimal, anecdotal reports of hybrid birds suggest interspecific pairings occur both in captivity as well as in the wild. Hybridization with the Eurasian collared dove has been recorded across North America since the species first became established in the 1980s, and it is possible that interbreeding white-winged doves could become more frequent as the species expands into areas within the mourning dove's range. It is unclear how hybridization with other species could impact the status of the mourning dove long-term."
     ]
    },
    {
@@ -188,7 +188,7 @@
     "h": "Conservation status",
     "level": 2,
     "paras": [
-     "The number of individual mourning doves was estimated to be approximately 475 million in 1994, More recent reports indicate that there were approximately 337 million doves in the US as of September 2024. The mourning dove is considered to be of least concern due to its large population and range, meaning that the species is not at immediate risk. As a gamebird, the mourning dove is well-managed, with more than 20 million (and up to 40–70 million) shot by hunters each year. However, reporting cautions that mourning doves are in decline in the western United States, and susceptible everywhere in the country due to various pressures such as human activity, habitat loss, and lead poisoning. In some cases, the fields are specifically planted with a favored seed plant to lure them to those sites."
+     "The number of individual mourning doves was estimated to be approximately 475 million in 1994, More recent reports indicate that there were approximately 337 million doves in the US as of September 2024. The mourning dove is considered to be of least concern due to its large population and range, meaning that the species is not at immediate risk. As a gamebird, the mourning dove is well-managed, with more than 20 million (and up to 40–70 million) shot by hunters each year. However, reporting cautions that mourning doves are in decline in the western United States."
     ]
    },
    {

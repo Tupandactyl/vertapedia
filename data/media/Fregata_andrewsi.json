@@ -1,14 +1,22 @@
 {
  "sci": "Fregata andrewsi",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4635,
   "name": "Fregata andrewsi",
-  "observations": 468,
+  "observations": 516,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Christmas_frigatebird",
   "common": "Christmas Island Frigatebird"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/637586465/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Paleoraptor_, some rights reserved (CC BY-NC)",
+   "obs": 349508463,
+   "place": "Indonesia",
+   "date": "2026-04-11"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26655881/{size}.png",
    "license": "cc-by-nc",
@@ -58,14 +66,6 @@
    "date": "2019-12-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/389741462/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Steven Kurniawidjaja, some rights reserved (CC BY-NC)",
-   "obs": 220151177,
-   "place": "Indonesia",
-   "date": "2024-06-02"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/281189163/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Tony Palliser, some rights reserved (CC BY-NC)",
@@ -77,13 +77,13 @@
  "wiki": {
   "title": "Christmas frigatebird",
   "url": "https://en.wikipedia.org/wiki/Christmas_frigatebird",
-  "revision": 1314084430,
+  "revision": 1389216263,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The Christmas frigatebird (Fregata andrewsi) or Christmas Island frigatebird is a seabird of the frigatebird family Fregatidae which is an endemic breeder to Christmas Island in the Indian Ocean. Apart from the Ascension frigatebird, the three other species of frigatebird have much more widely distributed breeding locations.",
+     "The Christmas frigatebird (Fregata andrewsi) or Christmas Island frigatebird is a seabird and National bird of Christmas Island of the frigatebird family Fregatidae which is an endemic breeder to Christmas Island in the Indian Ocean. Apart from the Ascension frigatebird, the three other species of frigatebird have much more widely distributed breeding locations.",
      "The Christmas frigatebird is a large lightly built seabird with brownish-black plumage, long narrow wings and a deeply forked tail. It has a wingspan of around 2.15 m (7.1 ft). The male has an egg shaped white patch on his belly and a striking red gular sac which he inflates to attract a mate. The female is slightly larger than the male and has a white breast and belly. They feed on fish taken in flight from the ocean's surface (mostly flying fish), and sometimes indulge in kleptoparasitism, harassing other birds to force them to regurgitate their food. The species is listed as Vulnerable by the International Union for Conservation of Nature (IUCN)."
     ]
    },

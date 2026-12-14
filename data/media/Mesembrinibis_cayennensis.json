@@ -1,14 +1,30 @@
 {
  "sci": "Mesembrinibis cayennensis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 3770,
   "name": "Mesembrinibis cayennensis",
-  "observations": 4153,
+  "observations": 4384,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Green_ibis",
   "common": "Green Ibis"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/717436755/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Wallace Carneiro Almeida, some rights reserved (CC BY)",
+   "obs": 391152938,
+   "place": "Núcleo Rural Córrego Urubu - Lago Norte, Brasília - DF, Brasil",
+   "date": "2026-08-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/600406861/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 331023220,
+   "place": "Nova Uberlandia - Nova Uberlândia, Uberlândia - MG, Brasil",
+   "date": "2025-12-16"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/378843183/{size}.jpeg",
    "license": "cc-by-nc",
@@ -24,14 +40,6 @@
    "obs": 290643669,
    "place": "R. 12 de Outubro, 54 - Di, Alta Floresta - MT, 78580-000, Brasil",
    "date": "2025-06-18"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/600406861/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 331023220,
-   "place": "Nova Uberlandia - Nova Uberlândia, Uberlândia - MG, Brasil",
-   "date": "2025-12-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/419106644/{size}.jpeg",
@@ -50,20 +58,20 @@
    "date": "2020-02-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/128619822/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Carlos Venegas-Elizondo, some rights reserved (CC BY-NC)",
-   "obs": 78583559,
-   "place": "Provincia de Cartago, Costa Rica",
-   "date": "2021-05-08"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458561655/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) eric gofreed, some rights reserved (CC BY-NC)",
    "obs": 255833306,
    "place": "Pantanal - Poconé, State of Mato Grosso, 78175-000, Brazil",
    "date": "2024-08-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/128619822/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Carlos Venegas-Elizondo, some rights reserved (CC BY-NC)",
+   "obs": 78583559,
+   "place": "Provincia de Cartago, Costa Rica",
+   "date": "2021-05-08"
   }
  ],
  "wiki": {

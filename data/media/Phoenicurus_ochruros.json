@@ -1,10 +1,10 @@
 {
  "sci": "Phoenicurus ochruros",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 13000,
   "name": "Phoenicurus ochruros",
-  "observations": 97371,
+  "observations": 101254,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black_redstart",
   "common": "Black Redstart"
  },
@@ -50,14 +50,6 @@
    "date": "2016-04-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170863532/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Зуйкова Динара, some rights reserved (CC BY-NC)",
-   "obs": 102240282,
-   "place": "Сормовский р-н, Нижний Новгород, Нижегородская обл., Россия",
-   "date": "2021-11-30"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/626010790/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) SteveM4560, some rights reserved (CC BY)",
@@ -66,18 +58,26 @@
    "date": "2026-03-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/558965974/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Katrin Simon, some rights reserved (CC BY)",
-   "obs": 309741258,
-   "place": "Dresdner Zwinger, Dresden, Sachsen, DE",
-   "date": "2025-08-21"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170863532/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Зуйкова Динара, some rights reserved (CC BY-NC)",
+   "obs": 102240282,
+   "place": "Сормовский р-н, Нижний Новгород, Нижегородская обл., Россия",
+   "date": "2021-11-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/633233134/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Анатолий Стрила, some rights reserved (CC BY-NC)",
+   "obs": 347310468,
+   "place": "Знаменск, Калининградская обл., Россия, 238200",
+   "date": "2026-04-04"
   }
  ],
  "wiki": {
   "title": "Black redstart",
   "url": "https://en.wikipedia.org/wiki/Black_redstart",
-  "revision": 1374851581,
+  "revision": 1385510925,
   "sections": [
    {
     "h": null,
@@ -132,7 +132,8 @@
     "h": "Breeding",
     "level": 3,
     "paras": [
-     "Black redstarts are usually monogamous. They start breeding in mid-April. The nest is built by the female and is typically placed in a crevice or hole in rock or a wall or on a ledge of a building. The nest consists of a loose cup of grass and stems and is lined with hair, wool and feathers.  The eggs are laid daily. The clutch consists of 4 to 6 eggs that are usually white but can also be pale blue. On average they measure 19.4 mm × 14.4 mm (0.76 in × 0.57 in) and weigh 2.16 g (0.076 oz). Beginning after the final egg is laid, the eggs are incubated by the female for 13–17 days. The young are cared for and fed by both parents and fledge after 12–19 days."
+     "Black redstarts are usually monogamous. In Central Europe, egg-laying normally begins in the second half of April, although earlier breeding has been recorded. The breeding season varies across the species' range: in Morocco, it runs from late April to June. At a study site on the Tibetan Plateau, at an elevation of 4,300 m, egg-laying was recorded from early May to early July.",
+     "The nest is built by the female and is typically placed in a crevice or hole in rock or a wall or on a ledge of a building. The nest consists of a loose cup of grass and stems and is lined with hair, wool and feathers.  The eggs are laid daily. The clutch consists of 4 to 6 eggs that are usually white but can also be pale blue. On average they measure 19.4 mm × 14.4 mm (0.76 in × 0.57 in) and weigh 2.16 g (0.076 oz). Beginning after the final egg is laid, the eggs are incubated by the female for 13–17 days. The young are cared for and fed by both parents and fledge after 12–19 days."
     ]
    }
   ]

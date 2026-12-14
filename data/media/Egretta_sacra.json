@@ -1,14 +1,22 @@
 {
  "sci": "Egretta sacra",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4947,
   "name": "Egretta sacra",
-  "observations": 12077,
+  "observations": 12803,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Pacific_reef_heron",
   "common": "Pacific Reef Heron"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767750086/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Emily Roberts, some rights reserved (CC BY)",
+   "obs": 416845348,
+   "place": "New Plymouth District, Taranaki Region, New Zealand",
+   "date": "2026-11-25"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/104583437/{size}.jpg",
    "license": "cc-by-nc",
@@ -16,14 +24,6 @@
    "obs": 65000785,
    "place": "Junk Bay, Wan Po, New Territories, HK",
    "date": "2020-11-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472913471/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) kaitlin669, some rights reserved (CC BY-NC)",
-   "obs": 263259746,
-   "place": "South Pacific Ocean, Wellington, NZ",
-   "date": "2025-02-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/322757882/{size}.jpg",
@@ -34,11 +34,19 @@
    "date": "2016-04-28"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472913471/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) kaitlin669, some rights reserved (CC BY-NC)",
+   "obs": 263259746,
+   "place": "South Pacific Ocean, Wellington, NZ",
+   "date": "2025-02-27"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2678288/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Kim, Hyun-tae, some rights reserved (CC BY)",
    "obs": 2401816,
-   "place": "Taean, KR-GN, KR",
+   "place": "Chungcheongnam-do, KR",
    "date": "2002-09-18"
   },
   {
@@ -64,20 +72,12 @@
    "obs": 150156426,
    "place": "Wellington, Wellington, New Zealand",
    "date": "2023-03-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/540594809/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Amaury Durbano, some rights reserved (CC BY-NC)",
-   "obs": 300052675,
-   "place": "Touho, NC-NO, NC",
-   "date": "2025-07-18"
   }
  ],
  "wiki": {
   "title": "Pacific reef heron",
   "url": "https://en.wikipedia.org/wiki/Pacific_reef_heron",
-  "revision": 1351070929,
+  "revision": 1385870611,
   "sections": [
    {
     "h": null,

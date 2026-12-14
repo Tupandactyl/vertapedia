@@ -1,10 +1,10 @@
 {
  "sci": "Centropus andamanensis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1676,
   "name": "Centropus andamanensis",
-  "observations": 84,
+  "observations": 90,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Andaman_coucal",
   "common": "Andaman Coucal"
  },
@@ -51,19 +51,11 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/477442974/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) lunarjade, some rights reserved (CC BY-NC)",
+   "license": "cc-by",
+   "attribution": "(c) lunarjade, some rights reserved (CC BY)",
    "obs": 265774961,
    "place": "GP32+7VR The Port Blair Biological Park - South Andaman District, Andaman and Nicobar Islands, India, Chidiyatapu, Sri Vijaya Puram, Andaman and Nicobar Islands 744105, India",
    "date": "2025-02-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/625299150/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Uday Agashe, some rights reserved (CC BY-NC)",
-   "obs": 343286427,
-   "place": "Little Andaman, Andaman and Nicobar Islands 744207",
-   "date": "2026-03-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612102886/{size}.jpg",
@@ -72,6 +64,14 @@
    "obs": 336792684,
    "place": "South Andaman, Andaman and Nicobar Islands, IN",
    "date": "2026-01-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/625299150/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Uday Agashe, some rights reserved (CC BY-NC)",
+   "obs": 343286427,
+   "place": "Little Andaman, Andaman and Nicobar Islands 744207",
+   "date": "2026-03-05"
   }
  ],
  "wiki": {

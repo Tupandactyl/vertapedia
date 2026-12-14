@@ -1,10 +1,10 @@
 {
  "sci": "Harpactes ardens",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 20794,
   "name": "Harpactes ardens",
-  "observations": 121,
+  "observations": 125,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Philippine_trogon",
   "common": "Philippine Trogon"
  },
@@ -18,12 +18,28 @@
    "date": "2008-04-07"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/706685146/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) jet, some rights reserved (CC BY-NC)",
+   "obs": 385990181,
+   "place": "Mone, City Of Bislig, Surigao del Sur, Philippines",
+   "date": "2026-07-25"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/403320811/{size}.png",
    "license": "cc-by-nc",
    "attribution": "(c) kevinpearce, some rights reserved (CC BY-NC)",
    "obs": 227354106,
    "place": "Philippines",
    "date": "2023-06-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/750207623/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Bennett Gardner, some rights reserved (CC BY-NC)",
+   "obs": 408165985,
+   "place": "Philippines",
+   "date": "2026-08-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/519137266/{size}.jpg",
@@ -42,14 +58,6 @@
    "date": "2024-03-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/490476708/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Medel Silvosa, some rights reserved (CC BY-NC)",
-   "obs": 272622542,
-   "place": "Brgy. Awao, Monkayo, Davao De Oro, PH",
-   "date": "2023-03-23"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/639836524/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Kent Ross, some rights reserved (CC BY-NC)",
@@ -58,26 +66,18 @@
    "date": "2026-03-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/424358050/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/490476708/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) ­이상윤/Sangyoon Lee, some rights reserved (CC BY-NC)",
-   "obs": 238364463,
-   "place": "Riverside, Bilar, Bohol, Philippines",
-   "date": "2024-08-25"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/683311176/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) 呂一起(Lyu yi-chi), some rights reserved (CC BY)",
-   "obs": 373875475,
-   "place": "Rajah Sikatuna Protected Landscape, Bilar, Bohal",
-   "date": "2026-06-14"
+   "attribution": "(c) Medel Silvosa, some rights reserved (CC BY-NC)",
+   "obs": 272622542,
+   "place": "Brgy. Awao, Monkayo, Davao De Oro, PH",
+   "date": "2023-03-23"
   }
  ],
  "wiki": {
   "title": "Philippine trogon",
   "url": "https://en.wikipedia.org/wiki/Philippine_trogon",
-  "revision": 1349704413,
+  "revision": 1385827519,
   "sections": [
    {
     "h": null,

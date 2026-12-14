@@ -1,22 +1,14 @@
 {
  "sci": "Spilopelia chinensis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1455918,
   "name": "Spilopelia chinensis",
-  "observations": 63712,
+  "observations": 67160,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Spotted_dove",
   "common": "Spotted Dove"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/62547676/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) William Stephens, some rights reserved (CC BY)",
-   "obs": 39425600,
-   "place": "Badulla, Sri Lanka",
-   "date": "2020-02-13"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/504146961/{size}.jpeg",
    "license": "cc-by-nc",
@@ -32,6 +24,14 @@
    "obs": 223709165,
    "place": "Suan Somdet Phra Nang Chao Sirikit, Chatuchak, Chatuchak, Bangkok, Thailand",
    "date": "2023-05-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/62547676/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) William Stephens, some rights reserved (CC BY)",
+   "obs": 39425600,
+   "place": "Badulla, Sri Lanka",
+   "date": "2020-02-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/503779739/{size}.jpg",
@@ -77,15 +77,14 @@
  "wiki": {
   "title": "Spotted dove",
   "url": "https://en.wikipedia.org/wiki/Spotted_dove",
-  "revision": 1371920444,
+  "revision": 1389761743,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The spotted dove or eastern spotted dove (Spilopelia chinensis) is a small and somewhat long-tailed pigeon that is a common resident breeding bird across its native range on the Indian subcontinent and in East and Southeast Asia. The species has been introduced to many parts of the world and feral populations have become established.",
-     "This species was formerly included in the genus Streptopelia with other turtle-doves, but studies suggest that they differ from typical members of that genus. This dove is long tailed buff brown with a white-spotted black collar patch on the back and sides of the neck. The tail tips are white and the wing coverts have light buff spots.",
-     "There are considerable plumage variations across populations within its wide range. The species is found in light forests and gardens as well as in urban areas. They fly from the ground with an explosive flutter and will sometimes glide down to a perch. It is also called the mountain dove, pearl-necked dove, lace-necked dove, and spotted turtle-dove."
+     "The spotted dove or eastern spotted dove (Spilopelia chinensis) is a small and long-tailed pigeon that is a common resident breeding bird across its native range on the Indian subcontinent and in East and Southeast Asia.",
+     "This dove is long tailed buff brown with a white-spotted black collar patch on the back and sides of the neck. The tail tips are white and the wing coverts have light buff spots. There are considerable plumage variations across populations within its wide range. The species is found in light forests and gardens as well as in urban areas."
     ]
    },
    {
@@ -100,8 +99,8 @@
     "h": "Subspecies",
     "level": 3,
     "paras": [
-     "Several subspecies have been proposed for the plumage and size variation seen in different geographic populations. The nominate form is from China (Canton), which is also the origin of the introduced population in Hawaii. Subspecies formosa from Taiwan has been considered as doubtful and indistinguishable from the nominate population. The population in India suratensis (type locality Surat) and ceylonensis from Sri Lanka have fine rufous or buff spots on the back. There is a size reduction trend with specimens from southern India being smaller, and ceylonensis may merely be a part of this cline. The lesser and median wing-coverts are also spotted at the tip in buff. This spotting is lacking on populations further north and east of India, such as tigrina, which also differ greatly in vocalizations from the Indian forms. The population from Hainan Island is placed in hainana. Others like vacillans (=chinensis) and forresti (= tigrina) and edwardi (from Chabua = suratensis) have been considered invalid. The subspecies S. c. suratensis and S. c. ceylonensis differ significantly from the other subspecies in both plumage and vocalization. This has led some ornithologists to treat S. c. suratensis as a separate species, the western spotted dove.",
-     "Five subspecies are recognised:"
+     "Several subspecies have been proposed for the plumage and size variation seen in different geographic populations. The nominate form is from China (Canton), which is also the origin of the introduced population in Hawaii. Subspecies formosa from Taiwan has been considered as doubtful and indistinguishable from the nominate population. The population in India suratensis (type locality Surat) and ceylonensis from Sri Lanka have fine rufous or buff spots on the back. There is a size reduction trend with specimens from southern India being smaller, and ceylonensis may merely be a part of this cline. The lesser and median wing-coverts are also spotted at the tip in buff. This spotting is lacking on populations further north and east of India, such as tigrina, which also differ greatly in vocalizations from the Indian forms. The population from Hainan Island is placed in hainana. Others like vacillans (=chinensis) and forresti (= tigrina) and edwardi (from Chabua = suratensis) have been considered invalid. The subspecies Spilopelia chinensis suratensis and Spilopelia chinensis ceylonensis differ significantly from the other subspecies in both plumage and vocalization. This has led some ornithologists to treat Spilopelia chinensis suratensis as a separate species, the western spotted dove.",
+     "Five subspecies are officially recognised:"
     ]
    },
    {
@@ -119,15 +118,14 @@
     "paras": [
      "The spotted dove in its native range in Asia is found across a range of habitats including woodland, scrub, farmland and habitation. In India it tends to be found in the moister regions, with the laughing dove (S. senegalensis) appearing more frequently in drier areas. These doves are mostly found on the ground where they forage for seeds and grain or on low vegetation.",
      "The species has become established in many areas outside its native range. These areas include Hawaii, southern California, Mauritius, Australia and New Zealand.",
-     "In Australia they were introduced into Melbourne in the 1860s and have since spread out, but there is insufficient evidence that they compete with native doves. They are now a common urban wildlife species found in streets, parks, gardens, agricultural areas, and tropical shrublands in diverse locations throughout eastern Australia and around the cities and major towns across southern Australia. The original populations appear to be S. c. chinensis and S. c. tigrina in varying proportions."
+     "In Australia, they were introduced into Melbourne in the 1860s and have since spread out, but there is insufficient evidence that they compete with native doves. They are now a common urban wildlife species found in streets, parks, gardens, agricultural areas, and tropical shrublands in diverse locations throughout eastern Australia and around the cities and major towns across southern Australia. The original populations appear to be S. c. chinensis and S. c. tigrina in varying proportions."
     ]
    },
    {
     "h": "Behaviour and ecology",
     "level": 2,
     "paras": [
-     "Spotted doves move around in pairs or small groups as they forage on the ground for grass seeds, grains, fallen fruits and seeds of other plants. They may however take insects occasionally and have been recorded feeding on winged termites. The flight is quick with regular beats and an occasional sharp flick of the wings. A display flight involves taking off at a steep angle with a loud clapping of the wing and then slowly gliding down with the tail spread out.",
-     "The breeding season is spread out in warm regions but tends to be in summer in the temperate ranges. In Hawaii, they breed all year round, as do all three other introduced species of doves. Males coo, bow and make aerial displays in courtship. In southern Australia, they breed mostly from September to January, and in the north in autumn. They nest mainly in low vegetation, building a flimsy cup of twigs in which two whitish eggs are laid. Nests are sometimes placed on the ground or on buildings and other structures. Both parents take part in building the nest, incubating and feeding the young. The eggs hatch after about 13 days and fledge after a fortnight. More than one brood may be raised.",
+     "Spotted doves move around in pairs or small groups as they forage on the ground for grass seeds, grains, fallen fruits and seeds of other plants. They may however take insects occasionally and have been recorded feeding on winged termites. The flight is quick with regular beats and an occasional sharp flick of the wings. A display flight involves taking off at a steep angle with a loud clapping of the wing and then slowly gliding down with the tail spread out. The breeding season is spread out in warm regions but tends to be in summer in the temperate ranges. In Hawaii, they breed year round, as do all three other introduced species of doves. Males coo, bow and make aerial displays in courtship. In southern Australia, they breed mostly from September to January, and in the north in autumn. They nest mainly in low vegetation, building a flimsy cup of twigs in which two whitish eggs are laid. Nests are sometimes placed on the ground or on buildings and other structures. Both parents take part in building the nest, incubating and feeding the young. The eggs hatch after about 13 days and the chicks fledge after a fortnight. More than one brood may be raised.",
      "The vocalizations of the spotted dove include cooing softly with a Krookruk-krukroo... kroo kroo kroo with the number of terminal kroos varying in the Indian population and absent in tigrina, chinensis and other populations to the east.",
      "The species has been extending its range in many parts of the world. Populations may sometimes rise and fall rapidly, within a span of about five years. In the Philippines, the species may be outcompeting the Streptopelia dusumieri. Their habit of flushing into the air when disturbed makes them a hazard on airfields, often colliding with aircraft and sometimes causing damage."
     ]

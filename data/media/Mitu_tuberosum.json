@@ -1,10 +1,10 @@
 {
  "sci": "Mitu tuberosum",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 73059,
   "name": "Mitu tuberosum",
-  "observations": 359,
+  "observations": 386,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Razor-billed_curassow",
   "common": "Razor-billed Curassow"
  },
@@ -26,20 +26,28 @@
    "date": "2026-06-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/90254518/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Simon, some rights reserved (CC BY-NC)",
-   "obs": 56628439,
-   "place": "Selva Andina, Pérou",
-   "date": "2003-07-25"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/210501459/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) earthquest_canada, some rights reserved (CC BY-NC)",
    "obs": 124206262,
    "place": "Tambopata, Peru",
    "date": "1999-04-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/693050486/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) sandiamant, some rights reserved (CC BY-NC)",
+   "obs": 378913051,
+   "place": "Alta Floresta, MT, BR",
+   "date": "2026-07-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/90254518/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Simon, some rights reserved (CC BY-NC)",
+   "obs": 56628439,
+   "place": "Selva Andina, Pérou",
+   "date": "2003-07-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/664706790/{size}.jpg",
@@ -58,14 +66,6 @@
    "date": "2019-09-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/693050486/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) sandiamant, some rights reserved (CC BY-NC)",
-   "obs": 378913051,
-   "place": "Alta Floresta, MT, BR",
-   "date": "2026-07-05"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/695207224/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Or Prepelizki, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Razor-billed curassow",
   "url": "https://en.wikipedia.org/wiki/Razor-billed_curassow",
-  "revision": 1222369694,
+  "revision": 1380717198,
   "sections": [
    {
     "h": null,
@@ -137,7 +137,7 @@
     "h": "Status",
     "level": 2,
     "paras": [
-     "The IUCN has assessed the razor-billed curassow as being of Least Concern. It has a very large range. However, its population has not been quantified and is believed to be declining, primarily because of heavy hunting pressure."
+     "The IUCN has assessed the razor-billed curassow as being of Near Threatened. It has a very large range. However, its population has not been quantified and is believed to be declining, primarily because of heavy hunting pressure."
     ]
    }
   ]

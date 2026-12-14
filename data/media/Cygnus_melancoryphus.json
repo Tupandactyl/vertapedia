@@ -1,21 +1,21 @@
 {
  "sci": "Cygnus melancoryphus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 72789,
   "name": "Cygnus melancoryphus",
-  "observations": 5820,
+  "observations": 6067,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Black-necked_swan",
   "common": "Black-necked Swan"
  },
  "photos": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/343001023/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/286013451/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) grinnin, some rights reserved (CC BY-NC)",
-   "obs": 195032722,
-   "place": "Santiago, Santiago Metropolitan Region, Chile",
-   "date": "2023-12-23"
+   "attribution": "(c) Felipe Espinosa C., some rights reserved (CC BY-NC)",
+   "obs": 165240354,
+   "place": "Chiloé, CL-LL, CL",
+   "date": "2022-12-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170866347/{size}.jpeg",
@@ -24,14 +24,6 @@
    "obs": 102241492,
    "place": "Península de Hualpen",
    "date": "2021-03-09"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/286013451/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Felipe Espinosa C., some rights reserved (CC BY-NC)",
-   "obs": 165240354,
-   "place": "Chiloé, CL-LL, CL",
-   "date": "2022-12-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/596673833/{size}.jpg",
@@ -50,20 +42,28 @@
    "date": "2019-12-11"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446771554/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Donna Pomeroy, some rights reserved (CC BY-NC)",
+   "obs": 249878370,
+   "place": "Puerto Madero, Buenos Aires, Argentina",
+   "date": "2024-10-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/473142970/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Germán Ortiz, some rights reserved (CC BY-NC)",
+   "obs": 263377810,
+   "place": "Cardenal Caro, O'Higgins, Chile",
+   "date": "2018-05-21"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/384196187/{size}.jpeg",
    "license": "cc0",
    "attribution": "no rights reserved",
    "obs": 217191376,
    "place": "Gral Guido, Provincia de Buenos Aires, Argentina",
    "date": "2024-05-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/126590680/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Guille Ivan Spajic, some rights reserved (CC BY-NC)",
-   "obs": 77406166,
-   "place": "Lago Regatas, CABA, Argentina",
-   "date": "2021-05-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109586850/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Black-necked swan",
   "url": "https://en.wikipedia.org/wiki/Black-necked_swan",
-  "revision": 1377810563,
+  "revision": 1383337944,
   "sections": [
    {
     "h": null,

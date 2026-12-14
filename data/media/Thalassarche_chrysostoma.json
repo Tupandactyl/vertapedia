@@ -1,10 +1,10 @@
 {
  "sci": "Thalassarche chrysostoma",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4090,
   "name": "Thalassarche chrysostoma",
-  "observations": 628,
+  "observations": 714,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Grey-headed_albatross",
   "common": "Gray-headed Albatross"
  },
@@ -58,26 +58,26 @@
    "date": "1976-02-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/218263224/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Luke Verburgt, some rights reserved (CC BY-NC)",
-   "obs": 128496630,
-   "place": "Marion Island",
-   "date": "2015-04-25"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55699812/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Adrien Mauss, some rights reserved (CC BY-NC)",
    "obs": 35329358,
    "place": "Canon des Sourcils Noirs, Terres australes et antarctiques françaises",
    "date": "2013-10-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/218263224/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Luke Verburgt, some rights reserved (CC BY-NC)",
+   "obs": 128496630,
+   "place": "Marion Island",
+   "date": "2015-04-25"
   }
  ],
  "wiki": {
   "title": "Grey-headed albatross",
   "url": "https://en.wikipedia.org/wiki/Grey-headed_albatross",
-  "revision": 1379047691,
+  "revision": 1379696629,
   "sections": [
    {
     "h": null,

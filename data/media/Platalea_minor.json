@@ -1,10 +1,10 @@
 {
  "sci": "Platalea minor",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 3729,
   "name": "Platalea minor",
-  "observations": 5596,
+  "observations": 6003,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black-faced_spoonbill",
   "common": "Black-faced Spoonbill"
  },
@@ -42,6 +42,14 @@
    "date": "2025-10-26"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764921853/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Chung(鍾) Chih-Chun (志俊), some rights reserved (CC BY-NC)",
+   "obs": 415410540,
+   "place": "Taiwan, TW",
+   "date": "2026-11-15"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254447655/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) andriy, some rights reserved (CC BY-NC)",
@@ -64,26 +72,18 @@
    "obs": 65393347,
    "place": null,
    "date": "2020-11-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/125254843/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jonghwan Choi, some rights reserved (CC BY-NC)",
-   "obs": 76580287,
-   "place": "Incheon, KR",
-   "date": "2021-05-02"
   }
  ],
  "wiki": {
   "title": "Black-faced spoonbill",
   "url": "https://en.wikipedia.org/wiki/Black-faced_spoonbill",
-  "revision": 1372739323,
+  "revision": 1380458485,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The black-faced spoonbill (Platalea minor) is a species of wading bird in the ibis and spoonbill family Threskiornithidae, found in eastern Asia. This species has the most restricted distribution of the six spoonbill species, and is the only one regarded as endangered. Spoonbills are large water birds with dorso-ventrally flattened, spatulate bills; they use a tactile method of feeding, wading in the water and sweeping their beaks from side-to-side to detect prey.",
+     "The black-faced spoonbill (Platalea minor) is a species of wading bird in the ibis and spoonbill family Threskiornithidae, found in eastern Asia. This species has the most restricted distribution of the six spoonbill species, and is the only one regarded as vulnerable. Spoonbills are large water birds with dorso-ventrally flattened, spatulate bills; they use a tactile method of feeding, wading in the water and sweeping their beaks from side-to-side to detect prey.",
      "Confined to the coastal areas of eastern Asia, it seems that it was once common throughout its area of distribution. It currently breeds mostly on a few small rocky islands off the west coast of North Korea and South Korea, with four wintering sites at Macau, Hong Kong, Taiwan and Vietnam, as well as other places where they have been observed in migration. Wintering also occurs in Jeju, South Korea, Kyushu and Okinawa, Japan, and the Red River delta in Vietnam. More recently, sightings were noted in Thailand, the Philippines, and at additional sites in China.",
      "Black-faced spoonbill was internationally classified as an endangered species by the IUCN in 2000. Nearly driven to global extinction in the 1980s, conservation efforts amongst various Asian countries in recent years has helped in bringing its population back onto a steadily increasing trend.",
      "The population in the 2012 census was recorded at 2,693 birds, with an estimation of 1,600 mature birds. Breeding colonies occur between March and August, on small islands.",

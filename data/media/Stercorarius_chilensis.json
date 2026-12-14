@@ -1,10 +1,10 @@
 {
  "sci": "Stercorarius chilensis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 144294,
   "name": "Stercorarius chilensis",
-  "observations": 1347,
+  "observations": 1465,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Chilean_skua",
   "common": "Chilean Skua"
  },
@@ -26,6 +26,14 @@
    "date": "2024-06-28"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/746762447/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nadine Wright, some rights reserved (CC BY-NC)",
+   "obs": 406454122,
+   "place": "NH, US",
+   "date": "2026-09-08"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/390850706/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) twity11_gabrielarossi, some rights reserved (CC BY-NC)",
@@ -42,14 +50,6 @@
    "date": "2023-10-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/400395067/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Mauricio Silvera, some rights reserved (CC BY-NC)",
-   "obs": 225808265,
-   "place": "Río de la Plata, Montevideo, Montevideo, UY",
-   "date": "2024-06-28"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/308553909/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Francisco Riquelme Tapia, some rights reserved (CC BY-NC)",
@@ -58,26 +58,26 @@
    "date": "2023-07-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/313594381/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) David F. Belmonte, some rights reserved (CC BY)",
-   "obs": 180066138,
-   "place": "Pelágico Pucusana, Lima, Perú",
-   "date": "2023-08-12"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/400395067/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Mauricio Silvera, some rights reserved (CC BY-NC)",
+   "obs": 225808265,
+   "place": "Río de la Plata, Montevideo, Montevideo, UY",
+   "date": "2024-06-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/305223620/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/752259104/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Adrian Antunez, some rights reserved (CC BY-NC)",
-   "obs": 175623199,
-   "place": "n.a339, UY-MA, UY",
-   "date": "2023-07-26"
+   "attribution": "(c) Benny Cottele, some rights reserved (CC BY-NC)",
+   "obs": 409164112,
+   "place": "Ushuaia, AR-TF, AR",
+   "date": "2019-11-23"
   }
  ],
  "wiki": {
   "title": "Chilean skua",
   "url": "https://en.wikipedia.org/wiki/Chilean_skua",
-  "revision": 1375623495,
+  "revision": 1385949238,
   "sections": [
    {
     "h": null,
@@ -92,7 +92,7 @@
     "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "The Chilean skua is part of Charadriiformes, a large order of seabirds that includes gulls, terns, jaegers, skuas, and auks. It is a member of the small Stercorariidae family, which comprises terns and skuas. There is some disagreement regarding the genus-level classification of this species. It was previously classified into Catharacta along with the Falkland skua and the south polar skua, but all skuas have now been merged into the larger Stercorarius genus.",
+     "The Chilean skua is part of Charadriiformes, a large order of seabirds that includes gulls, terns, jaegers, skuas, and auks. It is a member of the small Stercorariidae family, which comprises jaegers and skuas. There is some disagreement regarding the genus-level classification of this species. It was previously classified into Catharacta along with the Falkland skua and the south polar skua, but all skuas have now been merged into the larger Stercorarius genus.",
      "There are some reports of hybridization between the Chilean and Falkland skuas where their breeding ranges overlap."
     ]
    },

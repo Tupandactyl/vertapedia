@@ -1,10 +1,10 @@
 {
  "sci": "Strix virgata",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 72674,
   "name": "Strix virgata",
-  "observations": 3150,
+  "observations": 3257,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Mottled_owl",
   "common": "Mottled Owl"
  },
@@ -26,6 +26,14 @@
    "date": "2024-01-27"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/685096339/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 374795967,
+   "place": "Starr County, TX, USA",
+   "date": "2026-06-20"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/267726268/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) El Chivizcoyo, some rights reserved (CC BY-NC)",
@@ -34,9 +42,17 @@
    "date": "2023-04-12"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/602633599/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Andrew Core, some rights reserved (CC BY-NC)",
+   "obs": 332108187,
+   "place": "Rancho Santa Barbara, Álamos, Sonora, Mexico",
+   "date": "2025-12-19"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/282274607/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sinaloa Silvestre, some rights reserved (CC BY-NC)",
    "obs": 163219073,
    "place": "82630 El Palmito, Sin., México",
    "date": "2006-03-01"
@@ -50,34 +66,18 @@
    "date": "2026-08-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/602633599/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Andrew Core, some rights reserved (CC BY-NC)",
-   "obs": 332108187,
-   "place": "Rancho Santa Barbara, Álamos, Sonora, Mexico",
-   "date": "2025-12-19"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344520026/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Juan Cruzado Cortés, some rights reserved (CC BY)",
    "obs": 195783106,
    "place": "Calakmul, Camp., México",
    "date": "2023-04-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/294608685/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Yuerou Tang, some rights reserved (CC BY-NC)",
-   "obs": 169902807,
-   "place": "Mache-chindul Ecological Reserve, Muisne, Esmeraldas, EC",
-   "date": "2023-06-09"
   }
  ],
  "wiki": {
   "title": "Mottled owl",
   "url": "https://en.wikipedia.org/wiki/Mottled_owl",
-  "revision": 1315116739,
+  "revision": 1379674001,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Eudyptes sclateri",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 3828,
   "name": "Eudyptes sclateri",
-  "observations": 115,
+  "observations": 147,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Erect-crested_penguin",
   "common": "Erect-crested Penguin"
  },
@@ -26,6 +26,14 @@
    "date": "2021-03-15"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601580848/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Oscar Thomas, some rights reserved (CC BY-NC)",
+   "obs": 331598375,
+   "place": "Bounty Islands",
+   "date": "2025-12-17"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470445059/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) William Harland, some rights reserved (CC BY)",
@@ -42,12 +50,12 @@
    "date": "2008-03-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601580848/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Oscar Thomas, some rights reserved (CC BY-NC)",
-   "obs": 331598375,
-   "place": "Bounty Islands",
-   "date": "2025-12-17"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1199915/{size}.",
+   "license": "cc-by-sa",
+   "attribution": "(c) Colin Meurk, some rights reserved (CC BY-SA)",
+   "obs": 941207,
+   "place": "Campbell Island",
+   "date": "1971-02-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/44649267/{size}.jpg",
@@ -56,14 +64,6 @@
    "obs": 28634511,
    "place": "Christchurch including Banks Peninsula, Canterbury, New Zealand",
    "date": "2018-02-17"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250517579/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Dave Houston, some rights reserved (CC BY-NC)",
-   "obs": 145800064,
-   "place": "Moutere Mahue / Antipodes Island Marine Reserve, NZ",
-   "date": "2022-11-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64479031/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Erect-crested penguin",
   "url": "https://en.wikipedia.org/wiki/Erect-crested_penguin",
-  "revision": 1313739886,
+  "revision": 1385872655,
   "sections": [
    {
     "h": null,
@@ -101,7 +101,7 @@
     "level": 2,
     "paras": [
      "Erect-crested penguins breed on the Bounty and Antipodes Islands. Previous records of small breeding populations have also been reported from Campbell Island and the Auckland Islands; in the 1940s a breeding pair was documented on the Otago Peninsula on the New Zealand mainland. The species spends extended times at sea during the pre-moult period (February–March) as well as over the winter months (March–August). Individuals have been found as far away as the Falkland Islands and it is also a vagrant to Argentina, Antarctica and Australia.",
-     "Erect-crested penguins nest in large colonies on rocky terrain. On the Antipodes Islands, the penguins breed in mono-specific colonies or sometimes sympatrically with Southern Rockhopper penguins. On the Bounty Islands, Erect-crested penguins breed in large mixed colonies with Salvin's albatross. Erect-crested penguins breed in two-egg clutches from the months between September and late January. The first egg to be laid is typically 25% to 70% smaller than the second egg. The extreme difference in egg sizes has demonstrated asynchronous incubation habits, with the larger egg being granted more accommodation and priority than the smaller egg."
+     "Erect-crested penguins nest in large colonies on rocky terrain. On the Antipodes Islands, the penguins breed in mono-specific colonies or sometimes sympatrically with Southern rockhopper penguins. On the Bounty Islands, erect-crested penguins breed in large mixed colonies with Salvin's albatross. Erect-crested penguins breed in two-egg clutches from the months between September and late January. The first egg to be laid is typically 25–70% smaller than the second egg. The extreme difference in egg sizes has demonstrated asynchronous incubation habits, with the larger egg being granted more accommodation and priority than the smaller egg."
     ]
    },
    {

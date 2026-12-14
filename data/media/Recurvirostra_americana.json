@@ -1,10 +1,10 @@
 {
  "sci": "Recurvirostra americana",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4885,
   "name": "Recurvirostra americana",
-  "observations": 43456,
+  "observations": 44923,
   "wikipedia_url": "http://en.wikipedia.org/wiki/American_avocet",
   "common": "American Avocet"
  },
@@ -24,6 +24,14 @@
    "obs": 20400337,
    "place": "Wellington Lake wetland area under W 30th St S, Wellington, KS, USA",
    "date": "2018-05-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/750734463/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) nancylightfoot, some rights reserved (CC BY-NC)",
+   "obs": 408410337,
+   "place": "Monroe County, IN, USA",
+   "date": "2026-10-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244788048/{size}.jpg",
@@ -64,20 +72,12 @@
    "obs": 155645373,
    "place": "La Paz, B.C.S., México",
    "date": "2023-03-31"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/207444132/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Diane Etchison, some rights reserved (CC BY-NC)",
-   "obs": 122521050,
-   "place": "San Joaquin Marsh, Irvine, CA 92612, USA",
-   "date": "2022-06-11"
   }
  ],
  "wiki": {
   "title": "American avocet",
   "url": "https://en.wikipedia.org/wiki/American_avocet",
-  "revision": 1352213109,
+  "revision": 1391445794,
   "sections": [
    {
     "h": null,

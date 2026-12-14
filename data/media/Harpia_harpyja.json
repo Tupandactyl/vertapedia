@@ -1,10 +1,10 @@
 {
  "sci": "Harpia harpyja",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 5321,
   "name": "Harpia harpyja",
-  "observations": 1659,
+  "observations": 1773,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Harpy_eagle",
   "common": "Harpy Eagle"
  },
@@ -50,6 +50,14 @@
    "date": "2015-01-07"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/621576200/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) petitcaiman, some rights reserved (CC BY-NC)",
+   "obs": 341440575,
+   "place": "Kourou, GF-CY, GF",
+   "date": "2026-03-05"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/488788800/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Mike “Champ” Krzychylkiewicz, some rights reserved (CC BY-NC)",
@@ -64,42 +72,34 @@
    "obs": 199550778,
    "place": "Alta Floresta, BR-MT, BR",
    "date": "2009-03-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29109710/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Silvano LG, some rights reserved (CC BY-NC)",
-   "obs": 18985623,
-   "place": "Chiapas, MX",
-   "date": "2016-09-19"
   }
  ],
  "wiki": {
   "title": "Harpy eagle",
   "url": "https://en.wikipedia.org/wiki/Harpy_eagle",
-  "revision": 1372475120,
+  "revision": 1388386436,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The harpy eagle (Harpia harpyja) is a large neotropical species of eagle. It is also called the American harpy eagle to distinguish it from the Papuan eagle, which is sometimes known as the New Guinea harpy eagle or Papuan harpy eagle. It is the largest bird of prey throughout its range, and among the largest extant species of eagles in the world. It usually inhabits tropical lowland rainforests in the upper (emergent) canopy layer. Destruction of its natural habitat has caused it to vanish from many parts of its former range, and it is nearly extirpated from much of Central America. It is the only member of the genus Harpia, which, together with Harpyopsis, Macheiramphus and Morphnus, forms the subfamily Harpiinae."
+     "The harpy eagle (Harpia harpyja) is a large neotropical species of eagle. It is also called the American harpy eagle to distinguish it from the Papuan eagle, which is sometimes known as the New Guinea harpy eagle or Papuan harpy eagle. It is the largest bird of prey throughout its range, and among the largest extant species of eagles in the world. It usually inhabits tropical lowland rainforests in the upper (emergent) canopy layer. Destruction of its natural habitat has caused it to vanish from many parts of its former range, and it is nearly extirpated from much of Central America. It is the only member of the genus Harpia,  and it is combined with Harpyopsis, Macheiramphus, and Morphnus to form the subfamily Harpiinae."
     ]
    },
    {
     "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "The harpy eagle was first described by Carl Linnaeus in his landmark 1758 10th edition of Systema Naturae as Vultur harpyja, after the mythological beast harpy. It is now the only species placed in the genus Harpia that was introduced in 1816 by the French ornithologist Louis Pierre Vieillot. The harpy eagle is most closely related to the crested eagle (Morphnus guianensis), the Papuan eagle (Harpyopsis novaeguineae) and the bat hawk (Macheiramphus alcinus), the four composing the subfamily Harpiinae within the large family Accipitridae. Previously thought to be closely related, the Philippine eagle has been shown by DNA analysis to belong elsewhere in the raptor family, as it is related to the Circaetinae.",
-     "The specific name harpyja and the word \"harpy\" in the common name both come from Ancient Greek harpyia (ἅρπυια). They refer to the harpies of Ancient Greek mythology. These were wind spirits who flew the dead to Hades or Tartarus, purported to have the lower body and talons of a raptor and the head of a woman, standing anywhere from the height of a tall child to as high as a grown man; some depictions have the creatures possessing an eagle-like body with the exposed breasts of an elderly female human, a giant wingspan and the head of a grotesque, sharp-toothed, mutant eagle—something more akin to a goblin with wings."
+     "The harpy eagle was first described by Carl Linnaeus in his landmark 1758 10th edition of Systema Naturae as Vultur harpyja, after the mythological beast harpy. It is now the only species placed in the genus Harpia that was introduced in 1816 by French ornithologist Louis Pierre Vieillot. The harpy eagle is most closely related to the crested eagle (Morphnus guianensis), the Papuan eagle (Harpyopsis novaeguineae) and the bat hawk (Macheiramphus alcinus), the four composing the subfamily Harpiinae within the large family Accipitridae. Previously thought to be closely related, the Philippine eagle has been shown by DNA analysis to belong elsewhere in the raptor family, as it is related to the Circaetinae.",
+     "The specific name harpyja and the word \"harpy\" in the common name both come from Ancient Greek harpyia (ἅρπυια). They refer to the harpies of Ancient Greek mythology. These were wind spirits who flew the dead to Hades or Tartarus, purported to have the lower body and talons of a raptor and the head of a woman, standing from the height of a tall child to as high as a grown man; some depictions have the creatures possessing an eagle-like body with the exposed breasts of an elderly female human, a giant wingspan, and the head of a grotesque, sharp-toothed, mutant eagle—something more akin to a goblin with wings."
     ]
    },
    {
     "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "Relatively rare and elusive throughout its range, the harpy eagle is found from southern Mexico (incl. Chiapas, Oaxaca and the Yucatán states) and south through Central America, into South America to as far south as Argentina. They can still be seen by tourists and locals in Costa Rica and Panama. As their preferred habitat is rainforest, they nest and hunt predominantly in the emergent layer. The eagle is most common in Brazil, where it is found across the entire country. With the exception of some areas of the aforementioned Panama and Costa Rica, the species is nearly extinct in Central America, likely due to the logging industry's decimation of much of the Meso-American rainforests. Their habitat is expected to decline further due to climate change.",
-     "The harpy eagle prefers  tropical, lowland rainforests and may also choose to nest within such areas from the canopy to the emergent vegetation. They typically occur below an elevation of 900 m (3,000 ft), but have been recorded at elevations up to 2,000 m (6,560 ft). Within the forests, they hunt in the canopy or, rarely, on the ground, and perch on emergent trees to scout for prey. They do not generally occur in disturbed areas, avoiding humans whenever possible, but regularly visit semi-open forest and pasture mosaic, in hunting forays.  Harpies, however, can be found flying over forest borders in a variety of habitats, such as cerrados, caatingas, buriti palm stands, cultivated fields, and cities. They have recently been found in areas where high-grade forestry is practiced."
+     "Relatively rare and elusive throughout its range, the harpy eagle is found from southern Mexico (including Chiapas, Oaxaca, and the Yucatán states) and south through Central America, into South America to as far south as Argentina. They can still be seen by tourists and locals in Costa Rica and Panama. As their preferred habitat is rainforest, they nest and hunt predominantly in the emergent layer. The eagle is most common in Brazil, where it is found across the entire country. With the exception of some areas of the aforementioned Panama and Costa Rica, the species is nearly extinct in Central America, likely due to the logging industry's decimation of much of the Meso-American rainforests. Their habitat supposedly is expected to decline further due to climate change.",
+     "The harpy eagle prefers  tropical, lowland rainforests and may also choose to nest within such areas from the canopy to the emergent vegetation. They typically occur below an elevation of 900 m (3,000 ft), but have been recorded at elevations up to 2,000 m (6,560 ft). Within the forests, they hunt in the canopy or rarely on the ground, and perch on emergent trees to scout for prey. They do not generally occur in disturbed areas, avoiding humans whenever possible, but regularly visit semiopen forest and pasture mosaic, in hunting forays.  Harpies, though, can be found flying over forest borders in a variety of habitats, such as cerrados, caatingas, buriti palm stands, cultivated fields, and cities. They have recently been found in areas where high-grade forestry is practiced."
     ]
    },
    {

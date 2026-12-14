@@ -1,14 +1,22 @@
 {
  "sci": "Penelope jacquacu",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 2073,
   "name": "Penelope jacquacu",
-  "observations": 1550,
+  "observations": 1621,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Spix's_guan",
   "common": "Spix's Guan"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/485187342/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Simone Littledale, some rights reserved (CC BY)",
+   "obs": 269822923,
+   "place": "Leticia, Amazonas, Colombia",
+   "date": "2013-10-23"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172071661/{size}.jpeg",
    "license": "cc-by",
@@ -34,34 +42,42 @@
    "date": "2025-07-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246418603/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/753926688/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) David Torres, some rights reserved (CC BY-NC)",
-   "obs": 143662645,
-   "place": "Cononaco, Ecuador",
-   "date": "2022-11-21"
+   "attribution": "(c) Don Marsille, some rights reserved (CC BY-NC)",
+   "obs": 409984467,
+   "place": "Las Cruces 08145, Peru",
+   "date": "2026-09-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247754653/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/441007108/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Moira Wiedebusch, some rights reserved (CC BY-NC)",
-   "obs": 144363850,
-   "place": "Putumayo, Ecuador",
-   "date": "2022-04-17"
+   "attribution": "(c) Núcleo Palmero Aceites Morichal S.A.S., some rights reserved (CC BY-NC)",
+   "obs": 246976194,
+   "place": "San Carlos de Guaroa, Meta, Colombia",
+   "date": "2024-10-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/424601695/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/261850610/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Jessica Wu, some rights reserved (CC BY-NC)",
-   "obs": 238492243,
-   "place": "Orito, Orito, Departamemnto del Putumayo, CO",
-   "date": "2022-08-25"
+   "attribution": "(c) Bob McDougall, some rights reserved (CC BY-NC)",
+   "obs": 151735647,
+   "place": "Shushufindi, Parque Nacional Yasuní, Sucumbios, Ecuador",
+   "date": "2023-03-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/430029145/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 241299279,
+   "place": "Sacha Lodge-general, Shushufindi, Ecuador",
+   "date": "2004-06-20"
   }
  ],
  "wiki": {
   "title": "Spix's guan",
   "url": "https://en.wikipedia.org/wiki/Spix%27s_guan",
-  "revision": 1339390448,
+  "revision": 1380735513,
   "sections": [
    {
     "h": null,

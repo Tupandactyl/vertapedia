@@ -1,14 +1,22 @@
 {
  "sci": "Harpactes erythrocephalus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 20812,
   "name": "Harpactes erythrocephalus",
-  "observations": 1189,
+  "observations": 1240,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Red-headed_trogon",
   "common": "Red-headed Trogon"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/700699744/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) dhfischer, some rights reserved (CC BY)",
+   "obs": 382869411,
+   "place": "MCM Nature Discovery Villa (Stephen's Place), Fraser's Hill, Malaysia",
+   "date": "2026-06-12"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/289616169/{size}.jpg",
    "license": "cc-by-nc",
@@ -34,14 +42,6 @@
    "date": "2025-03-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/399274105/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Md. Imrul Kayes, some rights reserved (CC BY-NC)",
-   "obs": 225216828,
-   "place": "Paurashava, Bangladesh",
-   "date": "2022-09-28"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/700709983/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) dhfischer, some rights reserved (CC BY)",
@@ -50,12 +50,20 @@
    "date": "2026-05-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/700699744/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) dhfischer, some rights reserved (CC BY)",
-   "obs": 382869411,
-   "place": "MCM Nature Discovery Villa (Stephen's Place), Fraser's Hill, Malaysia",
-   "date": "2026-06-12"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/399274105/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Md. Imrul Kayes, some rights reserved (CC BY-NC)",
+   "obs": 225216828,
+   "place": "Paurashava, Bangladesh",
+   "date": "2022-09-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/652781359/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) patrizia_li, some rights reserved (CC BY-NC)",
+   "obs": 357874742,
+   "place": "Guangdong, CN",
+   "date": "2026-05-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/477523220/{size}.jpg",
@@ -64,14 +72,6 @@
    "obs": 265813414,
    "place": "Ganzhou, CN-JX, CN",
    "date": "2025-03-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/228651960/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Darren Creighton, some rights reserved (CC BY-NC)",
-   "obs": 134169082,
-   "place": "Bukit Fraser, 49000 Bukit Fraser, Pahang, Malaysia",
-   "date": "2022-09-08"
   }
  ],
  "wiki": {
