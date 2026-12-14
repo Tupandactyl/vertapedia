@@ -1,16 +1,33 @@
 {
  "sci": "Gloydius hazarensis",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1712665,
   "name": "Gloydius hazarensis",
-  "observations": 0,
+  "observations": 1,
   "wikipedia_url": null,
   "common": "Hazara Pitviper"
  },
- "photos": [],
+ "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/755312540/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Mudassar Basri, some rights reserved (CC BY-NC)",
+   "obs": 410658941,
+   "place": "Jhelum Valley, Pakistan",
+   "date": "2026-07-12"
+  }
+ ],
  "wiki": null,
- "curated": [],
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/755312540/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Mudassar Basri, some rights reserved (CC BY-NC), uploaded by Mudassar Basri",
+   "photo": 755312540,
+   "pos": 0
+  }
+ ],
  "commons": [],
  "commons_checked": "2026-11-16"
 }

@@ -1,10 +1,10 @@
 {
  "sci": "Pituophis melanoleucus",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 29034,
   "name": "Pituophis melanoleucus",
-  "observations": 1143,
+  "observations": 1173,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Pituophis_melanoleucus",
   "common": "Pine Snake"
  },
@@ -34,12 +34,28 @@
    "date": "2017-07-17"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/365515152/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jacob Jones, some rights reserved (CC BY-NC)",
+   "obs": 206688661,
+   "place": "Florida, US",
+   "date": "2024-04-11"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66083711/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Alpha Wolf, some rights reserved (CC BY)",
    "obs": 41655805,
    "place": "North Carolina, US",
    "date": "2004-05-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/25254846/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) bobbyfingers, some rights reserved (CC BY-NC)",
+   "obs": 16736201,
+   "place": "New Jersey, US",
+   "date": "2004-08-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/227519722/{size}.jpeg",
@@ -56,28 +72,12 @@
    "obs": 251433269,
    "place": "Florida, US",
    "date": "2024-11-09"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/365515152/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jacob Jones, some rights reserved (CC BY-NC)",
-   "obs": 206688661,
-   "place": "Florida, US",
-   "date": "2024-04-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/360529724/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) R Snyder, some rights reserved (CC BY-NC-SA)",
-   "obs": 204008357,
-   "place": "Florida, US",
-   "date": "2024-03-23"
   }
  ],
  "wiki": {
   "title": "Pituophis melanoleucus",
   "url": "https://en.wikipedia.org/wiki/Pituophis_melanoleucus",
-  "revision": 1379777046,
+  "revision": 1388417811,
   "sections": [
    {
     "h": null,
@@ -132,7 +132,7 @@
     "h": "Reproduction",
     "level": 3,
     "paras": [
-     "After mating has taken place in spring, clutches of three to 24 eggs are laid in June–August. The snakes excavate nests themselves in sandy burrows or under large rocks or logs and hatch after 64–79 days of incubation. They are generally known to have no problem nesting near urbanization. The optimal temperature for incubation is 26-28 °C, with adverse effects, such as morphological abnormalities, occurring outside of this optimal range. They are known to build communal nests, with several females laying eggs in the same spot. Tend to make nests in clearings with minimal tree cover to eliminate digging obstacles.in sandy burrows or under large rocks or logs and hatch after 64–79 days of incubation.The eggs are adherent and quite large, up to 66 mm (2.6 in) long by 45 mm (1.8 in) wide. Hatchlings measure 33–45 cm (13–18 in). Eggs laid on wetter substrate tended to produce larger hatchlings than those laid on dryer substrate."
+     "After mating has taken place in spring, clutches of three to 24 eggs are laid in June–August. The snakes excavate nests themselves in sandy burrows or under large rocks or logs and hatch after 64–79 days of incubation. They are generally known to have no problem nesting near urbanization. The optimal temperature for incubation is 26–28 °C (79–82 °F), with adverse effects, such as morphological abnormalities, occurring outside of this optimal range. They are known to build communal nests, with several females laying eggs in the same spot. Tend to make nests in clearings with minimal tree cover to eliminate digging obstacles.in sandy burrows or under large rocks or logs and hatch after 64–79 days of incubation.The eggs are adherent and quite large, up to 66 mm (2.6 in) long by 45 mm (1.8 in) wide. Hatchlings measure 33–45 cm (13–18 in). Eggs laid on wetter substrate tended to produce larger hatchlings than those laid on dryer substrate."
     ]
    },
    {

@@ -1,10 +1,10 @@
 {
  "sci": "Opisthotropis latouchii",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 29187,
   "name": "Opisthotropis latouchii",
-  "observations": 159,
+  "observations": 169,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Opisthotropis_latouchii",
   "common": "Sichuan Mountain Keelback"
  },
@@ -18,28 +18,12 @@
    "date": "2021-07-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/708350293/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) 袁瀚翔, some rights reserved (CC BY-NC)",
-   "obs": 386850184,
-   "place": "山深线, 黄山市, 安徽省, CN",
-   "date": "2026-07-31"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/131205596/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) ong-siau-kun, some rights reserved (CC BY-NC)",
    "obs": 80071853,
    "place": "Laibin, CN-GX, CN",
    "date": "2021-05-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/421178987/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) guanchayuan, some rights reserved (CC BY-NC)",
-   "obs": 236720270,
-   "place": "江西省上饶市婺源县大鄣山乡婺源旺美楼农庄婺源灵岩春客栈",
-   "date": "2024-08-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/359940774/{size}.jpg",
@@ -58,20 +42,36 @@
    "date": "2026-07-18"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/421178987/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) guanchayuan, some rights reserved (CC BY-NC)",
+   "obs": 236720270,
+   "place": "江西省上饶市婺源县大鄣山乡婺源旺美楼农庄婺源灵岩春客栈",
+   "date": "2024-08-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/708937725/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) 徐浩天, some rights reserved (CC BY-NC)",
+   "obs": 387164212,
+   "place": "Huzhou, CN-ZJ, CN",
+   "date": "2026-08-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/535664849/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) 悲傷詩情畫意^, some rights reserved (CC BY-NC)",
+   "obs": 297437190,
+   "place": "白云山原始森林公园, 广州市, 广东省, CN",
+   "date": "2025-07-12"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/725857615/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) lemonxs, some rights reserved (CC BY-NC)",
    "obs": 395843612,
    "place": "Huzhou, Zhejiang, CN",
    "date": "2025-08-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/440296860/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) tianji12138, some rights reserved (CC BY-NC)",
-   "obs": 246613677,
-   "place": "中国广东省惠州市龙门县",
-   "date": "2024-04-04"
   }
  ],
  "wiki": {
@@ -130,5 +130,27 @@
    }
   ]
  },
- "curated": []
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/359940774/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Yan, some rights reserved (CC BY-NC), uploaded by Yan",
+   "photo": 359940774,
+   "pos": 3
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/293979685/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) 龙栩川, some rights reserved (CC BY-NC), uploaded by 龙栩川",
+   "photo": 293979685,
+   "pos": 5
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/683843003/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) 刘昭宇, some rights reserved (CC BY-NC), uploaded by 刘昭宇",
+   "photo": 683843003,
+   "pos": 6
+  }
+ ]
 }

@@ -1,10 +1,10 @@
 {
  "sci": "Telescopus fallax",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 64078,
   "name": "Telescopus fallax",
-  "observations": 1105,
+  "observations": 1127,
   "wikipedia_url": "http://en.wikipedia.org/wiki/European_cat_snake",
   "common": "Cat Snake"
  },
@@ -26,12 +26,28 @@
    "date": "2019-12-21"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/38605840/{size}.jpeg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Roberto Sindaco, some rights reserved (CC BY-NC-SA)",
+   "obs": 24955358,
+   "place": "Trieste",
+   "date": "2007-08-11"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/143864817/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Leonid A. Neymark, some rights reserved (CC BY-NC)",
    "obs": 87275844,
    "place": "Магарамкентский р-н, Респ. Дагестан, Россия",
    "date": "2021-05-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/493821474/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Thomas de Fraipont, some rights reserved (CC BY-NC)",
+   "obs": 274726784,
+   "place": "Azerbaijan, AZ",
+   "date": "2025-04-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/559082532/{size}.jpg",
@@ -56,22 +72,6 @@
    "obs": 145825379,
    "place": "Pafos, Kypr",
    "date": "2017-03-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/160285036/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Fabian A. Boetzl, some rights reserved (CC BY-NC)",
-   "obs": 96476916,
-   "place": "2820 Melnik, Bulgarien",
-   "date": "2021-09-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/38605840/{size}.jpeg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Roberto Sindaco, some rights reserved (CC BY-NC-SA)",
-   "obs": 24955358,
-   "place": "Trieste",
-   "date": "2007-08-11"
   }
  ],
  "wiki": {

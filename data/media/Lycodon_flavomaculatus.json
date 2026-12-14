@@ -1,10 +1,10 @@
 {
  "sci": "Lycodon flavomaculatus",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 29566,
   "name": "Lycodon flavomaculatus",
-  "observations": 7,
+  "observations": 9,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Lycodon_flavomaculatus",
   "common": "Yellow-spotted Wolf Snake"
  },
@@ -24,6 +24,14 @@
    "obs": 232646162,
    "place": "FRRJ+Q44, Maharashtra, India",
    "date": "2024-07-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/752736390/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) rajpise, some rights reserved (CC BY-NC)",
+   "obs": 409395412,
+   "place": "Pune, Maharashtra, India",
+   "date": "2026-08-25"
   }
  ],
  "wiki": {
@@ -66,24 +74,5 @@
    "photo": 1342973,
    "pos": 1
   }
- ],
- "commons": [
-  {
-   "src": "commons",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Yellow_spotted_wolf_snake_Lycodon_flavomaculatus_by_Ashahar_Khan_Amravati.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Yellow_spotted_wolf_snake_Lycodon_flavomaculatus_by_Ashahar_Khan_Amravati.jpg",
-   "license": "CC BY-SA 4.0",
-   "artist": "Ashahar alias Krishna Khan",
-   "title": "Yellow spotted wolf snake Lycodon flavomaculatus by Ashahar Khan Amravati.jpg"
-  },
-  {
-   "src": "commons",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Yellow_spotted_wolf_snake_Lycodon_flavomaculatus_by_Ashahar_Khan_Amravati_%28cropped%29.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Yellow_spotted_wolf_snake_Lycodon_flavomaculatus_by_Ashahar_Khan_Amravati_(cropped).jpg",
-   "license": "CC BY-SA 4.0",
-   "artist": "Ashahar alias Krishna Khan",
-   "title": "Yellow spotted wolf snake Lycodon flavomaculatus by Ashahar Khan Amravati (cropped).jpg"
-  }
- ],
- "commons_checked": "2026-11-16"
+ ]
 }

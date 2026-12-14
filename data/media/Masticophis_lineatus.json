@@ -1,14 +1,22 @@
 {
  "sci": "Masticophis lineatus",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1687042,
   "name": "Masticophis lineatus",
-  "observations": 14,
+  "observations": 30,
   "wikipedia_url": null,
   "common": "Mexican Whip Snake"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/762592860/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jejz, some rights reserved (CC BY-NC)",
+   "obs": 414263252,
+   "place": "PFVP+F2, Las Agujas, 45220 Las Agujas, Jal., México",
+   "date": "2026-11-11"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/723403883/{size}.jpg",
    "license": "cc-by-nc",
@@ -16,6 +24,14 @@
    "obs": 394586351,
    "place": "Peñuelas",
    "date": "2026-08-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/750120470/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) danicrjm, some rights reserved (CC BY-NC)",
+   "obs": 408114748,
+   "place": "Calle de Capaya, Autlán, Jal., MX",
+   "date": "2026-10-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/666184919/{size}.jpg",
@@ -56,22 +72,6 @@
    "obs": 405974786,
    "place": "Camino Real, 45306 Tala, Jal., México",
    "date": "2025-04-13"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/743712361/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Fabián García, some rights reserved (CC BY-NC)",
-   "obs": 404937691,
-   "place": "Jalisco, MX",
-   "date": "2026-06-13"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/712059322/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Tere Castelló, some rights reserved (CC BY-NC)",
-   "obs": 388766466,
-   "place": "Nuevo México, Jal., México",
-   "date": "2026-08-04"
   }
  ],
  "wiki": null,

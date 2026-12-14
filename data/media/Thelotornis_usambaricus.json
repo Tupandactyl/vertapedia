@@ -1,14 +1,30 @@
 {
  "sci": "Thelotornis usambaricus",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 28333,
   "name": "Thelotornis usambaricus",
-  "observations": 126,
+  "observations": 129,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Twig_snake",
   "common": "Usambara Vine Snake"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/301116711/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Mercy, some rights reserved (CC BY-NC)",
+   "obs": 173392827,
+   "place": null,
+   "date": "2023-06-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/208087950/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Darrell Parsons, some rights reserved (CC BY-NC)",
+   "obs": 122873448,
+   "place": "Arusha, TZ",
+   "date": "2021-11-07"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/519723843/{size}.jpg",
    "license": "cc-by-nc",
@@ -34,12 +50,12 @@
    "date": "2019-07-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339213461/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Ewout Knoester, some rights reserved (CC BY-SA)",
-   "obs": 193130096,
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166568815/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Wasini Tour Guide, some rights reserved (CC BY-NC)",
+   "obs": 99863258,
    "place": null,
-   "date": "2023-12-05"
+   "date": "2021-10-31"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31086915/{size}.jpg",
@@ -50,28 +66,12 @@
    "date": "2018-09-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166568815/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Wasini Tour Guide, some rights reserved (CC BY-NC)",
-   "obs": 99863258,
-   "place": null,
-   "date": "2021-10-31"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/477442700/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Tom Field, some rights reserved (CC BY)",
    "obs": 265777468,
    "place": "Tanga, TZ",
    "date": "2023-10-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237571805/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) chemp, some rights reserved (CC BY-NC)",
-   "obs": 138952335,
-   "place": "Tanga, TZ",
-   "date": "2011-12-10"
   }
  ],
  "wiki": {

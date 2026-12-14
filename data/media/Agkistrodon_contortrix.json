@@ -1,22 +1,14 @@
 {
  "sci": "Agkistrodon contortrix",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 912622,
   "name": "Agkistrodon contortrix",
-  "observations": 28686,
+  "observations": 29077,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Agkistrodon_contortrix",
   "common": "Eastern Copperhead"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/395750552/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Shreybae, some rights reserved (CC BY-NC)",
-   "obs": 223358806,
-   "place": "Chatham County, NC, USA",
-   "date": "2024-06-16"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/151861657/{size}.jpg",
    "license": "cc-by",
@@ -24,6 +16,14 @@
    "obs": 91777017,
    "place": "Pennsylvania, US",
    "date": "2021-08-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/395750552/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Shreybae, some rights reserved (CC BY-NC)",
+   "obs": 223358806,
+   "place": "Chatham County, NC, USA",
+   "date": "2024-06-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/88445495/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Eastern copperhead",
   "url": "https://en.wikipedia.org/wiki/Eastern_copperhead",
-  "revision": 1365325425,
+  "revision": 1387520338,
   "sections": [
    {
     "h": null,

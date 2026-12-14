@@ -1,46 +1,14 @@
 {
  "sci": "Synophis lasallei",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 28548,
   "name": "Synophis lasallei",
-  "observations": 20,
+  "observations": 22,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Synophis_lasallei",
   "common": "Lasalle's Fishing Snake"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/258132692/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Daniel Bocanumenth E., some rights reserved (CC BY-NC-SA)",
-   "obs": 149773424,
-   "place": null,
-   "date": "2023-02-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180905847/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Milan Pestalozzi, some rights reserved (CC BY-NC)",
-   "obs": 107550488,
-   "place": "Orito, Putumayo, Kolumbien",
-   "date": "2022-01-31"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/356096617/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) jpedroza, some rights reserved (CC BY-NC)",
-   "obs": 201702349,
-   "place": "San Vicente de Chucurí, Santander, Colombia",
-   "date": "2024-03-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177878110/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Samuel Büttler, some rights reserved (CC BY-NC)",
-   "obs": 105943947,
-   "place": "Orito, Putumayo, Kolumbien",
-   "date": "2022-01-31"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/360476679/{size}.jpeg",
    "license": "cc-by",
@@ -58,6 +26,14 @@
    "date": "2023-11-25"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/258132692/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Daniel Bocanumenth E., some rights reserved (CC BY-NC-SA)",
+   "obs": 149773424,
+   "place": null,
+   "date": "2023-02-04"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/357462971/{size}.jpeg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) Jurgen Beckers, some rights reserved (CC BY-NC-SA)",
@@ -66,12 +42,36 @@
    "date": "2024-03-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/198648099/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Alejandro Lopez, some rights reserved (CC BY-NC-SA)",
-   "obs": 117612398,
-   "place": "Reserva Natural Cuzcungos, Supatá, Cundinamarca, Colombia",
-   "date": "2022-05-17"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180905847/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Milan Pestalozzi, some rights reserved (CC BY-NC)",
+   "obs": 107550488,
+   "place": "Orito, Putumayo, Kolumbien",
+   "date": "2022-01-31"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/602891115/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "obs": 332233004,
+   "place": "RN La Isla Escondida, Putumayo",
+   "date": "2025-12-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/356096617/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) jpedroza, some rights reserved (CC BY-NC)",
+   "obs": 201702349,
+   "place": "San Vicente de Chucurí, Santander, Colombia",
+   "date": "2024-03-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177878110/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Samuel Büttler, some rights reserved (CC BY-NC)",
+   "obs": 105943947,
+   "place": "Orito, Putumayo, Kolumbien",
+   "date": "2022-01-31"
   }
  ],
  "wiki": {

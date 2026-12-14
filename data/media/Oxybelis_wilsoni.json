@@ -1,14 +1,30 @@
 {
  "sci": "Oxybelis wilsoni",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 29177,
   "name": "Oxybelis wilsoni",
-  "observations": 23,
+  "observations": 31,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Oxybelis_wilsoni",
   "common": "Roatán Vinesnake"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772720139/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Josue Ramos Galdamez, some rights reserved (CC BY-NC)",
+   "obs": 419307985,
+   "place": "Islas de la Bahía, HN",
+   "date": "2026-11-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772720280/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Josue Ramos Galdamez, some rights reserved (CC BY-NC)",
+   "obs": 419307986,
+   "place": "Islas de la Bahía, HN",
+   "date": "2026-11-29"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102821749/{size}.jpeg",
    "license": "cc-by",
@@ -24,6 +40,14 @@
    "obs": 174745802,
    "place": "Honduras",
    "date": "2023-07-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766939904/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) ramon_cabrera, some rights reserved (CC BY-NC)",
+   "obs": 416438379,
+   "place": "Honduras",
+   "date": "2026-11-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/305163175/{size}.jpg",
@@ -48,22 +72,6 @@
    "obs": 269222756,
    "place": "Honduras",
    "date": "2025-03-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/213164923/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Arles García, some rights reserved (CC BY-NC)",
-   "obs": 125685099,
-   "place": "Islas de la Bahía, HN",
-   "date": "2022-07-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/570519776/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Alberto Mejia-Paniagua, some rights reserved (CC BY-NC-SA)",
-   "obs": 315798828,
-   "place": "Honduras",
-   "date": "2025-01-26"
   }
  ],
  "wiki": {

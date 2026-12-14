@@ -1,10 +1,10 @@
 {
  "sci": "Bothrops alternatus",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 539037,
   "name": "Bothrops alternatus",
-  "observations": 1701,
+  "observations": 1782,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Bothrops_alternatus",
   "common": "Urutu Lancehead"
  },
@@ -16,6 +16,14 @@
    "obs": 44541998,
    "place": "Humboldt, Santa Fe, Argentina",
    "date": "2010-05-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/375019699/{size}.jpeg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Edson Luis Fabro Gasperin, some rights reserved (CC BY-SA)",
+   "obs": 212205787,
+   "place": "Esmeralda, RS, 95380-000, Brasil",
+   "date": "2024-04-30"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/193293072/{size}.jpg",
@@ -34,12 +42,12 @@
    "date": "2021-10-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/375019699/{size}.jpeg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Edson Luis Fabro Gasperin, some rights reserved (CC BY-SA)",
-   "obs": 212205787,
-   "place": "Esmeralda, RS, 95380-000, Brasil",
-   "date": "2024-04-30"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768767197/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Renan Lorenson, some rights reserved (CC BY-NC)",
+   "obs": 417350372,
+   "place": "Alegrete, RS, BR",
+   "date": "2023-12-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26455215/{size}.jpeg",
@@ -64,26 +72,18 @@
    "obs": 94157058,
    "place": "Buenos Aires, Provincia de Buenos Aires, Argentina",
    "date": "2021-08-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/482801085/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) melusina, some rights reserved (CC BY-NC)",
-   "obs": 268585877,
-   "place": "Belgrano, Cdad. Autónoma de Buenos Aires, Argentina",
-   "date": "2025-04-03"
   }
  ],
  "wiki": {
   "title": "Bothrops alternatus",
   "url": "https://en.wikipedia.org/wiki/Bothrops_alternatus",
-  "revision": 1372776625,
+  "revision": 1387258395,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "Bothrops alternatus, known by the common names crossed pit viper,  yarará grande, and urutu, among others, is a highly venomous pit viper species found in South America (Brazil, Paraguay, Uruguay and Argentina). Within its range, it is an important cause of a snakebite. The specific name, alternatus, which is Latin for \"alternating\", is apparently a reference to the staggered markings along its body. No subspecies are currently recognized."
+     "Bothrops alternatus, known by the common names crossed pit viper, yarará grande, and urutu, among others, is a highly venomous pit viper species found in South America (Brazil, Paraguay, Uruguay and Argentina). Within its range, it is an important cause of a snakebite. The specific name, alternatus, which is Latin for \"alternating\", is apparently a reference to the staggered markings along its body. No subspecies are currently recognized."
     ]
    },
    {
@@ -102,8 +102,8 @@
     "h": "Color and markings",
     "level": 3,
     "paras": [
-     "Scalation includes 25-35 (usually 27-31/29-33 in males/females) rows of dorsal scales at midbody, 155-183/164-190 ventral scales in males/females, and 38-53/30-44 subcaudal scales in males/females. On the head are 8-13 strongly keeled intersupraocular scales, 8-10 supralabial scales, none of which is fused with the prelacunal, and 12-14 sublabial scales.",
-     "The color pattern is exceedingly variable. The ground color may be brown, tan, or gray, sometimes with an olive cast. The top of the head is usually chocolate brown to almost black with a range of transverse and longitudinal tan to white markings. The body has a series of 22-28 dorsolateral markings that are chocolate brown to black in color and boldly bordered in cream or white. Along the vertebral line, these markings may either oppose or alternate. Each marking is widened and invaded from underneath by the paler ground color so that it either looks like a cross, encloses a darker blotch, or divides the marking into three parts to give it the shape of a headphone. On the tail, the pattern fuses to form a zigzag pattern. In some specimens, the pattern is so concentrated that no difference in color is seen between the markings and the interspaces. The ventral surface includes a dark brown to black stripe that starts at the neck and runs down to the tail tip. Aberrant specimens, described by Lema (1960, 1987), had dark dorsal stripes running down the length of the body."
+     "Scalation includes 25–35 (usually 27–31/29–33 in males/females) rows of dorsal scales at midbody, 155–183/164–190 ventral scales in males/females, and 38–53/30–44 subcaudal scales in males/females. On the head are 8–13 strongly keeled intersupraocular scales, 8–10 supralabial scales, none of which is fused with the prelacunal, and 12–14 sublabial scales.",
+     "The color pattern is exceedingly variable. The ground color may be brown, tan, or gray, sometimes with an olive cast. The top of the head is usually chocolate brown to almost black with a range of transverse and longitudinal tan to white markings. The body has a series of 22–28 dorsolateral markings that are chocolate brown to black in color and boldly bordered in cream or white. Along the vertebral line, these markings may either oppose or alternate. Each marking is widened and invaded from underneath by the paler ground color so that it either looks like a cross, encloses a darker blotch, or divides the marking into three parts to give it the shape of a headphone. On the tail, the pattern fuses to form a zigzag pattern. In some specimens, the pattern is so concentrated that no difference in color is seen between the markings and the interspaces. The ventral surface includes a dark brown to black stripe that starts at the neck and runs down to the tail tip. Aberrant specimens, described by Lema (1960, 1987), had dark dorsal stripes running down the length of the body."
     ]
    },
    {
@@ -117,7 +117,7 @@
     "h": "Geographic range",
     "level": 2,
     "paras": [
-     "Bothrops alternatus is found in southeastern Brazil, Paraguay, Uruguay, and northern Argentina, where it is found in the provinces of Buenos Aires, Catamarca, Córdoba, Corrientes, Chaco, Entre Ríos, Formosa, La Pampa, Misiones, San Luis, Santa Fe, Santiago del Estero, and  Tucumán. The type locality is listed as \"Amérique méridionale\" and \"Paraguay\"."
+     "Bothrops alternatus is found in southeastern Brazil, Paraguay, Uruguay, and northern Argentina, where it is found in the provinces of Buenos Aires, Catamarca, Córdoba, Corrientes, Chaco, Entre Ríos, Formosa, La Pampa, Misiones, San Luis, Santa Fe, Santiago del Estero, and Tucumán. The type locality is listed as \"Amérique méridionale\" and \"Paraguay\"."
     ]
    },
    {
@@ -131,7 +131,7 @@
     "h": "Reproduction",
     "level": 2,
     "paras": [
-     "Sexually mature females of B. alternatus, depending on their size, give birth to varying numbers of live young. Leitão de Araujo and Ely (1980) reported on two litters that had average weights of 17.4 grams (0.61 oz) and 17.5 grams (0.62 oz) and average total lengths of 31.0 centimetres (12.2 in) and 31.3 centimetres (12.3 in), with captive females giving birth to 3-12 young. Cardinale and Avila (1997) collected one female in 1995 that was found to contain 26 embryos. Haller and Martins (1999) determined that the species produces up to 24 offspring at a time. Neonates are identical to the adults, except that they are more brightly colored, and they are capable of a venomous strike immediately when they are born."
+     "Sexually mature females of B. alternatus, depending on their size, give birth to varying numbers of live young. Leitão de Araujo and Ely (1980) reported on two litters that had average weights of 17.4 grams (0.61 oz) and 17.5 grams (0.62 oz) and average total lengths of 31.0 centimetres (12.2 in) and 31.3 centimetres (12.3 in), with captive females giving birth to 3–12 young. Cardinale and Avila (1997) collected one female in 1995 that was found to contain 26 embryos. Haller and Martins (1999) determined that the species produces up to 24 offspring at a time. Neonates are identical to the adults, except that they are more brightly colored, and they are capable of a venomous strike immediately when they are born."
     ]
    },
    {
@@ -140,7 +140,7 @@
     "paras": [
      "An important cause of snakebite within its range, bites by B. alternatus are rarely fatal, but frequently cause severe local tissue damage. Although Spix and Martius (1824) found that it had a reputation for being one of the most venomous snakes in Brazil, its bite \"said to occasion almost certain death\", the statistics tell a different story. In his survey of 6,601 snakebite cases in Central and South America, Fonseca (1949) found that 384 were attributed to this species and that of that number, only eight were fatal (2%).",
      "In a study by Baub et al. (1994) of the case histories of 32 patients bitten by this species and admitted to the hospital in Catanduva, São Paulo, Brazil, all developed local pain and swelling. Furthermore, in 97% of all cases, the blood clotting time was prolonged (more than 12 minutes), 41% had bleeding (usually from the gums), 32% had local blistering, and 9% had necrosis. In all cases, specific antivenin was used and no deaths resulted. These findings contrast with other reports involving much more tissue damage. Silva Jr. (1956) includes a description of a Brazilian patient with gangrene on the hand and forearm that required amputation, as well as another bitten four years previously who had scarring over the anterior tibial compartment. Abalos and Pirosky (1963) considered this species to be responsible for many of the total number of snakebite cases in Argentina and included a picture of a young boy, bitten below the knee, with the bare fibula and tibia exposed. In 2004, a 44-year-old woman died from a bleed in the brain after getting bitten at her home. In laboratory animal studies, the median lethal dose of this species in Brazil varies according to the location, from 2.2 to 4.1 mg/kg.",
-     "Through genome sequencing of the species, 59 toxin genes were annotated from 16 toxin families. Among the expressed toxins, phospholipase A2, snake venom metalloproteinases, snake venom serine proteases, and  C-type lectins composed the major components of the venom gland transcriptome."
+     "Through genome sequencing of the species, 59 toxin genes were annotated from 16 toxin families. Among the expressed toxins, phospholipase A2, snake venom metalloproteinases, snake venom serine proteases, and C-type lectins composed the major components of the venom gland transcriptome."
     ]
    }
   ]

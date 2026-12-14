@@ -1,14 +1,22 @@
 {
  "sci": "Oxybelis potosiensis",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1286332,
   "name": "Oxybelis potosiensis",
-  "observations": 419,
+  "observations": 440,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Oxybelis_potosiensis",
   "common": "Gulf Coast Vine Snake"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456229651/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Juarez Santiago, some rights reserved (CC BY-NC)",
+   "obs": 254679408,
+   "place": "Felipe Carrillo Puerto, Q.R., México",
+   "date": "2024-11-15"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64909536/{size}.jpg",
    "license": "cc-by-nc",
@@ -64,14 +72,6 @@
    "obs": 34439768,
    "place": "Telchac Puerto, Yuc., México",
    "date": "2019-10-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/23957516/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) alexpacheco, some rights reserved (CC BY-NC)",
-   "obs": 16000039,
-   "place": "Benito Juárez, Q.R., México",
-   "date": "2006-09-21"
   }
  ],
  "wiki": {

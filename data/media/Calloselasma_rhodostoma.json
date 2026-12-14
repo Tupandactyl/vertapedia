@@ -1,14 +1,30 @@
 {
  "sci": "Calloselasma rhodostoma",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 30825,
   "name": "Calloselasma rhodostoma",
-  "observations": 802,
+  "observations": 834,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Calloselasma",
   "common": "Malayan Pit Viper"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102037426/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Gerard Chartier, some rights reserved (CC BY)",
+   "obs": 63566361,
+   "place": "Mondol Seima, Kaôh Kong, Cambodia",
+   "date": "2017-12-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102035472/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Gerard Chartier, some rights reserved (CC BY)",
+   "obs": 34572005,
+   "place": "Tatai Commune, Koh Kong Province, Cambodia",
+   "date": "2015-02-23"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/222460822/{size}.jpeg",
    "license": "cc-by-nc",
@@ -26,22 +42,6 @@
    "date": "2024-04-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102037339/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Gerard Chartier, some rights reserved (CC BY)",
-   "obs": 63566353,
-   "place": "Khum Pak Khlang, Cambodia",
-   "date": "2010-08-05"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102037426/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Gerard Chartier, some rights reserved (CC BY)",
-   "obs": 63566361,
-   "place": "Mondol Seima, Kaôh Kong, Cambodia",
-   "date": "2017-12-12"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/361268864/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Phakawat Kittikhunodom, some rights reserved (CC BY-NC)",
@@ -50,20 +50,20 @@
    "date": "2024-03-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/194967704/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Siriwat Dangsri, some rights reserved (CC BY-NC)",
-   "obs": 115521440,
-   "place": "Thailand",
-   "date": "2022-05-03"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462362519/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Deon, some rights reserved (CC BY-NC)",
    "obs": 257716866,
    "place": "FVV9+W5P, Sanja, Kec. Citeureup, Kabupaten Bogor, Jawa Barat, Indonesia",
    "date": "2024-12-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/194967704/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Siriwat Dangsri, some rights reserved (CC BY-NC)",
+   "obs": 115521440,
+   "place": "Thailand",
+   "date": "2022-05-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/417362668/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Calloselasma",
   "url": "https://en.wikipedia.org/wiki/Calloselasma",
-  "revision": 1368896146,
+  "revision": 1387719450,
   "sections": [
    {
     "h": null,

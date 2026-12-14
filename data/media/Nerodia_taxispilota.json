@@ -1,14 +1,22 @@
 {
  "sci": "Nerodia taxispilota",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 29304,
   "name": "Nerodia taxispilota",
-  "observations": 4926,
+  "observations": 5002,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Brown_water_snake",
   "common": "Brown Watersnake"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761623216/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) lastverse, some rights reserved (CC BY-NC)",
+   "obs": 413784318,
+   "place": "LX11465 U.S 441 & 7th St, Tavares, FL 32778, USA",
+   "date": "2026-11-09"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/158373666/{size}.jpg",
    "license": "cc0",
@@ -50,14 +58,6 @@
    "date": "2022-05-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/125433210/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) dylannt, some rights reserved (CC BY-NC)",
-   "obs": 76691166,
-   "place": "Everglades National Park, Homestead, FL, US",
-   "date": "2021-05-01"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/475441329/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Renato Ignacio Guzman, some rights reserved (CC BY-NC)",
@@ -66,12 +66,12 @@
    "date": "2025-03-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/17335888/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/125433210/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) canoe4nature, some rights reserved (CC BY-NC)",
-   "obs": 12087555,
-   "place": "Okaloosa County, FL, USA",
-   "date": "2006-04-07"
+   "attribution": "(c) dylannt, some rights reserved (CC BY-NC)",
+   "obs": 76691166,
+   "place": "Everglades National Park, Homestead, FL, US",
+   "date": "2021-05-01"
   }
  ],
  "wiki": {

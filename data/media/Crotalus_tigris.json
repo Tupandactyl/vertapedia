@@ -1,10 +1,10 @@
 {
  "sci": "Crotalus tigris",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 30758,
   "name": "Crotalus tigris",
-  "observations": 1270,
+  "observations": 1313,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Crotalus_tigris",
   "common": "Tiger Rattlesnake"
  },
@@ -42,14 +42,6 @@
    "date": "2019-05-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1790392/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Patrick, some rights reserved (CC BY-NC)",
-   "obs": 1446098,
-   "place": "Saguaro National Park, Tucson, AZ, US",
-   "date": "2015-05-02"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/119137169/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) phlherper, some rights reserved (CC BY-NC)",
@@ -58,12 +50,20 @@
    "date": "2017-07-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346943798/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1790392/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Yinan Li, some rights reserved (CC BY-NC)",
-   "obs": 197042211,
-   "place": "Pima County, US-AZ, US",
-   "date": "2023-08-29"
+   "attribution": "(c) Patrick, some rights reserved (CC BY-NC)",
+   "obs": 1446098,
+   "place": "Saguaro National Park, Tucson, AZ, US",
+   "date": "2015-05-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/716218860/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) nick_vine, some rights reserved (CC BY-NC)",
+   "obs": 390911609,
+   "place": "Arizona, US",
+   "date": "2026-07-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/320942897/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Tiger rattlesnake",
   "url": "https://en.wikipedia.org/wiki/Tiger_rattlesnake",
-  "revision": 1363544501,
+  "revision": 1382479774,
   "sections": [
    {
     "h": null,

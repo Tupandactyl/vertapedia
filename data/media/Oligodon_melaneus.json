@@ -1,14 +1,31 @@
 {
  "sci": "Oligodon melaneus",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 29243,
   "name": "Oligodon melaneus",
-  "observations": 0,
+  "observations": 2,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Oligodon_melaneus",
   "common": "Bluebelly Kukri Snake"
  },
- "photos": [],
+ "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/773165768/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) rajarshi1412, some rights reserved (CC BY-NC)",
+   "obs": 419523659,
+   "place": "Assam, IN",
+   "date": "2026-10-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/773165764/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) rajarshi1412, some rights reserved (CC BY-NC)",
+   "obs": 419523658,
+   "place": "Assam, IN",
+   "date": "2026-10-26"
+  }
+ ],
  "wiki": {
   "title": "Oligodon melaneus",
   "url": "https://en.wikipedia.org/wiki/Oligodon_melaneus",
@@ -30,7 +47,15 @@
    }
   ]
  },
- "curated": [],
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/773165764/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) rajarshi1412, some rights reserved (CC BY-NC)",
+   "photo": 773165764,
+   "pos": 0
+  }
+ ],
  "commons": [],
  "commons_checked": "2026-11-16"
 }

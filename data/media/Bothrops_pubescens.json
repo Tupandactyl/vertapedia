@@ -1,10 +1,10 @@
 {
  "sci": "Bothrops pubescens",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 539421,
   "name": "Bothrops pubescens",
-  "observations": 230,
+  "observations": 243,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Bothrops",
   "common": "Pampas Lancehead"
  },
@@ -24,6 +24,14 @@
    "obs": 61356265,
    "place": "Sección 03, Sección 03, Maldonado, UY",
    "date": "2020-09-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/176332830/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Luis Vescia da Rosa, some rights reserved (CC BY-NC)",
+   "obs": 105135851,
+   "place": "Departamento de Cerro Largo, Uruguay",
+   "date": "2021-11-30"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/93631738/{size}.jpg",
@@ -64,14 +72,6 @@
    "obs": 336263082,
    "place": "San Carlos, Departamento de Maldonado, Uruguay",
    "date": "2026-01-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/115045423/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Diego Caballero, some rights reserved (CC BY-NC)",
-   "obs": 70734827,
-   "place": "Departamento de Florida, Uruguay",
-   "date": "2021-03-06"
   }
  ],
  "wiki": {

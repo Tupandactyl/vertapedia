@@ -1,22 +1,14 @@
 {
  "sci": "Natrix tessellata",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 64346,
   "name": "Natrix tessellata",
-  "observations": 11031,
+  "observations": 11205,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Dice_snake",
   "common": "Tessellated Water Snake"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/256655858/{size}.png",
-   "license": "cc-by-nc",
-   "attribution": "(c) Игорь Шляпкин, some rights reserved (CC BY-NC)",
-   "obs": 148984363,
-   "place": "Мышкинский р-н, Ярославская обл., Россия",
-   "date": "2022-07-15"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/272262735/{size}.jpeg",
    "license": "cc-by",
@@ -24,6 +16,14 @@
    "obs": 157463976,
    "place": "Puntigam, Graz, Österreich",
    "date": "2023-04-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/256655858/{size}.png",
+   "license": "cc-by-nc",
+   "attribution": "(c) Игорь Шляпкин, some rights reserved (CC BY-NC)",
+   "obs": 148984363,
+   "place": "Мышкинский р-н, Ярославская обл., Россия",
+   "date": "2022-07-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/729520324/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Dice snake",
   "url": "https://en.wikipedia.org/wiki/Dice_snake",
-  "revision": 1327795572,
+  "revision": 1385833235,
   "sections": [
    {
     "h": null,

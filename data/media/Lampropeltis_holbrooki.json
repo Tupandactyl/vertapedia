@@ -1,22 +1,14 @@
 {
  "sci": "Lampropeltis holbrooki",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 29818,
   "name": "Lampropeltis holbrooki",
-  "observations": 6120,
+  "observations": 6169,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Speckled_kingsnake",
   "common": "Speckled Kingsnake"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/44500572/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Bryan Box, some rights reserved (CC BY-NC)",
-   "obs": 28541968,
-   "place": "Texas, US",
-   "date": "2015-05-09"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346128887/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,12 +18,12 @@
    "date": "2022-08-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/70976486/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/44500572/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Erik Johnson, some rights reserved (CC BY-NC)",
-   "obs": 44772256,
-   "place": "Sunset, LA 70584, USA",
-   "date": "2020-05-01"
+   "attribution": "(c) Bryan Box, some rights reserved (CC BY-NC)",
+   "obs": 28541968,
+   "place": "Texas, US",
+   "date": "2015-05-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/228489504/{size}.jpg",
@@ -40,6 +32,22 @@
    "obs": 134083231,
    "place": "Cimarron County, OK, USA",
    "date": "2018-10-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/657596945/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Noah Sanford, some rights reserved (CC BY-NC)",
+   "obs": 360418110,
+   "place": "Colorado, US",
+   "date": "2026-05-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/70976486/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Erik Johnson, some rights reserved (CC BY-NC)",
+   "obs": 44772256,
+   "place": "Sunset, LA 70584, USA",
+   "date": "2020-05-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/390557040/{size}.jpg",
@@ -64,20 +72,12 @@
    "obs": 279393725,
    "place": "Reynolds County, MO, USA",
    "date": "2024-04-13"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/56000969/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Kory Roberts, some rights reserved (CC BY-NC)",
-   "obs": 35511223,
-   "place": "United States",
-   "date": "2008-05-10"
   }
  ],
  "wiki": {
   "title": "Speckled kingsnake",
   "url": "https://en.wikipedia.org/wiki/Speckled_kingsnake",
-  "revision": 1369614661,
+  "revision": 1388905487,
   "sections": [
    {
     "h": null,

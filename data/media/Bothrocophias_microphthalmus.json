@@ -1,21 +1,21 @@
 {
  "sci": "Bothrocophias microphthalmus",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 30830,
   "name": "Bothrocophias microphthalmus",
-  "observations": 186,
+  "observations": 190,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Bothrocophias_microphthalmus",
   "common": "Small-eyed Toad-headed Pitviper"
  },
  "photos": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347655517/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/752772927/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) DALTON ANTONIO BUSTAN SANCHEZ, some rights reserved (CC BY-NC)",
-   "obs": 197395807,
-   "place": "Comunidad El Zarza, parroquia los Encuentros, Ecuador",
-   "date": "2022-01-19"
+   "attribution": "(c) Nick Volpe, some rights reserved (CC BY-NC)",
+   "obs": 409415105,
+   "place": "Paucartambo, PE-CS, PE",
+   "date": "2026-03-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/128340988/{size}.jpg",
@@ -26,12 +26,36 @@
    "date": "2021-05-06"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347655517/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) DALTON ANTONIO BUSTAN SANCHEZ, some rights reserved (CC BY-NC)",
+   "obs": 197395807,
+   "place": "Comunidad El Zarza, parroquia los Encuentros, Ecuador",
+   "date": "2022-01-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/183116595/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Alex Bentley, some rights reserved (CC BY-NC)",
+   "obs": 108725839,
+   "place": "Mera, EC-PA, EC",
+   "date": "2022-02-21"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32196380/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) jdrobe, some rights reserved (CC BY-NC)",
    "obs": 20868061,
    "place": "El Pangui, Ecuador",
    "date": "2009-04-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32339143/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) jdrobe, some rights reserved (CC BY-NC)",
+   "obs": 20948271,
+   "place": "Condorcanqui Province, Peru",
+   "date": "2011-04-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/159469966/{size}.jpg",
@@ -48,30 +72,6 @@
    "obs": 49155503,
    "place": "Mera, Ecuador",
    "date": "2020-06-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/183116595/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Alex Bentley, some rights reserved (CC BY-NC)",
-   "obs": 108725839,
-   "place": "Mera, EC-PA, EC",
-   "date": "2022-02-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/703467227/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) jonascholtes, some rights reserved (CC BY-NC)",
-   "obs": 384307676,
-   "place": "TUNKY WASI",
-   "date": "2026-03-13"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102172211/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Green Jewel, some rights reserved (CC BY-NC)",
-   "obs": 63640764,
-   "place": "Yantzaza, Ecuador",
-   "date": "2020-10-09"
   }
  ],
  "wiki": {

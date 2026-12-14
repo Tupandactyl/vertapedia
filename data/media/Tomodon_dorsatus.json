@@ -1,10 +1,10 @@
 {
  "sci": "Tomodon dorsatus",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 28304,
   "name": "Tomodon dorsatus",
-  "observations": 320,
+  "observations": 354,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Tomodon",
   "common": "Pampas Snake"
  },
@@ -26,6 +26,14 @@
    "date": "2018-10-04"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237061171/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Rodrigo Paiva Lázaro, some rights reserved (CC BY)",
+   "obs": 138671442,
+   "place": "Pedreira, Embu das Artes - SP, Brasil",
+   "date": "2022-10-12"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/24456007/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) rondon, some rights reserved (CC BY-NC)",
@@ -40,14 +48,6 @@
    "obs": 387009072,
    "place": "panambí, Oberá, Misiones, Argentina",
    "date": "2026-07-31"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237061171/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Rodrigo Paiva Lázaro, some rights reserved (CC BY)",
-   "obs": 138671442,
-   "place": "Pedreira, Embu das Artes - SP, Brasil",
-   "date": "2022-10-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/438233476/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Tomodon",
   "url": "https://en.wikipedia.org/wiki/Tomodon",
-  "revision": 1354644350,
+  "revision": 1389846367,
   "sections": [
    {
     "h": null,

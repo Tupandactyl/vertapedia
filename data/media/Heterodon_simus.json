@@ -1,10 +1,10 @@
 {
  "sci": "Heterodon simus",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 29924,
   "name": "Heterodon simus",
-  "observations": 216,
+  "observations": 239,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Southern_hognose_snake",
   "common": "Southern Hognose Snake"
  },
@@ -16,6 +16,14 @@
    "obs": 189164642,
    "place": "North Carolina, US",
    "date": "2023-10-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98945908/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Tristan Clark, some rights reserved (CC BY-NC)",
+   "obs": 61806496,
+   "place": "Georgia, US",
+   "date": "2020-09-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109227972/{size}.jpg",
@@ -50,14 +58,6 @@
    "date": "2019-10-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98945908/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Tristan Clark, some rights reserved (CC BY-NC)",
-   "obs": 61806496,
-   "place": "Georgia, US",
-   "date": "2020-09-27"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61925906/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Mark Kenderdine, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Southern hognose snake",
   "url": "https://en.wikipedia.org/wiki/Southern_hognose_snake",
-  "revision": 1369552187,
+  "revision": 1387341388,
   "sections": [
    {
     "h": null,

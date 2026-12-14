@@ -1,22 +1,14 @@
 {
  "sci": "Bothrops jararacussu",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 83877,
   "name": "Bothrops jararacussu",
-  "observations": 639,
+  "observations": 655,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Bothrops_jararacussu",
   "common": "Jararacussu"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345512619/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 196278021,
-   "place": "Gral Manuel Belgrano, Misiones, Argentina",
-   "date": "2024-01-05"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/232554116/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 136278100,
    "place": "São João da Barra - RJ, 28200, Brasil",
    "date": "2019-11-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345512619/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 196278021,
+   "place": "Gral Manuel Belgrano, Misiones, Argentina",
+   "date": "2024-01-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/199626519/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Bothrops jararacussu",
   "url": "https://en.wikipedia.org/wiki/Bothrops_jararacussu",
-  "revision": 1339489102,
+  "revision": 1385846930,
   "sections": [
    {
     "h": null,

@@ -1,18 +1,18 @@
 {
  "sci": "Oligodon formosanus",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 29256,
   "name": "Oligodon formosanus",
-  "observations": 1538,
+  "observations": 1593,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Oligodon_formosanus",
   "common": "Taiwan Kukri Snake"
  },
  "photos": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/201512457/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) 卢江离, some rights reserved (CC BY)",
+   "license": "cc-by-nc",
+   "attribution": "(c) 卢江离, some rights reserved (CC BY-NC)",
    "obs": 119217945,
    "place": "Shenzhen, CN-GD, CN",
    "date": "2022-05-29"
@@ -34,28 +34,12 @@
    "date": "2021-05-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60888931/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766120684/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) huichuntung, some rights reserved (CC BY-NC)",
-   "obs": 38321875,
-   "place": null,
-   "date": "2019-09-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20461465/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Chung-Yen, some rights reserved (CC BY)",
-   "obs": 13861911,
-   "place": "台灣台北",
-   "date": "2018-06-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/529000429/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) tianyang, some rights reserved (CC BY-NC)",
-   "obs": 293729966,
-   "place": "香港, 山顶, 香港, HK",
-   "date": "2025-06-29"
+   "attribution": "(c) boris1214, some rights reserved (CC BY-NC)",
+   "obs": 416029984,
+   "place": "952台灣臺東縣蘭嶼",
+   "date": "2023-06-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/226126316/{size}.jpeg",
@@ -66,12 +50,28 @@
    "date": "2022-08-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/399148804/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60888931/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) howardpeng, some rights reserved (CC BY-NC)",
-   "obs": 225151909,
-   "place": "琉球嶼, 琉球鄉, PIF, TW",
-   "date": "2024-06-26"
+   "attribution": "(c) huichuntung, some rights reserved (CC BY-NC)",
+   "obs": 38321875,
+   "place": null,
+   "date": "2019-09-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/529000429/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) tianyang, some rights reserved (CC BY-NC)",
+   "obs": 293729966,
+   "place": "香港, 山顶, 香港, HK",
+   "date": "2025-06-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20461465/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Chung-Yen, some rights reserved (CC BY)",
+   "obs": 13861911,
+   "place": "台灣台北",
+   "date": "2018-06-07"
   }
  ],
  "wiki": {

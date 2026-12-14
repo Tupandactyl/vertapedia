@@ -1,10 +1,10 @@
 {
  "sci": "Lytorhynchus diadema",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 29492,
   "name": "Lytorhynchus diadema",
-  "observations": 242,
+  "observations": 243,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Lytorhynchus_diadema",
   "common": "Awl-headed Snake"
  },
@@ -42,20 +42,20 @@
    "date": "2025-09-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/531005569/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) crotrox, some rights reserved (CC BY-NC)",
-   "obs": 294987436,
-   "place": "Tan-Tan, MA-GE, MA",
-   "date": "2025-05-28"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/580069543/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Theo Busschau, some rights reserved (CC BY)",
    "obs": 320797065,
    "place": "United Arab Emirates",
    "date": "2025-10-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/531005569/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) crotrox, some rights reserved (CC BY-NC)",
+   "obs": 294987436,
+   "place": "Tan-Tan, MA-GE, MA",
+   "date": "2025-05-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/545884699/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Lytorhynchus diadema",
   "url": "https://en.wikipedia.org/wiki/Lytorhynchus_diadema",
-  "revision": 1319058188,
+  "revision": 1388262935,
   "sections": [
    {
     "h": null,
@@ -90,7 +90,7 @@
     "h": "Description",
     "level": 2,
     "paras": [
-     "Lytorhynchus diadema adults range from 30-51 cm in length.",
+     "Lytorhynchus diadema adults range from 30 to 51 cm in length.",
      "Pale buff or cream color above, with a series of 13 – 18 large transversely rhomboidal dark spots; a dark median band along the head and nape, sometimes confluent with an interocular transverse band; an oblique dark band from the eye to the angle of the mouth; lower parts uniform white."
     ]
    },

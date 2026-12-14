@@ -1,14 +1,30 @@
 {
  "sci": "Gloydius caraganus",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1659861,
   "name": "Gloydius caraganus",
-  "observations": 74,
+  "observations": 179,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Gloydius_caraganus",
   "common": "Karaganda pitviper"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60237039/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) vladimir_epiktetov, some rights reserved (CC BY-NC)",
+   "obs": 37947617,
+   "place": "Кордайский район, Казахстан",
+   "date": "2006-04-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/279328731/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Petr Necas, some rights reserved (CC BY-NC)",
+   "obs": 161594789,
+   "place": "Bishkek, KG",
+   "date": "2011-06-11"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/316727783/{size}.jpg",
    "license": "cc-by-nc",
@@ -16,6 +32,30 @@
    "obs": 181732423,
    "place": "Bischkek, KG",
    "date": "2023-09-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/167830978/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Наталья Бешко, some rights reserved (CC BY-NC)",
+   "obs": 100546255,
+   "place": "Фаришский район, Узбекистан",
+   "date": "2009-09-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/285713103/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Наталья Бешко, some rights reserved (CC BY-NC)",
+   "obs": 165079328,
+   "place": "Самаркандская область, Узбекистан",
+   "date": "2023-05-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/287200903/{size}.png",
+   "license": "cc-by-nc",
+   "attribution": "(c) elmurod, some rights reserved (CC BY-NC)",
+   "obs": 165883579,
+   "place": "Бостанлыкский район, Узбекистан",
+   "date": "2023-06-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/684794327/{size}.jpg",
@@ -32,46 +72,6 @@
    "obs": 318633160,
    "place": "Талгарский район, Казахстан",
    "date": "2025-06-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/656407641/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) timateus, some rights reserved (CC BY-NC)",
-   "obs": 359750425,
-   "place": "Qo'ng'irot, UZ-QR, UZ",
-   "date": "2026-05-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/666566680/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) timofey_bannikov, some rights reserved (CC BY-NC)",
-   "obs": 365106061,
-   "place": "Енбекшиказахский район, Казахстан",
-   "date": "2026-05-25"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/550818736/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Igor Karyakin, some rights reserved (CC BY)",
-   "obs": 305492244,
-   "place": "Местоположение: 43,275350, 69,819540",
-   "date": "2025-08-09"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/681685957/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) timoteo_b, some rights reserved (CC BY-NC)",
-   "obs": 373028500,
-   "place": "Bo'stonliq, UZ-TA, UZ",
-   "date": "2026-05-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/42911768/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Анатолий Озерной /Anatoly Ozernoy, some rights reserved (CC BY-SA)",
-   "obs": 27570734,
-   "place": "Енбекшиказахский район, Казахстан",
-   "date": "2018-07-23"
   }
  ],
  "wiki": {

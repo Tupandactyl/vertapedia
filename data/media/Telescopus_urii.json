@@ -1,10 +1,10 @@
 {
  "sci": "Telescopus urii",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1695409,
   "name": "Telescopus urii",
-  "observations": 12,
+  "observations": 30,
   "wikipedia_url": null,
   "common": "Israeli Cat Snake"
  },
@@ -16,6 +16,22 @@
    "obs": 136330495,
    "place": "HaDarom, IL",
    "date": "2014-08-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/148004298/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Shaked Bachbut, some rights reserved (CC BY-NC)",
+   "obs": 89615713,
+   "place": null,
+   "date": "2016-05-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/276286269/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Hunter Stevens, some rights reserved (CC BY-NC)",
+   "obs": 159896324,
+   "place": "Dahab, South Sinai, EG",
+   "date": "2023-05-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/682102874/{size}.jpg",
@@ -34,6 +50,14 @@
    "date": "2020-02-16"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757144216/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) moshe_neeman-2, some rights reserved (CC BY-NC)",
+   "obs": 411561758,
+   "place": "HaDarom, IL",
+   "date": "2024-06-02"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/512046838/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) לוי דביש, some rights reserved (CC BY-NC)",
@@ -48,30 +72,6 @@
    "obs": 206220678,
    "place": "HaDarom, IL",
    "date": "2024-04-09"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/258546488/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Richard Schnürmacher, some rights reserved (CC BY-NC)",
-   "obs": 149989932,
-   "place": "Israel",
-   "date": "2023-02-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/421131717/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Rafi Amar, some rights reserved (CC BY-NC)",
-   "obs": 236696217,
-   "place": "HaDarom, IL",
-   "date": "2023-05-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/421653189/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Rafi Amar, some rights reserved (CC BY-NC)",
-   "obs": 236967676,
-   "place": "Aqaba, JO",
-   "date": "2023-09-28"
   }
  ],
  "wiki": null,

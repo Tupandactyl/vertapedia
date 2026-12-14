@@ -1,14 +1,22 @@
 {
  "sci": "Leptophis nebulosus",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 29704,
   "name": "Leptophis nebulosus",
-  "observations": 121,
+  "observations": 129,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Leptophis_nebulosus",
   "common": "Oliver's Parrot Snake"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/753177144/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Johannes Klein, some rights reserved (CC BY-NC)",
+   "obs": 409609494,
+   "place": "Heredia Province, Sarapiquí, Costa Rica",
+   "date": "2026-10-07"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/651115564/{size}.jpg",
    "license": "cc-by-nc",
@@ -34,6 +42,22 @@
    "date": "2010-03-13"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/747646848/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Patrick Leary, some rights reserved (CC BY)",
+   "obs": 406896546,
+   "place": "Heredia Province, Sarapiquí, Costa Rica",
+   "date": "2026-10-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/523774155/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Toby Ross, some rights reserved (CC BY-NC)",
+   "obs": 291124362,
+   "place": "Sarapiqui, Heredia, CR",
+   "date": "2025-04-23"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472002525/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) martinandjackie, some rights reserved (CC BY-NC)",
@@ -48,30 +72,6 @@
    "obs": 6920297,
    "place": "Sarapiquí, CR-HE, CR",
    "date": "2017-07-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/523774155/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Toby Ross, some rights reserved (CC BY-NC)",
-   "obs": 291124362,
-   "place": "Sarapiqui, Heredia, CR",
-   "date": "2025-04-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/747646848/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Patrick Leary, some rights reserved (CC BY)",
-   "obs": 406896546,
-   "place": "Heredia Province, Sarapiquí, Costa Rica",
-   "date": "2026-10-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/378267813/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Mats Douma, some rights reserved (CC BY-NC)",
-   "obs": 214028603,
-   "place": "Nationaal Park Tortuguero, Pococí, Limón, CR",
-   "date": "2024-05-06"
   }
  ],
  "wiki": {

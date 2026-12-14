@@ -1,16 +1,55 @@
 {
  "sci": "Ovophis langbianus",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1715005,
   "name": "Ovophis langbianus",
-  "observations": 0,
+  "observations": 6,
   "wikipedia_url": null,
   "common": "Langbian Mountain Pitviper"
  },
- "photos": [],
+ "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/765302901/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Phong, some rights reserved (CC BY-NC)",
+   "obs": 415600029,
+   "place": "Vietnam",
+   "date": "2026-10-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593087407/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Mạnh Hùng, some rights reserved (CC BY-NC)",
+   "obs": 327375491,
+   "place": "Dalat, Lam Dong, Vietnam",
+   "date": "2025-11-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/675752577/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ngôn Lâm Quang, some rights reserved (CC BY-NC)",
+   "obs": 369921016,
+   "place": "Đam Rông 4, Lâm Đồng, Việt Nam",
+   "date": "2026-06-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/686312698/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) hollythefrog, some rights reserved (CC BY-NC)",
+   "obs": 375423933,
+   "place": "Dam Rong 4, Lam Dong, 越南",
+   "date": "2026-06-07"
+  }
+ ],
  "wiki": null,
- "curated": [],
- "commons": [],
- "commons_checked": "2026-11-16"
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/686312698/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) hollythefrog, some rights reserved (CC BY-NC), uploaded by hollythefrog",
+   "photo": 686312698,
+   "pos": 0
+  }
+ ]
 }

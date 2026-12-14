@@ -1,14 +1,22 @@
 {
  "sci": "Philodryas baroni",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 29111,
   "name": "Philodryas baroni",
-  "observations": 73,
+  "observations": 79,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Philodryas_baroni",
   "common": "Baron's Green Racer"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/639840902/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) francoe3, some rights reserved (CC BY-NC)",
+   "obs": 350663385,
+   "place": "Alta Córdoba, X5000 Córdoba, Argentina",
+   "date": "2026-04-17"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109876787/{size}.jpeg",
    "license": "cc-by-nc",
@@ -24,14 +32,6 @@
    "obs": 44416394,
    "place": "Anta Salta, Argentina",
    "date": "2017-04-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/639840902/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) francoe3, some rights reserved (CC BY-NC)",
-   "obs": 350663385,
-   "place": "Alta Córdoba, X5000 Córdoba, Argentina",
-   "date": "2026-04-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/113962913/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Philodryas baroni",
   "url": "https://en.wikipedia.org/wiki/Philodryas_baroni",
-  "revision": 1362870735,
+  "revision": 1385847079,
   "sections": [
    {
     "h": null,

@@ -1,14 +1,22 @@
 {
  "sci": "Protobothrops elegans",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 68347,
   "name": "Protobothrops elegans",
-  "observations": 218,
+  "observations": 230,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Trimeresurus_elegans",
   "common": "Elegant pitviper"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767369806/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) funpy, some rights reserved (CC BY-NC)",
+   "obs": 416654385,
+   "place": "日本〒901-0352 Okinawa, Itoman, Yamagusuku, 449 和平創造之森公園",
+   "date": "2026-10-30"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/370259583/{size}.jpeg",
    "license": "cc-by-nc",
@@ -34,14 +42,6 @@
    "date": "2022-05-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/315830793/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nakatada Wachi, some rights reserved (CC BY-NC)",
-   "obs": 181234623,
-   "place": "Okinawa, JP",
-   "date": "2022-10-29"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/356244087/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) hakkahamushi, some rights reserved (CC BY-NC)",
@@ -58,20 +58,20 @@
    "date": "2024-03-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/533308880/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Hiroki Shudo, some rights reserved (CC BY-NC)",
-   "obs": 296205190,
-   "place": "Okinawa, JP",
-   "date": "2025-07-03"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/524562980/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) 林正文, some rights reserved (CC BY)",
    "obs": 291551134,
    "place": "Okinawa, JP",
    "date": "2025-06-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463880446/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Shou Saito, some rights reserved (CC BY-NC)",
+   "obs": 258536240,
+   "place": "Okinawa, JP",
+   "date": "2024-07-10"
   }
  ],
  "wiki": {

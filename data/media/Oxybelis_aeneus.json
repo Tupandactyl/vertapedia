@@ -1,10 +1,10 @@
 {
  "sci": "Oxybelis aeneus",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 83515,
   "name": "Oxybelis aeneus",
-  "observations": 612,
+  "observations": 647,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Oxybelis_aeneus",
   "common": "brown vine snake"
  },
@@ -16,6 +16,30 @@
    "obs": 209139209,
    "place": "Manaus - AM, Brasil",
    "date": "2024-04-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/213843185/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Omar Daniel Leon-Alvarado, some rights reserved (CC BY-NC)",
+   "obs": 126057113,
+   "place": "Macondal, Ponedera, Atlántico, Colombia",
+   "date": "2022-07-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611098792/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) gustavopisso, some rights reserved (CC BY-NC)",
+   "obs": 336299430,
+   "place": "Guadalajara de Buga, Valle del Cauca, Colombia",
+   "date": "2026-01-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/552807465/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) bermi, some rights reserved (CC BY-NC)",
+   "obs": 306535377,
+   "place": "Carretera Panamericana, Patía, Cauca, CO",
+   "date": "2025-08-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/272068141/{size}.jpg",
@@ -44,40 +68,16 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/623358183/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Franck Gueff, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Franck gueff, some rights reserved (CC BY-NC)",
    "obs": 342321792,
    "place": "WMXR+G93, Cayenne 97300, Guyane française",
    "date": "2026-02-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339685531/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Thomas Diemer, some rights reserved (CC BY-NC)",
-   "obs": 193370382,
-   "place": "Apatou, Guyane française",
-   "date": "2016-03-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/213843185/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Omar Daniel Leon-Alvarado, some rights reserved (CC BY-NC)",
-   "obs": 126057113,
-   "place": "Macondal, Ponedera, Atlántico, Colombia",
-   "date": "2022-07-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463739559/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) henio, some rights reserved (CC BY-NC)",
-   "obs": 258467333,
-   "place": "Cabo Frio - RJ, Brasil",
-   "date": "2024-12-13"
   }
  ],
  "wiki": {
   "title": "Oxybelis aeneus",
   "url": "https://en.wikipedia.org/wiki/Oxybelis_aeneus",
-  "revision": 1360369035,
+  "revision": 1380584235,
   "sections": [
    {
     "h": null,
@@ -90,7 +90,15 @@
     "h": "Geographic range and habitat",
     "level": 2,
     "paras": [
-     "Oxybelis aeneus is found through southern Mexico, to northern South America and Trinidad and Tobago. There is no loreal scale, and there are 8–10 upper labials.",
+     "Oxybelis aeneus is found through southern Mexico, to northern South America and Trinidad and Tobago."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "Oxybelis aeneus is an extremely slender snake that reaches up to 1.9 metres (6.2 ft) in total length (including a long tail). Its color may vary from gray to brown with a yellow underside.",
+     "The body is laterally compressed. The snout is prominent, its length more than two times the diameter of the eye. There is 1 preocular, and there are 2 postoculars. There is 1 anterior temporal, and there are 2 posterior temporals. There is no loreal scale, and there are 8–10 upper labials.",
      "The smooth dorsal scales are arranged in 17 rows at midbody.",
      "Ventrals 173–205; subcaudals 150–188, divided (paired). The anal plate is divided in Arizona specimens, but is entire in South American specimens."
     ]

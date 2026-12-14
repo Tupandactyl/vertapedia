@@ -1,10 +1,10 @@
 {
  "sci": "Heterodon nasicus",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 29927,
   "name": "Heterodon nasicus",
-  "observations": 2100,
+  "observations": 2133,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Western_hognose_snake",
   "common": "Plains Hognose Snake"
  },
@@ -50,6 +50,14 @@
    "date": "2021-06-06"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27187755/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Dean Hester, some rights reserved (CC BY)",
+   "obs": 17815453,
+   "place": "Iowa, US",
+   "date": "2018-06-09"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/161633502/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) tmherper, some rights reserved (CC BY-NC)",
@@ -64,20 +72,12 @@
    "obs": 217332131,
    "place": "Chaves County, US-NM, US",
    "date": "2024-05-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/203395068/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Sophiane, some rights reserved (CC BY-NC)",
-   "obs": 120214865,
-   "place": null,
-   "date": "2022-06-04"
   }
  ],
  "wiki": {
   "title": "Western hognose snake",
   "url": "https://en.wikipedia.org/wiki/Western_hognose_snake",
-  "revision": 1354927430,
+  "revision": 1388024178,
   "sections": [
    {
     "h": null,
@@ -113,7 +113,7 @@
     "h": "Description",
     "level": 2,
     "paras": [
-     "The western hognose snake is a relatively small, stout-bodied snake. Its color and pattern is highly variable between subspecies, although most specimens appear much like rattlesnakes to the untrained eye, which appears to be Batesian mimicry. Males are considerably smaller than females, with adults rarely exceeding a total length (tail included) of 40–50 cm (15–20 inches). This snake gets its common name, \"hognose\", from the modified rostral (nose) scale that is formed in an upturned manner, providing a very \"hog-like\" look. Additionally, this adaptation makes this snake an adept burrower.",
+     "The western hognose snake is a relatively small, stout-bodied snake. Its color and pattern is highly variable between subspecies, although most specimens appear much like rattlesnakes to the untrained eye, which appears to be Batesian mimicry. Males are considerably smaller than females, with adults rarely exceeding a total length (tail included) of 40–50 cm (15–20 inches). This snake gets its common name, \"hognose\", from the modified rostral (nose) scale that is formed in an upturned manner, providing a very \"hog-like\" look. Additionally, this adaptation makes this snake an adept burrower. To add to the topic Hognose snakes also play dead when threatened.",
      "The species is not dangerous to humans, as no deaths or systemic effects from the extremely rare bite from this rear-fanged snake have been recorded. Although bites may uncommonly be medically significant, the species is not regarded as venomous. In the capture and incapacitation of prey the modified saliva is released from Duvernoy's Glands and travels down a groove in the snake's fang.",
      "In captivity, the species has been bred into more than 50 different \"designer\" color morphs."
     ]
@@ -150,6 +150,14 @@
     "level": 3,
     "paras": [
      "Adult western hognose snakes have been observed in copulation as early as February and March. The species is oviparous, with females laying 4–23 elongate, thin-shelled eggs in June–August. The eggs take approximately 60 days to hatch. Each hatchling is 13–23 cm (5–9 in) in total length, and reaches sexual maturity after approximately two years (this is predominantly based on size, not so much age)."
+    ]
+   },
+   {
+    "h": "Predators",
+    "level": 2,
+    "paras": [
+     "The predators of a western hognose snake are primarily Hawks, Crows, Coyotes, foxes, raccoons, opossums other larger snake species in their native habitat will eat them",
+     "Humans also pose as a huge threat to Hognose snakes by killing them out of fear and anxiety often mistaking them as a rattle snake for their stout bodies and scale patterns"
     ]
    },
    {

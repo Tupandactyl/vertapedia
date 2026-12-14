@@ -1,10 +1,10 @@
 {
  "sci": "Trimeresurus erythrurus",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 146507,
   "name": "Trimeresurus erythrurus",
-  "observations": 186,
+  "observations": 201,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Trimeresurus_erythrurus",
   "common": "Spot-tailed Pitviper"
  },
@@ -50,6 +50,14 @@
    "date": "2025-06-22"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/670900437/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Ashwin Viswanathan, some rights reserved (CC BY)",
+   "obs": 367374524,
+   "place": "Teirei Forest, Mizoram 796431, India",
+   "date": "2026-05-30"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/164374419/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Hassan Al-Razi, some rights reserved (CC BY-NC)",
@@ -64,14 +72,6 @@
    "obs": 290981941,
    "place": "Aizawl, Mizoram, IN",
    "date": "2019-10-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456301930/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Abdul Karim, some rights reserved (CC BY-NC)",
-   "obs": 254712571,
-   "place": "Chattogram",
-   "date": "2021-01-15"
   }
  ],
  "wiki": {

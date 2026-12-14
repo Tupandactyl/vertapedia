@@ -1,10 +1,10 @@
 {
  "sci": "Rhabdophis angeli",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 28847,
   "name": "Rhabdophis angeli",
-  "observations": 20,
+  "observations": 22,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Rhabdophis_angeli",
   "common": "Angel’s Keelback"
  },
@@ -42,12 +42,12 @@
    "date": "2026-05-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/622044652/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/594946995/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) 7017, some rights reserved (CC BY-NC)",
-   "obs": 341668146,
-   "place": "广东梧桐山风景名胜区, 深圳市, 广东省, CN",
-   "date": "2026-03-07"
+   "attribution": "(c) st10008, some rights reserved (CC BY-NC)",
+   "obs": 328336767,
+   "place": "中国广东省深圳市南山区",
+   "date": "2025-04-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/663818561/{size}.jpg",
@@ -58,20 +58,20 @@
    "date": "2026-05-17"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/622044652/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) 7017, some rights reserved (CC BY-NC)",
+   "obs": 341668146,
+   "place": "广东梧桐山风景名胜区, 深圳市, 广东省, CN",
+   "date": "2026-03-07"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/432889449/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) ong-siau-kun, some rights reserved (CC BY-NC)",
    "obs": 242804131,
    "place": "Guangdong, CN",
    "date": "2024-09-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/748987093/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) giant_hydro, some rights reserved (CC BY-NC)",
-   "obs": 407561139,
-   "place": "广东梧桐山风景名胜区, 深圳市, 广东省, CN",
-   "date": "2026-09-23"
   }
  ],
  "wiki": {
@@ -125,18 +125,25 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/588089480/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/107639914/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) guliwu_island, some rights reserved (CC BY-NC), uploaded by guliwu_island",
-   "photo": 588089480,
+   "attribution": "(c) guliwu_island, certains droits réservés (CC BY-NC), publiées par guliwu_island",
+   "photo": 107639914,
    "pos": 0
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/107639914/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/227874354/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) guliwu_island, some rights reserved (CC BY-NC), uploaded by guliwu_island",
-   "photo": 107639914,
-   "pos": 1
+   "attribution": "(c) luzhuoyu, certains droits réservés (CC BY-NC), publiées par luzhuoyu",
+   "photo": 227874354,
+   "pos": 2
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/588089480/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) guliwu_island, certains droits réservés (CC BY-NC), publiées par guliwu_island",
+   "photo": 588089480,
+   "pos": 4
   }
  ]
 }

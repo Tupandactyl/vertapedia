@@ -1,16 +1,46 @@
 {
  "sci": "Telescopus forskali",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1695401,
   "name": "Telescopus forskali",
-  "observations": 0,
+  "observations": 4,
   "wikipedia_url": null,
   "common": "Oman Cat Snake"
  },
- "photos": [],
+ "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767106063/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Leonid A. Neymark, some rights reserved (CC BY-NC)",
+   "obs": 416520500,
+   "place": "Дофар, Оман",
+   "date": "2026-11-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246383525/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Vojtěch Víta, some rights reserved (CC BY-NC)",
+   "obs": 143643792,
+   "place": "Dafár, Omán",
+   "date": "2015-10-07"
+  }
+ ],
  "wiki": null,
- "curated": [],
- "commons": [],
- "commons_checked": "2026-11-16"
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13570783/{size}.jpeg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Roberto Sindaco, some rights reserved (CC BY-NC-SA), uploaded by Roberto Sindaco",
+   "photo": 13570783,
+   "pos": 0
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/287587949/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Khalid Alastad, some rights reserved (CC BY-NC-SA), uploaded by Khalid Alastad",
+   "photo": 287587949,
+   "pos": 1
+  }
+ ]
 }

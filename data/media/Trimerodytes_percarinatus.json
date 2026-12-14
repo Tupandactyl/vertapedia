@@ -1,18 +1,18 @@
 {
  "sci": "Trimerodytes percarinatus",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1119882,
   "name": "Trimerodytes percarinatus",
-  "observations": 1206,
+  "observations": 1268,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Trimerodytes_percarinatus",
   "common": "Mountain Water Snake"
  },
  "photos": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/122332630/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Lawrence Hylton, some rights reserved (CC BY)",
+   "license": "cc-by-nc",
+   "attribution": "(c) Lawrence Hylton, some rights reserved (CC BY-NC)",
    "obs": 74818857,
    "place": null,
    "date": "2021-04-21"
@@ -50,20 +50,20 @@
    "date": "2022-07-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/414844024/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Dallin Kohler, some rights reserved (CC BY-NC)",
-   "obs": 233426928,
-   "place": "中国572542",
-   "date": "2024-08-02"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/645381430/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) tongsir, some rights reserved (CC BY-NC)",
    "obs": 353757561,
    "place": "Tai Po Kau, Hong Kong",
    "date": "2026-04-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/414844024/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dallin Kohler, some rights reserved (CC BY-NC)",
+   "obs": 233426928,
+   "place": "中国572542",
+   "date": "2024-08-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/365588204/{size}.jpg",

@@ -1,10 +1,10 @@
 {
  "sci": "Pseudocerastes persicus",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 30992,
   "name": "Pseudocerastes persicus",
-  "observations": 60,
+  "observations": 61,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Pseudocerastes",
   "common": "Persian Horned Viper"
  },
@@ -32,6 +32,14 @@
    "obs": 4401005,
    "place": "Ras Al Khaymah, AE",
    "date": "2016-10-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/337662801/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Mohammad Khatibi Bayqi, some rights reserved (CC BY)",
+   "obs": 192357048,
+   "place": "Garmsar",
+   "date": "2023-11-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/65323525/{size}.jpg",
@@ -64,14 +72,6 @@
    "obs": 123957080,
    "place": "Sistan and Baluchistan",
    "date": "2021-10-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30809588/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Parham Beyhaghi, some rights reserved (CC BY-NC)",
-   "obs": 19965987,
-   "place": "Ardakan, Yazd, Iran",
-   "date": "2018-10-03"
   }
  ],
  "wiki": {

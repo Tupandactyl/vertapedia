@@ -1,10 +1,10 @@
 {
  "sci": "Leptophis marginatus",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1603570,
   "name": "Leptophis marginatus",
-  "observations": 272,
+  "observations": 281,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Leptophis_marginatus",
   "common": "Southern Green Parrot Snake"
  },
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Leptophis marginatus",
   "url": "https://en.wikipedia.org/wiki/Leptophis_marginatus",
-  "revision": 1355164298,
+  "revision": 1389126473,
   "sections": [
    {
     "h": null,
@@ -90,11 +90,18 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/537338258/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Thiago Gonçalves Coronado Antunes, some rights reserved (CC BY-NC), uploaded by Thiago Gonçalves Coronado Antunes",
+   "photo": 537338258,
+   "pos": 0
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/271042200/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Lucas Fornero, some rights reserved (CC BY-NC), uploaded by Lucas Fornero",
    "photo": 271042200,
-   "pos": 0
+   "pos": 1
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57174599/{size}.jpeg",
@@ -108,7 +115,7 @@
    "license": "cc-by",
    "attribution": "(c) B. Phalan, some rights reserved (CC BY), uploaded by B. Phalan",
    "photo": 85321741,
-   "pos": 4
+   "pos": 5
   }
  ]
 }

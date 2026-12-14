@@ -1,22 +1,14 @@
 {
  "sci": "Magliophis exiguus",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 64004,
   "name": "Magliophis exiguus",
-  "observations": 77,
+  "observations": 78,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Magliophis_exiguus",
   "common": "Ground Snake"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5442970/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) kjcl, some rights reserved (CC BY-NC)",
-   "obs": 4502191,
-   "place": "Bosque Estatal de Guánica, Guayanilla, PR, US",
-   "date": "2016-11-05"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31035223/{size}.jpeg",
    "license": "cc-by-nc",
@@ -42,20 +34,20 @@
    "date": "2021-05-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/384478280/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) John Thomlinson, some rights reserved (CC BY)",
-   "obs": 217340865,
-   "place": "Cambalache State Forest, Arecibo 00652, Puerto Rico",
-   "date": "2003-10-25"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/219606797/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Zachary Lange, some rights reserved (CC BY-NC)",
    "obs": 129239584,
    "place": null,
    "date": "2022-08-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/384478280/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) John Thomlinson, some rights reserved (CC BY)",
+   "obs": 217340865,
+   "place": "Cambalache State Forest, Arecibo 00652, Puerto Rico",
+   "date": "2003-10-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/128353697/{size}.jpg",
@@ -72,12 +64,20 @@
    "obs": 1050306,
    "place": "Las Piedras, Puerto Rico",
    "date": "2014-10-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/126535768/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) viejosanjuan, some rights reserved (CC BY-NC)",
+   "obs": 77374962,
+   "place": "Puerto Rico, Cayey, PR, US",
+   "date": "2021-05-04"
   }
  ],
  "wiki": {
   "title": "Magliophis exiguus",
   "url": "https://en.wikipedia.org/wiki/Magliophis_exiguus",
-  "revision": 1355160757,
+  "revision": 1389164946,
   "sections": [
    {
     "h": null,

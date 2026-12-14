@@ -1,6 +1,6 @@
 {
  "sci": "Tropidodipsas philippii",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 28259,
   "name": "Tropidodipsas philippii",
@@ -34,20 +34,20 @@
    "date": "2025-08-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64742949/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Chris Gruenwald Herp.mx, some rights reserved (CC BY-NC)",
-   "obs": 40839010,
-   "place": "Minatitlán Municipality, Colima, Mexico",
-   "date": "2019-09-21"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585513918/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Leonardo M. Martínez-Campos, some rights reserved (CC BY-NC)",
    "obs": 323577170,
    "place": "Mexico",
    "date": "2025-10-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64742949/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Chris Gruenwald Herp.mx, some rights reserved (CC BY-NC)",
+   "obs": 40839010,
+   "place": "Minatitlán Municipality, Colima, Mexico",
+   "date": "2019-09-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/694905161/{size}.jpg",
@@ -58,32 +58,67 @@
    "date": "2026-07-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52883964/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Edgar F Gomez Camorlinga, some rights reserved (CC BY-NC)",
-   "obs": 33657775,
-   "place": "La Huerta, Jal., México",
-   "date": "2019-09-13"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/138811262/{size}.jpeg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) Alfredo Diaz Torres, some rights reserved (CC BY-NC-SA)",
    "obs": 84455054,
    "place": "28423, México",
    "date": "2021-06-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/52883964/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Edgar F Gomez Camorlinga, some rights reserved (CC BY-NC)",
+   "obs": 33657775,
+   "place": "La Huerta, Jal., México",
+   "date": "2019-09-13"
   }
  ],
  "wiki": {
   "title": "Tropidodipsas philippii",
   "url": "https://en.wikipedia.org/wiki/Tropidodipsas_philippii",
-  "revision": 1355161800,
+  "revision": 1388512429,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "Tropidodipsas philippii, Philippi's snail-eating snake, is a species of snake in the family, Colubridae. It is found in Mexico."
+     "Tropidodipsas philippii, also known commonly as Philippi's snail-eating snake, Philippi's snail sucker, and caracolera de Phillipi in Mexican Spanish, is a species of snake in the subfamily Dipsadinae of the family Colubridae. The species is endemic to Mexico."
+    ]
+   },
+   {
+    "h": "Etymology",
+    "level": 2,
+    "paras": [
+     "The specific name, philippii, is in honor of German-Chilean zoologist Rodolfo Armando Philippi."
+    ]
+   },
+   {
+    "h": "Geographic distribution",
+    "level": 2,
+    "paras": [
+     "Tropidodipsas philippii is found in western coastal Mexico, in the Mexican states of Colima, Jalisco, Nayarit, Oaxaca, and Sinaloa."
+    ]
+   },
+   {
+    "h": "Habitat",
+    "level": 2,
+    "paras": [
+     "The preferred natural habitats of Tropidodipsas philippii are shrubland and forest, at elevations from near sea level to 850 m (2,790 ft)."
+    ]
+   },
+   {
+    "h": "Behavior",
+    "level": 2,
+    "paras": [
+     "Tropidodipsas philippii is arboreal."
+    ]
+   },
+   {
+    "h": "Reproduction",
+    "level": 2,
+    "paras": [
+     "Tropidodipsas philippii is oviparous."
     ]
    }
   ]

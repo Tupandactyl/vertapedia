@@ -1,22 +1,14 @@
 {
  "sci": "Psomophis genimaculatus",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 28876,
   "name": "Psomophis genimaculatus",
-  "observations": 65,
+  "observations": 66,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Psomophis_genimaculatus",
   "common": "Spirit Diminutive Snake"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245309415/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jamie Adams, some rights reserved (CC BY-NC)",
-   "obs": 143045461,
-   "place": "Pocone, MT, BR",
-   "date": "2022-08-18"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/643697672/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 352721130,
    "place": "Avenida Prolongación, Trinidad, Departamento del Beni, BO",
    "date": "2026-04-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245309415/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jamie Adams, some rights reserved (CC BY-NC)",
+   "obs": 143045461,
+   "place": "Pocone, MT, BR",
+   "date": "2022-08-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/582720256/{size}.jpg",
@@ -50,20 +50,20 @@
    "date": "2017-10-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/571940796/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ken Chamberlain, some rights reserved (CC BY-NC)",
-   "obs": 316557092,
-   "place": "Poconé - State of Mato Grosso, 78175-000, Brazil",
-   "date": "2025-09-04"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/518503192/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) zainedib, some rights reserved (CC BY-NC)",
    "obs": 288328553,
    "place": "Pousada Piuval",
    "date": "2025-06-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/571940796/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ken Chamberlain, some rights reserved (CC BY-NC)",
+   "obs": 316557092,
+   "place": "Poconé - State of Mato Grosso, 78175-000, Brazil",
+   "date": "2025-09-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727328025/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Psomophis genimaculatus",
   "url": "https://en.wikipedia.org/wiki/Psomophis_genimaculatus",
-  "revision": 1355161186,
+  "revision": 1389168336,
   "sections": [
    {
     "h": null,

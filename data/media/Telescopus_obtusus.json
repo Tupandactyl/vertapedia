@@ -1,10 +1,10 @@
 {
  "sci": "Telescopus obtusus",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1711815,
   "name": "Telescopus obtusus",
-  "observations": 13,
+  "observations": 17,
   "wikipedia_url": null,
   "common": null
  },
@@ -18,12 +18,20 @@
    "date": "2022-02-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/641804092/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/73897893/{size}.jpeg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Stephanie Dolrenry, some rights reserved (CC BY-SA)",
+   "obs": 46593838,
+   "place": "Kajiado South, KE-KJ, KE",
+   "date": "2020-05-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/683914257/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) javilangonzalez, some rights reserved (CC BY-NC)",
-   "obs": 351677391,
-   "place": "Bench Sheko, Etiopía",
-   "date": "2026-04-21"
+   "attribution": "(c) Abdi Hassen Farid, some rights reserved (CC BY-NC)",
+   "obs": 374187202,
+   "place": "ኬብሮድሃር, Ethiopia",
+   "date": "2026-06-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/531105782/{size}.jpg",
@@ -34,12 +42,12 @@
    "date": "2025-07-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/693522234/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Megan Claase, some rights reserved (CC BY-NC)",
-   "obs": 379156039,
-   "place": "Pibor, Jonglei, SS",
-   "date": "2026-07-07"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/50460904/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Annika Lindqvist, some rights reserved (CC BY)",
+   "obs": 32188130,
+   "place": "Heshima Best Camping, Archers Post, Kenya",
+   "date": "2019-08-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/517424101/{size}.jpg",
@@ -56,22 +64,6 @@
    "obs": 259389003,
    "place": "Loitokitok, Kenya",
    "date": "2014-02-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347302309/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Mathieu Mahamoud-Issa, some rights reserved (CC BY-NC)",
-   "obs": 197220240,
-   "place": "Assamo, Djibouti",
-   "date": "2019-03-13"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252504543/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) mark spicer, some rights reserved (CC BY-NC)",
-   "obs": 146815928,
-   "place": "W6JF+5C2, Hargeysa, Somalia",
-   "date": "2023-01-18"
   }
  ],
  "wiki": {

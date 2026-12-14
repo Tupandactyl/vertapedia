@@ -1,10 +1,10 @@
 {
  "sci": "Rhabdophis nuchalis",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 28834,
   "name": "Rhabdophis nuchalis",
-  "observations": 49,
+  "observations": 51,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Rhabdophis_nuchalis",
   "common": "Groove-necked Keel-back"
  },
@@ -32,6 +32,14 @@
    "obs": 341472323,
    "place": "Hanzhong, Shaanxi, CN",
    "date": "2025-07-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/759020638/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) parnassius, some rights reserved (CC BY-NC)",
+   "obs": 412500454,
+   "place": "Qingchuan County, Guangyuan, Sichuan, Cina",
+   "date": "2026-06-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/686872326/{size}.jpg",
@@ -64,26 +72,46 @@
    "obs": 386513920,
    "place": "中国 四川省广元市青川县 唐家河国家级自然保护区唐青线四川唐家河国家级自然保护区",
    "date": "2026-07-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/397251265/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) 鐦鍆錒/锎钔锕（Man Hoimoon）, some rights reserved (CC BY-NC)",
-   "obs": 224156743,
-   "place": "四川省广元市青川县青溪镇唐青线",
-   "date": "2024-06-21"
   }
  ],
  "wiki": {
   "title": "Rhabdophis nuchalis",
   "url": "https://en.wikipedia.org/wiki/Rhabdophis_nuchalis",
-  "revision": 1327799403,
+  "revision": 1390241838,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
      "Rhabdophis nuchalis, commonly known as the Hubei keelback, is a venomous keelback snake in the family Colubridae found in northeast India, Myanmar, China, and Vietnam."
+    ]
+   },
+   {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
+     "Boulenger first described the species in 1891 under the name Tropidonotus nuchalis with a specimen from Hubei, China. Parker moved the species to the genus Natrix in 1925. However, Malnate restored the species to the genus Rhabdophis in 1960 following a study of morphological differences among snakes classified under Natrix. The genus had originally been established by Fitzinger in 1843 with R. subminiatus as its type species. Rhabdophis pentasupralabialis was described by Jiang and Zhao in 1983 and formerly classified as a subspecies of R. nuchalis but is now recognized as a separate species. The name nuchalis is thought to refer to a groove along the back of its neck, but the meaning was not specified in the original description."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "Rhabdophis nuchalis has six supralabial scales with the fifth scale being the longest. This distinguishes it from R. pentasupralabialis which has only five. The dorsal scales and body length of the two species are also different. R. Nuchalis typically has one smooth row of dorsal scales, sometimes two and has a reported length of 600 mm. Compared to R. pentasupralabialis with two to three smooth rows and a reported length of 500 mm. Members of the R. nuchalis species group mostly have narrower heads with smaller bodies and less striking coloration than other snakes of the genus."
+    ]
+   },
+   {
+    "h": "Distribution, Diet and Reproduction",
+    "level": 2,
+    "paras": [
+     "Commonly known as the Hubei keelback, Rhabdophis nuchalis is widely distributed in China. The species is oviparous and mainly feeds on earthworms and firefly larvae. The species current diet differs from what its ancestors consumed which were primarily amphibians. Previous studies suggest that earthworms and slugs are the main prey of snakes belonging to the R. nuchalis species group."
+    ]
+   },
+   {
+    "h": "Chemical Defense",
+    "level": 2,
+    "paras": [
+     "A distinctive feature of the genus Rhabdophis is the presence of specialized glands beneath the skin. These are known as nuchal glands when located in the neck and dorsal glands when located along the back. Research published in 2020 found that members of the R. nuchalis group retained their chemical defenses despite an evolutionary change in diet."
     ]
    }
   ]

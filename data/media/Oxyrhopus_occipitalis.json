@@ -1,10 +1,10 @@
 {
  "sci": "Oxyrhopus occipitalis",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 29160,
   "name": "Oxyrhopus occipitalis",
-  "observations": 197,
+  "observations": 205,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Oxyrhopus_occipitalis",
   "common": "Yellow-headed Flame-Snake"
  },
@@ -42,6 +42,14 @@
    "date": "2021-08-18"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767467520/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Cullen Hanks, some rights reserved (CC BY)",
+   "obs": 416702595,
+   "place": "Pedra Branca do Amaparí, BR-AP, BR",
+   "date": "2026-11-20"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/652751602/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) damienesquerre2, some rights reserved (CC BY-NC)",
@@ -64,14 +72,6 @@
    "obs": 301336727,
    "place": "Maynas, PE-LO, PE",
    "date": "2025-07-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98218891/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) dhfischer, some rights reserved (CC BY)",
-   "obs": 61381884,
-   "place": "Santa Cruz  Biological Reserve",
-   "date": "2010-01-28"
   }
  ],
  "wiki": {
@@ -92,14 +92,14 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98218891/{size}.jpg",
    "license": "cc-by",
-   "attribution": "(c) dhfischer, some rights reserved (CC BY), uploaded by dhfischer",
+   "attribution": "(c) dhfischer, certains droits réservés (CC BY), publiées par dhfischer",
    "photo": 98218891,
    "pos": 0
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/711552/{size}.jpg",
    "license": "cc-by-nc-sa",
-   "attribution": "(c) Roberto Sindaco, some rights reserved (CC BY-NC-SA), uploaded by Roberto Sindaco",
+   "attribution": "(c) Roberto Sindaco, certains droits réservés (CC BY-NC-SA), publiées par Roberto Sindaco",
    "photo": 711552,
    "pos": 2
   }

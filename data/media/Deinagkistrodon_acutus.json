@@ -1,10 +1,10 @@
 {
  "sci": "Deinagkistrodon acutus",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 30685,
   "name": "Deinagkistrodon acutus",
-  "observations": 865,
+  "observations": 941,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Deinagkistrodon",
   "common": "Chinese Moccasin"
  },
@@ -26,12 +26,12 @@
    "date": "2023-07-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29333238/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20021778/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Tunyu Chen, some rights reserved (CC BY-NC)",
-   "obs": 19111887,
-   "place": "Taiwan",
-   "date": "2018-10-16"
+   "attribution": "(c) Liu JimFood, some rights reserved (CC BY-NC)",
+   "obs": 13607494,
+   "place": "台灣花蓮縣",
+   "date": "2013-05-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20022292/{size}.jpeg",
@@ -42,6 +42,14 @@
    "date": "2013-05-10"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354151737/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) shiguangshi, some rights reserved (CC BY-NC)",
+   "obs": 200702144,
+   "place": "浙江省宁波市余姚市大岚镇五福捧寿丹山赤水风景区",
+   "date": "2023-07-07"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/81583116/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Hao Chun Kung, some rights reserved (CC BY-NC)",
@@ -50,34 +58,26 @@
    "date": "2020-06-28"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29333238/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Tunyu Chen, some rights reserved (CC BY-NC)",
+   "obs": 19111887,
+   "place": "Taiwan",
+   "date": "2018-10-16"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354151825/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) shiguangshi, some rights reserved (CC BY-NC)",
    "obs": 200702215,
    "place": "Ningbo, CN-ZJ, CN",
    "date": "2022-10-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/144005847/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) jamesmifan, some rights reserved (CC BY-NC)",
-   "obs": 87351314,
-   "place": "336, Taiwan, Taoyuan City, Fuxing District, 桃園市復興區三光農場露營區",
-   "date": "2021-07-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/583781578/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Shaway Liu, some rights reserved (CC BY-NC)",
-   "obs": 322680379,
-   "place": "Taiwan",
-   "date": "2025-07-02"
   }
  ],
  "wiki": {
   "title": "Deinagkistrodon",
   "url": "https://en.wikipedia.org/wiki/Deinagkistrodon",
-  "revision": 1369497961,
+  "revision": 1380836905,
   "sections": [
    {
     "h": null,
@@ -104,7 +104,9 @@
     "h": "In culture",
     "level": 2,
     "paras": [
-     "The snake has been an object of veneration by indigenous Taiwanese peoples. The Paiwan for example believe it as the parent of their hero Aljis who saved them from famine and taught them agriculture; he transforms into a mountain hawk-eagle after his work is done and gives them his feathers in memory which their chiefs have worn since. The viper (vulung) also adorns their homes as a symbol of power."
+     "The snake has been an object of veneration by indigenous Taiwanese peoples.",
+     "The Paiwan believe it as the parent of their hero Aljis who saved them from famine and taught them agriculture; he transforms into a mountain hawk-eagle after his work is done and gives them his feathers in memory which their chiefs have worn since. The viper (vulung) also adorns their homes as a symbol of power.",
+     "In Rukai legend, a hundred pacer saved the life of a tribal leader. In return, the leader named the viper palrata, meaning \"our companion\". The vipers were henceforth treated as Rukai warriors and companions of the tribe. Patterns and totems of hundred pacers are reserved for tribal leaders."
     ]
    },
    {

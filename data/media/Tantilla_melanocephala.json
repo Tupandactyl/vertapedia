@@ -1,22 +1,14 @@
 {
  "sci": "Tantilla melanocephala",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 28498,
   "name": "Tantilla melanocephala",
-  "observations": 989,
+  "observations": 1034,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Tantilla_melanocephala",
   "common": "Black-headed Snake"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105133630/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Yair, some rights reserved (CC BY-NC)",
-   "obs": 65332192,
-   "place": "San Benito Abad, Sucre, CO",
-   "date": "2019-10-11"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55975813/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 35217258,
    "place": "Jaborandi, BA, BR",
    "date": "2019-11-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105133630/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Yair, some rights reserved (CC BY-NC)",
+   "obs": 65332192,
+   "place": "San Benito Abad, Sucre, CO",
+   "date": "2019-10-11"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/76694484/{size}.jpeg",
@@ -34,20 +34,20 @@
    "date": "2016-12-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/461845113/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Edivan De Souza, some rights reserved (CC BY)",
-   "obs": 257453341,
-   "place": "Parnamirim - RN, Brasil",
-   "date": "2025-01-05"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/735686323/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) katiafacure, some rights reserved (CC BY-NC)",
    "obs": 400864305,
    "place": "Uberaba, MG, BR",
    "date": "2026-09-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/461845113/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Edivan De Souza, some rights reserved (CC BY)",
+   "obs": 257453341,
+   "place": "Parnamirim - RN, Brasil",
+   "date": "2025-01-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611678718/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Tantilla melanocephala",
   "url": "https://en.wikipedia.org/wiki/Tantilla_melanocephala",
-  "revision": 1367006746,
+  "revision": 1387341471,
   "sections": [
    {
     "h": null,

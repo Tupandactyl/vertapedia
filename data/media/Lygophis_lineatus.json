@@ -1,10 +1,10 @@
 {
  "sci": "Lygophis lineatus",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 29597,
   "name": "Lygophis lineatus",
-  "observations": 236,
+  "observations": 248,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Lygophis_lineatus",
   "common": "Lined Ground Snake"
  },
@@ -42,6 +42,22 @@
    "date": "2017-01-19"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/583735507/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) ipacarai, some rights reserved (CC BY-NC)",
+   "obs": 322657094,
+   "place": "Barrancabermeja, Santander, CO",
+   "date": "2025-10-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/615297252/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Laura Mejia, some rights reserved (CC BY-NC)",
+   "obs": 338352976,
+   "place": "Arauca, Arauca, CO",
+   "date": "2026-02-11"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/62809093/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Jeir Ortega Galvan, some rights reserved (CC BY-NC)",
@@ -56,28 +72,12 @@
    "obs": 336145753,
    "place": "Iracoubo 97350, Guyane française",
    "date": "2026-01-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/379638954/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Vincent Rufray, some rights reserved (CC BY-NC)",
-   "obs": 214763627,
-   "place": "Kourou 97310, Guyane française",
-   "date": "2014-12-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/479841831/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Maël Dewynter, some rights reserved (CC BY-NC)",
-   "obs": 267036987,
-   "place": "Sinnamary 97315, Guyane française",
-   "date": "2012-01-13"
   }
  ],
  "wiki": {
   "title": "Lygophis lineatus",
   "url": "https://en.wikipedia.org/wiki/Lygophis_lineatus",
-  "revision": 1355160708,
+  "revision": 1387340593,
   "sections": [
    {
     "h": null,

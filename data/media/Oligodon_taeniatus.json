@@ -1,22 +1,14 @@
 {
  "sci": "Oligodon taeniatus",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 29224,
   "name": "Oligodon taeniatus",
-  "observations": 320,
+  "observations": 333,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Oligodon_taeniatus",
   "common": "Striped Kukri Snake"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/352586733/{size}.jpeg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Chris Oldnall, some rights reserved (CC BY-SA)",
-   "obs": 199897399,
-   "place": "Phú Chánh, Tân Uyên District, Binh Duong, Vietnam",
-   "date": "2024-02-19"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/205395968/{size}.jpeg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 121382243,
    "place": "74 หมู่ที่ 5 74 Tambon Kabin Amphoe Kabin Buri, Chang Wat Prachin Buri 25110, Thailand",
    "date": "2007-07-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/352586733/{size}.jpeg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Chris Oldnall, some rights reserved (CC BY-SA)",
+   "obs": 199897399,
+   "place": "Phú Chánh, Tân Uyên District, Binh Duong, Vietnam",
+   "date": "2024-02-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/438979540/{size}.jpg",
@@ -50,12 +50,20 @@
    "date": "2023-09-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111557905/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/167322658/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) ben-valentine, some rights reserved (CC BY-NC)",
-   "obs": 68837595,
-   "place": "Krong Battambang, Cambodia",
-   "date": "2018-07-25"
+   "attribution": "(c) colintstrine, some rights reserved (CC BY-NC)",
+   "obs": 100265878,
+   "place": "Suranari, Mueang Nakhon Ratchasima District, Nakhon Ratchasima, Thailand",
+   "date": "2021-11-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/224908463/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) eakachai, some rights reserved (CC BY-NC)",
+   "obs": 132099778,
+   "place": "ตำบล ศรีบุญเรือง อำเภอ ชนบท ขอนแก่น 40180 ประเทศไทย",
+   "date": "2022-05-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/654966031/{size}.jpg",
@@ -64,14 +72,6 @@
    "obs": 359004245,
    "place": "Chatuchak, Bangkok 10900, Thailand",
    "date": "2026-05-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/352520171/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) SIFASV from Vietnam_Nguyen Van Tan, some rights reserved (CC BY-NC)",
-   "obs": 199862371,
-   "place": "Lấp Vò District, Dong Thap, Vietnam",
-   "date": "2024-02-18"
   }
  ],
  "wiki": {

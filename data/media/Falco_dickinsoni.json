@@ -1,10 +1,10 @@
 {
  "sci": "Falco dickinsoni",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 4661,
   "name": "Falco dickinsoni",
-  "observations": 249,
+  "observations": 264,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Dickinson's_kestrel",
   "common": "Dickinson's Kestrel"
  },
@@ -42,6 +42,14 @@
    "date": "2023-06-16"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/208541750/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 123120633,
+   "place": "Chobe, BW",
+   "date": "2022-06-22"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484796667/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Corné Rautenbach, some rights reserved (CC BY-NC)",
@@ -64,14 +72,6 @@
    "obs": 45490506,
    "place": "Sesheke, Zambia",
    "date": "2011-09-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/263326981/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Marc Henrion, some rights reserved (CC BY-NC)",
-   "obs": 152535143,
-   "place": "Machinga, Malawi",
-   "date": "2023-03-18"
   }
  ],
  "wiki": {
@@ -116,42 +116,42 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/752375822/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Josef Stulz, algunos derechos reservados (CC BY-NC), subido por Josef Stulz",
+   "attribution": "(c) Josef Stulz, some rights reserved (CC BY-NC), uploaded by Josef Stulz",
    "photo": 752375822,
    "pos": 0
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/355510349/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Julian Parsons, algunos derechos reservados (CC BY-NC), subido por Julian Parsons",
+   "attribution": "(c) Julian Parsons, some rights reserved (CC BY-NC), uploaded by Julian Parsons",
    "photo": 355510349,
    "pos": 1
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6804110/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Nik Borrow, algunos derechos reservados (CC BY-NC)",
+   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
    "photo": 6804110,
    "pos": 2
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/637721193/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) redshift3, algunos derechos reservados (CC BY-NC)",
+   "attribution": "(c) redshift3, some rights reserved (CC BY-NC)",
    "photo": 637721193,
    "pos": 3
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/301154388/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Russ Hoverman, algunos derechos reservados (CC BY-NC), subido por Russ Hoverman",
+   "attribution": "(c) Russ Hoverman, some rights reserved (CC BY-NC), uploaded by Russ Hoverman",
    "photo": 301154388,
    "pos": 4
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/216318942/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Eva-Maria Segner, algunos derechos reservados (CC BY-NC), subido por Eva-Maria Segner",
+   "attribution": "(c) Eva-Maria Segner, some rights reserved (CC BY-NC), uploaded by Eva-Maria Segner",
    "photo": 216318942,
    "pos": 5
   }

@@ -1,14 +1,22 @@
 {
  "sci": "Leptodrymus pulcherrimus",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 29716,
   "name": "Leptodrymus pulcherrimus",
-  "observations": 181,
+  "observations": 194,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Leptodrymus",
   "common": "Striped Lowland Snake"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/753327745/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Bruce Young, some rights reserved (CC BY-NC)",
+   "obs": 409683306,
+   "place": "Parque Nacional Santa Rosa, La Cruz, Guanacaste, CR",
+   "date": "2026-10-19"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8123361/{size}.jpg",
    "license": "cc-by-nc",
@@ -16,6 +24,14 @@
    "obs": 6432499,
    "place": "Cabañas, El Salvador",
    "date": "2016-08-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/753954413/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) wendyzunb, some rights reserved (CC BY-NC)",
+   "obs": 409993468,
+   "place": "8R24+FV6, Choluteca, Honduras",
+   "date": "2026-10-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459230020/{size}.jpg",
@@ -42,22 +58,6 @@
    "date": "2021-01-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/198760850/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Homúnculo Daimon, some rights reserved (CC BY-NC)",
-   "obs": 117677718,
-   "place": "San José, Pozos, Costa Rica",
-   "date": "2022-05-09"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/162766737/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) sputone, some rights reserved (CC BY-NC)",
-   "obs": 97826784,
-   "place": "Santa Cruz, Guanacaste, CR",
-   "date": "2021-10-10"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240289831/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Oliver Komar, some rights reserved (CC BY-NC)",
@@ -66,18 +66,18 @@
    "date": "2022-10-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/528653666/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/198760850/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) katryne, some rights reserved (CC BY-NC)",
-   "obs": 293735762,
-   "place": "Santa Cruz, Guanacaste, CR",
-   "date": "2025-06-28"
+   "attribution": "(c) Homúnculo Daimon, some rights reserved (CC BY-NC)",
+   "obs": 117677718,
+   "place": "San José, Pozos, Costa Rica",
+   "date": "2022-05-09"
   }
  ],
  "wiki": {
   "title": "Leptodrymus",
   "url": "https://en.wikipedia.org/wiki/Leptodrymus",
-  "revision": 1350672211,
+  "revision": 1385847055,
   "sections": [
    {
     "h": null,

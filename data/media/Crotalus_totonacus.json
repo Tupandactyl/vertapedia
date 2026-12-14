@@ -1,10 +1,10 @@
 {
  "sci": "Crotalus totonacus",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 30694,
   "name": "Crotalus totonacus",
-  "observations": 112,
+  "observations": 113,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Crotalus_totonacus",
   "common": "Totonacan Rattlesnake"
  },
@@ -34,6 +34,14 @@
    "date": "2007-06-06"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/154650331/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gerson Herrera, some rights reserved (CC BY-NC)",
+   "obs": 93318549,
+   "place": "87257 Tamps., México",
+   "date": "2021-08-31"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98053804/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Rancho Las Guacamayas, some rights reserved (CC BY-NC)",
@@ -50,14 +58,6 @@
    "date": "2024-06-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/122003439/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Iván Trinidad Ahumada Carrillo, some rights reserved (CC BY-NC)",
-   "obs": 74634188,
-   "place": "Tula, Tamps., México",
-   "date": "2016-10-08"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1599646/{size}.jpg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) Ron Savage, some rights reserved (CC BY-NC-SA)",
@@ -66,12 +66,12 @@
    "date": "2006-09-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/42553991/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/122003439/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Carlos G Velazco-Macias, some rights reserved (CC BY-NC)",
-   "obs": 27356671,
-   "place": "Allende, N.L., Mexico",
-   "date": "2019-04-20"
+   "attribution": "(c) Iván Trinidad Ahumada Carrillo, some rights reserved (CC BY-NC)",
+   "obs": 74634188,
+   "place": "Tula, Tamps., México",
+   "date": "2016-10-08"
   }
  ],
  "wiki": {

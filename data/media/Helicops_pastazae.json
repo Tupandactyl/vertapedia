@@ -1,6 +1,6 @@
 {
  "sci": "Helicops pastazae",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 29973,
   "name": "Helicops pastazae",
@@ -10,12 +10,28 @@
  },
  "photos": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/365278467/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Carlos A. Londoño Guarnizo, some rights reserved (CC BY-NC)",
+   "obs": 206527328,
+   "place": "San Vicente Del Caguán, Caquetá, Colombia",
+   "date": "2024-01-18"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67133289/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Mario Humberto Yánez-Muñoz, some rights reserved (CC BY-NC)",
    "obs": 42286390,
    "place": "Santa Elena, Sucumbíos",
    "date": "2004-04-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/219185588/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Paul Hoekman, some rights reserved (CC BY)",
+   "obs": 129010863,
+   "place": "Puerto Nariño, Amacayacu, Amazonas, Colombia",
+   "date": "2022-06-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/146712266/{size}.jpeg",
@@ -56,28 +72,12 @@
    "obs": 201292227,
    "place": "Loreto, PE",
    "date": "2024-02-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36522136/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) ruthalexandra, some rights reserved (CC BY-NC)",
-   "obs": 23587440,
-   "place": "Tena, EC-NA, EC",
-   "date": "2019-04-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/365278467/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Carlos A. Londoño Guarnizo, some rights reserved (CC BY-NC)",
-   "obs": 206527328,
-   "place": "San Vicente Del Caguán, Caquetá, Colombia",
-   "date": "2024-01-18"
   }
  ],
  "wiki": {
   "title": "Helicops pastazae",
   "url": "https://en.wikipedia.org/wiki/Helicops_pastazae",
-  "revision": 1377437971,
+  "revision": 1389162206,
   "sections": [
    {
     "h": null,

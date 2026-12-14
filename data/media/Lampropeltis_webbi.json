@@ -1,10 +1,10 @@
 {
  "sci": "Lampropeltis webbi",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 73843,
   "name": "Lampropeltis webbi",
-  "observations": 3,
+  "observations": 4,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Lampropeltis_webbi",
   "common": "Webb's Kingsnake"
  },
@@ -24,6 +24,14 @@
    "obs": 135421702,
    "place": "El Salto-Villa Unión, Pueblo Nuevo, Durango, MX",
    "date": "2022-09-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767022319/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Blaine Mazzetti, some rights reserved (CC BY-NC)",
+   "obs": 416480198,
+   "place": "Durango, MX",
+   "date": "2026-07-23"
   }
  ],
  "wiki": {
@@ -83,7 +91,5 @@
    "photo": 92345530,
    "pos": 1
   }
- ],
- "commons": [],
- "commons_checked": "2026-11-16"
+ ]
 }

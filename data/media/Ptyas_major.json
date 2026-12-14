@@ -1,22 +1,14 @@
 {
  "sci": "Ptyas major",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 797748,
   "name": "Ptyas major",
-  "observations": 3074,
+  "observations": 3180,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Greater_green_snake",
   "common": "Chinese Green Snake"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/23217407/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Tommy Hui, some rights reserved (CC BY-NC)",
-   "obs": 15473727,
-   "place": "Tai Po, Hong Kong",
-   "date": "2011-10-11"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/125109558/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,28 +18,12 @@
    "date": "2021-05-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/431461855/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/708327038/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Tommy Hui, some rights reserved (CC BY-NC)",
-   "obs": 242041604,
-   "place": "Lau Shui Heung Reservoir, Hong Kong",
-   "date": "2020-05-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/47604021/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) hokoonwong, some rights reserved (CC BY-NC)",
-   "obs": 30468427,
-   "place": "High West, Hong Kong",
-   "date": "2019-07-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/178661607/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) pyktsang, some rights reserved (CC BY-NC)",
-   "obs": 106362870,
-   "place": "Tai Mo Shan Country Park, Tai Mo Shan, New Territories, HK",
-   "date": "2019-05-19"
+   "attribution": "(c) Bolin Chiu, some rights reserved (CC BY-NC)",
+   "obs": 386844538,
+   "place": "臺灣島, 東區, 嘉義市, TW",
+   "date": "2026-07-30"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/713771227/{size}.jpg",
@@ -58,12 +34,20 @@
    "date": "2026-08-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/37917341/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/178661607/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) treefrog15, some rights reserved (CC BY-NC)",
-   "obs": 24521427,
-   "place": "972, 秀林鄉, , TW",
-   "date": "2019-04-17"
+   "attribution": "(c) pyktsang, some rights reserved (CC BY-NC)",
+   "obs": 106362870,
+   "place": "Tai Mo Shan Country Park, Tai Mo Shan, New Territories, HK",
+   "date": "2019-05-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/47604021/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) hokoonwong, some rights reserved (CC BY-NC)",
+   "obs": 30468427,
+   "place": "High West, Hong Kong",
+   "date": "2019-07-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58092756/{size}.jpeg",
@@ -72,6 +56,22 @@
    "obs": 36722407,
    "place": "Sa Pa, Lao Cai, Vietnam",
    "date": "2019-08-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/37917341/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) treefrog15, some rights reserved (CC BY-NC)",
+   "obs": 24521427,
+   "place": "972, 秀林鄉, , TW",
+   "date": "2019-04-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/506535590/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dallin Kohler, some rights reserved (CC BY-NC)",
+   "obs": 281958195,
+   "place": "中国242074",
+   "date": "2025-05-17"
   }
  ],
  "wiki": {
@@ -154,18 +154,18 @@
    "pos": 3
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/23217407/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Tommy Hui, some rights reserved (CC BY-NC), uploaded by Tommy Hui",
-   "photo": 23217407,
-   "pos": 4
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/716753614/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) 藜梓柠, some rights reserved (CC BY-NC), uploaded by 藜梓柠",
    "photo": 716753614,
    "pos": 5
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/527427376/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Timothy E Myer, some rights reserved (CC BY-NC), uploaded by Timothy E Myer",
+   "photo": 527427376,
+   "pos": 6
   }
  ]
 }

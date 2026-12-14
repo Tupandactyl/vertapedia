@@ -1,14 +1,23 @@
 {
  "sci": "Eristicophis macmahoni",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 31077,
   "name": "Eristicophis macmahoni",
-  "observations": 2,
+  "observations": 3,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Eristicophis",
   "common": "McMahon's Desert Viper"
  },
- "photos": [],
+ "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/759135699/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Mudassar Basri, some rights reserved (CC BY-NC)",
+   "obs": 412548951,
+   "place": "Anam Bastan, Pakistan",
+   "date": "2025-08-09"
+  }
+ ],
  "wiki": {
   "title": "Eristicophis",
   "url": "https://en.wikipedia.org/wiki/Eristicophis",

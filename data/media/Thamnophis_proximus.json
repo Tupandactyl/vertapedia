@@ -1,10 +1,10 @@
 {
  "sci": "Thamnophis proximus",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 60342,
   "name": "Thamnophis proximus",
-  "observations": 22311,
+  "observations": 22647,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Thamnophis_proximus",
   "common": "Western Ribbon Snake"
  },
@@ -16,6 +16,14 @@
    "obs": 6425558,
    "place": "North Arlington, Arlington, TX, USA",
    "date": "2017-05-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174035286/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sue Stutzman, some rights reserved (CC BY-NC)",
+   "obs": 103912224,
+   "place": "Montgomery County, TX, USA",
+   "date": "2021-12-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/122350320/{size}.jpeg",
@@ -34,14 +42,6 @@
    "date": "2021-01-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174035286/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Sue Stutzman, some rights reserved (CC BY-NC)",
-   "obs": 103912224,
-   "place": "Montgomery County, TX, USA",
-   "date": "2021-12-29"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10319310/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Tony Iwane, some rights reserved (CC BY-NC)",
@@ -58,26 +58,26 @@
    "date": "2024-06-21"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/749502671/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Royal Tyler, some rights reserved (CC BY-NC-SA)",
+   "obs": 407811276,
+   "place": "Elm Grove, LA 71051, USA",
+   "date": "2026-10-11"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7366890/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Philip Woods, some rights reserved (CC BY-NC)",
    "obs": 5907185,
    "place": "Port Aransas, TX 78373, USA",
    "date": "2017-04-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8388853/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Adam Cohen, some rights reserved (CC BY)",
-   "obs": 6606189,
-   "place": "Balcones District Park, Austin, TX, US",
-   "date": "2017-06-11"
   }
  ],
  "wiki": {
   "title": "Thamnophis proximus",
   "url": "https://en.wikipedia.org/wiki/Thamnophis_proximus",
-  "revision": 1354658275,
+  "revision": 1388474085,
   "sections": [
    {
     "h": null,
@@ -112,7 +112,7 @@
     "h": "Ecology",
     "level": 2,
     "paras": [
-     "T. proximus is a semiaquatic snake that occurs in a wide range of habitats, usually not far from water. It can be found from sea level to nearly 2,500 m (8,200 ft). It feeds on a range of invertebrates (earthworms, crayfish) and small vertebrates (lizards, fishes, and frogs, including tadpoles)."
+     "T. proximus is a semiaquatic snake that occurs in a wide range of habitats, usually not far from water. It can be found from sea level to nearly 2,500 m (8,200 ft). It feeds on a range of invertebrates (earthworms, crayfish) and small vertebrates (lizards, fishes, and frogs, including tadpoles). They serve as prey for birds (hawks, owls, egrets, herons) and mammals (coyotes, foxes, raccoons, minks)."
     ]
    }
   ]

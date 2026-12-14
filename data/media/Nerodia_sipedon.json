@@ -1,22 +1,14 @@
 {
  "sci": "Nerodia sipedon",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 29305,
   "name": "Nerodia sipedon",
-  "observations": 98984,
+  "observations": 99876,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Northern_water_snake",
   "common": "Common Watersnake"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/143246599/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nick Perfetuo, some rights reserved (CC BY-NC)",
-   "obs": 86905097,
-   "place": "Furnace St, Sharon, MA, US",
-   "date": "2021-07-13"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1586117/{size}.JPG",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 1263365,
    "place": "Honeywell Lane, Hyde Park, New York",
    "date": "2009-09-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/143246599/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nick Perfetuo, some rights reserved (CC BY-NC)",
+   "obs": 86905097,
+   "place": "Furnace St, Sharon, MA, US",
+   "date": "2021-07-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/200148022/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Common watersnake",
   "url": "https://en.wikipedia.org/wiki/Common_watersnake",
-  "revision": 1364143049,
+  "revision": 1387339440,
   "sections": [
    {
     "h": null,

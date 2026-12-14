@@ -1,10 +1,10 @@
 {
  "sci": "Lampropeltis annulata",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 515417,
   "name": "Lampropeltis annulata",
-  "observations": 519,
+  "observations": 526,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Mexican_milk_snake",
   "common": "Tamaulipan Milksnake"
  },
@@ -16,6 +16,14 @@
    "obs": 69732951,
    "place": null,
    "date": "2021-01-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769511279/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jason Guo 郭紫宸, some rights reserved (CC BY-NC)",
+   "obs": 417726035,
+   "place": "United States",
+   "date": "2026-11-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/305841613/{size}.jpg",
@@ -58,14 +66,6 @@
    "date": "2015-10-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174611208/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David G. Barker, some rights reserved (CC BY-NC)",
-   "obs": 104226447,
-   "place": "Brewster County, TX, USA",
-   "date": "1979-08-15"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462831504/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Graham Howe, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Mexican milk snake",
   "url": "https://en.wikipedia.org/wiki/Mexican_milk_snake",
-  "revision": 1354927125,
+  "revision": 1385322811,
   "sections": [
    {
     "h": null,

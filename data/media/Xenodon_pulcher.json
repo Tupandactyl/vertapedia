@@ -1,14 +1,22 @@
 {
  "sci": "Xenodon pulcher",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 146546,
   "name": "Xenodon pulcher",
-  "observations": 120,
+  "observations": 128,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Xenodon_pulcher",
   "common": "Banded Hognose Snake"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/756033424/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Bruno R. Möller, some rights reserved (CC BY-NC)",
+   "obs": 411017092,
+   "place": "Cáceres - MT, Brasil",
+   "date": "2026-10-19"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444885436/{size}.jpeg",
    "license": "cc-by-nc",
@@ -42,14 +50,6 @@
    "date": "2024-12-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/584511053/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) nicole_cuqui, some rights reserved (CC BY-NC)",
-   "obs": 323054956,
-   "place": "Santa Cruz, BO",
-   "date": "2025-10-25"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/107365656/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Abracaral, some rights reserved (CC BY-NC)",
@@ -58,20 +58,20 @@
    "date": "2020-12-09"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/584511053/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) nicole_cuqui, some rights reserved (CC BY-NC)",
+   "obs": 323054956,
+   "place": "Santa Cruz, BO",
+   "date": "2025-10-25"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/503476887/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Robert Dobbs, some rights reserved (CC BY-NC)",
    "obs": 280335720,
    "place": "Cordillera, Bolivia",
    "date": "2003-04-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14176292/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Roderick Peel, some rights reserved (CC BY-NC)",
-   "obs": 10249004,
-   "place": "Distrito Municipal 5, Santa Cruz de la Sierra, Bolivia",
-   "date": "2018-03-15"
   }
  ],
  "wiki": {

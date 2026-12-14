@@ -1,10 +1,10 @@
 {
  "sci": "Craspedocephalus malabaricus",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1304708,
   "name": "Craspedocephalus malabaricus",
-  "observations": 1724,
+  "observations": 1802,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Craspedocephalus_malabaricus",
   "common": "Malabarian Pit Viper"
  },
@@ -34,20 +34,20 @@
    "date": "2021-10-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/464930264/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Girish Gowda, some rights reserved (CC BY-NC)",
-   "obs": 259052327,
-   "place": "Guddekeri, Karnataka 577424, India",
-   "date": "2025-01-14"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/749880699/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Srujan Ogale, some rights reserved (CC BY-NC)",
    "obs": 407995697,
    "place": "Amboli, Maharashtra 416510, India",
    "date": "2026-09-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/464930264/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Girish Gowda, some rights reserved (CC BY-NC)",
+   "obs": 259052327,
+   "place": "Guddekeri, Karnataka 577424, India",
+   "date": "2025-01-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/286342112/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Craspedocephalus malabaricus",
   "url": "https://en.wikipedia.org/wiki/Craspedocephalus_malabaricus",
-  "revision": 1349894329,
+  "revision": 1388013355,
   "sections": [
    {
     "h": null,
@@ -99,14 +99,17 @@
     "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "The species is endemic to Western Ghats mountains, occurring along the southern and western India at 600–2,000 metres (2,000–6,600 ft) elevation. The type locality is the Western Ghats of southwestern India. Records of this species are from Silent Valley, western Nilgiris, Wayanad, Coorg, Malnad region of Karnataka, Castle Rock, Goa and northwards into Maharashtra in the Amboli hills and Kolhapur area. It inhabits riparian forests and is very partial to hill streams and torrents, situated within dense wet rainforests, sometimes also evergreen and deciduous forests, where it may be found on the ground, on rocks present in stream beds, on low vegetation, or in shrubs."
+     "The species is endemic to Western Ghats mountains, occurring along the southern and western India at 600–2,000 metres (2,000–6,600 ft) elevation. The type locality is the Western Ghats of southwestern India. Records of this species are from Silent Valley, western Nilgiris, Wayanad, Coorg, Malnad region of Karnataka, Castle Rock, Goa and northwards into Maharashtra in the Amboli hills and Kolhapur area. It inhabits riparian forests and is very partial to hill streams and torrents, situated within dense wet rainforests, sometimes also evergreen and deciduous forests, where it may be found on the ground, on rocks present in stream beds, on low vegetation, or in shrubs. Individuals used diverse habitats from dense forests to forest edge vegetation, especially during the monsoon."
     ]
    },
    {
     "h": "Ecology",
     "level": 2,
     "paras": [
-     "The Malabar pit viper is nocturnal and usually inactive in the day, sometimes seen basking on rocks or trees near streams. It is more commonly encountered during the monsoon months. The species preys upon frogs, lizards, nestling birds, musk shrews, mice and other small animals."
+     "The Malabar pit viper is nocturnal and usually inactive in the day, sometimes seen basking on rocks or trees near streams. It is more commonly encountered during the monsoon months. The species preys upon frogs, lizards, nestling birds, musk shrews, mice, other small animals, rarely land snails and eels, and is also known to be cannibalistic in captivity with an adult observed to eat a young Malabar pit viper.",
+     "The Malabar pit viper has been observed to forage by remaining underwater for up to 20 minutes suggesting apnoea (suspension of external breathing) - a behaviour usually associated with aquatic snake species.",
+     "Mating is usually during the monsoon season with behaviour mostly consistent with other Vipers, except the observation of a female dragging a male during coitus which is a behaviour usually seen in arboreal snake species.",
+     "The Malabar pit viper is commonly killed by vehicular traffic on roads that traverse the Western Ghats mountains."
     ]
    },
    {

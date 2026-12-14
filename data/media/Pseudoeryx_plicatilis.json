@@ -1,10 +1,10 @@
 {
  "sci": "Pseudoeryx plicatilis",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 28932,
   "name": "Pseudoeryx plicatilis",
-  "observations": 124,
+  "observations": 130,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Pseudoeryx_plicatilis",
   "common": "South American Pond Snake"
  },
@@ -16,6 +16,14 @@
    "obs": 132103796,
    "place": "State of Amazonas, Brazil",
    "date": "2019-12-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/651771846/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Edwin Lopez Claros, some rights reserved (CC BY-NC)",
+   "obs": 357354366,
+   "place": "Curillo, Caquetá, Colombia",
+   "date": "2026-05-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/175524977/{size}.jpeg",
@@ -42,14 +50,6 @@
    "date": "1998-02-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611094188/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Lucas Botelho, some rights reserved (CC BY-NC)",
-   "obs": 336297537,
-   "place": "Parque Nacional Nascentes do Lago Jari, Amazonas, Brasil",
-   "date": "2024-02-22"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/280859922/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Yoshitaka Tahara, some rights reserved (CC BY-NC)",
@@ -58,12 +58,12 @@
    "date": "2008-08-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/651771846/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611094188/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Edwin Lopez Claros, some rights reserved (CC BY-NC)",
-   "obs": 357354366,
-   "place": "Curillo, Caquetá, Colombia",
-   "date": "2026-05-01"
+   "attribution": "(c) Lucas Botelho, some rights reserved (CC BY-NC)",
+   "obs": 336297537,
+   "place": "Parque Nacional Nascentes do Lago Jari, Amazonas, Brasil",
+   "date": "2024-02-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/81522798/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Pseudoeryx plicatilis",
   "url": "https://en.wikipedia.org/wiki/Pseudoeryx_plicatilis",
-  "revision": 1355386736,
+  "revision": 1387341082,
   "sections": [
    {
     "h": null,

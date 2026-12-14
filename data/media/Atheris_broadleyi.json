@@ -1,6 +1,6 @@
 {
  "sci": "Atheris broadleyi",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 94804,
   "name": "Atheris broadleyi",
@@ -42,20 +42,20 @@
    "date": "2024-04-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/453051541/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Clément Aubert, some rights reserved (CC BY-NC)",
-   "obs": 253060375,
-   "place": "Fiko, Cameroun",
-   "date": "2021-12-09"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/400637521/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Gwili Gibbon, some rights reserved (CC BY-NC)",
    "obs": 225944157,
    "place": "Ouesso, Republic of the Congo",
    "date": "2024-03-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/453051541/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Clément Aubert, some rights reserved (CC BY-NC)",
+   "obs": 253060375,
+   "place": "Fiko, Cameroun",
+   "date": "2021-12-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/498527048/{size}.jpg",
@@ -69,21 +69,34 @@
  "wiki": {
   "title": "Atheris broadleyi",
   "url": "https://en.wikipedia.org/wiki/Atheris_broadleyi",
-  "revision": 1373699319,
+  "revision": 1381879557,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "Atheris broadleyi, or Broadley's bush viper, is an arboreal species of viper found in Cameroon, Central African Republic, the Republic of the Congo, and (possibly) Nigeria. The species gets its name in honour of the late Donald G. Broadley, a famous African herpetologist. As with all vipers, A. broadleyi is venomous."
+     "Atheris broadleyi, also known commonly as Broadley's bush viper, is an arboreal species of venomous snake in the subfamily Viperinae of the family Viperidae. The species is native to Cameroon, the Central African Republic, the Republic of the Congo, and possibly Nigeria."
+    ]
+   },
+   {
+    "h": "Etymology",
+    "level": 2,
+    "paras": [
+     "Atheris broadleyi is named in honour of the late Donald G. Broadley, an African herpetologist."
     ]
    },
    {
     "h": "Description",
     "level": 2,
     "paras": [
-     "Atheris broadleyi is a medium-sized, rough scaled viper with varying colours and patterns. It has been thought of as a colour morph of Atheris squamigera on multiple occasions and is very similar in appearance.",
-     "The venom from Broadley's bush vipers is mainly hemotoxic."
+     "Atheris broadleyi is a medium-sized, rough scaled viper with varying colours and patterns. It has been thought of as a colour morph of Atheris squamigera on multiple occasions and is very similar in appearance."
+    ]
+   },
+   {
+    "h": "Venom",
+    "level": 2,
+    "paras": [
+     "The venom of Broadley's bush viper is mainly hemotoxic."
     ]
    },
    {
@@ -94,10 +107,10 @@
     ]
    },
    {
-    "h": "Distribution",
+    "h": "Geographic distribution",
     "level": 2,
     "paras": [
-     "Atheris broadleyi is widely distributed in Cameroon, and its range extends into the Central African Republic and the Republic of the Congo. Its presence in Nigeria requires confirmation. Records from Gabon are considered erraneous.",
+     "Atheris broadleyi is widely distributed in Cameroon, and its range extends into the Central African Republic and the Republic of the Congo. Its presence in Nigeria requires confirmation. Records from Gabon are considered erroneous.",
      "The type locality of Atheris broadleyi is in the vicinity of Lipondji village, East Province, Cameroon."
     ]
    },
@@ -105,7 +118,7 @@
     "h": "Behaviour",
     "level": 2,
     "paras": [
-     "Atheris broadleyi is most often nocturnal, but has been known to bask in the sun. Similarly, they are most often arboreal, but have been known to hunt near and on the ground."
+     "Atheris broadleyi is most often nocturnal, but has been known to bask in the sun. Similarly, it is most often arboreal, but has been known to hunt near and on the ground."
     ]
    }
   ]

@@ -1,10 +1,10 @@
 {
  "sci": "Psomophis obtusus",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 28875,
   "name": "Psomophis obtusus",
-  "observations": 52,
+  "observations": 57,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Psomophis_obtusus",
   "common": "Wide Ground Snake"
  },
@@ -24,6 +24,14 @@
    "obs": 65185927,
    "place": "Departamento Las Colonias, Santa Fe, Argentina",
    "date": "2020-11-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/443423654/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Pablo H Capovilla, some rights reserved (CC BY)",
+   "obs": 248196745,
+   "place": "Santurce, Santa Fe, Argentina",
+   "date": "2024-10-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348584405/{size}.jpeg",
@@ -50,14 +58,6 @@
    "date": "2024-12-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/340461767/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Isaias Maximiliano Churruarin, some rights reserved (CC BY-NC)",
-   "obs": 193785629,
-   "place": "Nueve de Julio, Santa Fe, Argentina",
-   "date": "2023-12-11"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459071489/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Ramiro Pereira Garbero, some rights reserved (CC BY-NC)",
@@ -66,18 +66,18 @@
    "date": "2024-12-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254315516/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/340461767/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Lucas Fornero, some rights reserved (CC BY-NC)",
-   "obs": 147761116,
-   "place": "Gral Obligado, Santa Fe, Argentina",
-   "date": "2023-01-20"
+   "attribution": "(c) Isaias Maximiliano Churruarin, some rights reserved (CC BY-NC)",
+   "obs": 193785629,
+   "place": "Nueve de Julio, Santa Fe, Argentina",
+   "date": "2023-12-11"
   }
  ],
  "wiki": {
   "title": "Psomophis obtusus",
   "url": "https://en.wikipedia.org/wiki/Psomophis_obtusus",
-  "revision": 1355161194,
+  "revision": 1389168350,
   "sections": [
    {
     "h": null,

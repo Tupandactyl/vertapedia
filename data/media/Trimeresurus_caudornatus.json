@@ -1,14 +1,22 @@
 {
  "sci": "Trimeresurus caudornatus",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1129099,
   "name": "Trimeresurus caudornatus",
-  "observations": 21,
+  "observations": 25,
   "wikipedia_url": null,
   "common": "Nabang Pitviper"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/754264445/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) 遊星, some rights reserved (CC BY-NC)",
+   "obs": 410149271,
+   "place": "Yunnan, CN",
+   "date": "2026-10-04"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/602786980/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,12 +34,12 @@
    "date": "2018-07-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/590745754/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/754249751/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) 陈龙, some rights reserved (CC BY-NC)",
-   "obs": 326199389,
-   "place": "云南省德宏傣族景颇族自治州盈江县那邦镇318省道",
-   "date": "2025-11-12"
+   "attribution": "(c) 遊星, some rights reserved (CC BY-NC)",
+   "obs": 410141859,
+   "place": "Yunnan, CN",
+   "date": "2026-10-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/602787048/{size}.jpg",
@@ -40,6 +48,14 @@
    "obs": 332182136,
    "place": "China",
    "date": "2020-10-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/590745754/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) 陈龙, some rights reserved (CC BY-NC)",
+   "obs": 326199389,
+   "place": "云南省德宏傣族景颇族自治州盈江县那邦镇318省道",
+   "date": "2025-11-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363410051/{size}.jpg",
@@ -56,22 +72,6 @@
    "obs": 191251384,
    "place": "云南省德宏傣族景颇族自治州盈江县",
    "date": "2023-06-09"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/666637853/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) haifeng Tang, some rights reserved (CC BY-NC)",
-   "obs": 365144992,
-   "place": "Yunnan, CN",
-   "date": "2026-05-25"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/524981879/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) momo shou, some rights reserved (CC BY-NC)",
-   "obs": 291774199,
-   "place": "中国云南省德宏傣族景颇族自治州盈江县",
-   "date": "2025-05-03"
   }
  ],
  "wiki": null,

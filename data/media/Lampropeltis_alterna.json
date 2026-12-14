@@ -1,10 +1,10 @@
 {
  "sci": "Lampropeltis alterna",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 29808,
   "name": "Lampropeltis alterna",
-  "observations": 478,
+  "observations": 495,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Gray-banded_kingsnake",
   "common": "Gray-banded Kingsnake"
  },
@@ -16,6 +16,14 @@
    "obs": 37207438,
    "place": "Brewster County, US-TX, US",
    "date": "2007-06-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/572899143/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) john_craft, some rights reserved (CC BY-NC)",
+   "obs": 317067660,
+   "place": "Jeff Davis County, US-TX, US",
+   "date": "2018-07-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/178080282/{size}.jpeg",
@@ -32,14 +40,6 @@
    "obs": 296146700,
    "place": "Brewster County, US-TX, US",
    "date": "2025-06-25"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/572899143/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) john_craft, some rights reserved (CC BY-NC)",
-   "obs": 317067660,
-   "place": "Jeff Davis County, US-TX, US",
-   "date": "2018-07-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2289907/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Gray-banded kingsnake",
   "url": "https://en.wikipedia.org/wiki/Gray-banded_kingsnake",
-  "revision": 1364450444,
+  "revision": 1386285441,
   "sections": [
    {
     "h": null,

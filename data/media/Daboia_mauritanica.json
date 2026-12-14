@@ -1,10 +1,10 @@
 {
  "sci": "Daboia mauritanica",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 31039,
   "name": "Daboia mauritanica",
-  "observations": 138,
+  "observations": 144,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Macrovipera_mauritanica",
   "common": "Moorish Viper"
  },
@@ -16,6 +16,14 @@
    "obs": 143921094,
    "place": "Morocco",
    "date": "2019-05-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/632179899/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Sara Navarro, some rights reserved (CC BY)",
+   "obs": 346778842,
+   "place": "Guelmim, MA-GE, MA",
+   "date": "2026-04-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/173311333/{size}.jpeg",
@@ -42,12 +50,12 @@
    "date": "2009-06-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/321590593/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350899301/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) seigneuretvassaldesprats, some rights reserved (CC BY-NC)",
-   "obs": 184248792,
-   "place": "Bizerte, TN",
-   "date": "2023-09-16"
+   "attribution": "(c) Jean Nicolas, some rights reserved (CC BY-NC)",
+   "obs": 199022418,
+   "place": "Tunisia",
+   "date": "2022-05-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462965994/{size}.jpeg",
@@ -58,20 +66,12 @@
    "date": "2024-12-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350899301/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/321590593/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Jean Nicolas, some rights reserved (CC BY-NC)",
-   "obs": 199022418,
-   "place": "Tunisia",
-   "date": "2022-05-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/550329979/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Koriba_Rachid, some rights reserved (CC BY-NC)",
-   "obs": 305234913,
-   "place": "Naâma, DZ",
-   "date": "2020-08-18"
+   "attribution": "(c) seigneuretvassaldesprats, some rights reserved (CC BY-NC)",
+   "obs": 184248792,
+   "place": "Bizerte, TN",
+   "date": "2023-09-16"
   }
  ],
  "wiki": {

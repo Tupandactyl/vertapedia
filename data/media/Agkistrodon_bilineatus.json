@@ -1,22 +1,14 @@
 {
  "sci": "Agkistrodon bilineatus",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 534187,
   "name": "Agkistrodon bilineatus",
-  "observations": 426,
+  "observations": 439,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Agkistrodon_bilineatus",
   "common": "Mexican Cantil"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351023915/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) betorquato, some rights reserved (CC BY-NC)",
-   "obs": 199085832,
-   "place": "Michoacán, MX",
-   "date": "2023-12-20"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341978474/{size}.jpeg",
    "license": "cc-by-nc",
@@ -26,12 +18,20 @@
    "date": "2023-10-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/35367826/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351023915/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Carolina Magaña, some rights reserved (CC BY-NC)",
-   "obs": 22819924,
-   "place": "Mexico",
-   "date": "2017-11-09"
+   "attribution": "(c) betorquato, some rights reserved (CC BY-NC)",
+   "obs": 199085832,
+   "place": "Michoacán, MX",
+   "date": "2023-12-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61701435/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Leonardo López, some rights reserved (CC BY-NC)",
+   "obs": 38787878,
+   "place": "Sinaloa, MX",
+   "date": "2007-11-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/331605297/{size}.jpg",
@@ -40,6 +40,14 @@
    "obs": 189316846,
    "place": "Jalisco, MX",
    "date": "2021-06-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/35367826/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Carolina Magaña, some rights reserved (CC BY-NC)",
+   "obs": 22819924,
+   "place": "Mexico",
+   "date": "2017-11-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/490332767/{size}.jpeg",
@@ -64,20 +72,12 @@
    "obs": 136984291,
    "place": "Sinaloa, MX",
    "date": "2022-09-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112107930/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Alfredo Gutiérrez, some rights reserved (CC BY-NC)",
-   "obs": 69131349,
-   "place": "Nayarit, MX",
-   "date": "2017-08-04"
   }
  ],
  "wiki": {
   "title": "Agkistrodon bilineatus",
   "url": "https://en.wikipedia.org/wiki/Agkistrodon_bilineatus",
-  "revision": 1330123290,
+  "revision": 1384633615,
   "sections": [
    {
     "h": null,

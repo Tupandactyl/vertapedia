@@ -1,10 +1,10 @@
 {
  "sci": "Leptodeira ornata",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 1250197,
   "name": "Leptodeira ornata",
-  "observations": 3378,
+  "observations": 3487,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Leptodeira_ornata",
   "common": "Ornate Cat-eyed Snake"
  },
@@ -26,6 +26,14 @@
    "date": "2026-04-13"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/39312406/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Vásquez-Restrepo, some rights reserved (CC BY-NC)",
+   "obs": 25388987,
+   "place": "Antioquia, CO",
+   "date": "2018-06-07"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/432433393/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Refugio de Vida Silvestre Manglares El Morro, some rights reserved (CC BY-NC)",
@@ -42,6 +50,14 @@
    "date": "2023-12-18"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/352202111/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Hugo Bernal Hernández, some rights reserved (CC BY)",
+   "obs": 199692303,
+   "place": "Puerto Wilches, Santander, Colombia",
+   "date": "2023-02-22"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/549385244/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) 05gi02el03, some rights reserved (CC BY-NC)",
@@ -56,28 +72,12 @@
    "obs": 188490321,
    "place": "Calle Palo Seco, Golfito, Puntarenas, CR",
    "date": "2023-10-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/39312406/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Daniel Vásquez-Restrepo, some rights reserved (CC BY-NC)",
-   "obs": 25388987,
-   "place": "Antioquia, CO",
-   "date": "2018-06-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/44839156/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) kmedak, some rights reserved (CC BY-NC)",
-   "obs": 28753226,
-   "place": "Puntarenas Province, Costa Rica",
-   "date": "2019-04-12"
   }
  ],
  "wiki": {
   "title": "Leptodeira ornata",
   "url": "https://en.wikipedia.org/wiki/Leptodeira_ornata",
-  "revision": 1355160619,
+  "revision": 1388745705,
   "sections": [
    {
     "h": null,

@@ -1,14 +1,22 @@
 {
  "sci": "Ninia teresitae",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 550625,
   "name": "Ninia teresitae",
-  "observations": 96,
+  "observations": 100,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Ninia_teresitae",
   "common": null
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/565322189/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Edouard Veuillet, some rights reserved (CC BY-NC)",
+   "obs": 313078900,
+   "place": "Nuquí, Choco, Colombie",
+   "date": "2025-08-05"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/653040859/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,14 +32,6 @@
    "obs": 25388990,
    "place": "Antioquia, CO",
    "date": "2017-09-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/565322189/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Edouard Veuillet, some rights reserved (CC BY-NC)",
-   "obs": 313078900,
-   "place": "Nuquí, Choco, Colombie",
-   "date": "2025-08-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/548392729/{size}.jpg",
@@ -50,12 +50,12 @@
    "date": "2024-04-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347675597/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) frejolito, some rights reserved (CC BY-NC)",
-   "obs": 197404238,
-   "place": "Eloy Alfaro, EC-ES, EC",
-   "date": "2024-01-03"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/377810736/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Niko Ioannidis, some rights reserved (CC BY)",
+   "obs": 213773376,
+   "place": "Telembi, Ecuador",
+   "date": "2024-05-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/206226536/{size}.jpg",
@@ -66,12 +66,12 @@
    "date": "2022-06-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/377810736/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Niko Ioannidis, some rights reserved (CC BY)",
-   "obs": 213773376,
-   "place": "Telembi, Ecuador",
-   "date": "2024-05-05"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347675597/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) frejolito, some rights reserved (CC BY-NC)",
+   "obs": 197404238,
+   "place": "Eloy Alfaro, EC-ES, EC",
+   "date": "2024-01-03"
   }
  ],
  "wiki": {

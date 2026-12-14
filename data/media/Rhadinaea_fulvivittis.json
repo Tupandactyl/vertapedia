@@ -1,10 +1,10 @@
 {
  "sci": "Rhadinaea fulvivittis",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 28818,
   "name": "Rhadinaea fulvivittis",
-  "observations": 6,
+  "observations": 8,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Rhadinaea_fulvivittis",
   "common": "Ribbon Graceful Brown Snake"
  },
@@ -16,6 +16,22 @@
    "obs": 28717011,
    "place": "Oaxaca, MX",
    "date": "2014-09-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/756629159/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) animayrim, some rights reserved (CC BY-NC)",
+   "obs": 411306670,
+   "place": "Veracruz, MX",
+   "date": "2026-10-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/756627753/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) animayrim, some rights reserved (CC BY-NC)",
+   "obs": 411306078,
+   "place": "Veracruz, MX",
+   "date": "2026-10-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/153156082/{size}.jpg",
@@ -55,7 +71,5 @@
    "photo": 10095781,
    "pos": 1
   }
- ],
- "commons": [],
- "commons_checked": "2026-11-16"
+ ]
 }

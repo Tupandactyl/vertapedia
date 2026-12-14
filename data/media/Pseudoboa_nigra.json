@@ -1,22 +1,14 @@
 {
  "sci": "Pseudoboa nigra",
- "fetched": "2026-10-14",
+ "fetched": "2026-12-14",
  "inat": {
   "id": 28942,
   "name": "Pseudoboa nigra",
-  "observations": 497,
+  "observations": 539,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Pseudoboa_nigra",
   "common": "Black False Boa"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/108526196/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Diego Santana, some rights reserved (CC BY-NC)",
-   "obs": 67207136,
-   "place": "PENRT",
-   "date": "2019-09-24"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/729699359/{size}.jpg",
    "license": "cc-by",
@@ -24,6 +16,14 @@
    "obs": 397826831,
    "place": "Pará, Santa Cruz do Capibaribe - PE, 55190-000, Brasil",
    "date": "2026-08-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/108526196/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Diego Santana, some rights reserved (CC BY-NC)",
+   "obs": 67207136,
+   "place": "PENRT",
+   "date": "2019-09-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/616336639/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Pseudoboa nigra",
   "url": "https://en.wikipedia.org/wiki/Pseudoboa_nigra",
-  "revision": 1355386720,
+  "revision": 1391446185,
   "sections": [
    {
     "h": null,
@@ -90,7 +90,7 @@
     "h": "Geographic range",
     "level": 2,
     "paras": [
-     "The snake is found in Brazil, Bolivia, and Paraguay."
+     "The snake is found in Argentina, Bolivia, Brazil, Paraguay and Peru."
     ]
    }
   ]
