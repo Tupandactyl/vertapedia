@@ -76,12 +76,11 @@ def apply(text, wanted):
         new = wanted[m.group(1)]
         return new + (m.group(2) or "") + (fit(m.group(3), new) if m.group(3) else "")
     out = pattern(wanted).sub(sub, text)
-    # '영명(영명, *학명*)'처럼 겹친 병기를 줄인다
+    # '영명(영명, *학명*)', '양벌매(양벌매, 영명, *학명*)'처럼 겹친 병기를 줄인다
     for new in set(wanted.values()):
-        if re.search("[가-힣]", new):
-            continue
-        out = re.sub(rf"(?i)({re.escape(new)})\(\1, ", r"\1(", out)
-        out = re.sub(rf"(?i)({re.escape(new)})\(\1\)", r"\1", out)
+        lead = "(?<![가-힣])" if re.search("[가-힣]", new) else "(?i)"
+        out = re.sub(rf"{lead}({re.escape(new)})\(\1, ", r"\1(", out)
+        out = re.sub(rf"{lead}({re.escape(new)})\(\1\)", r"\1", out)
     return out
 
 
@@ -177,6 +176,8 @@ if __name__ == "__main__":
                  ("벌매과 재갈매기와", "매사촌과 큰갈매기와"), ("재갈매기류", "큰갈매기류"), ("벌매이다", "매사촌이다")]:
         assert apply(a, w) == b, (a, apply(a, w), b)
     assert apply("벌매는", {"벌매": "황새"}) == "황새는" and apply("황새가", {"황새": "벌매"}) == "벌매가"
+    assert apply("유럽벌매(양벌매, European honey-buzzard, *Pernis apivorus*)", {"유럽벌매": "양벌매"}) == "양벌매(European honey-buzzard, *Pernis apivorus*)"
+    assert apply("북방올빼미(금눈올빼미)와", {"북방올빼미": "금눈올빼미"}) == "금눈올빼미와"
     mentions = SpeciesMentions([dict(sci="Abeillia abeillei", en="Emerald-chinned hummingbird", name="녹보석벌새"),
                                dict(sci="Turdus iliacus", en="Redwing", name="붉은날개지빠귀")])
     def render(p):
