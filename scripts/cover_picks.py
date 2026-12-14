@@ -37,7 +37,14 @@ def save_override(o):
     OVERRIDE.write_text(json.dumps(o, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
+CHUNK = 50
+S3 = "https://inaturalist-open-data.s3.amazonaws.com/photos/"
+
+
 def candidates():
+    """사진이 있는 모든 종 목록(가벼운 목록) + 후보 사진(50종씩 나눈 파일, 화면에 보일 때만 받는다).
+    목록 순서: 검토 대상(대표 사진 대체·관찰 사진뿐) 먼저, 그중 한국 기록종 먼저, 그 뒤로 대표 사진이 정상인 종."""
+    import shutil
     names = json.loads((DATA / "names.json").read_text(encoding="utf-8"))
     pid = lambda p: p["url"].split("/photos/")[-1].split("/")[0]
     rows, stat = [], {"fallback": 0, "obs_only": 0, "ok": 0}
@@ -49,26 +56,29 @@ def candidates():
         cur, ph = m.get("curated") or [], m.get("photos") or []
         if not m.get("inat") or not (cur or ph):
             continue
-        if cur and cur[0].get("pos", 0) == 0:
-            stat["ok"] += 1
-            continue
-        kind = "fallback" if cur else "obs_only"
+        kind = "ok" if cur and cur[0].get("pos", 0) == 0 else "fallback" if cur else "obs_only"
         stat[kind] += 1
         cands, seen = [], set()
         for p in cur + ph:
             k = pid(p)
             if k not in seen:
                 seen.add(k)
-                cands.append([k, p["url"].replace("{size}", "small"), "c" if "pos" in p else "o"])
-        rows.append(dict(sci=t["sci"], name=t.get("name") or t.get("en") or "", g=t["group"][0],
-                         kr=bool(t.get("kos") or t.get("kshr")), kind=kind, cur=cands[0][0], c=cands[:14], i=i))
-    rows.sort(key=lambda r: (not r["kr"], r["kind"] != "fallback", r["i"]))
-    for r in rows:
-        del r["i"]
-    out = SITE / "data" / "cover_candidates.json"
-    out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(json.dumps(dict(stat=stat, rows=rows), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    print("대표 사진 고를 종:", len(rows), stat)
+                u = p["url"].replace("{size}", "small")
+                cands.append([k, u[len(S3) + len(k) + 1:] if u.startswith(S3 + k + "/") else u, "c" if "pos" in p else "o"])
+        rows.append(dict(sci=t["sci"], name=t.get("name") or "", en=t.get("en") or "", g=t["group"][0],
+                         kr=bool(t.get("kos") or t.get("kshr")), kind=kind, c=cands[:14], i=i))
+    rows.sort(key=lambda r: (r["kind"] == "ok", not r["kr"], r["kind"] != "fallback", r["i"]))
+    out = SITE / "data" / "cover"
+    shutil.rmtree(out, ignore_errors=True)
+    out.mkdir(parents=True)
+    for n in range(0, len(rows), CHUNK):
+        part = [r["c"] for r in rows[n:n + CHUNK]]
+        (out / f"{n // CHUNK}.json").write_text(json.dumps(part, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    # 목록 한 줄: [학명, 국명, 영명, 동물군, 한국 기록종, 종류(0 정상·1 대체·2 관찰뿐)]. 후보 사진은 data/cover/<줄번호//50>.json
+    lst = [[r["sci"], r["name"], r["en"], r["g"], 1 if r["kr"] else 0, {"ok": 0, "fallback": 1, "obs_only": 2}[r["kind"]]] for r in rows]
+    (SITE / "data" / "cover_candidates.json").write_text(
+        json.dumps(dict(stat=stat, chunk=CHUNK, s3=S3, rows=lst), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print("대표 사진 후보 종:", len(rows), stat)
 
 
 def pull():

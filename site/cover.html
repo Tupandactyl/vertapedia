@@ -15,6 +15,7 @@
 .cvpage h1{font-family:var(--display);font-size:26px;margin:0 0 6px}
 .cvhelp{font-size:14px;color:var(--muted);line-height:1.65;margin:0 0 12px;max-width:820px}
 .cvbar{position:sticky;top:0;z-index:5;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px}
+.cvbar input{font:inherit;padding:3px 8px;min-width:220px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:6px}
 .cvbar select{font:inherit;padding:2px 6px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:6px}
 .cvbar .st{color:var(--muted)}.cvbar .sv{margin-left:auto;color:var(--muted)}.cvbar .sv.err{color:#c0392b}
 .cvrow{border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:12px 0}
@@ -30,9 +31,9 @@
 .cvph figure.cur img{border-color:#999}.cvph figure.sel img{border-color:#2e8b57}
 .cvph figcaption{position:absolute;left:4px;top:4px;font-size:10.5px;background:rgba(0,0,0,.6);color:#fff;padding:0 5px;border-radius:4px}
 .cvph a{position:absolute;right:5px;bottom:5px;font-size:11px;background:rgba(255,255,255,.85);padding:0 4px;border-radius:3px;color:#222;text-decoration:none}
-.cvpg{display:flex;flex-wrap:wrap;gap:4px;justify-content:center;margin:18px 0}
+.cvpg{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;margin:18px 0;font-size:13.5px}
 .cvpg button{font:inherit;font-size:12.5px;min-width:30px;padding:2px 6px;cursor:pointer;background:none;color:var(--ink);border:1px solid var(--line);border-radius:6px}
-.cvpg button[disabled]{background:var(--moss);color:#fff;border-color:var(--moss)}
+.cvpg button[disabled]{opacity:.4;cursor:default}
 </style>
 <link rel="stylesheet" href="vp.css">
 <body>
@@ -46,7 +47,9 @@
   <p class="cvhelp" id="help">불러오는 중입니다.</p>
   <div id="tool" hidden>
     <div class="cvbar">
-      <select id="f"><option value="todo">아직 안 고른 종</option><option value="all">전체</option><option value="done">고른 종</option></select>
+      <input id="q" type="search" placeholder="국명·학명·영명으로 찾기 (모든 종)" aria-label="종 찾기" autocomplete="off">
+      <select id="r"><option value="rev">검토 대상</option><option value="all">모든 종</option></select>
+      <select id="f"><option value="todo">아직 안 고른 종</option><option value="all">고름 여부 전체</option><option value="done">고른 종</option></select>
       <select id="g"><option value="">조류·파충류</option><option value="A">조류</option><option value="R">파충류</option></select>
       <select id="k"><option value="">한국 기록종·그 밖</option><option value="kr">한국 기록종만</option></select>
       <span class="st" id="st"></span><span class="sv" id="sv"></span>
@@ -58,25 +61,31 @@
 <script src="suggest.js"></script>
 <script src="comments.js"></script>
 <script>
-// 의견창 관리자 전용: 의견창에서 관리자로 로그인한 상태에서만 화면이 드러난다(여기서는 로그인 단추를 두지 않는다). 고른 사진은 의견 서버(/covers)에 바로 저장되고, 다음 빌드 때 사이트 대표 사진에 반영된다.
-// 저장이 실패하면(로그인 만료 등) 이 브라우저에 모아 두었다가 다시 로그인하면 올린다.
+// 의견창 관리자 전용: 의견창에서 관리자로 로그인한 상태에서만 화면이 드러난다(여기서는 로그인 단추를 두지 않는다).
+// 고른 사진은 의견 서버(/covers)에 바로 저장되고, 다음 빌드 때 사이트 대표 사진에 반영된다.
+// 저장이 실패하면(로그인 만료 등) 이 브라우저에 모아 두었다가 다시 로그인한 뒤 이 화면을 열면 올린다.
+// 자료: data/cover_candidates.json(모든 종 목록) + data/cover/<n>.json(후보 사진, 50종씩, 보일 때만 받는다) — scripts/cover_picks.py
 (function(){
   const V=window.VTalk, esc=V.esc, $=id=>document.getElementById(id);
-  const PEND='vp-cover-pending', PER=30;
-  let D=null, P={}, page=0, pend={};
+  const PEND='vp-cover-pending', PER=30, KIND=['대표 사진 정상','큐레이터 사진 대체','관찰 사진뿐'];
+  let D=null, R0=[], P={}, page=0, pend={}, CH={};
   try{pend=JSON.parse(localStorage.getItem(PEND)||'{}')}catch(e){}
   const keep=()=>{try{localStorage.setItem(PEND,JSON.stringify(pend))}catch(e){}};
-  const HELP='iNaturalist 대표 사진을 라이선스 때문에 쓸 수 없어 다른 사진이 대표로 올라간 종입니다(한국 기록종 먼저). '+
+  const HELP='<b>검토 대상</b>은 iNaturalist 대표 사진을 라이선스 때문에 쓸 수 없어 다른 사진이 대표로 올라간 종입니다(한국 기록종 먼저). '+
+    '<b>모든 종</b>을 고르거나 위 칸에서 찾으면 대표 사진이 정상인 종도 고를 수 있습니다. '+
     '회색 테두리가 지금 대표 사진입니다. 더 나은 사진을 누르면 초록 테두리로 바뀌어 대표로 정해지고, 지금 사진이 괜찮으면 <b>지금 그대로</b>를 누릅니다. '+
     '고른 사진은 바로 저장되고 다음 배포 때 사이트에 반영됩니다. 고른 사진을 다시 누르면 취소됩니다. ↗ 는 iNaturalist 원본입니다.';
+  const norm=t=>String(t||'').toLowerCase().replace(/[\s\-_'’.]/g,'');
 
   function start(){
     if(!V.isAdmin()){ $('tool').hidden=true; document.querySelector('.cvpage h1').textContent='볼 수 없는 문서입니다'; $('help').innerHTML='<a href="./">첫 화면으로</a>'; return; }
-    $('tool').hidden=false; $('help').innerHTML=HELP;
+    $('tool').hidden=false; document.querySelector('.cvpage h1').textContent='대표 사진 고르기'; $('help').innerHTML=HELP;
     if(D) return flush().then(draw);
     $('st').textContent='불러오는 중입니다.';
     Promise.all([fetch('data/cover_candidates.json',{cache:'no-cache'}).then(r=>r.json()), V.call('/covers')]).then(([d,s])=>{
-      D=d; P=Object.assign({},s.picks||{},pend); return flush();
+      D=d;
+      R0=d.rows.map((x,i)=>({sci:x[0],name:x[1],en:x[2],g:x[3],kr:!!x[4],kind:x[5],i,key:norm(x[0])+'|'+norm(x[1])+'|'+norm(x[2])}));
+      P=Object.assign({},s.picks||{},pend); return flush();
     }).then(draw).catch(e=>{$('st').textContent='불러오지 못했습니다: '+e.message});
   }
   function flush(){
@@ -92,37 +101,50 @@
     });
   }
   function set(sci,v){ if(v==='') delete P[sci]; else P[sci]=v; pend[sci]=v; keep(); draw(); flush(); }
+  // 찾을 때는 범위·고름 여부와 상관없이 모든 종에서 찾는다(동물군·한국 기록종 거르기는 그대로)
   function rows(){
-    const f=$('f').value,g=$('g').value,k=$('k').value;
-    return D.rows.filter(r=>(!g||r.g===g)&&(!k||r.kr)&&(f==='all'||(f==='todo'?!P[r.sci]:!!P[r.sci])));
+    const q=norm($('q').value), r=$('r').value, f=$('f').value, g=$('g').value, k=$('k').value;
+    return R0.filter(x=>(!g||x.g===g)&&(!k||x.kr)&&(q?x.key.includes(q):(r==='all'||x.kind>0)&&(f==='all'||(f==='todo'?!P[x.sci]:!!P[x.sci]))));
   }
+  const chunk=n=>CH[n]||(CH[n]=fetch('data/cover/'+n+'.json').then(r=>r.json()));
+  const url=(id,u)=>u.startsWith('http')?u:D.s3+id+'/'+u;
+  let seq=0;
   function draw(){
     if(!D) return;
     const R=rows(), n=Math.ceil(R.length/PER)||1; page=Math.min(page,n-1);
-    const done=D.rows.filter(r=>P[r.sci]).length;
-    $('st').textContent=`고른 종 ${done.toLocaleString()} / ${D.rows.length.toLocaleString()} · 이 목록 ${R.length.toLocaleString()}종`;
-    $('list').innerHTML=R.slice(page*PER,(page+1)*PER).map(r=>{
-      const pk=P[r.sci], sel=pk==='ok'?r.cur:pk;
-      return `<div class="cvrow${pk?' done':''}" data-s="${esc(r.sci)}"><div class="cvhd"><b>${esc(r.name)}</b><i>${esc(r.sci)}</i>`+
-        `<a class="go" href="sp/${esc(r.sci.replace(/ /g,'_'))}.html" target="_blank" rel="noopener">문서 ↗</a>`+
-        (r.kr?'<span class="cvtag kr">한국 기록종</span>':'')+`<span class="cvtag">${r.kind==='fallback'?'큐레이터 사진 대체':'관찰 사진뿐'}</span>`+
-        `<button type="button" data-ok>${pk==='ok'?'고른 것 취소':'지금 그대로'}</button></div><div class="cvph">`+
-        r.c.map(([id,u,k])=>`<figure data-id="${id}" class="${id===r.cur?'cur':''}${id===sel?' sel':''}"><img loading="lazy" src="${esc(u)}" alt=""><figcaption>${k==='c'?'큐레이터':'관찰'}</figcaption><a href="https://www.inaturalist.org/photos/${id}" target="_blank" rel="noopener" title="iNaturalist 원본">↗</a></figure>`).join('')+
-        '</div></div>';
-    }).join('')||'<p class="vt-empty">남은 종이 없습니다.</p>';
-    $('pg').innerHTML=n>1?Array.from({length:n},(_,i)=>`<button type="button" data-p="${i}"${i===page?' disabled':''}>${i+1}</button>`).join(''):'';
+    const done=R0.filter(x=>P[x.sci]).length;
+    $('st').textContent=`고른 종 ${done.toLocaleString()} · 이 목록 ${R.length.toLocaleString()}종`;
+    const view=R.slice(page*PER,(page+1)*PER), my=++seq;
+    $('pg').innerHTML=n>1?`<button type="button" data-p="0"${page?'':' disabled'}>«</button><button type="button" data-p="${page-1}"${page?'':' disabled'}>‹</button>`+
+      `<span>${page+1} / ${n}</span><button type="button" data-p="${page+1}"${page<n-1?'':' disabled'}>›</button><button type="button" data-p="${n-1}"${page<n-1?'':' disabled'}>»</button>`:'';
+    if(!view.length){ $('list').innerHTML='<p class="vt-empty">'+($('q').value?'찾는 종이 없습니다.':'남은 종이 없습니다.')+'</p>'; return; }
+    Promise.all([...new Set(view.map(x=>Math.floor(x.i/D.chunk)))].map(c=>chunk(c).then(a=>[c,a]))).then(parts=>{
+      if(my!==seq) return;
+      const A=Object.fromEntries(parts);
+      $('list').innerHTML=view.map(r=>{
+        const c=A[Math.floor(r.i/D.chunk)][r.i%D.chunk]; r.cur=c[0][0];
+        const pk=P[r.sci], sel=pk==='ok'?r.cur:pk;
+        return `<div class="cvrow${pk?' done':''}" data-s="${esc(r.sci)}"><div class="cvhd"><b>${esc(r.name||r.en)}</b><i>${esc(r.sci)}</i>`+
+          `<a class="go" href="sp/${esc(r.sci.replace(/ /g,'_'))}.html" target="_blank" rel="noopener">문서 ↗</a>`+
+          (r.kr?'<span class="cvtag kr">한국 기록종</span>':'')+`<span class="cvtag">${KIND[r.kind]}</span>`+
+          `<button type="button" data-ok>${pk==='ok'?'고른 것 취소':'지금 그대로'}</button></div><div class="cvph">`+
+          c.map(([id,u,k])=>`<figure data-id="${id}" class="${id===r.cur?'cur':''}${id===sel?' sel':''}"><img loading="lazy" src="${esc(url(id,u))}" alt=""><figcaption>${k==='c'?'큐레이터':'관찰'}</figcaption><a href="https://www.inaturalist.org/photos/${id}" target="_blank" rel="noopener" title="iNaturalist 원본">↗</a></figure>`).join('')+
+          '</div></div>';
+      }).join('');
+    }).catch(e=>{$('list').innerHTML='<p class="vt-empty">후보 사진을 불러오지 못했습니다: '+esc(e.message)+'</p>'});
   }
   document.addEventListener('click',e=>{
     const p=e.target.closest('[data-p]'); if(p){page=+p.dataset.p;draw();scrollTo(0,0);return}
     if(e.target.closest('a')) return;
     const row=e.target.closest('.cvrow'); if(!row) return;
-    const s=row.dataset.s, r=D.rows.find(x=>x.sci===s), cur=P[s];
+    const s=row.dataset.s, r=R0.find(x=>x.sci===s), cur=P[s];
     if(e.target.closest('[data-ok]')) return set(s, cur==='ok'?'':'ok');
-    const f=e.target.closest('figure'); if(!f) return;
+    const f=e.target.closest('figure'); if(!f||!r.cur) return;
     const v=f.dataset.id===r.cur?'ok':f.dataset.id;
     set(s, cur===v?'':v);
   });
-  ['f','g','k'].forEach(id=>$(id).onchange=()=>{page=0;draw()});
+  ['r','f','g','k'].forEach(id=>$(id).onchange=()=>{page=0;draw()});
+  let qt; $('q').oninput=()=>{clearTimeout(qt);qt=setTimeout(()=>{page=0;draw()},200)};
   V.whoami().then(start);
 })();
 </script>
