@@ -178,22 +178,46 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344678876/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Juan Cruzado Cortés, some rights reserved (CC BY), uploaded by Juan Cruzado Cortés",
-   "photo": 344678876
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/230212815/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Paul Hoekman, some rights reserved (CC BY), uploaded by Paul Hoekman",
-   "photo": 230212815
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/229340308/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) jachatata, some rights reserved (CC BY-NC), uploaded by jachatata",
-   "photo": 229340308
+   "photo": 229340308,
+   "pos": 0
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344678876/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Juan Cruzado Cortés, some rights reserved (CC BY), uploaded by Juan Cruzado Cortés",
+   "photo": 344678876,
+   "pos": 2
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/71164776/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) DAVID ROHRMANN, some rights reserved (CC BY-NC), uploaded by DAVID ROHRMANN",
+   "photo": 71164776,
+   "pos": 3
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/256396494/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniele Gualdoni, some rights reserved (CC BY-NC), uploaded by Daniele Gualdoni",
+   "photo": 256396494,
+   "pos": 4
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/190192293/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Andy  Morffew, some rights reserved (CC BY)",
+   "photo": 190192293,
+   "pos": 5
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/542562821/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Juan Manuel Carmona, some rights reserved (CC BY-NC), uploaded by Juan Manuel Carmona",
+   "photo": 542562821,
+   "pos": 6
   }
  ]
 }

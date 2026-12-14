@@ -31,6 +31,20 @@ document.documentElement.classList.add("js");
     };
     show();
     nav.appendChild(b);
+    // 관리자 메뉴: 의견창에서 관리자로 로그인해 있는 동안만(comments.js 가 이 탭에 두는 'vp-admin') 명칭 기준 옆에 붙인다
+    var admMenu = function () {
+      var on = false, c = nav.querySelector('a[href="cover.html"]'), rv = nav.querySelector('a[href="review.html"]');
+      try { on = sessionStorage.getItem("vp-admin") === "1" && !!sessionStorage.getItem("vtalk-id"); } catch (e) {}
+      if (!on) { if (c) c.remove(); return; }
+      if (c || !rv) return;
+      c = document.createElement("a");
+      c.href = "cover.html";
+      c.textContent = "대표 사진";
+      c.title = "대표 사진 고르기 (관리자)";
+      rv.insertAdjacentElement("afterend", c);
+    };
+    admMenu();
+    document.addEventListener("vp-admin", admMenu);
     var st = document.createElement("style");
     st.textContent = ".themetog{font:inherit;font-size:12px;color:var(--muted);background:none;border:1px solid var(--line);" +
       "border-radius:999px;padding:1px 9px;cursor:pointer;white-space:nowrap}.themetog:hover{color:var(--ink);border-color:var(--moss)}";

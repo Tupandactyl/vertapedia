@@ -143,10 +143,32 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/755978790/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Joao Quental, some rights reserved (CC BY), uploaded by Joao Quental",
+   "photo": 755978790,
+   "pos": 0
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/418585829/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved, uploaded by NINA WENÓLI",
+   "photo": 418585829,
+   "pos": 1
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/118595807/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Edson Guilherme, some rights reserved (CC BY-NC), uploaded by Edson Guilherme",
+   "photo": 118595807,
+   "pos": 2
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67327858/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Gustavo Gonsioroski, some rights reserved (CC BY-NC), uploaded by Gustavo Gonsioroski",
-   "photo": 67327858
+   "photo": 67327858,
+   "pos": 3
   }
  ]
 }

@@ -101,20 +101,30 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/395654885/{size}.jpg",
    "license": "cc0",
-   "attribution": "no rights reserved, uploaded by James Eaton",
-   "photo": 395654885
+   "attribution": "hakları saklı değildir, yükleyen: James Eaton",
+   "photo": 395654885,
+   "pos": 0
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30088153/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) shoko noiman, some rights reserved (CC BY-NC), uploaded by shoko noiman",
-   "photo": 30088153
+   "attribution": "(c) shoko noiman, bazı hakları saklıdır (CC BY-NC), yükleyen: shoko noiman",
+   "photo": 30088153,
+   "pos": 1
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30088263/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) shoko noiman, some rights reserved (CC BY-NC), uploaded by shoko noiman",
-   "photo": 30088263
+   "attribution": "(c) shoko noiman, bazı hakları saklıdır (CC BY-NC), yükleyen: shoko noiman",
+   "photo": 30088263,
+   "pos": 2
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342670649/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) peter maaskant, bazı hakları saklıdır (CC BY-NC), yükleyen: peter maaskant",
+   "photo": 342670649,
+   "pos": 4
   }
  ]
 }

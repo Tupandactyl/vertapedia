@@ -167,22 +167,32 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/724601226/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC), uploaded by Manuel Raab",
+   "photo": 724601226,
+   "pos": 0
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/93459045/{size}.jpg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) sylvere corre, some rights reserved (CC BY-NC-SA)",
-   "photo": 93459045
+   "photo": 93459045,
+   "pos": 1
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/69133017/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Rino Di Noto, some rights reserved (CC BY-NC), uploaded by Rino Di Noto",
-   "photo": 69133017
+   "photo": 69133017,
+   "pos": 4
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/141316/{size}.jpg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) Laura Gooch, some rights reserved (CC BY-NC-SA)",
-   "photo": 141316
+   "photo": 141316,
+   "pos": 5
   }
  ]
 }

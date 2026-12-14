@@ -136,22 +136,46 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110517229/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Ximo Galarza, some rights reserved (CC BY-NC-SA)",
-   "photo": 110517229
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341486440/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Valia Pavlou, some rights reserved (CC BY-NC), uploaded by Valia Pavlou",
-   "photo": 341486440
+   "photo": 341486440,
+   "pos": 1
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/171969941/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Javisa Hun, some rights reserved (CC BY-NC), uploaded by Javisa Hun",
+   "photo": 171969941,
+   "pos": 2
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/83192984/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Volker Heinrich, some rights reserved (CC BY-NC), uploaded by Volker Heinrich",
+   "photo": 83192984,
+   "pos": 3
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/393846826/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC), uploaded by Manuel Raab",
-   "photo": 393846826
+   "photo": 393846826,
+   "pos": 4
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110513095/{size}.jpeg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Marton Berntsen, some rights reserved (CC BY-SA)",
+   "photo": 110513095,
+   "pos": 5
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/723475317/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) holy66, some rights reserved (CC BY-NC), uploaded by holy66",
+   "photo": 723475317,
+   "pos": 6
   }
  ]
 }

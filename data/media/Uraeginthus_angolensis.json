@@ -134,22 +134,46 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/748782433/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel S., some rights reserved (CC BY-NC), uploaded by Daniel S.",
+   "photo": 748782433,
+   "pos": 1
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/104355461/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Philippe Lécuyer, some rights reserved (CC BY-NC), uploaded by Philippe Lécuyer",
-   "photo": 104355461
+   "photo": 104355461,
+   "pos": 2
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54617352/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Anja Cervencl, some rights reserved (CC BY-NC), uploaded by Anja Cervencl",
+   "photo": 54617352,
+   "pos": 4
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/305393221/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) petermcintyre, some rights reserved (CC BY-NC)",
+   "photo": 305393221,
+   "pos": 5
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/340085264/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Luca Boscain, some rights reserved (CC BY-NC), uploaded by Luca Boscain",
+   "photo": 340085264,
+   "pos": 6
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/70326293/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Justin Ponder, some rights reserved (CC BY), uploaded by Justin Ponder",
-   "photo": 70326293
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/739245/{size}.JPG",
-   "license": "cc-by",
-   "attribution": "(c) 116916927065934112165, some rights reserved (CC BY), uploaded by 116916927065934112165",
-   "photo": 739245
+   "photo": 70326293,
+   "pos": 7
   }
  ]
 }

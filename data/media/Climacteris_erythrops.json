@@ -106,22 +106,39 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/596030752/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) qldbirds, some rights reserved (CC BY-NC)",
+   "photo": 596030752,
+   "pos": 0
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/403976715/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Ethan Beaver, some rights reserved (CC BY-NC), uploaded by Ethan Beaver",
-   "photo": 403976715
+   "photo": 403976715,
+   "pos": 1
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/77504/{size}.jpg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) Tom Tarrant, some rights reserved (CC BY-NC-SA)",
-   "photo": 77504
+   "photo": 77504,
+   "pos": 2
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30514340/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Marie Tarrant, some rights reserved (CC BY-NC), uploaded by Marie Tarrant",
-   "photo": 30514340
+   "photo": 30514340,
+   "pos": 4
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/178270283/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Kye Turnbull, some rights reserved (CC BY-NC), uploaded by Kye Turnbull",
+   "photo": 178270283,
+   "pos": 5
   }
  ]
 }

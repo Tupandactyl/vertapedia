@@ -111,16 +111,25 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/771210010/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) William K, some rights reserved (CC BY-NC), uploaded by William K",
+   "photo": 771210010,
+   "pos": 2
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/51194722/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) guanchayuan, some rights reserved (CC BY-NC)",
-   "photo": 51194722
+   "photo": 51194722,
+   "pos": 7
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/162582919/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) steveshi, some rights reserved (CC BY-NC)",
-   "photo": 162582919
+   "photo": 162582919,
+   "pos": 8
   }
  ]
 }

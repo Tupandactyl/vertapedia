@@ -153,16 +153,25 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245708250/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Wagner d'Oliveira Alvim, some rights reserved (CC BY-NC), uploaded by Wagner d'Oliveira Alvim",
+   "photo": 245708250,
+   "pos": 2
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/343526279/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA), uploaded by Thibaud Aronson",
+   "photo": 343526279,
+   "pos": 3
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11602264/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Phil Kahler, some rights reserved (CC BY-NC), uploaded by Phil Kahler",
-   "photo": 11602264
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2031496/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Douglas Trent, some rights reserved (CC BY-NC), uploaded by Douglas Trent",
-   "photo": 2031496
+   "photo": 11602264,
+   "pos": 4
   }
  ]
 }

@@ -128,22 +128,39 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764952099/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Janne Teivonen, some rights reserved (CC BY), uploaded by Janne Teivonen",
+   "photo": 764952099,
+   "pos": 0
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608398429/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Niels Poul Dreyer, some rights reserved (CC BY-NC), uploaded by Niels Poul Dreyer",
-   "photo": 608398429
+   "photo": 608398429,
+   "pos": 1
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244618097/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Forest Botial-Jarvis, some rights reserved (CC BY), uploaded by Forest Botial-Jarvis",
-   "photo": 244618097
+   "photo": 244618097,
+   "pos": 2
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5362956/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Carmelo López Abad, some rights reserved (CC BY-NC), uploaded by Carmelo López Abad",
-   "photo": 5362956
+   "photo": 5362956,
+   "pos": 3
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/698576/{size}.JPG",
+   "license": "cc-by-nc",
+   "attribution": "(c) Carmelo López Abad, some rights reserved (CC BY-NC), uploaded by Carmelo López Abad",
+   "photo": 698576,
+   "pos": 5
   }
  ]
 }

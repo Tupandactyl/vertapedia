@@ -105,15 +105,17 @@ def inat_photos(taxon_id):
     return out
 
 
-def curated(taxon_photos, n=3):
-    """iNaturalist 큐레이터가 고른 분류군 대표 사진(재사용 허락된 것만). 대표 사진은 여기서 고른다."""
+def curated(taxon_photos, n=6):
+    """iNaturalist 큐레이터가 고른 분류군 사진(재사용 허락된 것만). 대표 사진은 여기서 고른다.
+    pos: iNaturalist 목록에서의 자리. 0 이면 iNaturalist 대표 사진 그대로이고, 1 이상이면 앞 사진을 쓸 수 없어 뒤 사진을 쓴 것이다
+    (뒤 사진은 깃털·알·표본처럼 특징만 보여 주는 사진일 수 있어 data/cover_override.json 으로 사람이 고른다)."""
     ok = set(LICENSES.split(","))
     out = []
-    for tp in taxon_photos or []:
+    for i, tp in enumerate(taxon_photos or []):
         p = tp.get("photo") or {}
         if (p.get("license_code") or "") in ok:
             out.append(dict(url=re.sub(r"/square\.", "/{size}.", p["url"]), license=p["license_code"],
-                            attribution=p.get("attribution"), photo=p["id"]))
+                            attribution=p.get("attribution"), photo=p["id"], pos=i))
         if len(out) >= n:
             break
     return out
@@ -145,12 +147,13 @@ def backfill_common():
     print("영명 채운 종:", len(todo))
 
 
-def backfill_covers():
-    """이미 받은 자료에 대표 사진이 없으면 채운다(분류군 30개씩 묶어 부르므로 빠르다)."""
+def backfill_covers(refresh=False):
+    """이미 받은 자료에 대표 사진이 없으면 채운다(분류군 30개씩 묶어 부르므로 빠르다).
+    refresh: 자리(pos) 정보가 없는 옛 자료도 다시 받는다"""
     todo = []
     for f in sorted(OUT.glob("*.json")):
         m = json.loads(f.read_text(encoding="utf-8"))
-        if m.get("inat") and "curated" not in m:
+        if m.get("inat") and ("curated" not in m or (refresh and any("pos" not in c for c in m["curated"]))):
             todo.append((f, m))
     for k in range(0, len(todo), 30):
         chunk = todo[k:k + 30]
@@ -540,13 +543,14 @@ def main():
     ap.add_argument("--scope", choices=["korean", "named", "unnamed", "all"], default="korean")
     ap.add_argument("--all-named", action="store_true", help="--scope named 와 같다(예전 이름)")
     ap.add_argument("--covers", action="store_true", help="이미 받은 종의 대표 사진만 채운다")
+    ap.add_argument("--covers-refresh", action="store_true", help="대표 사진 자리(pos) 정보가 없는 종도 다시 받는다")
     ap.add_argument("--common", action="store_true", help="이미 받은 종의 iNaturalist 영명만 채운다")
     ap.add_argument("--wiki-fix", action="store_true", help="위키 문서가 없거나 속 문서뿐인 종을 다시 찾는다")
     ap.add_argument("--commons", action="store_true", help="iNaturalist 사진이 2장 이하인 종에 위키미디어 커먼즈 이미지를 채운다")
     a = ap.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
-    if a.covers:
-        return backfill_covers()
+    if a.covers or a.covers_refresh:
+        return backfill_covers(a.covers_refresh)
     if a.common:
         return backfill_common()
     if a.commons:

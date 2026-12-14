@@ -92,22 +92,46 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617423333/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) wild___max, some rights reserved (CC BY-NC)",
-   "photo": 617423333
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/396053911/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Adrian Constantino, some rights reserved (CC BY-NC), uploaded by Adrian Constantino",
-   "photo": 396053911
+   "photo": 396053911,
+   "pos": 0
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617423333/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) wild___max, some rights reserved (CC BY-NC)",
+   "photo": 617423333,
+   "pos": 1
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13402528/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Brian Santos, some rights reserved (CC BY-NC), uploaded by Brian Santos",
-   "photo": 13402528
+   "photo": 13402528,
+   "pos": 2
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246004620/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Lorenzo Vinciguerra, some rights reserved (CC BY-NC), uploaded by Lorenzo Vinciguerra",
+   "photo": 246004620,
+   "pos": 3
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13402519/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Brian Santos, some rights reserved (CC BY-NC), uploaded by Brian Santos",
+   "photo": 13402519,
+   "pos": 4
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/107565873/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Abner Bucol, some rights reserved (CC BY-NC), uploaded by Abner Bucol",
+   "photo": 107565873,
+   "pos": 5
   }
  ]
 }

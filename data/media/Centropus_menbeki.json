@@ -90,22 +90,32 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/487753256/{size}.jpg",
+   "license": "cc0",
+   "attribution": "hakları saklı değildir, yükleyen: Justin Philbois",
+   "photo": 487753256,
+   "pos": 0
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5209625/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Carmelo López Abad, osa oikeuksista pidätetään (CC BY-NC), lähettänyt Carmelo López Abad",
-   "photo": 5209625
+   "attribution": "(c) Carmelo López Abad, bazı hakları saklıdır (CC BY-NC), yükleyen: Carmelo López Abad",
+   "photo": 5209625,
+   "pos": 1
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/325994073/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Ahmad Yasin Chumaedi, osa oikeuksista pidätetään (CC BY-NC), lähettänyt Ahmad Yasin Chumaedi",
-   "photo": 325994073
+   "attribution": "(c) Ahmad Yasin Chumaedi, bazı hakları saklıdır (CC BY-NC), yükleyen: Ahmad Yasin Chumaedi",
+   "photo": 325994073,
+   "pos": 2
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336226234/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Lisa_James, osa oikeuksista pidätetään (CC BY-NC), lähettänyt Lisa_James",
-   "photo": 336226234
+   "attribution": "(c) Lisa_James, bazı hakları saklıdır (CC BY-NC), yükleyen: Lisa_James",
+   "photo": 336226234,
+   "pos": 3
   }
  ]
 }

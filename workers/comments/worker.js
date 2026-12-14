@@ -176,6 +176,29 @@ async function whoami(req, env) {
   return json(req, env, { admin: !!(await adminOf(req, env)) });
 }
 
+// 대표 사진 고르기(cover.html). 읽기는 공개: 고른 사진은 어차피 사이트에 공개되고, 빌드(scripts/cover_picks.py)가 가져간다.
+// 쓰기는 관리자(의견창 구글 로그인) 또는 SYNC_TOKEN(처음 옮겨 넣기용)만. pick: 사진 번호, 'ok'(지금 그대로), ''(고른 것 취소)
+const SCI_RE = /^[A-Z][a-z]+ [a-z][a-z-]*( [a-z][a-z-]*)?$/;
+async function coverList(req, env) {
+  const { results } = await env.DB.prepare("SELECT sci, pick, updated FROM cover_picks").all();
+  const picks = {};
+  for (const r of results) picks[r.sci] = r.pick;
+  return json(req, env, { picks, n: results.length });
+}
+async function coverSave(req, env) {
+  const sync = env.SYNC_TOKEN && req.headers.get("Authorization") === "Bearer " + env.SYNC_TOKEN;
+  if (!sync && !(await adminOf(req, env))) return fail(req, env, "관리자만 고를 수 있습니다. 의견창에서 다시 로그인해 주세요", 403);
+  const b = await req.json().catch(() => null);
+  const items = Object.entries((b && b.picks) || {}).slice(0, 1000);
+  const ok = items.filter(([s, p]) => SCI_RE.test(s) && /^(ok|\d{1,12}|)$/.test(String(p)));
+  if (!ok.length) return fail(req, env, "고른 내용이 없습니다");
+  const t = now();
+  await env.DB.batch(ok.map(([s, p]) => p === ""
+    ? env.DB.prepare("DELETE FROM cover_picks WHERE sci=?").bind(s)
+    : env.DB.prepare("INSERT INTO cover_picks (sci, pick, updated) VALUES (?, ?, ?) ON CONFLICT(sci) DO UPDATE SET pick=excluded.pick, updated=excluded.updated").bind(s, String(p), t)));
+  return json(req, env, { ok: true, n: ok.length });
+}
+
 // 관리자 목록 바꾸기: sync_admins.py 가 편집진 시트 편집자 메일 해시를 보낸다
 async function syncAdmins(req, env) {
   if (!env.SYNC_TOKEN || req.headers.get("Authorization") !== "Bearer " + env.SYNC_TOKEN) return fail(req, env, "권한이 없습니다", 403);
@@ -197,6 +220,8 @@ export default {
       if (req.method === "GET" && p === "/whoami") return await whoami(req, env);
       if (req.method === "POST" && p === "/comments") return await post(req, env);
       if (req.method === "POST" && p === "/admins") return await syncAdmins(req, env);
+      if (req.method === "GET" && p === "/covers") return await coverList(req, env);
+      if (req.method === "POST" && p === "/covers") return await coverSave(req, env);
       const m = p.match(/^\/comments\/(\d+)\/(delete|status|ban)$/);
       if (req.method === "POST" && m) {
         const id = parseInt(m[1], 10);

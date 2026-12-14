@@ -124,22 +124,46 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/367337282/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved, uploaded by steve b",
+   "photo": 367337282,
+   "pos": 1
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/181550450/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC), uploaded by Nik Borrow",
+   "photo": 181550450,
+   "pos": 2
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112920447/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Michael 2020, some rights reserved (CC BY-NC), uploaded by Michael 2020",
+   "photo": 112920447,
+   "pos": 5
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179427620/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Thijs Valkenburg, some rights reserved (CC BY-NC), uploaded by Thijs Valkenburg",
-   "photo": 179427620
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446211391/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Rob Shepherd, some rights reserved (CC BY-NC), uploaded by Rob Shepherd",
-   "photo": 446211391
+   "photo": 179427620,
+   "pos": 6
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1958347/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools",
-   "photo": 1958347
+   "photo": 1958347,
+   "pos": 7
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/443133209/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) desertnaturalist, some rights reserved (CC BY), uploaded by desertnaturalist",
+   "photo": 443133209,
+   "pos": 9
   }
  ]
 }

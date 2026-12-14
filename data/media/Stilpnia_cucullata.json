@@ -128,16 +128,25 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/740366614/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) alanvannorman, some rights reserved (CC BY-NC)",
+   "photo": 740366614,
+   "pos": 1
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53275354/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Jim Thompson, some rights reserved (CC BY-NC), uploaded by Jim Thompson",
-   "photo": 53275354
+   "photo": 53275354,
+   "pos": 2
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60127143/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Charlotte Kirchner, some rights reserved (CC BY), uploaded by Charlotte Kirchner",
-   "photo": 60127143
+   "photo": 60127143,
+   "pos": 3
   }
  ]
 }

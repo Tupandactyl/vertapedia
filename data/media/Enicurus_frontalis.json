@@ -163,20 +163,30 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/693813271/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Glenda Khoo, niektóre prawa zastrzeżone (CC BY-NC), przesłane przez użytkownika Glenda Khoo",
-   "photo": 693813271
+   "attribution": "(c) Glenda Khoo, some rights reserved (CC BY-NC), uploaded by Glenda Khoo",
+   "photo": 693813271,
+   "pos": 0
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/546787576/{size}.jpg",
    "license": "cc-by",
-   "attribution": "(c) Ian Dugdale, niektóre prawa zastrzeżone (CC BY), przesłane przez użytkownika Ian Dugdale",
-   "photo": 546787576
+   "attribution": "(c) Ian Dugdale, some rights reserved (CC BY), uploaded by Ian Dugdale",
+   "photo": 546787576,
+   "pos": 1
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456173702/{size}.jpeg",
    "license": "cc0",
-   "attribution": "brak praw zastrzeżonych, przesłane przez użytkownika Chrissy McClarren and Andy Reago",
-   "photo": 456173702
+   "attribution": "no rights reserved, uploaded by Chrissy McClarren and Andy Reago",
+   "photo": 456173702,
+   "pos": 2
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/700115160/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jiunn Hau Chong, some rights reserved (CC BY-NC), uploaded by Jiunn Hau Chong",
+   "photo": 700115160,
+   "pos": 4
   }
  ]
 }

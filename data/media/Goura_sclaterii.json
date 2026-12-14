@@ -113,20 +113,44 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2982433/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Nik Borrow, osa oikeuksista pidätetään (CC BY-NC)",
-   "photo": 2982433
+   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
+   "photo": 2982433,
+   "pos": 0
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/81599721/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) marcel-silvius, osa oikeuksista pidätetään (CC BY-NC)",
-   "photo": 81599721
+   "attribution": "(c) marcel-silvius, some rights reserved (CC BY-NC)",
+   "photo": 81599721,
+   "pos": 1
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/337704340/{size}.jpg",
    "license": "cc-by",
-   "attribution": "(c) Jay Pruett, osa oikeuksista pidätetään (CC BY), lähettänyt Jay Pruett",
-   "photo": 337704340
+   "attribution": "(c) Jay Pruett, some rights reserved (CC BY), uploaded by Jay Pruett",
+   "photo": 337704340,
+   "pos": 2
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/220903309/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Richard Carlson, some rights reserved (CC BY-NC), uploaded by Richard Carlson",
+   "photo": 220903309,
+   "pos": 5
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/337694696/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Jay Pruett, some rights reserved (CC BY), uploaded by Jay Pruett",
+   "photo": 337694696,
+   "pos": 6
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/226811489/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) tlaloc27, some rights reserved (CC BY), uploaded by tlaloc27",
+   "photo": 226811489,
+   "pos": 7
   }
  ]
 }

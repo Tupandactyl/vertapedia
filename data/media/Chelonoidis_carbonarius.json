@@ -288,22 +288,46 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/748687534/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) wild___max, some rights reserved (CC BY-NC)",
-   "photo": 748687534
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14368564/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Iván Lau, some rights reserved (CC BY-NC), uploaded by Iván Lau",
-   "photo": 14368564
+   "photo": 14368564,
+   "pos": 0
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/748687534/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) wild___max, some rights reserved (CC BY-NC)",
+   "photo": 748687534,
+   "pos": 1
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/39312135/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Daniel Vásquez-Restrepo, some rights reserved (CC BY-NC), uploaded by Daniel Vásquez-Restrepo",
-   "photo": 39312135
+   "photo": 39312135,
+   "pos": 3
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/16920601/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Flávio Mendes, some rights reserved (CC BY-NC), uploaded by Flávio Mendes",
+   "photo": 16920601,
+   "pos": 4
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/75217960/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ty Smith, some rights reserved (CC BY-NC), uploaded by Ty Smith",
+   "photo": 75217960,
+   "pos": 6
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13457081/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Justyn Stahl, some rights reserved (CC BY-NC), uploaded by Justyn Stahl",
+   "photo": 13457081,
+   "pos": 7
   }
  ]
 }

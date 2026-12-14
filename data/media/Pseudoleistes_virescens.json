@@ -155,19 +155,29 @@
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1131207/{size}.jpg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) Cláudio Dias Timm, some rights reserved (CC BY-NC-SA)",
-   "photo": 1131207
+   "photo": 1131207,
+   "pos": 0
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66732306/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Javier González, some rights reserved (CC BY-NC), uploaded by Javier González",
-   "photo": 66732306
+   "photo": 66732306,
+   "pos": 1
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/429798703/{size}.jpg",
    "license": "cc0",
    "attribution": "no rights reserved, uploaded by NINA WENÓLI",
-   "photo": 429798703
+   "photo": 429798703,
+   "pos": 2
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350776702/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Andrés Müller, some rights reserved (CC BY-NC), uploaded by Andrés Müller",
+   "photo": 350776702,
+   "pos": 3
   }
  ]
 }

@@ -122,20 +122,30 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/212075574/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Petr Necas, certains droits réservés (CC BY-NC), publiées par Petr Necas",
-   "photo": 212075574
+   "attribution": "(c) Petr Necas, some rights reserved (CC BY-NC), uploaded by Petr Necas",
+   "photo": 212075574,
+   "pos": 0
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/91113649/{size}.jpeg",
    "license": "cc-by-sa",
-   "attribution": "(c) Hectonichus, certains droits réservés (CC BY-SA)",
-   "photo": 91113649
+   "attribution": "(c) Hectonichus, some rights reserved (CC BY-SA)",
+   "photo": 91113649,
+   "pos": 1
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/69657848/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) mossambica, certains droits réservés (CC BY-NC), publiées par mossambica",
-   "photo": 69657848
+   "attribution": "(c) mossambica, some rights reserved (CC BY-NC), uploaded by mossambica",
+   "photo": 69657848,
+   "pos": 3
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/69210137/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) mossambica, some rights reserved (CC BY-NC), uploaded by mossambica",
+   "photo": 69210137,
+   "pos": 4
   }
  ]
 }

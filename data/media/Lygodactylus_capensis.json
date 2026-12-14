@@ -112,22 +112,46 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/236812866/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Rudolph Steenkamp, some rights reserved (CC BY-SA), uploaded by Rudolph Steenkamp",
-   "photo": 236812866
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/106614744/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Ray Turnbull, some rights reserved (CC BY-NC), uploaded by Ray Turnbull",
-   "photo": 106614744
+   "photo": 106614744,
+   "pos": 0
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/22552026/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Wynand Uys, some rights reserved (CC BY), uploaded by Wynand Uys",
-   "photo": 22552026
+   "photo": 22552026,
+   "pos": 1
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111067157/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved, uploaded by Marius Burger",
+   "photo": 111067157,
+   "pos": 2
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/215247499/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Alex Rebelo, some rights reserved (CC BY-NC), uploaded by Alex Rebelo",
+   "photo": 215247499,
+   "pos": 3
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/215247525/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Alex Rebelo, some rights reserved (CC BY-NC), uploaded by Alex Rebelo",
+   "photo": 215247525,
+   "pos": 4
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/215247541/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Alex Rebelo, some rights reserved (CC BY-NC), uploaded by Alex Rebelo",
+   "photo": 215247541,
+   "pos": 5
   }
  ]
 }

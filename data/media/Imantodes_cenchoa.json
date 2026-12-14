@@ -135,21 +135,45 @@
  "curated": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/356782465/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Khristian Venegas Valencia, some rights reserved (CC BY-NC), uploaded by Khristian Venegas Valencia",
-   "photo": 356782465
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Khristian Venegas Valencia, some rights reserved (CC BY-NC-SA), uploaded by Khristian Venegas Valencia",
+   "photo": 356782465,
+   "pos": 1
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609144222/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Felipe Barrera Ocampo, some rights reserved (CC BY-NC), uploaded by Felipe Barrera Ocampo",
-   "photo": 609144222
+   "photo": 609144222,
+   "pos": 2
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/450422132/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Felipe Barrera Ocampo, some rights reserved (CC BY-NC), uploaded by Felipe Barrera Ocampo",
-   "photo": 450422132
+   "photo": 450422132,
+   "pos": 3
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/334775933/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Melissa SM, some rights reserved (CC BY-NC), uploaded by Melissa SM",
+   "photo": 334775933,
+   "pos": 4
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/594221776/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) jeremdelajungle, some rights reserved (CC BY-NC), uploaded by jeremdelajungle",
+   "photo": 594221776,
+   "pos": 5
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351589355/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Leonardo M. Martínez-Campos, some rights reserved (CC BY-NC), uploaded by Leonardo M. Martínez-Campos",
+   "photo": 351589355,
+   "pos": 6
   }
  ]
 }

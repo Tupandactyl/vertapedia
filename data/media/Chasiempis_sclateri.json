@@ -106,20 +106,30 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/239054/{size}.jpg",
    "license": "cc-by-nc-sa",
-   "attribution": "(c) John Game, some rights reserved (CC BY-NC-SA)",
-   "photo": 239054
+   "attribution": "(c) John Game, bazı hakları saklıdır (CC BY-NC-SA)",
+   "photo": 239054,
+   "pos": 1
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2359709/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) colinmorita, some rights reserved (CC BY-NC), uploaded by colinmorita",
-   "photo": 2359709
+   "attribution": "(c) colinmorita, bazı hakları saklıdır (CC BY-NC), yükleyen: colinmorita",
+   "photo": 2359709,
+   "pos": 2
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/44975825/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Rosabel Miro, some rights reserved (CC BY-NC), uploaded by Rosabel Miro",
-   "photo": 44975825
+   "attribution": "(c) Rosabel Miro, bazı hakları saklıdır (CC BY-NC), yükleyen: Rosabel Miro",
+   "photo": 44975825,
+   "pos": 4
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9921927/{size}.jpg",
+   "license": "cc0",
+   "attribution": "hakları saklı değildir, yükleyen: Scott Loarie",
+   "photo": 9921927,
+   "pos": 5
   }
  ]
 }

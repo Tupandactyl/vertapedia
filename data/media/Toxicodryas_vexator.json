@@ -93,20 +93,23 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/21650711/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) observateursalonga，保留部分权利（CC BY-NC）",
-   "photo": 21650711
+   "attribution": "(c) observateursalonga, some rights reserved (CC BY-NC)",
+   "photo": 21650711,
+   "pos": 1
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/169887807/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) stephanie_kordon，保留部分权利（CC BY-NC）",
-   "photo": 169887807
+   "attribution": "(c) stephanie_kordon, some rights reserved (CC BY-NC)",
+   "photo": 169887807,
+   "pos": 2
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/132897548/{size}.png",
    "license": "cc-by-nc",
-   "attribution": "(c) Laurent Barthe，保留部分权利（CC BY-NC）, 由 Laurent Barthe 上传",
-   "photo": 132897548
+   "attribution": "(c) Laurent Barthe, some rights reserved (CC BY-NC), uploaded by Laurent Barthe",
+   "photo": 132897548,
+   "pos": 3
   }
  ]
 }

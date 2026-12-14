@@ -148,22 +148,46 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41539458/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41539464/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Mathias D'haen, some rights reserved (CC BY-NC), uploaded by Mathias D'haen",
-   "photo": 41539458
+   "photo": 41539464,
+   "pos": 0
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/332553767/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) vdeboutte, some rights reserved (CC BY-NC)",
-   "photo": 332553767
+   "photo": 332553767,
+   "pos": 1
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41539464/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41539458/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Mathias D'haen, some rights reserved (CC BY-NC), uploaded by Mathias D'haen",
-   "photo": 41539464
+   "photo": 41539458,
+   "pos": 2
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41539430/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Mathias D'haen, some rights reserved (CC BY-NC), uploaded by Mathias D'haen",
+   "photo": 41539430,
+   "pos": 3
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/332553833/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) vdeboutte, some rights reserved (CC BY-NC)",
+   "photo": 332553833,
+   "pos": 4
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/303997476/{size}.png",
+   "license": "cc-by-nc",
+   "attribution": "(c) thierry_aebischer_chinko, some rights reserved (CC BY-NC), uploaded by thierry_aebischer_chinko",
+   "photo": 303997476,
+   "pos": 5
   }
  ]
 }

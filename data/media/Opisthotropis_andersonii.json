@@ -127,15 +127,17 @@
  "curated": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/120759617/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Lawrence Hylton, some rights reserved (CC BY), uploaded by Lawrence Hylton",
-   "photo": 120759617
+   "license": "cc-by-nc",
+   "attribution": "(c) Lawrence Hylton, some rights reserved (CC BY-NC), uploaded by Lawrence Hylton",
+   "photo": 120759617,
+   "pos": 2
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54999/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Thomas Brown, some rights reserved (CC BY-NC), uploaded by Thomas Brown",
-   "photo": 54999
+   "photo": 54999,
+   "pos": 3
   }
  ]
 }

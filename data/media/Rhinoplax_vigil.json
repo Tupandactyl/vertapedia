@@ -133,22 +133,46 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/760362086/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) stevewhitemk81, some rights reserved (CC BY-NC)",
+   "photo": 760362086,
+   "pos": 0
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/362800371/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Wat Wongpan, some rights reserved (CC BY-NC), uploaded by Wat Wongpan",
-   "photo": 362800371
+   "photo": 362800371,
+   "pos": 1
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465726316/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Richard Chong, some rights reserved (CC BY-NC), uploaded by Richard Chong",
+   "photo": 465726316,
+   "pos": 2
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/546751602/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Ian Dugdale, some rights reserved (CC BY), uploaded by Ian Dugdale",
+   "photo": 546751602,
+   "pos": 3
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/18966247/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) robbythai, some rights reserved (CC BY-NC)",
+   "photo": 18966247,
+   "pos": 4
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446217067/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) ricky danang pratama, some rights reserved (CC BY-NC), uploaded by ricky danang pratama",
-   "photo": 446217067
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61247353/{size}.jpeg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Entol Afnan, some rights reserved (CC BY-NC-SA), uploaded by Entol Afnan",
-   "photo": 61247353
+   "photo": 446217067,
+   "pos": 6
   }
  ]
 }

@@ -160,22 +160,32 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/100117501/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) mattecasti, some rights reserved (CC BY-NC)",
-   "photo": 100117501
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/187172704/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jorge A. Pérez Torres, some rights reserved (CC BY-NC), uploaded by Jorge A. Pérez Torres",
-   "photo": 187172704
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72298521/{size}.jpg",
    "license": "cc-by-sa",
    "attribution": "(c) Iruka, some rights reserved (CC BY-SA)",
-   "photo": 72298521
+   "photo": 72298521,
+   "pos": 2
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251547203/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Евгений Попов, some rights reserved (CC BY-NC), uploaded by Евгений Попов",
+   "photo": 251547203,
+   "pos": 3
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/100117501/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) mattecasti, some rights reserved (CC BY-NC)",
+   "photo": 100117501,
+   "pos": 4
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/210979483/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Antti Henttonen, some rights reserved (CC BY-NC), uploaded by Antti Henttonen",
+   "photo": 210979483,
+   "pos": 5
   }
  ]
 }

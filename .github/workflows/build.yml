@@ -78,10 +78,15 @@ jobs:
           COMMENTS_SYNC_TOKEN: ${{ secrets.COMMENTS_SYNC_TOKEN }}
           GOOGLE_SHEETS_KEY: ${{ secrets.GOOGLE_SHEETS_KEY }}
         run: python scripts/sync_admins.py
+      - name: 관리자가 고른 대표 사진 받기 (의견 서버)
+        if: steps.plan.outputs.deploy == 'true'
+        continue-on-error: true
+        run: python scripts/cover_picks.py pull
       - name: 페이지 만들기
         if: steps.plan.outputs.deploy == 'true'
         run: |
           python scripts/build_site.py
+          python scripts/cover_picks.py candidates
           python scripts/build_phylo.py
           python scripts/build_review.py
       - name: 배포 전 점검 (자바스크립트 문법·종 문서 자료)

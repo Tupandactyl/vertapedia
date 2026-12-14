@@ -105,21 +105,24 @@
  "curated": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29358832/{size}.jpeg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Ramon and Suzanne Vargas, some rights reserved (CC BY-SA), uploaded by Ramon and Suzanne Vargas",
-   "photo": 29358832
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Ramon and Suzanne Vargas, some rights reserved (CC BY-NC-SA), uploaded by Ramon and Suzanne Vargas",
+   "photo": 29358832,
+   "pos": 0
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/107546505/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) jose_balderrama, some rights reserved (CC BY-NC), uploaded by jose_balderrama",
-   "photo": 107546505
+   "photo": 107546505,
+   "pos": 1
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/169154131/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) jose_balderrama, some rights reserved (CC BY-NC), uploaded by jose_balderrama",
-   "photo": 169154131
+   "photo": 169154131,
+   "pos": 2
   }
  ]
 }

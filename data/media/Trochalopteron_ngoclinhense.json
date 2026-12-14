@@ -113,20 +113,23 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/355853936/{size}.jpg",
    "license": "cc-by",
-   "attribution": "(c) egorbirder, osa oikeuksista pidätetään (CC BY)",
-   "photo": 355853936
+   "attribution": "(c) egorbirder, some rights reserved (CC BY)",
+   "photo": 355853936,
+   "pos": 0
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/644678345/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Rob and Geraldine, osa oikeuksista pidätetään (CC BY-NC), lähettänyt Rob and Geraldine",
-   "photo": 644678345
+   "attribution": "(c) Rob and Geraldine, some rights reserved (CC BY-NC), uploaded by Rob and Geraldine",
+   "photo": 644678345,
+   "pos": 1
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/525515065/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) quy_hoang, osa oikeuksista pidätetään (CC BY-NC)",
-   "photo": 525515065
+   "attribution": "(c) quy_hoang, some rights reserved (CC BY-NC)",
+   "photo": 525515065,
+   "pos": 3
   }
  ]
 }

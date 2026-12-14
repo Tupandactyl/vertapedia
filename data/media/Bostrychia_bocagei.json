@@ -163,14 +163,30 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6855049/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
-   "photo": 6855049
+   "attribution": "(c) Nik Borrow, algunos derechos reservados (CC BY-NC)",
+   "photo": 6855049,
+   "pos": 0
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601960407/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Niall Perrins, algunos derechos reservados (CC BY-NC), subido por Niall Perrins",
+   "photo": 601960407,
+   "pos": 1
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/747360654/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gustavo Marino, algunos derechos reservados (CC BY-NC), subido por Gustavo Marino",
+   "photo": 747360654,
+   "pos": 3
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/135786/{size}.jpg",
    "license": "cc-by-sa",
-   "attribution": "(c) Muchaxo, some rights reserved (CC BY-SA)",
-   "photo": 135786
+   "attribution": "(c) Muchaxo, algunos derechos reservados (CC BY-SA)",
+   "photo": 135786,
+   "pos": 4
   }
  ]
 }

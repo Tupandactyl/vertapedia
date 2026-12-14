@@ -149,21 +149,45 @@
  "curated": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/117409640/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Alex Fergus, some rights reserved (CC BY-NC), uploaded by Alex Fergus",
-   "photo": 117409640
+   "license": "cc-by",
+   "attribution": "(c) Alex Fergus, some rights reserved (CC BY), uploaded by Alex Fergus",
+   "photo": 117409640,
+   "pos": 3
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/117409627/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Alex Fergus, some rights reserved (CC BY-NC), uploaded by Alex Fergus",
-   "photo": 117409627
+   "license": "cc-by",
+   "attribution": "(c) Alex Fergus, some rights reserved (CC BY), uploaded by Alex Fergus",
+   "photo": 117409627,
+   "pos": 4
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/117409616/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Alex Fergus, some rights reserved (CC BY), uploaded by Alex Fergus",
+   "photo": 117409616,
+   "pos": 5
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/471604551/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Luciano Massa, some rights reserved (CC BY), uploaded by Luciano Massa",
+   "photo": 471604551,
+   "pos": 6
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/398788495/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Alex Fergus, some rights reserved (CC BY-NC), uploaded by Alex Fergus",
-   "photo": 117409616
+   "attribution": "(c) Ben Ackerley, some rights reserved (CC BY-NC), uploaded by Ben Ackerley",
+   "photo": 398788495,
+   "pos": 9
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3859940/{size}.JPG",
+   "license": "cc-by-nc",
+   "attribution": "(c) tam_topes, some rights reserved (CC BY-NC), uploaded by tam_topes",
+   "photo": 3859940,
+   "pos": 10
   }
  ]
 }

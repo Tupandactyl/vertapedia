@@ -132,20 +132,30 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/349689432/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) ludu57, some rights reserved (CC BY-NC)",
-   "photo": 349689432
+   "attribution": "(c) ludu57, nekatere pravice pridžane (CC BY-NC)",
+   "photo": 349689432,
+   "pos": 0
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/121320980/{size}.jpeg",
    "license": "cc-by",
-   "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY), uploaded by Jan Ebr &amp; Ivana Ebrová",
-   "photo": 121320980
+   "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, nekatere pravice pridžane (CC BY), naložena od Jan Ebr &amp; Ivana Ebrová",
+   "photo": 121320980,
+   "pos": 1
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/184476176/{size}.jpeg",
    "license": "cc-by",
-   "attribution": "(c) Christoph Moning, some rights reserved (CC BY), uploaded by Christoph Moning",
-   "photo": 184476176
+   "attribution": "(c) Christoph Moning, nekatere pravice pridžane (CC BY), naložena od Christoph Moning",
+   "photo": 184476176,
+   "pos": 2
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/90601397/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Miguel Arribas, nekatere pravice pridžane (CC BY-NC), naložena od Miguel Arribas",
+   "photo": 90601397,
+   "pos": 3
   }
  ]
 }

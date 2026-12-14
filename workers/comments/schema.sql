@@ -21,3 +21,6 @@ CREATE INDEX IF NOT EXISTS comments_ip ON comments(ip_hash, created);
 CREATE TABLE IF NOT EXISTS bans (ip_hash TEXT PRIMARY KEY, created INTEGER NOT NULL, note TEXT);
 -- 관리자: 편집진 시트 편집자 메일의 해시(메일 원문은 두지 않는다). sync_admins.py가 채운다
 CREATE TABLE IF NOT EXISTS admins (email_hash TEXT PRIMARY KEY);
+
+-- 대표 사진 고르기(cover.html): 학명 → iNaturalist 사진 번호('ok' 는 지금 대표 사진 그대로). 운영진만 쓰고, 읽기는 공개(빌드가 가져간다)
+CREATE TABLE IF NOT EXISTS cover_picks (sci TEXT PRIMARY KEY, pick TEXT NOT NULL, updated INTEGER NOT NULL);

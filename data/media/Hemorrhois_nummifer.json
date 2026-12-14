@@ -118,22 +118,18 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/534773907/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Vincent Rufray, some rights reserved (CC BY-NC), uploaded by Vincent Rufray",
-   "photo": 534773907
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/292936617/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Thomas Bader, some rights reserved (CC BY-NC), uploaded by Thomas Bader",
-   "photo": 292936617
+   "photo": 292936617,
+   "pos": 2
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/760545/{size}.JPG",
    "license": "cc-by-nc-sa",
    "attribution": "(c) Roberto Sindaco, some rights reserved (CC BY-NC-SA), uploaded by Roberto Sindaco",
-   "photo": 760545
+   "photo": 760545,
+   "pos": 3
   }
  ]
 }

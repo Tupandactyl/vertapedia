@@ -148,22 +148,46 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/680587416/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Braxton L., some rights reserved (CC BY-NC), uploaded by Braxton L.",
-   "photo": 680587416
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/651415565/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Cyrus Li, some rights reserved (CC BY-NC), uploaded by Cyrus Li",
-   "photo": 651415565
+   "photo": 651415565,
+   "pos": 0
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/680587416/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Braxton L., some rights reserved (CC BY-NC), uploaded by Braxton L.",
+   "photo": 680587416,
+   "pos": 1
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/239448/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) ilouque, some rights reserved (CC BY)",
-   "photo": 239448
+   "photo": 239448,
+   "pos": 2
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/241702550/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Cheryl Rosenfeld, some rights reserved (CC BY-NC), uploaded by Cheryl Rosenfeld",
+   "photo": 241702550,
+   "pos": 3
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/262496346/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) DickDaniels, some rights reserved (CC BY-SA)",
+   "photo": 262496346,
+   "pos": 4
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/206676707/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) uzun, some rights reserved (CC BY-NC), uploaded by uzun",
+   "photo": 206676707,
+   "pos": 5
   }
  ]
 }

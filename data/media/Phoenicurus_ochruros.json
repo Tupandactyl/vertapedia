@@ -139,22 +139,46 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3322604/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools",
-   "photo": 3322604
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3322603/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools",
-   "photo": 3322603
+   "photo": 3322603,
+   "pos": 1
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3322604/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools",
+   "photo": 3322604,
+   "pos": 2
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/168230419/{size}.jpg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) Mark Kilner, some rights reserved (CC BY-NC-SA)",
-   "photo": 168230419
+   "photo": 168230419,
+   "pos": 4
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3322601/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools",
+   "photo": 3322601,
+   "pos": 5
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/275805799/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Igor Derevskov, some rights reserved (CC BY-NC), uploaded by Igor Derevskov",
+   "photo": 275805799,
+   "pos": 8
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/168230407/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Ben Deito, some rights reserved (CC BY-NC-SA)",
+   "photo": 168230407,
+   "pos": 9
   }
  ]
 }

@@ -135,22 +135,32 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/414681594/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Paul Donahue, some rights reserved (CC BY-NC), uploaded by Paul Donahue",
+   "photo": 414681594,
+   "pos": 2
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348488832/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) jim_sweeney, some rights reserved (CC BY-NC)",
-   "photo": 348488832
+   "photo": 348488832,
+   "pos": 4
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/502542928/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) David Ruíz Domínguez, some rights reserved (CC BY-NC), uploaded by David Ruíz Domínguez",
-   "photo": 502542928
+   "photo": 502542928,
+   "pos": 5
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29363326/{size}.jpeg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) Gabriel Camilo Jaramillo Giraldo, some rights reserved (CC BY-NC-SA), uploaded by Gabriel Camilo Jaramillo Giraldo",
-   "photo": 29363326
+   "photo": 29363326,
+   "pos": 7
   }
  ]
 }

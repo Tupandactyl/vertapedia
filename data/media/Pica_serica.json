@@ -121,21 +121,31 @@
  "curated": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456815839/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) 莲子, some rights reserved (CC BY-NC), uploaded by 莲子",
-   "photo": 456815839
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) 莲子, some rights reserved (CC BY-NC-SA), uploaded by 莲子",
+   "photo": 456815839,
+   "pos": 4
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/178402336/{size}.jpg",
    "license": "cc-by-sa",
    "attribution": "(c) Zinogre, some rights reserved (CC BY-SA), uploaded by Zinogre",
-   "photo": 178402336
+   "photo": 178402336,
+   "pos": 5
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/113352854/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) FreckLes, some rights reserved (CC BY-NC), uploaded by FreckLes",
-   "photo": 113352854
+   "photo": 113352854,
+   "pos": 6
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14214833/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Amaël Borzée, some rights reserved (CC BY-NC), uploaded by Amaël Borzée",
+   "photo": 14214833,
+   "pos": 8
   }
  ]
 }

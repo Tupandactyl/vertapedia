@@ -132,22 +132,46 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757751818/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) tiffany_beachy, some rights reserved (CC BY-NC), uploaded by tiffany_beachy",
+   "photo": 757751818,
+   "pos": 0
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/573143694/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo": 573143694,
+   "pos": 1
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/746346504/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) peter maaskant, some rights reserved (CC BY-NC), uploaded by peter maaskant",
+   "photo": 746346504,
+   "pos": 2
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244615358/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Pankaj Nirale, some rights reserved (CC BY-NC), uploaded by Pankaj Nirale",
-   "photo": 244615358
+   "photo": 244615358,
+   "pos": 3
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54900943/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) desertnaturalist, some rights reserved (CC BY), uploaded by desertnaturalist",
-   "photo": 54900943
+   "photo": 54900943,
+   "pos": 6
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/106649159/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC), uploaded by Nik Borrow",
-   "photo": 106649159
+   "photo": 106649159,
+   "pos": 8
   }
  ]
 }

@@ -90,22 +90,32 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15999/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Alastair Rae, some rights reserved (CC BY-SA)",
-   "photo": 15999
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/435014865/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) kindjay, some rights reserved (CC BY-NC), uploaded by kindjay",
-   "photo": 435014865
+   "photo": 435014865,
+   "pos": 1
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/394060267/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Андрей Ожегов (Andrey Ojegov), some rights reserved (CC BY-NC), uploaded by Андрей Ожегов (Andrey Ojegov)",
-   "photo": 394060267
+   "photo": 394060267,
+   "pos": 3
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/94953251/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Manuel Ruedi, some rights reserved (CC BY-NC), uploaded by Manuel Ruedi",
+   "photo": 94953251,
+   "pos": 5
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/259497641/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Илья Сухов, some rights reserved (CC BY-NC), uploaded by Илья Сухов",
+   "photo": 259497641,
+   "pos": 7
   }
  ]
 }

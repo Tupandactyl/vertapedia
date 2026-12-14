@@ -93,19 +93,36 @@
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12345338/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Peter Erb, some rights reserved (CC BY-NC), uploaded by Peter Erb",
-   "photo": 12345338
+   "photo": 12345338,
+   "pos": 1
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/213802367/{size}.jpg",
    "license": "cc0",
    "attribution": "no rights reserved, uploaded by Marius Burger",
-   "photo": 213802367
+   "photo": 213802367,
+   "pos": 2
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102719814/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Ryan van Huyssteen, some rights reserved (CC BY), uploaded by Ryan van Huyssteen",
-   "photo": 102719814
+   "photo": 102719814,
+   "pos": 5
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/118999128/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved, uploaded by Marius Burger",
+   "photo": 118999128,
+   "pos": 6
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/118999106/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved, uploaded by Marius Burger",
+   "photo": 118999106,
+   "pos": 7
   }
  ]
 }

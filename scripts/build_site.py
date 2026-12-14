@@ -204,10 +204,16 @@ species_mentions = ko_names.SpeciesMentions(species)
 linker = Linker(names)
 
 
+COVER_OVERRIDE = {k: v for k, v in load("cover_override.json", {}).items() if not k.startswith("_")}
+
+
 def pics(m):
-    """대표 사진(iNaturalist 큐레이터 선정) 하나를 맨 앞에, 그 뒤로 관찰 사진. 같은 사진은 한 번만."""
-    cover = [dict(c, cover=1) for c in (m.get("curated") or [])[:1]]
+    """대표 사진(iNaturalist 큐레이터 선정) 하나를 맨 앞에, 그 뒤로 관찰 사진. 같은 사진은 한 번만.
+    data/cover_override.json 에 사람이 고른 사진(번호)이 있으면 그것을 대표로 쓴다."""
     pid = lambda p: p["url"].split("/photos/")[-1].split("/")[0]
+    want = str(COVER_OVERRIDE.get(m.get("sci")) or "")
+    pick = next((p for p in (m.get("curated") or []) + (m.get("photos") or []) if want and pid(p) == want), None)
+    cover = [dict(pick, cover=1)] if pick else [dict(c, cover=1) for c in (m.get("curated") or [])[:1]]
     seen = {pid(c) for c in cover}
     out = cover + [p for p in m.get("photos", []) if pid(p) not in seen]
     return out + list(m.get("commons") or []) if len(out) <= 2 else out  # iNaturalist 사진이 2장 이하면 위키미디어 커먼즈 자유 이미지를 뒤에 붙인다
@@ -985,7 +991,7 @@ for sci, (tags, body) in fam_pages.items():
         encoding="utf-8")
 
 # 검색엔진: robots.txt 와 사이트맵(종·과 문서). 편집진 검토 페이지는 뺀다
-(SITE / "robots.txt").write_text(f"User-agent: *\nDisallow: /review.html\n\nSitemap: {SITE_URL}sitemap.xml\n", encoding="utf-8")
+(SITE / "robots.txt").write_text(f"User-agent: *\nDisallow: /review.html\nDisallow: /cover.html\n\nSitemap: {SITE_URL}sitemap.xml\n", encoding="utf-8")
 # lastmod: 페이지 내용(머리말·본문)의 해시가 지난 배포와 달라진 페이지만 이번 빌드 날짜로 바꾼다.
 # 지난 배포의 해시·날짜는 배포된 사이트의 data/lastmod.json 에서 읽는다. 처음이거나 읽지 못하면 날짜를 비워 두고(=lastmod 없음),
 # 다음 배포부터 실제로 바뀐 페이지에만 날짜가 붙는다. 6시간마다 다시 빌드해도 바뀌지 않은 페이지의 날짜는 그대로다.

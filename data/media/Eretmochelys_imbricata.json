@@ -225,22 +225,46 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/308087101/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) malu_md, some rights reserved (CC BY-NC)",
-   "photo": 308087101
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/243369264/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Luis P. B., some rights reserved (CC BY-NC), uploaded by Luis P. B.",
-   "photo": 243369264
+   "photo": 243369264,
+   "pos": 0
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/588933943/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Simon Pierce, some rights reserved (CC BY-NC), uploaded by Simon Pierce",
+   "photo": 588933943,
+   "pos": 1
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9696846/{size}.jpg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) Kevin Bryant, some rights reserved (CC BY-NC-SA)",
-   "photo": 9696846
+   "photo": 9696846,
+   "pos": 3
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608220400/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jean-Marie GRADOT, some rights reserved (CC BY-NC)",
+   "photo": 608220400,
+   "pos": 4
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/176475621/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Luis P. B., some rights reserved (CC BY-NC), uploaded by Luis P. B.",
+   "photo": 176475621,
+   "pos": 5
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/464186508/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) B.navez, some rights reserved (CC BY-SA)",
+   "photo": 464186508,
+   "pos": 6
   }
  ]
 }

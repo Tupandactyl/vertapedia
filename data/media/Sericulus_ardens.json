@@ -93,22 +93,39 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568921933/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo": 568921933,
+   "pos": 0
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/399320469/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jim Moore (Maryland), some rights reserved (CC BY-NC), uploaded by Jim Moore (Maryland)",
-   "photo": 399320469
+   "license": "cc-by",
+   "attribution": "(c) Jim Moore (Maryland), some rights reserved (CC BY), uploaded by Jim Moore (Maryland)",
+   "photo": 399320469,
+   "pos": 1
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568922183/{size}.jpg",
    "license": "cc0",
    "attribution": "no rights reserved",
-   "photo": 568922183
+   "photo": 568922183,
+   "pos": 2
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/399320455/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Jim Moore (Maryland), some rights reserved (CC BY), uploaded by Jim Moore (Maryland)",
+   "photo": 399320455,
+   "pos": 3
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/220848781/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Jim Moore (Maryland), some rights reserved (CC BY-NC), uploaded by Jim Moore (Maryland)",
-   "photo": 399320455
+   "attribution": "(c) Richard Carlson, some rights reserved (CC BY-NC), uploaded by Richard Carlson",
+   "photo": 220848781,
+   "pos": 4
   }
  ]
 }

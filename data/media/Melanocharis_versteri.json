@@ -93,22 +93,46 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/571221131/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo": 571221131,
+   "pos": 1
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/223722470/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) yuvalofek, some rights reserved (CC BY-NC)",
-   "photo": 223722470
+   "photo": 223722470,
+   "pos": 2
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/226087897/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) tlaloc27, some rights reserved (CC BY), uploaded by tlaloc27",
-   "photo": 226087897
+   "photo": 226087897,
+   "pos": 4
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114344149/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Dr David Doolittle, some rights reserved (CC BY-NC), uploaded by Dr David Doolittle",
-   "photo": 114344149
+   "photo": 114344149,
+   "pos": 5
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/118155409/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Benoît Segerer, some rights reserved (CC BY-NC), uploaded by Benoît Segerer",
+   "photo": 118155409,
+   "pos": 6
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/226087935/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) tlaloc27, some rights reserved (CC BY), uploaded by tlaloc27",
+   "photo": 226087935,
+   "pos": 7
   }
  ]
 }

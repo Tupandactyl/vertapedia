@@ -150,7 +150,7 @@
       if (!b || b.tagName === "SELECT") return;
       var act = b.dataset.act, it = b.closest(".vt-item"), id = it && it.dataset.id;
       if (act === "login") { e.preventDefault(); login(el.querySelector(".vt-gsi"), refresh); return; }
-      if (act === "logout") { e.preventDefault(); store.set("vtalk-id", null); ADMIN = false; draw(); return; }
+      if (act === "logout") { e.preventDefault(); adminState(false); draw(); return; }
       if (act === "reply") {
         var th = b.closest(".vt-thread"), old = th.querySelector(".vt-replyform");
         if (old) { old.remove(); return; }
@@ -175,9 +175,17 @@
     }
   }
 
+  // 관리자 로그인 상태. 로그인해 있는 동안(이 탭의 sessionStorage)만 'vp-admin' 을 두고,
+  // theme.js 가 이것을 보고 머리 메뉴에 관리자 메뉴(대표 사진)를 띄운다. 로그아웃·만료되면 지운다
+  function adminState(on) {
+    ADMIN = !!on;
+    if (!ADMIN) store.set("vtalk-id", null);
+    store.set("vp-admin", ADMIN ? "1" : null);
+    try { document.dispatchEvent(new Event("vp-admin")); } catch (e) {}
+  }
   function whoami() {
-    if (!store.get("vtalk-id")) return Promise.resolve();
-    return call("/whoami").then(function (j) { ADMIN = !!j.admin; if (!ADMIN) store.set("vtalk-id", null); }).catch(function () {});
+    if (!store.get("vtalk-id")) { if (store.get("vp-admin")) adminState(false); return Promise.resolve(); }
+    return call("/whoami").then(function (j) { adminState(j.admin); }).catch(function () {});
   }
   // 관리자 로그인: 구글 계정. 편집진 시트 편집자 메일이면 관리자
   function login(box, done) {

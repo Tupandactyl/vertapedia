@@ -100,20 +100,30 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/86730094/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Graeme Baxter, osa oikeuksista pidätetään (CC BY-NC), lähettänyt Graeme Baxter",
-   "photo": 86730094
+   "attribution": "(c) Graeme Baxter, some rights reserved (CC BY-NC), uploaded by Graeme Baxter",
+   "photo": 86730094,
+   "pos": 0
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15084102/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Nik Borrow, osa oikeuksista pidätetään (CC BY-NC)",
-   "photo": 15084102
+   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
+   "photo": 15084102,
+   "pos": 1
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/90124910/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Nik Borrow, osa oikeuksista pidätetään (CC BY-NC), lähettänyt Nik Borrow",
-   "photo": 90124910
+   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC), uploaded by Nik Borrow",
+   "photo": 90124910,
+   "pos": 2
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/567232795/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Michael Bierbaumer, some rights reserved (CC BY-NC), uploaded by Michael Bierbaumer",
+   "photo": 567232795,
+   "pos": 3
   }
  ]
 }

@@ -114,21 +114,31 @@
  "curated": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/355903416/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Khristian Venegas Valencia, some rights reserved (CC BY-NC), uploaded by Khristian Venegas Valencia",
-   "photo": 355903416
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Khristian Venegas Valencia, some rights reserved (CC BY-NC-SA), uploaded by Khristian Venegas Valencia",
+   "photo": 355903416,
+   "pos": 0
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/56077558/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Félix Salazar, some rights reserved (CC BY-NC), uploaded by Félix Salazar",
-   "photo": 56077558
+   "photo": 56077558,
+   "pos": 2
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/242560707/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) scottgillingwater, some rights reserved (CC BY-NC), uploaded by scottgillingwater",
-   "photo": 242560707
+   "photo": 242560707,
+   "pos": 3
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170668538/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Joachim Bertrands, some rights reserved (CC BY-NC), uploaded by Joachim Bertrands",
+   "photo": 170668538,
+   "pos": 4
   }
  ]
 }

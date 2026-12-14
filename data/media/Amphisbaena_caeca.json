@@ -119,22 +119,46 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/212825973/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Wes Gapp, some rights reserved (CC BY), uploaded by Wes Gapp",
-   "photo": 212825973
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8480370/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Eric, some rights reserved (CC BY-NC), uploaded by Eric",
-   "photo": 8480370
+   "photo": 8480370,
+   "pos": 1
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172069892/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Tom Kennedy, some rights reserved (CC BY), uploaded by Tom Kennedy",
-   "photo": 172069892
+   "photo": 172069892,
+   "pos": 2
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/212825973/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Wes Gapp, some rights reserved (CC BY), uploaded by Wes Gapp",
+   "photo": 212825973,
+   "pos": 3
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/186581448/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Lisa Johnson, some rights reserved (CC BY-NC), uploaded by Lisa Johnson",
+   "photo": 186581448,
+   "pos": 4
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179717608/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) omnix, some rights reserved (CC BY-NC)",
+   "photo": 179717608,
+   "pos": 6
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/212825916/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Wes Gapp, some rights reserved (CC BY), uploaded by Wes Gapp",
+   "photo": 212825916,
+   "pos": 7
   }
  ]
 }

@@ -119,21 +119,45 @@
  "curated": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/616673333/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Khristian Venegas Valencia, some rights reserved (CC BY-NC), uploaded by Khristian Venegas Valencia",
-   "photo": 616673333
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Khristian Venegas Valencia, some rights reserved (CC BY-NC-SA), uploaded by Khristian Venegas Valencia",
+   "photo": 616673333,
+   "pos": 0
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/121890151/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Marley T. Gómez-Rincón, some rights reserved (CC BY-NC), uploaded by Marley T. Gómez-Rincón",
-   "photo": 121890151
+   "photo": 121890151,
+   "pos": 1
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4059582/{size}.jpg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) Museum of Comparative Zoology, Harvard University, some rights reserved (CC BY-NC-SA)",
-   "photo": 4059582
+   "photo": 4059582,
+   "pos": 2
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/374352840/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Fundacion ProAves, some rights reserved (CC BY-NC), uploaded by Fundacion ProAves",
+   "photo": 374352840,
+   "pos": 3
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/610886798/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Felipe Barrera Ocampo, some rights reserved (CC BY-NC), uploaded by Felipe Barrera Ocampo",
+   "photo": 610886798,
+   "pos": 4
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32823928/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Alto de San Miguel, some rights reserved (CC BY-NC), uploaded by Alto de San Miguel",
+   "photo": 32823928,
+   "pos": 5
   }
  ]
 }

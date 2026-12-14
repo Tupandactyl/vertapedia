@@ -73,8 +73,16 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/171043535/{size}.jpeg",
    "license": "cc-by",
-   "attribution": "(c) Floyd E. Hayes, osa oikeuksista pidätetään (CC BY), lähettänyt Floyd E. Hayes",
-   "photo": 171043535
+   "attribution": "(c) Floyd E. Hayes, some rights reserved (CC BY), uploaded by Floyd E. Hayes",
+   "photo": 171043535,
+   "pos": 1
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612732207/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Floyd E. Hayes, some rights reserved (CC BY-NC), uploaded by Floyd E. Hayes",
+   "photo": 612732207,
+   "pos": 3
   }
  ],
  "commons": [

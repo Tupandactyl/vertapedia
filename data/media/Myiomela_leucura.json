@@ -90,16 +90,25 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/21709138/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41785983/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Allen Lyu, some rights reserved (CC BY-NC), uploaded by Allen Lyu",
-   "photo": 21709138
+   "attribution": "(c) sunmr, some rights reserved (CC BY-NC)",
+   "photo": 41785983,
+   "pos": 0
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/480976595/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) 曾郁哲, some rights reserved (CC BY-NC), uploaded by 曾郁哲",
+   "photo": 480976595,
+   "pos": 3
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/223884394/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Rejoice Gassah, some rights reserved (CC BY), uploaded by Rejoice Gassah",
-   "photo": 223884394
+   "photo": 223884394,
+   "pos": 4
   }
  ]
 }

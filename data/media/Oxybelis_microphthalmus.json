@@ -91,22 +91,39 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/230167495/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) molossus, some rights reserved (CC BY-NC), uploaded by molossus",
-   "photo": 230167495
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5490785/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Francisco Ramírez Jiménez, some rights reserved (CC BY-NC), uploaded by Francisco Ramírez Jiménez",
-   "photo": 5490785
+   "photo": 5490785,
+   "pos": 0
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/566488385/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) hammondhou, some rights reserved (CC BY-NC)",
+   "photo": 566488385,
+   "pos": 2
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/230167495/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) molossus, some rights reserved (CC BY-NC), uploaded by molossus",
+   "photo": 230167495,
+   "pos": 3
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66894351/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) naturegirlkh, some rights reserved (CC BY-NC), uploaded by naturegirlkh",
-   "photo": 66894351
+   "photo": 66894351,
+   "pos": 4
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/87019322/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Robert Dobbs, some rights reserved (CC BY-NC), uploaded by Robert Dobbs",
+   "photo": 87019322,
+   "pos": 5
   }
  ]
 }

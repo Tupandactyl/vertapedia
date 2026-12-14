@@ -130,20 +130,37 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3206857/{size}.jpg",
    "license": "cc-by",
-   "attribution": "(c) Nigel Voaden, einige Rechte vorbehalten (CC BY)",
-   "photo": 3206857
+   "attribution": "(c) Nigel Voaden, some rights reserved (CC BY)",
+   "photo": 3206857,
+   "pos": 0
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/129484443/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) obialobrzewski, einige Rechte vorbehalten (CC BY-NC)",
-   "photo": 129484443
+   "attribution": "(c) obialobrzewski, some rights reserved (CC BY-NC)",
+   "photo": 129484443,
+   "pos": 1
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59828153/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) diana_shang, einige Rechte vorbehalten (CC BY-NC)",
-   "photo": 59828153
+   "attribution": "(c) diana_shang, some rights reserved (CC BY-NC)",
+   "photo": 59828153,
+   "pos": 2
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/116366708/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) laurent KB, some rights reserved (CC BY-NC-SA)",
+   "photo": 116366708,
+   "pos": 3
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/300720/{size}.JPG",
+   "license": "cc-by-nc",
+   "attribution": "(c) Carmelo López Abad, some rights reserved (CC BY-NC), uploaded by Carmelo López Abad",
+   "photo": 300720,
+   "pos": 4
   }
  ]
 }

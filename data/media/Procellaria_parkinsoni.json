@@ -145,19 +145,36 @@
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/107556368/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Oscar Thomas, some rights reserved (CC BY-NC), uploaded by Oscar Thomas",
-   "photo": 107556368
+   "photo": 107556368,
+   "pos": 0
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2689927/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Shaun Lee, some rights reserved (CC BY)",
-   "photo": 2689927
+   "photo": 2689927,
+   "pos": 1
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/181393849/{size}.jpeg",
    "license": "cc-by-sa",
    "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA), uploaded by Christopher Stephens",
-   "photo": 181393849
+   "photo": 181393849,
+   "pos": 2
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/181393700/{size}.jpeg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Christopher Stephens, some rights reserved (CC BY-SA), uploaded by Christopher Stephens",
+   "photo": 181393700,
+   "pos": 3
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/65889/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Duncan, some rights reserved (CC BY-SA)",
+   "photo": 65889,
+   "pos": 4
   }
  ]
 }
