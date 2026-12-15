@@ -3,7 +3,7 @@
 - site/data/names.min.json : 검색용 가벼운 목록
 - site/data/tree.json      : 목 > (아목) > (상과) > 과 > (아과) > 속 > 종 분류군 (시트 순서)
 - site/data/random.json    : 무작위 종(random.html)에서 고를 종 (국명과 사진이 있는 종)
-- site/data/proposals.json : 편집진 제안 명칭과 처음 보인 날짜 (메인 화면의 최근 명칭 제안)
+- site/data/proposals.json : 편집진 제안 명칭과 처음 보인 시각 (메인 화면의 최근 명칭 제안)
 - site/sp/<학명>.html 안의 <script id="spd"> : 종 문서 자료 (시트 기준 이전·다음 종 포함, 따로 파일을 두지 않는다)
 - site/data/en/<n>.json   : 번역이 있는 종의 영문 원문(원문 보기를 누를 때만 받는다, 학명 해시로 256묶음)
 - site/fam/<학명>.json     : 과 문서 — 명칭 근거와 포함 속·종 목록
@@ -770,9 +770,17 @@ for g, lst in fam_seq.items():
 
 # --- 메인 화면(index.html) 자료 ---
 # 명칭 제안 날짜: 시트에는 날짜가 없으므로, 배포된 사이트의 data/proposals.json 과 비교해 새로 생기거나 바뀐 제안에
-# 이번 빌드 날짜를 붙인다. 처음(또는 읽지 못했을 때)은 기준선이라 날짜를 비워 둔다.
+# 이번 빌드 시각(한국 시각, 분까지)을 붙인다. 2026-12-15 이전 기록은 날짜만 있다. 처음(또는 읽지 못했을 때)은 기준선이라 날짜를 비워 둔다.
 KST = timezone(timedelta(hours=9))
 now_kst = datetime.now(KST)
+stamp_kst = now_kst.strftime("%Y-%m-%dT%H:%M")
+
+
+def newest_first(items, when, sci):
+    """최신순. 같은 배포에서 함께 반영된 것은 선후를 알 수 없으므로 학명순으로 쏠리지 않게 해시 순으로 둔다."""
+    return sorted(sorted(items, key=lambda x: hashlib.sha1(sci(x).encode("utf-8")).digest()), key=when, reverse=True)
+
+
 try:
     with urllib.request.urlopen(SITE_URL + "data/proposals.json", timeout=30) as r:
         prev_prop = json.load(r)
@@ -783,7 +791,7 @@ proposals = {}
 for t in species:
     if t["status"] == "proposal" and t.get("name"):
         old = (prev_prop or {}).get(t["sci"])
-        proposals[t["sci"]] = [t["name"], old[1] if old and old[0] == t["name"] else (now_kst.strftime("%Y-%m-%d") if prev_prop is not None else None)]
+        proposals[t["sci"]] = [t["name"], old[1] if old and old[0] == t["name"] else (stamp_kst if prev_prop is not None else None)]
 (SITE / "data" / "proposals.json").write_text(dump(proposals), encoding="utf-8")
 
 
@@ -796,32 +804,30 @@ def home_card(e, date=None):
 
 HL = list(home_lite.values())
 # 최근 바뀐 문서: 새로 번역(n), 번역 개정(r), 바뀐 국명 반영(c). 지난 배포의 data/ko_changes.json 과 해시를 견준다.
-# 처음이거나 읽지 못하면 번역 날짜를 새 번역 날짜로 친다. 메인은 최근 14일 안의 문서를 우선순위 없이 섞어 보인다
+# 처음이거나 읽지 못하면 번역 날짜를 새 번역 날짜로 친다. 메인은 최근 14일 안의 문서를 최신순으로 8개 보인다
 try:
     with urllib.request.urlopen(SITE_URL + "data/ko_changes.json", timeout=30) as r:
         prev_ko = json.load(r)
 except Exception as err:
     print("지난 ko_changes 를 읽지 못함:", err)
     prev_ko = {}
-today_kst = datetime.now(timezone(timedelta(hours=9))).strftime("%Y-%m-%d")
 ko_changes = {}
 for sci, (raw_h, ren_h, kdate) in ko_hash.items():
     old = prev_ko.get(sci)
     if not old:
-        kind, when = "n", (today_kst if prev_ko else kdate)
+        kind, when = "n", (stamp_kst if prev_ko else kdate)
     elif old[0] != raw_h:
-        kind, when = "r", today_kst
+        kind, when = "r", stamp_kst
     elif old[1] != ren_h:
-        kind, when = "c", today_kst
+        kind, when = "c", stamp_kst
     else:
         kind, when = old[2], old[3]
     ko_changes[sci] = [raw_h, ren_h, kind, when]
 (SITE / "data" / "ko_changes.json").write_text(dump(ko_changes), encoding="utf-8")
 since = (datetime.now(timezone(timedelta(hours=9))) - timedelta(days=14)).strftime("%Y-%m-%d")
 recent_pool = [e for e in HL if e["ph"] and e["name"] and e["sci"] in ko_changes and (ko_changes[e["sci"]][3] or "") >= since]
-import random as _random
-_random.Random(today_kst).shuffle(recent_pool)
-recent_cards = [dict(home_card(e, ko_changes[e["sci"]][3]), k=ko_changes[e["sci"]][2]) for e in recent_pool[:60]]
+recent_pool = newest_first(recent_pool, lambda e: ko_changes[e["sci"]][3], lambda e: e["sci"])
+recent_cards = [dict(home_card(e, ko_changes[e["sci"]][3]), k=ko_changes[e["sci"]][2]) for e in recent_pool[:8]]
 print("최근 바뀐 문서 후보", len(recent_pool), {k: sum(1 for e in recent_pool if ko_changes[e["sci"]][2] == k) for k in "nrc"})
 fam_cards = {}
 for e in HL:
@@ -837,7 +843,7 @@ for f in fams_all:
 cands = sorted((e for e in HL if e["ph"] and e["name"] and e["ko"] and e["obs"] > 500), key=lambda e: e["sci"])
 import random as _rnd
 hero = [dict(home_card(e), cr=e["cr"]) for e in _rnd.Random(now_kst.strftime("%Y-%m-%d")).sample(cands, min(300, len(cands)))]  # 메인 첫 사진: 들어올 때마다 이 가운데 무작위
-dated = sorted(((v[1], k) for k, v in proposals.items() if v[1]), reverse=True)
+dated = newest_first([(v[1], k) for k, v in proposals.items() if v[1]], lambda x: x[0], lambda x: x[1])
 prop_list = [home_card(home_lite[k], d) for d, k in dated if home_lite.get(k, {}).get("ph")][:5]
 if len(prop_list) < 5:  # 날짜가 쌓이기 전에는 관찰이 많은 제안으로 채운다(날짜 없음)
     seen = {c["sci"] for c in prop_list}
@@ -914,7 +920,7 @@ home = dict(
                 photo=sum(1 for e in HL if e["ph"]), kr=len(kr_all)),
     fams={g: [f for f in fams_all if f["g"] == g and f["rep"]] for g in ("A", "R")},
     famn={g: sum(1 for f in fams_all if f["g"] == g) for g in ("A", "R")},
-    recent=recent_cards,  # 메인에서 섞어 8개
+    recent=recent_cards,  # 최신순 8개
     props=prop_list,
     kr=[home_card(e) for e in kr_all if e["ph"]],  # 메인에서 섞어 24종씩
 )

@@ -224,11 +224,11 @@ const $=id=>document.getElementById(id);
   tb.onclick=e=>{const b=e.target.closest('button');if(!b)return;
     if(b.id==='shuf'){showF(true);return}
     fg=b.dataset.g;tb.querySelectorAll('[data-g]').forEach(x=>x.setAttribute('aria-pressed',x===b));showF(false)};
-  const md=d=>d?d.slice(5).replace('-','.'):'';
+  const md=d=>d?d.slice(5,10).replace('-','.'):'';
   const row=(e,tag)=>`<a class="ri" href="${sp(e.sci)}"><div class="th">${e.ph?`<img src="${esc(img(e.ph,'small'))}" alt="" loading="lazy">`:''}</div><div class="tx"><em>${tag}</em><b>${esc(e.name||e.sci)}</b><i>${esc(e.sci)}</i>${tag==='편집진 제안'&&e.en?`<i> · ${esc(e.en)}</i>`:''}</div><span class="dt">${md(e.date)}</span></a>`;
-  // 최근 2주 사이 새로 번역·개정·국명 반영된 문서를 들어올 때마다 섞어 8개
+  // 최근 2주 사이 새로 번역·개정·국명 반영된 문서를 최신순으로 8개
   const KIND={n:'새 한국어 설명',r:'설명 개정',c:'바뀐 국명 반영'};
-  $('recent').innerHTML=mix(D.recent).slice(0,8).map(e=>row(e,KIND[e.k]||KIND.n)).join('');
+  $('recent').innerHTML=D.recent.map(e=>row(e,KIND[e.k]||KIND.n)).join('');
   $('props').innerHTML=D.props.map(e=>row(e,'편집진 제안')).join('');
   $('krn').textContent=n(C.kr)+'종';
   showF(false);
