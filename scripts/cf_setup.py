@@ -11,6 +11,8 @@
     python scripts/cf_setup.py dns          # 사이트 주소 연결
     python scripts/cf_setup.py comments     # 댓글 서버 만들기·고치기 (worker.js 바꾼 뒤에도 이것)
     python scripts/cf_setup.py comments --google <OAuth 클라이언트 ID>
+    python scripts/cf_setup.py cron         # 30분마다 시트 확인 깨우기 (workers/cron)
+                                            # 필요: .secrets/github-actions.token (이 저장소 Actions 쓰기 권한만)
 """
 import json
 import secrets
@@ -34,6 +36,9 @@ H = {"Authorization": "Bearer " + CF["token"]}
 DOMAIN = "vertapedia.org"
 WORKER = "vertapedia-comments"
 DBNAME = "vertapedia-comments"
+REPO = "Tupandactyl/vertapedia"
+CRON_WORKER = "vertapedia-cron"
+CRON = "*/30 * * * *"
 ORIGINS = ["https://vertapedia.org", "https://www.vertapedia.org", "https://tupandactyl.github.io"]
 
 
@@ -131,6 +136,24 @@ def comments(google=None):
     print("사이트 설정값 → site/comments.js: turnstile =", s["turnstile_sitekey"], "· google =", s.get("google_client_id", "(아직 없음)"))
 
 
+def cron():
+    """시트 확인을 깨우는 Worker. 공개 주소가 있는 의견 서버와 나눠 GitHub 토큰을 따로 둔다."""
+    token = (SEC / "github-actions.token").read_text(encoding="utf-8-sig").strip()
+    g = requests.get(f"https://api.github.com/repos/{REPO}/actions/workflows/build.yml",
+                     headers={"Authorization": "Bearer " + token, "Accept": "application/vnd.github+json"}, timeout=60)
+    if not g.ok:
+        raise SystemExit(f"GitHub 토큰을 쓸 수 없습니다: {g.status_code}")
+    meta = {"main_module": "worker.js", "compatibility_date": "2025-01-01",
+            "bindings": [{"type": "plain_text", "name": "REPO", "text": REPO},
+                         {"type": "secret_text", "name": "GH_TOKEN", "text": token}]}
+    cf("PUT", f"/accounts/{ACC}/workers/scripts/{CRON_WORKER}", files={
+        "metadata": (None, json.dumps(meta), "application/json"),
+        "worker.js": ("worker.js", (ROOT / "workers" / "cron" / "worker.js").read_bytes(), "application/javascript+module"),
+    })
+    r = cf("PUT", f"/accounts/{ACC}/workers/scripts/{CRON_WORKER}/schedules", json=[{"cron": CRON}])
+    print("Worker:", CRON_WORKER, "· 예약:", [x["cron"] for x in r["schedules"]])
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
     if cmd == "dns":
@@ -138,5 +161,7 @@ if __name__ == "__main__":
     elif cmd == "comments":
         g = sys.argv[sys.argv.index("--google") + 1] if "--google" in sys.argv else None
         comments(g)
+    elif cmd == "cron":
+        cron()
     else:
         print(__doc__)
