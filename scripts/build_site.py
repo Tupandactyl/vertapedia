@@ -22,6 +22,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 from ko_link import Linker
+import agency
 import distrule
 import ko_names
 
@@ -442,8 +443,12 @@ def seo_body(rec, siblings=()):
     if rec.get("en"):
         rows.append(("영명", e(rec["en"])))
     refs = rec.get("refs") or {}
-    for label, k in (("북한 동물명", "nk"), ("환경부 지정명", "moe"), ("국내 관용명", "trade")):
+    for label, k in (("북한 동물명", "nk"), ("국가기관 지정명", "moe"), ("국내 관용명", "trade")):
         if refs.get(k) and refs[k] not in ("-", rec.get("name")):
+            if k == "moe" and refs.get("moes"):  # 이름마다 출처를 소괄호로
+                rows.append((label, ", ".join(e(n) + (f' ({e("; ".join(agency.CITE[i][0] for i in s))})' if s else "")
+                                              for n, s in zip(agency.names(refs[k]), refs["moes"]))))
+                continue
             rows.append((label, e(refs[k])))
     if rec.get("synonyms"):
         rows.append(("이명", ", ".join(f"<i>{e(x)}</i>" for x in rec["synonyms"])))
@@ -623,8 +628,8 @@ for t in search_taxa:
     ssp = [[s["sci"], s.get("ko"), s.get("note")] for s in t.get("subspecies", []) if s.get("ko")]
     fam = families.get((t["group"], t.get("family")))
     rk = search_ranks[t["rank"]]
-    # 별칭: 북한 동물명·환경부 지정명·국내 관용명(정식 국명과 다를 때만)
-    alias = [[label, v] for label, v in (("북한 동물명", t.get("nk")), ("환경부 지정명", t.get("moe")), ("국내 관용명", t.get("trade")))
+    # 별칭: 북한 동물명·국가기관 지정명·국내 관용명(정식 국명과 다를 때만)
+    alias = [[label, v] for label, v in (("북한 동물명", t.get("nk")), ("국가기관 지정명", t.get("moe")), ("국내 관용명", t.get("trade")))
              if v and v not in ("-", t.get("name"))]
     rows.append([G[t["group"]], rk, t["sci"], t.get("name"), t.get("en"),
                  t["status"], t.get("family"), ssp or None, (fam or {}).get("name"), 1 if has_pic(t["sci"]) else 0,
@@ -682,7 +687,8 @@ for g, lst in seq.items():
             subspecies=subspecies_of(t),
             kos=dict(category=t["kos"].get("category")) if t.get("kos") else None, kr=t.get("kr"),
             refs=dict(official=None,  # 국가생물종목록은 쓰지 않는다
-                      nk=t.get("nk"), moe=t.get("moe"), trade=t.get("trade")),
+                      nk=t.get("nk"), moe=t.get("moe"), trade=t.get("trade"),
+                      **({"moes": agency.sources(g, t["sci"], t["moe"])} if t.get("moe") and t["moe"] != "-" else {})),
             ebird=ebird.get(t["sci"]),
             dist=dist_of(t["sci"]), range=bird_range.get(t["sci"]) if g == "AVES" else None,
             iucn=(bird_iucn.get(t["sci"]) if g == "AVES" else None) or (dist.get(t["sci"]) or {}).get("iucn"),
@@ -971,6 +977,8 @@ for name in ("index", "random", "region", "find", "fam"):
 
 # 종 문서: 2만 개가 넘으니 CSS와 JS는 한 벌만 두고 종별 HTML은 머리말과 뼈대만 담는다
 tpl = (SITE / "sp.template.html").read_text(encoding="utf-8").replace("/*META*/null", json.dumps(meta, ensure_ascii=False))
+assert "/*CITE*/null" in tpl
+tpl = tpl.replace("/*CITE*/null", json.dumps(agency.CITE, ensure_ascii=False))
 css_at, css_end = tpl.index("<style>"), tpl.index("</style>")
 (SITE / "sp.css").write_text(tpl[css_at + len("<style>"):css_end], encoding="utf-8")
 js_at, js_end = tpl.rindex("<script>"), tpl.rindex("</script>")

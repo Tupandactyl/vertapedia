@@ -1,7 +1,7 @@
 """대표 사진 고르기(site/cover.html) 자료.
 
   python scripts/cover_picks.py candidates  고를 종과 후보 사진 → site/data/cover_candidates.json (빌드 뒤에)
-  python scripts/cover_picks.py pull        의견 서버에 관리자가 고른 사진 → data/cover_override.json 에 합친다 (빌드 전에)
+  python scripts/cover_picks.py pull        의견 서버에 관리자가 고른 사진 → data/cover_override.json 을 바꾼다 (빌드 전에)
   python scripts/cover_picks.py push        data/cover_override.json 을 의견 서버에 올린다 (처음 옮겨 넣기용, SYNC_TOKEN 필요)
 
 고를 종: iNaturalist 대표 사진을 라이선스 때문에 쓸 수 없어 뒤 사진이 대표가 된 종(curated[0].pos > 0)과
@@ -25,7 +25,7 @@ DATA, SITE = ROOT / "data", ROOT / "site"
 OVERRIDE = DATA / "cover_override.json"
 API = os.environ.get("COMMENTS_API", "https://api.vertapedia.org")
 NOTE = ("대표 사진을 사람이 고른 종: 학명 → iNaturalist 사진 번호(\"ok\" 는 지금 대표 사진을 그대로 쓰기로 검토한 종). "
-        "관리자가 site/cover.html 에서 고르면 의견 서버에 저장되고, 빌드 전에 scripts/cover_picks.py pull 이 여기에 합친다.")
+        "관리자가 site/cover.html 에서 고르면 의견 서버에 저장되고, 빌드 전에 scripts/cover_picks.py pull 이 이 파일을 서버 내용으로 바꾼다.")
 
 
 def load_override():
@@ -85,10 +85,10 @@ def pull():
     r = requests.get(API + "/covers", timeout=30)
     r.raise_for_status()
     picks = r.json().get("picks") or {}
-    o = load_override()
-    o.update(picks)
-    save_override(o)
-    print("의견 서버에서 받은 대표 사진:", len(picks), "· 합친 뒤", len(o) - (1 if "_note" in o else 0))
+    if not picks:  # 서버가 비어 있으면 저장소에 있는 것을 그대로 쓴다
+        return print("의견 서버에 고른 대표 사진이 없음")
+    save_override(picks)  # 서버가 기준이다. 합치기만 하면 관리자가 취소한 종이 되살아난다
+    print("의견 서버에서 받은 대표 사진:", len(picks))
 
 
 def push():

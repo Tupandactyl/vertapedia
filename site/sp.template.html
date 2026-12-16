@@ -98,6 +98,7 @@ h1.en{font-family:var(--body);font-weight:600;font-size:clamp(24px,5vw,34px)}
 /* 모바일: 대표사진은 자르지 않고 원래 비율로(전신이 보이게). 아주 긴 세로 사진만 화면 높이에 맞춘다 */
 @media (max-width:640px){.gallery{grid-template-columns:1fr 1fr;grid-template-rows:auto;grid-auto-rows:120px}.ph:first-child{grid-column:span 2;grid-row:auto}.ph:first-child a{height:auto}.ph:first-child img{height:auto;max-height:75vh;object-fit:contain}}
 .nophoto{padding:28px;border:1px dashed var(--line);border-radius:8px;text-align:center;color:var(--muted);font-size:13.5px}
+.cite,.cite a{font-size:12px;color:var(--muted)}
 .galnote{font-size:12px;color:var(--muted);margin:8px 0 0}
 .prose{max-width:42em;font-size:16px;line-height:1.75}
 .prose p,.konotes li{word-break:normal}
@@ -622,6 +623,12 @@ document.addEventListener('click',e=>{
   copyText(t).then(()=>{w.querySelector('.done')?.remove();const m=document.createElement('span');m.className='done';m.textContent=b.dataset.c==='link'?'링크를 복사했습니다':'명칭을 복사했습니다';w.append(m);setTimeout(()=>m.remove(),1600)});
 });
 document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelector('.shr.open')?.classList.remove('open')});
+// 국가기관 지정명: 이름마다 그 이름이 적힌 문서를 소괄호로(scripts/agency.py). 누르면 명칭 기준의 참고문헌으로
+const CITE=/*CITE*/null||{};
+function agencyHtml(r){
+  return `<span>${r.moe.split(/\s*,\s*/).filter(Boolean).map((n,i)=>{const s=((r.moes||[])[i]||[]).filter(k=>CITE[k]);
+    return esc(n)+(s.length?` <span class="cite">(${s.map(k=>`<a href="review.html#ref-${k}" title="${esc(CITE[k][1])}">${esc(CITE[k][0])}</a>`).join('; ')})</span>`:'')}).join(', ')}</span>`;
+}
 function render(d){
   CUR=d;drawTree();
   document.title=`${d.name||d.en||d.sci} · Vertapedia`;
@@ -647,7 +654,7 @@ function render(d){
   const why=d.rationale?`<p class="why"><b>명칭 근거</b>${esc(d.rationale)}</p>`:'';
   const refs=[];
   if(d.refs.nk)refs.push(['북한 동물명',d.refs.nk]);
-  if(d.refs.moe)refs.push(['환경부 지정명',d.refs.moe]);
+  if(d.refs.moe)refs.push(['국가기관 지정명',agencyHtml(d.refs)]);
   if(d.refs.trade&&d.refs.trade!=='-')refs.push(['국내 관용명',d.refs.trade]);
   if(d.synonyms&&d.synonyms.length)refs.push(['이명',d.synonyms.map(s=>`<i>${esc(s)}</i>`).join(', ')]);
   if(d.taxo_note)refs.push(['분류 변경',esc(d.taxo_note)]);
@@ -692,7 +699,18 @@ function render(d){
   drawDist(d);
   stickTitle(d);
   if(DESC_LANG==='en')fillEn();
+  admCover();
 }
+// 관리자로 로그인해 있는 동안만(comments.js 의 'vp-admin') 대표 사진 고르기를 불러온다. 일반 방문자는 cover-sp.js 를 받지 않는다
+function admCover(){
+  let on=false;try{on=sessionStorage.getItem('vp-admin')==='1'&&!!sessionStorage.getItem('vtalk-id')}catch(e){}
+  if(!on){const x=document.getElementById('cvsp');if(x)x.remove();return}
+  if(!CUR)return;
+  if(window.VCover)return VCover(CUR);
+  if(admCover.s)return;
+  const s=admCover.s=document.createElement('script');s.src='cover-sp.js';s.onload=admCover;s.onerror=()=>{admCover.s=null};document.head.appendChild(s);
+}
+document.addEventListener('vp-admin',admCover);
 // 종 문서 자료는 각 종 HTML 안의 <script id="spd"> 에 있다. 처음 연 종은 그대로 읽고, 다른 종으로 넘어갈 때는 그 종의 HTML 을 받아 꺼낸다
 const SPD={};
 try{const s=document.getElementById('spd');if(s){const x=JSON.parse(s.textContent);SPD[x.sci.replace(/ /g,'_')]=x}}catch(e){}

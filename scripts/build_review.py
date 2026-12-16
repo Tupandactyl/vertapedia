@@ -73,7 +73,7 @@ changes_html = (f'<table><thead><tr><th>번역 당시</th><th>지금</th><th>문
 if ambiguous:
     changes_html += "<p class=\"warn\">자동으로 바꾸지 못한 이름(같은 문서의 다른 종이 지금 쓰는 이름): " + ", ".join(f"{e(c['old'])} · <i>{e(c['doc'])}</i>" for c in ambiguous) + "</p>"
 
-refs = "\n".join(f'<li>{e(r["text"])}{f" <a href=\"{e(r["url"])}\">↗</a>" if r.get("url") else ""}<small>{e(r["use"])}</small></li>'
+refs = "\n".join(f'<li id="ref-{e(r["id"])}">{e(r["text"])}{f" <a href=\"{e(r["url"])}\">↗</a>" if r.get("url") else ""}<small>{e(r["use"])}</small></li>'
                  for r in load("references.json", []) if r["id"] != "ebird")
 body, toc = guideline()
 built = datetime.now(timezone(timedelta(hours=9))).strftime("%Y-%m-%d %H:%M KST")

@@ -95,6 +95,10 @@ def parse_nibr(pdf_path, first=155, last=215):
     return out
 
 
+# 시트 열 이름이 바뀌기 전·후를 모두 읽는다
+OLD_HEAD = {"환경부 지정명": "국가기관 지정명"}
+
+
 # ---------- 조류 시트 ----------
 FAM_RE = re.compile(r"^([A-Z][a-z]+idae)\b\s*(?:\(([^)]*)\))?")
 SUBGENUS_RE = re.compile(r"^[A-Z][a-z]+ \([^)]+\)$")  # 옛 꼴 아속 줄 「Varanus (Odatria)」
@@ -104,7 +108,7 @@ SUBFAM_RE = re.compile(r"^(?:[A-Z][a-z]+inae|Incertae sedis)\b")  # 아과 머�
 
 def parse_birds_v2026(title, rows):
     """AviList v2026 형식 탭. 과단위 탭은 order·family 행, 나머지는 family·genus·species 행."""
-    h = [clean(c) for c in rows[0]]
+    h = [OLD_HEAD.get(clean(c), clean(c)) for c in rows[0]]
     col = lambda name: h.index(name) if name in h else None
     i_rank, i_ord, i_fam = 0, col("ORDER"), col("FAMILY")
     i_sci = col("SCIENTIFIC NAME")
@@ -126,7 +130,7 @@ def parse_birds_v2026(title, rows):
         p = {props[i]: clean(cell(r, i)) for i in props if clean(cell(r, i))}
         t = dict(group="AVES", rank=rank, sci=sci, en=clean(cell(r, i_en)), consensus=clean(cell(r, i_cons)),
                  consensus_label="명칭 제안", proposals=p, rationale=clean(cell(r, i_why)), sheet=title,
-                 nk=clean(cell(r, col("북한명"))), moe=clean(cell(r, col("환경부 지정명"))), trade=clean(cell(r, col("국내 통용/유통명"))))
+                 nk=clean(cell(r, col("북한명"))), moe=clean(cell(r, col("국가기관 지정명"))), trade=clean(cell(r, col("국내 통용/유통명"))))
         if rank in ("family", "genus", "species", "subspecies"):
             t["family"] = clean(cell(r, i_fam))
             t["order"] = clean(cell(r, i_ord))
@@ -140,7 +144,7 @@ def parse_birds(path):
     wb = openpyxl.load_workbook(path, read_only=True, data_only=True)
     taxa = []
     skip = {"남극해 조류 번역", "남극해 조류 스플릿 정리", "캐나다 조류 번역", "상사조과", "v2026 변경 대조",
-            "지정관리종목록"}  # 지정관리종목록: 법정 목록 대조용(종 탭의 환경부 지정명과 같은 내용)
+            "지정관리종목록"}  # 지정관리종목록: 법정 목록 대조용(종 탭의 국가기관 지정명과 같은 내용)
     for ws in wb.worksheets:
         rows = [r for r in ws.iter_rows(values_only=True) if any(c is not None for c in r)]
         if not rows:
@@ -226,7 +230,7 @@ def parse_reptiles(path, ov):
         rows = list(ws.iter_rows(values_only=True))
         if not rows:
             continue
-        h = [clean(c) for c in rows[0]]
+        h = [OLD_HEAD.get(clean(c), clean(c)) for c in rows[0]]
         if ws.title == "과단위 번역":
             # 0 과(또는 목), 1 아과, 2 영명, 3 국명 제안, 4 해설, 5 목
             order, suborder, cur_fam = None, None, None
@@ -253,7 +257,7 @@ def parse_reptiles(path, ov):
             continue
         if ws.title in ("통합목록", "지정관리종목록") or "명칭 제안" not in h:
             continue
-        ix = {k: h.index(k) for k in ("학명", "북한명", "환경부 지정명", "국내 통용/유통명", "명칭 제안", "명칭 근거", "Author", "영명")
+        ix = {k: h.index(k) for k in ("학명", "북한명", "국가기관 지정명", "국내 통용/유통명", "명칭 제안", "명칭 근거", "Author", "영명")
               if k in h}
         # 아속 줄은 아속 이름 한 단어(「Odatria」, 미분류는 「미분류」)라 속 줄과 모양이 같다.
         # 속 줄 아래 그 속 종들 사이에 있고 바로 다음 종이 그 속이면 아속 줄로 본다(속과 같은 이름이면 명명 아속).
@@ -301,7 +305,7 @@ def parse_reptiles(path, ov):
                              order_hint=hint[0] if hint else None, suborder_hint=hint[1] if hint else None,
                              author=clean(cell(r, ix.get("Author"))), en=clean(cell(r, ix.get("영명"))),
                              nk=clean(cell(r, ix.get("북한명"))),
-                             moe=clean(cell(r, ix.get("환경부 지정명"))),
+                             moe=clean(cell(r, ix.get("국가기관 지정명"))),
                              trade=clean(cell(r, ix.get("국내 통용/유통명"))),
                              consensus=clean(cell(r, ix["명칭 제안"])), proposals={},
                              rationale=clean(cell(r, ix["명칭 근거"])), sheet=ws.title,

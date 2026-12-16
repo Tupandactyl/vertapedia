@@ -121,11 +121,11 @@ function near1(a,b){
   return d+(a.length-i)+(b.length-j)<=1;
 }
 // 점수가 낮을수록 위: 정확히 같음 0 · 국명 앞부분 1 · 학명·영명 앞부분 2 · 단어 앞부분 3 · 포함 4 · 초성 5 · 한 글자 오타 6
-const AL=['북한 동물명','국내 관용명','환경부 지정명'];
+const AL=['북한 동물명','국내 관용명','국가기관 지정명'];
 function score(r,k){
   const n=r._n,sc=key(r[2]),en=key(r[4]);
   if(n===k||sc===k||en===k)return 0;
-  // 같은 단계 안에서는 편집진 합의 국명 > 북한 동물명 > 국내 관용명 > 환경부 지정명 > 아종 국명
+  // 같은 단계 안에서는 편집진 합의 국명 > 북한 동물명 > 국내 관용명 > 국가기관 지정명 > 아종 국명
   if(r._nk.includes(k))return 0.1;
   if(r._tr.includes(k))return 0.2;
   if(r._mo.includes(k))return 0.4;
@@ -180,7 +180,7 @@ fetch('data/names.min.json', {cache: 'no-cache'}).then(r=>r.json()).then(d=>{
     _a:[...(r[10]||[]).map(x=>key(x[1])),...(r[7]||[]).map(x=>key(x[1]))].filter(Boolean)}));
   const al=(r,l)=>(r[10]||[]).filter(x=>x[0]===l).map(x=>key(x[1]));
   rows.forEach(r=>{r._k+=r._a.join('|');r._c+='|'+(r[10]||[]).map(x=>cho(key(x[1]))).join('|');
-    r._nk=al(r,'북한 동물명');r._tr=al(r,'국내 관용명');r._mo=al(r,'환경부 지정명');r._ss=(r[7]||[]).map(x=>key(x[1])).filter(Boolean)});
+    r._nk=al(r,'북한 동물명');r._tr=al(r,'국내 관용명');r._mo=al(r,'국가기관 지정명');r._ss=(r[7]||[]).map(x=>key(x[1])).filter(Boolean)});
   render();
 }).catch(()=>{document.getElementById('count').textContent='목록을 불러오지 못했습니다. 새로고침해 주세요.'});
 const q0=new URLSearchParams(location.search).get('q');
