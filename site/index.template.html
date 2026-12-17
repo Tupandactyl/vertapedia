@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="ko">
 <meta charset="utf-8">
+<link rel="icon" type="image/svg+xml" href="logo.svg">
 <script src="theme.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Vertapedia · 세계 척추동물 온라인 사전</title>
@@ -121,6 +122,18 @@ body{background:var(--bg);color:var(--ink)}
   .two{grid-template-columns:1fr 1fr;gap:40px}
   .kr{flex-basis:110px}
 }
+/* 제목 옆 큰 로고: 휴대폰에서는 뺀다 */
+.lgb{display:none}
+@media (min-width:641px){
+  .brand{display:flex;align-items:center;gap:18px;margin-bottom:20px}
+  .lgb{display:block;flex:none;width:104px;height:104px}
+  .intro .brand h1{font-size:30px}
+  .intro .brand .sub{margin:4px 0 0}
+}
+@media (min-width:900px) and (max-width:1120px){
+  .brand{gap:14px}.lgb{width:72px;height:72px}
+  .intro .brand h1{font-size:23px}
+}
 /* 모바일 머리(종 문서와 같게) */
 .hsbtn,.menubtn{display:none;background:none;border:0;color:var(--side-ink);padding:0 2px;cursor:pointer}
 .hsbtn svg{width:22px;height:22px}
@@ -156,8 +169,10 @@ body{background:var(--bg);color:var(--ink)}
   <section class="hero">
     <a class="today" id="today" href="find.html"></a>
     <div class="intro">
+      <div class="brand"><img class="lgb" src="logo.svg" alt="" width="104" height="104"><div>
       <h1 class="ttl"><span>Vertapedia:</span> <span>세계 척추동물 온라인 사전</span></h1>
       <p class="sub">현재 조류·파충류 업데이트 중</p>
+      </div></div>
       <form class="bigs" action="find.html" role="search"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13 13l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input name="q" id="bq" type="search" placeholder="이름·학명·영명·초성으로 찾기" aria-label="이름 찾기"><button>찾기</button></form>
       <nav class="quick" aria-label="바로가기">
         <a href="find.html#drawer"><svg class="qi" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3.5" width="7" height="5" rx="1"/><rect x="14" y="10" width="7" height="4.5" rx="1"/><rect x="14" y="16.5" width="7" height="4.5" rx="1"/><path d="M6.5 8.5v10h7.5M6.5 12.2h7.5"/></svg>분류군</a>
