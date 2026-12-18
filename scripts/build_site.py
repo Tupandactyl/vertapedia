@@ -1003,6 +1003,9 @@ for sci, (tags, body) in fam_pages.items():
     (SITE / "fam" / (quote(sci, safe="") + ".html")).write_text(
         fam_tpl.replace("<title>Vertapedia</title>", tags, 1).replace(MAIN_EMPTY, '<main class="wrap" id="main">' + body + "</main>", 1),
         encoding="utf-8")
+# 틀로 쓴 fam.html 자체는 내용이 없는 옛 주소용 페이지라 검색에서 뺀다(과 문서를 다 만든 뒤에 붙여야 과 문서에는 들어가지 않는다)
+_fam = (SITE / "fam.html").read_text(encoding="utf-8")
+(SITE / "fam.html").write_text(_fam.replace("<title>Vertapedia</title>", '<title>Vertapedia</title>\n<meta name="robots" content="noindex">', 1), encoding="utf-8")
 
 # 검색엔진: robots.txt 와 사이트맵(종·과 문서). 편집진 검토 페이지는 뺀다
 (SITE / "robots.txt").write_text(f"User-agent: *\nDisallow: /review.html\nDisallow: /cover.html\n\nSitemap: {SITE_URL}sitemap.xml\n", encoding="utf-8")
