@@ -1038,9 +1038,25 @@ def url_tag(u):
     return f"<url><loc>{html.escape(u)}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "") + "</url>\n"
 
 
-(SITE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-                                  + "".join(url_tag(u) for u in pages)
-                                  + "</urlset>\n", encoding="utf-8")
+def own_content(sci):
+    """다른 곳에서 보기 어려운 내용이 있는 종: 명칭 근거가 출처 표기를 빼고 15자 이상이거나, 한국 기록종이거나, 북한 동물명이 있음"""
+    why = re.sub(r"\([^()]*\d{4}[^()]*\)", "", recs[sci].get("rationale") or "").strip()
+    return len(why) >= 15 or "한국 기록종" in bodies[sci] or "<dt>북한 동물명</dt>" in bodies[sci]
+
+
+def write_sitemap(name, urls):
+    (SITE / name).write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                             + "".join(url_tag(u) for u in urls) + "</urlset>\n", encoding="utf-8")
+
+
+# sitemap.xml(구글, robots.txt): 고유한 내용이 있는 문서만. sitemap-all.xml(네이버 서치어드바이저에 직접 제출): 전체.
+# 2026-11 말 구글이 색인에서 대부분을 뺀 뒤 2026-12-19 에 나눴다. 색인이 늘면 own_content 의 기준을 넓힌다.
+rest = {SITE_URL + "sp/" + quote(x.replace(" ", "_")) + ".html" for x in shares if not own_content(x)}
+core = [u for u in pages if u not in rest]
+assert len(core) >= 1000, f"sitemap.xml 에 남은 문서가 너무 적음: {len(core)}"
+write_sitemap("sitemap.xml", core)
+write_sitemap("sitemap-all.xml", pages)
+print("사이트맵:", len(core), "· 전체", len(pages))
 # 학명을 바꾼 종의 옛 주소는 새 주소로 넘긴다
 for t in species:
     for o in t.get("old_sci") or []:

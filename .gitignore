@@ -52,6 +52,7 @@ data/translation_stale.json
 # scripts/build_site.py 가 만드는 검색엔진 파일
 site/robots.txt
 site/sitemap.xml
+site/sitemap-all.xml
 
 # 로컬 파이썬 가상환경
 .venv/
