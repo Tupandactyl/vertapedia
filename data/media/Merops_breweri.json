@@ -1,10 +1,10 @@
 {
  "sci": "Merops breweri",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 2202,
   "name": "Merops breweri",
-  "observations": 71,
+  "observations": 73,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black-headed_bee-eater",
   "common": "Black-headed Bee-eater"
  },
@@ -42,22 +42,6 @@
    "date": "2024-03-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/546892080/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) CoyoteFan, some rights reserved (CC BY-NC)",
-   "obs": 303425027,
-   "place": "Mbomo, Republic of the Congo",
-   "date": "2025-07-13"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/50398462/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Mathias D'haen, some rights reserved (CC BY-NC)",
-   "obs": 32149768,
-   "place": "Mbomo, Republic of the Congo",
-   "date": "2019-09-03"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/124000840/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) pgtz, some rights reserved (CC BY-NC)",
@@ -72,12 +56,28 @@
    "obs": 385276255,
    "place": "Sebe-Brikolo, Gabon",
    "date": "2026-07-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/50398462/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Mathias D'haen, some rights reserved (CC BY-NC)",
+   "obs": 32149768,
+   "place": "Mbomo, Republic of the Congo",
+   "date": "2019-09-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/546892080/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) CoyoteFan, some rights reserved (CC BY-NC)",
+   "obs": 303425027,
+   "place": "Mbomo, Republic of the Congo",
+   "date": "2025-07-13"
   }
  ],
  "wiki": {
   "title": "Black-headed bee-eater",
   "url": "https://en.wikipedia.org/wiki/Black-headed_bee-eater",
-  "revision": 1339390576,
+  "revision": 1379673878,
   "sections": [
    {
     "h": null,

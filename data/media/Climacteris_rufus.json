@@ -1,10 +1,10 @@
 {
  "sci": "Climacteris rufus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 7806,
   "name": "Climacteris rufus",
-  "observations": 604,
+  "observations": 659,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Rufous_treecreeper",
   "common": "Rufous Treecreeper"
  },
@@ -26,12 +26,20 @@
    "date": "2018-10-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1413586/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/292856118/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Ry Beaver, some rights reserved (CC BY-NC)",
-   "obs": 1124548,
-   "place": "Wandoo National Park, Beverley, Western Australia, Australia",
-   "date": "2014-12-07"
+   "attribution": "(c) everlastingdaisy, some rights reserved (CC BY-NC)",
+   "obs": 168946165,
+   "place": "Warren State Forest, Collins, WA, AU",
+   "date": "2023-06-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/289866036/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Scott Bowers, some rights reserved (CC BY-NC)",
+   "obs": 167331708,
+   "place": "Dryandra Woodland",
+   "date": "2023-04-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/330282198/{size}.jpg",
@@ -42,55 +50,47 @@
    "date": "2023-10-22"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/482271951/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Lachlan Copeland, some rights reserved (CC BY-SA)",
+   "obs": 268310323,
+   "place": "Castle Rock Rd, Porongurup WA 6324, Australia",
+   "date": "2015-09-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/479479204/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) ecoem22, some rights reserved (CC BY-NC)",
+   "obs": 266848432,
+   "place": "Lol Gray, Williams, WA, AU",
+   "date": "2025-03-23"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/324638223/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Karlene Bain, some rights reserved (CC BY-NC)",
    "obs": 185844683,
    "place": "Trent WA 6333, Australia",
    "date": "2023-09-08"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/411737507/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Callan, some rights reserved (CC BY-NC)",
-   "obs": 231800711,
-   "place": "Flint WA 6302, Australia",
-   "date": "2024-07-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/411737598/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Callan, some rights reserved (CC BY-NC)",
-   "obs": 231800717,
-   "place": "Flint WA 6302, Australia",
-   "date": "2024-07-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/277394420/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Loxley Fedec, some rights reserved (CC BY-NC)",
-   "obs": 160524903,
-   "place": "Warren National Park, Yeagarup, WA, AU",
-   "date": "2023-05-08"
   }
  ],
  "wiki": {
   "title": "Rufous treecreeper",
   "url": "https://en.wikipedia.org/wiki/Rufous_treecreeper",
-  "revision": 1342717928,
+  "revision": 1383553171,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The rufous treecreeper (Climacteris rufus) is a species of bird in the family Climacteridae. It is endemic to Australia."
+     "The rufous treecreeper (Climacteris rufus) is a species of bird in the family Climacteridae. It is endemic to Southwestern Australia."
     ]
    },
    {
     "h": "Description",
     "level": 2,
     "paras": [
-     "The rufous treecreeper measures between 15–17cm from bill to tail and weighs 27-37 grams, with a wingspan of approximately 16-18cm. It is gray with a rufous face and breast and brown back. The male has dark streaks on his breast while the female has pale streaks."
+     "The rufous treecreeper measures between 15–17 centimetres (5.9–6.7 in) from bill to tail and weighs 27–37 grams (0.95–1.31 oz), with a wingspan of approximately 16–18 centimetres (6.3–7.1 in). It is gray with a rufous face and breast and brown back. The male has dark streaks on his breast while the female has pale streaks. Its mannerisms are similar to that of the Brown treecreeper. Juveniles typically have a darker face than adults, with a duller rufous-brown tint and the supercilium is barely noticeable."
     ]
    },
    {
@@ -101,17 +101,24 @@
     ]
    },
    {
+    "h": "Calls",
+    "level": 2,
+    "paras": [
+     "Contact and territorial calls include a shrill peep, given at regular intervals."
+    ]
+   },
+   {
     "h": "Breeding",
     "level": 2,
     "paras": [
-     "They nest in tree hollows, laying a clutch of 1-3 spotted white eggs, measuring 24 x 19 mm. Nests are made from grass, bark, plants, and feathers. They are cooperative breeders, with all able family members helping to feed and raise the young. Breeding typically takes place during the spring."
+     "They nest in tree hollows, laying a clutch of 1–3 spotted white eggs, measuring 24 x 19 mm. Nests are made from grass, bark, plants, and feathers. They are cooperative breeders, with all able family members helping to feed and raise the young. Breeding typically takes place during the spring."
     ]
    },
    {
     "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "The rufous treecreeper is found across Southwestern Australia, as far north as Shark Bay, and through to South Australia, as far east as the Eyre Peninsula. The population is heavily concentrated towards the wheatbelt and the south-west corner of WA in and around Perth, becoming more dispersed further east and inland. Open eucalypt forest and woodland are its preferred habitat."
+     "The rufous treecreeper is found across Southwestern Australia, as far north as Shark Bay, and through to South Australia, as far east as the Eyre Peninsula. The population is heavily concentrated towards the wheatbelt and the south-west corner of Western Australia in and around Perth, becoming more dispersed further east and inland. Open eucalypt forest and woodland are its preferred habitat. It is the only treecreeper species found throughout most of its range."
     ]
    }
   ]

@@ -1,10 +1,10 @@
 {
  "sci": "Prunella ocularis",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 13993,
   "name": "Prunella ocularis",
-  "observations": 169,
+  "observations": 171,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Radde's_accentor",
   "common": "Radde's Accentor"
  },
@@ -18,12 +18,12 @@
    "date": "2018-05-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342588099/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/286582063/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Houman Doroudi, some rights reserved (CC BY-NC)",
-   "obs": 194834202,
-   "place": "Majid Abad, District 4, Tehran, Tehran Province, Iran",
-   "date": "2023-12-21"
+   "attribution": "(c) Szymon Czyżewski, some rights reserved (CC BY-NC)",
+   "obs": 165551272,
+   "place": "Aragatsotn, AM",
+   "date": "2023-06-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/18275802/{size}.jpeg",
@@ -32,14 +32,6 @@
    "obs": 12643385,
    "place": "Aragatsotn, AM",
    "date": "2018-05-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/286582063/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Szymon Czyżewski, some rights reserved (CC BY-NC)",
-   "obs": 165551272,
-   "place": "Aragatsotn, AM",
-   "date": "2023-06-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/215001421/{size}.jpg",
@@ -58,12 +50,12 @@
    "date": "2022-07-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351030783/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 199088368,
-   "place": "Alborz Mountains, Iran",
-   "date": "2016-05-29"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342588099/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Houman Doroudi, some rights reserved (CC BY-NC)",
+   "obs": 194834202,
+   "place": "Majid Abad, District 4, Tehran, Tehran Province, Iran",
+   "date": "2023-12-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613421518/{size}.jpg",
@@ -72,29 +64,42 @@
    "obs": 337438283,
    "place": "Majid Abad, District 4, Tehran, Tehran Province, Iran",
    "date": "2026-02-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351030783/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 199088368,
+   "place": "Alborz Mountains, Iran",
+   "date": "2016-05-29"
   }
  ],
  "wiki": {
   "title": "Radde's accentor",
   "url": "https://en.wikipedia.org/wiki/Radde%27s_accentor",
-  "revision": 1351867180,
+  "revision": 1392555268,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "Radde's accentor (Prunella ocularis) is a species of bird in the family Prunellidae. It is found in mountainous parts of Yemen and northern Southwest Asia.",
-     "Its natural habitat is temperate grassland."
+     "Radde's accentor (Prunella ocularis) is a species of bird in the family Prunellidae (the accentors). It has two subspecies, the original Radde's accentor (Prunella ocularis ocularis), and the Yemen accentor, (Prunella ocularis fagani). It is a migratory species, spending summers breeding in mountainous regions, P. o ocularis in northern South Asia and P. o fagani in Yemen, and winters in the south of the Arabian Peninsula."
     ]
    },
    {
     "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "Radde's accentor was described by the German naturalist Gustav Radde in 1884 from a specimen collected in the Talysh Mountains near the Azerbaijan-Iran border. He coined the binomial name Accentor ocularis. It is now placed in the genus Prunella that was introduced by the French ornithologist Louis Pierre Vieillot in 1816.",
-     "There are two subspecies:",
-     "P. o. ocularis (Radde, 1884) - native to montane Turkey through Turkmenistan, Iran and Afghanistan",
-     "P. o. fagani (Ogilvie-Grant, 1913) - native to far western Yemen. Formerly considered a separate species, Arabian accentor (Prunella fagani)"
+     "Radde's accentor was first described by Gustav Radde in 1884 from a specimen collected in the Talysh Mountains, near the Azerbaijan-Iran border. He placed the species in the genus Accentor, but it was later moved to Prunella. The specific name ocularis is taken from Latin, meaning 'of the eye, ocular', derived from oculus 'eye'.",
+     "There are two subspecies: the nominotypical P. o. ocularis and the Yemen accentor, P. o. fagani, which was first described – originally as its own species in the genus Accentor — by William Robert Ogilvie-Grant in 1913 from a specimen collected in Yemen. The name fagani is an eponym, honoring the British zoologist Charles Edward Fagan."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "Radde's accentor is a migratory bird. They spend breeding season in mountainous regions, typically inhabiting shrubland and grassland; P. o ocularis breeds in Turkey, Armenia, northern Georgia and Iran while P. o fagani breeds in Yemen. Both subspecies winter in the south of the Arabian Peninsula.",
+     "The species had a mature population of 40,000–121,000 individuals as of 2018. It was listed as a least-concern species by its 2018 IUCN Red List assessment."
     ]
    }
   ]

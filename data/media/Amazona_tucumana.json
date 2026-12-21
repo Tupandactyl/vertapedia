@@ -1,10 +1,10 @@
 {
  "sci": "Amazona tucumana",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 18996,
   "name": "Amazona tucumana",
-  "observations": 134,
+  "observations": 136,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Tucumán_amazon",
   "common": "Tucumán Amazon"
  },
@@ -24,6 +24,14 @@
    "obs": 282421789,
    "place": "Jujuy, AR",
    "date": "2024-09-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/562020002/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Oliver Kohler, some rights reserved (CC BY-NC)",
+   "obs": 311341185,
+   "place": "Salta, AR",
+   "date": "2025-07-30"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/217135533/{size}.jpeg",
@@ -58,14 +66,6 @@
    "date": "2023-09-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/87821415/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Juan Diego Döke, some rights reserved (CC BY-NC)",
-   "obs": 55165217,
-   "place": "Jujuy, AR",
-   "date": "2015-10-07"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601653968/{size}.jpg",
    "license": "cc0",
    "attribution": "no rights reserved",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Tucumán amazon",
   "url": "https://en.wikipedia.org/wiki/Tucum%C3%A1n_amazon",
-  "revision": 1378897145,
+  "revision": 1380321110,
   "sections": [
    {
     "h": null,

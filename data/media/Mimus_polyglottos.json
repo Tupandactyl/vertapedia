@@ -1,10 +1,10 @@
 {
  "sci": "Mimus polyglottos",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 14886,
   "name": "Mimus polyglottos",
-  "observations": 244803,
+  "observations": 254026,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Northern_mockingbird",
   "common": "Northern Mockingbird"
  },
@@ -26,6 +26,22 @@
    "date": "2021-05-12"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170353889/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Jeffrey Harris, some rights reserved (CC BY)",
+   "obs": 101963277,
+   "place": "494 Weatherby Trail",
+   "date": "2009-01-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/576199050/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dan Treadwell, some rights reserved (CC BY-NC)",
+   "obs": 318792571,
+   "place": "Gwendolyn E. Coffield Community Recreation Center, Lyttonsville Road, Silver Spring, MD, USA",
+   "date": "2025-10-01"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469213287/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Rob Langston, some rights reserved (CC BY-NC)",
@@ -42,28 +58,12 @@
    "date": "2026-04-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/576199050/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Dan Treadwell, some rights reserved (CC BY-NC)",
-   "obs": 318792571,
-   "place": "Gwendolyn E. Coffield Community Recreation Center, Lyttonsville Road, Silver Spring, MD, USA",
-   "date": "2025-10-01"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254528743/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) sfreeman7, some rights reserved (CC BY-NC)",
    "obs": 147872977,
    "place": "The Kingsway, Toronto, ON, Canada",
    "date": "2023-02-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/215621583/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) benoutside, some rights reserved (CC BY-NC)",
-   "obs": 127036616,
-   "place": "Caverns Rd, Marianna, FL, US",
-   "date": "2022-07-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/706347797/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Northern mockingbird",
   "url": "https://en.wikipedia.org/wiki/Northern_mockingbird",
-  "revision": 1378658208,
+  "revision": 1387263541,
   "sections": [
    {
     "h": null,
@@ -202,7 +202,9 @@
     "level": 2,
     "paras": [
      "Adult mockingbirds can fall victim to birds of prey such as the great horned owl, screech owl and sharp-shinned hawk, though their tenacious behavior makes them less likely to be captured. Scrub jays also have killed and eaten mockingbirds. Snakes rarely capture incubating females. Fledglings have been prey to domestic cats, red-tailed hawks, and crows. Eggs and nestlings are consumed by blue jays, fish crows, American crows, red-tailed hawks, swallow-tailed kites, snakes, squirrels, and cats. Blowfly larvae and Haemoproteus have been found in Florida and Arizona populations, respectively.",
-     "Winter storms limit the expansion of mockingbirds in their range. The storms have played a role in the declining of the populations in Ohio (where it has since recovered), Michigan, Minnesota and likely in Quebec. Dry seasons also affect the mockingbird populations in Arizona."
+     "Winter storms limit the expansion of mockingbirds in their range. Such storms have played a role in the declining of the populations in Ohio (where it has since recovered), Michigan, Minnesota, and likely in Quebec. Dry seasons also affect the mockingbird populations in Arizona.",
+     "Populations of this species dropped significantly in some areas of the eastern coastal United States during the nineteenth century.",
+     "The main contributor to this decline was the rising popularity of mockingbirds as cage birds, resulting in many wild birds being captured and sold. Mockingbird populations have since rebounded as a result of conservation efforts."
     ]
    },
    {

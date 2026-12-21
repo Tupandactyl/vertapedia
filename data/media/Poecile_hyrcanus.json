@@ -1,6 +1,6 @@
 {
  "sci": "Poecile hyrcanus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 144811,
   "name": "Poecile hyrcanus",
@@ -42,20 +42,20 @@
    "date": "2017-09-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351030439/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 199088355,
-   "place": "Alborz Mountains, Iran",
-   "date": "2016-05-28"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/557542899/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Илья Уколов, some rights reserved (CC BY-NC)",
    "obs": 308998541,
    "place": "Лерик, Азербайджан",
    "date": "2018-04-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351030439/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 199088355,
+   "place": "Alborz Mountains, Iran",
+   "date": "2016-05-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/104633297/{size}.jpeg",
@@ -77,16 +77,38 @@
  "wiki": {
   "title": "Caspian tit",
   "url": "https://en.wikipedia.org/wiki/Caspian_tit",
-  "revision": 1337161560,
+  "revision": 1388889634,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The Caspian tit (Poecile hyrcanus) is a passerine bird in the tit family. It breeds in the deciduous mountain forests with its core population concentrated in the Hyrcanian forests of Iran, just extending into Azerbaijan. It is considered one of the most range-restricted tit species.",
-     "The 12.5 cm (4.9 in) long Caspian tit has a dark brown cap and bib, rich brown upperparts and underparts which are pinkish-buff when fresh, but become paler and greyer as the feathers age.  The sexes are similar, but juveniles are somewhat duller. The most common call of this generally quiet bird is a thin zsit, but a nasal double note, chev chev, is also given.",
-     "Both sexes excavate the nesting hole in a live or a rotten tree. Most nests examined are cups of felted material, such as fur, hair and wood chips, but feathers are sometimes used. The number of eggs varies from five to seven, white with faint reddish spots or blotches. It feeds on caterpillars, insects and seeds, much like other tits.",
-     "Molecular phylogenetic studies have shown that the Caspian tit is sister to the willow tit (Poecile montanus)."
+     "The Caspian tit (Poecile hyrcanus) is a passerine bird in the tit family. It is found at the southern end of the Caspian Sea, in Azerbaijan and Iran. It is a small tit, about 12.5 cm (4.9 in) long and weighing about 16–19 g (0.56–0.67 oz), with upperparts of rich brown colouration and underparts of lighter colouration. It is the sister taxon of the willow tit (Poecile montanus)."
+    ]
+   },
+   {
+    "h": "Systematics",
+    "level": 2,
+    "paras": [
+     "The Caspian tit was first described by Nikolai Alekseyvich Zarudny and Harald von Loudon in 1905, then as a subspecies of the sombre tit (Poecile lugubris), with the type locality being \"Rustumabad, Ghilan, northwestern Iran.\" The specific name hyrcanus is taken from Latin, meaning 'Hyrcanian, Caspian', the Latin name for the Caspian Sea being Mare Hyrcanus.",
+     "Since the Caspian tit was elevated to the status of a species, it has had assigned to it two subspecies, neither of which continue to be considered subspecies of it today. Poecile hyrcanus kirmanensis, originally a subspecies of the sombre tit, was returned to its original classification as Poecile lugubris kirmanensis, and Poecile hyrcanus talischensis is considered a synonym of Poecile hyrcanus.",
+     "Molecular phylogenetics studies have shown that the Caspian tit and the willow tit (Poecile montanus) are sister taxa."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "The Caspian tit has a dark brown cap and bib, rich brown upperparts and underparts which are pinkish-buff when fresh, but become paler and greyer as the feathers age. It is a small tit, about 12.5 cm (4.9 in) long and weighing about 16–19 g (0.56–0.67 oz). The sexes are similar, but juveniles are somewhat duller. It is a generally quiet bird, its most common call being a thin zsit, but a nasal double note, chev chev, is also given.",
+     "They begin to breed around the age of one, with both sexes excavating a nesting hole in a live or a rotten tree. The average generation time is estimated at a little over 2 years; the maximum age at about 10.5 years.",
+     "Their diets consist primarily of invertebrates, supplemented by seeds."
+    ]
+   },
+   {
+    "h": "Distribution",
+    "level": 2,
+    "paras": [
+     "The Caspian tit is found at the southern end of the Caspian Sea, its range stretching from southeastern Azerbaijan in the west to the North Khorasan province of Iran in the east, going along the Elburz Mountains. It primarily inhabits mixed forests and shrublands."
     ]
    }
   ]

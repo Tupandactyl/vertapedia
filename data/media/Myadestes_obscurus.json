@@ -1,10 +1,10 @@
 {
  "sci": "Myadestes obscurus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 12961,
   "name": "Myadestes obscurus",
-  "observations": 522,
+  "observations": 548,
   "wikipedia_url": "http://en.wikipedia.org/wiki/‘Ōma’o",
   "common": "ʻOmaʻo"
  },
@@ -26,12 +26,28 @@
    "date": "2022-01-24"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/749130461/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Christian Reynolds, some rights reserved (CC BY-NC)",
+   "obs": 407632213,
+   "place": "Captain Cook, HI, US",
+   "date": "2026-10-10"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/377389553/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Rachel Hall, some rights reserved (CC BY-NC)",
    "obs": 213708874,
    "place": "Kipuka Puaulu Trail, Big Island Hawaii",
    "date": "2013-06-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/754722792/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jordan Rowley, some rights reserved (CC BY-NC)",
+   "obs": 410374014,
+   "place": "Hawaii County, HI, USA",
+   "date": "2026-07-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/628928199/{size}.jpg",
@@ -50,22 +66,6 @@
    "date": "2023-01-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/550176007/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Sam Rawlins, some rights reserved (CC BY-NC)",
-   "obs": 305155597,
-   "place": "Hawaii County, HI, USA",
-   "date": "2025-08-08"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/577927637/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Lowens311, some rights reserved (CC BY-NC)",
-   "obs": 319695206,
-   "place": "Hilo, HI, US",
-   "date": "2025-02-24"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/337267064/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Christian Reynolds, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "ʻŌmaʻo",
   "url": "https://en.wikipedia.org/wiki/%CA%BB%C5%8Cma%CA%BBo",
-  "revision": 1374681509,
+  "revision": 1379727880,
   "sections": [
    {
     "h": null,

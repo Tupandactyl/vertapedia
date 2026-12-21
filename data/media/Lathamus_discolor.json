@@ -1,10 +1,10 @@
 {
  "sci": "Lathamus discolor",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 19284,
   "name": "Lathamus discolor",
-  "observations": 1004,
+  "observations": 1045,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Swift_parrot",
   "common": "Swift Parrot"
  },
@@ -20,10 +20,18 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/670905306/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Aims, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Aimee, some rights reserved (CC BY-NC)",
    "obs": 367377679,
    "place": "New South Wales, AU",
    "date": "2026-05-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/197189090/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) David Cunningham, some rights reserved (CC BY-NC)",
+   "obs": 116796732,
+   "place": "Australia",
+   "date": "2022-05-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/182843934/{size}.jpg",
@@ -34,12 +42,12 @@
    "date": "2014-08-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/364315750/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/134670424/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Kenton, some rights reserved (CC BY-NC)",
-   "obs": 206004279,
-   "place": "Victoria, AU",
-   "date": "2024-04-07"
+   "attribution": "(c) Marie Tarrant, some rights reserved (CC BY-NC)",
+   "obs": 82072781,
+   "place": "Durikai State Forest",
+   "date": "2021-06-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/283046696/{size}.jpg",
@@ -50,12 +58,12 @@
    "date": "2023-05-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/134670424/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/364315750/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Marie Tarrant, some rights reserved (CC BY-NC)",
-   "obs": 82072781,
-   "place": "Durikai State Forest",
-   "date": "2021-06-07"
+   "attribution": "(c) Kenton, some rights reserved (CC BY-NC)",
+   "obs": 206004279,
+   "place": "Victoria, AU",
+   "date": "2024-04-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/127294755/{size}.jpg",
@@ -64,20 +72,12 @@
    "obs": 77817445,
    "place": "Sandown Park, Sandy Bay, TAS, AU",
    "date": "2006-10-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598194241/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) rodgerp, some rights reserved (CC BY-NC)",
-   "obs": 329946244,
-   "place": "Victoria, AU",
-   "date": "2024-05-03"
   }
  ],
  "wiki": {
   "title": "Swift parrot",
   "url": "https://en.wikipedia.org/wiki/Swift_parrot",
-  "revision": 1379042532,
+  "revision": 1388242602,
   "sections": [
    {
     "h": null,
@@ -117,8 +117,8 @@
     "h": "Breeding",
     "level": 2,
     "paras": [
-     "The species breeds in Tasmania from September to February. It nests in tree cavities, but is highly selective in the types of cavities it uses as nests. It prefers cavities with small entrances, deep chambers and wide floors. Tree cavities with these traits are rare and comprise only 5% of the available cavities in Tasmanian forests. These cavities are more likely to occur in large trees. These characteristics of tree cavities are important for passive defense of their nests against native Tasmanian predators. Tree cavities suitable for nesting are highly vulnerable to disturbance. Wildfire caused the collapse of 62.8% of known swift parrot nest cavities (and 48.6% of nesting trees). Deforestation (primarily driven by native forest logging) has been an important contemporary cause of habitat loss for swift parrots. In just one area of swift parrot breeding habitat, the southern forests, 33% of total forest cover was lost/disturbed by logging between 1996–2016, and 23% of potential swift parrot nesting habitat was logged over this same time period. The local extent of deforestation is also positively correlated with other threats to the parrots like predation by sugar gliders.",
-     "Swift parrots select where to breed in Tasmania based on the local availability of both food and nesting sites. The parrots settle wherever in Tasmania their preferred food (nectar from flowering Eucalyptus globulus and Eucalyptus ovata) is abundant, but birds can only breed where suitable nesting sites are also available nearby. Because swift parrots prefer to breed in the most resource rich patch of food, they are able to rear their nestlings in the 'best' conditions each year. Successful swift parrot nests have a mean clutch sizes of 3.8 eggs, and produce 3.2 fledglings, equating to breeding success of 86.9%. However sugar gliders, which are introduced to Tasmania, are a major nest predator of swift parrots. Sugar gliders can result in locally severe parrot nesting failure, and there is a positive relationship between the severity of glider predation and land-cover of mature forest within 500m of a swift parrot nest. This relationship means that in locations where forest cover is low and disturbed, nest failure of swift parrots can be as high as 100%. Sugar gliders are tolerant of forest disturbance, and have high rates of occupancy of swift parrot habitat in Tasmania. On offshore islands where sugar gliders are absent, swift parrots have higher breeding success."
+     "The species breeds in Tasmania from September to February. It nests in tree cavities, but is highly selective in the types of cavities it uses as nests. It prefers cavities with small entrances, deep chambers and wide floors. Tree cavities with these traits are rare and comprise only 5% of the available cavities in Tasmanian forests. These cavities are more likely to occur in large trees. These characteristics of tree cavities are important for passive defence of their nests against native Tasmanian predators. Tree cavities suitable for nesting are highly vulnerable to disturbance. Wildfire caused the collapse of 62.8% of known swift parrot nest cavities (and 48.6% of nesting trees). Deforestation (primarily driven by native forest logging) has been an important contemporary cause of habitat loss for swift parrots. In just one area of swift parrot breeding habitat, the southern forests, 33% of total forest cover was lost/disturbed by logging between 1996 and 2016, and 23% of potential swift parrot nesting habitat was logged over this same time period. The local extent of deforestation is also positively correlated with other threats to the parrots like predation by sugar gliders.",
+     "Swift parrots select where to breed in Tasmania based on the local availability of both food and nesting sites. The parrots settle wherever in Tasmania their preferred food (nectar from flowering Eucalyptus globulus and Eucalyptus ovata) is abundant, but birds can only breed where suitable nesting sites are also available nearby. Because swift parrots prefer to breed in the most resource rich patch of food, they are able to rear their nestlings in the 'best' conditions each year. Successful swift parrot nests have a mean clutch size of 3.8 eggs, and produce 3.2 fledglings, equating to breeding success of 86.9%. However sugar gliders, which are introduced to Tasmania, are a major nest predator of swift parrots. Sugar gliders can result in locally severe parrot nesting failure, and there is a positive relationship between the severity of glider predation and land-cover of mature forest within 500m of a swift parrot nest. This relationship means that in locations where forest cover is low and disturbed, nest failure of swift parrots can be as high as 100%. Sugar gliders are tolerant of forest disturbance, and have high rates of occupancy of swift parrot habitat in Tasmania. On offshore islands where sugar gliders are absent, swift parrots have higher breeding success."
     ]
    },
    {

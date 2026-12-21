@@ -1,10 +1,10 @@
 {
  "sci": "Cephalopterus ornatus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 8809,
   "name": "Cephalopterus ornatus",
-  "observations": 377,
+  "observations": 390,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Amazonian_umbrellabird",
   "common": "Amazonian Umbrellabird"
  },
@@ -34,6 +34,14 @@
    "date": "2015-12-11"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/577299114/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) James G. Graham, some rights reserved (CC BY-NC)",
+   "obs": 319369547,
+   "place": "Reserva Comunal El Sira",
+   "date": "2015-04-20"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1356834/{size}.JPG",
    "license": "cc-by-nc",
    "attribution": "(c) Carmelo López Abad, some rights reserved (CC BY-NC)",
@@ -58,14 +66,6 @@
    "date": "2024-08-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/569172962/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) NINA JASMIN MOSOMBITE JORDAN, some rights reserved (CC BY-NC)",
-   "obs": 315089720,
-   "place": "Leticia, Amazonas, Colombia",
-   "date": "2025-09-18"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/592332371/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Romilson Silva Lopes Junior, some rights reserved (CC BY)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Amazonian umbrellabird",
   "url": "https://en.wikipedia.org/wiki/Amazonian_umbrellabird",
-  "revision": 1314235610,
+  "revision": 1379697905,
   "sections": [
    {
     "h": null,

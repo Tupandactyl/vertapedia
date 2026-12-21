@@ -1,22 +1,14 @@
 {
  "sci": "Macronyx capensis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 14098,
   "name": "Macronyx capensis",
-  "observations": 1989,
+  "observations": 2080,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Cape_longclaw",
   "common": "Orange-throated Longclaw"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/375610570/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Fiona Hellmann, some rights reserved (CC BY-NC)",
-   "obs": 212551076,
-   "place": "West Coast District Municipality, South Africa",
-   "date": "2024-04-27"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/647849153/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 355207284,
    "place": "Howick, South Africa",
    "date": "2026-04-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/375610570/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Fiona Hellmann, some rights reserved (CC BY-NC)",
+   "obs": 212551076,
+   "place": "West Coast District Municipality, South Africa",
+   "date": "2024-04-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/498517643/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Cape longclaw",
   "url": "https://en.wikipedia.org/wiki/Cape_longclaw",
-  "revision": 1338802094,
+  "revision": 1387171114,
   "sections": [
    {
     "h": null,

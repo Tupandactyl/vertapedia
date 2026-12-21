@@ -1,10 +1,10 @@
 {
  "sci": "Phoenicurus alaschanicus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 12995,
   "name": "Phoenicurus alaschanicus",
-  "observations": 44,
+  "observations": 56,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Przevalski's_redstart",
   "common": "Ala Shan Redstart"
  },
@@ -26,6 +26,14 @@
    "date": "2025-08-27"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768925297/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) sjy7995, some rights reserved (CC BY-NC)",
+   "obs": 417430986,
+   "place": "Alxa, CN-NM, CN",
+   "date": "2026-11-20"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/562185615/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) 白腰雪雀, some rights reserved (CC BY-NC)",
@@ -42,6 +50,14 @@
    "date": "2018-10-18"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/759629723/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 412796838,
+   "place": "Ningxia Hui, CN",
+   "date": "2026-11-04"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465258875/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Terry Townshend, some rights reserved (CC BY-NC)",
@@ -56,37 +72,63 @@
    "obs": 103218347,
    "place": "Hainan Tibetan, CN-QH, CN",
    "date": "2016-10-18"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/582510655/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) 云鸮, some rights reserved (CC BY-NC)",
-   "obs": 322045277,
-   "place": "Haixi Mongol and Tibetan, CN-QH, CN",
-   "date": "2025-08-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/528560527/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) 小铖/Smalltown, some rights reserved (CC BY-NC)",
-   "obs": 293689264,
-   "place": "Haixi Mongol and Tibetan, CN-QH, CN",
-   "date": "2025-06-16"
   }
  ],
  "wiki": {
   "title": "Przevalski's redstart",
   "url": "https://en.wikipedia.org/wiki/Przevalski%27s_redstart",
-  "revision": 1335454187,
+  "revision": 1389682477,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
      "Przevalski's redstart (Phoenicurus alaschanicus), also known as the Ala Shan redstart, is a species of bird in the family Muscicapidae.",
-     "It is endemic to China.",
      "Its natural habitat is temperate forests.",
      "It is threatened by habitat loss."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "It is a medium-sized redstart. The male has a blue-grey crown, nape, sides of the head and upper back. The lower back and tail are orange-brown, as are the breast and throat, while the belly is a somewhat whitish pale orange. The wings are brown with a conspicuous white patch. The central tail feathers are brown. The female has a brown plumage in general. It has darker upperparts. Its underparts are greyish rather than being brownish. Its wings are brown with buff-coloured patches.",
+     "Its song consists of a rambling series of repeated, rasping, lark-like notes.[1]"
+    ]
+   },
+   {
+    "h": "Distribution",
+    "level": 2,
+    "paras": [
+     "It is endemic to China, mainly distributed in north-central China. It breeds in Gansu, Qinghai, and Ningxia, possibly including  Inner Mongolia, Xinjiang, and Shaanxi as well. It's still unclear where it occurs during the non-breeding season. What is already clear is that it moves from high elevations to low elevations within its year-round range during the non-breeding season. Additionally, it rarely occurs in southern Shaanxi, Hebei, Shanxi, Hubei, Sichuan, and western Beijing."
+    ]
+   },
+   {
+    "h": "Habitat",
+    "level": 2,
+    "paras": [
+     "Its breeding habitats include rocky hillsides dominated by shrub vegetation,  riparian shrublands and high-elevation montane coniferous forest extending to the tree line. It has been recorded in thickets of Berberis and Hippophae on migration in autumn, in Nitraria schoberi in spring. During the non-breeding season, it occurs down to 2,000 m, although little is known about its habitat associations outside the breeding range."
+    ]
+   },
+   {
+    "h": "Diet",
+    "level": 2,
+    "paras": [
+     "It apparently feeds extensively on berries during autumn, although little information is available on its diet."
+    ]
+   },
+   {
+    "h": "Breeding",
+    "level": 2,
+    "paras": [
+     "A nest found in early July was located on an earthen bank about 3 m high, 2.5 m above the ground. The nest site was a mossy recess. The nest cup was constructed mainly of moss and grass stems, with a mixture of dead leaves and lichens in its outer wall and  moss and animal hair used as lining. The clutch consisted of five eggs. Eggs are cream-coloured, with small pale reddish-brown mottling which is concentrated primarily at the larger ends of eggs."
+    ]
+   },
+   {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
+     "Przevalsky's redstart was first described by Nikolay Przhevalsky in 1876 under the scientific name Ruticilla alaschanica, during his trip to the Alashan Mountains. The species is currently placed in the genus Phoenicurus as Phoenicurus alaschanicus."
     ]
    }
   ]

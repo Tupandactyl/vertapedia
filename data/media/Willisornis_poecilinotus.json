@@ -1,10 +1,10 @@
 {
  "sci": "Willisornis poecilinotus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 144252,
   "name": "Willisornis poecilinotus",
-  "observations": 246,
+  "observations": 253,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Scale-backed_antbird",
   "common": "Common Scale-backed Antbird"
  },
@@ -34,30 +34,6 @@
    "date": "2020-10-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/641140537/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Liam Pentangelo, some rights reserved (CC BY-NC)",
-   "obs": 351343468,
-   "place": "San Martin, Peru",
-   "date": "2025-10-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67551461/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Gustavo Gonsioroski, some rights reserved (CC BY-NC)",
-   "obs": 42542015,
-   "place": "Rondônia, BR",
-   "date": "2014-04-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111039672/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nelson Apolo, some rights reserved (CC BY-NC)",
-   "obs": 68556370,
-   "place": "Gareno Lodge",
-   "date": "2021-01-14"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/441110108/{size}.jpeg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) Jurgen Beckers, some rights reserved (CC BY-NC-SA)",
@@ -72,12 +48,36 @@
    "obs": 247028962,
    "place": "RN La Isla Escondida",
    "date": "2016-02-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67551461/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gustavo Gonsioroski, some rights reserved (CC BY-NC)",
+   "obs": 42542015,
+   "place": "Rondônia, BR",
+   "date": "2014-04-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/641140537/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Liam Pentangelo, some rights reserved (CC BY-NC)",
+   "obs": 351343468,
+   "place": "San Martin, Peru",
+   "date": "2025-10-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111039672/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nelson Apolo, some rights reserved (CC BY-NC)",
+   "obs": 68556370,
+   "place": "Gareno Lodge",
+   "date": "2021-01-14"
   }
  ],
  "wiki": {
   "title": "Common scale-backed antbird",
   "url": "https://en.wikipedia.org/wiki/Common_scale-backed_antbird",
-  "revision": 1314203223,
+  "revision": 1379257728,
   "sections": [
    {
     "h": null,
@@ -168,7 +168,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/362314/{size}.jpg",
    "license": "cc-by-sa",
-   "attribution": "(c) DickDaniels, some rights reserved (CC BY-SA)",
+   "attribution": "(c) DickDaniels, certains droits réservés (CC BY-SA)",
    "photo": 362314,
    "pos": 0
   }

@@ -1,10 +1,10 @@
 {
  "sci": "Acridotheres fuscus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 14869,
   "name": "Acridotheres fuscus",
-  "observations": 3795,
+  "observations": 4000,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Jungle_myna",
   "common": "Jungle Myna"
  },
@@ -34,14 +34,6 @@
    "date": "2023-03-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/304083834/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) colthd, some rights reserved (CC BY-NC)",
-   "obs": 174995035,
-   "place": "Tongatapu, TO",
-   "date": "2023-07-25"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/700710894/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Jens Sommer-Knudsen, some rights reserved (CC BY-NC)",
@@ -50,12 +42,12 @@
    "date": "2026-07-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/538442304/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/304083834/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Rajiv Thanawala, some rights reserved (CC BY-NC)",
-   "obs": 298893543,
-   "place": "Shop No 79, G Block, Hiranandani Gardens, Powai, Mumbai, Maharashtra 400076, India",
-   "date": "2025-07-18"
+   "attribution": "(c) colthd, some rights reserved (CC BY-NC)",
+   "obs": 174995035,
+   "place": "Tongatapu, TO",
+   "date": "2023-07-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/703825092/{size}.jpg",
@@ -66,18 +58,26 @@
    "date": "2026-07-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/235840370/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/538442304/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Simon Nicholas, some rights reserved (CC BY-NC)",
-   "obs": 138028431,
-   "place": "South Pacifc Ocean",
-   "date": "2022-10-09"
+   "attribution": "(c) Rajiv Thanawala, some rights reserved (CC BY-NC)",
+   "obs": 298893543,
+   "place": "Shop No 79, G Block, Hiranandani Gardens, Powai, Mumbai, Maharashtra 400076, India",
+   "date": "2025-07-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598279910/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sohail Madan, some rights reserved (CC BY-NC)",
+   "obs": 329991457,
+   "place": "East Division, Arunachal Pradesh, India",
+   "date": "2025-11-24"
   }
  ],
  "wiki": {
   "title": "Jungle myna",
   "url": "https://en.wikipedia.org/wiki/Jungle_myna",
-  "revision": 1364011059,
+  "revision": 1388694681,
   "sections": [
    {
     "h": null,

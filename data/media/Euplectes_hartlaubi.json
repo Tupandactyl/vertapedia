@@ -1,6 +1,6 @@
 {
  "sci": "Euplectes hartlaubi",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 13967,
   "name": "Euplectes hartlaubi",
@@ -9,6 +9,14 @@
   "common": "Marsh Widowbird"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/35463620/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dérozier Violette, some rights reserved (CC BY-NC)",
+   "obs": 22883867,
+   "place": "Mporokoso, Northern, Zambia",
+   "date": "2019-02-09"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/516999573/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,14 +32,6 @@
    "obs": 103305972,
    "place": "Lekoko Department, Gabon",
    "date": "2021-09-22"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/35463620/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Dérozier Violette, some rights reserved (CC BY-NC)",
-   "obs": 22883867,
-   "place": "Mporokoso, Northern, Zambia",
-   "date": "2019-02-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/215644508/{size}.jpg",
@@ -50,20 +50,20 @@
    "date": "2022-03-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/512701117/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) congonaturalist, some rights reserved (CC BY-NC)",
-   "obs": 285241993,
-   "place": "Mbomo, Odzala-Kokoua, CG-CO, CG",
-   "date": "2025-05-28"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/337136697/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Ehren, some rights reserved (CC BY-NC)",
    "obs": 192090325,
    "place": "North-Western, ZM",
    "date": "2023-10-31"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/512701117/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) congonaturalist, some rights reserved (CC BY-NC)",
+   "obs": 285241993,
+   "place": "Mbomo, Odzala-Kokoua, CG-CO, CG",
+   "date": "2025-05-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/215644465/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Marsh widowbird",
   "url": "https://en.wikipedia.org/wiki/Marsh_widowbird",
-  "revision": 1314940436,
+  "revision": 1385806207,
   "sections": [
    {
     "h": null,

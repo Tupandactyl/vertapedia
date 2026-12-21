@@ -1,14 +1,22 @@
 {
  "sci": "Poodytes punctatus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 980144,
   "name": "Poodytes punctatus",
-  "observations": 1410,
+  "observations": 1467,
   "wikipedia_url": "https://en.wikipedia.org/wiki/New_Zealand_fernbird",
   "common": "New Zealand Fernbird"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768115671/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Jon Sullivan, some rights reserved (CC BY)",
+   "obs": 417024877,
+   "place": "Arthurs Pass, Arthur's Pass National Park, Selwyn, Canterbury, New Zealand",
+   "date": "2026-11-25"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/307287550/{size}.jpeg",
    "license": "cc-by-nc",
@@ -43,19 +51,11 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593011574/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Bill Campbell, some rights reserved (CC BY-NC)",
+   "license": "cc-by",
+   "attribution": "(c) Bill Campbell, some rights reserved (CC BY)",
    "obs": 327336957,
    "place": "Far North, NZ-NO, NZ",
    "date": "2025-11-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/561998670/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Sam Moynan, some rights reserved (CC BY-NC)",
-   "obs": 311329683,
-   "place": "Pūponga 7073, New Zealand",
-   "date": "2025-09-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/564463615/{size}.jpg",
@@ -66,12 +66,12 @@
    "date": "2025-09-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/386244650/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/561998670/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Miguel A Mejias, PhD., some rights reserved (CC BY-NC)",
-   "obs": 218028107,
-   "place": "Auckland, New Zealand",
-   "date": "2024-04-02"
+   "attribution": "(c) Sam Moynan, some rights reserved (CC BY-NC)",
+   "obs": 311329683,
+   "place": "Pūponga 7073, New Zealand",
+   "date": "2025-09-02"
   }
  ],
  "wiki": {

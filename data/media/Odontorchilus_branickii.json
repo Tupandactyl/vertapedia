@@ -1,10 +1,10 @@
 {
  "sci": "Odontorchilus branickii",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 7626,
   "name": "Odontorchilus branickii",
-  "observations": 38,
+  "observations": 39,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Grey-mantled_wren",
   "common": "Gray-mantled Wren"
  },
@@ -18,12 +18,12 @@
    "date": "2014-10-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/623238605/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) pierrebonmariage, some rights reserved (CC BY-NC)",
-   "obs": 342262024,
-   "place": "Finca Palmonte - un refugio ecoturístico, Sector La Palmera Parroquia Río Negro, Cantón, Baños de Agua Santa 180250, Équateur",
-   "date": "2026-01-19"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114465736/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY)",
+   "obs": 70414802,
+   "place": "Oxapampa Province, Peru",
+   "date": "2015-09-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/219767623/{size}.jpeg",
@@ -34,12 +34,12 @@
    "date": "2022-07-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114465736/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY)",
-   "obs": 70414802,
-   "place": "Oxapampa Province, Peru",
-   "date": "2015-09-12"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/623238605/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) pierrebonmariage, some rights reserved (CC BY-NC)",
+   "obs": 342262024,
+   "place": "Finca Palmonte - un refugio ecoturístico, Sector La Palmera Parroquia Río Negro, Cantón, Baños de Agua Santa 180250, Équateur",
+   "date": "2026-01-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/500534574/{size}.jpeg",
@@ -50,14 +50,6 @@
    "date": "2024-07-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/326940993/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
-   "obs": 187009154,
-   "place": "Paucartambo Province, Peru",
-   "date": "2023-09-06"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/493160435/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Santi MD, some rights reserved (CC BY-NC)",
@@ -66,18 +58,26 @@
    "date": "2025-04-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98191119/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
-   "obs": 61367308,
-   "place": "PNYC - Huampal",
-   "date": "2020-07-13"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/326940993/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+   "obs": 187009154,
+   "place": "Paucartambo Province, Peru",
+   "date": "2023-09-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20413821/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) guyincognito, some rights reserved (CC BY-NC)",
+   "obs": 13833983,
+   "place": "Archidona, Napo, Ecuador",
+   "date": "2017-08-19"
   }
  ],
  "wiki": {
   "title": "Grey-mantled wren",
   "url": "https://en.wikipedia.org/wiki/Grey-mantled_wren",
-  "revision": 1220881846,
+  "revision": 1380745906,
   "sections": [
    {
     "h": null,

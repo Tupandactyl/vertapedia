@@ -1,18 +1,27 @@
 {
  "sci": "Paradisaea decora",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 8181,
   "name": "Paradisaea decora",
-  "observations": 0,
+  "observations": 1,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Goldie's_bird-of-paradise",
   "common": "Goldie's Bird-of-Paradise"
  },
- "photos": [],
+ "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761026826/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Oscar Thomas, some rights reserved (CC BY-NC)",
+   "obs": 413492069,
+   "place": "Esa'ala, PG-MB, PG",
+   "date": "2026-10-26"
+  }
+ ],
  "wiki": {
   "title": "Goldie's bird-of-paradise",
   "url": "https://en.wikipedia.org/wiki/Goldie%27s_bird-of-paradise",
-  "revision": 1313792364,
+  "revision": 1387833191,
   "sections": [
    {
     "h": null,
@@ -33,7 +42,15 @@
    }
   ]
  },
- "curated": [],
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761026826/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Oscar Thomas, some rights reserved (CC BY-NC), uploaded by Oscar Thomas",
+   "photo": 761026826,
+   "pos": 0
+  }
+ ],
  "commons": [
   {
    "src": "commons",

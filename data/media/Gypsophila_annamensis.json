@@ -1,14 +1,22 @@
 {
  "sci": "Gypsophila annamensis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 1289199,
   "name": "Gypsophila annamensis",
-  "observations": 102,
+  "observations": 111,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Annam_limestone_babbler",
   "common": "Annam Limestone Babbler"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/770925360/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) OmniProgWalrus, some rights reserved (CC BY-NC)",
+   "obs": 418429457,
+   "place": "Xishuangbanna, Yunnan, CN",
+   "date": "2026-11-26"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/260301469/{size}.jpeg",
    "license": "cc-by-nc",
@@ -26,14 +34,6 @@
    "date": "2023-01-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/414953334/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Xuan Chuan, some rights reserved (CC BY-NC)",
-   "obs": 233489126,
-   "place": "中国云南省西双版纳傣族自治州勐腊县",
-   "date": "2024-08-03"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/616001643/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Kelly Hu, some rights reserved (CC BY-NC)",
@@ -42,12 +42,12 @@
    "date": "2026-02-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/361001920/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/414953334/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Kai, some rights reserved (CC BY-NC)",
-   "obs": 204252020,
-   "place": "Cúc Phương, Nho Quan, Ninh Bình, Vietnam",
-   "date": "2024-01-08"
+   "attribution": "(c) Xuan Chuan, some rights reserved (CC BY-NC)",
+   "obs": 233489126,
+   "place": "中国云南省西双版纳傣族自治州勐腊县",
+   "date": "2024-08-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/503760216/{size}.jpg",
@@ -66,18 +66,18 @@
    "date": "2025-07-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/395994230/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) avocat, some rights reserved (CC BY)",
-   "obs": 223483974,
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/361001920/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Kai, some rights reserved (CC BY-NC)",
+   "obs": 204252020,
    "place": "Cúc Phương, Nho Quan, Ninh Bình, Vietnam",
-   "date": "2024-04-04"
+   "date": "2024-01-08"
   }
  ],
  "wiki": {
   "title": "Annam limestone babbler",
   "url": "https://en.wikipedia.org/wiki/Annam_limestone_babbler",
-  "revision": 1235856719,
+  "revision": 1379678355,
   "sections": [
    {
     "h": null,

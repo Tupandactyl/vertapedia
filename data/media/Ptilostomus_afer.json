@@ -1,10 +1,10 @@
 {
  "sci": "Ptilostomus afer",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 8371,
   "name": "Ptilostomus afer",
-  "observations": 980,
+  "observations": 1038,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Piapiac",
   "common": "Piapiac"
  },
@@ -50,14 +50,6 @@
    "date": "2024-02-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/95010263/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Dr Anh Galat-Luong, some rights reserved (CC BY-NC)",
-   "obs": 59462026,
-   "place": "Mbao, Pikine, Sénégal",
-   "date": "1988-01-01"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59481618/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Thomas Desloges, some rights reserved (CC BY-NC)",
@@ -72,12 +64,20 @@
    "obs": 37772388,
    "place": "Murchison Falls, Uganda",
    "date": "2019-08-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/95010263/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dr Anh Galat-Luong, some rights reserved (CC BY-NC)",
+   "obs": 59462026,
+   "place": "Mbao, Pikine, Sénégal",
+   "date": "1988-01-01"
   }
  ],
  "wiki": {
   "title": "Piapiac",
   "url": "https://en.wikipedia.org/wiki/Piapiac",
-  "revision": 1373945238,
+  "revision": 1386482295,
   "sections": [
    {
     "h": null,

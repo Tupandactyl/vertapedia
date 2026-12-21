@@ -1,10 +1,10 @@
 {
  "sci": "Tarsiger rufilatus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 145066,
   "name": "Tarsiger rufilatus",
-  "observations": 704,
+  "observations": 745,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Himalayan_bluetail",
   "common": "Himalayan Bluetail"
  },
@@ -58,37 +58,51 @@
    "date": "2026-02-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/664476332/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Alen Alex Pathisseril, some rights reserved (CC BY-NC)",
-   "obs": 364001549,
-   "place": "Mizoram, India",
-   "date": "2026-05-05"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177516772/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Lukasz Madrzynski 孟巨石, some rights reserved (CC BY-NC)",
    "obs": 105756690,
    "place": "Lijiang, CN-YN, CN",
    "date": "2022-01-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/711476843/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC)",
+   "obs": 388468706,
+   "place": "Pingwu County, Mianyang, Sichuan, China",
+   "date": "2026-07-06"
   }
  ],
  "wiki": {
   "title": "Himalayan bluetail",
   "url": "https://en.wikipedia.org/wiki/Himalayan_bluetail",
-  "revision": 1314799130,
+  "revision": 1391471285,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The Himalayan bluetail (Tarsiger rufilatus), also called the Himalayan red-flanked bush-robin or orange-flanked bush-robin, is a small passerine bird that was formerly classed as a member of the thrush family Turdidae, but is now more generally considered to be an Old World flycatcher of Muscicapidae.  While currently under review, this taxon is not current recognized as a species by BirdLife international.",
+     "The Himalayan bluetail (Tarsiger rufilatus), also called the Himalayan red-flanked bush-robin or orange-flanked bush-robin, is a small passerine bird. It is a small bird, reaching an average length of 15 cm (5.9 in). Adults males are vibrant blue above and whitish below, with orange flanks. Females have grey-brown upperparts instead. It was formerly considered a subspecies of the red-flanked bluetail."
+    ]
+   },
+   {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
+     "It was formerly classed as a member of the thrush family Turdidae, but is now more generally considered to be an Old World flycatcher of Muscicapidae.",
      "It is closely related to the red-flanked bluetail and was generally treated as a subspecies of it in the past, but as well as differing in its migratory behaviour (the red-flanked bluetail is a long-distance migrant), it also differs in the more intense blue colour of the adult males and the greyer colour of the females and juveniles."
     ]
    },
    {
-    "h": "Description and distribution",
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "The Himalayan bluetail is a small bird that reaches an average length of 15 cm (5.9 in). The two sexes have very different appearances. Males are mostly vibrant cobalt blue above, with a paler supercilium and shoulder. The underparts are mostly white, except for the sides of the breast, which are concolourous with the upperparts and the flanks, which are orange. Females are grey-brown above and white below, with buff-grey breasts."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
     "level": 2,
     "paras": [
      "The Himalayan bluetail is a short-distance altitudinal migrant species, breeding in the Himalaya in bush layer (dwarf rhododendron in wetter areas, deciduous bushes in drier) of conifer and mixed conifer-oak forest, main species fir (Abies) but sometimes in areas with Picea smithiana or Pinus wallichiana/Cupressus torulosa forest; at 3000–4400 m, not penetrating beyond tree-line and in winters found at 1,500–2,500 m typically in broadleaf evergreen forest, dense dark undergrowth and thickets, clearings, treefall gaps with vine tangles, open woodland; commonly seen along tracks; favours ridges and mountain tops. It is insectivorous."

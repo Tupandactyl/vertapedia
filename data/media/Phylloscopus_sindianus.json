@@ -1,14 +1,30 @@
 {
  "sci": "Phylloscopus sindianus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 117049,
   "name": "Phylloscopus sindianus",
-  "observations": 531,
+  "observations": 577,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Mountain_chiffchaff",
   "common": "Mountain Chiffchaff"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/279926594/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Konstantin Danilov, some rights reserved (CC BY-NC)",
+   "obs": 161922812,
+   "place": "Эльбрусский р-н, Кабардино-Балкарская Респ., Россия",
+   "date": "2023-05-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/379237454/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Алексей Сизов, some rights reserved (CC BY-NC)",
+   "obs": 214547027,
+   "place": "Зеленчукский р-н, Карачаево-Черкесская Республика, Россия",
+   "date": "2024-05-02"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5183594/{size}.jpeg",
    "license": "cc-by",
@@ -50,22 +66,6 @@
    "date": "2007-10-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/442249499/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Sagnik Dutta Roy, some rights reserved (CC BY)",
-   "obs": 247602943,
-   "place": "Urango 194201",
-   "date": "2024-10-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/297346125/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Avinash Bhagat, some rights reserved (CC BY-NC)",
-   "obs": 171359385,
-   "place": "Tal Chhapar, Rajasthan 331502, India",
-   "date": "2022-01-22"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/117206405/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY)",
@@ -77,13 +77,30 @@
  "wiki": {
   "title": "Mountain chiffchaff",
   "url": "https://en.wikipedia.org/wiki/Mountain_chiffchaff",
-  "revision": 1314998323,
+  "revision": 1388780463,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The mountain chiffchaff or eastern chiffchaff (Phylloscopus sindianus) is a species of leaf warbler found in the Caucasus (P. s. lorenzii) and Tian Shan (P. s. sindianus). It is an altitudinal migrant, moving to lower levels in winter. The nominate subspecies is similar to the Siberian chiffchaff, but with a finer darker bill, browner upperparts and buff flanks; its song is almost identical to the common chiffchaff, but the call is a weak psew. P. s. lorenzii is warmer and darker brown than the nominate race; it is sympatric with common chiffchaff in a small area in the Western Caucasus, but interbreeding occurs rarely, if ever. The mountain chiffchaff differs from tristis in vocalisations, external morphology and mtDNA sequences. Its two subspecies appear to be distinct vocally, and also show some difference in mtDNA sequences."
+     "The mountain chiffchaff or eastern chiffchaff (Phylloscopus sindianus) is a species of leaf warbler. It is migratory bird, with separate breeding (summer) and non-breeding (winter) ranges. There are two subspecies: P. s. sindianus, which spends summers in the mountains of Central Asia, Xinjiang, and northern India and Pakistan, and P. s. lorenzii, which spends summers in and around the Caucasus Mountains. They go south for winters, to one range in Kuwait and Iraq, one in Pakistan north of the Indus River Delta and one in India east of New Delhi."
+    ]
+   },
+   {
+    "h": "Systematics",
+    "level": 2,
+    "paras": [
+     "Phylloscopus sindianus was first described in 1880 by William Edwin Brooks, with the type locality being Sukkur, in Sindh, the latter being the source of the specific name sindianus.",
+     "The species has been considered a subspecies of the common chiffchaff in the past, but is today widely recognized as being a separate species, based on differences in morphology, vocalizations and genetics.",
+     "Most taxonomic authorities consider the species to have two subspecies, the nominotypical subspecies, P. s. sindianus, and the Caucasus chiffchaff, P. s. lorenzii, the latter having been first described by Theodor Karlovic Lorenz in 1887, then as Phyllopneuste Lorenzii, named after himself, with the type locality being \"northern Caucasus\", restricted to Kislovodsk in 1938 by Claud Buchanan Ticehurst."
+    ]
+   },
+   {
+    "h": "Distribution",
+    "level": 2,
+    "paras": [
+     "Phylloscopus sindianus is migratory; during summer, P. s. sindianus breeds in a range that spans the Alai and Pamir Mountains in Tajikistan, the Karakoram and the Himalayas in the north of Pakistan and India, and stretching into Xinjiang in China through the Tien Shan and Kunlun Mountains in the north and through the Altyn-Tagh in the south, while P. s. lorenzii breeds in a range stretches across the Caucasus Mountains, reaching out southwest onto Black Sea coast of Turkey and southeast onto the Caspian Sea coast of Iran.",
+     "For winter, they migrate southwards, to a range stretching into Iraq from the coast of Kuwait, to a range in Pakistan stretching north from the Indus River Delta, and to a range in India located east of New Delhi."
     ]
    }
   ]

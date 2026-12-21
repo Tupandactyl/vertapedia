@@ -1,10 +1,10 @@
 {
  "sci": "Aethopyga bella",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 72467,
   "name": "Aethopyga bella",
-  "observations": 24,
+  "observations": 26,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Handsome_sunbird",
   "common": "Handsome Sunbird"
  },
@@ -50,6 +50,14 @@
    "date": "2025-06-12"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766676905/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) soho_fr, some rights reserved (CC BY-NC)",
+   "obs": 416307558,
+   "place": "Rajah Sikatuna Protected Landscape, Bilar, Central Visayas, PH",
+   "date": "2026-11-16"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/220581384/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Forest Botial-Jarvis, some rights reserved (CC BY)",
@@ -64,20 +72,12 @@
    "obs": 227842083,
    "place": "Philippines",
    "date": "2024-05-30"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/739863330/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) JD, some rights reserved (CC BY-NC)",
-   "obs": 402994172,
-   "place": "Subic Bay, Philippines",
-   "date": "2026-09-20"
   }
  ],
  "wiki": {
   "title": "Handsome sunbird",
   "url": "https://en.wikipedia.org/wiki/Handsome_sunbird",
-  "revision": 1365817741,
+  "revision": 1380738214,
   "sections": [
    {
     "h": null,

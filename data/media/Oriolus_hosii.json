@@ -1,14 +1,22 @@
 {
  "sci": "Oriolus hosii",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 7878,
   "name": "Oriolus hosii",
-  "observations": 9,
+  "observations": 11,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black_oriole",
   "common": "Black Oriole"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/774650836/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Keith Martin-Smith, some rights reserved (CC BY-NC-SA)",
+   "obs": 420263198,
+   "place": "Malaysia",
+   "date": "2026-10-09"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449676382/{size}.jpeg",
    "license": "cc-by-nc",
@@ -53,7 +61,7 @@
  "wiki": {
   "title": "Black oriole",
   "url": "https://en.wikipedia.org/wiki/Black_oriole",
-  "revision": 1344887050,
+  "revision": 1385825293,
   "sections": [
    {
     "h": null,
@@ -69,21 +77,21 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14906239/{size}.jpg",
    "license": "cc-by",
-   "attribution": "(c) Mikael Bauer, some rights reserved (CC BY), uploaded by Mikael Bauer",
+   "attribution": "(c) Mikael Bauer, alguns direitos reservados (CC BY), carregado por Mikael Bauer",
    "photo": 14906239,
    "pos": 2
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/431837969/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) John Sterling, some rights reserved (CC BY-NC), uploaded by John Sterling",
+   "attribution": "(c) John Sterling, alguns direitos reservados (CC BY-NC), carregado por John Sterling",
    "photo": 431837969,
    "pos": 3
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247417211/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) lappuggla, some rights reserved (CC BY-NC)",
+   "attribution": "(c) lappuggla, alguns direitos reservados (CC BY-NC)",
    "photo": 247417211,
    "pos": 4
   }

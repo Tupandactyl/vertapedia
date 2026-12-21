@@ -1,6 +1,6 @@
 {
  "sci": "Pachycephala jacquinoti",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 7904,
   "name": "Pachycephala jacquinoti",
@@ -10,18 +10,18 @@
  },
  "photos": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335864852/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Oscar Thomas, some rights reserved (CC BY-NC)",
-   "obs": 191452086,
-   "place": "Tonga",
-   "date": "2023-11-11"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335864853/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Oscar Thomas, some rights reserved (CC BY-NC)",
    "obs": 191452087,
+   "place": "Tonga",
+   "date": "2023-11-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335864852/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Oscar Thomas, some rights reserved (CC BY-NC)",
+   "obs": 191452086,
    "place": "Tonga",
    "date": "2023-11-11"
   },
@@ -37,20 +37,41 @@
  "wiki": {
   "title": "Tongan whistler",
   "url": "https://en.wikipedia.org/wiki/Tongan_whistler",
-  "revision": 1347770104,
+  "revision": 1387257183,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The Tongan whistler (Pachycephala jacquinoti) is a species of bird in the family Pachycephalidae."
+     "The Tongan whistler (Pachycephala jacquinoti) is a species of bird in the family Pachycephalidae. An endemic of Tonga, it is found in forests on the islands of Vava'u and Late. Adults reach an average length of 17–18.5 cm (6.7–7.3 in) and an average height of 33–39 cm (13–15 in). Adult males are yellow with black heads and olive-yellow backs, while females have olive-grey heads with a white throat and duller upperparts."
+    ]
+   },
+   {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
+     "The Tongan whistler was also described by Jacques Pucheran in the genus Eopsaltria and has been variably considered as a subspecies of the golden whistler. The specific epithet jacquinoti was previously sometimes replaced by melanops, as some authorities erroneously considered the former to be a nomen nudum."
     ]
    },
    {
     "h": "Description",
     "level": 2,
     "paras": [
-     "It is endemic to the islands of Vava'u and Late in Tonga. It is mainly found in tropical primary forest, but can sometimes be seen in second growth or wooded plantations. It is similar to the Australian golden whistler in appearance, but the head and throat of the male is entirely black, and the underparts of the female are yellow. The Tongan whistler is threatened by habitat loss. The Tongan whistler was also described by Jacques Pucheran in the genus Eopsaltria and has been variably considered as a subspecies of the golden whistler."
+     "The Tongan whistler reaches an average length of 17–18.5 cm (6.7–7.3 in) and an average weight of 33–39 cm (13–15 in). Adult males have entirely black heads, down to the breast and nape. The underparts are yellow and the upperparts are olive-yellow, with a yellow collar on the neck separating the black and olive-yellow. The tail is blackish-brown, while the bill and legs are black. Females have a markedly different appearance, with a buff-hued olive-grey head, a white chin and throat, less vibrant olive-yellow upperparts, and an olive-yellow collar."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "It is endemic to the islands of Vava'u and Late in Tonga. It is mainly found in tropical primary forest, but can sometimes be seen in second growth or wooded plantations."
+    ]
+   },
+   {
+    "h": "Conservation",
+    "level": 2,
+    "paras": [
+     "The Tongan whistler is considered to be near-threatened by the IUCN. It is threatened by habitat loss."
     ]
    }
   ]

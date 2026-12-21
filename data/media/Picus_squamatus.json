@@ -1,10 +1,10 @@
 {
  "sci": "Picus squamatus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 18331,
   "name": "Picus squamatus",
-  "observations": 285,
+  "observations": 294,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Scaly-bellied_woodpecker",
   "common": "Scaly-bellied Woodpecker"
  },
@@ -16,14 +16,6 @@
    "obs": 267194152,
    "place": "Madyan, Pakistan",
    "date": "2025-03-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/422197721/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Shashwat, some rights reserved (CC BY-NC)",
-   "obs": 237247306,
-   "place": "Yamunotri, Uttarakhand 249141, India",
-   "date": "2007-12-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15310201/{size}.jpg",
@@ -40,6 +32,14 @@
    "obs": 110179555,
    "place": "Darima, Uttarakhand, India",
    "date": "2022-04-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/422197721/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Shashwat, some rights reserved (CC BY-NC)",
+   "obs": 237247306,
+   "place": "Yamunotri, Uttarakhand 249141, India",
+   "date": "2007-12-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/269236984/{size}.jpg",
@@ -66,18 +66,18 @@
    "date": "2026-06-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/366376300/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Maya Lodhiyal, some rights reserved (CC BY)",
-   "obs": 207144780,
-   "place": "Bhowali Range, Uttarakhand, India",
-   "date": "2024-04-14"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/506133637/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Yuwaree Kamolsawat, some rights reserved (CC BY-NC)",
+   "obs": 270611036,
+   "place": "P3P8+2M2 Gauri Kund, Kedarnath Dham Trekking Way, Kedarnath, Uttarakhand 246445, India",
+   "date": "2025-03-24"
   }
  ],
  "wiki": {
   "title": "Scaly-bellied woodpecker",
   "url": "https://en.wikipedia.org/wiki/Scaly-bellied_woodpecker",
-  "revision": 1346776676,
+  "revision": 1391473324,
   "sections": [
    {
     "h": null,
@@ -87,17 +87,18 @@
     ]
    },
    {
-    "h": "Habitat",
-    "level": 2,
-    "paras": [
-     "Its natural habitats are boreal forests, temperate forests, and subtropical or tropical moist lowland forests."
-    ]
-   },
-   {
     "h": "Description",
     "level": 2,
     "paras": [
-     "Large, green woodpecker with distinct scaling from breast to vent. Similar to streak-throated woodpecker but larger and with unstreaked throat and upper breast. Black moustache and black bored white supercilia. Tail strongly barred. Crown red in male, blackish in female. Large pale bill."
+     "The scaly-bellied woodpecker is a large species that reaches an average length of 35 cm (14 in). The body is largely green, with an grey-washed olive breast and a grey-white belly with blackish \"scales\". In males, the crown is red, with a white supercilium, black eyestripe, grey cheeks, and white-edged black malar streak. In females, the crown is black. flavirostris has a much lighter green colour than the nominate."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "The scaly-bellied woodpecker has a large range across the Indian continent and parts of Central Asia. The nominate subspecies is found from in the Himalayas, from northeastern Afghanistan southeast through Pakistan and India into central Nepal. The subspecies flavirostris is found from western Pakistan and much of Afghanistan into Iran and southern Turkmenistan.",
+     "It is a denizen of montane conifer and temperate deciduous forests. It is found across a wide range of vegetation, including forests dominated by oak, ash, juniper, and pine, alongside recently burned clearings and cultivated environments like groves and orchards. Towards the northwestern portion of its distribution, it also inhabits riverside poplar forests. The woodpecker is most frequently found at elevations of 1,500–3,700 m (4,900–12,100 ft), but can be seen above the tree line during the winter. Some of the Himalayan populations are altitudinal migrants and can be found as low as 600 m (2,000 ft)."
     ]
    }
   ]

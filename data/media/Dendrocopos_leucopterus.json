@@ -1,10 +1,10 @@
 {
  "sci": "Dendrocopos leucopterus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 17942,
   "name": "Dendrocopos leucopterus",
-  "observations": 231,
+  "observations": 245,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-winged_woodpecker",
   "common": "White-winged Woodpecker"
  },
@@ -16,22 +16,6 @@
    "obs": 37161978,
    "place": "中國新疆維吾爾自治區克拉瑪依市克拉瑪依區",
    "date": "2020-01-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341419408/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Pavel Shukov, some rights reserved (CC BY-NC)",
-   "obs": 194262720,
-   "place": "Балхашский район, Казахстан",
-   "date": "2023-09-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341723437/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) 小地鸦🦢（Nico | Little Ground-jay）, some rights reserved (CC BY-NC)",
-   "obs": 194409752,
-   "place": "中国新疆维吾尔自治区克拉玛依市克拉玛依区１３０团场 邮政编码: 833002",
-   "date": "2019-06-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609648423/{size}.jpg",
@@ -48,6 +32,14 @@
    "obs": 213390200,
    "place": "Kerbulakskiy, Almaty, Kazakhstan",
    "date": "2024-05-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/716540710/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Евгений Попов, some rights reserved (CC BY-NC)",
+   "obs": 391076265,
+   "place": "Balkhashskiy, Almaty, Kazakhstan",
+   "date": "2026-08-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/235499739/{size}.jpeg",
@@ -72,19 +64,45 @@
    "obs": 334615824,
    "place": "克拉玛依红山湖东北侧",
    "date": "2025-11-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341723437/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) 小地鸦🦢（Nico | Little Ground-jay）, some rights reserved (CC BY-NC)",
+   "obs": 194409752,
+   "place": "１３０团胡杨公园",
+   "date": "2019-06-03"
   }
  ],
  "wiki": {
   "title": "White-winged woodpecker",
   "url": "https://en.wikipedia.org/wiki/White-winged_woodpecker",
-  "revision": 1376037046,
+  "revision": 1387657054,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The white-winged woodpecker (Dendrocopos leucopterus) is a species of bird in the family Picidae.",
-     "It is found in Afghanistan, China, Iran, Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan. The white-winged woodpecker's natural habitats are temperate forests and subtropical or tropical moist lowland forests."
+     "The white-winged woodpecker (Dendrocopos leucopterus) is a species of bird in the family Picidae. It is found in Afghanistan, China, Iran, Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, and Uzbekistan. The white-winged woodpecker's natural habitats are temperate forests and subtropical or tropical moist lowland forests. They are non-migratory.",
+     "These birds live at an elevation of 0–3,010 m (0–9,875 ft) above sea level. Their extent of occurrence is 3,300,000 km2 (1,300,000 sq mi)",
+     "While the species is common, over a span of ten years their major habitat, forested areas, has decreased in size by 1.1%, potentially leading to a 1–19% decrease in population size.",
+     "Their average lifespan is 2.8 years, though they have lived to almost eleven years. They become mature at around one year old. Their clutch size is five eggs."
+    ]
+   },
+   {
+    "h": "Etymology",
+    "level": 2,
+    "paras": [
+     "The specific epithet, leucopterus, comes from the Ancient Greek λευκοπτερος (leucopterus), meaning \"white-winged\", which then derives from λευκος (leucos), meaning \"white\", and -πτερος (-pteros), meaning \"winged\", the latter of which further derives from πτερον (pteron), meaning \"wing\"."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "The dominant colors of both genders are white, grey, and black, though orange, beige, and yellow do appear. The females have more black than grey, while the males have almost equal proportions.",
+     "Their average weight is 67 g (2.4 oz). The adult length from the beak tip to the end of the tail is 22–23 cm (8.7–9.1 in). Their wingspan is 25.28 cm (9.95 in). The length of their beak is 2.33 cm (0.92 in). The length of their legs is 2.3 cm (0.91 in).",
+     "Species that may appear similar are the great spotted woodpecker, Himalayan woodpecker, and Darjeeling woodpecker, among others."
     ]
    }
   ]

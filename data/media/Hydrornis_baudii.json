@@ -1,22 +1,14 @@
 {
  "sci": "Hydrornis baudii",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 367609,
   "name": "Hydrornis baudii",
-  "observations": 81,
+  "observations": 86,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Blue-headed_pitta",
   "common": "Blue-headed Pitta"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348649833/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) andraescholz, some rights reserved (CC BY-NC)",
-   "obs": 197886802,
-   "place": "Sandakan, MY-SA, MY",
-   "date": "2020-07-01"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/79616020/{size}.jpg",
    "license": "cc-by-sa",
@@ -24,6 +16,14 @@
    "obs": 50139459,
    "place": "Kota Baru, ID-KS, ID",
    "date": "2015-11-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348649833/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) andraescholz, some rights reserved (CC BY-NC)",
+   "obs": 197886802,
+   "place": "Sandakan, MY-SA, MY",
+   "date": "2020-07-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/256889569/{size}.jpeg",
@@ -50,20 +50,20 @@
    "date": "2025-09-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465071299/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/776041029/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) bewambay, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Eddy Smith, some rights reserved (CC BY-NC)",
+   "obs": 420945141,
+   "place": "Kinabatangan, MY-SA, MY",
+   "date": "2026-06-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465071299/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) bewambay, some rights reserved (CC BY)",
    "obs": 259121102,
    "place": "Tongod, MY-SA, MY",
    "date": "2025-01-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/546128716/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Muhammad Isnashrul Akbar, some rights reserved (CC BY-NC)",
-   "obs": 303015762,
-   "place": "Kalimantan Timur, ID",
-   "date": "2025-06-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465884554/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Blue-headed pitta",
   "url": "https://en.wikipedia.org/wiki/Blue-headed_pitta",
-  "revision": 1353055029,
+  "revision": 1380704851,
   "sections": [
    {
     "h": null,

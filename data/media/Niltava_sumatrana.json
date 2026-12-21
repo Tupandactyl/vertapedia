@@ -1,18 +1,18 @@
 {
  "sci": "Niltava sumatrana",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 12809,
   "name": "Niltava sumatrana",
-  "observations": 22,
+  "observations": 23,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Rufous-vented_niltava",
   "common": "Rufous-vented Niltava"
  },
  "photos": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363564747/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Yu Jun, some rights reserved (CC BY-NC)",
+   "license": "cc-by",
+   "attribution": "(c) Yu Jun, some rights reserved (CC BY)",
    "obs": 205602931,
    "place": "Brinchang, 39000 Brinchang, Pahang, Malaysia",
    "date": "2024-03-30"
@@ -42,20 +42,20 @@
    "date": "2024-09-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/116264265/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Wild Sumatra, some rights reserved (CC BY-NC)",
-   "obs": 71411762,
-   "place": "Kerinci Regency, Jambi, Indonesia",
-   "date": "2019-02-22"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363955229/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Nick Volpe, some rights reserved (CC BY-NC)",
    "obs": 205813297,
    "place": "Malaysia",
    "date": "2024-03-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/116264265/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Wild Sumatra, some rights reserved (CC BY-NC)",
+   "obs": 71411762,
+   "place": "Kerinci Regency, Jambi, Indonesia",
+   "date": "2019-02-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/595228784/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Rufous-vented niltava",
   "url": "https://en.wikipedia.org/wiki/Rufous-vented_niltava",
-  "revision": 1315248836,
+  "revision": 1383795785,
   "sections": [
    {
     "h": null,

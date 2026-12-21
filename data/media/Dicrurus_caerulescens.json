@@ -1,22 +1,14 @@
 {
  "sci": "Dicrurus caerulescens",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 8276,
   "name": "Dicrurus caerulescens",
-  "observations": 2192,
+  "observations": 2331,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-bellied_drongo",
   "common": "White-bellied Drongo"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609949476/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Dan Sharon, some rights reserved (CC BY-NC)",
-   "obs": 335723952,
-   "place": "Rumassala, Unawatuna, סרי לנקה",
-   "date": "2026-01-16"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63453141/{size}.jpeg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 39960522,
    "place": "Badulla, Sri Lanka",
    "date": "2020-01-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609949476/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dan Sharon, some rights reserved (CC BY-NC)",
+   "obs": 335723952,
+   "place": "Rumassala, Unawatuna, סרי לנקה",
+   "date": "2026-01-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8759659/{size}.jpeg",
@@ -34,20 +34,20 @@
    "date": "2017-06-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451523527/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Sunandav, some rights reserved (CC BY-NC)",
-   "obs": 252249332,
-   "place": "Devasandra Layout, Bengaluru, Karnataka, India",
-   "date": "2024-11-18"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/475557891/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) nick_hardcastle, some rights reserved (CC BY-NC)",
    "obs": 264813269,
    "place": "Cejlon, Western Province, LK",
    "date": "2025-03-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451523527/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sunandav, some rights reserved (CC BY-NC)",
+   "obs": 252249332,
+   "place": "Devasandra Layout, Bengaluru, Karnataka, India",
+   "date": "2024-11-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/163559492/{size}.jpeg",
@@ -58,26 +58,26 @@
    "date": "2004-07-28"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/107906543/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Andrew Simon, some rights reserved (CC BY)",
+   "obs": 66874604,
+   "place": "Ваттала, Шри-Ланка",
+   "date": "2018-10-07"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63100934/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) William Stephens, some rights reserved (CC BY)",
    "obs": 39755058,
    "place": "Galle Four Gravets, Galle, Sri Lanka",
    "date": "2020-02-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/536742484/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Mridul Vaibhav, some rights reserved (CC BY-NC)",
-   "obs": 298004610,
-   "place": "Bassi, India",
-   "date": "2023-09-12"
   }
  ],
  "wiki": {
   "title": "White-bellied drongo",
   "url": "https://en.wikipedia.org/wiki/White-bellied_drongo",
-  "revision": 1315286992,
+  "revision": 1387268513,
   "sections": [
    {
     "h": null,
@@ -103,7 +103,7 @@
     "paras": [
      "This drongo is black without any glossy feathers on the upperside and greyish on the throat and breast, while the belly and vent are entirely white in the Indian form which is the nominate subspecies. The fork of the tail is less deep than in the black drongo which is often seen in the same habitats. Young black drongos can have a lot of white on the underside but it is usually scaly in appearance. The Sri Lankan forms insularis of the northern dry zone and leucopygialis of the southern wet zone have the white restricted to the vent. Birds that are less than a year old lack the white on the underside but are browner above and greyish below. Males have a very slightly shorter tail on average than females.",
      "The size of the birds varies clinally with northern birds larger. The extent of white on the underside also declines with size although there is a lot of local variation. The Sri Lankan forms leucopygialis and insularis are darker than the Indian form and there is some intergradation within the Sri Lankan forms.",
-     "The species is believed to be closely related to Dicrurus leucophaeus but has not be confirmed with molecular sequence studies.",
+     "The species is believed to be closely related to Dicrurus leucophaeus but has not been confirmed with molecular sequence studies.",
      "Both the white-bellied drongo and the black drongo share a diploid chromosome number of 68."
     ]
    },

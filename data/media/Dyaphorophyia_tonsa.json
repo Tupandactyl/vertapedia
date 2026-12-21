@@ -1,6 +1,6 @@
 {
  "sci": "Dyaphorophyia tonsa",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 1586793,
   "name": "Dyaphorophyia tonsa",
@@ -26,6 +26,14 @@
    "date": "2018-05-26"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/306071040/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) bureaubenjamin, some rights reserved (CC BY-NC)",
+   "obs": 176077174,
+   "place": "Lekoko, Gabon",
+   "date": "2023-07-28"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/62171171/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Dérozier Violette, some rights reserved (CC BY-NC)",
@@ -34,12 +42,20 @@
    "date": "2020-02-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/306071040/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/662420643/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) avocat, some rights reserved (CC BY)",
+   "obs": 362917194,
+   "place": "Océan, Cameroon",
+   "date": "2026-04-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613818318/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) bureaubenjamin, some rights reserved (CC BY-NC)",
-   "obs": 176077174,
-   "place": "Lekoko, Gabon",
-   "date": "2023-07-28"
+   "attribution": "(c) peter maaskant, some rights reserved (CC BY-NC)",
+   "obs": 337633778,
+   "place": "Ivindo, Gabon",
+   "date": "2025-09-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41538860/{size}.jpg",
@@ -64,5 +80,41 @@
    }
   ]
  },
- "curated": []
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/18830875/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dérozier Violette, alguns direitos reservados (CC BY-NC), carregado por Dérozier Violette",
+   "photo": 18830875,
+   "pos": 1
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/62171171/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dérozier Violette, alguns direitos reservados (CC BY-NC), carregado por Dérozier Violette",
+   "photo": 62171171,
+   "pos": 2
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/62171156/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dérozier Violette, alguns direitos reservados (CC BY-NC), carregado por Dérozier Violette",
+   "photo": 62171156,
+   "pos": 3
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/18830458/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dérozier Violette, alguns direitos reservados (CC BY-NC), carregado por Dérozier Violette",
+   "photo": 18830458,
+   "pos": 4
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/18830594/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dérozier Violette, alguns direitos reservados (CC BY-NC), carregado por Dérozier Violette",
+   "photo": 18830594,
+   "pos": 5
+  }
+ ]
 }

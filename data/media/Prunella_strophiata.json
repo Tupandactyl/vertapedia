@@ -1,10 +1,10 @@
 {
  "sci": "Prunella strophiata",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 13987,
   "name": "Prunella strophiata",
-  "observations": 579,
+  "observations": 613,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Rufous-breasted_accentor",
   "common": "Rufous-breasted Accentor"
  },
@@ -26,14 +26,6 @@
    "date": "2024-01-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/35191191/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Revath B C, some rights reserved (CC BY-NC)",
-   "obs": 22709983,
-   "place": "NH10, Gangtok, Sikkim 737103, India",
-   "date": "2019-03-01"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/520264299/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) leekelai, some rights reserved (CC BY-NC)",
@@ -42,20 +34,20 @@
    "date": "2020-09-15"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/35191191/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Revath B C, some rights reserved (CC BY-NC)",
+   "obs": 22709983,
+   "place": "NH10, Gangtok, Sikkim 737103, India",
+   "date": "2019-03-01"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/243478717/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Chayant Gonsalves, some rights reserved (CC BY)",
    "obs": 142051858,
    "place": "Lahul & Spiti, IN-HP, IN",
    "date": "2022-06-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/523800900/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) sharadavakil, some rights reserved (CC BY-NC)",
-   "obs": 291171225,
-   "place": "Thimphu, Bhutan",
-   "date": "2025-04-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/628474047/{size}.jpg",
@@ -72,19 +64,26 @@
    "obs": 254116547,
    "place": "Khumjung, Nepal",
    "date": "2024-10-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/457185603/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Haitong and Nicola, some rights reserved (CC BY-NC)",
+   "obs": 255150694,
+   "place": "玉龙雪山国家级风景名胜区, 丽江市, 云南省, CN",
+   "date": "2024-12-15"
   }
  ],
  "wiki": {
   "title": "Rufous-breasted accentor",
   "url": "https://en.wikipedia.org/wiki/Rufous-breasted_accentor",
-  "revision": 1365957258,
+  "revision": 1390088462,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The rufous-breasted accentor (Prunella strophiata) is passerine bird in the family Prunellidae, endemic to the Himalayas, descending in the winter to lower-to-middle altitudes. It is found in Afghanistan, Bhutan, Tibet, China, India, Myanmar, Nepal, and Pakistan.",
-     "Its natural habitat is temperate forest."
+     "The rufous-breasted accentor (Prunella strophiata) is passerine bird in the family Prunellidae, endemic to the Himalayas, descending in the winter to lower-to-middle altitudes. It is found in Afghanistan, Bhutan, Tibet, China, India, Myanmar, Nepal, and Pakistan. Its natural habitat is temperate forest. It reaches an average length of 15 cm (5.9 in) and an average weight of 18 g (0.63 oz). It is black-streaked brown above and paler whitish-to-buff below, with a broad rufous breast-band that interrupts the otherwise pale underparts. The belly and flanks are streaked black."
     ]
    },
    {
@@ -95,6 +94,13 @@
      "Two subspecies are recognised:",
      "P. s. jerdoni (Brooks, WE, 1872) – east Afghanistan and west Himalayas",
      "P. s. strophiata (Blyth, 1843) – central and east Himalayas to central China and north Myanmar"
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "The rufous-breasted accentor reaches an average length of 15 cm (5.9 in) and an average weight of 18 g (0.63 oz). The upperparts are largely brown, marked by black streaking, and darker in colour on the wings and tail. The underparts are paler, with a whitish throat and cream belly separated by a thick rufous breast-band. The lower underparts have diffuse dark streaking that is densest on the flanks. The face is dark, with black cheeks and a black crown stripe that contrast with the white-to-ochre supercilium and a whitish half-moon underneath the eye. The bill is black and the feet are orange-brown. Both males and females look alike. Birds of the subspecies jerdoni from the west of its range are lighter and less streaked than eastern populations."
     ]
    }
   ]

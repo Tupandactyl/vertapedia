@@ -1,10 +1,10 @@
 {
  "sci": "Calyptorhynchus banksii",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 116844,
   "name": "Calyptorhynchus banksii",
-  "observations": 7380,
+  "observations": 7861,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Red-tailed_black_cockatoo",
   "common": "Red-tailed Black Cockatoo"
  },
@@ -42,6 +42,22 @@
    "date": "2026-01-01"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601435582/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sheila Rowlands, some rights reserved (CC BY-NC)",
+   "obs": 331522406,
+   "place": "Western Australia, AU",
+   "date": "2025-12-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/296971373/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Russell Palmer, some rights reserved (CC BY-NC)",
+   "obs": 171157852,
+   "place": "Western Australia, AU",
+   "date": "2023-07-01"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/375523765/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) A.J. Anderson, some rights reserved (CC BY)",
@@ -56,28 +72,12 @@
    "obs": 310765128,
    "place": "Western Australia, AU",
    "date": "2025-04-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/296971373/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Russell Palmer, some rights reserved (CC BY-NC)",
-   "obs": 171157852,
-   "place": "Western Australia, AU",
-   "date": "2023-07-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/602854177/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Keith Morris, some rights reserved (CC BY-NC)",
-   "obs": 332216198,
-   "place": "Western Australia, AU",
-   "date": "2016-11-17"
   }
  ],
  "wiki": {
   "title": "Red-tailed black cockatoo",
   "url": "https://en.wikipedia.org/wiki/Red-tailed_black_cockatoo",
-  "revision": 1378828447,
+  "revision": 1390742669,
   "sections": [
    {
     "h": null,

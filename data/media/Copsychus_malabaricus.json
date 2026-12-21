@@ -1,22 +1,14 @@
 {
  "sci": "Copsychus malabaricus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 204490,
   "name": "Copsychus malabaricus",
-  "observations": 14533,
+  "observations": 15173,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-rumped_shama",
   "common": "White-rumped Shama"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/239155901/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David R, some rights reserved (CC BY-NC)",
-   "obs": 139785709,
-   "place": "Nuuanu - Punchbowl, Honolulu, HI, USA",
-   "date": "2022-10-23"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/183795592/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 109094308,
    "place": "Maui County, HI, USA",
    "date": "2022-03-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/239155901/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) David Rolla, some rights reserved (CC BY-NC)",
+   "obs": 139785709,
+   "place": "Nuuanu - Punchbowl, Honolulu, HI, USA",
+   "date": "2022-10-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/19582176/{size}.jpg",
@@ -50,20 +50,20 @@
    "date": "2022-03-19"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/378767972/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Rob Upchurch, some rights reserved (CC BY-NC)",
+   "obs": 214297006,
+   "place": "Wailuku",
+   "date": "2024-05-03"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/352916111/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Ross Massimiano, DVM, some rights reserved (CC BY-NC)",
    "obs": 200069123,
    "place": "Kauaʻi, Poipu, HI, US",
    "date": "2023-05-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/378767972/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) kerakis, some rights reserved (CC BY-NC)",
-   "obs": 214297006,
-   "place": "Wailuku",
-   "date": "2024-05-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593520227/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "White-rumped shama",
   "url": "https://en.wikipedia.org/wiki/White-rumped_shama",
-  "revision": 1375768785,
+  "revision": 1390067525,
   "sections": [
    {
     "h": null,
@@ -143,7 +143,7 @@
     "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "They are native across scrub and secondary forests in South and Southeast Asia, but have been introduced to Kauai, Hawaii, in early 1931 from Malaysia (by Alexander Isenberger), and to Oahu in 1940 (by the Hui Manu Society). Their popularity as a cage bird has led to many escaped birds establishing themselves. They have been introduced to Taiwan where they are considered an invasive species, eating native insect species and showing aggression towards native bird species.",
+     "They are native across scrub and secondary forests in South and Southeast Asia, but have been introduced to Kaua'i, Hawaii, in early 1931 from Malaysia (by Alexander Isenberger), and to Oahu in 1940 (by the Hui Manu Society). Their popularity as a cage bird has led to many escaped birds establishing themselves. They have been introduced to Taiwan where they are considered an invasive species, eating native insect species and showing aggression towards native bird species.",
      "In Asia, their habitat is dense undergrowth especially in bamboo forests. In Hawaii, they are common in valley forests or on the ridges of the southern Koolaus, and tend to nest in undergrowth or low trees of lowland broadleaf forests."
     ]
    }

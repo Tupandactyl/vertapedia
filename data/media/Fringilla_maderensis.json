@@ -1,14 +1,22 @@
 {
  "sci": "Fringilla maderensis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 1504818,
   "name": "Fringilla maderensis",
-  "observations": 2243,
+  "observations": 2327,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Madeiran_chaffinch",
   "common": "Madeiran Chaffinch"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/771629461/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Antti Henttonen, some rights reserved (CC BY-NC)",
+   "obs": 418780506,
+   "place": "Madeira Natural Park, Santana, Madeira, PT",
+   "date": "2026-11-27"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/742042755/{size}.jpg",
    "license": "cc-by-nc",
@@ -64,14 +72,6 @@
    "obs": 254835957,
    "place": "Santo António da Serra, Portugal",
    "date": "2019-11-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57222559/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Mark Hulme, some rights reserved (CC BY-NC)",
-   "obs": 36216679,
-   "place": "Madeira, Portugal",
-   "date": "2013-01-05"
   }
  ],
  "wiki": {

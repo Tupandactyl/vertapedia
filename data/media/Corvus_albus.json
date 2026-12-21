@@ -1,10 +1,10 @@
 {
  "sci": "Corvus albus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 8038,
   "name": "Corvus albus",
-  "observations": 10259,
+  "observations": 11115,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Pied_crow",
   "common": "Pied Crow"
  },
@@ -50,6 +50,14 @@
    "date": "2026-01-29"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/710281809/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Bruno Lima, some rights reserved (CC BY-NC)",
+   "obs": 387860281,
+   "place": "Santos - SP, Brasil",
+   "date": "2006-07-20"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/97133267/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) cabrochu, some rights reserved (CC BY-NC)",
@@ -64,20 +72,12 @@
    "obs": 141056582,
    "place": "Santa Cruz de Tenerife",
    "date": "2022-11-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459687133/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) eugenevs, some rights reserved (CC BY-NC)",
-   "obs": 256392756,
-   "place": "Inxuba Yethemba Local Municipality, South Africa",
-   "date": "2024-12-27"
   }
  ],
  "wiki": {
   "title": "Pied crow",
   "url": "https://en.wikipedia.org/wiki/Pied_crow",
-  "revision": 1362226438,
+  "revision": 1392267279,
   "sections": [
    {
     "h": null,
@@ -130,7 +130,7 @@
     "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "This species, Africa's most widespread member of the genus Corvus, can be found in sub-Saharan Africa, specifically Nigeria, Ghana, Senegal, Sudan, Somalia, Eritrea, Zambia, Botswana, Mozambique and Zimbabwe, South Africa and on the large island of Madagascar, the Comoros Islands, Aldabra, Assumption Island, Cosmoledo, Astove Island, Zanzibar, Pemba, and Fernando Po. It does not occur in the equatorial rainforest region. It inhabits mainly open country with villages and towns nearby. This bird is rarely seen very far from human habitation, though it is not as tied to the urban way of life as the house crow (Corvus splendens) of Asia, and may be encountered far from human habitation in Eritrea."
+     "This species, Africa's most widespread member of the genus Corvus, can be found in sub-Saharan Africa, specifically Nigeria, Ghana, Senegal, Sudan, Somalia, the Gambia, Eritrea, Zambia, Botswana, Mozambique and Zimbabwe, South Africa and on the large island of Madagascar, the Comoros Islands, Aldabra, Assumption Island, Cosmoledo, Astove Island, Zanzibar, Pemba, and Fernando Po. It does not occur in the equatorial rainforest region. It inhabits mainly open country with villages and towns nearby. This bird is rarely seen very far from human habitation, though it is not as tied to the urban way of life as the house crow (Corvus splendens) of Asia, and may be encountered far from human habitation in Eritrea."
     ]
    },
    {

@@ -1,10 +1,10 @@
 {
  "sci": "Heterophasia gracilis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 15102,
   "name": "Heterophasia gracilis",
-  "observations": 148,
+  "observations": 157,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Grey_sibia",
   "common": "Grey Sibia"
  },
@@ -26,14 +26,6 @@
    "date": "2025-04-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/603841614/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Suhas Saya, some rights reserved (CC BY)",
-   "obs": 332697415,
-   "place": "Malki, Shillong, Meghalaya, India",
-   "date": "2024-12-25"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53056402/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) rohanmenzies, some rights reserved (CC BY)",
@@ -42,20 +34,12 @@
    "date": "2017-12-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484493768/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Megongusie Meru, some rights reserved (CC BY-NC)",
-   "obs": 269457997,
-   "place": "M22F+W5Q, Khonoma, Nagaland 797002, India",
-   "date": "2025-04-09"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/621381391/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) sharadavakil, some rights reserved (CC BY-NC)",
-   "obs": 341346566,
-   "place": "9Q3R+X2V, Sailam, Mizoram 796190, India",
-   "date": "2026-02-07"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/603841614/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Suhas Saya, some rights reserved (CC BY)",
+   "obs": 332697415,
+   "place": "Malki, Shillong, Meghalaya, India",
+   "date": "2024-12-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611955461/{size}.jpg",
@@ -66,18 +50,34 @@
    "date": "2016-10-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/548756764/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/621381391/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) sharadavakil, some rights reserved (CC BY-NC)",
+   "obs": 341346566,
+   "place": "9Q3R+X2V, Sailam, Mizoram 796190, India",
+   "date": "2026-02-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484493768/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Megongusie Meru, some rights reserved (CC BY-NC)",
+   "obs": 269457997,
+   "place": "M22F+W5Q, Khonoma, Nagaland 797002, India",
+   "date": "2025-04-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/175688225/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Rejoice Gassah, some rights reserved (CC BY)",
-   "obs": 304402679,
-   "place": "Farkawn, Mizoram 796320, India",
-   "date": "2025-04-25"
+   "obs": 104801049,
+   "place": "Rohbah, Meghalaya 793114, India",
+   "date": "2021-11-06"
   }
  ],
  "wiki": {
   "title": "Grey sibia",
   "url": "https://en.wikipedia.org/wiki/Grey_sibia",
-  "revision": 1314831146,
+  "revision": 1379852243,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Oedistoma pygmaeum",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 73514,
   "name": "Oedistoma pygmaeum",
-  "observations": 11,
+  "observations": 12,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Pygmy_longbill",
   "common": "Pygmy Longbill"
  },
@@ -53,7 +53,7 @@
  "wiki": {
   "title": "Pygmy longbill",
   "url": "https://en.wikipedia.org/wiki/Pygmy_longbill",
-  "revision": 1375241921,
+  "revision": 1380703597,
   "sections": [
    {
     "h": null,
@@ -64,5 +64,13 @@
    }
   ]
  },
- "curated": []
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/316969221/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Mehd Halaouate, alguns direitos reservados (CC BY-NC), carregado por Mehd Halaouate",
+   "photo": 316969221,
+   "pos": 2
+  }
+ ]
 }

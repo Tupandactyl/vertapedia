@@ -1,10 +1,10 @@
 {
  "sci": "Conopophaga castaneiceps",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 7815,
   "name": "Conopophaga castaneiceps",
-  "observations": 53,
+  "observations": 61,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Chestnut-crowned_gnateater",
   "common": "Chestnut-crowned Gnateater"
  },
@@ -34,12 +34,28 @@
    "date": "2017-03-01"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757883515/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nelson Apolo, some rights reserved (CC BY-NC)",
+   "obs": 411933424,
+   "place": "Lodge Loop, Archidona, Napo, EC",
+   "date": "2026-10-23"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/440391100/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Gideon Lam, some rights reserved (CC BY-NC)",
    "obs": 246663395,
    "place": "17700, Peru",
    "date": "2024-10-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/631652808/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jose Manuel, some rights reserved (CC BY-NC)",
+   "obs": 346511470,
+   "place": "Mistrató, Mistrató, Risaralda, CO",
+   "date": "2026-03-31"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/233784873/{size}.jpg",
@@ -56,22 +72,6 @@
    "obs": 378364279,
    "place": "Archidona Canton, Ecuador",
    "date": "2026-04-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61078675/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Trevor Van Loon, some rights reserved (CC BY-NC)",
-   "obs": 38432482,
-   "place": "Archidona Canton, Ecuador",
-   "date": "2020-01-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/664053038/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
-   "obs": 363772229,
-   "place": "Puyu Sacha, Junin",
-   "date": "2026-05-08"
   }
  ],
  "wiki": {

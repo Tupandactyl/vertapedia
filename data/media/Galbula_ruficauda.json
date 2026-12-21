@@ -1,10 +1,10 @@
 {
  "sci": "Galbula ruficauda",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 1468,
   "name": "Galbula ruficauda",
-  "observations": 6940,
+  "observations": 7294,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Rufous-tailed_jacamar",
   "common": "Rufous-tailed Jacamar"
  },
@@ -16,6 +16,14 @@
    "obs": 142248632,
    "place": "Pantanal - Poconé, State of Mato Grosso, 78175-000, Brazil",
    "date": "2022-09-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764615516/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) fabian_mittermaier, some rights reserved (CC BY-NC)",
+   "obs": 415259738,
+   "place": "Mirador Trail, Golfito, Puntarenas, CR",
+   "date": "2026-11-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/520434424/{size}.jpg",
@@ -34,6 +42,14 @@
    "date": "2021-12-30"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/740079469/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Leomar Iglesias, some rights reserved (CC BY-NC)",
+   "obs": 403109884,
+   "place": "Itanagra - Bahia, Brazil",
+   "date": "2025-11-17"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/358563505/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) David Lang, some rights reserved (CC BY-NC)",
@@ -50,22 +66,6 @@
    "date": "2019-07-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110684405/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) eduardovieira17, some rights reserved (CC BY-NC)",
-   "obs": 68368095,
-   "place": "Benedito Bentes, Maceió - AL, Brasil",
-   "date": "2019-07-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/574854328/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jhon Perdomo, some rights reserved (CC BY-NC)",
-   "obs": 318091771,
-   "place": "San Luís, Tolima, Colombia",
-   "date": "2025-09-10"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609078880/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Lucas Scott de Marcos, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Rufous-tailed jacamar",
   "url": "https://en.wikipedia.org/wiki/Rufous-tailed_jacamar",
-  "revision": 1377433377,
+  "revision": 1381790505,
   "sections": [
    {
     "h": null,

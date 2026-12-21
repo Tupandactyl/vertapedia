@@ -1,10 +1,10 @@
 {
  "sci": "Rhipidura lepida",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 8155,
   "name": "Rhipidura lepida",
-  "observations": 38,
+  "observations": 42,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Palau_fantail",
   "common": "Palau Fantail"
  },
@@ -18,12 +18,12 @@
    "date": "2019-04-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/327728544/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/724230907/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) saroi_ollei, some rights reserved (CC BY-NC)",
-   "obs": 187406503,
-   "place": "Ngerekebesang, Palau, PW",
-   "date": "2023-10-14"
+   "attribution": "(c) Andria Kroner, some rights reserved (CC BY-NC)",
+   "obs": 395009648,
+   "place": "Melekeok, Palau",
+   "date": "2015-02-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451963209/{size}.jpg",
@@ -34,6 +34,14 @@
    "date": "2018-08-07"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/327728544/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) saroi_ollei, some rights reserved (CC BY-NC)",
+   "obs": 187406503,
+   "place": "Ngerekebesang, Palau, PW",
+   "date": "2023-10-14"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624803841/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) leekelai, some rights reserved (CC BY-NC)",
@@ -42,20 +50,12 @@
    "date": "2019-11-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/724230907/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624804424/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Andria Kroner, some rights reserved (CC BY-NC)",
-   "obs": 395009648,
-   "place": "Melekeok, Palau",
-   "date": "2015-02-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/533315857/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) John Bromilow, some rights reserved (CC BY-NC)",
-   "obs": 296197497,
-   "place": "Koror, Palau",
-   "date": "2025-07-01"
+   "attribution": "(c) leekelai, some rights reserved (CC BY-NC)",
+   "obs": 343048767,
+   "place": "Palau",
+   "date": "2019-11-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/429927375/{size}.jpg",
@@ -66,18 +66,18 @@
    "date": "2024-04-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624804424/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/533315857/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) leekelai, some rights reserved (CC BY-NC)",
-   "obs": 343048767,
-   "place": "Palau",
-   "date": "2019-11-19"
+   "attribution": "(c) John Bromilow, some rights reserved (CC BY-NC)",
+   "obs": 296197497,
+   "place": "Koror, Palau",
+   "date": "2025-07-01"
   }
  ],
  "wiki": {
   "title": "Palau fantail",
   "url": "https://en.wikipedia.org/wiki/Palau_fantail",
-  "revision": 1352541261,
+  "revision": 1379847682,
   "sections": [
    {
     "h": null,

@@ -1,22 +1,14 @@
 {
  "sci": "Pheugopedius coraya",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 144862,
   "name": "Pheugopedius coraya",
-  "observations": 137,
+  "observations": 148,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Coraya_wren",
   "common": "Coraya Wren"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/324736675/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Manequinho Correia, some rights reserved (CC BY-NC)",
-   "obs": 185890847,
-   "place": "Pres. Figueiredo, AM, 69735-000",
-   "date": "2018-05-11"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/482696422/{size}.jpeg",
    "license": "cc-by-nc",
@@ -26,12 +18,12 @@
    "date": "2025-03-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60165805/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/324736675/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Trevor Van Loon, some rights reserved (CC BY-NC)",
-   "obs": 37907741,
-   "place": "Shushufindi, Ecuador",
-   "date": "2020-01-02"
+   "attribution": "(c) Manequinho Correia, some rights reserved (CC BY-NC)",
+   "obs": 185890847,
+   "place": "Pres. Figueiredo, AM, 69735-000",
+   "date": "2018-05-11"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/591820375/{size}.jpg",
@@ -42,12 +34,12 @@
    "date": "2008-01-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/495230355/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60165805/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Louis Beney, some rights reserved (CC BY-NC)",
-   "obs": 275654918,
-   "place": "Macouria 97355, Guyane française",
-   "date": "2025-04-27"
+   "attribution": "(c) Trevor Van Loon, some rights reserved (CC BY-NC)",
+   "obs": 37907741,
+   "place": "Shushufindi, Ecuador",
+   "date": "2020-01-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/603496274/{size}.jpg",
@@ -66,6 +58,14 @@
    "date": "2024-06-16"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/495230355/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Louis Beney, some rights reserved (CC BY-NC)",
+   "obs": 275654918,
+   "place": "Macouria 97355, Guyane française",
+   "date": "2025-04-27"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/747503825/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) stanlilley, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Coraya wren",
   "url": "https://en.wikipedia.org/wiki/Coraya_wren",
-  "revision": 1357425415,
+  "revision": 1380747871,
   "sections": [
    {
     "h": null,

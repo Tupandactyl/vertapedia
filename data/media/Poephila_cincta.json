@@ -1,10 +1,10 @@
 {
  "sci": "Poephila cincta",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 13929,
   "name": "Poephila cincta",
-  "observations": 159,
+  "observations": 168,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black-throated_finch",
   "common": "Black-throated Finch"
  },
@@ -18,36 +18,12 @@
    "date": "2021-12-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/557402404/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Liam Pentangelo, some rights reserved (CC BY-NC)",
-   "obs": 308933053,
-   "place": "Etheridge, AU-QL, AU",
-   "date": "2025-07-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/403468443/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) cirolana, some rights reserved (CC BY-NC)",
-   "obs": 227432262,
-   "place": "Queensland, AU",
-   "date": "2017-03-24"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170408495/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Aaron Bean, some rights reserved (CC BY-NC)",
    "obs": 101992720,
    "place": "Etheridge, AU-QL, AU",
    "date": "2021-11-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/203117396/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Geoff Walker, some rights reserved (CC BY-NC)",
-   "obs": 120112739,
-   "place": "Mareeba, AU-QL, AU",
-   "date": "2013-09-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/130413948/{size}.jpeg",
@@ -58,12 +34,28 @@
    "date": "2021-05-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/322040709/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/403468443/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) blkvulture, some rights reserved (CC BY-NC)",
-   "obs": 184486448,
+   "attribution": "(c) cirolana, some rights reserved (CC BY-NC)",
+   "obs": 227432262,
+   "place": "Queensland, AU",
+   "date": "2017-03-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/203117396/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Geoff Walker, some rights reserved (CC BY-NC)",
+   "obs": 120112739,
+   "place": "Mareeba, AU-QL, AU",
+   "date": "2013-09-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/557402404/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Liam Pentangelo, some rights reserved (CC BY-NC)",
+   "obs": 308933053,
    "place": "Etheridge, AU-QL, AU",
-   "date": "2023-02-16"
+   "date": "2025-07-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/357859813/{size}.jpeg",
@@ -72,6 +64,14 @@
    "obs": 202613054,
    "place": "Queensland, AU",
    "date": "2016-02-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/322040709/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) blkvulture, some rights reserved (CC BY-NC)",
+   "obs": 184486448,
+   "place": "Etheridge, AU-QL, AU",
+   "date": "2023-02-16"
   }
  ],
  "wiki": {

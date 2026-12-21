@@ -1,10 +1,10 @@
 {
  "sci": "Zosterops natalis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 17488,
   "name": "Zosterops natalis",
-  "observations": 83,
+  "observations": 88,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Christmas_white-eye",
   "common": "Christmas White-eye"
  },
@@ -26,6 +26,14 @@
    "date": "2005-12-11"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/747870011/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) owen_lawton, some rights reserved (CC BY-NC)",
+   "obs": 407007360,
+   "place": " Lily Beach Road, Christmas Island",
+   "date": "2026-10-09"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53559995/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) budak, some rights reserved (CC BY-NC)",
@@ -42,14 +50,6 @@
    "date": "2026-03-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/574137308/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Indra Bone, some rights reserved (CC BY-NC)",
-   "obs": 317714165,
-   "place": "Christmas Island National Park, Christmas Island, CX",
-   "date": "2025-09-28"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458591153/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Rob Shepherd, some rights reserved (CC BY-NC)",
@@ -58,26 +58,26 @@
    "date": "2024-11-23"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/574137308/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Indra Bone, some rights reserved (CC BY-NC)",
+   "obs": 317714165,
+   "place": "Christmas Island National Park, Christmas Island, CX",
+   "date": "2025-09-28"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/621459239/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) rachelivory, some rights reserved (CC BY-NC)",
    "obs": 341382688,
    "place": null,
    "date": "2026-03-05"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250627059/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) mscaus, some rights reserved (CC BY-NC)",
-   "obs": 145856658,
-   "place": "6798, Christmas Island",
-   "date": "2022-11-16"
   }
  ],
  "wiki": {
   "title": "Christmas white-eye",
   "url": "https://en.wikipedia.org/wiki/Christmas_white-eye",
-  "revision": 1344529065,
+  "revision": 1391618254,
   "sections": [
    {
     "h": null,

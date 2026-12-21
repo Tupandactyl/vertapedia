@@ -1,10 +1,10 @@
 {
  "sci": "Orthotomus samarensis",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 15348,
   "name": "Orthotomus samarensis",
-  "observations": 19,
+  "observations": 22,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Yellow-breasted_tailorbird",
   "common": "Yellow-breasted Tailorbird"
  },
@@ -18,6 +18,14 @@
    "date": "2022-06-22"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767732978/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) soho_fr, some rights reserved (CC BY-NC)",
+   "obs": 416836473,
+   "place": "Philippines",
+   "date": "2026-11-17"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/519134993/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Olivier De Clerck, some rights reserved (CC BY-NC)",
@@ -26,9 +34,17 @@
    "date": "2025-06-11"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/758286527/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Haitong and Nicola, some rights reserved (CC BY-NC)",
+   "obs": 412132767,
+   "place": "Philippines",
+   "date": "2026-10-26"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/665817131/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) JD, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Boy Siloy, some rights reserved (CC BY-NC)",
    "obs": 364732695,
    "place": "Philippines",
    "date": "2025-09-22"
@@ -56,28 +72,12 @@
    "obs": 257129258,
    "place": "Philippines",
    "date": "2024-12-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/615710200/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Noam Markus, some rights reserved (CC BY-NC)",
-   "obs": 338550951,
-   "place": "Philippines",
-   "date": "2026-02-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/471955492/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) emskakoon, some rights reserved (CC BY-NC)",
-   "obs": 262781386,
-   "place": "Philippines",
-   "date": "2025-02-23"
   }
  ],
  "wiki": {
   "title": "Yellow-breasted tailorbird",
   "url": "https://en.wikipedia.org/wiki/Yellow-breasted_tailorbird",
-  "revision": 1377199524,
+  "revision": 1388545930,
   "sections": [
    {
     "h": null,
@@ -119,25 +119,39 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/211853156/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Forest Botial-Jarvis, some rights reserved (CC BY), uploaded by Forest Botial-Jarvis",
+   "photo": 211853156,
+   "pos": 0
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/639838980/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Kent Ross, some rights reserved (CC BY-NC), uploaded by Kent Ross",
+   "photo": 639838980,
+   "pos": 2
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/471955492/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) emskakoon, some rights reserved (CC BY-NC), uploaded by emskakoon",
    "photo": 471955492,
-   "pos": 0
+   "pos": 3
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/184290852/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Stefanie De Win, some rights reserved (CC BY-NC), uploaded by Stefanie De Win",
    "photo": 184290852,
-   "pos": 1
+   "pos": 4
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/184291347/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Stefanie De Win, some rights reserved (CC BY-NC), uploaded by Stefanie De Win",
    "photo": 184291347,
-   "pos": 2
+   "pos": 5
   }
  ]
 }

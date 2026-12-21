@@ -1,22 +1,14 @@
 {
  "sci": "Dulus dominicus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 7434,
   "name": "Dulus dominicus",
-  "observations": 1280,
+  "observations": 1330,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Palmchat",
   "common": "Palmchat"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/453208391/{size}.png",
-   "license": "cc-by-nc",
-   "attribution": "(c) Pedro Genaro Rodriguez, some rights reserved (CC BY-NC)",
-   "obs": 253139429,
-   "place": "Jardin Botanico, Santo Domingo, Dominican Republic",
-   "date": "2024-10-26"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/731749865/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,12 +18,12 @@
    "date": "2023-02-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341391753/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) avocat, some rights reserved (CC BY)",
-   "obs": 194247794,
-   "place": "Pedernales, Dominican Republic",
-   "date": "2023-11-22"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/453208391/{size}.png",
+   "license": "cc-by-nc",
+   "attribution": "(c) Pedro Genaro Rodriguez, some rights reserved (CC BY-NC)",
+   "obs": 253139429,
+   "place": "Jardin Botanico, Santo Domingo, Dominican Republic",
+   "date": "2024-10-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/394891518/{size}.jpg",
@@ -40,6 +32,14 @@
    "obs": 222902314,
    "place": "La Española, Santo Domingo, Santo Domingo, DO",
    "date": "2024-06-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341391753/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) avocat, some rights reserved (CC BY)",
+   "obs": 194247794,
+   "place": "Pedernales, Dominican Republic",
+   "date": "2023-11-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/121844743/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Palmchat",
   "url": "https://en.wikipedia.org/wiki/Palmchat",
-  "revision": 1376493176,
+  "revision": 1386482107,
   "sections": [
    {
     "h": null,

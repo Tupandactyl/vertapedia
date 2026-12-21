@@ -1,22 +1,14 @@
 {
  "sci": "Tichodroma muraria",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 14840,
   "name": "Tichodroma muraria",
-  "observations": 2278,
+  "observations": 2449,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Wallcreeper",
   "common": "Wallcreeper"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/92252498/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
-   "obs": 57814718,
-   "place": "Innsbruck-Land, Österreich",
-   "date": "2010-10-10"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/304468435/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 175208110,
    "place": "Provincia di Sondrio, Italia",
    "date": "2023-07-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/92252498/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+   "obs": 57814718,
+   "place": "Innsbruck-Land, Österreich",
+   "date": "2010-10-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601267866/{size}.jpg",
@@ -40,6 +40,14 @@
    "obs": 65080552,
    "place": "Mzcheta-Mtianeti, Georgien",
    "date": "2019-04-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166985164/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Philipp salzgeber, some rights reserved (CC BY-NC)",
+   "obs": 100059203,
+   "place": "Feldkirch, Österreich",
+   "date": "2021-11-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/594108691/{size}.jpg",
@@ -62,22 +70,14 @@
    "license": "cc-by",
    "attribution": "(c) Paolo Zucca, some rights reserved (CC BY)",
    "obs": 36219990,
-   "place": "25054 Marone BS, Italia",
+   "place": "Brescia, Lombardia, IT",
    "date": "2019-11-30"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255930705/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Szymon Czyżewski, some rights reserved (CC BY-NC)",
-   "obs": 148600707,
-   "place": "Poland",
-   "date": "2019-07-06"
   }
  ],
  "wiki": {
   "title": "Wallcreeper",
   "url": "https://en.wikipedia.org/wiki/Wallcreeper",
-  "revision": 1366322818,
+  "revision": 1380092739,
   "sections": [
    {
     "h": null,
@@ -90,7 +90,7 @@
     "h": "Taxonomy and systematics",
     "level": 2,
     "paras": [
-     "In the past, there was some disagreement among ornithologists as to where the wallcreeper belongs in the taxonomic order. Initially, Linnaeus included it in the treecreepers as Certhia muraria, and even when given a separate genus of its own, Tichodroma, by Johann Karl Wilhelm Illiger in 1811, it was long included in the treecreeper family Certhiidae. More recently, it was placed in its own monotypic family, Tichodromadidae, by Karel Voous in the influential List of Recent Holarctic Bird Species, while other authorities such as Charles Vaurie put it in a monotypic family called Tichodromadinae, as a subfamily of the nuthatch family Sittidae. In either case, it is closely related to the nuthatches; a 2016 phylogenetic study of members in the superfamily Certhioidea suggests it is a sister species to the Sittidae. At least one other species of wallcreeper is known from the fossil record, Tichodroma capeki (Late Miocene of Polgardi, Hungary).",
+     "In the past, there was some disagreement among ornithologists as to where the wallcreeper belongs in the taxonomic order. Initially, Linnaeus included it in the treecreepers as Certhia muraria, and even when given a separate genus of its own, Tichodroma, by Johann Karl Wilhelm Illiger in 1811, it was long included in the treecreeper family Certhiidae. More recently, it was placed in its own monotypic family, Tichodromadidae, by Karel Voous in the influential List of Recent Holarctic Bird Species, while other authorities such as Charles Vaurie put it in a monotypic family called Tichodromadinae, as a subfamily of the nuthatch family Sittidae. In either case, it is closely related to the nuthatches; a 2016 phylogenetic study of members in the superfamily Certhioidea suggests it is a sister species to the Sittidae. At least one other species of wallcreeper is known from the fossil record, Tichodroma capeki (Late Miocene of Polgárdi, Hungary).",
      "The genus name Tichodroma comes from the Ancient Greek teikhos, meaning \"wall\", and dromos, meaning \"runner\". The specific name muraria is Medieval Latin for \"of walls\", from Latin murus, \"wall\". Alternatively, the wallcreeper is named the red-winged wall creeper."
     ]
    },

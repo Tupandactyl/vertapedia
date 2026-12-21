@@ -1,10 +1,10 @@
 {
  "sci": "Picus awokera",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 18367,
   "name": "Picus awokera",
-  "observations": 2091,
+  "observations": 2142,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Japanese_green_woodpecker",
   "common": "Japanese Green Woodpecker"
  },
@@ -18,12 +18,28 @@
    "date": "2016-12-31"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761103679/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) dktaro, some rights reserved (CC BY-NC)",
+   "obs": 413522234,
+   "place": "日本、神奈川県横浜市旭区",
+   "date": "2026-11-08"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/606572241/{size}.jpg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) kemurineko, some rights reserved (CC BY-NC-SA)",
    "obs": 334061082,
    "place": "Miyagi, JP",
    "date": "2026-01-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761111074/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Staphyleaceae, some rights reserved (CC BY-NC)",
+   "obs": 413525675,
+   "place": "1 Machikaneyamacho, Toyonaka, Osaka 560-0043日本",
+   "date": "2026-11-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/418516380/{size}.jpg",
@@ -56,34 +72,18 @@
    "obs": 349753857,
    "place": "2269-1 Ogimachi, Shirakawa, Ono District, Gifu 501-5627, Japan",
    "date": "2023-04-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172745297/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Christian Doedt, some rights reserved (CC BY-NC)",
-   "obs": 103242555,
-   "place": "Katakuramachi, Hachioji, Tokyo 192-0914, Japan",
-   "date": "2021-12-18"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/461626222/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) m_sato, some rights reserved (CC BY-NC)",
-   "obs": 257346524,
-   "place": "日本、〒206-0021 東京都多摩市連光寺",
-   "date": "2017-01-15"
   }
  ],
  "wiki": {
   "title": "Japanese green woodpecker",
   "url": "https://en.wikipedia.org/wiki/Japanese_green_woodpecker",
-  "revision": 1346776637,
+  "revision": 1387554627,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "Japanese green woodpecker or Japanese woodpecker (Picus awokera) is a medium-sized woodpecker similar and closely related to the European green woodpecker, but endemic to Japan."
+     "The Japanese green woodpecker or Japanese woodpecker (Picus awokera) is a medium-sized woodpecker similar and closely related to the European green woodpecker, but endemic to Japan."
     ]
    },
    {

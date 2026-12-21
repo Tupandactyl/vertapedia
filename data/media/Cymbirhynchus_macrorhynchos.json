@@ -1,10 +1,10 @@
 {
  "sci": "Cymbirhynchus macrorhynchos",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 9002,
   "name": "Cymbirhynchus macrorhynchos",
-  "observations": 1554,
+  "observations": 1641,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black-and-red_broadbill",
   "common": "Black-and-red Broadbill"
  },
@@ -50,6 +50,14 @@
    "date": "2022-12-04"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766247385/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Tim, some rights reserved (CC BY)",
+   "obs": 416094672,
+   "place": "6PPVXR98+J8",
+   "date": "2026-06-18"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/705816268/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) false_p, some rights reserved (CC BY-NC)",
@@ -64,20 +72,12 @@
    "obs": 131885234,
    "place": "Lim Chu Kang, Singapore",
    "date": "2022-05-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/616695385/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Melisa Qonita, some rights reserved (CC BY-NC)",
-   "obs": 339053289,
-   "place": "Kapuas Hulu Regency, West Kalimantan, Indonesia",
-   "date": "2025-12-24"
   }
  ],
  "wiki": {
   "title": "Black-and-red broadbill",
   "url": "https://en.wikipedia.org/wiki/Black-and-red_broadbill",
-  "revision": 1368759624,
+  "revision": 1386299316,
   "sections": [
    {
     "h": null,
@@ -103,7 +103,6 @@
     "paras": [
      "There are four subspecies recognised by the IOU and The Clements Checklist of Birds of the World; BirdLife International recognises only two subspecies, C. m. macrorhynchos and C. m. malaccensis, and treats C. m. affinis as a separate species. The geographical limits of subspecies are not clearly defined, but the species displays clinal variation in appearance, as the size of birds increases and the white on the tail decreases from north to south through its range.",
      "C. m. macrorhynchos (J. F. Gmelin, 1788): The nominate, it is found on Borneo, Sumatra, and some offshore islands. Sumatran populations are sometimes separated as C. m. lemniscatus. Populations from south Sumatra are also occasionally treated as a distinct subspecies tenebrosus.",
-     "C. m. affinis Blyth, 1846: Also known as the Irrawaddy broadbill, it is found in southern Myanmar. It is smaller than the nominate, with paler red underparts and rump, a small white flash on the wing, crimson spots on the wing, and broader white tips on the tail. It is occasionally treated as a distinct species on the basis of its smaller size and differences in plumage.",
      "C. m. malaccensis Salvadori, 1874: Found in the Malay Peninsula. It was also formerly found in Singapore. It is slightly smaller than the nominate and has slightly paler red plumage.",
      "C. m. siamensis Meyer de Schauensee and Ripley, 1940: Found from southern Myanmar to northern peninsular Malaysia and southern Thailand, also extending into Cambodia, southern Laos, and southern Vietnam. It is very similar in appearance to malaccensis, but is smaller and has shorter wings, along with a higher proportion of white-tipped tail feathers."
     ]

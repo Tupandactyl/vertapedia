@@ -1,10 +1,10 @@
 {
  "sci": "Hemixos flavala",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 979736,
   "name": "Hemixos flavala",
-  "observations": 553,
+  "observations": 599,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Ashy_bulbul",
   "common": "Ashy Bulbul"
  },
@@ -26,36 +26,12 @@
    "date": "2022-01-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249950570/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) JeffreyGammon, some rights reserved (CC BY-NC)",
-   "obs": 145513127,
-   "place": "Huai Mae Priang, Kaeng Krachan District, Phetchaburi 76170, Thailand",
-   "date": "2022-12-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249950844/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) JeffreyGammon, some rights reserved (CC BY-NC)",
-   "obs": 145513168,
-   "place": "Huai Mae Priang, Kaeng Krachan District, Phetchaburi 76170, Thailand",
-   "date": "2022-12-23"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/622836229/{size}.jpg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) Raju Kasambe, some rights reserved (CC BY-NC-SA)",
    "obs": 342061677,
    "place": "Namdapha National Park & Tiger Reserve, Miao Changlang, Arunachal Pradesh 792122, India",
    "date": "2026-03-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/520281671/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) leekelai, some rights reserved (CC BY-NC)",
-   "obs": 289290065,
-   "place": "Hin Tung, Mueang Nakhon Nayok District, Nakhon Nayok 26000泰国",
-   "date": "2025-05-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/297685305/{size}.jpg",
@@ -66,18 +42,42 @@
    "date": "2017-12-03"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470691951/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Pema yangden, some rights reserved (CC BY-NC)",
+   "obs": 261948530,
+   "place": "Lish Catchment Area Forest, West Bengal, India",
+   "date": "2025-02-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/321323885/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Subir B. Shakya, some rights reserved (CC BY)",
+   "obs": 184109816,
+   "place": "Lekhnath, Nepal",
+   "date": "2023-09-20"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13382985/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Scott Bowers, some rights reserved (CC BY-NC)",
    "obs": 9772545,
    "place": "Jim Corbett National Park - Lohachaur",
    "date": "2006-01-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105559187/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Karishma, some rights reserved (CC BY)",
+   "obs": 65570025,
+   "place": "Buxa Tiger Reserve",
+   "date": "2020-11-23"
   }
  ],
  "wiki": {
   "title": "Ashy bulbul",
   "url": "https://en.wikipedia.org/wiki/Ashy_bulbul",
-  "revision": 1367138196,
+  "revision": 1386004980,
   "sections": [
    {
     "h": null,
@@ -103,6 +103,20 @@
      "H. f. davisoni - Hume, 1877: Found in south-eastern Myanmar and south-western Thailand",
      "H. f. bourdellei - Delacour, 1926: Found in southern China, eastern Thailand, northern and central Laos",
      "H. f. remotus - (Deignan, 1957): Found in southern Indochina"
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "The ashy bulbul is a medium-sized to large species of bulbul, reaching an average length of 20–21 cm (7.9–8.3 in) and an average mass of 27.2–35.2 g (0.96–1.24 oz). It has a generally dark, greyish appearance. the upperparts are grey, as is the breast, while the remainder of the underparts are white. The top of the head is dark grey, while the lores are blackish and the ear coverts are light brown. The wings are brown with a golden-yellow patch made by the edges of the flight feathers, while the tail is dark brown. The feathers of the crown can be extended to make a crest, while the throat feathers can also be puffed up."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "The ashy bulbul is a native of South and Southeast Asia. In South Asia, it is found across the Himalayas from Himachal Pradesh in India and Nepal into Myanmar and northeastern Bangladesh. In Southeast Asia, it is found from Myanmar east through southern China, Thailand, Laos, and Cambodia into Vietnam. It inhabits evergreen broadleaf forests, pine forests, and plantations in montane habitats. It is most abundant at elevations of 700–1,600 m (2,300–5,200 ft), but can be seen as high as 2,100 m (6,900 ft). It often descends to the lowlands during the winter, but rarely goes as low as sea level."
     ]
    }
   ]

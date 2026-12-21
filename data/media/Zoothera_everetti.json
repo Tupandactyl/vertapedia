@@ -1,21 +1,21 @@
 {
  "sci": "Zoothera everetti",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 13021,
   "name": "Zoothera everetti",
-  "observations": 67,
+  "observations": 72,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Everett's_thrush",
   "common": "Everett's Thrush"
  },
  "photos": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/623874459/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ingmar Rondeel, some rights reserved (CC BY-NC)",
-   "obs": 342573313,
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/296278254/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Forest Botial-Jarvis, some rights reserved (CC BY)",
+   "obs": 170796372,
    "place": "Sabah, MY",
-   "date": "2026-03-08"
+   "date": "2023-04-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/263823417/{size}.jpg",
@@ -26,20 +26,20 @@
    "date": "2018-03-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/296278349/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Forest Botial-Jarvis, some rights reserved (CC BY)",
-   "obs": 170796377,
-   "place": "Sabah, MY",
-   "date": "2023-04-08"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/523786695/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) tkp123, some rights reserved (CC BY-NC)",
    "obs": 291131086,
    "place": "Sabah, MY",
    "date": "2025-06-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/296278349/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Forest Botial-Jarvis, some rights reserved (CC BY)",
+   "obs": 170796377,
+   "place": "Sabah, MY",
+   "date": "2023-04-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/712733872/{size}.jpg",
@@ -50,12 +50,12 @@
    "date": "2026-07-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/539553364/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/623874459/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) lonelyshrimp, some rights reserved (CC BY-NC)",
-   "obs": 299487943,
+   "attribution": "(c) Ingmar Rondeel, some rights reserved (CC BY-NC)",
+   "obs": 342573313,
    "place": "Sabah, MY",
-   "date": "2025-07-20"
+   "date": "2026-03-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/492336085/{size}.jpg",
@@ -66,31 +66,52 @@
    "date": "2025-04-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/584821877/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/539553364/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) hagiri, some rights reserved (CC BY-NC)",
-   "obs": 323212760,
+   "attribution": "(c) lonelyshrimp, some rights reserved (CC BY-NC)",
+   "obs": 299487943,
    "place": "Sabah, MY",
-   "date": "2025-10-04"
+   "date": "2025-07-20"
   }
  ],
  "wiki": {
   "title": "Everett's thrush",
   "url": "https://en.wikipedia.org/wiki/Everett%27s_thrush",
-  "revision": 1314375385,
+  "revision": 1389808978,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "Everett's thrush (Zoothera everetti) is a species of bird in the family Turdidae.  The name commemorates British colonial administrator and zoological collector Alfred Hart Everett."
+     "Everett's thrush (Zoothera everetti), or Everett's ground thrush, is a species of oscine passerine bird belonging to the family Turdidae, the thrushes. This thrush is endemic to the northeastern mountains of Borneo."
+    ]
+   },
+   {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
+     "Everett's thrush was first formally described as Geocichla everetti in 1892 by the English ornithologist Richard Bowdler Sharpe with its type locality given as Mount Dulit in Sabah. This species is placed in the genus Zoothera, the \"Asian\" thrushes. A Molecular phylogenetic analysis by Gary Voelker and collaborators published in 2008 found that Zoothera was polyphyletic. To create monophyletic genera 21 species were moved from Zoothera to the resurrected genus Geokichla, this species was retained in Zoothera. The genus Zoothera is included in the family Turdidae, the thrushes and related species, within the superfamily Muscicapoidea in the songbird suborder Passeri, which is in the order Passeriformes."
+    ]
+   },
+   {
+    "h": "Etymology",
+    "level": 2,
+    "paras": [
+     "Everett's thrush belongs to the genus Zoothera, a name that combines the Ancient Greek zōon meaning \"animal\" with -thēra meaning \"hunter\". The specific name, as well as the common name, honours the British colonial administrator and zoological collector Alfred Hart Everett."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "Everett's thrush has a slaty-grey back with orange underparts and a brown head with pale greyish blotches on the face. The females are similar to the males but are browner on the back. This species has a length of 19 cm (7.5 in) and a wing length of 108–112 mm (4.3–4.4 in) for males and 108 mm (4.3 in) in females. The calls of this species are poorly understood and infrequently recorded, it does have a harsh, frantic alarm call and a softer call which has been transcribed as \"deeer\"."
     ]
    },
    {
     "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "The thrush is endemic to the island of Borneo where it has been recorded only from the mountains of Sabah and northern Sarawak in eastern Malaysia. Its natural habitat is subtropical or tropical moist montane forests.  It is threatened by habitat loss."
+     "Everett's thrush is endemic to the island of Borneo where it has been recorded only from the mountains of Sabah and northern Sarawak in eastern Malaysia. Its natural habitat is subtropical or tropical mossy montane forests at altitudes between 1,200 and 2,200 m (3,900 and 7,200 ft).  It is threatened by habitat loss."
     ]
    }
   ]

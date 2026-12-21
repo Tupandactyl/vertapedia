@@ -1,10 +1,10 @@
 {
  "sci": "Periparus elegans",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 320318,
   "name": "Periparus elegans",
-  "observations": 388,
+  "observations": 417,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Elegant_tit",
   "common": "Elegant Tit"
  },
@@ -50,26 +50,34 @@
    "date": "2026-03-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/738722265/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Keelan Lopena, some rights reserved (CC BY-NC)",
-   "obs": 402403717,
-   "place": "Eagle Crest Drive 9, Baguio, Cordillera, PH",
-   "date": "2026-09-22"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/660597943/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Sebastian Ow, some rights reserved (CC BY-NC)",
    "obs": 361952973,
    "place": "Infanta, Quezon, Philippines",
    "date": "2026-04-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/659590636/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sebastian Ow, some rights reserved (CC BY-NC)",
+   "obs": 361421349,
+   "place": "Infanta, Quezon, Philippines",
+   "date": "2026-04-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/738722265/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Keelan Lopena, some rights reserved (CC BY-NC)",
+   "obs": 402403717,
+   "place": "Eagle Crest Drive 9, Baguio, Cordillera, PH",
+   "date": "2026-09-22"
   }
  ],
  "wiki": {
   "title": "Elegant tit",
   "url": "https://en.wikipedia.org/wiki/Elegant_tit",
-  "revision": 1358564529,
+  "revision": 1379929592,
   "sections": [
    {
     "h": null,

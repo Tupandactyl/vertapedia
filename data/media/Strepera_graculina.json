@@ -1,10 +1,10 @@
 {
  "sci": "Strepera graculina",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 8423,
   "name": "Strepera graculina",
-  "observations": 21023,
+  "observations": 22558,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Pied_currawong",
   "common": "Pied Currawong"
  },
@@ -50,6 +50,14 @@
    "date": "2023-08-12"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/49715751/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ricardo Simao, some rights reserved (CC BY-NC)",
+   "obs": 31744406,
+   "place": "French Island VIC 3921, Australia",
+   "date": "2019-08-25"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/376453085/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Mononymous, some rights reserved (CC BY-NC)",
@@ -64,20 +72,12 @@
    "obs": 136907546,
    "place": "Lord Howe Island, Lord Howe Island, AU-NS, AU",
    "date": "2022-09-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/330835454/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Aster Hii, some rights reserved (CC BY-NC)",
-   "obs": 188939740,
-   "place": "Monash University, Clayton, VIC, AU",
-   "date": "2023-10-26"
   }
  ],
  "wiki": {
   "title": "Pied currawong",
   "url": "https://en.wikipedia.org/wiki/Pied_currawong",
-  "revision": 1351182012,
+  "revision": 1386878716,
   "sections": [
    {
     "h": null,
@@ -118,9 +118,10 @@
     ]
    },
    {
-    "h": "Voice",
+    "h": "Currawong Sounds",
     "level": 3,
     "paras": [
+     "Problems listening to the files? See Wikipedia media help.",
      "Pied currawongs are vocal birds, calling when in flight and at all times of the day. They are noisier early in the morning and in the evening before roosting, as well as before rain. The loud distinctive call has been translated as Kadow-Kadang or Curra-wong, akin to a croak. They also have a loud, high-pitched, wolf-like whistle, transcribed as Wheeo. The endemic Lord Howe Island subspecies has a distinct, more melodious call."
     ]
    },

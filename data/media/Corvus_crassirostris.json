@@ -1,10 +1,10 @@
 {
  "sci": "Corvus crassirostris",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 8050,
   "name": "Corvus crassirostris",
-  "observations": 208,
+  "observations": 218,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Thick-billed_raven",
   "common": "Thick-billed Raven"
  },
@@ -16,6 +16,14 @@
    "obs": 11049386,
    "place": "Simien Mountains NP, Ethiopië",
    "date": "2018-04-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/719099786/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Rob Tibbitt-Eggleton, some rights reserved (CC BY-NC)",
+   "obs": 392389770,
+   "place": "Simien Mountains, Ethiopia",
+   "date": "2010-12-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/650615567/{size}.jpg",
@@ -50,14 +58,6 @@
    "date": "2012-11-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/719099786/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Rob Tibbitt-Eggleton, some rights reserved (CC BY-NC)",
-   "obs": 392389770,
-   "place": "Simien Mountains, Ethiopia",
-   "date": "2010-12-17"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/42875556/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Douglas J. Long, some rights reserved (CC BY-NC)",
@@ -77,13 +77,13 @@
  "wiki": {
   "title": "Thick-billed raven",
   "url": "https://en.wikipedia.org/wiki/Thick-billed_raven",
-  "revision": 1366793838,
+  "revision": 1386183721,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The thick-billed raven (Corvus crassirostris) is a large passerine bird in the family Corvidae. It is endemic to the Horn of Africa, including parts of Ethiopia, Eritrea, Sudan, and Somalia. The thick-billed raven shares with the common raven the distinction of being the world's largest corvid."
+     "The thick-billed raven (Corvus crassirostris) is the largest passerine bird in the family Corvidae. It is endemic to the Horn of Africa, including parts of Ethiopia, Eritrea, Sudan, and Somalia. The thick-billed raven shares with the common raven the distinction of being the world's largest corvid."
     ]
    },
    {
@@ -98,7 +98,7 @@
     "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "The thick-billed raven breeds in Eritrea and Ethiopia, and has non-breeding populations in Sudan and Somalia. Its habitat includes mountains and high plateau between elevations of 1,500 to 3,400 metres. It is one of several avian species endemic to northeastern tropical Africa."
+     "The thick-billed raven breeds in Eritrea and Ethiopia, and has non-breeding populations in Sudan and Somalia. Its habitat includes mountains and high plateau between elevations of 1,500 and 3,400 metres (4,900 and 11,200 ft). It is one of several avian species endemic to northeastern tropical Africa."
     ]
    },
    {
@@ -133,35 +133,35 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/719099786/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Rob Tibbitt-Eggleton,  זכויות יוצרים חלקיות (CC BY-NC), הועלה על ידי Rob Tibbitt-Eggleton",
+   "attribution": "(c) Rob Tibbitt-Eggleton, some rights reserved (CC BY-NC), uploaded by Rob Tibbitt-Eggleton",
    "photo": 719099786,
    "pos": 0
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15595319/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Yvonne A. de Jong,  זכויות יוצרים חלקיות (CC BY-NC), הועלה על ידי Yvonne A. de Jong",
+   "attribution": "(c) Yvonne A. de Jong, some rights reserved (CC BY-NC), uploaded by Yvonne A. de Jong",
    "photo": 15595319,
    "pos": 1
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/35100/{size}.jpg",
    "license": "cc-by-nc-sa",
-   "attribution": "(c) Stefan Geens,  זכויות יוצרים חלקיות (CC BY-NC-SA)",
+   "attribution": "(c) Stefan Geens, some rights reserved (CC BY-NC-SA)",
    "photo": 35100,
    "pos": 2
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/380735463/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Frederik Lerouge,  זכויות יוצרים חלקיות (CC BY-NC), הועלה על ידי Frederik Lerouge",
+   "attribution": "(c) Frederik Lerouge, some rights reserved (CC BY-NC), uploaded by Frederik Lerouge",
    "photo": 380735463,
    "pos": 3
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1628236/{size}.jpg",
    "license": "cc-by",
-   "attribution": "(c) A.Davey,  זכויות יוצרים חלקיות (CC BY)",
+   "attribution": "(c) A.Davey, some rights reserved (CC BY)",
    "photo": 1628236,
    "pos": 4
   }

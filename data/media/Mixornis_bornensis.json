@@ -1,14 +1,22 @@
 {
  "sci": "Mixornis bornensis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 339773,
   "name": "Mixornis bornensis",
-  "observations": 275,
+  "observations": 298,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Bold-striped_tit-babbler",
   "common": "Bold-striped Tit-Babbler"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/765281841/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Tom Lansley, some rights reserved (CC BY-NC)",
+   "obs": 415589823,
+   "place": "Kinabatangan, Sabah, Malaysia",
+   "date": "2026-10-16"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/220858092/{size}.jpeg",
    "license": "cc-by-nc",
@@ -16,14 +24,6 @@
    "obs": 129918585,
    "place": "Sabah #2, Lahad Datu, Malaysia",
    "date": "2022-08-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/686810381/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Dixon Lau, some rights reserved (CC BY-NC)",
-   "obs": 375677042,
-   "place": "Sibu-BD, Sarawak, Malaysia",
-   "date": "2026-06-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/322359073/{size}.jpeg",
@@ -34,6 +34,14 @@
    "date": "2022-02-24"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/330965950/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Catalina Tong, some rights reserved (CC BY-NC)",
+   "obs": 189001964,
+   "place": "Sandakan, Sabah, Malaysia",
+   "date": "2023-03-13"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/453736292/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Mickey Wu, some rights reserved (CC BY-NC)",
@@ -42,11 +50,19 @@
    "date": "2024-10-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/595178469/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/686810381/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dixon Lau, some rights reserved (CC BY-NC)",
+   "obs": 375677042,
+   "place": "Sibu-BD, Sarawak, Malaysia",
+   "date": "2026-06-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/506243151/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Haryadi, some rights reserved (CC BY-NC)",
-   "obs": 328451968,
-   "place": "Kabupaten Kutai Timur, Kalimantan Timur, Indonesia",
+   "obs": 281800513,
+   "place": "GFJ8+J44 Wisata Alam Prevab Taman Nasional Kutai, Sangatta Sel., Kec. Sangatta Sel., Kabupaten Kutai Timur, Kalimantan Timur 75683, Indonesia",
    "date": "2015-03-01"
   },
   {
@@ -56,22 +72,6 @@
    "obs": 245037910,
    "place": "Sukau, Kinabatangan, Sabah, Malaysia",
    "date": "2024-09-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/330965950/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Catalina Tong, some rights reserved (CC BY-NC)",
-   "obs": 189001964,
-   "place": "Sandakan, Sabah, Malaysia",
-   "date": "2023-03-13"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/506243151/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Haryadi, some rights reserved (CC BY-NC)",
-   "obs": 281800513,
-   "place": "GFJ8+J44 Wisata Alam Prevab Taman Nasional Kutai, Sangatta Sel., Kec. Sangatta Sel., Kabupaten Kutai Timur, Kalimantan Timur 75683, Indonesia",
-   "date": "2015-03-01"
   }
  ],
  "wiki": {

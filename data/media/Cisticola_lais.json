@@ -1,14 +1,22 @@
 {
  "sci": "Cisticola lais",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 7658,
   "name": "Cisticola lais",
-  "observations": 264,
+  "observations": 291,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Wailing_cisticola",
   "common": "Wailing Cisticola"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/298741958/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Andre Harmse, some rights reserved (CC BY-NC)",
+   "obs": 172117585,
+   "place": "Suikerbosrand, Gauteng, South Africa",
+   "date": "2023-07-09"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612670151/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,12 +34,12 @@
    "date": "2014-12-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255546910/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12913620/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Richard Johnstone, some rights reserved (CC BY-NC)",
-   "obs": 148400004,
-   "place": "Uthukela, KwaZulu-Natal, South Africa",
-   "date": "2014-12-26"
+   "attribution": "(c) Stan van Remmerden, some rights reserved (CC BY-NC)",
+   "obs": 9407059,
+   "place": "Swaziland - Malolotja NP",
+   "date": "2017-08-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/378118816/{size}.jpg",
@@ -42,12 +50,20 @@
    "date": "2024-03-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/626501818/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179953451/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Ole Schünemann, some rights reserved (CC BY-NC)",
-   "obs": 343885586,
-   "place": "Thabo Mofutsanyane, Südafrika",
-   "date": "2026-02-19"
+   "attribution": "(c) Deon du Plessis, some rights reserved (CC BY-NC)",
+   "obs": 107042993,
+   "place": "Naudesnek, Drakensberg District, South Africa",
+   "date": "2022-02-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/279483710/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Xavier Meyer, some rights reserved (CC BY-NC)",
+   "obs": 161683843,
+   "place": "Golden Gate Highlands National Park, Afrique du Sud",
+   "date": "2023-04-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446500245/{size}.jpg",
@@ -56,28 +72,12 @@
    "obs": 249741498,
    "place": "Zomba, Malawi",
    "date": "2024-09-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12913620/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Stan van Remmerden, some rights reserved (CC BY-NC)",
-   "obs": 9407059,
-   "place": "Swaziland - Malolotja NP",
-   "date": "2017-08-05"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/503283982/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Alex Rebelo, some rights reserved (CC BY-NC)",
-   "obs": 280249841,
-   "place": "Nyanga, Manicaland, Zimbabwe",
-   "date": "2025-04-17"
   }
  ],
  "wiki": {
   "title": "Wailing cisticola",
   "url": "https://en.wikipedia.org/wiki/Wailing_cisticola",
-  "revision": 1360644562,
+  "revision": 1386689463,
   "sections": [
    {
     "h": null,

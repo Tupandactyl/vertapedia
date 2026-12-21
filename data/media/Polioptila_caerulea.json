@@ -1,10 +1,10 @@
 {
  "sci": "Polioptila caerulea",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 7493,
   "name": "Polioptila caerulea",
-  "observations": 65653,
+  "observations": 67504,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Blue-gray_gnatcatcher",
   "common": "Blue-gray Gnatcatcher"
  },
@@ -16,6 +16,14 @@
    "obs": 19642164,
    "place": "10001 N Wickham Rd, Melbourne, FL 32940, USA",
    "date": "2019-01-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/488524173/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Levi Cormier, some rights reserved (CC BY-NC)",
+   "obs": 271582170,
+   "place": "Uptown, Chicago, IL, USA",
+   "date": "2025-04-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/186497184/{size}.jpg",
@@ -32,14 +40,6 @@
    "obs": 159546556,
    "place": "Fitch's Bridge Road fields, Groton, MA, USA",
    "date": "2023-05-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/488524173/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Levi Cormier, some rights reserved (CC BY-NC)",
-   "obs": 271582170,
-   "place": "Uptown, Chicago, IL, USA",
-   "date": "2025-04-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/471052920/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Blue-gray gnatcatcher",
   "url": "https://en.wikipedia.org/wiki/Blue-gray_gnatcatcher",
-  "revision": 1373299778,
+  "revision": 1387170462,
   "sections": [
    {
     "h": null,

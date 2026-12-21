@@ -1,14 +1,22 @@
 {
  "sci": "Pitta brachyura",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 14388,
   "name": "Pitta brachyura",
-  "observations": 1434,
+  "observations": 1507,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Indian_pitta",
   "common": "Indian Pitta"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772213549/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Praveen Ramamurthy, some rights reserved (CC BY-NC)",
+   "obs": 419064362,
+   "place": "Bengaluru, Karnataka 560012, India",
+   "date": "2021-03-28"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/274087090/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,12 +34,12 @@
    "date": "2026-04-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/675226358/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611155830/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Noopur🍀, some rights reserved (CC BY-NC)",
-   "obs": 369643318,
-   "place": "VVV5+MMG, Mandirgarh, Rajasthan 325003, India",
-   "date": "2026-06-08"
+   "attribution": "(c) Himavanth V, some rights reserved (CC BY-NC)",
+   "obs": 336326852,
+   "place": "7FCM+PCQ, Ingaligi, Karnataka 583223, India",
+   "date": "2026-01-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/514218220/{size}.jpg",
@@ -50,20 +58,12 @@
    "date": "2025-11-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611155830/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/675226358/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Himavanth V, some rights reserved (CC BY-NC)",
-   "obs": 336326852,
-   "place": "7FCM+PCQ, Ingaligi, Karnataka 583223, India",
-   "date": "2026-01-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54769125/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) santhoshk, some rights reserved (CC BY)",
-   "obs": 34773761,
-   "place": "Ramanagara, Karnataka, India",
-   "date": "2019-05-01"
+   "attribution": "(c) Noopur🍀, some rights reserved (CC BY-NC)",
+   "obs": 369643318,
+   "place": "VVV5+MMG, Mandirgarh, Rajasthan 325003, India",
+   "date": "2026-06-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/279762691/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Indian pitta",
   "url": "https://en.wikipedia.org/wiki/Indian_pitta",
-  "revision": 1353056441,
+  "revision": 1389534539,
   "sections": [
    {
     "h": null,

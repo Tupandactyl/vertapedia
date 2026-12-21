@@ -1,14 +1,22 @@
 {
  "sci": "Gampsorhynchus torquatus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 464786,
   "name": "Gampsorhynchus torquatus",
-  "observations": 73,
+  "observations": 79,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Collared_babbler",
   "common": "Collared Babbler"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/770259601/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Fadzrun, some rights reserved (CC BY-NC)",
+   "obs": 418100127,
+   "place": "Huai Mae Priang, Kaeng Krachan District, Phetchaburi 76170, Thailand",
+   "date": "2026-11-25"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/546695451/{size}.jpg",
    "license": "cc-by",
@@ -50,34 +58,26 @@
    "date": "2022-12-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/232769435/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Andrew Pierce, some rights reserved (CC BY-NC)",
-   "obs": 136391251,
-   "place": "Mae Song, Tha Song Yang District, Tak 63150, Thailand",
-   "date": "2014-07-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/485364360/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) leekelai, some rights reserved (CC BY-NC)",
-   "obs": 269916455,
-   "place": "Huai Mae Priang, Kaeng Krachan District, Phetchaburi 76170泰国",
-   "date": "2023-07-01"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/405638413/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Sam Hambly, some rights reserved (CC BY-NC)",
    "obs": 228578575,
    "place": "Thailand",
    "date": "2024-07-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/232769435/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Andrew Pierce, some rights reserved (CC BY-NC)",
+   "obs": 136391251,
+   "place": "Mae Song, Tha Song Yang District, Tak 63150, Thailand",
+   "date": "2014-07-20"
   }
  ],
  "wiki": {
   "title": "Collared babbler",
   "url": "https://en.wikipedia.org/wiki/Collared_babbler",
-  "revision": 1313807341,
+  "revision": 1379872797,
   "sections": [
    {
     "h": null,

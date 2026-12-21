@@ -1,22 +1,14 @@
 {
  "sci": "Artamus mentalis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 8084,
   "name": "Artamus mentalis",
-  "observations": 324,
+  "observations": 336,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Fiji_woodswallow",
   "common": "Fiji Woodswallow"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/393547568/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Hauke Koch, some rights reserved (CC BY-NC)",
-   "obs": 222182460,
-   "place": "Viti Levu, Fiji, FJ",
-   "date": "2024-06-12"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/287396459/{size}.jpeg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 165990662,
    "place": "Denarau Island, Fiji",
    "date": "2023-04-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/393547568/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Hauke Koch, some rights reserved (CC BY-NC)",
+   "obs": 222182460,
+   "place": "Viti Levu, Fiji, FJ",
+   "date": "2024-06-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/235839544/{size}.jpg",
@@ -42,20 +42,20 @@
    "date": "2023-04-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/358461799/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) ian_mcallan, some rights reserved (CC BY)",
-   "obs": 202928240,
-   "place": "Nadi, Fiji",
-   "date": "2004-11-10"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/397925980/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Nikhil Reddy, some rights reserved (CC BY-NC)",
    "obs": 224512440,
    "place": "Viti Levu, Fiji, FJ",
    "date": "2024-06-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/358461799/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) ian_mcallan, some rights reserved (CC BY)",
+   "obs": 202928240,
+   "place": "Nadi, Fiji",
+   "date": "2004-11-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57282490/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Fiji woodswallow",
   "url": "https://en.wikipedia.org/wiki/Fiji_woodswallow",
-  "revision": 1355307058,
+  "revision": 1379875548,
   "sections": [
    {
     "h": null,

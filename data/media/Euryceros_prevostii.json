@@ -1,10 +1,10 @@
 {
  "sci": "Euryceros prevostii",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 8444,
   "name": "Euryceros prevostii",
-  "observations": 90,
+  "observations": 99,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Helmet_vanga",
   "common": "Helmet Vanga"
  },
@@ -24,6 +24,14 @@
    "obs": 3385291,
    "place": "Madagascar",
    "date": "2015-11-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470263059/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC)",
+   "obs": 261726856,
+   "place": "Sava, MG-AS, MG",
+   "date": "2016-10-31"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13771309/{size}.jpg",
@@ -64,20 +72,12 @@
    "obs": 208255072,
    "place": "Madagascar",
    "date": "2024-03-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/596596030/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Darrell Parsons, some rights reserved (CC BY-NC)",
-   "obs": 329157168,
-   "place": "Sava, MG-AS, MG",
-   "date": "2025-09-27"
   }
  ],
  "wiki": {
   "title": "Helmet vanga",
   "url": "https://en.wikipedia.org/wiki/Helmet_vanga",
-  "revision": 1367893007,
+  "revision": 1379929942,
   "sections": [
    {
     "h": null,

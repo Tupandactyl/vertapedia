@@ -1,10 +1,10 @@
 {
  "sci": "Nesocharis ansorgei",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 14041,
   "name": "Nesocharis ansorgei",
-  "observations": 20,
+  "observations": 21,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-collared_oliveback",
   "common": "White-collared Oliveback"
  },
@@ -24,6 +24,14 @@
    "obs": 313126456,
    "place": "Parc national de Kibale, Ouganda",
    "date": "2022-11-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761485045/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jonathan Walz, some rights reserved (CC BY-NC)",
+   "obs": 413710721,
+   "place": "Missenyi, Tanzania",
+   "date": "2024-12-31"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244949224/{size}.jpg",
@@ -50,14 +58,6 @@
    "date": "2024-12-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/685961393/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) augustofaustino, some rights reserved (CC BY-NC)",
-   "obs": 375244960,
-   "place": "Kabarole, Uganda",
-   "date": "2009-08-05"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/592208479/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) avocat, some rights reserved (CC BY)",
@@ -66,18 +66,18 @@
    "date": "2025-08-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/167464710/{size}.jpeg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Marco Schmidt, some rights reserved (CC BY-NC-SA)",
-   "obs": 100345681,
-   "place": "Cyimo, Kigali, Ruanda",
-   "date": "2021-09-10"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/685961393/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) augustofaustino, some rights reserved (CC BY-NC)",
+   "obs": 375244960,
+   "place": "Kabarole, Uganda",
+   "date": "2009-08-05"
   }
  ],
  "wiki": {
   "title": "White-collared oliveback",
   "url": "https://en.wikipedia.org/wiki/White-collared_oliveback",
-  "revision": 1315194089,
+  "revision": 1379752702,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Anthus australis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 1437035,
   "name": "Anthus australis",
-  "observations": 4672,
+  "observations": 5062,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Australian_pipit",
   "common": "Australian Pipit"
  },
@@ -34,14 +34,6 @@
    "date": "2025-03-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/34865853/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Thomas Mesaglio, some rights reserved (CC BY)",
-   "obs": 22505004,
-   "place": "Long Reef golf course, Collaroy, Sydney, New South Wales",
-   "date": "2019-04-15"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/318377085/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) vickinjen, some rights reserved (CC BY-NC)",
@@ -50,12 +42,20 @@
    "date": "2023-09-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/367948965/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/34865853/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Thomas Mesaglio, some rights reserved (CC BY)",
+   "obs": 22505004,
+   "place": "Long Reef golf course, Collaroy, Sydney, New South Wales",
+   "date": "2019-04-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/99011625/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Richard Boon, some rights reserved (CC BY-NC)",
-   "obs": 207986756,
-   "place": "Little River VIC 3211, Australia",
-   "date": "2024-04-11"
+   "attribution": "(c) davidsando, some rights reserved (CC BY-NC)",
+   "obs": 61843413,
+   "place": "Makin SA 5267, Australia",
+   "date": "2020-10-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/602962962/{size}.jpg",
@@ -66,18 +66,18 @@
    "date": "2025-12-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/99011625/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/367948965/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) davidsando, some rights reserved (CC BY-NC)",
-   "obs": 61843413,
-   "place": "Makin SA 5267, Australia",
-   "date": "2020-10-06"
+   "attribution": "(c) Richard Boon, some rights reserved (CC BY-NC)",
+   "obs": 207986756,
+   "place": "Little River VIC 3211, Australia",
+   "date": "2024-04-11"
   }
  ],
  "wiki": {
   "title": "Australian pipit",
   "url": "https://en.wikipedia.org/wiki/Australian_pipit",
-  "revision": 1300078675,
+  "revision": 1389918743,
   "sections": [
    {
     "h": null,

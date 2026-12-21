@@ -1,10 +1,10 @@
 {
  "sci": "Oxylabes madagascariensis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 116997,
   "name": "Oxylabes madagascariensis",
-  "observations": 29,
+  "observations": 35,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-throated_oxylabes",
   "common": "White-throated Oxylabes"
  },
@@ -42,14 +42,6 @@
    "date": "2019-10-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2955129/{size}.JPG",
-   "license": "cc-by",
-   "attribution": "(c) Nick Block, some rights reserved (CC BY)",
-   "obs": 2635742,
-   "place": "Ranomafana National Park, Madagascar",
-   "date": "2009-11-14"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3582491/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Nigel Voaden, some rights reserved (CC BY)",
@@ -58,26 +50,34 @@
    "date": "2015-10-28"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2955129/{size}.JPG",
+   "license": "cc-by",
+   "attribution": "(c) Nick Block, some rights reserved (CC BY)",
+   "obs": 2635742,
+   "place": "Ranomafana National Park, Madagascar",
+   "date": "2009-11-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2955142/{size}.JPG",
+   "license": "cc-by",
+   "attribution": "(c) Nick Block, some rights reserved (CC BY)",
+   "obs": 2630507,
+   "place": "Mahatsinjo, Madagascar",
+   "date": "2009-11-19"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/464960027/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) catbloome, some rights reserved (CC BY-NC)",
    "obs": 259064605,
    "place": "Ambatolahy, Madagascar",
    "date": "2024-11-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607880956/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC)",
-   "obs": 334706275,
-   "place": "Moramanga, Madagascar",
-   "date": "2011-07-18"
   }
  ],
  "wiki": {
   "title": "White-throated oxylabes",
   "url": "https://en.wikipedia.org/wiki/White-throated_oxylabes",
-  "revision": 1315182756,
+  "revision": 1387621215,
   "sections": [
    {
     "h": null,

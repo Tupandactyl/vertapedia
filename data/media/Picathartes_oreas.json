@@ -1,10 +1,10 @@
 {
  "sci": "Picathartes oreas",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 14219,
   "name": "Picathartes oreas",
-  "observations": 50,
+  "observations": 52,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Grey-necked_rockfowl",
   "common": "Grey-necked Rockfowl"
  },
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Grey-necked rockfowl",
   "url": "https://en.wikipedia.org/wiki/Grey-necked_rockfowl",
-  "revision": 1355303611,
+  "revision": 1388933228,
   "sections": [
    {
     "h": null,
@@ -92,7 +92,15 @@
     "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "This species was first described by Anton Reichenow in 1899 from a bird collected at the base of Mount Cameroon near Limbe, Cameroon. He published his description in Ornithologische Monatsberichte and described it as Picathartes oreas. The generic name was first used by René-Primevère Lesson in 1828 after he split the grey-necked rockfowl's close relative the white-necked rockfowl from the crow genus Corvus and placed it in its own genus, Picathartes, as the white-necked rockfowl did not share characteristics common to members of Corvus such as a feathered head. This generic name comes from a combination of the Latin genera pica for \"magpie\" and cathartes for \"vulture\". The species name is derived from the Ancient Greek word oreas, meaning \"mountain\". Since its initial description, the picathartes have been placed in more than five different families, including those of crows (Corvidae), starlings (Sturnidae), Old World flycatchers (Muscicapidae), babblers (Timaliidae) and Old World warblers (Sylviidae). Today the grey-necked rockfowl and the white-necked rockfowl are believed to comprise a unique family, Picathartidae. Additionally, it has been suggested, though not generally accepted, that the two rockfowl represent the remnants of an ancient bird order. Recent DNA analysis has shown that Picathartidae and its closest relatives, southern Africa's rockjumpers and south-east Asia's rail-babbler, form a clade. The analysis suggests that the rockfowl split from the common ancestor of their clade 44 million years ago. It is believed that the ancestor of this clade originated in Australia and spread to Africa. Though the grey-necked rockfowl has no subspecies, it may form a superspecies with the white-necked rockfowl, with plumage and facial pattern being the main differences between the two species.",
+     "This species was first described by Anton Reichenow in 1899 from a bird collected at the base of Mount Cameroon near Limbe, Cameroon. He published his description in Ornithologische Monatsberichte and described it as Picathartes oreas. The generic name was first used by René-Primevère Lesson in 1828 after he split the grey-necked rockfowl's close relative the white-necked rockfowl from the crow genus Corvus and placed it in its own genus, Picathartes, as the white-necked rockfowl did not share characteristics common to members of Corvus such as a feathered head.",
+     "Since its initial description, the picathartes have been placed in more than five different families, including those of crows (Corvidae), starlings (Sturnidae), Old World flycatchers (Muscicapidae), babblers (Timaliidae) and Old World warblers (Sylviidae). Today the grey-necked rockfowl and the white-necked rockfowl are believed to comprise a unique family, Picathartidae. Additionally, it has been suggested, though not generally accepted, that the two rockfowl represent the remnants of an ancient bird order. Recent DNA analysis has shown that Picathartidae and its closest relatives, southern Africa's rockjumpers and south-east Asia's rail-babbler, form a clade. The analysis suggests that the rockfowl split from the common ancestor of their clade 44 million years ago. It is believed that the ancestor of this clade originated in Australia and spread to Africa. Though the grey-necked rockfowl has no subspecies, it may form a superspecies with the white-necked rockfowl, with plumage and facial pattern being the main differences between the two species."
+    ]
+   },
+   {
+    "h": "Etymology",
+    "level": 3,
+    "paras": [
+     "The generic name comes from a combination of the Latin genera pica for \"magpie\" and cathartes for \"vulture\". The species name is derived from the Ancient Greek word oreas, meaning \"mountain\".",
      "This species has numerous common names, including the grey-necked rockfowl, grey-necked picathartes, bare-headed rockfowl, red-headed rockfowl, blue-headed picathartes, and grey-necked bald crow. Rockfowl is a reference to the species' habit of building mud nests on rock surfaces and caves. Picathartes refers to the species' scientific name. Bald crow is a reference to its featherless head and somewhat crow-like appearance, especially in its beak."
     ]
    },
@@ -155,5 +163,34 @@
    }
   ]
  },
- "curated": []
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469929673/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Carlo, some rights reserved (CC BY-NC), uploaded by Carlo",
+   "photo": 469929673,
+   "pos": 0
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469485360/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Carlo, some rights reserved (CC BY-NC), uploaded by Carlo",
+   "photo": 469485360,
+   "pos": 2
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/603331432/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) zbrd, some rights reserved (CC BY-NC)",
+   "photo": 603331432,
+   "pos": 3
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469485463/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Carlo, some rights reserved (CC BY-NC), uploaded by Carlo",
+   "photo": 469485463,
+   "pos": 7
+  }
+ ]
 }

@@ -1,10 +1,10 @@
 {
  "sci": "Rhipidura dryas",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 144739,
   "name": "Rhipidura dryas",
-  "observations": 160,
+  "observations": 178,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Arafura_fantail",
   "common": "Arafura Fantail"
  },
@@ -26,12 +26,20 @@
    "date": "2019-08-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/323961365/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/755204843/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Jonathan Mills-Anderson, some rights reserved (CC BY-NC)",
-   "obs": 185494172,
-   "place": "Darwin NT, Australia",
-   "date": "2023-09-29"
+   "attribution": "(c) Peter de Jongh, some rights reserved (CC BY-NC)",
+   "obs": 410608678,
+   "place": "East Point, NT, AU",
+   "date": "2026-08-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/696214874/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dezmond Wells, some rights reserved (CC BY-NC)",
+   "obs": 380556106,
+   "place": "Pungalina-Seven Emu Swamp, Calvert, Northern Territory, Australia",
+   "date": "2012-06-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/582503460/{size}.jpg",
@@ -42,12 +50,12 @@
    "date": "2025-09-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/696214874/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/323961365/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Dezmond Wells, some rights reserved (CC BY-NC)",
-   "obs": 380556106,
-   "place": "Pungalina-Seven Emu Swamp, Calvert, Northern Territory, Australia",
-   "date": "2012-06-26"
+   "attribution": "(c) Jonathan Mills-Anderson, some rights reserved (CC BY-NC)",
+   "obs": 185494172,
+   "place": "Darwin NT, Australia",
+   "date": "2023-09-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/217503200/{size}.jpg",
@@ -64,50 +72,44 @@
    "obs": 314983190,
    "place": "Northern Territory, AU",
    "date": "2024-08-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/97467314/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Marie Tarrant, some rights reserved (CC BY-NC)",
-   "obs": 60936874,
-   "place": "Lawn Hill National Park Road, Lawn Hill QLD 4830, Australia",
-   "date": "2018-09-25"
   }
  ],
  "wiki": {
   "title": "Arafura fantail",
   "url": "https://en.wikipedia.org/wiki/Arafura_fantail",
-  "revision": 1314445423,
+  "revision": 1388588728,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The Arafura fantail (Rhipidura dryas), sometimes known as the wood fantail, inhabits the Lesser Sunda Islands, the northern coast of Australia from the Kimberley to the western side of the Cape York Peninsula, including subcoastally in the Top End of the Northern Territory, and southern New Guinea.  It is similar to the rufous fantail, from which it has been split taxonomically but, apart from minor overlap in the eastern Moluccas, their geographic ranges are discrete.  It is generally duller than the rufous fantail with the rufous colouration more restricted."
+     "The Arafura fantail (Rhipidura dryas), sometimes known as the wood fantail, is a species of bird in the family Rhipiduridae. It is found in northern Australia and in the eastern part of the Malay Archipelago. It is the sister taxon of the morphologically similar rufous fantail (R. rufifrons), which it had been considered a subspecies of prior to the mid-2000s. The Arafura fantail differs from the rufous fantail in being generally duller, with a more restricted rufous colouration."
     ]
    },
    {
-    "h": "Subspecies",
+    "h": "Systematics",
     "level": 2,
     "paras": [
+     "The Arafura fantail was first described in 1843 by John Gould, with the type locality being \"Port Essington, north coast of Australia.\" The specific name dryas alludes to the dryads of Greek mythology, \"indicating woodland habitat or graceful appearance\". Gould remarked that the species was closely related to the rufous fantail (R. rufifrons), but smaller in size. The Arafura fantail would go on to be considered a subspecies of the rufous fantail until regaining recoginition as a separate species in the mid-2000s.",
+     "A 2009 molecular phylogeny study found that the Arafura fantail belongs to a species complex that contains five other closely related species: the rufous-backed fantail (R. rufidorsa), dimorphic fantail (R. brachyrhyncha), Bismarck fantail (R. dahli), Sulawesi fantail (R. teysmanni) and rufous fantail, with the latter being confirmed as the Arafura fantail's sister taxon.",
      "Two subspecies are recognised:",
-     "R. d. streptophora Ogilvie-Grant, 1911 – coastal central south New Guinea",
-     "R. d. dryas Gould, 1843 – northeast Western Australia to northwest Queensland and satellites (coastal northwest, central north Australia)"
+     "R. d. dryas Gould, 1843 – northeast Western Australia to northwest Queensland and satellites (coastal northwest, central north Australia)",
+     "R. d. streptophora Ogilvie-Grant, 1911 – coastal central south New Guinea; streptophora is taken from Greek, meaning 'collared'."
     ]
    },
    {
-    "h": "Habitat",
+    "h": "Description",
     "level": 2,
     "paras": [
-     "The species is typically found in mangroves and other coastal woodland, alongside primary and secondary low-level forest. The species tolerates a wide altitudinal range, from near sea level to around 2000 metres in the Timor part of its range."
+     "The species is morphologically similar to the rufous fantail, differing from it in being generally duller, with a more restricted rufous colouration."
     ]
    },
    {
-    "h": "Related species",
+    "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "It is one of over 60 member species of the genus Rhipidura, commonly known as the fantails. Within the genus it belongs to a group of five closely related species: R. rufidorsa, R. brachyrhyncha, R. dahli, R. teysmanni and R. rufifrons. A molecular phylogeny study showed the rufous fantail (Rhipidura rufifrons) to be its closest relative.",
-     "It forms a superspecies with R. rufifrons and R. semirubra, and all three are often considered conspecific. All are part of a larger species group that also includes R. teysmanni, R. superflua, R. dedemi, R. opistherythra, R. lepida, R. rufidorsa, R. dahli, R. matthiae and R. malaitae."
+     "The Arafura fantail is found on the northern coast of Australia along the Timor Sea, Arafura Sea and Gulf of Carpentaria, in the Lesser Sunda Islands of Indonesia and Timor-Leste, in the Moluccas, on the Raja Ampat Islands, on the Indonesian part of New Guinea near Agats and on the Papua New Guinean part of the island to the northwest of Port Moresby and in a spot in the Purari River Delta. In the eastern Moluccas its range overlaps with that of the rufous fantail.",
+     "The species is typically found in mangroves and other coastal woodland, alongside primary and secondary low-level forest. The species tolerates a wide altitudinal range, from near sea level to around 2,000 m (6,600 ft) in the Timor part of its range."
     ]
    }
   ]

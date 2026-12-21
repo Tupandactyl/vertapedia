@@ -1,10 +1,10 @@
 {
  "sci": "Temnurus temnurus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 8654,
   "name": "Temnurus temnurus",
-  "observations": 78,
+  "observations": 87,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Ratchet-tailed_treepie",
   "common": "Ratchet-tailed Treepie"
  },
@@ -36,10 +36,18 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/621453524/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) yuys, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Yu Yangsheng, some rights reserved (CC BY-NC)",
    "obs": 341379846,
    "place": "Hainan, CN",
    "date": "2026-02-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/771848034/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 418888833,
+   "place": "Kaeng Krachan National Park, Tambon Kaeng Krachan, Amphoe Kaeng Krachan, Chang Wat Phetchaburi 76170, Thailand",
+   "date": "2026-12-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/285778099/{size}.jpg",
@@ -64,27 +72,46 @@
    "obs": 110647073,
    "place": "Kaeng Krachan National Park",
    "date": "2022-04-05"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/183101424/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Sam Hambly, some rights reserved (CC BY-NC)",
-   "obs": 108718008,
-   "place": "Song Phi Nong, Kaeng Krachan District, Phetchaburi, Thailand",
-   "date": "2022-02-02"
   }
  ],
  "wiki": {
   "title": "Ratchet-tailed treepie",
   "url": "https://en.wikipedia.org/wiki/Ratchet-tailed_treepie",
-  "revision": 1315101552,
+  "revision": 1390717973,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The ratchet-tailed treepie (Temnurus temnurus) is a species of bird in the crow and jay family Corvidae. The species is also known as the notch-tailed treepie. It is monotypic within the genus Temnurus.",
-     "The species has a disjunct distribution in Southeast Asia and China. One population is found in southern Thailand, another in southern Vietnam, another in central and northern Vietnam and Laos, and the last in Hainan in China. Its natural habitat is tropical moist broadleaf evergreen lowland forests, and secondary forest and scrubland."
+     "The ratchet-tailed treepie (Temnurus temnurus) is a species of bird in the crow and jay family Corvidae. The species is also known as the notch-tailed treepie. It is monotypic within the genus Temnurus. This corvid is found in southeast Asia."
+    ]
+   },
+   {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
+     "The ratchet-tailed treepie was first formally described as Glaucopis temnura in 1825 by the Dutch zoologist Coenraad Jacob Temminck with its type locality given as Cochinchina. In 1831 René Lesson described a new species, Temnurus truncatus, also from Cochinchina and placed it in the new genus, Temnurus, the name Temminck used was preoccuppied by Glaucopis Hübner, 1818 in Lepidoptera. Temnurus truncatus is now regarded as a synonym of Temminck's Glaucopis temnura. The genus Temnurus is monospecific and is classified in the subfamily Crypsirininae, the treepies, within the family Corvidae, which includes the crows, jays and related species."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "The ratchet-tailed treepie resembles the racket-tailed treepie (Crypsirina tenuis) but is distinguished from it by its long, wide tail which has spikes projecting from the outer webs of its feathers. The overall colour is greyish-black with a blck face with dark red to brown eyes. Immatures have a less developed tail than adults. This species has atotal length of 32 to 35.5 cm (12.6 to 14.0 in), including 18 cm (7.1 in) of tail. The common calls are rather screechy \"klee\" and \"klee-aw\", with some squawking calls."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "The ratchet-tailed treepie has a disjunct distribution in Southeast Asia and China. One population is found in southern Thailand, another in southern Vietnam, another in central and northern Vietnam and Laos, and the last in Hainan in China. Its natural habitat is tropical moist broadleaf evergreen lowland forests, and secondary forest and scrubland."
+    ]
+   },
+   {
+    "h": "Biology",
+    "level": 2,
+    "paras": [
+     "The ratchet-tailed treepie is found in small family groups, in which the adults perform duets. They nest between April and June with 2 eggs being laid in a shallow cup among bamboo."
     ]
    }
   ]

@@ -1,14 +1,22 @@
 {
  "sci": "Galbula tombacea",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 1478,
   "name": "Galbula tombacea",
-  "observations": 244,
+  "observations": 252,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-chinned_jacamar",
   "common": "White-chinned Jacamar"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/48328689/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jhon Velasquez, some rights reserved (CC BY-NC)",
+   "obs": 30913694,
+   "place": "Villavicencio, Meta, Colombia",
+   "date": "2019-08-10"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/710702260/{size}.jpg",
    "license": "cc-by-nc",
@@ -16,22 +24,6 @@
    "obs": 388075049,
    "place": "Bosque Bavaria",
    "date": "2026-02-15"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/575201555/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) max_hof_mann, some rights reserved (CC BY-NC)",
-   "obs": 318276919,
-   "place": "La Macarena, Meta, Kolumbien",
-   "date": "2025-08-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/128650092/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Edwin Múnera Chavarría, some rights reserved (CC BY-NC)",
-   "obs": 78599879,
-   "place": "San José Del Guaviare, Guaviare, Colombia",
-   "date": "2015-05-30"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98986312/{size}.jpeg",
@@ -50,12 +42,20 @@
    "date": "2022-12-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/48328689/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/128650092/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Jhon Velasquez, some rights reserved (CC BY-NC)",
-   "obs": 30913694,
-   "place": "Villavicencio, Meta, Colombia",
-   "date": "2019-08-10"
+   "attribution": "(c) Edwin Múnera Chavarría, some rights reserved (CC BY-NC)",
+   "obs": 78599879,
+   "place": "San José Del Guaviare, Guaviare, Colombia",
+   "date": "2015-05-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/575201555/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) max_hof_mann, some rights reserved (CC BY-NC)",
+   "obs": 318276919,
+   "place": "La Macarena, Meta, Kolumbien",
+   "date": "2025-08-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/656977373/{size}.jpg",
@@ -66,18 +66,18 @@
    "date": "2026-05-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/475675090/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/592093689/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) gabo_utria, some rights reserved (CC BY-NC)",
-   "obs": 264875105,
-   "place": "Puerto Nariño, Amazonas, Colombia",
-   "date": "2025-03-01"
+   "attribution": "(c) Juan Carlos,Narváez Dobronski, some rights reserved (CC BY-NC)",
+   "obs": 326877417,
+   "place": "Orellana, Orellana, EC",
+   "date": "2008-10-16"
   }
  ],
  "wiki": {
   "title": "White-chinned jacamar",
   "url": "https://en.wikipedia.org/wiki/White-chinned_jacamar",
-  "revision": 1315310953,
+  "revision": 1380717296,
   "sections": [
    {
     "h": null,

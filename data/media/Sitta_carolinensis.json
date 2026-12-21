@@ -1,10 +1,10 @@
 {
  "sci": "Sitta carolinensis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 14801,
   "name": "Sitta carolinensis",
-  "observations": 118187,
+  "observations": 123187,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-breasted_nuthatch",
   "common": "White-breasted Nuthatch"
  },
@@ -32,6 +32,14 @@
    "obs": 104664307,
    "place": "Pinson, AL, USA",
    "date": "2022-01-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/680074615/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) froggymum, some rights reserved (CC BY)",
+   "obs": 372179746,
+   "place": "Clarksville",
+   "date": "2026-06-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/41116646/{size}.jpeg",
@@ -64,20 +72,12 @@
    "obs": 110501080,
    "place": "Boulder County, CO, USA",
    "date": "2022-03-31"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/196841853/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) KS, some rights reserved (CC BY-NC)",
-   "obs": 116603868,
-   "place": "Minnesota, US",
-   "date": "2022-05-11"
   }
  ],
  "wiki": {
   "title": "White-breasted nuthatch",
   "url": "https://en.wikipedia.org/wiki/White-breasted_nuthatch",
-  "revision": 1368488760,
+  "revision": 1384972273,
   "sections": [
    {
     "h": null,

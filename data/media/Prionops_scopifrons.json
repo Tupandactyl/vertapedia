@@ -1,10 +1,10 @@
 {
  "sci": "Prionops scopifrons",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 117072,
   "name": "Prionops scopifrons",
-  "observations": 81,
+  "observations": 91,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Chestnut-fronted_helmetshrike",
   "common": "Chestnut-fronted Helmetshrike"
  },
@@ -34,14 +34,6 @@
    "date": "2007-11-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/277964657/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
-   "obs": 160841350,
-   "place": "Arabuko Sokoke Forest NR",
-   "date": "2023-03-09"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/610732752/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Adrien Jailloux, some rights reserved (CC BY)",
@@ -50,12 +42,20 @@
    "date": "2024-08-31"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/664487389/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/277964657/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+   "obs": 160841350,
+   "place": "Arabuko Sokoke Forest NR",
+   "date": "2023-03-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/90607729/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) davidbeo, some rights reserved (CC BY-NC)",
-   "obs": 364010836,
-   "place": "Malindi District, Kenia",
-   "date": "2026-01-08"
+   "attribution": "(c) Justyn Stahl, some rights reserved (CC BY-NC)",
+   "obs": 56839258,
+   "place": "-4.9473016,38.7185669",
+   "date": "2007-07-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/167217900/{size}.jpg",
@@ -66,12 +66,12 @@
    "date": "2014-12-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/90607729/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/664487389/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Justyn Stahl, some rights reserved (CC BY-NC)",
-   "obs": 56839258,
-   "place": "-4.9473016,38.7185669",
-   "date": "2007-07-27"
+   "attribution": "(c) davidbeo, some rights reserved (CC BY-NC)",
+   "obs": 364010836,
+   "place": "Malindi District, Kenia",
+   "date": "2026-01-08"
   }
  ],
  "wiki": {

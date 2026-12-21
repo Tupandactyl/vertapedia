@@ -1,22 +1,14 @@
 {
  "sci": "Grallaria varia",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 116908,
   "name": "Grallaria varia",
-  "observations": 123,
+  "observations": 130,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Variegated_antpitta",
   "common": "Variegated Antpitta"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/199500027/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ademir Carosia, some rights reserved (CC BY-NC)",
-   "obs": 118098179,
-   "place": "Itatiaia - RJ, Brasil",
-   "date": "2018-12-27"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/229494488/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 134621393,
    "place": "Estr. p/ Chapéu, SN - Km 3 - Chápeu, Domingos Martins - ES, 29260-000, Brasil",
    "date": "2015-08-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/199500027/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ademir Carosia, some rights reserved (CC BY-NC)",
+   "obs": 118098179,
+   "place": "Itatiaia - RJ, Brasil",
+   "date": "2018-12-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/65917968/{size}.jpeg",
@@ -42,6 +42,14 @@
    "date": "2021-06-27"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/619607886/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Leandro Rezende, some rights reserved (CC BY-NC)",
+   "obs": 340479243,
+   "place": "Nova Friburgo - RJ, Brasil",
+   "date": "2022-07-07"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/412355010/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Pedro Paz, some rights reserved (CC BY-NC)",
@@ -58,14 +66,6 @@
    "date": "2024-06-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/619607886/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Leandro Rezende, some rights reserved (CC BY-NC)",
-   "obs": 340479243,
-   "place": "Nova Friburgo - RJ, Brasil",
-   "date": "2022-07-07"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/343397122/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Bruno Lima, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Variegated antpitta",
   "url": "https://en.wikipedia.org/wiki/Variegated_antpitta",
-  "revision": 1319064557,
+  "revision": 1379250597,
   "sections": [
    {
     "h": null,

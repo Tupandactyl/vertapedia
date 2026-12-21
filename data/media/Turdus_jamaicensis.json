@@ -1,14 +1,22 @@
 {
  "sci": "Turdus jamaicensis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 12778,
   "name": "Turdus jamaicensis",
-  "observations": 43,
+  "observations": 46,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-eyed_thrush",
   "common": "White-eyed Thrush"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/485713541/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Cheryl Rosenfeld, some rights reserved (CC BY-NC)",
+   "obs": 270091718,
+   "place": "Jamaica, Saint Andrew, Surrey County, JM",
+   "date": "2025-03-26"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/361754054/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,14 +32,6 @@
    "obs": 165071348,
    "place": "Blue Mountains NP--Starlight Chalet, Jamaica",
    "date": "2023-03-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/485713541/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Cheryl Rosenfeld, some rights reserved (CC BY-NC)",
-   "obs": 270091718,
-   "place": "Jamaica, Saint Andrew, Surrey County, JM",
-   "date": "2025-03-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20032437/{size}.jpg",
@@ -58,20 +58,20 @@
    "date": "2023-01-24"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766093600/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jeffrey H. Skevington, some rights reserved (CC BY-NC)",
+   "obs": 416015939,
+   "place": "Spring Valley - Hartford Road, Portland, Surrey County, JM",
+   "date": "2026-11-17"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336734892/{size}.jpeg",
    "license": "cc0",
    "attribution": "no rights reserved",
    "obs": 191884652,
    "place": "Hardwar Gap, Jamaica",
    "date": "2023-11-22"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/353874674/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) avocat, some rights reserved (CC BY)",
-   "obs": 200560088,
-   "place": "Portland Parish, Jamaica",
-   "date": "2024-02-09"
   }
  ],
  "wiki": {

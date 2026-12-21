@@ -1,10 +1,10 @@
 {
  "sci": "Plocealauda assamica",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 1583803,
   "name": "Plocealauda assamica",
-  "observations": 328,
+  "observations": 353,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Bengal_bush_lark",
   "common": "Bengal Bushlark"
  },
@@ -18,12 +18,20 @@
    "date": "2018-05-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/399767786/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Rejoice Gassah, some rights reserved (CC BY)",
-   "obs": 225475411,
-   "place": "Hathikira Tea Estate, Karimganj, Assam, India",
-   "date": "2023-11-30"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/329134664/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) SP CHOUDHARY, some rights reserved (CC BY-NC)",
+   "obs": 188110740,
+   "place": "Thasrana, Uttar Pradesh, India",
+   "date": "2023-10-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105756272/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Aniruddha Singhamahapatra, some rights reserved (CC BY-NC)",
+   "obs": 65682877,
+   "place": "Kuldiha, West Bengal, India",
+   "date": "2020-11-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/302459369/{size}.jpeg",
@@ -50,34 +58,26 @@
    "date": "2011-01-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105756272/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/399767786/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Rejoice Gassah, some rights reserved (CC BY)",
+   "obs": 225475411,
+   "place": "Hathikira Tea Estate, Karimganj, Assam, India",
+   "date": "2023-11-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105756378/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Aniruddha Singhamahapatra, some rights reserved (CC BY-NC)",
-   "obs": 65682877,
+   "obs": 65682898,
    "place": "Kuldiha, West Bengal, India",
    "date": "2020-11-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/329134664/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) SP CHOUDHARY, some rights reserved (CC BY-NC)",
-   "obs": 188110740,
-   "place": "Thasrana, Uttar Pradesh, India",
-   "date": "2023-10-18"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/394837828/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) clintongassah, some rights reserved (CC BY-NC)",
-   "obs": 222872859,
-   "place": "F8X7+3WJ, Hatikhira T.E., Assam 788726, India",
-   "date": "2021-12-29"
   }
  ],
  "wiki": {
   "title": "Bengal bush lark",
   "url": "https://en.wikipedia.org/wiki/Bengal_bush_lark",
-  "revision": 1366274116,
+  "revision": 1379852153,
   "sections": [
    {
     "h": null,

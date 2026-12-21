@@ -1,22 +1,14 @@
 {
  "sci": "Cinnycerthia olivascens",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 62551,
   "name": "Cinnycerthia olivascens",
-  "observations": 136,
+  "observations": 143,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Sepia-brown_wren",
   "common": "Sharpe's Wren"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/461545756/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) cmmteixeira, some rights reserved (CC BY-NC)",
-   "obs": 257307520,
-   "place": "Reserva Rio Blanco, Manizales, Caldas, Colombia",
-   "date": "2024-11-18"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/594477817/{size}.jpg",
    "license": "cc-by",
@@ -24,6 +16,14 @@
    "obs": 328174643,
    "place": "Guayabetal, Cundinamarca, Colombia",
    "date": "2025-02-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/461545756/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) cmmteixeira, some rights reserved (CC BY-NC)",
+   "obs": 257307520,
+   "place": "Reserva Rio Blanco, Manizales, Caldas, Colombia",
+   "date": "2024-11-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/238355078/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Sepia-brown wren",
   "url": "https://en.wikipedia.org/wiki/Sepia-brown_wren",
-  "revision": 1311880834,
+  "revision": 1385826034,
   "sections": [
    {
     "h": null,
@@ -148,7 +148,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/119393068/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) David Monroy R, some rights reserved (CC BY-NC), uploaded by David Monroy R",
+   "attribution": "(c) David Monroy R, bazı hakları saklıdır (CC BY-NC), yükleyen: David Monroy R",
    "photo": 119393068,
    "pos": 0
   }

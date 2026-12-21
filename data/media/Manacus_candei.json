@@ -1,10 +1,10 @@
 {
  "sci": "Manacus candei",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 14256,
   "name": "Manacus candei",
-  "observations": 1896,
+  "observations": 1973,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-collared_manakin",
   "common": "White-collared Manakin"
  },
@@ -34,14 +34,6 @@
    "date": "2024-05-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/176665848/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Trevor Van Loon, some rights reserved (CC BY)",
-   "obs": 105308121,
-   "place": "Barrio Flaminia, Heredia, Sarapiquí, Costa Rica",
-   "date": "2021-12-27"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/65345506/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) El Chivizcoyo, some rights reserved (CC BY-NC)",
@@ -50,12 +42,20 @@
    "date": "2020-03-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347766861/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/358256238/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 202821412,
+   "place": "San Juan Bautista Valle Nacional, Oaxaca, Mexico",
+   "date": "2024-03-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/176665848/{size}.jpg",
    "license": "cc-by",
-   "attribution": "(c) Carlos Domínguez-Rodríguez, some rights reserved (CC BY)",
-   "obs": 197449907,
-   "place": "Santa María Chimalapa, Oax., México",
-   "date": "2024-01-21"
+   "attribution": "(c) Trevor Van Loon, some rights reserved (CC BY)",
+   "obs": 105308121,
+   "place": "Barrio Flaminia, Heredia, Sarapiquí, Costa Rica",
+   "date": "2021-12-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/698058102/{size}.jpg",
@@ -66,12 +66,12 @@
    "date": "2026-07-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/261038523/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) wormgrill, some rights reserved (CC BY-NC)",
-   "obs": 151301502,
-   "place": "Str, Sarapiqui, Heredia, CR",
-   "date": "2023-03-15"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347766861/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Carlos Domínguez-Rodríguez, some rights reserved (CC BY)",
+   "obs": 197449907,
+   "place": "Santa María Chimalapa, Oax., México",
+   "date": "2024-01-21"
   }
  ],
  "wiki": {

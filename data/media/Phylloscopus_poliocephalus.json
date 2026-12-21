@@ -1,10 +1,10 @@
 {
  "sci": "Phylloscopus poliocephalus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 1288737,
   "name": "Phylloscopus poliocephalus",
-  "observations": 44,
+  "observations": 46,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Island_leaf_warbler",
   "common": "Island Leaf Warbler"
  },
@@ -34,14 +34,6 @@
    "date": "2017-03-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/583464609/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 322520766,
-   "place": "Peleng, Banggai Islands Regency, Central Sulawesi, Indonesia",
-   "date": "2025-10-22"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/311498702/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) setaphong, some rights reserved (CC BY-NC)",
@@ -56,6 +48,14 @@
    "obs": 381893450,
    "place": "Mount Hagen District, Western Highlands Province, Papua New Guinea",
    "date": "2026-06-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/583464609/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 322520766,
+   "place": "Peleng, Banggai Islands Regency, Central Sulawesi, Indonesia",
+   "date": "2025-10-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/143158821/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Island leaf warbler",
   "url": "https://en.wikipedia.org/wiki/Island_leaf_warbler",
-  "revision": 1339258579,
+  "revision": 1380703482,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Dicrurus balicassius",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 8266,
   "name": "Dicrurus balicassius",
-  "observations": 160,
+  "observations": 174,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Balicassiao",
   "common": "Balicassiao"
  },
@@ -12,18 +12,10 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/665752980/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) JD, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Boy Siloy, some rights reserved (CC BY-NC)",
    "obs": 364683060,
    "place": "Tabunan, Cebu City, Cebu, Philippines",
    "date": "2025-02-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/236630456/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Robin Gwen Agarwal, some rights reserved (CC BY-NC)",
-   "obs": 138446962,
-   "place": "Sibulan, Negros Oriental, Philippines",
-   "date": "2022-09-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/652828628/{size}.jpg",
@@ -34,6 +26,14 @@
    "date": "2026-04-26"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761110739/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) frogtime, some rights reserved (CC BY-NC)",
+   "obs": 413525358,
+   "place": "Q5VM+854 Cuatro, Gawahon, Victorias, Negros Occidental, Philippines",
+   "date": "2026-11-06"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/196113042/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Forest Botial-Jarvis, some rights reserved (CC BY)",
@@ -42,12 +42,12 @@
    "date": "2022-04-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599433390/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/236630456/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Wilhelm Joshua Tan, some rights reserved (CC BY-NC)",
-   "obs": 330552893,
-   "place": "Taytay",
-   "date": "2025-12-13"
+   "attribution": "(c) Robin Gwen Agarwal, some rights reserved (CC BY-NC)",
+   "obs": 138446962,
+   "place": "Sibulan, Negros Oriental, Philippines",
+   "date": "2022-09-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/603912984/{size}.jpg",
@@ -58,12 +58,12 @@
    "date": "2025-01-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249437704/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Forest Botial-Jarvis, some rights reserved (CC BY)",
-   "obs": 145236164,
-   "place": "Sorsogon City, Sorsogon, Philippines",
-   "date": "2022-11-20"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599433390/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Wilhelm Joshua Tan, some rights reserved (CC BY-NC)",
+   "obs": 330552893,
+   "place": "Taytay",
+   "date": "2025-12-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611865360/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Balicassiao",
   "url": "https://en.wikipedia.org/wiki/Balicassiao",
-  "revision": 1366717533,
+  "revision": 1387169671,
   "sections": [
    {
     "h": null,

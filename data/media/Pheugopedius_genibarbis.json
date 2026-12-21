@@ -1,10 +1,10 @@
 {
  "sci": "Pheugopedius genibarbis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 144861,
   "name": "Pheugopedius genibarbis",
-  "observations": 490,
+  "observations": 521,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Moustached_wren",
   "common": "Moustached Wren"
  },
@@ -26,12 +26,20 @@
    "date": "2026-07-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344183234/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/117258986/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Vitor C. Dias Gonçalves, some rights reserved (CC BY-NC)",
-   "obs": 195622408,
-   "place": "Espírito Santo, BR",
-   "date": "2023-12-17"
+   "attribution": "(c) Edson Guilherme, some rights reserved (CC BY-NC)",
+   "obs": 71968651,
+   "place": "Bonal - Senador Guiomard - State of Acre, Brazil",
+   "date": "2012-08-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/716372532/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Maria Luzia Dobrovosky, some rights reserved (CC BY-NC)",
+   "obs": 390988167,
+   "place": "Domingos Martins, ES, 29260-000, Brasil",
+   "date": "2024-06-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/221429747/{size}.jpeg",
@@ -40,14 +48,6 @@
    "obs": 130223011,
    "place": "Parque Estadual do Rio Doce",
    "date": "2016-09-09"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/117258986/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Edson Guilherme, some rights reserved (CC BY-NC)",
-   "obs": 71968651,
-   "place": "Bonal - Senador Guiomard - State of Acre, Brazil",
-   "date": "2012-08-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/358039170/{size}.jpg",
@@ -64,6 +64,14 @@
    "obs": 334680160,
    "place": "Palmeiras, BA, BR",
    "date": "2026-01-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344183234/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Vitor C. Dias Gonçalves, some rights reserved (CC BY-NC)",
+   "obs": 195622408,
+   "place": "Espírito Santo, BR",
+   "date": "2023-12-17"
   }
  ],
  "wiki": {

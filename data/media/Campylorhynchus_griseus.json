@@ -1,14 +1,22 @@
 {
  "sci": "Campylorhynchus griseus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 7483,
   "name": "Campylorhynchus griseus",
-  "observations": 2747,
+  "observations": 2811,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Bicolored_wren",
   "common": "Bicolored Wren"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/740798430/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Gabriel Camilo Jaramillo Giraldo, some rights reserved (CC BY-NC-SA)",
+   "obs": 403467579,
+   "place": "Barrancabermeja, Santander, Colombia",
+   "date": "2017-03-25"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617330929/{size}.jpg",
    "license": "cc0",
@@ -16,14 +24,6 @@
    "obs": 339361796,
    "place": "Bonfim - RR, 69380-000, Brasil",
    "date": "2026-01-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363203351/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Don Marsille, some rights reserved (CC BY-NC)",
-   "obs": 205415260,
-   "place": "Riohacha, CO-LG, CO",
-   "date": "2024-02-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611438811/{size}.jpg",
@@ -34,28 +34,20 @@
    "date": "2026-01-27"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363203351/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Don Marsille, some rights reserved (CC BY-NC)",
+   "obs": 205415260,
+   "place": "Riohacha, CO-LG, CO",
+   "date": "2024-02-14"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/623197013/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Sean Offord, some rights reserved (CC BY-NC)",
    "obs": 342240744,
    "place": "Santa Marta, Magdalena, Colombia",
    "date": "2026-01-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/38207754/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) rick-uhlen, some rights reserved (CC BY-NC)",
-   "obs": 24706923,
-   "place": "Cra. 18 #17-114, Santa Fé de Antioquia, Antioquia, Colombia",
-   "date": "2019-05-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/33112263/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Yurley Guerrero, some rights reserved (CC BY-NC)",
-   "obs": 21403990,
-   "place": "Unnamed Road, Floridablanca, Santander, Colombia",
-   "date": "2019-03-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/583451664/{size}.jpg",
@@ -72,6 +64,14 @@
    "obs": 324662861,
    "place": "Pacaraima - Roraima, 69345-000, Brésil",
    "date": "2025-09-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/33112263/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Yurley Guerrero, some rights reserved (CC BY-NC)",
+   "obs": 21403990,
+   "place": "Unnamed Road, Floridablanca, Santander, Colombia",
+   "date": "2019-03-19"
   }
  ],
  "wiki": {

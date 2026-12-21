@@ -1,10 +1,10 @@
 {
  "sci": "Anthus petrosus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 13734,
   "name": "Anthus petrosus",
-  "observations": 7239,
+  "observations": 7728,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Eurasian_rock_pipit",
   "common": "Rock Pipit"
  },
@@ -42,6 +42,14 @@
    "date": "2025-08-29"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/748467019/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Комарова Ирина, some rights reserved (CC BY-NC)",
+   "obs": 407306708,
+   "place": "Всеволожский р-н, Ленинградская обл., Россия",
+   "date": "2026-10-10"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/294128376/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Croftylock, some rights reserved (CC BY-NC)",
@@ -64,20 +72,12 @@
    "obs": 247796459,
    "place": "Ломоносовский р-н, Ленинградская обл., Россия",
    "date": "2024-10-17"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/618473709/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) tan2024, some rights reserved (CC BY-NC)",
-   "obs": 339925613,
-   "place": "Калининградская обл., Россия",
-   "date": "2026-02-23"
   }
  ],
  "wiki": {
   "title": "European rock pipit",
   "url": "https://en.wikipedia.org/wiki/European_rock_pipit",
-  "revision": 1313791708,
+  "revision": 1392293927,
   "sections": [
    {
     "h": null,

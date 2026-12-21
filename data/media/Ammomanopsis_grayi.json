@@ -1,10 +1,10 @@
 {
  "sci": "Ammomanopsis grayi",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 144771,
   "name": "Ammomanopsis grayi",
-  "observations": 86,
+  "observations": 101,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Gray's_lark",
   "common": "Gray's Lark"
  },
@@ -18,12 +18,12 @@
    "date": "2023-08-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/475588277/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/263384353/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) jambobwana, some rights reserved (CC BY-NC)",
-   "obs": 264829202,
-   "place": "Namib Naukluft Park, road D1998, Erongo, Namibia",
-   "date": "2025-03-09"
+   "attribution": "(c) Steve Murray, some rights reserved (CC BY-NC)",
+   "obs": 152564013,
+   "place": "Karas Region, Namibia",
+   "date": "2018-05-31"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/522784285/{size}.jpg",
@@ -34,12 +34,12 @@
    "date": "2025-06-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/263384353/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/475588277/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Steve Murray, some rights reserved (CC BY-NC)",
-   "obs": 152564013,
-   "place": "Karas Region, Namibia",
-   "date": "2018-05-31"
+   "attribution": "(c) jambobwana, some rights reserved (CC BY-NC)",
+   "obs": 264829202,
+   "place": "Namib Naukluft Park, road D1998, Erongo, Namibia",
+   "date": "2025-03-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/619255099/{size}.jpg",
@@ -50,20 +50,20 @@
    "date": "2011-11-21"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/752346701/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) cmmteixeira, some rights reserved (CC BY-NC)",
+   "obs": 409220475,
+   "place": "Swakopmund, Namibia",
+   "date": "2026-06-29"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55521634/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Bob McDougall, some rights reserved (CC BY-NC)",
    "obs": 35225731,
    "place": "Erongo Region, Namibia",
    "date": "2019-09-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/241241698/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Natanael S. Ndilenga, some rights reserved (CC BY-NC)",
-   "obs": 140890999,
-   "place": "Erongo Region, Namibia",
-   "date": "2022-10-30"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613955737/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Gray's lark",
   "url": "https://en.wikipedia.org/wiki/Gray%27s_lark",
-  "revision": 1314144647,
+  "revision": 1388801364,
   "sections": [
    {
     "h": null,
@@ -104,5 +104,48 @@
    }
   ]
  },
- "curated": []
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/411597556/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) cirolana, some rights reserved (CC BY-NC)",
+   "photo": 411597556,
+   "pos": 1
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/752346701/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) cmmteixeira, some rights reserved (CC BY-NC), uploaded by cmmteixeira",
+   "photo": 752346701,
+   "pos": 2
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/475588277/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) jambobwana, some rights reserved (CC BY-NC)",
+   "photo": 475588277,
+   "pos": 3
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/476748157/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Emilio Martínez Sabarís, some rights reserved (CC BY-NC), uploaded by Emilio Martínez Sabarís",
+   "photo": 476748157,
+   "pos": 5
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/422656597/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "photo": 422656597,
+   "pos": 6
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/426306529/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) jambobwana, some rights reserved (CC BY-NC)",
+   "photo": 426306529,
+   "pos": 7
+  }
+ ]
 }

@@ -1,10 +1,10 @@
 {
  "sci": "Psophodes nigrogularis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 117179,
   "name": "Psophodes nigrogularis",
-  "observations": 122,
+  "observations": 132,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Western_whipbird",
   "common": "Western Whipbird"
  },
@@ -42,14 +42,6 @@
    "date": "2025-04-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114706334/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Darcy Whittaker, some rights reserved (CC BY-NC)",
-   "obs": 70549045,
-   "place": "Flinders Chase SA 5223, Australia",
-   "date": "2021-03-01"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/437823640/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Nathan Ruser, some rights reserved (CC BY)",
@@ -59,11 +51,19 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/438423291/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David Gobbett, some rights reserved (CC BY-NC)",
+   "license": "cc-by",
+   "attribution": "(c) David Gobbett, some rights reserved (CC BY)",
    "obs": 245663912,
    "place": "Cheynes WA 6328, Australia",
    "date": "2024-10-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114706334/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Darcy Whittaker, some rights reserved (CC BY-NC)",
+   "obs": 70549045,
+   "place": "Flinders Chase SA 5223, Australia",
+   "date": "2021-03-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/619048084/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Western whipbird",
   "url": "https://en.wikipedia.org/wiki/Western_whipbird",
-  "revision": 1343466391,
+  "revision": 1381167151,
   "sections": [
    {
     "h": null,

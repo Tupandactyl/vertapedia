@@ -1,14 +1,22 @@
 {
  "sci": "Lonchura molucca",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 13886,
   "name": "Lonchura molucca",
-  "observations": 153,
+  "observations": 159,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black-faced_munia",
   "common": "Black-faced Munia"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/461330609/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Adam Ardian Rahman, some rights reserved (CC BY-NC)",
+   "obs": 257196942,
+   "place": "P64M+FFR, Pariama, Langgikima, North Konawe Regency, South East Sulawesi, Indonesia",
+   "date": "2024-12-13"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/435535883/{size}.jpeg",
    "license": "cc-by-nc",
@@ -16,14 +24,6 @@
    "obs": 244182863,
    "place": "Borong, East Manggarai Regency, East Nusa Tenggara, Indonesia",
    "date": "2024-09-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/401464213/{size}.png",
-   "license": "cc-by-nc",
-   "attribution": "(c) Pandu Ilmi Prastyanto, some rights reserved (CC BY-NC)",
-   "obs": 226372107,
-   "place": "Takalar Regency, South Sulawesi, Indonesia",
-   "date": "2024-06-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/380957442/{size}.jpg",
@@ -34,20 +34,20 @@
    "date": "2010-08-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/461330609/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/401464213/{size}.png",
    "license": "cc-by-nc",
-   "attribution": "(c) Adam Ardian Rahman, some rights reserved (CC BY-NC)",
-   "obs": 257196942,
-   "place": "P64M+FFR, Pariama, Langgikima, North Konawe Regency, South East Sulawesi, Indonesia",
-   "date": "2024-12-13"
+   "attribution": "(c) Pandu Ilmi Prastyanto, some rights reserved (CC BY-NC)",
+   "obs": 226372107,
+   "place": "Takalar Regency, South Sulawesi, Indonesia",
+   "date": "2024-06-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463935583/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/671454250/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) leekelai, some rights reserved (CC BY-NC)",
-   "obs": 258563172,
-   "place": "印度尼西亚哥伦打洛省博阿勒莫县",
-   "date": "2024-05-08"
+   "attribution": "(c) ern_est, some rights reserved (CC BY-NC)",
+   "obs": 367660500,
+   "place": "Batukandik, Nusa Penida, Klungkung, Bali, Indonesien",
+   "date": "2026-06-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/466325904/{size}.jpg",
@@ -58,12 +58,12 @@
    "date": "2024-12-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/671454250/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463935583/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) ern_est, some rights reserved (CC BY-NC)",
-   "obs": 367660500,
-   "place": "Batukandik, Nusa Penida, Klungkung, Bali, Indonesien",
-   "date": "2026-06-02"
+   "attribution": "(c) leekelai, some rights reserved (CC BY-NC)",
+   "obs": 258563172,
+   "place": "印度尼西亚哥伦打洛省博阿勒莫县",
+   "date": "2024-05-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459557123/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Black-faced munia",
   "url": "https://en.wikipedia.org/wiki/Black-faced_munia",
-  "revision": 1319404338,
+  "revision": 1387170079,
   "sections": [
    {
     "h": null,

@@ -1,14 +1,30 @@
 {
  "sci": "Machlolophus holsti",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 513967,
   "name": "Machlolophus holsti",
-  "observations": 385,
+  "observations": 405,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Yellow_tit",
   "common": "Taiwan Yellow Tit"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/628850086/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) va_song, some rights reserved (CC BY-NC)",
+   "obs": 345092353,
+   "place": "Taiwan, TW",
+   "date": "2026-03-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/582892274/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) 蔡志偉, some rights reserved (CC BY-NC)",
+   "obs": 322237249,
+   "place": "Kaohsiung, TW-KH, TW",
+   "date": "2017-02-27"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/621694434/{size}.jpg",
    "license": "cc-by-nc",
@@ -16,6 +32,22 @@
    "obs": 341496586,
    "place": "Taiwan, TW",
    "date": "2026-02-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613386823/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Yin Ines, some rights reserved (CC BY-NC)",
+   "obs": 337420654,
+   "place": "Taiwan, TW",
+   "date": "2026-02-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/265889998/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) CHUNG CHANG-LIN, some rights reserved (CC BY-NC)",
+   "obs": 153911724,
+   "place": "Taiwan",
+   "date": "2023-03-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/100801207/{size}.jpeg",
@@ -26,52 +58,20 @@
    "date": "2020-10-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463651180/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) ­이상윤/Sangyoon Lee, some rights reserved (CC BY-NC)",
-   "obs": 258425637,
-   "place": "Taiwan",
-   "date": "2024-12-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/113760399/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Licheng Shih, some rights reserved (CC BY)",
-   "obs": 70025600,
-   "place": "Taiwan, TW",
-   "date": "2021-02-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/206453138/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) 曾郁哲, some rights reserved (CC BY-NC)",
-   "obs": 121967472,
-   "place": "Taiwan, TW",
-   "date": "2022-02-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629842929/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) vasong, some rights reserved (CC BY-NC)",
-   "obs": 345596919,
-   "place": "Taiwan, TW",
-   "date": "2026-03-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472926596/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Sam Hambly, some rights reserved (CC BY-NC)",
-   "obs": 263267545,
-   "place": "Taiwan",
-   "date": "2025-02-27"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/641688231/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Allen Lyu, some rights reserved (CC BY-NC)",
    "obs": 351622461,
    "place": "Taiwan, TW",
    "date": "2026-04-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629842929/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) va_song, some rights reserved (CC BY-NC)",
+   "obs": 345596919,
+   "place": "Taiwan, TW",
+   "date": "2026-03-01"
   }
  ],
  "wiki": {

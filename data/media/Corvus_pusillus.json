@@ -1,29 +1,29 @@
 {
  "sci": "Corvus pusillus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 1506452,
   "name": "Corvus pusillus",
-  "observations": 71,
+  "observations": 86,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Palawan_crow",
   "common": "Palawan Crow"
  },
  "photos": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764959514/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Janne Teivonen, some rights reserved (CC BY)",
+   "obs": 415428966,
+   "place": "6C69+H4, El Nido, Palawan, Filippiinit",
+   "date": "2026-11-17"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/698191376/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) kenny_well, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Martin Kennewell, some rights reserved (CC BY-NC)",
    "obs": 381566969,
    "place": "Buena Suerte Pob. (Barangay 2), El Nido, Palawan, Philippines",
    "date": "2026-07-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607550386/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 334542978,
-   "place": "Cabayugan, Puerto Princesa City, Palawan, Philippinen",
-   "date": "2026-01-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/719500860/{size}.jpg",
@@ -34,12 +34,20 @@
    "date": "2026-07-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458946153/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607550386/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 334542978,
+   "place": "Cabayugan, Puerto Princesa City, Palawan, Philippinen",
+   "date": "2026-01-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/755715235/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Lindsay, some rights reserved (CC BY-NC)",
-   "obs": 256030461,
-   "place": "Bebeladan, Palawan, Philippines",
-   "date": "2024-12-24"
+   "attribution": "(c) Nick Lindner, some rights reserved (CC BY-NC)",
+   "obs": 410857188,
+   "place": "Palawan, El Nido (Bacuit), Mimaropa, PH",
+   "date": "2026-10-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598411863/{size}.jpg",
@@ -50,34 +58,26 @@
    "date": "2025-11-13"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458946153/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Lindsay, some rights reserved (CC BY-NC)",
+   "obs": 256030461,
+   "place": "Bebeladan, Palawan, Philippines",
+   "date": "2024-12-24"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/440433284/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Andy Pittway, some rights reserved (CC BY-NC)",
    "obs": 246685550,
    "place": "Puerto Princesa City, PH-PL, PH",
    "date": "2023-10-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/698191395/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) kenny_well, some rights reserved (CC BY-NC)",
-   "obs": 381566970,
-   "place": "El Nido, Palawan, Philippines",
-   "date": "2026-07-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55096953/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Paul Donahue, some rights reserved (CC BY-NC)",
-   "obs": 34965326,
-   "place": "Turtle Bay, Ubiyungan Beach, Palawan, Philippines",
-   "date": "2019-05-23"
   }
  ],
  "wiki": {
   "title": "Palawan crow",
   "url": "https://en.wikipedia.org/wiki/Palawan_crow",
-  "revision": 1349253817,
+  "revision": 1390068341,
   "sections": [
    {
     "h": null,

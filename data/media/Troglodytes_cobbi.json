@@ -1,10 +1,10 @@
 {
  "sci": "Troglodytes cobbi",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 114544,
   "name": "Troglodytes cobbi",
-  "observations": 84,
+  "observations": 105,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Cobb's_wren",
   "common": "Cobb's Wren"
  },
@@ -34,20 +34,28 @@
    "date": "2010-01-08"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/765042506/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Esther Altena, some rights reserved (CC BY-NC)",
+   "obs": 415471153,
+   "place": "FIQQ 1ZZ, Falklandeilanden (Islas Malvinas)",
+   "date": "2026-11-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767214362/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Chris, some rights reserved (CC BY-NC)",
+   "obs": 416576997,
+   "place": "Falkland Islands, FK",
+   "date": "2026-11-22"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624209444/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) John Turner Cambridge, some rights reserved (CC BY-NC)",
    "obs": 342748819,
    "place": "Sea Lion Island, FIQQ 1ZZ, Falkland Islands (Islas Malvinas)",
    "date": "2015-09-15"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/220391120/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 129665735,
-   "place": "Carcass FIQQ 1ZZ, Islas Malvinas (Falkland Islands)",
-   "date": "2017-10-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/74724714/{size}.jpg",
@@ -58,26 +66,18 @@
    "date": "2020-02-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248654630/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Tristan Jobin, some rights reserved (CC BY)",
-   "obs": 144826265,
-   "place": "Carcass Island, FIQQ 1ZZ, Falkland Islands (Islas Malvinas)",
-   "date": "2022-11-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609483273/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Andres de Miguel, some rights reserved (CC BY-NC)",
-   "obs": 335494741,
-   "place": "Carcass FIQQ 1ZZ, Falkland Islands (Islas Malvinas)",
-   "date": "2026-01-20"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/220391120/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 129665735,
+   "place": "Carcass FIQQ 1ZZ, Islas Malvinas (Falkland Islands)",
+   "date": "2017-10-24"
   }
  ],
  "wiki": {
   "title": "Cobb's wren",
   "url": "https://en.wikipedia.org/wiki/Cobb%27s_wren",
-  "revision": 1313850341,
+  "revision": 1379943059,
   "sections": [
    {
     "h": null,
@@ -112,7 +112,7 @@
     "h": "Status and conservation",
     "level": 2,
     "paras": [
-     "This wren is restricted to small rat-free islands with a population of only 4,500-8000 pairs (1997/1998 estimate).  It is fragmented into small populations, which could disappear if their islands were colonized by rats or cats. The bird's habit of feeding and breeding at ground level makes them very vulnerable to predation, unlike the grass wren which lives higher up and can coexist with predators.",
+     "This wren is restricted to small rat-free islands with a population of only 4,500-8000 pairs (1997/1998 estimate).  It is fragmented into small populations, which could disappear if their islands were colonized by rats or cats. The bird's habit of feeding and breeding at ground level makes it very vulnerable to predation, unlike the grass wren which lives higher up and can coexist with predators.",
      "The plight of Cobb's wren was recently brought to broader attention by being featured as Canon's endangered species of the month for the February 2009 issue of National Geographic Magazine.",
      "It has been reclassified as least concern in 2017 by the IUCN thanks to the control of invasive rats on nearby islands."
     ]

@@ -1,14 +1,22 @@
 {
  "sci": "Dicaeum pygmaeum",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 13381,
   "name": "Dicaeum pygmaeum",
-  "observations": 99,
+  "observations": 119,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Pygmy_flowerpecker",
   "common": "Pygmy Flowerpecker"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/775035740/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) astronorm, some rights reserved (CC BY-NC)",
+   "obs": 420450617,
+   "place": "Philippines",
+   "date": "2026-12-13"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/461613608/{size}.jpeg",
    "license": "cc-by-nc",
@@ -42,14 +50,6 @@
    "date": "2021-01-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/505704048/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Sebastian Ow, some rights reserved (CC BY-NC)",
-   "obs": 281515581,
-   "place": "Irawan, Puerto Princesa, Palawan, Philippines",
-   "date": "2025-05-02"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/284840164/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Wat Wongpan, some rights reserved (CC BY-NC)",
@@ -58,20 +58,20 @@
    "date": "2023-05-02"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/505704048/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sebastian Ow, some rights reserved (CC BY-NC)",
+   "obs": 281515581,
+   "place": "Irawan, Puerto Princesa, Palawan, Philippines",
+   "date": "2025-05-02"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/395597480/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) lenisutcliffe, some rights reserved (CC BY-NC)",
    "obs": 223275691,
    "place": "Ayala Westgrove Heights, Silang, Cavite 4118, Philippines",
    "date": "2024-06-15"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/698386040/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Martin Kennewell, some rights reserved (CC BY-NC)",
-   "obs": 381668061,
-   "place": "Villa Libertad, El Nido, Palawan, Philippines",
-   "date": "2026-07-03"
   }
  ],
  "wiki": {

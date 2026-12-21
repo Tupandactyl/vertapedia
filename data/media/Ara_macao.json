@@ -1,22 +1,14 @@
 {
  "sci": "Ara macao",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 19022,
   "name": "Ara macao",
-  "observations": 14730,
+  "observations": 15501,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Scarlet_macaw",
   "common": "Scarlet Macaw"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/96975665/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Oscar Alfaro Macias, some rights reserved (CC BY-NC)",
-   "obs": 60638528,
-   "place": "Chiapas, MX",
-   "date": "2018-10-06"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30793273/{size}.jpg",
    "license": "cc-by-nc",
@@ -40,6 +32,14 @@
    "obs": 297552212,
    "place": "Orellana, EC-OR, EC",
    "date": "2025-07-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/71397244/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) bolt13, some rights reserved (CC BY-NC)",
+   "obs": 45033305,
+   "place": "Los Angeles County, US-CA, US",
+   "date": "2020-01-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/359624733/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Scarlet macaw",
   "url": "https://en.wikipedia.org/wiki/Scarlet_macaw",
-  "revision": 1378380398,
+  "revision": 1392461842,
   "sections": [
    {
     "h": null,
@@ -90,7 +90,7 @@
     "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "The scarlet macaw was formally described by the Swedish naturalist Carl Linnaeus in 1758 in the tenth edition of his Systema Naturae under the binomial name Psittacus macao. The scarlet macaw is now placed in the genus Ara (Lacépède, 1799), one of 6 genera of Central and South American macaws.",
+     "The scarlet macaw was formally described by the Swedish naturalist Carl Linnaeus in 1758 in the tenth edition of his Systema Naturae under the binomial name Psittacus macao. The scarlet macaw is now placed in the genus Ara (Lacépède, 1799), one of six genera of Central and South American macaws.",
      "The two subspecies can be recognized by size and color detail in the feathers on the wings:",
      "Ara macao macao (Linnaeus, 1758): South American scarlet macaw, the nominate subspecies. In the wings the medium and secondary coverts have green tips.",
      "A. m. cyanopterus Wiedenfeld, 1995: North Central American scarlet macaw. The Central American scarlet macaw is larger and has blue on its wings instead of green."
@@ -142,7 +142,7 @@
     "level": 2,
     "paras": [
      "The scarlet macaw inhabits primarily humid, lowland subtropical rain forests, open woodlands, river edges, and savannas. In some regions, they are known to periodically visit natural mineral deposits (or 'licks'), typically in areas rich in clay and sediment, which the macaws will eat for digestive purposes and to glean vital nutrients, including sodium and calcium. The species' South American range is extensive, spanning much of the Amazon basin and rainforest of the northern half of the continent, extending as far south as Peru (east of the Andes) and Bolivia. In Bolivia, it is quite common in the Aquicuana Reserve, in the northeastern Beni Department (near the city of Riberalta, the capital of the Bolivian Amazon region).",
-     "In (southern) North and Central America, the species' range extends from the Yucatán Peninsula (extreme southeastern Mexico and Belize) and southward through Guatemala, El Salvador, Honduras and Nicaragua, as well as the island of Coiba.  In northern Guatemala, primary conservation corridors within the Maya Biosphere Reserve—such as Tikal National Park and Laguna del Tigre—serve as critical nesting lowlands where community-based avitourism monitoring supports the spatial tracking and habitat protection of remaining wild populations.   It is seen infrequently on the mainland of Panamá, but is known in Costa Rica from isolated regions on the Pacific coast, mainly near the Nicoya Peninsula, Carara National Park and Peninsula de Osa.",
+     "In (southern) North and Central America, the species' range extends from the Yucatán Peninsula (extreme southeastern Mexico and Belize) and southward through Guatemala, El Salvador, Honduras and Nicaragua, as well as the island of Coiba.  In northern Guatemala, primary conservation corridors within the Maya Biosphere Reserve—such as Tikal National Park and Laguna del Tigre—serve as critical nesting lowlands where community-based avitourism monitoring supports the spatial tracking and habitat protection of remaining wild populations.  It is seen infrequently on the mainland of Panamá, but is known in Costa Rica from isolated regions on the Pacific coast, mainly near the Nicoya Peninsula, Carara National Park and Peninsula de Osa.",
      "In Florida, United States, scarlet macaws have escaped captivity at various times throughout history, either inadvertently due to hurricanes or other inclement weather events, or being deliberately released by humans; however, there is no evidence to suggest that this population is established and breeding, and may only persist due to continuing releases or escapes. These non-native birds are likely sustained off of deliberate feeding by residents who enjoy seeing them in their yards. The species also occurs as an introduced species in Puerto Rico.",
      "A small introduced population exists in Kirkby Stephen, Cumbria, having been introduced to the area around 2010. This population, which includes a number of related blue-and-yellow macaws, was introduced to the village around 2010; they are trained to fly freely around the area, returning to a conservation centre for food and shelter in the evenings."
     ]
@@ -151,13 +151,13 @@
     "h": "Conservation status",
     "level": 2,
     "paras": [
-     "The habitat of scarlet macaws is also considered to have the greatest latitudinal range for any bird in the genus Ara, as the estimated maximum territorial range covers 6,700,000 km2. Nevertheless, the scarlet macaw's habitat is fragmented, and the bird is mostly confined to tiny populations scattered throughout its original range in Middle America. However, as they still occur in large numbers over most of their original range in South America, the species is classified by IUCN as least concern. Its wild population is currently estimated to be between 50,000 and 499,999 individuals.",
-     "Commercial international trade in the species (including parts and derivatives) is prohibited by the bird's listing under CITES Appendix 1 due to poaching for the pet trade.",
+     "The habitat of scarlet macaws is also considered to have the greatest latitudinal range for any bird in the genus Ara, as the estimated maximum territorial range covers 6,700,000 km2 (2,600,000 sq mi). Nevertheless, the scarlet macaw's habitat is fragmented, and the bird is mostly confined to tiny populations scattered throughout its original range in Middle America. However, as they still occur in large numbers over most of their original range in South America, the species is classified by IUCN as least concern. Its wild population is currently estimated to be between 50,000 and 499,999 individuals.",
+     "Commercial international trade in the species (including parts and derivatives) is prohibited by the bird's listing under CITES Appendix I due to poaching for the pet trade.",
      "The northern subspecies, A. m. cyanopterus, is listed as endangered by the USFWS. The USFWS estimates that only 2,000–3,000 birds of the northern subspecies remain in the wild."
     ]
    },
    {
-    "h": "Chick Rescue Efforts",
+    "h": "Chick rescue efforts",
     "level": 3,
     "paras": [
      "Scarlet macaw conservationists in Costa Rica have begun intervening directly in nesting sites after discovering that many adult macaws kill their own chicks due to competition for limited food and nesting resources. Researchers now monitor nests and remove vulnerable chicks to hand‑rear them in specialized facilities, dramatically increasing survival rates before releasing them back into the wild. This approach, combined with habitat protection and long‑term population monitoring, is helping rebuild macaw numbers in regions where they were once nearly extinct."

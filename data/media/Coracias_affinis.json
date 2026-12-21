@@ -1,10 +1,10 @@
 {
  "sci": "Coracias affinis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 485365,
   "name": "Coracias affinis",
-  "observations": 3684,
+  "observations": 3959,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Indochinese_roller",
   "common": "Indochinese Roller"
  },
@@ -16,6 +16,14 @@
    "obs": 217060014,
    "place": "Ko Phi Phi Don, Mueang Krabi, Krabi, TH",
    "date": "2024-02-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/647677425/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dee Hulton-Smith, some rights reserved (CC BY-NC)",
+   "obs": 355071776,
+   "place": "Chatuchak, Bangkok 10900, Thailand",
+   "date": "2026-04-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1469980/{size}.jpg",
@@ -32,14 +40,6 @@
    "obs": 257514177,
    "place": "Upper Assam Division, Assam, India",
    "date": "2024-12-18"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/647677425/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Dee Hulton-Smith, some rights reserved (CC BY-NC)",
-   "obs": 355071776,
-   "place": "Chatuchak, Bangkok 10900, Thailand",
-   "date": "2026-04-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13350228/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Indochinese roller",
   "url": "https://en.wikipedia.org/wiki/Indochinese_roller",
-  "revision": 1339225519,
+  "revision": 1379852272,
   "sections": [
    {
     "h": null,

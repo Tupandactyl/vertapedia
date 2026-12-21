@@ -1,10 +1,10 @@
 {
  "sci": "Aphelocoma californica",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 506118,
   "name": "Aphelocoma californica",
-  "observations": 80742,
+  "observations": 83687,
   "wikipedia_url": "http://en.wikipedia.org/wiki/California_scrub_jay",
   "common": "California Scrub-Jay"
  },
@@ -36,7 +36,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14611071/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) chezasaurus, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Chezy Yusuf, some rights reserved (CC BY-NC)",
    "obs": 10503314,
    "place": "George F Canyon Open Space, Rancho Palos Verdes, CA, US",
    "date": "2018-03-29"
@@ -66,18 +66,18 @@
    "date": "2020-03-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/481259681/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) dalemeister, some rights reserved (CC BY-NC)",
-   "obs": 267778434,
-   "place": "Santa Rosa and San Jacinto Mountains National Monument, Mountain Center, CA, US",
-   "date": "2025-03-30"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/661646357/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Irina Mitine, some rights reserved (CC BY)",
+   "obs": 362510791,
+   "place": "Johnson Dr, Pleasanton, CA, US",
+   "date": "2026-05-17"
   }
  ],
  "wiki": {
   "title": "California scrub jay",
   "url": "https://en.wikipedia.org/wiki/California_scrub_jay",
-  "revision": 1376204474,
+  "revision": 1390549917,
   "sections": [
    {
     "h": null,
@@ -120,10 +120,26 @@
     ]
    },
    {
+    "h": "Urbanization effects",
+    "level": 3,
+    "paras": [
+     "Urbanization alters behavior, diet, and social interactions along with the way of life for wildlife, including the California scrub jay. However, urbanization can reduce natural habitat, increasing exposure to hazards including traffic, domestic pets, and human disturbance. But, scrub jays are among the bird species that can live in and take advantage of urban landscapes.",
+     "In coastal southern California, residential development has divided native coastal sage scrub and chaparral habitat into smaller fragments, and many shrubland birds have declined in these fragments. Scrub jays, however, can use the surrounding urban areas and do not appear to be sensitive to the size of habitat fragments. In surveys of coastal sage scrubs in San Diego County, they were more abundant near the urban edge than in the interior of large habitat blocks.",
+     "Urban parks and gardens provide additional food sources for the jays. These include bird feeders set up by humans for recreation or for conservation purposes. California scrub jays are known to be accustomed to human presence and take advantage of the resources provided by these residential areas. Their ability to remember locations of hidden caches help the jays use resources across different environments."
+    ]
+   },
+   {
     "h": "Foraging",
     "level": 3,
     "paras": [
      "California scrub jays usually forage in pairs, family groups, or small non-kin groups, outside of the breeding season. They feed on small animals, such as frogs and lizards, eggs and young of other birds, insects, and (particularly in winter) grains, nuts, and berries. They will also eat fruit and vegetables growing in backyards."
+    ]
+   },
+   {
+    "h": "Vocalization",
+    "level": 3,
+    "paras": [
+     "The vocalizations of corvids are typically referred to as calls rather than songs, and evidence that they learn their species-specific calls has been limited. In one reported case, a hand-raised California scrub jay housed in an aviary with Florida scrub jays produced two call types that closely matched those of the Florida birds, rather than any known California scrub jay calls. The authors interpreted this as evidence of vocal learning and suggested that some geographic variation in scrub jay calls may be traditional."
     ]
    },
    {
@@ -138,8 +154,10 @@
     "h": "Intelligence",
     "level": 3,
     "paras": [
-     "Recent research has suggested that western scrub jays, along with several other corvids, are among the most intelligent of animals. The brain-to-body mass ratio of adult scrub jays rivals that of chimpanzees and cetaceans, and is dwarfed only by that of humans. Scrub jays are also the only non-primate or non-dolphin shown to plan ahead for the future (known as metacognition), which was previously thought of as a uniquely human trait. Other studies have shown that they can remember locations of over 200 food caches, as well as the food item in each cache and its rate of decay. To protect their caches from pilfering conspecifics, scrub jays will choose locations out of sight of their competitors, or re-cache caches once they are alone, suggesting that they can take into account the perspective of others.",
-     "California scrub jays also summon others to screech over the body of a dead jay, according to research from the University of California, Davis. The birds' cacophonous \"funerals\" can last for up to half an hour."
+     "Recent research has suggested that western scrub jays, along with several other corvids, are among the most intelligent of animals. The brain-to-body mass ratio of adult scrub jays rivals that of chimpanzees and cetaceans, and is dwarfed only by that of humans. Scrub jays are also the only non-primate or non-dolphin shown to plan ahead for the future (known as metacognition), which was previously thought of as a uniquely human trait. Scrub jays have also been shown to look for information about the location of hidden food more often when they were uncertain, similar to apes in a comparable task. Whether tasks like this truly measure metacognition is still debated. Other studies have shown that they can remember locations of over 200 food caches, as well as the food item in each cache and its rate of decay. To protect their caches from pilfering conspecifics, scrub jays will choose locations out of sight of their competitors, or re-cache caches once they are alone, suggesting that they can take into account the perspective of others.",
+     "California scrub jays also summon others to screech over the body of a dead jay, according to research from the University of California, Davis. The birds' cacophonous \"funerals\" can last for up to half an hour.",
+     "Scrub jays have also been tested on self-control. In a large comparative study of motor self-regulation, California scrub jays and Eurasian jays performed relatively poorly compared with mammals, but three other corvid species tested later ranked among the top performers, which suggests that a few species may not represent the whole group.",
+     "Scrub jays more recently have been tested for mirrored self-recognition, and ability thought to be linked to more complex social thinking. In a study of seven captive jays, the birds cached more food when another jay was watching than when a mirror was present, and they did not protect their caches more with a mirror than when caching alone. This suggests the jays may not have treated their reflection as another bird. However, in a “mark test,” where a sticker was placed on the throat, the jays did not try to remove a red mark more often in front of a mirror than without one, so the study found no clear evidence of mirror self-recognition. The authors described the results as mixed and noted that the mark test may not work well for every species."
     ]
    },
    {

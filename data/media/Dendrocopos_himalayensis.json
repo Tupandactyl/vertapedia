@@ -1,10 +1,10 @@
 {
  "sci": "Dendrocopos himalayensis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 17939,
   "name": "Dendrocopos himalayensis",
-  "observations": 360,
+  "observations": 374,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Himalayan_woodpecker",
   "common": "Himalayan Woodpecker"
  },
@@ -18,12 +18,28 @@
    "date": "2026-02-26"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/272973188/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Jagdish Singh Negi, some rights reserved (CC BY)",
+   "obs": 157910912,
+   "place": "CH35+FP6, Natwakhan Rd, Bhowali Range, Uttarakhand 263132, India",
+   "date": "2023-04-27"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/151802283/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) shivaprakash, some rights reserved (CC BY-NC)",
    "obs": 91743124,
    "place": "Chopta, Uttarakhand 246495, India",
    "date": "2019-12-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/725919623/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) ashimmr, some rights reserved (CC BY-NC)",
+   "obs": 395883267,
+   "place": "P6G8+5J, Seehra Satana, Uttarakhand 263667, India",
+   "date": "2023-10-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174558833/{size}.jpeg",
@@ -34,12 +50,12 @@
    "date": "2022-01-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/272973188/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Jagdish Singh Negi, some rights reserved (CC BY)",
-   "obs": 157910912,
-   "place": "CH35+FP6, Natwakhan Rd, Bhowali Range, Uttarakhand 263132, India",
-   "date": "2023-04-27"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/690769395/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Uday Agashe, some rights reserved (CC BY-NC)",
+   "obs": 377728012,
+   "place": "3VVH+9F, Muja Gund Ghat, Srinagar, 191121",
+   "date": "2026-06-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484111636/{size}.jpeg",
@@ -56,28 +72,12 @@
    "obs": 314508223,
    "place": "Kumaon Division, Uttarakhand, India",
    "date": "2023-04-09"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/690769395/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Uday Agashe, some rights reserved (CC BY-NC)",
-   "obs": 377728012,
-   "place": "3VVH+9F, Muja Gund Ghat, Srinagar, 191121",
-   "date": "2026-06-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/725919623/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) ashimmr, some rights reserved (CC BY-NC)",
-   "obs": 395883267,
-   "place": "P6G8+5J, Seehra Satana, Uttarakhand 263667, India",
-   "date": "2023-10-17"
   }
  ],
  "wiki": {
   "title": "Himalayan woodpecker",
   "url": "https://en.wikipedia.org/wiki/Himalayan_woodpecker",
-  "revision": 1323460620,
+  "revision": 1380713071,
   "sections": [
    {
     "h": null,
@@ -115,14 +115,14 @@
    "license": "cc-by-nc",
    "attribution": "(c) Shriram Bhakare, some rights reserved (CC BY-NC), uploaded by Shriram Bhakare",
    "photo": 100864224,
-   "pos": 0
+   "pos": 2
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/81143753/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Sharma BC, some rights reserved (CC BY-NC), uploaded by Sharma BC",
    "photo": 81143753,
-   "pos": 1
+   "pos": 3
   }
  ]
 }

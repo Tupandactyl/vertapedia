@@ -1,10 +1,10 @@
 {
  "sci": "Cacatua sulphurea",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 116759,
   "name": "Cacatua sulphurea",
-  "observations": 1515,
+  "observations": 1596,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Yellow-crested_cockatoo",
   "common": "Yellow-crested Cockatoo"
  },
@@ -26,14 +26,6 @@
    "date": "2018-04-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/533482313/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) blackdogto, some rights reserved (CC BY-NC)",
-   "obs": 296287294,
-   "place": null,
-   "date": "2024-06-08"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/368011906/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Alan Pieluszynski, some rights reserved (CC BY-NC)",
@@ -44,10 +36,18 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608399418/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Eliot Stein-Deffarges J., some rights reserved (CC BY-NC)",
+   "attribution": "(c) eliot13, some rights reserved (CC BY-NC)",
    "obs": 334957956,
    "place": "Alpes-Maritimes, Provence-Alpes-Côte d'Azur, FR",
    "date": "2026-01-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/533482313/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) blackdogto, some rights reserved (CC BY-NC)",
+   "obs": 296287294,
+   "place": null,
+   "date": "2024-06-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/355568446/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Yellow-crested cockatoo",
   "url": "https://en.wikipedia.org/wiki/Yellow-crested_cockatoo",
-  "revision": 1372975407,
+  "revision": 1383754563,
   "sections": [
    {
     "h": null,

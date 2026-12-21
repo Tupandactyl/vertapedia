@@ -1,10 +1,10 @@
 {
  "sci": "Passer moabiticus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 13868,
   "name": "Passer moabiticus",
-  "observations": 141,
+  "observations": 148,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Dead_Sea_sparrow",
   "common": "Dead Sea Sparrow"
  },
@@ -26,14 +26,6 @@
    "date": "2013-03-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/266017345/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) motti_beifus, some rights reserved (CC BY-NC)",
-   "obs": 153987735,
-   "place": "ישראל",
-   "date": "2021-11-23"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/454467518/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) משה נאמן, some rights reserved (CC BY-NC)",
@@ -42,12 +34,12 @@
    "date": "2024-03-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/666486557/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/266017345/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) irityogev, some rights reserved (CC BY-NC)",
-   "obs": 365062194,
-   "place": "עמק המעיינות, ישראל",
-   "date": "2026-05-21"
+   "attribution": "(c) motti_beifus, some rights reserved (CC BY-NC)",
+   "obs": 153987735,
+   "place": "ישראל",
+   "date": "2021-11-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351031939/{size}.jpeg",
@@ -72,12 +64,20 @@
    "obs": 72045470,
    "place": "Eilat, Israellat - Km 19 Sewage ponds",
    "date": "2015-03-31"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/666486557/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) irityogev, some rights reserved (CC BY-NC)",
+   "obs": 365062194,
+   "place": "עמק המעיינות, ישראל",
+   "date": "2026-05-21"
   }
  ],
  "wiki": {
   "title": "Dead Sea sparrow",
   "url": "https://en.wikipedia.org/wiki/Dead_Sea_sparrow",
-  "revision": 1378803806,
+  "revision": 1380736175,
   "sections": [
    {
     "h": null,
@@ -109,7 +109,7 @@
     "h": "Behaviour",
     "level": 2,
     "paras": [
-     "The flight call is higher pitched than the larger sparrows so the smaller ones are louder and it breeds in thick scrubs then it builds a large and prominent nest that also has a unique thing about the nest,  thermoregulating properties for hot climates. also it has a partial short distance migrant; moves in fast while in a flock.[1]"
+     "Their flight call is higher pitched than that of larger species of sparrow. They breed in thick scrubs where they build large nests that have thermoregulating properties for their hot climate. They're partial short distance migrants that move in tight, fast moving flocks."
     ]
    }
   ]

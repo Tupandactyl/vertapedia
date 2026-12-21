@@ -1,10 +1,10 @@
 {
  "sci": "Falco mexicanus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 4644,
   "name": "Falco mexicanus",
-  "observations": 4987,
+  "observations": 5186,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Prairie_falcon",
   "common": "Prairie Falcon"
  },
@@ -42,6 +42,14 @@
    "date": "2020-08-09"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772100264/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Darío Cantú, some rights reserved (CC BY-NC)",
+   "obs": 419011553,
+   "place": "Galeana, N.L., México",
+   "date": "2026-12-05"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105947787/{size}.jpg",
    "license": "cc0",
    "attribution": "no rights reserved",
@@ -64,27 +72,19 @@
    "obs": 45691702,
    "place": "Yolo Bypass Wildlife Area, Yolo County, CA, USA",
    "date": "2020-02-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/171511635/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) pleistocene, some rights reserved (CC BY-NC)",
-   "obs": 102581246,
-   "place": "Fillmore, CA, US",
-   "date": "2021-12-05"
   }
  ],
  "wiki": {
   "title": "Prairie falcon",
   "url": "https://en.wikipedia.org/wiki/Prairie_falcon",
-  "revision": 1376499987,
+  "revision": 1381007699,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The prairie falcon (Falco mexicanus) is a medium-sized falcon found in Western North America. A separate species from the peregrine falcon, with which it shares some visual similarities, the prairie falcon is, essentially, an arid-climate divergence of earlier peregrine falcon lineage. It is thus able to thrive on a more meager, opportunistic diet compared to that of the peregrine, and is generally lighter in weight than a peregrine of similar wingspan.  Having evolved in harsher and desert environments, often with low prey density, the prairie falcon has developed into an aggressive and opportunistic hunter of a wide range of both mammalian and avian prey, as well as occasional reptiles. It will regularly take prey from the size of sparrows or finches to birds approximately its own weight, and occasionally much larger.",
-     "The prairie falcon is the only larger falcon species native strictly to North America (others are found throughout the Americas and beyond, such as the peregrine falcon with its cosmopolitan distribution). The prairie falcon is resident from Canada (mainly Alberta, British Columbia and Saskatchewan) through the Western United States (west of the Mississippi) and south into Northern Mexico.",
+     "The prairie falcon (Falco mexicanus) is a medium-sized falcon found in Western North America. A separate species from the peregrine falcon, with which it shares some visual similarities, the prairie falcon is an arid-climate divergence of earlier peregrine falcon lineage. It is thus able to thrive in dryland ecosystems and is generally lighter in weight than a peregrine of similar wingspan. Having evolved in harsher and desert environments, often with low prey density, the prairie falcon has developed into an aggressive and opportunistic hunter of a wide range of both mammalian and avian prey, as well as occasional reptiles. It will regularly take prey from the size of sparrows or finches to birds approximately its own weight, and occasionally much larger.",
+     "The prairie falcon is the only large falcon species native strictly to North America (others are found throughout the Americas and beyond, such as the peregrine falcon with its cosmopolitan distribution). The prairie falcon is resident from Canada (mainly Alberta, British Columbia and Saskatchewan) through the Western United States (west of the Mississippi) and south into Northern Mexico.",
      "Like many raptors and falconiformes, the prairie falcon is popular in falconry; with proper training and care, it is regarded as being equally as skilled as the more well-known peregrine, among others."
     ]
    },
@@ -103,15 +103,15 @@
     "level": 4,
     "paras": [
      "Male prairie falcons are usually 37 to 38 cm in length (~15 inches) and weigh 500 to 635g (1.1 to 1.4 lbs).  Females are about 45 cm in length (17.7 inches) and weigh 762 to 970g (1.7 to 2.1 lbs).  A large female can be nearly twice the size of a small male, with wingspan reaching to 1.1 meters (3.5 feet), and tends to hunt significantly larger prey.",
-     "Plumage is warm gray-brown (sometimes called \"sandy\") above and pale with more or less dark mottling below. The darkest part of the upper side is the primary wing feathers; the lightest is the rump and tail, particularly the outer tail feathers. The head has a \"moustache\" mark like a peregrine falcon's but narrower, and a white line over the eye. A conspicuous character is that the axillars (\"wingpits\") and underwing coverts are black, except along the leading edge of the wing. This creates an effect of \"struts\" from the body along each wing."
+     "Plumage is warm gray-brown (sometimes called \"sandy\") above and pale with dark mottling below. The head has a thin \"moustache\" mark, called a malar stripe, that is characteristic of falcons, and a white line over the eye. A conspicuous character is that the axillars (\"wingpits\") and underwing coverts are very dark brown, except along the leading edge of the wing. This creates an effect of \"struts\" from the body along each wing."
     ]
    },
    {
     "h": "Juveniles",
     "level": 4,
     "paras": [
-     "There are several ways to distinguish juvenile (first year) Prairie Falcons from adult (second year or older) Prairie Falcons.  Each of these methods vary between individuals and several appearance factors may need to be considered as a whole.   1. Vertical dark streaking especially on the upper breast tends to be more prevalent in adults. 2. Exposed portions of shoulder and back feathers tend to be more uniformly colored in juveniles and barred with light and dark horizontal stripes in adults. 3. Skin around eyes, above beak (cere) and on legs and talons tends to be more yellow and sometimes with tinges of orange or green in adults.  Skin tends to be gray in juveniles.",
-     "Factor one can be mistakenly observed because a Prairie Falcon's crop expands and distends upon feeding exposing the white under feathers of the upper breast so that a juvenile Prairie Falcon which just fed can appear from a distance to have a very bright white upper breast like an adult. Also, factor 3 varies so that sometimes a Prairie Falcon's feet begin to turn yellow while juvenile and some individuals have gray skin as adults. It's thought that these fluctuations are caused by diet and resulting hormonal fluctuations between individuals. Of the three factors, factor 2 is probably the most reliable. However, all three factors should be used in conjunction.",
+     "There are several ways to distinguish juvenile (first year) Prairie Falcons from adult (second year or older) Prairie Falcons. Each of these methods vary between individuals and several appearance factors may need to be considered as a whole. 1. Vertical dark streaking especially on the upper breast tends to be more prevalent in adults. 2. Exposed portions of shoulder and back feathers tend to be more uniformly colored in juveniles and barred with light and dark horizontal stripes in adults. 3. Skin around eyes, above beak (cere) and on legs and talons tends to be more yellow and sometimes with tinges of orange or green in adults.  Skin tends to be gray in juveniles.",
+     "Factor one can be mistakenly observed because a Prairie Falcon's crop expands and distends upon feeding exposing the white under feathers of the upper breast so that a juvenile Prairie Falcon which just fed can appear from a distance to have a very bright white upper breast like an adult. Also, factor 3 varies so that sometimes a Prairie Falcon's feet begin to turn yellow while juvenile and some individuals have gray skin as adults. It's thought that these fluctuations are caused by diet and resulting hormonal fluctuations between individuals.",
      "Interestingly, sometimes one can ascertain whether a Prairie Falcon is exactly in its second year. Some Prairie Falcon individuals molt into adult plumage back and wing feathers that have a more gray tinge than their brown juvenile feathers. First year molts tend to be usually incomplete particularly in the \"shoulder\" region. If the individual's back and wing feathers have a gray tinge and there are several feathers on the upper wings (shoulder) with a subtle but distinctly different brown tinge, then the bird is a second year bird because it didn't fully molt."
     ]
    },
@@ -119,7 +119,7 @@
     "h": "Call",
     "level": 3,
     "paras": [
-     "Calls, heard mostly near the nest, are described as repetitive kree kree kree…, kik kik kik…, and the like, similar to the peregrine's call but higher-pitched."
+     "Adult calls, heard mostly near the nest, are described as repetitive kree kree kree…, kik kik kik…, and the like, similar to the peregrine's call but higher-pitched."
     ]
    },
    {
@@ -179,7 +179,7 @@
     "h": "Diet",
     "level": 3,
     "paras": [
-     "The prairie falcon eats mostly small mammals (especially in summer) and small to medium-sized birds caught in flight, though as an opportunistic predator it will occasionally take larger birds. Though accounts of the prairie falcon taking prey as large as geese are verifiable (a prey that may be over 5 times heavier than a large female prairie falcon), it usually takes prey smaller than itself that it may safely subdue and which can be carried to the nest or to a safe perch to consume.  The majority of prey is 150g or less, a weight that even the smaller tiercel (male) can carry long distances back to the nest.  Most prey is thus 30% or less of the weight of the tiercel, which is a common prey size fraction across numerous species of falcons where the males do the majority of the hunting during the nesting season.  However, over shorter distances wildlife biologists have documented prairie falcons carrying up to about 60–70% of their body weight. Common mammalian prey for prairie falcons includes squirrels, ground squirrels, prairie dogs, chipmunks, gophers, and rabbits of various species.  Reptiles are also sometimes taken.  Bird prey commonly includes sparrows, starlings, grackles, doves, quail, meadow larks, pigeons, coots, teal, and mallards—virtually any bird of up to approximately the falcon's own size and occasionally significantly larger.  However, the need to feed their young focuses them on prey they can carry during nesting season, and the reproductive success of the prairie falcon depends upon such smaller prey being available."
+     "The prairie falcon eats mostly small mammals (especially in summer) and small to medium-sized birds caught in flight, though as an opportunistic predator it will occasionally take larger birds. Though accounts of the prairie falcon taking prey as large as geese are verifiable (a prey that may be over 5 times heavier than a large female prairie falcon), it usually takes prey smaller than itself that it may safely subdue and which can be carried to the nest or to a safe perch to consume.  The majority of prey is 150g or less, a weight that even the smaller tiercel (male) can carry long distances back to the nest.  Most prey is thus 30% or less of the weight of the tiercel, which is a common prey size fraction across numerous species of falcons where the males do the majority of the hunting during the nesting season.  However, over shorter distances wildlife biologists have documented prairie falcons carrying up to about 60–70% of their body weight. Common mammalian prey for prairie falcons includes ground squirrels, prairie dogs, voles, chipmunks, gophers, and rabbits of various species.  Bird prey commonly includes horned larks, meadow larks, sparrows, starlings, grackles, doves, quail, pigeons, coots, teal, and mallards—virtually any bird of up to approximately the falcon's own size and occasionally significantly larger.  Reptiles are also sometimes taken. However, the need to feed their young focuses them on prey they can carry during nesting season, and the reproductive success of the prairie falcon depends upon such smaller prey being available."
     ]
    },
    {
@@ -193,7 +193,7 @@
     "h": "Territory",
     "level": 3,
     "paras": [
-     "Territories of mated pairs in nesting season range from under 200 to over 400 square kilometers.  Smaller territories where prey does not have to be carried as far enhances reproductive success."
+     "Territories of mated pairs in nesting season range from under 30 square kilometers to over 400 square kilometers.  Smaller territories where prey does not have to be carried as far may enhance reproductive success."
     ]
    },
    {
@@ -205,21 +205,21 @@
     "h": "Nest",
     "level": 4,
     "paras": [
-     "This species nests on cliff ledges, so breeding adults are local during the breeding season."
+     "Prairie Falcons nests on cliff ledges. Their nests are alternatively called scrapes or Eyries. They do not build their own nests, but instead take over an unoccupied nest built by red-tailed hawks, golden eagles, ferruginous hawks, or ravens or nest in alcoves directly on the rock face."
     ]
    },
    {
     "h": "Eggs",
     "level": 4,
     "paras": [
-     "The clutch averages four eggs, which are subelliptical and pinkish with brown, reddish-brown, and purplish dots.  As part of their adaptation to hotter and lower humidity desert climates, the eggs of the prairie falcon are less porous and retain water better than those of their peregrine falcon cousins, leading to a higher hatching rate under these conditions."
+     "The clutch averages five eggs, which are subelliptical and pinkish with brown, reddish-brown, and purplish dots.  As part of their adaptation to hotter and lower humidity desert climates, the eggs of the prairie falcon are less porous and retain water better than those of their peregrine falcon cousins, leading to a higher hatching rate under these conditions."
     ]
    },
    {
     "h": "Incubation",
     "level": 4,
     "paras": [
-     "The incubation period is 31 days, beginning with the 2nd to last or last egg laid. Incubation becomes more intense after later eggs are laid, somewhat evening out hatching times."
+     "The incubation period is 29-39 days, beginning with the 2nd to last or last egg laid. Females do the bulk of the incubation but males assist with incubation up to ~30% of the time."
     ]
    },
    {
@@ -247,7 +247,7 @@
     "h": "Population size",
     "level": 3,
     "paras": [
-     "As of 2006, the population of prairie falcons was estimated to be stable or increasing at over 5,000 pairs, with perhaps 200 pairs breeding at the Snake River Birds of Prey National Conservation Area in Idaho. By contrast, in the years before DDT contamination extirpated the eastern U.S. peregrine falcon population in the 1950s and 1960s, the number of eastern peregrines in the United States had already dropped to about 350 pairs.  It is thought the prairie falcon mostly avoided the population loss suffered by the peregrine from DDT induced egg shell thinning due to its more remote environment partly insulating it from pesticide contamination. The loss of peregrine population allowed the expansion of prairie falcon range to cliff nesting sites in areas formerly occupied by peregrines moderately outside historic prairie falcon territory.  The successful reintroduction of peregrines to eastern and central United States brought peregrine and prairie falcons back into competition in these areas. The reintroduction program led by the Peregrine Fund bred and released more than 4,000 peregrine falcons from 1974 to 1997. The program necessarily made use of available captive bred peregrine stock with a strong genetic influence from larger bodied peregrine subspecies.  The created strain of mixed subspecies peregrine tends to be heavier and stronger than the prairie falcon, and where they conflict over nesting sites they often displace prairie falcons. However, these reintroduced peregrines are little threat to prairie falcon populations within their natural range, as the prairie falcon with its greater heat tolerance, lower daily food requirement, and wider prey base has the survival advantage in the harsh high desert environment in which it has evolved to prosper."
+     "As of 2006, the population of prairie falcons was estimated to be stable or increasing, with perhaps 200 pairs breeding at the Snake River Birds of Prey National Conservation Area in Idaho.  It is thought the prairie falcon mostly avoided the population loss suffered by the peregrine from DDT induced egg shell thinning due to its more remote environment partly insulating it from pesticide contamination. The loss of peregrine population allowed the expansion of prairie falcon range to cliff nesting sites in areas formerly occupied by peregrines moderately outside historic prairie falcon territory.  The successful reintroduction of peregrines to eastern and central United States brought peregrine and prairie falcons back into competition in these areas. The reintroduction program led by the Peregrine Fund bred and released more than 4,000 peregrine falcons from 1974 to 1997. The program necessarily made use of available captive bred peregrine stock with a strong genetic influence from larger bodied peregrine subspecies.  The created strain of mixed subspecies peregrine tends to be heavier and stronger than the prairie falcon, and where they conflict over nesting sites they often displace prairie falcons. However, these reintroduced peregrines are little threat to prairie falcon populations within their natural range, as the prairie falcon with its greater heat tolerance, lower daily food requirement, and wider prey base has the survival advantage in the harsh high desert environment in which it has evolved to prosper."
     ]
    },
    {
@@ -271,7 +271,7 @@
     "h": "Mortality and causes",
     "level": 2,
     "paras": [
-     "A major contributor to mortality has been the Great horned owl (Bubo virginianus) but to a lesser extent, it has been observed that infestations of Haematosiphon inodorus and in some cases Oeciacus vicarius may be a cause of fledgling morbidity."
+     "A major contributor to mortality has been mammals like foxes and coyotes, as well as other large raptors like the Golden Eagle and Great horned owl (Bubo virginianus) but to a lesser extent, it has been observed that infestations of Haematosiphon inodorus and in some cases Oeciacus vicarius may be a cause of fledgling morbidity."
     ]
    }
   ]

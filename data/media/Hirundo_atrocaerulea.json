@@ -1,10 +1,10 @@
 {
  "sci": "Hirundo atrocaerulea",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 11897,
   "name": "Hirundo atrocaerulea",
-  "observations": 63,
+  "observations": 72,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Blue_swallow",
   "common": "Blue Swallow"
  },
@@ -18,12 +18,28 @@
    "date": "2022-10-19"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/747950115/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) simonescrase, some rights reserved (CC BY-NC)",
+   "obs": 407048215,
+   "place": "Nyanga, ZW-MA, ZW",
+   "date": "2026-10-09"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240612705/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Marc Henrion, some rights reserved (CC BY-NC)",
    "obs": 140556153,
    "place": "Malawi",
    "date": "2022-10-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28420075/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nettie, some rights reserved (CC BY-NC)",
+   "obs": 18574114,
+   "place": "highover kzn",
+   "date": "2018-11-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351342095/{size}.jpeg",
@@ -34,10 +50,10 @@
    "date": "2023-11-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28420075/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28420071/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Nettie, some rights reserved (CC BY-NC)",
-   "obs": 18574114,
+   "obs": 18574113,
    "place": "highover kzn",
    "date": "2018-11-23"
   },
@@ -50,34 +66,18 @@
    "date": "2024-12-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28420071/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nettie, some rights reserved (CC BY-NC)",
-   "obs": 18574113,
-   "place": "highover kzn",
-   "date": "2018-11-23"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/315325420/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) moxcalvitiumtorgos, some rights reserved (CC BY-NC)",
    "obs": 180972583,
    "place": "Roselands, top of Hella Hella",
    "date": "2021-02-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166115449/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC)",
-   "obs": 99624484,
-   "place": "Indlovu DC, South Africa",
-   "date": "2020-11-22"
   }
  ],
  "wiki": {
   "title": "Blue swallow",
   "url": "https://en.wikipedia.org/wiki/Blue_swallow",
-  "revision": 1346266783,
+  "revision": 1380728832,
   "sections": [
    {
     "h": null,

@@ -1,14 +1,38 @@
 {
  "sci": "Tmetothylacus tenellus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 14130,
   "name": "Tmetothylacus tenellus",
-  "observations": 149,
+  "observations": 158,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Golden_pipit",
   "common": "Golden Pipit"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/740130043/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) alanvannorman, some rights reserved (CC BY-NC)",
+   "obs": 403130550,
+   "place": "Tsavo East National Park, Kenya",
+   "date": "2023-12-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607091054/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jed Bird, some rights reserved (CC BY-NC)",
+   "obs": 334316311,
+   "place": "Pongola Nature Reserve, South Africa",
+   "date": "2014-11-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/721970435/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Carlo, some rights reserved (CC BY-NC)",
+   "obs": 393859897,
+   "place": "Tsavo N. Park, Kenya",
+   "date": "2026-07-30"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/48875046/{size}.jpg",
    "license": "cc-by-nc",
@@ -34,22 +58,6 @@
    "date": "2019-01-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/353291889/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Duncan McKenzie, some rights reserved (CC BY-NC)",
-   "obs": 200261342,
-   "place": "Zululand District Municipality, South Africa",
-   "date": "2010-12-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/453085870/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Carlo, some rights reserved (CC BY-NC)",
-   "obs": 253078283,
-   "place": "Same, Tanzanie",
-   "date": "2014-01-09"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/445201387/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) sarah_hodgkiss, some rights reserved (CC BY-NC)",
@@ -58,26 +66,18 @@
    "date": "2024-09-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605879928/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/453085870/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) craigscribbles, some rights reserved (CC BY-NC)",
-   "obs": 333722398,
-   "place": "Tsavo N. Park, Kenya",
-   "date": "2026-01-05"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/43907891/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) lrussoutk, some rights reserved (CC BY-NC)",
-   "obs": 28177874,
-   "place": "Tsavo, Kenya",
-   "date": "2017-02-01"
+   "attribution": "(c) Carlo, some rights reserved (CC BY-NC)",
+   "obs": 253078283,
+   "place": "Same, Tanzanie",
+   "date": "2014-01-09"
   }
  ],
  "wiki": {
   "title": "Golden pipit",
   "url": "https://en.wikipedia.org/wiki/Golden_pipit",
-  "revision": 1314033444,
+  "revision": 1379257833,
   "sections": [
    {
     "h": null,

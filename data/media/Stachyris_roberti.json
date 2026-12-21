@@ -1,10 +1,10 @@
 {
  "sci": "Stachyris roberti",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 558539,
   "name": "Stachyris roberti",
-  "observations": 27,
+  "observations": 30,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Cachar_wedge-billed_babbler",
   "common": "Cachar Wedge-billed Babbler"
  },
@@ -42,6 +42,14 @@
    "date": "2013-04-17"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/774092627/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) peter maaskant, some rights reserved (CC BY-NC)",
+   "obs": 419980030,
+   "place": "Lower Dibang Valley, IN-AR, IN",
+   "date": "2026-11-20"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/297283875/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Avinash Bhagat, some rights reserved (CC BY-NC)",
@@ -64,27 +72,19 @@
    "obs": 264427252,
    "place": "Lower Dibang Valley, IN-AR, IN",
    "date": "2025-02-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617459296/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) jianguo Liu, some rights reserved (CC BY-NC)",
-   "obs": 339423587,
-   "place": "Baoshan, CN-YN, CN",
-   "date": "2026-02-20"
   }
  ],
  "wiki": {
   "title": "Cachar wedge-billed babbler",
   "url": "https://en.wikipedia.org/wiki/Cachar_wedge-billed_babbler",
-  "revision": 1355311036,
+  "revision": 1388720500,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The Cachar wedge-billed babbler or chevron-breasted babbler (Stachyris roberti) is a species of bird in the Old World babbler family (Timaliidae).  It is named for the Cachar Hills in southern Assam.",
-     "It is found from Northeast India, in Assam, Arunachal Pradesh and nearby areas. Its natural habitats are subtropical or tropical moist lowland forests and subtropical or tropical moist montane forests. It is becoming rare due to habitat loss."
+     "The Cachar wedge-billed babbler or chevron-breasted babbler (Stachyris roberti) is a species of bird in the Old World babbler family (Timaliidae).  It is named after the Cachar Hills in southern Assam.",
+     "It is found from Northeast India, in Assam, Arunachal Pradesh and nearby areas. Its natural habitats are subtropical or tropical moist lowland forests and subtropical or tropical moist montane forests. It is becoming rare due to habitat loss. It was formerly considered a subspecies of the Sikkim wedge-billed babbler."
     ]
    }
   ]

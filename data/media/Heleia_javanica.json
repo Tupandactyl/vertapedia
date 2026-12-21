@@ -1,10 +1,10 @@
 {
  "sci": "Heleia javanica",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 1289459,
   "name": "Heleia javanica",
-  "observations": 172,
+  "observations": 180,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Mees's_white-eye",
   "common": "Javan Heleia"
  },
@@ -18,20 +18,20 @@
    "date": "2026-06-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248446158/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Fadzrun, some rights reserved (CC BY-NC)",
-   "obs": 144718165,
-   "place": "Banyuwangi Regency, East Java, Indonesia",
-   "date": "2022-11-30"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/596638462/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Adzkafillah Nuruzzaman, some rights reserved (CC BY-NC)",
    "obs": 329175870,
    "place": "Curah Macan, Kalianyar, Kec. Ijen, Kabupaten Bondowoso, Jawa Timur, Indonesia",
    "date": "2025-12-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248446158/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Fadzrun, some rights reserved (CC BY-NC)",
+   "obs": 144718165,
+   "place": "Banyuwangi Regency, East Java, Indonesia",
+   "date": "2022-11-30"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613435275/{size}.jpg",
@@ -42,20 +42,12 @@
    "date": "2026-01-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338995866/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248446850/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Gideon Lam, some rights reserved (CC BY-NC)",
-   "obs": 193024546,
-   "place": "7G6J+FV3, Sumber Brantas, Bumiaji, Batu City, East Java, Indonesia",
-   "date": "2023-12-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/545338718/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) loganw, some rights reserved (CC BY-NC)",
-   "obs": 302486192,
-   "place": "Bangli Regency, Bali, Indonesia",
-   "date": "2025-07-07"
+   "attribution": "(c) Fadzrun, some rights reserved (CC BY-NC)",
+   "obs": 144719619,
+   "place": "Banyuwangi Regency, East Java, Indonesia",
+   "date": "2022-11-30"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/591369243/{size}.jpg",
@@ -64,6 +56,14 @@
    "obs": 326528756,
    "place": "Gianyar Regency, Bali, Indonesia",
    "date": "2025-07-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338995866/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gideon Lam, some rights reserved (CC BY-NC)",
+   "obs": 193024546,
+   "place": "7G6J+FV3, Sumber Brantas, Bumiaji, Batu City, East Java, Indonesia",
+   "date": "2023-12-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/10618264/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Javan heleia",
   "url": "https://en.wikipedia.org/wiki/Javan_heleia",
-  "revision": 1315096713,
+  "revision": 1379852277,
   "sections": [
    {
     "h": null,

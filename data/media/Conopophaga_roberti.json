@@ -1,10 +1,10 @@
 {
  "sci": "Conopophaga roberti",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 7818,
   "name": "Conopophaga roberti",
-  "observations": 33,
+  "observations": 37,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Hooded_gnateater",
   "common": "Hooded Gnateater"
  },
@@ -16,6 +16,14 @@
    "obs": 328954305,
    "place": "Caxias, MA, Brasil",
    "date": "2025-11-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/763771844/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) avocat, some rights reserved (CC BY)",
+   "obs": 414845429,
+   "place": "Meruoca - Ceará, Brazil",
+   "date": "2026-10-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245446471/{size}.jpg",
@@ -64,20 +72,12 @@
    "obs": 341040278,
    "place": "Serra da Meruoca, area de protecao ambiental, Meruoca, CE, 62130-000, Brazil",
    "date": "2026-02-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/633364678/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) John Sterling, some rights reserved (CC BY-NC)",
-   "obs": 347376801,
-   "place": "Caxias, MA, BR",
-   "date": "2026-04-03"
   }
  ],
  "wiki": {
   "title": "Hooded gnateater",
   "url": "https://en.wikipedia.org/wiki/Hooded_gnateater",
-  "revision": 1270038096,
+  "revision": 1382237375,
   "sections": [
    {
     "h": null,
@@ -130,7 +130,7 @@
     "h": "Vocalization",
     "level": 3,
     "paras": [
-     "The hooded gnateater's song is \"a rapid, slightly musical ascending series of notes\" [1]. Its call is \"a piercing tchief! or a hard tcheek! [2]."
+     "The hooded gnateater's song is \"a rapid, slightly musical ascending series of notes\". Its call is \"a piercing tchief! or a hard tcheek!."
     ]
    },
    {

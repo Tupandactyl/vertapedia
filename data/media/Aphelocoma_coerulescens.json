@@ -1,10 +1,10 @@
 {
  "sci": "Aphelocoma coerulescens",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 7829,
   "name": "Aphelocoma coerulescens",
-  "observations": 5122,
+  "observations": 5408,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Florida_scrub_jay",
   "common": "Florida Scrub-Jay"
  },
@@ -42,6 +42,14 @@
    "date": "2020-01-04"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/756195818/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gavin Adams, some rights reserved (CC BY-NC)",
+   "obs": 411092926,
+   "place": "Canaveral National Seashore, Cape Canaveral, FL, US",
+   "date": "2026-10-26"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/113894249/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Michael Weisensee, some rights reserved (CC BY-NC)",
@@ -64,20 +72,12 @@
    "obs": 321265852,
    "place": "Myakka City, FL 34251, USA",
    "date": "2012-04-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179492747/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Araks Ohanyan, some rights reserved (CC BY-NC)",
-   "obs": 106799236,
-   "place": "Florida, US",
-   "date": "2022-02-11"
   }
  ],
  "wiki": {
   "title": "Florida scrub jay",
   "url": "https://en.wikipedia.org/wiki/Florida_scrub_jay",
-  "revision": 1364850051,
+  "revision": 1390983957,
   "sections": [
    {
     "h": null,
@@ -129,7 +129,7 @@
     "h": "Dangers of human feeding",
     "level": 3,
     "paras": [
-     "An inquisitive and intelligent species, the most striking attribute of the Florida scrub jay's behavior is its remarkable tameness. As such, scrub jays willingly take food from human hands.",
+     "Highly intelligent, Florida Scrub Jays are prone to imprinting and habituation, appearing remarkably tame. This behavior leads them to be less afraid of humans, making them more likely to take food from people's hands.",
      "Unfortunately, this tameness is dangerous to the well-being of the species. Florida scrub jays that are fed by humans will reproduce earlier in the year than those that are not.  However, fledgling scrub jays feed primarily on caterpillars present in the late spring and summer; if they hatch too early in the year when the caterpillars are not available, this can lead to their malnutrition or starvation.",
      "Another potential danger of feeding Florida scrub jays occurs when people feed them near a road, as one major cause of death for scrub jays in urban areas is collision with vehicles.",
      "Since humans build subdivisions, railroads, and highways on the highest and driest ground, where Florida scrub jays like to live, this removal of habitats, along with the introduction of pets, especially cats not on a leash, has devastated scrub jay populations. In the last 100 years, 90% of the bird's population has been lost."

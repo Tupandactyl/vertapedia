@@ -1,22 +1,14 @@
 {
  "sci": "Pteruthius flaviscapis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 567142,
   "name": "Pteruthius flaviscapis",
-  "observations": 127,
+  "observations": 131,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Pied_shrike-babbler",
   "common": "Pied Shrike-Babbler"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/389794407/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Allika Firhandini, some rights reserved (CC BY-NC)",
-   "obs": 220176183,
-   "place": "Jawa Timur, ID",
-   "date": "2019-03-01"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101057715/{size}.jpeg",
    "license": "cc-by-nc",
@@ -26,20 +18,20 @@
    "date": "2020-10-17"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/389794407/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Allika Firhandini, some rights reserved (CC BY-NC)",
+   "obs": 220176183,
+   "place": "Jawa Timur, ID",
+   "date": "2019-03-01"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109953009/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Manuel Ruedi, some rights reserved (CC BY-NC)",
    "obs": 67970645,
    "place": "Jawa Timur, ID",
    "date": "2010-07-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/158326346/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Benoît Segerer, some rights reserved (CC BY-NC)",
-   "obs": 95373777,
-   "place": "Jawa Barat, ID",
-   "date": "2013-02-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/308161470/{size}.jpeg",
@@ -56,6 +48,14 @@
    "obs": 179921675,
    "place": "Jawa Barat, ID",
    "date": "2023-06-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/158326346/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Benoît Segerer, some rights reserved (CC BY-NC)",
+   "obs": 95373777,
+   "place": "Jawa Barat, ID",
+   "date": "2013-02-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/577682578/{size}.jpg",
@@ -77,14 +77,15 @@
  "wiki": {
   "title": "Pied shrike-babbler",
   "url": "https://en.wikipedia.org/wiki/Pied_shrike-babbler",
-  "revision": 1354935445,
+  "revision": 1385827543,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The pied shrike-babbler (Pteruthius flaviscapis) is a bird species traditionally considered an aberrant Old World babbler and placed in the family Timaliidae. But as it seems, it belongs to an Asian offshoot of the American vireos and may well belong in the Vireonidae. Indeed, since long it was noted that their habits resemble those of vireos, but this was believed to be the result of convergent evolution.",
-     "It is endemic to Java. It was formerly considered a subspecies of the white-browed shrike-babbler."
+     "The pied shrike-babbler (Pteruthius flaviscapis) is a bird species traditionally considered an aberrant Old World babbler and placed in the family Timaliidae. But as it seems, it belongs to an Asian offshoot of the American vireos and may well belong in the Vireonidae. Indeed, since long it was noted that their habits resemble those of vireos, but this was believed to be the result of convergent evolution. It was formerly considered a subspecies of the white-browed shrike-babbler.",
+     "It is native to western and eastern Javan montane rain forests.",
+     "Females are paler, with yellow-olive wings and a finer eyebrow."
     ]
    }
   ]

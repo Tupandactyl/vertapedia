@@ -1,22 +1,14 @@
 {
  "sci": "Ficedula dumetoria",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 204511,
   "name": "Ficedula dumetoria",
-  "observations": 165,
+  "observations": 189,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Rufous-chested_flycatcher",
   "common": "Rufous-chested Flycatcher"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/215483268/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Wich’yanan (Jay) Limparungpatthanakij, some rights reserved (CC BY-NC)",
-   "obs": 126965078,
-   "place": null,
-   "date": "2022-07-15"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/546404965/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,12 +18,20 @@
    "date": "2025-07-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/16317506/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/699599755/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) John Sullivan, some rights reserved (CC BY-NC)",
-   "obs": 11442326,
-   "place": "Lahad Datu, Sabah, Malaysia",
-   "date": "2018-03-08"
+   "attribution": "(c) leekelai, some rights reserved (CC BY-NC)",
+   "obs": 382298515,
+   "place": "Sabah, MY",
+   "date": "2026-06-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/215483268/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Wich’yanan (Jay) Limparungpatthanakij, some rights reserved (CC BY-NC)",
+   "obs": 126965078,
+   "place": null,
+   "date": "2022-07-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/481016221/{size}.jpg",
@@ -42,22 +42,6 @@
    "date": "2025-02-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/547324143/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Ian Dugdale, some rights reserved (CC BY)",
-   "obs": 303653720,
-   "place": null,
-   "date": "2014-05-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/65102858/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) M. A. Naturalist, some rights reserved (CC BY-NC)",
-   "obs": 41062413,
-   "place": "Mahakam Ulu Regency, East Kalimantan, Indonesia",
-   "date": "2012-10-07"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/220139862/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Albert Kang, some rights reserved (CC BY-NC)",
@@ -66,18 +50,34 @@
    "date": "2022-02-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/699599755/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/547324143/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Ian Dugdale, some rights reserved (CC BY)",
+   "obs": 303653720,
+   "place": null,
+   "date": "2014-05-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/16317506/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) leekelai, some rights reserved (CC BY-NC)",
-   "obs": 382298515,
-   "place": "Sabah, MY",
-   "date": "2026-06-04"
+   "attribution": "(c) John Sullivan, some rights reserved (CC BY-NC)",
+   "obs": 11442326,
+   "place": "Lahad Datu, Sabah, Malaysia",
+   "date": "2018-03-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/65102858/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) M. A. Naturalist, some rights reserved (CC BY-NC)",
+   "obs": 41062413,
+   "place": "Kutai Barat, ID-KI, ID",
+   "date": "2012-10-07"
   }
  ],
  "wiki": {
   "title": "Rufous-chested flycatcher",
   "url": "https://en.wikipedia.org/wiki/Rufous-chested_flycatcher",
-  "revision": 1344509927,
+  "revision": 1385814495,
   "sections": [
    {
     "h": null,

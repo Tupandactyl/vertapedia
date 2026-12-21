@@ -1,10 +1,10 @@
 {
  "sci": "Urocynchramus pylzowi",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 10661,
   "name": "Urocynchramus pylzowi",
-  "observations": 67,
+  "observations": 68,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Przevalski's_finch",
   "common": "Przevalski's Pinktail"
  },
@@ -34,20 +34,20 @@
    "date": "2024-04-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/141127042/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC)",
-   "obs": 85741201,
-   "place": "Zoige, Ngawa Tibetan and Qiang Autonomous Prefecture, Sichuan, China",
-   "date": "2019-04-24"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/722531301/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) beilan, some rights reserved (CC BY-NC)",
    "obs": 394142504,
    "place": "中国四川省阿坝藏族羌族自治州若尔盖县唐克乡 邮政编码: 624503",
    "date": "2026-08-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/141127042/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC)",
+   "obs": 85741201,
+   "place": "Zoige, Ngawa Tibetan and Qiang Autonomous Prefecture, Sichuan, China",
+   "date": "2019-04-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/625954190/{size}.jpg",
@@ -64,12 +64,20 @@
    "obs": 384184986,
    "place": "中国青海省玉树藏族自治州玉树市",
    "date": "2026-07-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/126912002/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Phil Benstead, some rights reserved (CC BY-NC)",
+   "obs": 77593636,
+   "place": "Huashixiazhen, Madoi County, Golog Tibetan Autonomous Prefecture, Qinghai, China",
+   "date": "2018-10-08"
   }
  ],
  "wiki": {
   "title": "Przevalski's finch",
   "url": "https://en.wikipedia.org/wiki/Przevalski%27s_finch",
-  "revision": 1355304474,
+  "revision": 1385471411,
   "sections": [
    {
     "h": null,

@@ -1,14 +1,30 @@
 {
  "sci": "Cinnyris jugularis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 145194,
   "name": "Cinnyris jugularis",
-  "observations": 1343,
+  "observations": 1463,
   "wikipedia_url": null,
   "common": "Garden Sunbird"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/735137131/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Emil Robles (Aswang), some rights reserved (CC BY-NC)",
+   "obs": 399785143,
+   "place": "U.P. Campus, Quezon City, Metro Manila, Philippines",
+   "date": "2026-09-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/709338609/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) ca_photo_hobbyist, some rights reserved (CC BY-NC-SA)",
+   "obs": 387377008,
+   "place": "Tawala, Panglao, Bohol, Philippines",
+   "date": "2026-07-17"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249437049/{size}.jpg",
    "license": "cc-by",
@@ -34,6 +50,14 @@
    "date": "2016-06-07"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/732905315/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) hagiri, some rights reserved (CC BY-NC)",
+   "obs": 399465064,
+   "place": "宿务岛, 莫阿尔博阿尔, Central Visayas, PH",
+   "date": "2026-09-12"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/460893266/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Sapungan, some rights reserved (CC BY-NC)",
@@ -48,36 +72,12 @@
    "obs": 258101108,
    "place": "Happy Hollow, Baguio, Benguet, Philippines",
    "date": "2025-01-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/232774160/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) mayjoy, some rights reserved (CC BY-NC)",
-   "obs": 136393584,
-   "place": "Mayamot, Antipolo, Rizal, Philippines",
-   "date": "2022-09-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/263489384/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Wilhelm Joshua Tan, some rights reserved (CC BY-NC)",
-   "obs": 152621238,
-   "place": "Mandaluyong, Metro Manila, Philippines",
-   "date": "2022-12-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/627849858/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) jet, some rights reserved (CC BY-NC)",
-   "obs": 344574773,
-   "place": "Talisay, San Isidro, Davao Oriental, Philippines",
-   "date": "2026-03-22"
   }
  ],
  "wiki": {
   "title": "Garden sunbird",
   "url": "https://en.wikipedia.org/wiki/Garden_sunbird",
-  "revision": 1313845121,
+  "revision": 1390254028,
   "sections": [
    {
     "h": null,
@@ -91,7 +91,7 @@
     "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "In 1760 the French zoologist Mathurin Jacques Brisson included a description of the garden sunbird in his Ornithologie based on a specimen collected in the Philippines. He used the French name Le petit grimpereau des Philippines and the Latin Certhia Philippensis Minor. Although Brisson coined Latin names, these do not conform to the binomial system and are not recognised by the International Commission on Zoological Nomenclature. When in 1766 the Swedish naturalist Carl Linnaeus updated his Systema Naturae for the twelfth edition, he added 240 species that had been previously described by Brisson. One of these was the garden sunbird. Linnaeus included a brief description, coined the binomial name Certhia jugularis and cited Brisson's work. The specific name jugularis is Medieval Latin for 'of the throat'. The garden sunbird is now one of 64 species placed in the genus Cinnyris that was introduced by the French naturalist Georges Cuvier in 1816.",
+     "In 1760 the French zoologist Mathurin Jacques Brisson included a description of the garden sunbird in his Ornithologie based on a specimen collected in the Philippines. He used the French name Le petit grimpereau des Philippines and the Latin Certhia Philippensis Minor. Although Brisson coined Latin names, these do not conform to the binomial system and are not recognised by the International Commission on Zoological Nomenclature. When in 1766 the Swedish naturalist Carl Linnaeus updated his Systema Naturae for the twelfth edition, he added 240 species that had been previously described by Brisson. One of these was the garden sunbird. Linnaeus included a brief description, coined the binomial name Certhia jugularis and cited Brisson's work. The specific name jugularis is Medieval Latin for 'of the throat'. The garden sunbird is now one of 62 species placed in the genus Cinnyris that was introduced by the French naturalist Georges Cuvier in 1816.",
      "The garden sunbird (under the name olive-backed sunbird) formerly included 21 subspecies and had a range that extended from Southeast Asia to Australia. Based on the difference in the male plumage and a genetic study comparing mitochondrial DNA sequences of some of the subspecies, the olive-backed sunbird was split into eight species. The seven new species are: ornate sunbird (Cinnyris ornatus), Palawan sunbird (Cinnyris aurora), Sahul sunbird (Cinnyris frenatus), Tukangbesi sunbird (Cinnyris infrenatus), Flores Sea sunbird (Cinnyris teysmanni), South Moluccan sunbird (Cinnyris clementiae) and Mamberamo sunbird (Cinnyris idenburgi).",
      "Three subspecies are now recognised:",
      "C. j. obscurior Ogilvie-Grant, 1894 – north Luzon and Babuyan Islands in northern Philippines",

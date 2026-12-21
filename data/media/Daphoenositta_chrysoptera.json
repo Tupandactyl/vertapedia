@@ -1,10 +1,10 @@
 {
  "sci": "Daphoenositta chrysoptera",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 979682,
   "name": "Daphoenositta chrysoptera",
-  "observations": 2077,
+  "observations": 2180,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Varied_sittella",
   "common": "Varied Sittella"
  },
@@ -34,14 +34,6 @@
    "date": "2024-05-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/227291903/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) anthonypaul, some rights reserved (CC BY-NC)",
-   "obs": 133437811,
-   "place": "Para Wirra Conservation Park SA 5114, Australia",
-   "date": "2022-09-03"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237830228/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) zebsphotography, some rights reserved (CC BY-NC)",
@@ -50,12 +42,12 @@
    "date": "2022-04-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/392267598/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 221499388,
-   "place": "Sheffield Rd, The Basin, VIC, AU",
-   "date": "2024-06-09"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/227291903/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) anthonypaul, some rights reserved (CC BY-NC)",
+   "obs": 133437811,
+   "place": "Para Wirra Conservation Park SA 5114, Australia",
+   "date": "2022-09-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351136601/{size}.jpg",
@@ -72,12 +64,20 @@
    "obs": 326882565,
    "place": "Glen Alice NSW 2849, Australia",
    "date": "2025-05-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/300250422/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) george_seagull, some rights reserved (CC BY-NC)",
+   "obs": 172923947,
+   "place": "Macedon VIC 3440, Australia",
+   "date": "2023-07-11"
   }
  ],
  "wiki": {
   "title": "Varied sittella",
   "url": "https://en.wikipedia.org/wiki/Varied_sittella",
-  "revision": 1371444163,
+  "revision": 1389244766,
   "sections": [
    {
     "h": null,
@@ -96,22 +96,42 @@
      "D. c. striata (Gould, 1869) - northeast Australia (streaked sittella)",
      "D. c. leucocephala (Gould, 1838) - east Australia (white-headed sittella)",
      "D. c. chrysoptera (Latham, 1801) - southeast Australia (orange-winged sittella)",
-     "D. c. pileata (Gould, 1838) - southwest, west-central, central and south Australia (black-capped sittella)"
+     "D. c. pileata (Gould, 1838) - southwest, west-central, central and south Australia (black-capped sittella)",
+     "A form identified as albata, from near Bowen, Queensland, was collected in the late 19th century and has sometimes been described as a \"lost\" subspecies. It has not been recorded since and is not recognised as a distinct subspecies; Ford (1980) considered it an intergrade between leucocephala and striata. Birds of this form were characterised as having a creamy white head and white wing patches."
     ]
    },
    {
     "h": "Description",
     "level": 2,
     "paras": [
-     "Its crown and head can be white, grey or black, and its body is either whitish or grey often streaked with black and grey. Its wings are black, with a broad bar in either white or cinnamon. The iris is dark orange, and the eye-ring, legs and feet are orange-yellow. The beak is orange with a black tip that can extend as far as the base. Colouration completely depends on the subspecies, and certain subspecies are known to hybridize. In the future, some subspecies may become species in their own right."
+     "Its crown and head can be white, grey or black, and its body is either whitish or grey often streaked with black and grey. Its wings are black, with a broad bar in either white or cinnamon. The iris is dark orange, and the eye-ring, legs and feet are orange-yellow. It has an orange, slightly upturned beak with a black tip that can extend as far as the base. Colouration completely depends on the subspecies, and certain subspecies are known to hybridize. In the future, some subspecies may become species in their own right.",
+     "The degree of sexual dimorphism is variable across the subspecies: the sexes of the nominate subspecies and leucocephala resemble each other; in the other three, the black of the male's head is restricted to the crown, while in the female it extends to at least the cheeks; in striata it extends to the whole head and throat."
     ]
    },
    {
     "h": "Behaviour",
     "level": 2,
+    "paras": []
+   },
+   {
+    "h": "Feeding",
+    "level": 3,
     "paras": [
-     "Flocks of the birds forage in trees of all heights, often descending erratically down the trunks in a rather nuthatch-like fashion. Their diet consists of spiders and insects, usually prised from beneath the bark.",
-     "Calls are a thin, high-pitched chwit becoming the louder, metallic tchweit-tchweit-tchweit of many birds combining in a constant call-and-response as they move towards another tree.",
+     "Flocks of the birds forage in trees of all heights, often descending erratically down the trunks in a rather nuthatch-like fashion. Their diet consists of spiders and insects, most commonly caterpillars.",
+     "When foraging, varied sittellas pry off loose bark to reach insects, wedging the bill under the bark and pushing it forward and upward, using the tip as a pivot. They have been observed to first bash caterpillars against the branch while holding them in their beak, and then use their feet to pin their prey down before eating it. Noske (1985) notes that, in doing so, varied sittellas use their left foot significantly more often than right, suggesting left-footedness—a preference most commonly observed in parrots, but not in other birds whose footedness had been studied."
+    ]
+   },
+   {
+    "h": "Vocalisation",
+    "level": 3,
+    "paras": [
+     "Calls are a thin, high-pitched chwit becoming the louder, metallic tchweit-tchweit-tchweit of many birds combining in a constant call-and-response as they move towards another tree."
+    ]
+   },
+   {
+    "h": "Breeding",
+    "level": 3,
+    "paras": [
      "In spring and summer (August to October in the north; September to December in the south), larger flocks break up into smaller breeding flocks, typically composed of a breeding pair, along with several unmated adults and immatures from the previous season. The nest is cone-shaped, made of bark, fibres and spider-webs, and placed 5 to 25 m above ground in the fork of a branch or on an exposed limb. A clutch of two or three blue-spotted, white eggs, measuring 17 mm × 13 mm (0.7 in × 0.5 in), is incubated by the female for 18 to 20 days."
     ]
    },

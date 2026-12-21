@@ -1,10 +1,10 @@
 {
  "sci": "Chloropsis hardwickii",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 12006,
   "name": "Chloropsis hardwickii",
-  "observations": 2059,
+  "observations": 2203,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Orange-bellied_leafbird",
   "common": "Orange-bellied Leafbird"
  },
@@ -50,20 +50,20 @@
    "date": "2026-02-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/594643873/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) shikiiiiiiiii, some rights reserved (CC BY-NC)",
-   "obs": 328184044,
-   "place": "Wenzhou, CN-ZJ, CN",
-   "date": "2023-01-27"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469477075/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) polysaccharide, some rights reserved (CC BY-NC)",
    "obs": 261331874,
    "place": "福州国家森林公园, 福州市, 福建省, CN",
    "date": "2025-02-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/594643873/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) shikiiiiiiiii, some rights reserved (CC BY-NC-SA)",
+   "obs": 328184044,
+   "place": "Wenzhou, CN-ZJ, CN",
+   "date": "2023-01-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/466569198/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Orange-bellied leafbird",
   "url": "https://en.wikipedia.org/wiki/Orange-bellied_leafbird",
-  "revision": 1315127973,
+  "revision": 1389913535,
   "sections": [
    {
     "h": null,

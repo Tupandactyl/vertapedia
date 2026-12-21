@@ -1,10 +1,10 @@
 {
  "sci": "Turdus amaurochalinus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 12710,
   "name": "Turdus amaurochalinus",
-  "observations": 8573,
+  "observations": 9355,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Creamy-bellied_thrush",
   "common": "Creamy-bellied Thrush"
  },
@@ -16,6 +16,14 @@
    "obs": 195011495,
    "place": "La Lucila, Provincia de Buenos Aires, Argentina",
    "date": "2023-12-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/747990098/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Wallace Carneiro Almeida, some rights reserved (CC BY)",
+   "obs": 407069056,
+   "place": "Núcleo Rural Córrego Urubu - Lago Norte, Brasília - DF, Brasil",
+   "date": "2026-10-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/535377222/{size}.jpg",
@@ -34,28 +42,20 @@
    "date": "2022-06-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472828923/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Luciano Silveira, some rights reserved (CC BY-SA)",
-   "obs": 263219252,
-   "place": "Hípica, Porto Alegre - RS, Brasil",
-   "date": "2025-02-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/582325848/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Franco montaño, some rights reserved (CC BY-NC)",
-   "obs": 321951708,
-   "place": "B1641 Acassuso, Provincia de Buenos Aires, Argentina",
-   "date": "2025-10-19"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102574564/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) savron, some rights reserved (CC BY-NC)",
    "obs": 63865316,
    "place": "Promissão - State of São Paulo, 16370-000, Brazil",
    "date": "2020-10-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472828923/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Luciano Silveira, some rights reserved (CC BY-SA)",
+   "obs": 263219252,
+   "place": "Hípica, Porto Alegre - RS, Brasil",
+   "date": "2025-02-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449790045/{size}.jpeg",
@@ -66,18 +66,18 @@
    "date": "2023-11-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/533174935/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/582325848/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) DANIEL OSCAR MOLINA, some rights reserved (CC BY-NC)",
-   "obs": 296126185,
-   "place": "Gral. Acha, La Pampa, Argentina",
-   "date": "2025-07-07"
+   "attribution": "(c) Franco montaño, some rights reserved (CC BY-NC)",
+   "obs": 321951708,
+   "place": "B1641 Acassuso, Provincia de Buenos Aires, Argentina",
+   "date": "2025-10-19"
   }
  ],
  "wiki": {
   "title": "Creamy-bellied thrush",
   "url": "https://en.wikipedia.org/wiki/Creamy-bellied_thrush",
-  "revision": 1362776855,
+  "revision": 1379257739,
   "sections": [
    {
     "h": null,

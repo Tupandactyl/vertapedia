@@ -1,10 +1,10 @@
 {
  "sci": "Pytilia melba",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 13999,
   "name": "Pytilia melba",
-  "observations": 1941,
+  "observations": 2092,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Green-winged_pytilia",
   "common": "Green-winged Pytilia"
  },
@@ -16,6 +16,14 @@
    "obs": 100097029,
    "place": "Babati Rural, Tanzania",
    "date": "2021-10-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/735237560/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Paolo Candotti, some rights reserved (CC BY-NC)",
+   "obs": 400635567,
+   "place": "Griekwastad, Northern Cape, ZA",
+   "date": "2026-09-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347806887/{size}.jpg",
@@ -64,20 +72,12 @@
    "obs": 9618387,
    "place": "Ehlanzeni, South Africa",
    "date": "2015-03-18"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/735237560/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Paolo Candotti, some rights reserved (CC BY-NC)",
-   "obs": 400635567,
-   "place": "Griekwastad, Northern Cape, ZA",
-   "date": "2026-09-01"
   }
  ],
  "wiki": {
   "title": "Green-winged pytilia",
   "url": "https://en.wikipedia.org/wiki/Green-winged_pytilia",
-  "revision": 1329281607,
+  "revision": 1387260258,
   "sections": [
    {
     "h": null,

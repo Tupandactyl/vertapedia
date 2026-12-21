@@ -1,10 +1,10 @@
 {
  "sci": "Pycnonotus jocosus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 14591,
   "name": "Pycnonotus jocosus",
-  "observations": 27865,
+  "observations": 29367,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Red-whiskered_bulbul",
   "common": "Red-whiskered Bulbul"
  },
@@ -26,20 +26,20 @@
    "date": "2022-02-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/649089651/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Lauren Glevanik, some rights reserved (CC BY-NC)",
-   "obs": 355937996,
-   "place": "Westwood, Los Angeles, CA, USA",
-   "date": "2026-04-27"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30951212/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Sam Kieschnick, some rights reserved (CC BY)",
    "obs": 20046942,
    "place": "Glenvar Heights, FL, USA",
    "date": "2019-01-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/649089651/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Lauren Glevanik, some rights reserved (CC BY-NC)",
+   "obs": 355937996,
+   "place": "Westwood, Los Angeles, CA, USA",
+   "date": "2026-04-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/721207271/{size}.jpg",
@@ -66,18 +66,18 @@
    "date": "2023-11-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/196437794/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/754513582/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Jacky CUDON, some rights reserved (CC BY-NC)",
-   "obs": 116374098,
-   "place": "Chiang Mai, TH",
-   "date": "2022-05-10"
+   "attribution": "(c) phylatiel, some rights reserved (CC BY-NC)",
+   "obs": 410269934,
+   "place": "1-1 Maihama, Urayasu, Chiba 279-0031, Japan",
+   "date": "2026-04-01"
   }
  ],
  "wiki": {
   "title": "Red-whiskered bulbul",
   "url": "https://en.wikipedia.org/wiki/Red-whiskered_bulbul",
-  "revision": 1378550780,
+  "revision": 1386483297,
   "sections": [
    {
     "h": null,
@@ -123,15 +123,13 @@
    {
     "h": "Behaviour and ecology",
     "level": 2,
-    "paras": [
-     "On the island of Réunion, this species established itself and also aided the spread of alien plant species such as Rubus alceifolius. In Florida they feed on fruits and berries of as many as 24 exotic plants including loquat (Eriobotrya japonica), Lantana spp., Brazilian pepper (Schinus terebinthifolius) and figs (Ficus). In Mauritius they aid the dispersal of Ligustrum robustum and Clidemia hirta. Seeds that pass through their gut germinate better. Populations of the red-whiskered bulbul on the island of Réunion have diversified in the course of thirty years and show visible variations in bill morphology according to the food resources that they have adapted to utilize."
-    ]
+    "paras": []
    },
    {
     "h": "Breeding",
     "level": 3,
     "paras": [
-     "The red-whiskered bulbul's breeding season is spread out and peaks from December to May in southern India and March to October in northern India. Breeding may occur once or twice a year. The courtship display of the male involves head bowing, spreading the tail and drooping wings. The nest is cup-shaped, and is built on bushes, thatched walls or small trees. It is woven of fine twigs, roots, and grasses, and embellished with large objects such as bark strips, paper, or plastic bags. Clutches typically contain two or three eggs. Adults feign injury to distract potential predators away from the nest. The eggs have a pale mauve ground colour with speckles becoming blotches towards the broad end. Eggs measure 21 mm (0.83 in) and are 16 mm (0.63 in) wide. Eggs take 12 days to hatch, and both parents take part in raising the young, feeding them on caterpillars and insects which are replaced by fruits and berries as they mature. The chicks have downs only in the pterylae. Eggs and chicks are preyed on by the greater coucal and crows.",
+     "The red-whiskered bulbul's breeding season is spread out and peaks from December to May in southern India and March to October in northern India. Breeding occurs once or twice a year. The courtship display of the male involves head bowing, spreading the tail and drooping wings. The nest is cup-shaped, and is built on bushes, thatched walls or small trees. It is woven of fine twigs, roots, and grasses, and embellished with large objects such as bark strips, paper, or plastic bags. Clutches contain two or three eggs. Adults feign injury to distract potential predators away from the nest. The eggs have a pale mauve ground colour with speckles becoming blotches towards the broad end. Eggs measure 21 mm (0.83 in) and are 16 mm (0.63 in) wide. Eggs take 12 days to hatch, and both parents take part in raising the young, feeding them on caterpillars and insects which are replaced by fruits and berries as they mature. The chicks have downs only in the pterylae. Eggs and chicks are preyed on by the greater coucal and crows.",
      "The red-whiskered bulbul defends territories of about 3,000 m2 (32,000 sq ft) during the breeding season. It roosts communally in loose groups of a hundred or more birds.",
      "Its life span is about 11 years in captivity."
     ]
@@ -140,7 +138,10 @@
     "h": "Food and feeding",
     "level": 3,
     "paras": [
-     "The red-whiskered bulbul feeds on insects, nectar and fruits, including those of the yellow oleander."
+     "The red-whiskered bulbul feeds on insects, nectar and fruits, including those of the yellow oleander.",
+     "In Florida, it feeds on fruits and berries of as many as 24 exotic plants including loquat (Eriobotrya japonica), Lantana spp., Brazilian pepper (Schinus terebinthifolius) and figs (Ficus).",
+     "In Mauritius, it aids the dispersal of Ligustrum robustum and Clidemia hirta. Seeds that pass through its gut germinate better.",
+     "The red-whiskered bulbul population on the island of Réunion established itself and also aided the spread of alien plant species such as Rubus alceifolius. It has diversified in the course of thirty years and shows variations in bill morphology according to the food resources that it has adapted to utilize."
     ]
    },
    {

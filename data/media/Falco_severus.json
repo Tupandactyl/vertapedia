@@ -1,10 +1,10 @@
 {
  "sci": "Falco severus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 4662,
   "name": "Falco severus",
-  "observations": 155,
+  "observations": 168,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Oriental_hobby",
   "common": "Oriental Hobby"
  },
@@ -50,6 +50,14 @@
    "date": "2022-03-17"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/546751736/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Ian Dugdale, some rights reserved (CC BY)",
+   "obs": 303351095,
+   "place": "Khao Sok National Park, Chang Wat Surat Thani, Thailand",
+   "date": "2015-12-31"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/638610965/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Firos AK, some rights reserved (CC BY)",
@@ -64,47 +72,67 @@
    "obs": 372475800,
    "place": "Mok May, Laos",
    "date": "2021-07-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613183632/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Kelly Hu, some rights reserved (CC BY-NC)",
-   "obs": 337323657,
-   "place": "中国犀鸟谷",
-   "date": "2026-02-01"
   }
  ],
  "wiki": {
   "title": "Oriental hobby",
   "url": "https://en.wikipedia.org/wiki/Oriental_hobby",
-  "revision": 1362849088,
+  "revision": 1388562826,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The Oriental hobby (Falco severus) is a species of falcon typically 27–30 cm long. It can be found locally in the Indo-Gangetic Plain in the north of the Indian subcontinent, across the eastern Himalayas, east across southern China and the Philippines, and southwards through Indochina to New Guinea and the Solomon Islands; its distribution is patchy, being absent from Borneo, Sumatra, and the Malay Peninsula, despite occurring both north and south of there. It has been recorded as a vagrant from Malaysia and southern India."
+     "The Oriental hobby (Falco severus) is an insectivorous species of falcon found across Southeast Asia, northeastern parts of the Indian subcontinent, through the Malay Archipelago, to New Guinea. Its conservation status is of least concern."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "Adults have rich orange-red underparts and bluish-grey backs with black hoods and white throats. Their underwings are tan with gray bars, with coverts the same orange-red as their chest and belly. Fully grown, they are typically 28–33 cm long. Juveniles have pale orange chests with dark streaks down their breasts and bellies, and brown-black backs. Their underwings are the same pale orange as their chest and belly, with light gray bars. Both adults and juveniles have rectangular tails, yellow eye-rings, legs, and yellow beaks with black tips. They do not exhibit sexual dimorphism. The Oriental hobby flies swiftly and with few wing beats, mainly gliding.",
+     "The Oriental hobby resembles most closely the Eurasian hobby and Australian hobby. It differs from the former in that they have wholly orange-red underparts, while the Eurasian hobby only has an orange-red lower belly and legs. The Oriental hobby is additionally smaller and stockier than the Australian hobby, which can further be distinguished by their lighter head and black stripe running from the bases of their beak to the sides of their cheeks, merging into their black nape, which the Oriental hobby lacks, along with a white 'hook' shaped marking behind their cheeks."
     ]
    },
    {
     "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "It is a member of Falco subgenus Falco, the hobbies. In the past, two subspecies were accepted, F. s. severus in Asia and F. s. papuanus from Sulawesi to the Solomon Islands, but the latter is no longer considered distinct, with the species now treated as monotypic."
+     "The Oriental hobby is a member of the genus Falco within the family Falconidae, making it one of the roughly 40 species of falcon found on Earth. Specifically it is a member of the subgenus of the same name, Falco, which is made up of the hobbies. it was first described in 1821 by American medical doctor and naturalist, Thomas Horsfield. In 1893 Adolf Bernhard Meyer and Lionel William Wiglesworth described the Oriental hobby as being composed of two subspecies: F. s. severus in Asia and F. s. papuanus from Sulawesi to the Solomon Islands. As of 2022 F. s. papuanus is no longer considered distinct, with the species now treated as monotypic."
     ]
    },
    {
-    "h": "Identification",
+    "h": "Habitat and Distribution",
     "level": 2,
     "paras": [
-     "Adults are rich orange-red below, bluish-grey above with a black hood and pale throat. Juveniles have black streaks on its rufous chest and a mottled back. They do not exhibit sexual dimorphism. It differs from the Eurasian hobby in the wholly orange-red underparts (not just the legs and lower belly), and from the more similar Australian hobby in the more extensive black on the head with the black malar stripe merging into the black nape, without the white 'hook' behind the cheeks. Like the other hobbies, it has bright yellow legs, eye ring and cere."
+     "The Oriental hobby is found locally in the Indo-Gangetic Plain in the north of the Indian subcontinent, across the eastern Himalayas, east across southern China and the Philippines, and southwards through Indochina to New Guinea and the Solomon Islands; its distribution is patchy, being absent from Borneo, Sumatra, and the Malay Peninsula, despite occurring both north and south of there. It has been recorded as a vagrant in Malaysia and southern India.",
+     "The Oriental hobby nests in trees and prefers sparser forests with clearings, or in foothills, and occasionally plantations. Currently, only 15% of its range is considered suitable habitat for it, and while its current conservation status is of least concern, the Oriental hobby is predicted to lose 36-68% of this suitable habitat to climate change by 2080."
     ]
    },
    {
-    "h": "Diet and habitats",
+    "h": "Behavior",
     "level": 2,
+    "paras": []
+   },
+   {
+    "h": "Diet",
+    "level": 3,
     "paras": [
-     "The Oriental hobby feeds mainly on insects and birds, and has in rare instances been observed as catching bats. Its typical habitats are lowland forested areas and woodland. It nests in used nests of other birds, either in trees, on building ledges or on cliffs. Its breeding season is from May to August."
+     "The Oriental hobby feeds mainly on insects and small birds which it hunts in the air. It has been spotted chasing small shore birds, and catching and then eating large grasshoppers. Not much else is known about its diet and hunting habits, as it is rather illusive."
+    ]
+   },
+   {
+    "h": "Reproduction",
+    "level": 3,
+    "paras": [
+     "Like most raptors, the Oriental hobby breeds once a year, during its courtship period of May to August. During this courtship period the male performs aerial acrobatics to secure or attract a mate, often while calling. After copulation and before egg laying begins, the Oriental hobby engages in mate-feeding, where the male feeds their female mate, apparently to improve the females body condition to allow the laying of earlier and larger clutches. As is typical to falcons, the Oriental hobby has greater brood success in warm, dry, weather."
+    ]
+   },
+   {
+    "h": "Vocalizations",
+    "level": 3,
+    "paras": [
+     "The Oriental hobby has been known to produce a fast sounding gick, gick, gick, gick, gick call, otherwise very little is known regarding its vocalization habits."
     ]
    }
   ]

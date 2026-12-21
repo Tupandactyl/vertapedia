@@ -1,22 +1,14 @@
 {
  "sci": "Melaniparus fasciiventer",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 144841,
   "name": "Melaniparus fasciiventer",
-  "observations": 40,
+  "observations": 42,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Stripe-breasted_tit",
   "common": "Stripe-breasted Tit"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/393649406/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Rafael Würtemberger, some rights reserved (CC BY)",
-   "obs": 222243522,
-   "place": "Rubanda, Uganda",
-   "date": "2024-01-29"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/70444059/{size}.jpeg",
    "license": "cc-by-nc",
@@ -32,6 +24,14 @@
    "obs": 230119461,
    "place": "XQ7G+PG2, Bwindi, Uganda",
    "date": "2024-07-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/393649406/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Rafael Würtemberger, some rights reserved (CC BY)",
+   "obs": 222243522,
+   "place": "Rubanda, Uganda",
+   "date": "2024-01-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/356807998/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Stripe-breasted tit",
   "url": "https://en.wikipedia.org/wiki/Stripe-breasted_tit",
-  "revision": 1374251110,
+  "revision": 1380595580,
   "sections": [
    {
     "h": null,

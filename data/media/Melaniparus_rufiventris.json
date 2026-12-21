@@ -1,10 +1,10 @@
 {
  "sci": "Melaniparus rufiventris",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 144838,
   "name": "Melaniparus rufiventris",
-  "observations": 73,
+  "observations": 77,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Rufous-bellied_tit",
   "common": "Rufous-bellied Tit"
  },
@@ -18,14 +18,6 @@
    "date": "2026-10-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237923346/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Decklan, some rights reserved (CC BY-NC)",
-   "obs": 139138400,
-   "place": "Kavango East Region, Namibia",
-   "date": "2022-10-07"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174701414/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Marc Henrion, some rights reserved (CC BY-NC)",
@@ -34,12 +26,12 @@
    "date": "2022-01-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/201794144/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237923346/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Marc Henrion, some rights reserved (CC BY-NC)",
-   "obs": 119376855,
-   "place": "Machinga, Malawi",
-   "date": "2022-05-28"
+   "attribution": "(c) Decklan, some rights reserved (CC BY-NC)",
+   "obs": 139138400,
+   "place": "Kavango East Region, Namibia",
+   "date": "2022-10-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177699799/{size}.jpg",
@@ -50,12 +42,12 @@
    "date": "2021-11-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67922332/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/201794144/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Michael Woodruff, some rights reserved (CC BY-NC)",
-   "obs": 42770610,
-   "place": "Chipata, Zambia",
-   "date": "2018-02-03"
+   "attribution": "(c) Marc Henrion, some rights reserved (CC BY-NC)",
+   "obs": 119376855,
+   "place": "Machinga, Malawi",
+   "date": "2022-05-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/586270559/{size}.jpg",
@@ -64,6 +56,14 @@
    "obs": 323962240,
    "place": "Kilosa, Tanzania",
    "date": "2025-10-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67922332/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Michael Woodruff, some rights reserved (CC BY-NC)",
+   "obs": 42770610,
+   "place": "Chipata, Zambia",
+   "date": "2018-02-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/56753703/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Rufous-bellied tit",
   "url": "https://en.wikipedia.org/wiki/Rufous-bellied_tit",
-  "revision": 1374250355,
+  "revision": 1390068037,
   "sections": [
    {
     "h": null,

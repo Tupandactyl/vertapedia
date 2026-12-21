@@ -1,22 +1,14 @@
 {
  "sci": "Phylloscopus nesophilus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 1441649,
   "name": "Phylloscopus nesophilus",
-  "observations": 27,
+  "observations": 29,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Sulawesi_leaf_warbler",
   "common": "Sulawesi Leaf Warbler"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/306557878/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) avocat, some rights reserved (CC BY)",
-   "obs": 176336564,
-   "place": "Poso Regency, Central Sulawesi, Indonesia",
-   "date": "2023-07-13"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64408285/{size}.jpg",
    "license": "cc-by",
@@ -24,6 +16,14 @@
    "obs": 40634162,
    "place": "Poso Regency, Central Sulawesi, Indonesia",
    "date": "2014-09-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/306557878/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) avocat, some rights reserved (CC BY)",
+   "obs": 176336564,
+   "place": "Poso Regency, Central Sulawesi, Indonesia",
+   "date": "2023-07-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/524374802/{size}.jpg",
@@ -58,20 +58,20 @@
    "date": "2025-09-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/232599947/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Roland Godon, some rights reserved (CC BY)",
-   "obs": 136320406,
-   "place": "Poso Regency, Central Sulawesi, Indonésie",
-   "date": "2022-09-09"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64408276/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) William Stephens, some rights reserved (CC BY)",
    "obs": 40634159,
    "place": "Poso Regency, Central Sulawesi, Indonesia",
    "date": "2014-09-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/259303520/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Scott Bowers, some rights reserved (CC BY-NC)",
+   "obs": 150386494,
+   "place": "Wuasa",
+   "date": "2016-02-28"
   }
  ],
  "wiki": {

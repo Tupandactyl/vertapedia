@@ -1,10 +1,10 @@
 {
  "sci": "Nestor notabilis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 18941,
   "name": "Nestor notabilis",
-  "observations": 4528,
+  "observations": 4829,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Kea",
   "common": "Kea"
  },
@@ -34,12 +34,28 @@
    "date": "2002-02-13"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254909247/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Victor Mikhailovich Alexeyev, some rights reserved (CC BY-NC)",
+   "obs": 148068732,
+   "place": "Mueller Hut, Mount Cook National Park 7999, New Zealand",
+   "date": "2022-01-19"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30212558/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Mark, some rights reserved (CC BY)",
    "obs": 19622794,
    "place": "Kahurangi National Park, , Tasman, NZ",
    "date": "2019-01-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/384672622/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 217439596,
+   "place": "Kaikoura Flat, Kaikōura, New Zealand",
+   "date": "2011-12-11"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11333458/{size}.jpg",
@@ -50,34 +66,18 @@
    "date": "2017-10-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254909247/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Victor Mikhailovich Alexeyev, some rights reserved (CC BY-NC)",
-   "obs": 148068732,
-   "place": "Mueller Hut, Mount Cook National Park 7999, New Zealand",
-   "date": "2022-01-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246464300/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Karen Oliver, some rights reserved (CC BY-NC)",
-   "obs": 131398121,
-   "place": "Tasman Bay/Te Tai-o-Aorere, Marlborough Sounds Ward, Marlborough, NZ",
-   "date": "2022-08-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/384672622/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 217439596,
-   "place": "Kaikoura Flat, Kaikōura, New Zealand",
-   "date": "2011-12-11"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1179786/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Jon Sullivan, some rights reserved (CC BY)",
+   "obs": 941214,
+   "place": "Canterbury, New Zealand",
+   "date": "2006-04-10"
   }
  ],
  "wiki": {
   "title": "Kea",
   "url": "https://en.wikipedia.org/wiki/Kea",
-  "revision": 1379015678,
+  "revision": 1392551832,
   "sections": [
    {
     "h": null,
@@ -101,7 +101,7 @@
     "level": 2,
     "paras": [
      "The kea is a large parrot measuring 46 to 50 cm (18 to 20 in) in length, with some specimens possibly reaching 55 cm (22 in). The male is about 5% longer than the female. Adult kea weigh between 750 and 1,000 g (1.65 and 2.20 lb), with males averaging 956 g (2.108 lb) and females averaging 779 g (1.717 lb). The mean adult weight is 922 g (2.033 lb).",
-     "It has mostly olive-green plumage: the feathers on the sides of its face are dark olive-brown, the back and rump feathers are orange-red, and some of the outer wing feathers are dull blue. The kea has orange feathers on the undersides of its wings, and a short, broad, bluish-green tail with a black tip. Feather shafts project at the tip of the tail and the undersides of the inner tail feathers have yellow-orange transverse stripes.",
+     "It has mostly olive-green plumage: the feathers on the sides of its face are dark olive-brown, the back and rump feathers are orange-red, and some of the outer wing feathers are dull blue. The kea has orange feathers on the undersides of its wings, and a short, broad, bronze-green tail with a black tip. Feather shafts project at the tip of the tail and the undersides of the inner tail feathers have yellow-orange transverse stripes.",
      "The adult has dark-brown irises, and the cere, eye-rings, and legs are grey. The kea has a grey beak with a long, narrow, curved upper beak.The male's upper beak is 12–14% longer than that of the female.",
      "Juveniles generally resemble adults, but have yellow eye-rings and cere, an orange-yellow lower beak, and grey-yellow legs."
     ]
@@ -150,7 +150,7 @@
     "level": 4,
     "paras": [
      "The controversy about whether the kea preys on sheep is long-running. Sheep suffering from unusual wounds on their sides or loins were noticed by the mid-1860s, within a decade of sheep farmers moving into the high country. Although some supposed the cause was a new disease, suspicion soon fell on the kea. James MacDonald, head shepherd at Wanaka Station, witnessed a kea attacking a sheep in 1868, and similar accounts were widespread. Prominent members of the scientific community accepted that kea attacked sheep, with Alfred Wallace citing this as an example of behavioural change in his 1889 book Darwinism. Thomas Potts noted that attacks were most frequent during winter and snow-bound sheep with two years growth in their fleece were the most vulnerable, while newly-shorn sheep in warm weather were rarely molested.",
-     "Despite substantial anecdotal evidence of sheep attacks, others remained unconvinced, especially in later years. For instance, in 1962, animal specialist J.R. Jackson concluded that while the bird may attack sick or injured sheep, especially if it mistakes them for dead, it is not a significant predator. In August 1992, however, its nocturnal assaults were captured on video, proving that at least some kea will attack and feed on healthy sheep. The video confirmed what many scientists had long suspected: that the kea uses its powerful, curved beak and claws to rip through the layer of wool and eat the fat from the back of the animal. Though the bird does not directly kill the sheep, death can result from infections or accidents suffered by animals when trying to escape.",
+     "Despite substantial anecdotal evidence of sheep attacks, others remained unconvinced, especially in later years. For instance, in 1962, park ranger J.R. Jackson concluded that while the bird may attack sick or injured sheep, especially if it mistakes them for dead, it is not a significant predator. In August 1992, however, its nocturnal assaults were captured on video, proving that at least some kea will attack and feed on healthy sheep. The video confirmed what many scientists had long suspected: that the kea uses its powerful, curved beak and claws to rip through the layer of wool and eat the fat from the back of the animal. Though the bird does not directly kill the sheep, death can result from infections or accidents suffered by animals when trying to escape.",
      "Since kea are now a protected species, their depredations are generally tolerated by sheep farmers, though why some kea attack sheep, and others do not, remains unclear. Various theories, including similarities with existing food sources, curiosity, entertainment, hunger, maggots as well as a progression from scavenging dead sheep and hides have all been put forward as to how the behaviour was first acquired. Anecdotal evidence also suggests that only particular birds have learned the behaviour, with identification and removal of those individuals being sufficient to control the problem.",
      "There are also anecdotal reports of kea attacking rabbits, dogs, and even horses. There are also suggestions that kea used to feed on moa in a similar way."
     ]
@@ -173,15 +173,14 @@
     "paras": [
      "The kea featured on the reverse side of the New Zealand $10 note between 1967 and 1992, when it was replaced by the blue duck (whio).",
      "Kea are the protagonists in New Zealand author Philip Temple's novels Beak of the Moon (1981) and Dark of the Moon (1993), recounting respectively the first encounters of a group of kea with humans at the time of the colonisation of the South Island by Māori, and their life in present-day, human-dominated New Zealand. Sentient kea also feature as prominent characters in the Orson Scott Card novel The Last Shadow.",
-     "The youngest section of Scouts New Zealand (known as Beavers in the United Kingdom and Joeys in Australia) is named after the bird.",
-     "In the video game Dwarf Fortress, kea are one of many species of animals that will steal the player's items."
+     "The youngest section of Scouts New Zealand (known as Beavers in the United Kingdom and Joeys in Australia) is named after the bird."
     ]
    },
    {
     "h": "Threats",
     "level": 3,
     "paras": [
-     "Together with local councils and runholders, the New Zealand government formerly paid a bounty for kea bills because the bird preyed upon livestock, mainly sheep. It was intended that hunters would kill kea only on the farms and council areas that paid the bounty, but some hunted them in national parks and in Westland, where they were officially protected. More than 150,000 were killed in the hundred years before 1970, when the bounty was lifted.",
+     "Together with local councils and run holders, the New Zealand government formerly paid a bounty for kea bills because the bird preyed upon livestock, mainly sheep. It was intended that hunters would kill kea only on the farms and council areas that paid the bounty, but some hunted them in national parks and in Westland, where they were officially protected. More than 150,000 were killed in the hundred years before 1970, when the bounty was lifted.",
      "A study of kea numbers in Nelson Lakes National Park showed a substantial decline in the population between 1999 and 2009, caused primarily by predation of kea eggs and chicks. Video cameras set up to monitor kea nests in South Westland showed that possums killed kea fledglings.",
      "Lead poisoning, mostly from the roofs of buildings/building materials, is also a significant cause of premature deaths among kea. Research on lead toxicity in kea living at Aoraki / Mount Cook found that of 38 live kea tested, all were found to have detectable blood lead levels, with 26 considered dangerously high. Additional analysis of 15 dead kea sent to Massey University for diagnostic pathology between 1991 and 1997 found that nine bodies had lead blood levels consistent with causing death. Research conducted by Victoria University in 2008 confirmed that the natural curiosity of kea, which has enabled the species to adapt to its extreme environment, may increase its propensity to poisoning through ingestion of lead – i.e. the more investigative behaviours identified in a bird, the higher its blood lead levels were likely to be.",
      "The pesticide 1080 is used to control invasive pest mammals such as stoats and possums and has also been implicated in kea deaths. For example, seven kea were found dead following an aerial possum control operation using 1080 at Fox Glacier in July 2008, and a further seven were found dead in August 2011, following a 1080 aerial possum control operation in Ōkārito Forest. Traps are also considered a risk to kea. In September 2011, hidden cameras caught kea breaking into baited stoat traps in the Matukituki Valley. More than 75% of the traps had been sprung."

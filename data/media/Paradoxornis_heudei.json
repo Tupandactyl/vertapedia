@@ -1,10 +1,10 @@
 {
  "sci": "Paradoxornis heudei",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 15374,
   "name": "Paradoxornis heudei",
-  "observations": 525,
+  "observations": 556,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Reed_parrotbill",
   "common": "Reed Parrotbill"
  },
@@ -12,7 +12,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/419712589/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Геннадий, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Геннадий Колотин, some rights reserved (CC BY-NC)",
    "obs": 235956394,
    "place": "Primor'ye, RU",
    "date": "2024-05-27"
@@ -58,26 +58,26 @@
    "date": "2026-01-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251565479/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) kyosapir, some rights reserved (CC BY-NC)",
-   "obs": 146337508,
-   "place": "Beijing, Beijing, CN",
-   "date": "2018-04-09"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/309925342/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Zhiheng Liu, some rights reserved (CC BY-NC)",
    "obs": 178137046,
    "place": "Shanghai, Shanghai",
    "date": "2023-08-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251565479/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) kyosapir, some rights reserved (CC BY-NC)",
+   "obs": 146337508,
+   "place": "Beijing, Beijing, CN",
+   "date": "2018-04-09"
   }
  ],
  "wiki": {
   "title": "Reed parrotbill",
   "url": "https://en.wikipedia.org/wiki/Reed_parrotbill",
-  "revision": 1362860962,
+  "revision": 1385175813,
   "sections": [
    {
     "h": null,

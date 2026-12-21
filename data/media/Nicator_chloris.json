@@ -1,10 +1,10 @@
 {
  "sci": "Nicator chloris",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 116990,
   "name": "Nicator chloris",
-  "observations": 186,
+  "observations": 189,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Western_nicator",
   "common": "Western Nicator"
  },
@@ -34,28 +34,20 @@
    "date": "2019-08-09"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250241748/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) koenbetjes, some rights reserved (CC BY-NC)",
+   "obs": 145663076,
+   "place": "Oshwe, Congo-Kinshasa",
+   "date": "2022-11-24"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/578927838/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) markusgmeiner, some rights reserved (CC BY-NC)",
    "obs": 320215913,
    "place": "Sanaga-Maritime, Cameroon",
    "date": "2025-06-05"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/184855195/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) mlanguy, some rights reserved (CC BY-NC)",
-   "obs": 109656981,
-   "place": "Kenema, Sierra Leone",
-   "date": "2022-03-18"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/183903860/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Mahomed Desai, some rights reserved (CC BY)",
-   "obs": 109150342,
-   "place": "Walikale, Democratic Republic of the Congo",
-   "date": "2022-03-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14998702/{size}.jpeg",
@@ -72,6 +64,14 @@
    "obs": 26740952,
    "place": "Ituri, Democratic Republic of the Congo",
    "date": "2019-06-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/184855195/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) mlanguy, some rights reserved (CC BY-NC)",
+   "obs": 109656981,
+   "place": "Kenema, Sierra Leone",
+   "date": "2022-03-18"
   }
  ],
  "wiki": {

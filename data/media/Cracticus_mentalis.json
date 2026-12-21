@@ -1,10 +1,10 @@
 {
  "sci": "Cracticus mentalis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 8496,
   "name": "Cracticus mentalis",
-  "observations": 127,
+  "observations": 140,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black-backed_butcherbird",
   "common": "Black-backed Butcherbird"
  },
@@ -26,12 +26,28 @@
    "date": "2025-07-25"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/714725169/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) hornet76, some rights reserved (CC BY-NC)",
+   "obs": 390143907,
+   "place": "Nanum, QLD, AU",
+   "date": "2026-07-26"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338032426/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Jay Pruett, some rights reserved (CC BY)",
    "obs": 192544517,
    "place": "Varirata Nat'l Park, Kairuku-Hiri District, Papua New Guinea",
    "date": "2017-07-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/773238842/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Lucas Benaiche, some rights reserved (CC BY-SA)",
+   "obs": 419560374,
+   "place": "5RQ52HJP+27",
+   "date": "2025-09-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/262095632/{size}.jpg",
@@ -56,28 +72,12 @@
    "obs": 122631734,
    "place": "Yarraden QLD 4892, Australia",
    "date": "2022-06-05"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604028171/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Micha Baum, some rights reserved (CC BY-SA)",
-   "obs": 332799661,
-   "place": "Kairuku-Hiri, Central, Papua New Guinea",
-   "date": "2024-04-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/183352945/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Geoff Walker, some rights reserved (CC BY-NC)",
-   "obs": 108851693,
-   "place": "Yarraden QLD 4892, Australia",
-   "date": "2013-08-20"
   }
  ],
  "wiki": {
   "title": "Black-backed butcherbird",
   "url": "https://en.wikipedia.org/wiki/Black-backed_butcherbird",
-  "revision": 1313841384,
+  "revision": 1380703287,
   "sections": [
    {
     "h": null,

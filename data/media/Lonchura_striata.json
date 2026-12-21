@@ -1,14 +1,22 @@
 {
  "sci": "Lonchura striata",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 13887,
   "name": "Lonchura striata",
-  "observations": 7772,
+  "observations": 8222,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-rumped_munia",
   "common": "White-rumped Munia"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456339326/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) 小铖/Smalltown, some rights reserved (CC BY-NC)",
+   "obs": 254732360,
+   "place": "杭州市江洋畈生态公园",
+   "date": "2024-11-29"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/207250889/{size}.jpeg",
    "license": "cc-by-nc",
@@ -26,6 +34,14 @@
    "date": "2018-05-01"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/16120024/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 11321512,
+   "place": "Lung Fu Shan, Hong Kong",
+   "date": "2017-11-27"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/377290390/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) KJ, some rights reserved (CC BY-NC)",
@@ -34,36 +50,20 @@
    "date": "2024-04-10"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727968892/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Saran Pluemjit, some rights reserved (CC BY-NC)",
+   "obs": 396937983,
+   "place": "52RX+C73, Bang O, Ban Na District, Nakhon Nayok 26110, Thailand",
+   "date": "2026-09-03"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/257211980/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Stargazer, some rights reserved (CC BY-NC)",
    "obs": 149282077,
    "place": "士法路, 赣州市, 江西省, CN",
    "date": "2023-02-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451987119/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) sunnyjosef, some rights reserved (CC BY)",
-   "obs": 252483173,
-   "place": "Kalamassery, Kochi, Kerala, India",
-   "date": "2024-11-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/121440562/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) vlad50, some rights reserved (CC BY-NC)",
-   "obs": 74314596,
-   "place": "Унаватуна, Шри-Ланка",
-   "date": "2019-12-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/92430486/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
-   "obs": 57920873,
-   "place": "Ratnapura, Sri Lanka",
-   "date": "2011-01-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/303466598/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "White-rumped munia",
   "url": "https://en.wikipedia.org/wiki/White-rumped_munia",
-  "revision": 1360737332,
+  "revision": 1387269663,
   "sections": [
    {
     "h": null,

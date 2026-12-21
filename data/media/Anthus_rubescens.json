@@ -1,10 +1,10 @@
 {
  "sci": "Anthus rubescens",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 13732,
   "name": "Anthus rubescens",
-  "observations": 24678,
+  "observations": 25896,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Buff-bellied_pipit",
   "common": "American Pipit"
  },
@@ -50,6 +50,14 @@
    "date": "2023-09-21"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/750211503/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ronald W Smith, some rights reserved (CC BY-NC)",
+   "obs": 408158206,
+   "place": "FL - (Hernando Co.) Airport WRF",
+   "date": "2026-10-13"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247791626/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) williamgeisler, some rights reserved (CC BY-NC)",
@@ -64,20 +72,12 @@
    "obs": 330962129,
    "place": "Randolph County, WV, USA",
    "date": "2025-12-15"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/574825636/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Zac Peterson, some rights reserved (CC BY)",
-   "obs": 318077579,
-   "place": "Gloucester, MA, USA",
-   "date": "2025-10-01"
   }
  ],
  "wiki": {
   "title": "American pipit",
   "url": "https://en.wikipedia.org/wiki/American_pipit",
-  "revision": 1325656273,
+  "revision": 1390434651,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Manacus aurantiacus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 14255,
   "name": "Manacus aurantiacus",
-  "observations": 474,
+  "observations": 492,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Orange-collared_manakin",
   "common": "Orange-collared Manakin"
  },
@@ -26,12 +26,20 @@
    "date": "2015-04-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624938832/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609038201/{size}.jpg",
    "license": "cc-by",
-   "attribution": "(c) Francis Pérez, some rights reserved (CC BY)",
-   "obs": 343110355,
-   "place": "Soná, Provincia de Veraguas, Panamá",
-   "date": "2026-03-14"
+   "attribution": "(c) Adrien Jailloux, some rights reserved (CC BY)",
+   "obs": 335274275,
+   "place": "Provincia de Puntarenas, Golfito, Costa Rica",
+   "date": "2019-02-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249231769/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Travel In Costa Rica, some rights reserved (CC BY-NC)",
+   "obs": 145122673,
+   "place": "Provincia de Puntarenas, Corredores, Costa Rica",
+   "date": "2022-12-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599874608/{size}.jpg",
@@ -42,14 +50,6 @@
    "date": "2025-03-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/311559454/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Hans Holbrook, some rights reserved (CC BY-NC)",
-   "obs": 178993248,
-   "place": "Provincia de Puntarenas, Golfito, Costa Rica",
-   "date": "2023-03-17"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465709903/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) oasispanama, some rights reserved (CC BY-NC)",
@@ -58,20 +58,20 @@
    "date": "2020-04-08"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/311559454/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Hans Holbrook, some rights reserved (CC BY-NC)",
+   "obs": 178993248,
+   "place": "Provincia de Puntarenas, Golfito, Costa Rica",
+   "date": "2023-03-17"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458038581/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Lukas Zangl, some rights reserved (CC BY)",
    "obs": 255586472,
    "place": "Provincia de Puntarenas, Golfito, Costa Rica",
    "date": "2015-02-22"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609038201/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Adrien Jailloux, some rights reserved (CC BY)",
-   "obs": 335274275,
-   "place": "Provincia de Puntarenas, Golfito, Costa Rica",
-   "date": "2019-02-14"
   }
  ],
  "wiki": {

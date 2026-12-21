@@ -1,22 +1,14 @@
 {
  "sci": "Cyanoderma erythropterum",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 339781,
   "name": "Cyanoderma erythropterum",
-  "observations": 224,
+  "observations": 239,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Chestnut-winged_babbler",
   "common": "Chestnut-winged Babbler"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/373812598/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Yingyod Lapwong, some rights reserved (CC BY-NC)",
-   "obs": 211431881,
-   "place": "Thung Tam Sao, Amphoe Hat Yai, Songkhla, TH",
-   "date": "2024-04-29"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26160258/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 17248851,
    "place": "Nee Soon Swamp, Singapore",
    "date": "2010-02-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/280943789/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Yingyod Lapwong, some rights reserved (CC BY-NC)",
+   "obs": 162477667,
+   "place": "Khlong Kwang, Na Thawi District, Songkhla 90160, Thailand",
+   "date": "2023-05-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/81960847/{size}.jpg",
@@ -42,12 +42,12 @@
    "date": "2022-07-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/280943789/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/373812598/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Yingyod Lapwong, some rights reserved (CC BY-NC)",
-   "obs": 162477667,
-   "place": "Khlong Kwang, Na Thawi District, Songkhla 90160, Thailand",
-   "date": "2023-05-13"
+   "obs": 211431881,
+   "place": "Thung Tam Sao, Amphoe Hat Yai, Songkhla, TH",
+   "date": "2024-04-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/526675575/{size}.jpg",
@@ -58,48 +58,58 @@
    "date": "2025-06-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/365031351/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/732255938/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) owling, some rights reserved (CC BY-NC)",
-   "obs": 206393771,
-   "place": "Perlis, Malaysia",
-   "date": "2024-04-03"
+   "obs": 399132939,
+   "place": "Johor, MY",
+   "date": "2026-09-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/56949930/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) datadan, some rights reserved (CC BY)",
-   "obs": 36058679,
-   "place": "Khlong Sok, Phanom District, Surat Thani 84250, Thailand",
-   "date": "2019-11-25"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/414499480/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) billyschofield, some rights reserved (CC BY-NC)",
+   "obs": 233244962,
+   "place": "Khao Sok National Park, Amphoe Phanom, Chang Wat Surat Thani, Thailand",
+   "date": "2024-07-28"
   }
  ],
  "wiki": {
   "title": "Chestnut-winged babbler",
   "url": "https://en.wikipedia.org/wiki/Chestnut-winged_babbler",
-  "revision": 1314085468,
+  "revision": 1388802268,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The chestnut-winged babbler (Cyanoderma erythropterum) is a babbler species in the family Timaliidae."
+     "The chestnut-winged babbler (Cyanoderma erythropterum) is a species of bird in the family Timaliidae. It is found on the Malay Peninsula and in the northwest of the Malay Archipelago. It is chestnut-brown with a greyish face and underparts, and forages by gleaning. It was placed in the genus Stachyris prior to 2020, when it was moved to Cyanoderma."
+    ]
+   },
+   {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
+     "The chestnut-winged babbler was first described by Edward Blyth in 1842 – then as a member of the genus Timalia – with the  type locality being Singapore. The specific name erythropterum is derived from the Greek eruthros 'red' and -pteros '-winged'.",
+     "The species was later placed in the genus Stachyris, but since 2020 is recognised as a member of Cyanoderma. The grey-hooded babbler (C. bicolor) of Borneo was formerly considered conspecific with the chestnut-winged babbler.",
+     "There are three recognized subspecies:",
+     "C. e. erythropterum (Blyth, 1842) – the nominotypical subspecies",
+     "C. e. pyrrhophaeum (Hartlaub, 1844) – type locality: originally \"Malacca and Sumatra\", later restricted to Sumatra; pyrrhophaeum is derived from the Greek purrhos 'flame-coloured, red' and phaios 'brown, dusky'",
+     "C. e. fulviventre Richmond, 1903 – type locality: \"Pulau Tuangku, Banyak Islands\"; fulviventre is derived from the Latin fulvus 'tawny' and venter, ventris 'belly'"
     ]
    },
    {
     "h": "Description",
     "level": 2,
     "paras": [
-     "The chestnut-winged babbler is chestnut-brown with a greyish face and underparts, and is 12.5–13.5 cm (4.9–5.3 in) long. It feeds on small Coleoptera beetles, Phasmida insects, ants, and Hemiptera bugs. Its foraging strategy is gleaning.",
-     "Timalia erythroptera was the scientific name proposed by Edward Blyth in 1842 for an olive-brown babbler from Nepal.",
-     "It was later placed in the genus Stachyris, but since 2020 is recognised as a Cyanoderma species. The grey-hooded babbler (C. bicolor) of Borneo was formerly considered conspecific."
+     "The chestnut-winged babbler is chestnut-brown with a greyish face and underparts, and is 12.5–13.5 cm (4.9–5.3 in) long. It feeds on small Coleoptera beetles, Phasmida insects, ants, and Hemiptera bugs. Its foraging strategy is gleaning."
     ]
    },
    {
     "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "The chestnut-winged babbler  occurs in the Malay Peninsula from southern Thailand to Singapore, and in Sumatra.  It inhabits forests and shrublands up to an elevation of 800 m (2,600 ft). It is listed as Least Concern on the IUCN Red List."
+     "The chestnut-winged babbler is distributed across the Malay Peninsula and the northwest of the Malay Archipelago; C. e. erythropterum is found on the Malay Peninsula south of the Kra Isthmus, C. e. pyrrhophaeum is found on Sumatra, the Bangka Belitung Islands and the Batu Islands and C. e. fulviventre is found only on the Banyak Islands. They inhabit forests and shrublands up to an elevation of 800 m (2,600 ft)."
     ]
    }
   ]

@@ -1,10 +1,10 @@
 {
  "sci": "Cracticus cassicus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 8498,
   "name": "Cracticus cassicus",
-  "observations": 221,
+  "observations": 235,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Hooded_butcherbird",
   "common": "Hooded Butcherbird"
  },
@@ -26,14 +26,6 @@
    "date": "2026-06-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/655237610/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Guy Pinneo, some rights reserved (CC BY-NC)",
-   "obs": 359142120,
-   "place": "Raja Ampat, West Papua, ID",
-   "date": "2026-05-07"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/477474060/{size}.jpeg",
    "license": "cc0",
    "attribution": "no rights reserved",
@@ -42,20 +34,20 @@
    "date": "2025-03-10"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/655237610/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Guy Pinneo, some rights reserved (CC BY-NC)",
+   "obs": 359142120,
+   "place": "Raja Ampat, West Papua, ID",
+   "date": "2026-05-07"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/118020389/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Benoît Segerer, some rights reserved (CC BY-NC)",
    "obs": 72396380,
    "place": "Kabupaten de Biak Numfor, Papouasie, Indonésie",
    "date": "2017-10-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/468591358/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Hakim, some rights reserved (CC BY-NC)",
-   "obs": 260885952,
-   "place": "Kec. Makbon, Kabupaten Sorong, Papua Bar., Indonesia",
-   "date": "2024-10-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345054221/{size}.jpeg",
@@ -70,6 +62,14 @@
    "license": "cc-by-nc",
    "attribution": "(c) Christine Heiser, some rights reserved (CC BY-NC)",
    "obs": 334545193,
+   "place": "Ijivitari District, Northern Province, Papua New Guinea",
+   "date": "2025-12-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607556410/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Christine Heiser, some rights reserved (CC BY-NC)",
+   "obs": 334545195,
    "place": "Ijivitari District, Northern Province, Papua New Guinea",
    "date": "2025-12-23"
   }

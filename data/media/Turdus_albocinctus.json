@@ -1,10 +1,10 @@
 {
  "sci": "Turdus albocinctus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 12773,
   "name": "Turdus albocinctus",
-  "observations": 362,
+  "observations": 383,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-collared_blackbird",
   "common": "White-collared Blackbird"
  },
@@ -42,12 +42,20 @@
    "date": "2023-06-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/559734495/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/215494704/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Morten Ross, some rights reserved (CC BY)",
+   "obs": 126977328,
+   "place": "Paro, Bhutan",
+   "date": "2017-04-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/507834205/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Digvijay, some rights reserved (CC BY-NC)",
-   "obs": 310149068,
-   "place": "Tiger Hill, Darjeeling, West Bengal 734102, India",
-   "date": "2025-08-22"
+   "attribution": "(c) calvin1988, some rights reserved (CC BY-NC)",
+   "obs": 282654176,
+   "place": "Arunachal Pradesh, India",
+   "date": "2025-05-20"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/662445187/{size}.jpg",
@@ -64,14 +72,6 @@
    "obs": 366455006,
    "place": "Lalitpur, Central, Nepal",
    "date": "2025-11-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/507834205/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) calvin1988, some rights reserved (CC BY-NC)",
-   "obs": 282654176,
-   "place": "Arunachal Pradesh, India",
-   "date": "2025-05-20"
   }
  ],
  "wiki": {

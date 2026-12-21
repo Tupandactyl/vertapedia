@@ -1,14 +1,22 @@
 {
  "sci": "Pomatorhinus montanus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 15273,
   "name": "Pomatorhinus montanus",
-  "observations": 42,
+  "observations": 45,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Chestnut-backed_scimitar_babbler",
   "common": "Javan Scimitar-Babbler"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613573557/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) M Hilmy Ibrahim, some rights reserved (CC BY-NC)",
+   "obs": 337512784,
+   "place": "59RQ+MXP, Warungboto, Kec. Umbulharjo, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55164, Indonesia",
+   "date": "2026-02-06"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/212193962/{size}.jpeg",
    "license": "cc-by-nc",
@@ -18,20 +26,20 @@
    "date": "2022-07-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444742807/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Scott Bowers, some rights reserved (CC BY-NC)",
-   "obs": 248855392,
-   "place": "Ijen",
-   "date": "2024-08-16"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/556272336/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) loicdeleeuw, some rights reserved (CC BY-NC)",
    "obs": 308336217,
    "place": "JJ3X+W56, West Seraya, Karangasem, Karangasem Regency, Bali 80852, Indonesia",
    "date": "2025-08-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/444742807/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Scott Bowers, some rights reserved (CC BY-NC)",
+   "obs": 248855392,
+   "place": "Ijen",
+   "date": "2024-08-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599011996/{size}.jpg",
@@ -64,14 +72,6 @@
    "obs": 10355699,
    "place": "Indonesia",
    "date": "2018-03-22"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/595684353/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ryan Claus, some rights reserved (CC BY-NC)",
-   "obs": 328699669,
-   "place": "Tabanan Regency, Bali, Indonesia",
-   "date": "2024-12-10"
   }
  ],
  "wiki": {

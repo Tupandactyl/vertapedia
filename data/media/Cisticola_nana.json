@@ -1,22 +1,14 @@
 {
  "sci": "Cisticola nana",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 144951,
   "name": "Cisticola nana",
-  "observations": 25,
+  "observations": 27,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Tiny_cisticola",
   "common": "Tiny Cisticola"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/478140387/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Thomas Galewski, some rights reserved (CC BY)",
-   "obs": 266134930,
-   "place": "Tsavo N. Park, Kenya",
-   "date": "2024-08-28"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/178451041/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 106247510,
    "place": "Arusha Rural, Tanzania",
    "date": "2020-07-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/478140387/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Thomas Galewski, some rights reserved (CC BY)",
+   "obs": 266134930,
+   "place": "Tsavo N. Park, Kenya",
+   "date": "2024-08-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/385136685/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Tiny cisticola",
   "url": "https://en.wikipedia.org/wiki/Tiny_cisticola",
-  "revision": 1360645760,
+  "revision": 1380595608,
   "sections": [
    {
     "h": null,

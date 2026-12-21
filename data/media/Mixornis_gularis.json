@@ -1,22 +1,14 @@
 {
  "sci": "Mixornis gularis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 339771,
   "name": "Mixornis gularis",
-  "observations": 3057,
+  "observations": 3141,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Pin-striped_tit-babbler",
   "common": "Pin-striped Tit-Babbler"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12909376/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Vijay Anand Ismavel, some rights reserved (CC BY-NC-SA)",
-   "obs": 9482972,
-   "place": "Forest Track, Karimganj District, Assam",
-   "date": "2017-11-12"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/278948049/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,9 +18,17 @@
    "date": "2023-04-28"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12909376/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Vijay Anand Ismavel, some rights reserved (CC BY-NC-SA)",
+   "obs": 9482972,
+   "place": "Forest Track, Karimganj District, Assam",
+   "date": "2017-11-12"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/542569569/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) neoxuanche, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Neo Xuan Che, some rights reserved (CC BY-NC)",
    "obs": 301105752,
    "place": "Queenstown, Singapore",
    "date": "2025-07-26"
@@ -66,18 +66,18 @@
    "date": "2021-12-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247606488/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348669872/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Mitch Rose, some rights reserved (CC BY-NC)",
-   "obs": 144284562,
-   "place": "Langkat Regency, North Sumatra, Indonesia",
-   "date": "2022-11-22"
+   "attribution": "(c) Luan Mai Sy, some rights reserved (CC BY-NC)",
+   "obs": 197897850,
+   "place": "Q2XV+68V, Việt Hải, Cát Hải, Hải Phòng, Vietnam",
+   "date": "2024-01-28"
   }
  ],
  "wiki": {
   "title": "Pin-striped tit-babbler",
   "url": "https://en.wikipedia.org/wiki/Pin-striped_tit-babbler",
-  "revision": 1362738832,
+  "revision": 1381914145,
   "sections": [
    {
     "h": null,
@@ -92,7 +92,7 @@
     "paras": [
      "The pin-striped tit-babbler was formally described in 1822 by the American naturalist Thomas Horsfield based on a specimen collected in Sumatra. He coined the binomial name Timalia gularis. The pin-striped tit-babbler was formerly placed in the genus Macronus but based on the results of a large molecular phylogenetic study published in 2019, the species was moved to the genus Mixornis that had been introduced in 1842 by the English zoologist Edward Blyth. The genus name combines the Ancient Greek mixis meaning \"mixed\" or \"mingling\" with ornis meaning \"bird\". The specific epithet gularis is Modern Latin meaning \"-throated\". The pin-striped tit-babbler belongs within a clade that includes the genera Dumetia and Timalia.",
      "The species has also been split following a study by Nigel Collar to distinguish the morphologically distinct Bornean and Javan populations, which have since been renamed the bold-striped tit-babbler (Mixornis bornensis), from the rest of the pin-striped tit-babbler species complex.",
-     "The following 13 subspecies are recognized:",
+     "The following 15 subspecies are recognized:",
      "M. g. rubicapilla (Tickell, 1833) – Nepal, Bhutan and northeast India to Bangladesh and east-central India",
      "M. g. ticehursti Stresemann, 1940 – west Myanmar",
      "M. g. sulphureus (Rippon, 1900) – eastern Myanmar, west Thailand and southwest Yunnan (south China)",
@@ -105,7 +105,9 @@
      "M. g. archipelagicus Oberholser, 1922 – Mergui Archipelago (off southwest Myanmar)",
      "M. g. inveteratus Oberholser, 1922 – coastal islands off southeast Thailand and Cambodia",
      "M. g. gularis (Horsfield, 1822) – south Malay Peninsula, Sumatra, Banyak Islands (west of north Sumatra) and Batu Islands (west of central Sumatra)",
-     "M. g. woodi Sharpe, 1877 – Palawan group (southwest Philippines)"
+     "M. g. zopherus Oberholser, 1917 – Anambas Islands",
+     "M. g. everetti Hartert, 1894 – Bunguran Islands",
+     "M. g. zaperissus Oberholser, 1932 – Natuna Islands"
     ]
    },
    {
@@ -120,7 +122,7 @@
     "h": "Distribution",
     "level": 2,
     "paras": [
-     "The species is widely distributed and is found in Bangladesh, Bhutan, Brunei, Cambodia, China, India, Indonesia, Laos, Malaysia, Myanmar, Nepal, Philippines, Singapore, Thailand and Vietnam.",
+     "The species is widely distributed and is found in Bangladesh, Bhutan, Brunei, Cambodia, China, India, Indonesia, Laos, Malaysia, Myanmar, Nepal, Singapore, Thailand and Vietnam.",
      "In India, there are disjunct populations in southern India. This population was recorded by Salim Ali from Antharasanthe near the Kabini reservoir. There were no records of the species from this area after the initial collection. The southern population was rediscovered from the Masinagudi area in Mudumalai in 2004.",
      "Other populations are found in the northern Eastern Ghats."
     ]

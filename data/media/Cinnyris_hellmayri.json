@@ -1,10 +1,10 @@
 {
  "sci": "Cinnyris hellmayri",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 1580404,
   "name": "Cinnyris hellmayri",
-  "observations": 101,
+  "observations": 108,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Arabian_sunbird",
   "common": "Arabian Sunbird"
  },
@@ -34,14 +34,6 @@
    "date": "2023-02-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/460780311/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) James Bailey, some rights reserved (CC BY-NC)",
-   "obs": 256932814,
-   "place": "Dhofar Governorate, Oman",
-   "date": "2024-12-18"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/116170998/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY)",
@@ -58,12 +50,12 @@
    "date": "2025-01-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463918771/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Mahomed Desai, some rights reserved (CC BY)",
-   "obs": 258553408,
-   "place": "43564, Saudi Arabia",
-   "date": "2025-01-10"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/460780311/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) James Bailey, some rights reserved (CC BY-NC)",
+   "obs": 256932814,
+   "place": "Dhofar Governorate, Oman",
+   "date": "2024-12-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/222958441/{size}.jpeg",
@@ -72,12 +64,20 @@
    "obs": 131048621,
    "place": "Abha Saudi Arabia",
    "date": "2022-03-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463918771/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Mahomed Desai, some rights reserved (CC BY)",
+   "obs": 258553408,
+   "place": "43564, Saudi Arabia",
+   "date": "2025-01-10"
   }
  ],
  "wiki": {
   "title": "Arabian sunbird",
   "url": "https://en.wikipedia.org/wiki/Arabian_sunbird",
-  "revision": 1352740982,
+  "revision": 1380570102,
   "sections": [
    {
     "h": null,

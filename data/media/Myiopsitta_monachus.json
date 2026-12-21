@@ -1,10 +1,10 @@
 {
  "sci": "Myiopsitta monachus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 19349,
   "name": "Myiopsitta monachus",
-  "observations": 61841,
+  "observations": 64046,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Monk_parakeet",
   "common": "Monk Parakeet"
  },
@@ -16,6 +16,14 @@
    "obs": 166383456,
    "place": "Sant Pere, Santa Caterina i la Ribera, Barcelona, España",
    "date": "2022-10-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/210489785/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) shierandrulist, some rights reserved (CC BY-NC)",
+   "obs": 124199688,
+   "place": "Dunning, Chicago, IL, USA",
+   "date": "2022-06-30"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12756575/{size}.jpg",
@@ -32,14 +40,6 @@
    "obs": 78711108,
    "place": "Kings, New York, United States",
    "date": "2021-05-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/210489785/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) shierandrulist, some rights reserved (CC BY-NC)",
-   "obs": 124199688,
-   "place": "Dunning, Chicago, IL, USA",
-   "date": "2022-06-30"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/377515720/{size}.jpg",
@@ -77,13 +77,13 @@
  "wiki": {
   "title": "Monk parakeet",
   "url": "https://en.wikipedia.org/wiki/Monk_parakeet",
-  "revision": 1376540787,
+  "revision": 1391450892,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The monk parakeet (Myiopsitta monachus), also known as the Monk parrot or Quaker parrot, is a species of true parrot in the family Psittacidae. It is a small to medium bright-green parrot with a greyish breast and greenish-yellow abdomen. It originates from the temperate to subtropical areas of South America. Self-sustaining feral populations occur in many places, mainly in areas of similar climate in North America and Europe."
+     "The monk parakeet (Myiopsitta monachus), also known as the monk parrot or Quaker parrot, is a species of true parrot in the family Psittacidae. It is a small to medium bright-green parrot with a greyish breast and greenish-yellow abdomen. It originates in the temperate to subtropical areas of South America. Self-sustaining non-native populations occur in many places, mainly in areas of similar climate in North America and Europe."
     ]
    },
    {
@@ -94,7 +94,7 @@
      "The monk parakeet is one of two species in the genus Myiopsitta, the other being the cliff parakeet (Myiopsitta luchsi). The latter was previously treated as a subspecies of the Monk Parakeet. Due to morphological and behavioural differences, and geographical dissimilarities, the International Ornithological Committee elevated the cliff parakeet to species status in 2015. BirdLife International's Handbook of the Birds of the World followed suit in 2020 and the South American Classification Committee of the American Ornithological Society in late 2024. As of late 2024 the Clements taxonomy retains the cliff parakeet as a subspecies of the monk parakeet. The monk and cliff parakeets' elevational ranges apparently do not overlap, so they are thus entirely, but just barely, allopatric.",
      "Three subspecies are recognized:",
      "M. m. monachus (Boddaert, 1783) is found in Argentina from southeastern Santiago del Estero Province throughout the Río Salado and lower Paraná basins to Buenos Aires Province and Uruguay; it is the largest subspecies.",
-     "M. m. calita (Boddaert, 1783) is found in the Andean foothills up to 1,000 m above mean sea level, from southeastern Bolivia (Santa Cruz and Tarija departments) to Paraguay and northwestern Argentina, then west of the range of monachus, extending into the lowlands again in Río Negro and possibly Chubut provinces. Smaller than monachus, wings more prominently blue, grey of head darker.",
+     "M. m. calita (Boddaert, 1783) is found in the Andean foothills up to 1,000 m (3,300 ft) above mean sea level, from southeastern Bolivia (Santa Cruz and Tarija departments) to Paraguay and northwestern Argentina, then west of the range of monachus, extending into the lowlands again in Río Negro and possibly Chubut provinces. Smaller than monachus, wings more prominently blue, grey of head darker.",
      "M. m. cotorra (Finsch, 1868) is found in southwestern Brazil (Mato Grosso, Mato Grosso do Sul, possibly Rio Grande do Sul) throughout the Río Paraguay and middle Paraná basins, as well as the Gran Chaco. It is essentially identical to M. m. calita, but reported as less yellow below and brighter overall.",
      "The subspecies' ranges meet in the general area of Paraguay, and there they are insufficiently delimited. The distinctness and delimitation of M. m. calita and M. m. cotorra especially require further study."
     ]
@@ -114,7 +114,7 @@
      "The monk parakeet and the cliff parakeet are the only two parrot species outside some members of the African lovebirds (Agapornis sp.) that build nests. Monk and cliff parakeets are unique among even nesting parrots for their construction of large, external nests in trees or manmade structures instead of using tree cavities.",
      "The monk parakeet is a gregarious species which often breeds colonially, building a single large nest with separate entrances for each pair. It is not uncommon, however, for pairs or individuals to nest outside of colonies, especially during the breeding season. In the wild, the colonies can become quite large, with pairs occupying separate \"apartments\" in composite nests that can reach the size of a small automobile. These nests can attract many other tenants, including some which cohabit with the monk parakeets. These tenants include many other birds, such as pigeons, sparrows, American kestrels, and yellow-billed teal, but mammals like red squirrels may also occupy a nest. Monk parakeets also sometimes breed in groups, with a Barcelona-based study finding that about 20% of monk parakeet breeding units are composed of three to five birds. These breeding groups can be made of both related and unrelated birds, and sometimes involve multiple females laying their eggs in one nest.",
      "Their 1–11 white eggs are incubated continuously by the female, during which time the male will provide her with food. Unusually for a parrot, monk parakeet pairs occasionally have helper individuals, often grown offspring, which assist with feeding the young (see kin selection).",
-     "Monk parakeets have an average lifespan in their natural environment of 6 years. However, monk parakeets in captivity can reach 25 – 30 years.",
+     "Monk parakeets have an average lifespan in their natural environment of 6 years. However, monk parakeets in captivity can reach 25–30 years.",
      "Monk parakeets are thought to have individual voice prints that allow them to recognize each other, independently from the used call type.",
      "In both their native South America, as well as areas where they have been introduced, monk parakeets are among the most destructive birds for crops. Several countries have implemented measures to control the spread of feral populations; nest removal is a common practice in the United States, and the United Kingdom's Department for the Environment, Food and Rural Affairs is planning to remove monk parakeet colonies, citing threats to infrastructure and potential crop damage.",
      "Feral populations are often descended from very small founder populations. Being as social and intelligent as they are, monk parakeets develop some cultural traditions, namely vocal dialects that differ between groups. In populations descended from a large number of birds, a range of \"dialects\" exists. If the founder population is small, however, a process similar to genetic drift may occur if prominent founders vocalize in an unusual \"dialect\", with this particular way of vocalizing becoming established in the resulting feral colony. For example, no fewer than three different \"dialects\" occur among the feral monk parrots of the Milford, Connecticut, metropolitan area."
@@ -221,7 +221,7 @@
     "level": 5,
     "paras": [
      "In 2012, a pair of monk parakeets attempted nesting in Watervliet, New York, about 240 km (150 mi) north of New York City, near Albany, New York.",
-     "They have also found a home in Brooklyn, and Queens, New York, notably in Green-Wood Cemetery, with some speculating they were accidentally released at John F. Kennedy Airport in the 1960s. They thrive in Brooklyn, Queens, and western Long Island due to their preference for nesting in utility poles; populations have not expanded to Manhattan because of the borough's underground wiring."
+     "They have also found a home in Brooklyn and Queens, New York, notably in Green-Wood Cemetery, with some speculating they were accidentally released at John F. Kennedy Airport in the 1960s. They thrive in Brooklyn, Queens, and western Long Island due to their preference for nesting in utility poles; populations have not expanded to Manhattan because of the borough's underground wiring."
     ]
    },
    {
@@ -242,7 +242,7 @@
     "h": "New Zealand/Australia",
     "level": 3,
     "paras": [
-     "New Zealand has been identified as at a high risk of invasion by the monk parakeet, given its favourable habitat and climate conditions, and its captive population on the island. Auckland has banned the sale, breeding, and distribution of monk parakeets since September 1, 2022, however, pre-existing monk parakeets can be kept. Monk parakeets, among some other parrots, have been classified as pests that compete with native birds and damage native trees.",
+     "New Zealand has been identified as at a high risk of invasion by the monk parakeet, given its favourable habitat and climate conditions, and its captive population on the island. Auckland has banned the sale, breeding, and distribution of monk parakeets since September 1, 2022; however, pre-existing monk parakeets can be kept. Monk parakeets, among some other parrots, have been classified as pests that compete with native birds and damage native trees.",
      "Australia is at risk for many of the same reasons as New Zealand, and large cities have reported high frequencies of escape incidents by this species. It is one of the most common bird species reported missing on lost pet websites."
     ]
    },

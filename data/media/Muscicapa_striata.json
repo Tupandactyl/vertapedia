@@ -1,10 +1,10 @@
 {
  "sci": "Muscicapa striata",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 12971,
   "name": "Muscicapa striata",
-  "observations": 45252,
+  "observations": 45029,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Spotted_flycatcher",
   "common": "Spotted Flycatcher"
  },
@@ -26,20 +26,20 @@
    "date": "2026-05-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/673204185/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Valia Pavlou, some rights reserved (CC BY-NC)",
-   "obs": 368576729,
-   "place": "Κρήτη, Καστέλλι, Κρήτη, GR",
-   "date": "2026-04-28"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/283322692/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Amanda Cogan Barber, some rights reserved (CC BY-NC)",
    "obs": 163785266,
    "place": null,
    "date": "2023-05-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/673204185/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Valia Pavlou, some rights reserved (CC BY-NC)",
+   "obs": 368576729,
+   "place": "Κρήτη, Καστέλλι, Κρήτη, GR",
+   "date": "2026-04-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/711352618/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Spotted flycatcher",
   "url": "https://en.wikipedia.org/wiki/Spotted_flycatcher",
-  "revision": 1374217120,
+  "revision": 1384851823,
   "sections": [
    {
     "h": null,

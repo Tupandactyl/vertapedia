@@ -1,29 +1,21 @@
 {
  "sci": "Progne tapera",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 11870,
   "name": "Progne tapera",
-  "observations": 6692,
+  "observations": 7214,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Brown-chested_martin",
   "common": "Brown-chested Martin"
  },
  "photos": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/631998408/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Wallace Almeida, some rights reserved (CC BY-SA)",
+   "license": "cc-by",
+   "attribution": "(c) Wallace Almeida, some rights reserved (CC BY)",
    "obs": 346688289,
    "place": "Chácara SantaClara - Brasilia - DF",
    "date": "2015-08-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338432963/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Pablo Edgardo Lucconi Grisolia, some rights reserved (CC BY-NC)",
-   "obs": 192746916,
-   "place": "Marcos Paz, Provincia de Buenos Aires, Argentina",
-   "date": "2023-11-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/576572303/{size}.jpg",
@@ -34,12 +26,12 @@
    "date": "2025-10-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102489291/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338432963/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) guagui, some rights reserved (CC BY-NC)",
-   "obs": 63820936,
-   "place": "Cuartel XII, Ramallo, Provincia de Buenos Aires, Argentina",
-   "date": "2020-10-30"
+   "attribution": "(c) Pablo Edgardo Lucconi Grisolia, some rights reserved (CC BY-NC)",
+   "obs": 192746916,
+   "place": "Marcos Paz, Provincia de Buenos Aires, Argentina",
+   "date": "2023-11-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597535185/{size}.jpg",
@@ -50,6 +42,14 @@
    "date": "2025-11-20"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102489291/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) guagui, some rights reserved (CC BY-NC)",
+   "obs": 63820936,
+   "place": "Cuartel XII, Ramallo, Provincia de Buenos Aires, Argentina",
+   "date": "2020-10-30"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/614165646/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) matthias_hoffmann, some rights reserved (CC BY-NC)",
@@ -58,12 +58,12 @@
    "date": "2026-02-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/728891906/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/233239067/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Marcelo Okamoto, some rights reserved (CC BY-NC)",
-   "obs": 397409960,
-   "place": "Parque Urbano do Bolaxa - RS-734 - Bolaxa, Rio Grande - RS, Brasil",
-   "date": "2021-01-30"
+   "attribution": "(c) Santi, some rights reserved (CC BY-NC)",
+   "obs": 136642593,
+   "place": "Lomas De San Martín, Córdoba, Argentina",
+   "date": "2020-04-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/452101599/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Brown-chested martin",
   "url": "https://en.wikipedia.org/wiki/Brown-chested_martin",
-  "revision": 1334123307,
+  "revision": 1387170908,
   "sections": [
    {
     "h": null,

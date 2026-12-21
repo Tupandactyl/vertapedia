@@ -1,14 +1,22 @@
 {
  "sci": "Pachycephala cinerea",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 144725,
   "name": "Pachycephala cinerea",
-  "observations": 385,
+  "observations": 396,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Mangrove_whistler",
   "common": "Mangrove Whistler"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/716569311/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sam Hambly, some rights reserved (CC BY-NC)",
+   "obs": 391088109,
+   "place": "Bang Khun Thian, Bangkok 10150, Thailand",
+   "date": "2026-08-14"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/173275689/{size}.jpeg",
    "license": "cc-by-nc",
@@ -16,22 +24,6 @@
    "obs": 103519734,
    "place": "200m of, Port Rd, Singapore",
    "date": "2021-12-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/420250340/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) ปิยภูมิ ช่องฉิมพลี, some rights reserved (CC BY-NC)",
-   "obs": 236233431,
-   "place": "เกาะลิบง ตำบล เกาะลิบง อำเภอ กันตัง ตรัง ประเทศไทย",
-   "date": "2023-03-22"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469866487/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Tushar Agarwal, some rights reserved (CC BY-NC)",
-   "obs": 261528853,
-   "place": "Sundarban National Park (West Bengal), Gosaba, West Bengal 743370, India",
-   "date": "2024-07-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470657209/{size}.jpeg",
@@ -42,12 +34,12 @@
    "date": "2025-02-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/17672201/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469866487/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) robbythai, some rights reserved (CC BY-NC)",
-   "obs": 12286117,
-   "place": "Kram, Klaeng District, Rayong, Thailand",
-   "date": "2018-04-22"
+   "attribution": "(c) Tushar Agarwal, some rights reserved (CC BY-NC)",
+   "obs": 261528853,
+   "place": "Sundarban National Park (West Bengal), Gosaba, West Bengal 743370, India",
+   "date": "2024-07-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253093641/{size}.jpg",
@@ -58,12 +50,20 @@
    "date": "2023-01-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484436678/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/420250340/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Samarth Jain, some rights reserved (CC BY-NC)",
-   "obs": 269428685,
-   "place": "swaraj dweep, 3, opposite opposit blue coral scuba centre, Govind Nagar, Sri Vijaya Puram, West Bengal 744211, India ",
-   "date": "2025-04-07"
+   "attribution": "(c) ปิยภูมิ ช่องฉิมพลี, some rights reserved (CC BY-NC)",
+   "obs": 236233431,
+   "place": "เกาะลิบง ตำบล เกาะลิบง อำเภอ กันตัง ตรัง ประเทศไทย",
+   "date": "2023-03-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/17672201/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) robbythai, some rights reserved (CC BY-NC)",
+   "obs": 12286117,
+   "place": "Kram, Klaeng District, Rayong, Thailand",
+   "date": "2018-04-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/581583877/{size}.jpg",

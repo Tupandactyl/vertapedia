@@ -1,10 +1,10 @@
 {
  "sci": "Jacamaralcyon tridactyla",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 1504,
   "name": "Jacamaralcyon tridactyla",
-  "observations": 164,
+  "observations": 177,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Three-toed_jacamar",
   "common": "Three-toed Jacamar"
  },
@@ -34,6 +34,14 @@
    "date": "2026-04-11"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/555746000/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 308066765,
+   "place": "Rio de Janeiro, BR",
+   "date": "2025-08-21"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/559583837/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Pedro Henrique Santos Pacheco, some rights reserved (CC BY-NC)",
@@ -50,14 +58,6 @@
    "date": "2025-08-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/600796241/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Gabi Astorga, some rights reserved (CC BY-NC)",
-   "obs": 331214436,
-   "place": "Rio de Janeiro, BR",
-   "date": "2025-10-11"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/454910295/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Larry Chen, some rights reserved (CC BY-NC)",
@@ -66,18 +66,18 @@
    "date": "2024-11-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/555746000/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 308066765,
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/600796241/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gabi Astorga, some rights reserved (CC BY-NC)",
+   "obs": 331214436,
    "place": "Rio de Janeiro, BR",
-   "date": "2025-08-21"
+   "date": "2025-10-11"
   }
  ],
  "wiki": {
   "title": "Three-toed jacamar",
   "url": "https://en.wikipedia.org/wiki/Three-toed_jacamar",
-  "revision": 1315193551,
+  "revision": 1379927238,
   "sections": [
    {
     "h": null,

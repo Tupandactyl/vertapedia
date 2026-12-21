@@ -1,10 +1,10 @@
 {
  "sci": "Cinnyris talatala",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 145187,
   "name": "Cinnyris talatala",
-  "observations": 2738,
+  "observations": 2910,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-bellied_sunbird",
   "common": "White-bellied Sunbird"
  },
@@ -42,22 +42,6 @@
    "date": "2021-07-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/312271476/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Sameer Shaik, some rights reserved (CC BY)",
-   "obs": 179375861,
-   "place": "eThekwini, ZA-NL, ZA",
-   "date": "2023-08-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/407964669/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Kerbusch, some rights reserved (CC BY-NC)",
-   "obs": 229806384,
-   "place": "C38, Kunene, NA",
-   "date": "2024-07-16"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15792104/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Peter Vos, some rights reserved (CC BY-NC)",
@@ -72,12 +56,28 @@
    "obs": 60200795,
    "place": "Ntchisi, Malawi",
    "date": "2020-08-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/407964669/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Kerbusch, some rights reserved (CC BY-NC)",
+   "obs": 229806384,
+   "place": "C38, Kunene, NA",
+   "date": "2024-07-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/312271476/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Sameer Shaik, some rights reserved (CC BY)",
+   "obs": 179375861,
+   "place": "eThekwini, ZA-NL, ZA",
+   "date": "2023-08-19"
   }
  ],
  "wiki": {
   "title": "White-bellied sunbird",
   "url": "https://en.wikipedia.org/wiki/White-bellied_sunbird",
-  "revision": 1315234961,
+  "revision": 1380715816,
   "sections": [
    {
     "h": null,

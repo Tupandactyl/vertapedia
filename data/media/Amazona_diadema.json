@@ -1,14 +1,22 @@
 {
  "sci": "Amazona diadema",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 1650085,
   "name": "Amazona diadema",
-  "observations": 58,
+  "observations": 62,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Diademed_amazon",
   "common": "Diademed Amazon"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/33771037/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Rogério Gribel, some rights reserved (CC BY-NC)",
+   "obs": 21801990,
+   "place": "Manaus - State of Amazonas, Brazil",
+   "date": "2019-03-30"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/544078639/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +32,14 @@
    "obs": 77734273,
    "place": "Manaus, State of Amazonas, Brazil",
    "date": "2018-02-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/748677208/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nereston (Nelinho) Camargo, some rights reserved (CC BY-NC)",
+   "obs": 407410210,
+   "place": "Manaus - AM, Brasil",
+   "date": "2026-10-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2887087/{size}.jpg",
@@ -42,14 +58,6 @@
    "date": "2022-10-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351478753/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Eduardo Augusto Ferreira, some rights reserved (CC BY-NC)",
-   "obs": 199314040,
-   "place": "Manaus, AM, Brasil",
-   "date": "2018-10-17"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/200971329/{size}.jpg",
    "license": "cc0",
    "attribution": "no rights reserved",
@@ -58,26 +66,18 @@
    "date": "2019-03-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/305787371/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351478753/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Ivo Carlos Zecchin, some rights reserved (CC BY-NC)",
-   "obs": 175922311,
-   "place": "Manaus - AM, Brasil",
-   "date": "2022-06-18"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/217712427/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) paulinab, some rights reserved (CC BY-NC)",
-   "obs": 128186416,
-   "place": "Novo Airão - State of Amazonas, 69730-000, Brazil",
-   "date": "2022-07-27"
+   "attribution": "(c) Eduardo Augusto Ferreira, some rights reserved (CC BY-NC)",
+   "obs": 199314040,
+   "place": "Manaus, AM, Brasil",
+   "date": "2018-10-17"
   }
  ],
  "wiki": {
   "title": "Diademed amazon",
   "url": "https://en.wikipedia.org/wiki/Diademed_amazon",
-  "revision": 1359537368,
+  "revision": 1380717100,
   "sections": [
    {
     "h": null,

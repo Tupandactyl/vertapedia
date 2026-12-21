@@ -1,22 +1,14 @@
 {
  "sci": "Zosterops mayottensis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 17462,
   "name": "Zosterops mayottensis",
-  "observations": 26,
+  "observations": 28,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Mayotte_white-eye",
   "common": "Mayotte White-eye"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/285618982/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) CORDENOS Thierry, some rights reserved (CC BY-NC)",
-   "obs": 165032372,
-   "place": "M'Tsangamouji, Mayotte",
-   "date": "2014-09-01"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/481813853/{size}.jpeg",
    "license": "cc-by-nc",
@@ -32,6 +24,14 @@
    "obs": 356007012,
    "place": "Grande-Terre, Dembeni, YT",
    "date": "2026-04-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/285618982/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) CORDENOS Thierry, some rights reserved (CC BY-NC)",
+   "obs": 165032372,
+   "place": "M'Tsangamouji, Mayotte",
+   "date": "2014-09-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/631045891/{size}.jpg",
@@ -50,14 +50,6 @@
    "date": "2025-10-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/402805344/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) dede_lachaume, some rights reserved (CC BY-NC)",
-   "obs": 227082743,
-   "place": "Kawéni, Mayotte",
-   "date": "2024-07-04"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629914198/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) philadelphe william, some rights reserved (CC BY-NC)",
@@ -66,18 +58,26 @@
    "date": "2026-03-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/713038140/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/402805344/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) maya_192, some rights reserved (CC BY-NC)",
-   "obs": 389279085,
-   "place": "Kani Kéli 97625, Mayotte",
-   "date": "2026-08-07"
+   "attribution": "(c) dede_lachaume, some rights reserved (CC BY-NC)",
+   "obs": 227082743,
+   "place": "Kawéni, Mayotte",
+   "date": "2024-07-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/762768529/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) alanbedfordshaw, some rights reserved (CC BY-SA)",
+   "obs": 414349422,
+   "place": "Mamoudzou, YT",
+   "date": "2026-11-12"
   }
  ],
  "wiki": {
   "title": "Mayotte white-eye",
   "url": "https://en.wikipedia.org/wiki/Mayotte_white-eye",
-  "revision": 1314805158,
+  "revision": 1380704947,
   "sections": [
    {
     "h": null,

@@ -1,14 +1,22 @@
 {
  "sci": "Cochoa purpurea",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 12919,
   "name": "Cochoa purpurea",
-  "observations": 26,
+  "observations": 28,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Purple_cochoa",
   "common": "Purple Cochoa"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/753170535/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) 觅虫记Liumingyu, some rights reserved (CC BY-NC)",
+   "obs": 409585948,
+   "place": "Kunming, CN-YN, CN",
+   "date": "2026-10-20"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/382483496/{size}.jpg",
    "license": "cc-by-nc",
@@ -34,20 +42,20 @@
    "date": "2026-08-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/680910460/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) 渔喵, some rights reserved (CC BY-NC-SA)",
-   "obs": 372616563,
-   "place": "Nyingtri, CN-XZ, CN",
-   "date": "2026-05-26"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/378143038/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) shivaprakash, some rights reserved (CC BY-NC)",
    "obs": 213960006,
    "place": "493X+H6J Eaglenest Wildlife Sanctuary, 790003",
    "date": "2024-04-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/680910460/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) 渔喵, some rights reserved (CC BY-NC-SA)",
+   "obs": 372616563,
+   "place": "Nyingtri, CN-XZ, CN",
+   "date": "2026-05-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/560591930/{size}.jpg",
@@ -64,14 +72,6 @@
    "obs": 216277313,
    "place": "Eaglenest Wildlife Sanctuary, 790003",
    "date": "2024-05-05"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/361603029/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) BioM_Akekachoke.B, some rights reserved (CC BY-NC)",
-   "obs": 204567354,
-   "place": "Chiang Mai, TH",
-   "date": "2024-03-30"
   }
  ],
  "wiki": {

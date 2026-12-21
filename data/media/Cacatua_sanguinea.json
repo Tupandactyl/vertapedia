@@ -1,10 +1,10 @@
 {
  "sci": "Cacatua sanguinea",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 116838,
   "name": "Cacatua sanguinea",
-  "observations": 16708,
+  "observations": 17881,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Little_corella",
   "common": "Little Corella"
  },
@@ -18,20 +18,20 @@
    "date": "2019-08-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/659920598/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jialin Yao, some rights reserved (CC BY-NC)",
-   "obs": 361591777,
-   "place": "Rowville VIC 3178, Australia",
-   "date": "2026-05-15"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/594571352/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Victoria, some rights reserved (CC BY-NC)",
    "obs": 328148443,
    "place": "Joondalup WA 6027, Australia",
    "date": "2025-11-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/659920598/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jialin Yao, some rights reserved (CC BY-NC)",
+   "obs": 361591777,
+   "place": "Rowville VIC 3178, Australia",
+   "date": "2026-05-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/626778014/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Little corella",
   "url": "https://en.wikipedia.org/wiki/Little_corella",
-  "revision": 1365796810,
+  "revision": 1379330966,
   "sections": [
    {
     "h": null,
@@ -95,7 +95,7 @@
      "C. s. normantoni",
      "C. s. transfreta",
      "C. s. gymnopis",
-     "C. s. westralensis (Mathews 1917)"
+     "C. s. westralensis (Mathews, 1917)"
     ]
    },
    {

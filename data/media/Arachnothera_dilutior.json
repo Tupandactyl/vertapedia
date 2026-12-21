@@ -1,14 +1,22 @@
 {
  "sci": "Arachnothera dilutior",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 201221,
   "name": "Arachnothera dilutior",
-  "observations": 47,
+  "observations": 58,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Pale_spiderhunter",
   "common": "Pale Spiderhunter"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761654423/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gideon Lam, some rights reserved (CC BY-NC)",
+   "obs": 413690424,
+   "place": "Puerto Princesa City, PH-PL, PH",
+   "date": "2026-11-09"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608609439/{size}.jpg",
    "license": "cc-by-nc",
@@ -42,6 +50,14 @@
    "date": "2025-01-21"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/506195568/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sebastian Ow, some rights reserved (CC BY-NC)",
+   "obs": 281773304,
+   "place": "Puerto Princesa, Palawan, Philippines",
+   "date": "2025-05-02"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/454283879/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) thehousebunting, some rights reserved (CC BY-NC)",
@@ -56,28 +72,12 @@
    "obs": 255155820,
    "place": "Bancao-bancao, Palawan, Philippines",
    "date": "2024-12-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/506195568/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Sebastian Ow, some rights reserved (CC BY-NC)",
-   "obs": 281773304,
-   "place": "Puerto Princesa, Palawan, Philippines",
-   "date": "2025-05-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/369893872/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) dbeeke, some rights reserved (CC BY-NC)",
-   "obs": 209030778,
-   "place": "Palawan, Puerto Princesa, Palawan, PH",
-   "date": "2024-03-30"
   }
  ],
  "wiki": {
   "title": "Pale spiderhunter",
   "url": "https://en.wikipedia.org/wiki/Pale_spiderhunter",
-  "revision": 1365975382,
+  "revision": 1385825900,
   "sections": [
    {
     "h": null,

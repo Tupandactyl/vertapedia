@@ -1,14 +1,22 @@
 {
  "sci": "Zoothera andromedae",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 13023,
   "name": "Zoothera andromedae",
-  "observations": 27,
+  "observations": 33,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Sunda_thrush",
   "common": "Sunda Thrush"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/749980777/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Farras Dary Firdaus Hussain, some rights reserved (CC BY-NC)",
+   "obs": 408045091,
+   "place": "Hutan, Ungaran Barat, Semarang Regency, Central Java, Indonesia",
+   "date": "2026-10-13"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/480107812/{size}.jpeg",
    "license": "cc-by-nc",
@@ -64,20 +72,12 @@
    "obs": 386553499,
    "place": "5H9P+JGM, Borogragal, Bonowarih, Kec. Karang Ploso, Kabupaten Malang, Jawa Timur 65152, Indonesia",
    "date": "2026-07-30"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/681047294/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) billyschofield, some rights reserved (CC BY-NC)",
-   "obs": 372694391,
-   "place": "Cianjur Regency, West Java, Indonesia",
-   "date": "2025-10-15"
   }
  ],
  "wiki": {
   "title": "Sunda thrush",
   "url": "https://en.wikipedia.org/wiki/Sunda_thrush",
-  "revision": 1349118420,
+  "revision": 1385827861,
   "sections": [
    {
     "h": null,
@@ -107,7 +107,7 @@
     "level": 2,
     "paras": [
      "Its natural habitat is typically tropical moist montane forests above 1,000 meters above sea level throughout most of its range but it has been recorded as low as 450 masl in Enggano Island, Lombok and Sumbawa.",
-     "This species has been assessed as IUCN Red List as Least-concern species. It is described rare in the Philippines, Bali and Java but is more common in Sumatra and Enggano Island. This species has a wide range and its preferrence for montane habitat means that a large area of habitat is more secure from deforestation due to inaccessibility."
+     "This species has been assessed as IUCN Red List as Least-concern species. It is described rare in the Philippines, Bali and Java but is more common in Sumatra and Enggano Island. This species has a wide range and its preference for montane habitat means that a large area of habitat is more secure from deforestation due to inaccessibility."
     ]
    }
   ]

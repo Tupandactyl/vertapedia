@@ -1,14 +1,22 @@
 {
  "sci": "Sturnia malabarica",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 145103,
   "name": "Sturnia malabarica",
-  "observations": 3901,
+  "observations": 4135,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Chestnut-tailed_starling",
   "common": "Chestnut-tailed Starling"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/756154380/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) cct1028, some rights reserved (CC BY-NC)",
+   "obs": 411074122,
+   "place": "973台灣花蓮縣吉安鄉",
+   "date": "2024-11-14"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110109441/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,20 +34,20 @@
    "date": "2023-02-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/76840122/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 48426331,
-   "place": "Kowloon Tsai, Hong Kong",
-   "date": "2020-05-31"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14278022/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Rejoice Gassah, some rights reserved (CC BY-NC)",
    "obs": 10306763,
    "place": "Hathikira T. E",
    "date": "2018-03-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/76840122/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 48426331,
+   "place": "Kowloon Tsai, Hong Kong",
+   "date": "2020-05-31"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/689009510/{size}.jpg",
@@ -50,28 +58,20 @@
    "date": "2026-06-27"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768361434/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) leewm66, some rights reserved (CC BY-NC)",
+   "obs": 417148418,
+   "place": "Phú Quốc",
+   "date": "2026-11-25"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/256221282/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Aniruddha Singhamahapatra, some rights reserved (CC BY-NC)",
    "obs": 148753440,
    "place": "Kadma, West Bengal, India",
    "date": "2023-02-13"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3002990/{size}.JPG",
-   "license": "cc-by-nc",
-   "attribution": "(c) Shantanu Paranjape, some rights reserved (CC BY-NC)",
-   "obs": 2671960,
-   "place": "sinhagad road hingane ",
-   "date": "2015-10-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/113683019/{size}.jpeg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) VarmaX, some rights reserved (CC BY-NC-SA)",
-   "obs": 69982984,
-   "place": "Amblipura, Eastwood Twp, HSR Layout, Bengaluru, Karnataka, India",
-   "date": "2021-02-22"
   }
  ],
  "wiki": {

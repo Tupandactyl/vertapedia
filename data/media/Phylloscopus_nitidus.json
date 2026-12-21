@@ -1,10 +1,10 @@
 {
  "sci": "Phylloscopus nitidus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 144925,
   "name": "Phylloscopus nitidus",
-  "observations": 974,
+  "observations": 1048,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Green_warbler",
   "common": "Green Warbler"
  },
@@ -12,7 +12,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/208254975/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Геннадий, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Геннадий Колотин, some rights reserved (CC BY-NC)",
    "obs": 122964361,
    "place": "Гамсутль, Респ. Дагестан, Россия, 368354",
    "date": "2022-05-11"
@@ -34,6 +34,14 @@
    "date": "2025-05-11"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/752163132/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Светлана Медведева, some rights reserved (CC BY-NC)",
+   "obs": 409117179,
+   "place": "поляна Чегет, Терскол, Кабардино-Балкарская Респ., Россия, 361605",
+   "date": "2026-09-05"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/405798230/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Журавлев Андрей Александрович, some rights reserved (CC BY-NC)",
@@ -50,42 +58,57 @@
    "date": "2024-09-29"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/752163131/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Светлана Медведева, some rights reserved (CC BY-NC)",
+   "obs": 409117180,
+   "place": "поляна Чегет, Терскол, Кабардино-Балкарская Респ., Россия, 361605",
+   "date": "2026-09-05"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/436870662/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Pål A. Olsvik, some rights reserved (CC BY)",
    "obs": 244871155,
    "place": "Værøy, Norge",
    "date": "2024-09-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/577964806/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Rakesh Dhareshwar, some rights reserved (CC BY-NC)",
-   "obs": 319713978,
-   "place": "Dombivli West, Dombivli, Maharashtra, India",
-   "date": "2009-02-22"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/576000178/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) משה נאמן, some rights reserved (CC BY-NC)",
-   "obs": 318694194,
-   "place": "ירושלים",
-   "date": "2022-10-21"
   }
  ],
  "wiki": {
   "title": "Green warbler",
   "url": "https://en.wikipedia.org/wiki/Green_warbler",
-  "revision": 1371737158,
+  "revision": 1388159195,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The green warbler (Phylloscopus nitidus), also known as green willow warbler or green leaf warbler, is a leaf warbler found in the Caucasus Mountains in southeastern Europe.",
-     "Like all leaf warblers, it was formerly placed in the \"Old World warbler\" assemblage, but now belongs to the new leaf-warbler family Phylloscopidae. The genus name Phylloscopus is from Ancient Greek phullon, \"leaf\", and skopos, \"seeker\" (from skopeo, \"to watch\"). The specific nitidus is from Latin and means \"shining\".",
-     "It is most closely related to the greenish warbler but is brighter in colour, and the underside is much more yellow. It has one strong and one faint wing bar, especially in young birds."
+     "The green warbler (Phylloscopus nitidus), also known as green willow warbler or green leaf warbler, is a species of leaf warbler in the family Phylloscopidae. A migratory species, during summer they breed in the Caucasus Mountains, northern Turkey, northern Iran and northwestern Afghanistan, forming monagamous couples, and winter in Sri Lanka and southern India."
+    ]
+   },
+   {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
+     "The green warbler was first described in 1843 by Edward Blyth, with the type locality being \"Calcutta\". The specific name nitidus is taken from Latin, and means 'brilliant, glittering', derived from nitere, meaning 'to shine'.",
+     "The species has in the past been considered by some taxonomic authorities to be a member of Seicercus or a subspecies of the Greenish warbler (Phylloscopus trochiloides), but a consensus that it is its own species in the genus Phylloscopus has subsequently formed among authorities."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "Green warblers usually weigh 7–9 g (0.25–0.32 oz) and have 5 cm (2.0 in) long tails and 6–6.5 cm (2.4–2.6 in) long wings. They are terrestrial and feed solely on invertebrates.",
+     "They begin to breed in their second year of life, forming monagamous couples. They make one attempt at breeding per year, constructing globular nests on the ground or cut banks, in which 4–5 eggs are deposited. The eggs hatch after a little over two weeks.",
+     "They have a generation time of 2 years, and a known maximum lifespan at a little under 8 years."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "The green warbler, a migratory bird is distributed over a vast range, breeding primarily in the Caucasus, northern Turkey, northern Iran and northwestern Afghanistan, and wintering mainly in Sri Lanka and the Indian state of Kerala, and to lesser extents in Karnataka and Tamil Nadu. It inhabits dense forests.",
+     "It had an estimated population of 1.7–3.4 million mature individuals and increasing in 2024. It was listed as a least-concern species by its 2024 IUCN Red List assessment."
     ]
    }
   ]

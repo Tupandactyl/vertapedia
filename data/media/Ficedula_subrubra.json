@@ -1,10 +1,10 @@
 {
  "sci": "Ficedula subrubra",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 13120,
   "name": "Ficedula subrubra",
-  "observations": 92,
+  "observations": 99,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Kashmir_flycatcher",
   "common": "Kashmir Flycatcher"
  },
@@ -42,14 +42,6 @@
    "date": "2021-01-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/468467279/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 260828120,
-   "place": "Sri Lanka",
-   "date": "2025-01-24"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/636435029/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Yui Hong Chiu, some rights reserved (CC BY-NC)",
@@ -58,12 +50,12 @@
    "date": "2026-04-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/610134037/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) ngaunt, some rights reserved (CC BY-NC)",
-   "obs": 335814889,
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/468467279/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 260828120,
    "place": "Sri Lanka",
-   "date": "2025-02-18"
+   "date": "2025-01-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/625781355/{size}.jpg",
@@ -72,12 +64,20 @@
    "obs": 343524904,
    "place": "Sri Lanka",
    "date": "2026-02-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/610134037/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) ngaunt, some rights reserved (CC BY-NC)",
+   "obs": 335814889,
+   "place": "Sri Lanka",
+   "date": "2025-02-18"
   }
  ],
  "wiki": {
   "title": "Kashmir flycatcher",
   "url": "https://en.wikipedia.org/wiki/Kashmir_flycatcher",
-  "revision": 1322141006,
+  "revision": 1379752304,
   "sections": [
    {
     "h": null,

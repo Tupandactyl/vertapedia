@@ -1,22 +1,14 @@
 {
  "sci": "Psilopogon auricularis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 979919,
   "name": "Psilopogon auricularis",
-  "observations": 127,
+  "observations": 132,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Necklaced_barbet",
   "common": "Necklaced Barbet"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/397011307/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) komrakova, some rights reserved (CC BY-NC)",
-   "obs": 224032157,
-   "place": "Đạ Chais, Lạc Dương, Lâm Đồng, Вьетнам",
-   "date": "2024-06-20"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6711040/{size}.jpeg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 5452646,
    "place": "Kon Ka Kinh, K'Bang, Gia Lai, Vietnam",
    "date": "2016-04-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/397011307/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) komrakova, some rights reserved (CC BY-NC)",
+   "obs": 224032157,
+   "place": "Đạ Chais, Lạc Dương, Lâm Đồng, Вьетнам",
+   "date": "2024-06-20"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/356741840/{size}.jpeg",
@@ -40,14 +40,6 @@
    "obs": 399849053,
    "place": "Vietnam",
    "date": "2026-03-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174965806/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jens Bokelaar, some rights reserved (CC BY-NC)",
-   "obs": 104221735,
-   "place": "Vietnam - Bach Ma NP",
-   "date": "2019-02-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/588382106/{size}.jpg",
@@ -72,12 +64,20 @@
    "obs": 209713502,
    "place": "Đạ Chais, Lạc Dương, Lâm Đồng, Вьетнам",
    "date": "2024-02-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174965806/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jens Bokelaar, some rights reserved (CC BY-NC)",
+   "obs": 104221735,
+   "place": "Vietnam - Bach Ma NP",
+   "date": "2019-02-25"
   }
  ],
  "wiki": {
   "title": "Necklaced barbet",
   "url": "https://en.wikipedia.org/wiki/Necklaced_barbet",
-  "revision": 1315019722,
+  "revision": 1380598197,
   "sections": [
    {
     "h": null,

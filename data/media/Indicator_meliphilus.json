@@ -1,14 +1,22 @@
 {
  "sci": "Indicator meliphilus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 17581,
   "name": "Indicator meliphilus",
-  "observations": 38,
+  "observations": 42,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Pallid_honeyguide",
   "common": "Pallid Honeyguide"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/765828111/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) sandilombard, some rights reserved (CC BY-NC)",
+   "obs": 415890055,
+   "place": "Honde Valley, Zimbabwe",
+   "date": "2022-03-11"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/438983596/{size}.jpg",
    "license": "cc-by-nc",
@@ -16,14 +24,6 @@
    "obs": 245952199,
    "place": "Arabuko Sokoke Forest, Kenya",
    "date": "2024-09-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/323926325/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Audrey Whitlock, some rights reserved (CC BY-NC)",
-   "obs": 185473940,
-   "place": "Mustafa's Farm, Diani Beach, Coast, Kenya",
-   "date": "2021-03-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/268578520/{size}.jpg",
@@ -34,12 +34,12 @@
    "date": "2023-03-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67921334/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/323926325/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Michael Woodruff, some rights reserved (CC BY-NC)",
-   "obs": 42770000,
-   "place": "Chipata, Zambia",
-   "date": "2018-02-05"
+   "attribution": "(c) Audrey Whitlock, some rights reserved (CC BY-NC)",
+   "obs": 185473940,
+   "place": "Mustafa's Farm, Diani Beach, Coast, Kenya",
+   "date": "2021-03-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67778159/{size}.jpg",
@@ -48,6 +48,14 @@
    "obs": 42679843,
    "place": "Chipata, Zambia",
    "date": "2018-02-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67921334/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Michael Woodruff, some rights reserved (CC BY-NC)",
+   "obs": 42770000,
+   "place": "Chipata, Zambia",
+   "date": "2018-02-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/710068565/{size}.jpg",
@@ -64,20 +72,12 @@
    "obs": 27461018,
    "place": "Kilosa, Tanzania",
    "date": "2007-11-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346199111/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) rguinness, some rights reserved (CC BY-NC)",
-   "obs": 196674710,
-   "place": "Link Road Blantyre, Malawi",
-   "date": "2024-01-14"
   }
  ],
  "wiki": {
   "title": "Pallid honeyguide",
   "url": "https://en.wikipedia.org/wiki/Pallid_honeyguide",
-  "revision": 1374956129,
+  "revision": 1380574738,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Grallaria albigula",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 116889,
   "name": "Grallaria albigula",
-  "observations": 17,
+  "observations": 19,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-throated_antpitta",
   "common": "White-throated Antpitta"
  },
@@ -34,12 +34,28 @@
    "date": "2026-02-14"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761838315/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Marisel Morales, some rights reserved (CC BY-NC)",
+   "obs": 413890697,
+   "place": "84F2+MC, San Francisco, Jujuy, Argentina",
+   "date": "2026-11-09"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/490421182/{size}.jpeg",
    "license": "cc0",
    "attribution": "no rights reserved",
    "obs": 272595653,
    "place": "Parque Nacional Calilegua, S/Nº, San Lorenzo, Y4514 Calilegua, Jujuy, Argentina",
    "date": "2025-04-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/751268384/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Martin Kennewell, some rights reserved (CC BY-NC)",
+   "obs": 408680615,
+   "place": "El Bosque de los Helechos Gigantes, Florida, Bolivia",
+   "date": "2023-09-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/487102273/{size}.jpeg",
@@ -61,7 +77,7 @@
  "wiki": {
   "title": "White-throated antpitta",
   "url": "https://en.wikipedia.org/wiki/White-throated_antpitta",
-  "revision": 1337032532,
+  "revision": 1379676156,
   "sections": [
    {
     "h": null,

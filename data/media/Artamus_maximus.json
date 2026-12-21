@@ -1,10 +1,10 @@
 {
  "sci": "Artamus maximus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 8075,
   "name": "Artamus maximus",
-  "observations": 32,
+  "observations": 34,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Great_woodswallow",
   "common": "Great Woodswallow"
  },
@@ -34,20 +34,20 @@
    "date": "2015-07-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/315364483/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Alex Slavenko, some rights reserved (CC BY-NC)",
-   "obs": 180995069,
-   "place": "Koiari Rural LLG, Papua New Guinea",
-   "date": "2015-08-21"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/574252867/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Jackson Frost, some rights reserved (CC BY-NC)",
    "obs": 317780204,
    "place": "Tambul District, Western Highlands Province, Papua New Guinea",
    "date": "2025-09-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/315364483/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Alex Slavenko, some rights reserved (CC BY-NC)",
+   "obs": 180995069,
+   "place": "Koiari Rural LLG, Papua New Guinea",
+   "date": "2015-08-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/581469886/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Great woodswallow",
   "url": "https://en.wikipedia.org/wiki/Great_woodswallow",
-  "revision": 1337310042,
+  "revision": 1380441902,
   "sections": [
    {
     "h": null,

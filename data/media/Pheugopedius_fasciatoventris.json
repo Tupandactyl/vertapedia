@@ -1,10 +1,10 @@
 {
  "sci": "Pheugopedius fasciatoventris",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 144857,
   "name": "Pheugopedius fasciatoventris",
-  "observations": 264,
+  "observations": 272,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black-bellied_wren",
   "common": "Black-bellied Wren"
  },
@@ -26,6 +26,14 @@
    "date": "2023-04-07"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/355047464/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Barry Cottam, some rights reserved (CC BY)",
+   "obs": 201163252,
+   "place": "Provincia de Puntarenas, Golfito, Costa Rica",
+   "date": "2018-03-03"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/258474903/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) brendanboyd, some rights reserved (CC BY)",
@@ -42,14 +50,6 @@
    "date": "2023-10-31"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617162954/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Art Riz, some rights reserved (CC BY-NC-SA)",
-   "obs": 339280190,
-   "place": "Panamá, Panamá, Panama",
-   "date": "2026-02-07"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/152735526/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Jess Morton, some rights reserved (CC BY-NC)",
@@ -58,12 +58,12 @@
    "date": "2019-03-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/355047464/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Barry Cottam, some rights reserved (CC BY)",
-   "obs": 201163252,
-   "place": "Provincia de Puntarenas, Golfito, Costa Rica",
-   "date": "2018-03-03"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617162954/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Art Riz, some rights reserved (CC BY-NC-SA)",
+   "obs": 339280190,
+   "place": "Panamá, Panamá, Panama",
+   "date": "2026-02-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/485717296/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Black-bellied wren",
   "url": "https://en.wikipedia.org/wiki/Black-bellied_wren",
-  "revision": 1313816927,
+  "revision": 1379908406,
   "sections": [
    {
     "h": null,

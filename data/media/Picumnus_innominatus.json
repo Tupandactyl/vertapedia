@@ -1,10 +1,10 @@
 {
  "sci": "Picumnus innominatus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 17802,
   "name": "Picumnus innominatus",
-  "observations": 1149,
+  "observations": 1226,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Speckled_piculet",
   "common": "Speckled Piculet"
  },
@@ -42,20 +42,20 @@
    "date": "2026-03-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/631297539/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) sujeeth anne, some rights reserved (CC BY-NC)",
-   "obs": 346331063,
-   "place": "HPX7+8CM, Maredumilli, Andhra Pradesh 533295, India",
-   "date": "2025-05-21"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/297079839/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Avinash Bhagat, some rights reserved (CC BY-NC)",
    "obs": 171218580,
    "place": "Sattal, Uttarakhand 263136, India",
    "date": "2023-02-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/631297539/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) sujeeth anne, some rights reserved (CC BY-NC)",
+   "obs": 346331063,
+   "place": "HPX7+8CM, Maredumilli, Andhra Pradesh 533295, India",
+   "date": "2025-05-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/163039386/{size}.jpeg",
@@ -77,52 +77,47 @@
  "wiki": {
   "title": "Speckled piculet",
   "url": "https://en.wikipedia.org/wiki/Speckled_piculet",
-  "revision": 1370401697,
+  "revision": 1388239282,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The speckled piculet (Picumnus innominatus) is a species of bird in the family Picidae. It is found in India, China and Southeast Asia."
+     "The speckled piculet (Picumnus innominatus) is a bird species in the family Picidae. It occus in India, China and Southeast Asia, where it lives in forests at elevations of up to about 2,500 m (8,200 ft)."
     ]
    },
    {
     "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "The speckled piculet was formally described in 1836 by the English zoologist Edward Burton under the current binomial name Picumnus innominatus from a specimen collected in the \"Himalayas\". The locality is taken to be the state of Sikkim in northeast India. The specific epithet innominatus is Latin meaning \"unnamed\".",
+     "The speckled piculet was first described by Edward Burton in 1836 under the current binomial name Picumnus innominatus based on a specimen collected in Sikkim. The specific epithet innominatus is Latin, meaning 'unnamed'.",
      "Three subspecies are recognised:",
-     "P. i. innominatus Burton, 1836 – northeast Afghanistan, north Pakistan, Kashmir to southeast Tibet, Nepal and northeast India",
-     "P. i. malayorum Hartert, EJO, 1912 – south, east India to south China, Indochina, Sumatra and Borneo",
-     "P. i. chinensis (Hargitt, 1881) – central, east, south China"
+     "P. i. innominatus Burton, 1836 – the nominotypical subspecies occurs in northeast Afghanistan, north Pakistan, Kashmir to southeast Tibet, Nepal and northeast India",
+     "P. i. chinensis proposed by Edward Hargitt in 1881 occurs in central, eastern and southern China; chinensis is a toponym in modern Latin, meaning 'Chinese, of China'",
+     "P. i. malayorum proposed by Ernst Hartert in 1912 occurs in southern and eastern India to southern China, Indochina, Sumatra and Borneo; malayorum is a toponym in modern Latin, meaning 'of the Malayas/Malays'"
     ]
    },
    {
     "h": "Description",
     "level": 2,
     "paras": [
-     "The male and female birds look alike. They have olive-green backs, with two white stripes on the side of their heads. The male bird has orange and brown on the forecrown. They have a creamy-white coloring below, with black spots. There is a dark green band near the eyes."
+     "The speckled piculet has an olive-green back with two white stripes on the side of the head, a dark green band near their eyes, creamy-white colouring below with black spots. The male has orange and brown on the forecrown. It has about 3 cm (1.2 in) long tails, 5–5.5 cm (2.0–2.2 in) long wings and weighs about 10–13 g (0.35–0.46 oz)."
     ]
    },
    {
     "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "It is found in the Indian subcontinent and Southeast Asia, ranging across Bangladesh, Bhutan, Cambodia, Hong Kong, India, Indonesia, Laos, Malaysia, Myanmar, Nepal, Pakistan, Thailand, Tibet and Vietnam. Its natural habitats are boreal forests, subtropical or tropical moist lowland forest, and subtropical or tropical moist montane forest. In India, it is found in the Himalayan foothills, up to an altitude of about 2500m. It can be found in bamboo jungles."
+     "The speckled piculet is distributed in the Indian subcontinent and Southeast Asia, ranging from Pakistan, Nepal, India,  Bangladesh, Bhutan, to Myanmar, Thailand, Malaysia, Indonesia, Cambodia, Laos, Vietnam and China. It inhabits coniferous forests, subtropical or tropical moist lowland forest, subtropical or tropical moist montane forest and bamboo jungles up to an elevation of about 2,500 m (8,200 ft)",
+     "The global population is thought to be above 10,000 individuals with a declining trend; it is listed as a least-concern species on the IUCN Red List."
     ]
    },
    {
-    "h": "Behavior",
+    "h": "Behaviour and ecology",
     "level": 2,
     "paras": [
-     "They usually move about in pairs, on thin branches, and sometimes hang from the branch, upside-down. Their behavior is quite similar to that of woodpeckers."
-    ]
-   },
-   {
-    "h": "Food and feeding",
-    "level": 2,
-    "paras": [
-     "The speckled piculet has a diet consisting of ants and termites."
+     "The speckled piculet usually moves about in pairs on thin branches, and sometimes hangs from the branch upside-down.",
+     "Its diet consist of ants and termites."
     ]
    }
   ]

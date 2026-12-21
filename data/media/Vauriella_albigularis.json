@@ -1,10 +1,10 @@
 {
  "sci": "Vauriella albigularis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 145051,
   "name": "Vauriella albigularis",
-  "observations": 6,
+  "observations": 8,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-throated_jungle_flycatcher",
   "common": "Negros Jungle-Flycatcher"
  },
@@ -27,8 +27,8 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/645169237/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jim Moore (Maryland), some rights reserved (CC BY-NC)",
+   "license": "cc-by",
+   "attribution": "(c) Jim Moore (Maryland), some rights reserved (CC BY)",
    "obs": 353620767,
    "place": "Negros Occidental, PH",
    "date": "2026-04-05"
@@ -40,12 +40,20 @@
    "obs": 310743164,
    "place": "Philippines",
    "date": "2025-04-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761106290/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) frogtime, some rights reserved (CC BY-NC)",
+   "obs": 413523113,
+   "place": "Philippines",
+   "date": "2026-11-06"
   }
  ],
  "wiki": {
   "title": "White-throated jungle flycatcher",
   "url": "https://en.wikipedia.org/wiki/White-throated_jungle_flycatcher",
-  "revision": 1377202396,
+  "revision": 1390007838,
   "sections": [
    {
     "h": null,

@@ -1,14 +1,22 @@
 {
  "sci": "Lanius giganteus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 1286962,
   "name": "Lanius giganteus",
   "observations": 56,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Giant_grey_shrike",
-  "common": "Giant Shrike"
+  "common": "Giant Gray Shrike"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/554063441/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) 管牧山, some rights reserved (CC BY-NC)",
+   "obs": 307259851,
+   "place": "中国青海省玉树藏族自治州称多县",
+   "date": "2025-08-13"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/576527344/{size}.jpg",
    "license": "cc-by-nc",
@@ -18,12 +26,12 @@
    "date": "2025-05-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/554063441/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/564893212/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) 管牧山, some rights reserved (CC BY-NC)",
-   "obs": 307259851,
-   "place": "中国青海省玉树藏族自治州称多县",
-   "date": "2025-08-13"
+   "attribution": "(c) darklighter, some rights reserved (CC BY-NC)",
+   "obs": 312847011,
+   "place": "中国青海省海西蒙古族藏族自治州都兰县",
+   "date": "2025-07-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/557611375/{size}.jpg",
@@ -34,20 +42,20 @@
    "date": "2025-08-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/698836151/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Erik Atwell, some rights reserved (CC BY-NC)",
-   "obs": 381897041,
-   "place": "Aba, Sichuan, CN",
-   "date": "2026-07-14"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/741322020/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) ppsamm, some rights reserved (CC BY-NC)",
    "obs": 403731801,
    "place": "玉树市, 玉树藏族自治州, 青海省, CN",
    "date": "2026-09-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/698836151/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Erik Atwell, some rights reserved (CC BY-NC)",
+   "obs": 381897041,
+   "place": "Aba, Sichuan, CN",
+   "date": "2026-07-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/533478836/{size}.jpg",

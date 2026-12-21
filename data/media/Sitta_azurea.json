@@ -1,10 +1,10 @@
 {
  "sci": "Sitta azurea",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 14810,
   "name": "Sitta azurea",
-  "observations": 227,
+  "observations": 234,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Blue_nuthatch",
   "common": "Blue Nuthatch"
  },
@@ -42,22 +42,6 @@
    "date": "2024-06-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/233674837/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Shalahuddin Averroes Supartha, some rights reserved (CC BY-NC)",
-   "obs": 136876861,
-   "place": "Jawa Barat, ID",
-   "date": "2022-09-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/395633092/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) damiangan, some rights reserved (CC BY-NC)",
-   "obs": 223293797,
-   "place": "Bukit Fraser",
-   "date": "2024-06-17"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/83632993/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Attila Steiner, some rights reserved (CC BY-NC)",
@@ -66,12 +50,28 @@
    "date": "2019-07-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/515370126/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/233674837/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Mohd Syafiq Sivakumaran Bin Abdullah, some rights reserved (CC BY-NC)",
-   "obs": 286663344,
-   "place": "Jalan Mager, Bukit Fraser, Selangor, MY",
-   "date": "2025-06-02"
+   "attribution": "(c) Shalahuddin Averroes Supartha, some rights reserved (CC BY-NC)",
+   "obs": 136876861,
+   "place": "Jawa Barat, ID",
+   "date": "2022-09-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/394318775/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Niran Anurakpongsathorn, some rights reserved (CC BY-NC)",
+   "obs": 222592083,
+   "place": "Fraser's Hill, Pahang, Malaysia",
+   "date": "2024-06-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/395633092/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) damiangan, some rights reserved (CC BY-NC)",
+   "obs": 223293797,
+   "place": "Bukit Fraser",
+   "date": "2024-06-17"
   }
  ],
  "wiki": {

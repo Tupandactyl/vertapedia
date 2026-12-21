@@ -1,14 +1,22 @@
 {
  "sci": "Garrulus lidthi",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 8086,
   "name": "Garrulus lidthi",
-  "observations": 93,
+  "observations": 96,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Lidth's_jay",
   "common": "Lidth's Jay"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/572712640/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Hiroki Shudo, some rights reserved (CC BY-NC)",
+   "obs": 316964564,
+   "place": "Kagoshima, JP",
+   "date": "2025-08-18"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387742719/{size}.jpg",
    "license": "cc-by-nc",
@@ -16,30 +24,6 @@
    "obs": 219082303,
    "place": "Kagoshima, JP",
    "date": "2024-05-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/566812848/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) e2gb, some rights reserved (CC BY-NC)",
-   "obs": 313850588,
-   "place": "Kagoshima, JP",
-   "date": "2025-09-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/420623541/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) かわう, some rights reserved (CC BY-NC)",
-   "obs": 236429412,
-   "place": "Kagoshima, JP",
-   "date": "2024-08-17"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/309597502/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jon Aull, some rights reserved (CC BY-NC)",
-   "obs": 177966257,
-   "place": "Kagoshima, JP",
-   "date": "2023-08-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617173118/{size}.jpg",
@@ -58,26 +42,42 @@
    "date": "2023-08-12"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/309597502/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jon Aull, some rights reserved (CC BY-NC)",
+   "obs": 177966257,
+   "place": "Kagoshima, JP",
+   "date": "2023-08-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/566812848/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) e2gb, some rights reserved (CC BY-NC)",
+   "obs": 313850588,
+   "place": "Kagoshima, JP",
+   "date": "2025-09-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/420623541/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) かわう, some rights reserved (CC BY-NC)",
+   "obs": 236429412,
+   "place": "Kagoshima, JP",
+   "date": "2024-08-17"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/587588299/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) kaeliswift, some rights reserved (CC BY-NC)",
    "obs": 324621974,
    "place": "Kagoshima, JP",
    "date": "2023-07-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/720090228/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Yuki_Wakabayashi, some rights reserved (CC BY-NC)",
-   "obs": 392897640,
-   "place": "Kagoshima, JP",
-   "date": "2021-03-23"
   }
  ],
  "wiki": {
   "title": "Lidth's jay",
   "url": "https://en.wikipedia.org/wiki/Lidth%27s_jay",
-  "revision": 1346240695,
+  "revision": 1380620404,
   "sections": [
    {
     "h": null,

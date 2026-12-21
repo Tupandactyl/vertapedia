@@ -1,14 +1,22 @@
 {
  "sci": "Rhipidura leucothorax",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 8158,
   "name": "Rhipidura leucothorax",
-  "observations": 6,
+  "observations": 8,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-bellied_thicket_fantail",
   "common": "White-bellied Thicket-Fantail"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/758733406/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Oscar Thomas, some rights reserved (CC BY-NC)",
+   "obs": 412358498,
+   "place": "Tufi, Ijivitari District, Northern Province, Papua New Guinea",
+   "date": "2026-10-25"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/334272652/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,12 +32,20 @@
    "obs": 131438169,
    "place": "Nimbokrang (Isyo Hills), Jayapura Regency, Papua, Indonesia",
    "date": "2022-06-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/755349366/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dan Brown - Wild Discovery tours, some rights reserved (CC BY-NC)",
+   "obs": 410676961,
+   "place": "Ijivitari District, Northern Province, Papua New Guinea",
+   "date": "2026-10-24"
   }
  ],
  "wiki": {
   "title": "White-bellied thicket fantail",
   "url": "https://en.wikipedia.org/wiki/White-bellied_thicket_fantail",
-  "revision": 1315368876,
+  "revision": 1380703752,
   "sections": [
    {
     "h": null,
@@ -71,72 +87,5 @@
    }
   ]
  },
- "curated": [],
- "commons": [
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Rhipidura_leucothorax_-_The_Birds_of_New_Guinea_%28cropped%29.jpg/960px-Rhipidura_leucothorax_-_The_Birds_of_New_Guinea_%28cropped%29.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Rhipidura_leucothorax_-_The_Birds_of_New_Guinea_(cropped).jpg",
-   "license": "Public domain",
-   "artist": "William Matthew Hart",
-   "title": "Rhipidura leucothorax - The Birds of New Guinea (cropped).jpg"
-  },
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Naturalis_Biodiversity_Center_-_RMNH.AVES.135443_1_-_Rhipidura_leucothorax_leucothorax_Salvadori%2C_1874_-_Monarchidae_-_bird_skin_specimen.jpeg/960px-Naturalis_Biodiversity_Center_-_RMNH.AVES.135443_1_-_Rhipidura_leucothorax_leucothorax_Salvadori%2C_1874_-_Monarchidae_-_bird_skin_specimen.jpeg",
-   "page": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.AVES.135443_1_-_Rhipidura_leucothorax_leucothorax_Salvadori,_1874_-_Monarchidae_-_bird_skin_specimen.jpeg",
-   "license": "CC0",
-   "artist": "Salvadori, 1874",
-   "title": "Naturalis Biodiversity Center - RMNH.AVES.135443 1 - Rhipidura leucothorax leucothorax Salvadori, 1874 - Monarchidae - bird skin specimen.jpeg"
-  },
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Naturalis_Biodiversity_Center_-_RMNH.AVES.135443_2_-_Rhipidura_leucothorax_leucothorax_Salvadori%2C_1874_-_Monarchidae_-_bird_skin_specimen.jpeg/960px-Naturalis_Biodiversity_Center_-_RMNH.AVES.135443_2_-_Rhipidura_leucothorax_leucothorax_Salvadori%2C_1874_-_Monarchidae_-_bird_skin_specimen.jpeg",
-   "page": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.AVES.135443_2_-_Rhipidura_leucothorax_leucothorax_Salvadori,_1874_-_Monarchidae_-_bird_skin_specimen.jpeg",
-   "license": "CC0",
-   "artist": "Salvadori, 1874",
-   "title": "Naturalis Biodiversity Center - RMNH.AVES.135443 2 - Rhipidura leucothorax leucothorax Salvadori, 1874 - Monarchidae - bird skin specimen.jpeg"
-  },
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Naturalis_Biodiversity_Center_-_RMNH.AVES.135444_1_-_Rhipidura_leucothorax_leucothorax_Salvadori%2C_1874_-_Monarchidae_-_bird_skin_specimen.jpeg/960px-Naturalis_Biodiversity_Center_-_RMNH.AVES.135444_1_-_Rhipidura_leucothorax_leucothorax_Salvadori%2C_1874_-_Monarchidae_-_bird_skin_specimen.jpeg",
-   "page": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.AVES.135444_1_-_Rhipidura_leucothorax_leucothorax_Salvadori,_1874_-_Monarchidae_-_bird_skin_specimen.jpeg",
-   "license": "CC0",
-   "artist": "Salvadori, 1874",
-   "title": "Naturalis Biodiversity Center - RMNH.AVES.135444 1 - Rhipidura leucothorax leucothorax Salvadori, 1874 - Monarchidae - bird skin specimen.jpeg"
-  },
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Naturalis_Biodiversity_Center_-_RMNH.AVES.135444_2_-_Rhipidura_leucothorax_leucothorax_Salvadori%2C_1874_-_Monarchidae_-_bird_skin_specimen.jpeg/960px-Naturalis_Biodiversity_Center_-_RMNH.AVES.135444_2_-_Rhipidura_leucothorax_leucothorax_Salvadori%2C_1874_-_Monarchidae_-_bird_skin_specimen.jpeg",
-   "page": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.AVES.135444_2_-_Rhipidura_leucothorax_leucothorax_Salvadori,_1874_-_Monarchidae_-_bird_skin_specimen.jpeg",
-   "license": "CC0",
-   "artist": "Salvadori, 1874",
-   "title": "Naturalis Biodiversity Center - RMNH.AVES.135444 2 - Rhipidura leucothorax leucothorax Salvadori, 1874 - Monarchidae - bird skin specimen.jpeg"
-  },
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Naturalis_Biodiversity_Center_-_RMNH.AVES.135445_1_-_Rhipidura_leucothorax_leucothorax_Salvadori%2C_1874_-_Monarchidae_-_bird_skin_specimen.jpeg/960px-Naturalis_Biodiversity_Center_-_RMNH.AVES.135445_1_-_Rhipidura_leucothorax_leucothorax_Salvadori%2C_1874_-_Monarchidae_-_bird_skin_specimen.jpeg",
-   "page": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.AVES.135445_1_-_Rhipidura_leucothorax_leucothorax_Salvadori,_1874_-_Monarchidae_-_bird_skin_specimen.jpeg",
-   "license": "CC0",
-   "artist": "Salvadori, 1874",
-   "title": "Naturalis Biodiversity Center - RMNH.AVES.135445 1 - Rhipidura leucothorax leucothorax Salvadori, 1874 - Monarchidae - bird skin specimen.jpeg"
-  },
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Naturalis_Biodiversity_Center_-_RMNH.AVES.135445_2_-_Rhipidura_leucothorax_leucothorax_Salvadori%2C_1874_-_Monarchidae_-_bird_skin_specimen.jpeg/960px-Naturalis_Biodiversity_Center_-_RMNH.AVES.135445_2_-_Rhipidura_leucothorax_leucothorax_Salvadori%2C_1874_-_Monarchidae_-_bird_skin_specimen.jpeg",
-   "page": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.AVES.135445_2_-_Rhipidura_leucothorax_leucothorax_Salvadori,_1874_-_Monarchidae_-_bird_skin_specimen.jpeg",
-   "license": "CC0",
-   "artist": "Salvadori, 1874",
-   "title": "Naturalis Biodiversity Center - RMNH.AVES.135445 2 - Rhipidura leucothorax leucothorax Salvadori, 1874 - Monarchidae - bird skin specimen.jpeg"
-  },
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Naturalis_Biodiversity_Center_-_RMNH.AVES.135446_1_-_Rhipidura_leucothorax_leucothorax_Salvadori%2C_1874_-_Monarchidae_-_bird_skin_specimen.jpeg/960px-Naturalis_Biodiversity_Center_-_RMNH.AVES.135446_1_-_Rhipidura_leucothorax_leucothorax_Salvadori%2C_1874_-_Monarchidae_-_bird_skin_specimen.jpeg",
-   "page": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.AVES.135446_1_-_Rhipidura_leucothorax_leucothorax_Salvadori,_1874_-_Monarchidae_-_bird_skin_specimen.jpeg",
-   "license": "CC0",
-   "artist": "Salvadori, 1874",
-   "title": "Naturalis Biodiversity Center - RMNH.AVES.135446 1 - Rhipidura leucothorax leucothorax Salvadori, 1874 - Monarchidae - bird skin specimen.jpeg"
-  }
- ],
- "commons_checked": "2026-11-16"
+ "curated": []
 }

@@ -1,10 +1,10 @@
 {
  "sci": "Prunella modularis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 13988,
   "name": "Prunella modularis",
-  "observations": 46128,
+  "observations": 47744,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Dunnock",
   "common": "Dunnock"
  },
@@ -16,6 +16,14 @@
    "obs": 29771329,
    "place": "A Fonsagrada, Lugo, España",
    "date": "2014-05-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/702664656/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Пакалнис Дэниел, some rights reserved (CC BY-NC)",
+   "obs": 383896273,
+   "place": "Дубенский р-н, Тульская обл., Россия",
+   "date": "2026-01-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/121130601/{size}.jpg",
@@ -32,14 +40,6 @@
    "obs": 156076333,
    "place": "Троицкий Адм. округ, Москва, Россия",
    "date": "2023-04-22"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/702664656/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Пакалнис Дэниел, some rights reserved (CC BY-NC)",
-   "obs": 383896273,
-   "place": "Дубенский р-н, Тульская обл., Россия",
-   "date": "2026-01-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/183291519/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Dunnock",
   "url": "https://en.wikipedia.org/wiki/Dunnock",
-  "revision": 1378602868,
+  "revision": 1386475654,
   "sections": [
    {
     "h": null,
@@ -116,7 +116,7 @@
     "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "Dunnocks are native to large areas of Eurasia, inhabiting much of Europe and southwest Asia including Lebanon, northern Iran, and the Caucasus. It is the only accentor commonly found in temperate lowland areas; the others all inhabit upland areas, or (Siberian accentor) subarctic lowlands. Favoured habitats include woodlands, shrubs, gardens, and hedgerows where they typically feed on the ground, often seeking out detritivores as food.",
+     "Dunnocks are native to large areas of Eurasia, inhabiting much of Europe and southwest Asia including Lebanon, northern Iran, and the Caucasus. It is the only accentor commonly found in temperate lowland areas; the others all inhabit upland areas, or (Siberian accentor) subarctic lowlands. Favoured habitats include woodlands, shrubs, gardens, and hedgerows where they typically feed on the ground, often seeking out detritivores as food, though it will take seeds, especially in Winter.",
      "Dunnocks were intentionally introduced into New Zealand during the 19th century, and are now widely distributed around the country and some offshore islands."
     ]
    },
@@ -138,7 +138,7 @@
     "h": "Mating systems",
     "level": 3,
     "paras": [
-     "The dunnock possesses variable mating systems. Females are often polyandrous, breeding with two or more males at once, which is quite rare among birds. This multiple mating system leads to the development of sperm competition amongst the male suitors. DNA fingerprinting has shown that chicks within a brood often have different fathers, depending on the success of the males at monopolising the female.  Males try to ensure their paternity by pecking at the cloaca of the female to stimulate ejection of rival males' sperm. Dunnocks take just one-tenth of a second to copulate and can mate more than 100 times a day. Males provide parental care in proportion to their mating success, so two males and a female can commonly be seen provisioning nestlings at one nest.",
+     "The dunnock possesses variable mating systems. Females are often polyandrous, breeding with two or more males at once, which is quite rare among birds. This multiple mating system leads to the development of sperm competition amongst the male suitors. DNA fingerprinting has shown that chicks within a brood often have different fathers, depending on the success of the males at monopolising the female.  Males try to ensure their paternity by pecking at the cloaca. of the female to stimulate ejection of rival males' sperm. Dunnocks take just one-tenth of a second to copulate and can mate more than 100 times a day. Males provide parental care in proportion to their mating success, so two males and a female can commonly be seen provisioning nestlings at one nest.",
      "Other mating systems also exist within dunnock populations, depending on the ratio of male to females and the overlap of territories. When only one female and one male territory overlap, monogamy is preferred. Sometimes, two or three adjacent female territories overlap one male territory, and so polygyny is favoured, with the male monopolising several females. Polygynandry also exists, in which two males jointly defend a territory containing several females.  Polyandry, though, is the most common mating system of dunnocks found in nature.  Depending on the population, males generally have the best reproductive success in polygynous populations, while females have the advantage during polyandry.",
      "Studies have illustrated the fluidity of dunnock mating systems. When given food in abundance, female territory size is reduced drastically. Consequently, males can more easily monopolise the females. Thus, the mating system can be shifted from one that favours female success (polyandry), to one that promotes male success (monogamy, polygynandry, or polygyny)."
     ]

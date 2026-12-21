@@ -1,10 +1,10 @@
 {
  "sci": "Halcyon malimbica",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 2341,
   "name": "Halcyon malimbica",
-  "observations": 648,
+  "observations": 708,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Blue-breasted_kingfisher",
   "common": "Blue-breasted Kingfisher"
  },
@@ -34,6 +34,14 @@
    "date": "2012-01-19"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766701018/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sam Schaack, some rights reserved (CC BY-NC)",
+   "obs": 416319930,
+   "place": "Kombo Central, The Gambia",
+   "date": "2026-11-13"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/95509575/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
@@ -50,14 +58,6 @@
    "date": "2018-01-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/349293770/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ricardo Rodero Henández, some rights reserved (CC BY-NC)",
-   "obs": 198217940,
-   "place": "Tambacounda, Senegal",
-   "date": "2024-01-16"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1958337/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Paul Cools, some rights reserved (CC BY-NC)",
@@ -66,12 +66,12 @@
    "date": "2014-02-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31656234/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/349293770/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) gediminas, some rights reserved (CC BY-NC)",
-   "obs": 20509657,
-   "place": "Gambija",
-   "date": "2013-01-21"
+   "attribution": "(c) Ricardo Rodero Henández, some rights reserved (CC BY-NC)",
+   "obs": 198217940,
+   "place": "Tambacounda, Senegal",
+   "date": "2024-01-16"
   }
  ],
  "wiki": {

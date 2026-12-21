@@ -1,10 +1,10 @@
 {
  "sci": "Psilopogon annamensis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 367547,
   "name": "Psilopogon annamensis",
-  "observations": 127,
+  "observations": 130,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Indochinese_barbet",
   "common": "Indochinese Barbet"
  },
@@ -18,14 +18,6 @@
    "date": "2025-01-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105771981/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
-   "obs": 65691076,
-   "place": "Gung Ré, Di Linh, Lâm Đồng, Vietnam",
-   "date": "2020-02-17"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/286517285/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) veronicafoo, some rights reserved (CC BY-NC)",
@@ -34,12 +26,12 @@
    "date": "2023-04-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/646013286/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Sebastian K, some rights reserved (CC BY-NC)",
-   "obs": 354100259,
-   "place": "Môndól Kiri, KH",
-   "date": "2026-04-12"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105771981/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
+   "obs": 65691076,
+   "place": "Gung Ré, Di Linh, Lâm Đồng, Vietnam",
+   "date": "2020-02-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/344764572/{size}.jpeg",
@@ -66,6 +58,14 @@
    "date": "2024-04-30"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/646013286/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sebastian K, some rights reserved (CC BY-NC)",
+   "obs": 354100259,
+   "place": "Môndól Kiri, KH",
+   "date": "2026-04-12"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252794866/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Евгений Попов, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Indochinese barbet",
   "url": "https://en.wikipedia.org/wiki/Indochinese_barbet",
-  "revision": 1314556011,
+  "revision": 1380598181,
   "sections": [
    {
     "h": null,

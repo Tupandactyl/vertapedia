@@ -1,10 +1,10 @@
 {
  "sci": "Phoenicurus hodgsoni",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 12998,
   "name": "Phoenicurus hodgsoni",
-  "observations": 500,
+  "observations": 536,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Hodgson's_redstart",
   "common": "Hodgson's Redstart"
  },
@@ -18,28 +18,36 @@
    "date": "2018-11-03"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611812338/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jitendra Raj Bajracharya, some rights reserved (CC BY-NC)",
+   "obs": 336649873,
+   "place": "Khumaltar, Lalitpur 44700, Nepal",
+   "date": "2026-01-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/642289975/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 351926781,
+   "place": "Trongsa, Bhutan",
+   "date": "2026-03-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336848898/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Miglė Montrimaitė, some rights reserved (CC BY-NC)",
+   "obs": 191943561,
+   "place": "6X84+VWH, Pokhara 33700, Nepalas",
+   "date": "2023-11-24"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/730150543/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Ying Gao, some rights reserved (CC BY-NC)",
    "obs": 398051476,
    "place": "肃南裕固族自治县",
    "date": "2025-06-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174536014/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Thet Zaw Naing, some rights reserved (CC BY-NC)",
-   "obs": 104176273,
-   "place": "Putao, Myanmar (Burma)",
-   "date": "2011-03-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/623890648/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) 郭权锋, some rights reserved (CC BY-NC)",
-   "obs": 342583328,
-   "place": "中国陕西省汉中市洋县",
-   "date": "2026-03-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/108675363/{size}.jpeg",
@@ -58,18 +66,18 @@
    "date": "2025-06-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336848898/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174536014/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Miglė Montrimaitė, some rights reserved (CC BY-NC)",
-   "obs": 191943561,
-   "place": "6X84+VWH, Pokhara 33700, Nepalas",
-   "date": "2023-11-24"
+   "attribution": "(c) Thet Zaw Naing, some rights reserved (CC BY-NC)",
+   "obs": 104176273,
+   "place": "Putao, Myanmar (Burma)",
+   "date": "2011-03-01"
   }
  ],
  "wiki": {
   "title": "Hodgson's redstart",
   "url": "https://en.wikipedia.org/wiki/Hodgson%27s_redstart",
-  "revision": 1366008093,
+  "revision": 1380563371,
   "sections": [
    {
     "h": null,

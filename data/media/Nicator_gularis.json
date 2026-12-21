@@ -1,22 +1,14 @@
 {
  "sci": "Nicator gularis",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 116991,
   "name": "Nicator gularis",
-  "observations": 289,
+  "observations": 306,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Eastern_nicator",
   "common": "Eastern Nicator"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/211207209/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Marc Henrion, some rights reserved (CC BY-NC)",
-   "obs": 124599846,
-   "place": "Chikwawa, Malawi",
-   "date": "2022-07-03"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/589967529/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 325813448,
    "place": "uMkhanyakude District Municipality, South Africa",
    "date": "2025-11-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/211207209/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Marc Henrion, some rights reserved (CC BY-NC)",
+   "obs": 124599846,
+   "place": "Chikwawa, Malawi",
+   "date": "2022-07-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63170584/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Eastern nicator",
   "url": "https://en.wikipedia.org/wiki/Eastern_nicator",
-  "revision": 1314303646,
+  "revision": 1379847467,
   "sections": [
    {
     "h": null,

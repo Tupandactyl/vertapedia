@@ -1,10 +1,10 @@
 {
  "sci": "Montifringilla henrici",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 145331,
   "name": "Montifringilla henrici",
-  "observations": 56,
+  "observations": 57,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Tibetan_snowfinch",
   "common": "Tibetan Snowfinch"
  },
@@ -34,20 +34,20 @@
    "date": "2020-07-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/309159060/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) 小地鸦🦢（Nico | Little Ground-jay）, some rights reserved (CC BY-NC)",
-   "obs": 177734753,
-   "place": "海南藏族自治州共和县橡皮山 邮政编码: 813007",
-   "date": "2014-07-20"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/529236465/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) 小铖/Smalltown, some rights reserved (CC BY-NC)",
    "obs": 294069613,
    "place": "Hainan Tibetan, CN-QH, CN",
    "date": "2025-06-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/714312048/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) riverhamster, some rights reserved (CC BY-NC)",
+   "obs": 389932149,
+   "place": "中国青海省海南藏族自治州兴海县",
+   "date": "2026-07-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/670874453/{size}.jpg",
@@ -58,12 +58,20 @@
    "date": "2026-05-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/714312048/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/309159060/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) riverhamster, some rights reserved (CC BY-NC)",
-   "obs": 389932149,
-   "place": "中国青海省海南藏族自治州兴海县",
-   "date": "2026-07-16"
+   "attribution": "(c) 小地鸦🦢（Nico | Little Ground-jay）, some rights reserved (CC BY-NC)",
+   "obs": 177734753,
+   "place": "橡皮山",
+   "date": "2014-07-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/711887046/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) kiulas, some rights reserved (CC BY-NC)",
+   "obs": 388676728,
+   "place": "青海省玉树藏族自治州杂多县结多乡",
+   "date": "2026-08-06"
   }
  ],
  "wiki": {

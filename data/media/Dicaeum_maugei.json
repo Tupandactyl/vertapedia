@@ -1,10 +1,10 @@
 {
  "sci": "Dicaeum maugei",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 13379,
   "name": "Dicaeum maugei",
-  "observations": 81,
+  "observations": 82,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Blue-cheeked_flowerpecker",
   "common": "Red-chested Flowerpecker"
  },
@@ -34,14 +34,6 @@
    "date": "2023-04-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/675811422/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Yohanes Bayu Christianto, some rights reserved (CC BY-NC)",
-   "obs": 369950885,
-   "place": "Jakarta Utara, Jakarta, ID",
-   "date": "2026-06-09"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7088479/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) oldman19510, some rights reserved (CC BY-NC)",
@@ -50,12 +42,12 @@
    "date": "2016-03-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/74275535/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/675811422/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Sergey Yeliseev, some rights reserved (CC BY-NC)",
-   "obs": 46833504,
-   "place": "Північний Ломбок, Західні Малі Зондські о-ви, Индонезия",
-   "date": "2020-03-06"
+   "attribution": "(c) Yohanes Bayu Christianto, some rights reserved (CC BY-NC)",
+   "obs": 369950885,
+   "place": "Jakarta Utara, Jakarta, ID",
+   "date": "2026-06-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/271005772/{size}.jpeg",
@@ -64,6 +56,14 @@
    "obs": 156708840,
    "place": "Lombok Timur, Nusa Tenggara Barat, Indonesia",
    "date": "2023-04-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/74275535/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sergey Yeliseev, some rights reserved (CC BY-NC)",
+   "obs": 46833504,
+   "place": "Північний Ломбок, Західні Малі Зондські о-ви, Индонезия",
+   "date": "2020-03-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55377869/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Red-chested flowerpecker",
   "url": "https://en.wikipedia.org/wiki/Red-chested_flowerpecker",
-  "revision": 1344496785,
+  "revision": 1379929097,
   "sections": [
    {
     "h": null,

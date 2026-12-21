@@ -1,14 +1,22 @@
 {
  "sci": "Cincloramphus timoriensis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 980142,
   "name": "Cincloramphus timoriensis",
-  "observations": 1353,
+  "observations": 1481,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Tawny_grassbird",
   "common": "Tawny Grassbird"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253697668/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Kenton, some rights reserved (CC BY-NC)",
+   "obs": 147435248,
+   "place": "Melbourne VIC, Australia",
+   "date": "2023-01-24"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63450877/{size}.jpg",
    "license": "cc-by-nc",
@@ -42,14 +50,6 @@
    "date": "2023-06-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/353935254/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) andreamvee, some rights reserved (CC BY-NC)",
-   "obs": 200590095,
-   "place": "Brisbane QLD, Australia",
-   "date": "2024-02-18"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/168893578/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Nigel Marsh, some rights reserved (CC BY-NC)",
@@ -58,26 +58,26 @@
    "date": "2021-11-15"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/353935254/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) andreamvee, some rights reserved (CC BY-NC)",
+   "obs": 200590095,
+   "place": "Brisbane QLD, Australia",
+   "date": "2024-02-18"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30673882/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Rolf Lawrenz, some rights reserved (CC BY)",
    "obs": 19891636,
    "place": "Rocklea, Queensland, Australia",
    "date": "2019-01-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/265895050/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jonathan Mills-Anderson, some rights reserved (CC BY-NC)",
-   "obs": 153915189,
-   "place": "Enoggera Reservoir QLD 4520, Australia",
-   "date": "2023-04-08"
   }
  ],
  "wiki": {
   "title": "Tawny grassbird",
   "url": "https://en.wikipedia.org/wiki/Tawny_grassbird",
-  "revision": 1358565525,
+  "revision": 1389185805,
   "sections": [
    {
     "h": null,

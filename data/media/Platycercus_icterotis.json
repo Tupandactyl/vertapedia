@@ -1,10 +1,10 @@
 {
  "sci": "Platycercus icterotis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 18918,
   "name": "Platycercus icterotis",
-  "observations": 1251,
+  "observations": 1350,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Western_rosella",
   "common": "Western Rosella"
  },
@@ -32,6 +32,14 @@
    "obs": 25048495,
    "place": "Pemberton WA 6260, Australia",
    "date": "2013-07-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/754439203/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Carmy, some rights reserved (CC BY-SA)",
+   "obs": 410233515,
+   "place": "Albany WA 6330, Australia",
+   "date": "2026-10-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/368805058/{size}.jpeg",
@@ -64,20 +72,12 @@
    "obs": 338822865,
    "place": "Manypeaks WA 6328, Australia",
    "date": "2026-01-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/321987448/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) wacrakey, some rights reserved (CC BY-NC)",
-   "obs": 184459290,
-   "place": "Ocean Beach WA 6333, Australia",
-   "date": "2017-06-13"
   }
  ],
  "wiki": {
   "title": "Western rosella",
   "url": "https://en.wikipedia.org/wiki/Western_rosella",
-  "revision": 1376215960,
+  "revision": 1390846743,
   "sections": [
    {
     "h": null,

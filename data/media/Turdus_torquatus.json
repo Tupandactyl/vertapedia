@@ -1,10 +1,10 @@
 {
  "sci": "Turdus torquatus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 12740,
   "name": "Turdus torquatus",
-  "observations": 4689,
+  "observations": 4833,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Ring_ouzel",
   "common": "Ring Ouzel"
  },
@@ -18,9 +18,17 @@
    "date": "2026-05-03"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/34636924/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ksenia Pushkareva, some rights reserved (CC BY-NC)",
+   "obs": 22363313,
+   "place": "Йошкар-Ола, Респ. Марий Эл, Россия",
+   "date": "2019-04-11"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/429673422/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Геннадий, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Геннадий Колотин, some rights reserved (CC BY-NC)",
    "obs": 241112412,
    "place": "Severomorsk gorsovet, RU-MM, RU",
    "date": "2024-07-05"
@@ -58,26 +66,18 @@
    "date": "2019-04-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/411041772/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/289386594/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Manuel Raab, some rights reserved (CC BY-NC)",
-   "obs": 231432887,
-   "place": "Feldkirchen District, Austria",
-   "date": "2024-07-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/164373018/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 98691741,
-   "place": "Sant Mateu de Bages, Barcelona, ES",
-   "date": "2021-10-14"
+   "attribution": "(c) Philipp salzgeber, some rights reserved (CC BY-NC)",
+   "obs": 167079192,
+   "place": "Feldkirch, Österreich",
+   "date": "2023-06-11"
   }
  ],
  "wiki": {
   "title": "Ring ouzel",
   "url": "https://en.wikipedia.org/wiki/Ring_ouzel",
-  "revision": 1374484551,
+  "revision": 1386483345,
   "sections": [
    {
     "h": null,

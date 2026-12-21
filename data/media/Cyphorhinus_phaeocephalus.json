@@ -1,14 +1,22 @@
 {
  "sci": "Cyphorhinus phaeocephalus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 7574,
   "name": "Cyphorhinus phaeocephalus",
-  "observations": 276,
+  "observations": 294,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Song_wren",
   "common": "Song Wren"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701013615/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Juan Sangiovanni, some rights reserved (CC BY-NC)",
+   "obs": 383036661,
+   "place": "Cerro Azul, Panamá, Provincia de Panamá, Panamá",
+   "date": "2026-06-09"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/573639591/{size}.jpg",
    "license": "cc-by",
@@ -58,20 +66,12 @@
    "date": "2018-09-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/701013615/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55569068/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Juan Sangiovanni, some rights reserved (CC BY-NC)",
-   "obs": 383036661,
-   "place": "Cerro Azul, Panamá, Provincia de Panamá, Panamá",
-   "date": "2026-06-09"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30681958/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Michael Roy, some rights reserved (CC BY-NC)",
-   "obs": 19895363,
-   "place": "Cocobolo Nature Reserve, Panama",
-   "date": "2011-02-04"
+   "attribution": "(c) Mark Dorriesfield, some rights reserved (CC BY-NC)",
+   "obs": 35252695,
+   "place": "Pocosol",
+   "date": "2019-10-07"
   }
  ],
  "wiki": {

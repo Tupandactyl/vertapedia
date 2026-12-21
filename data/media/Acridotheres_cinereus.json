@@ -1,6 +1,6 @@
 {
  "sci": "Acridotheres cinereus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 14871,
   "name": "Acridotheres cinereus",
@@ -12,7 +12,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469926134/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) richardchong0560, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Richard Chong, some rights reserved (CC BY-NC)",
    "obs": 261559009,
    "place": "Malaysia",
    "date": "2020-07-13"
@@ -32,6 +32,14 @@
    "obs": 254696361,
    "place": "Sulawesi Selatan, ID",
    "date": "2024-12-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/116105569/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Richard Yank, some rights reserved (CC BY-NC)",
+   "obs": 71323797,
+   "place": "Sulawesi Selatan, ID",
+   "date": "2019-09-16"
   }
  ],
  "wiki": {
@@ -62,5 +70,13 @@
    }
   ]
  },
- "curated": []
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/116105569/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Richard Yank, some rights reserved (CC BY-NC), uploaded by Richard Yank",
+   "photo": 116105569,
+   "pos": 1
+  }
+ ]
 }

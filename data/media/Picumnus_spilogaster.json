@@ -1,10 +1,10 @@
 {
  "sci": "Picumnus spilogaster",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 17818,
   "name": "Picumnus spilogaster",
-  "observations": 47,
+  "observations": 50,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-bellied_piculet",
   "common": "White-bellied Piculet"
  },
@@ -18,14 +18,6 @@
    "date": "2023-04-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/204094858/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Carlos Sanchez, some rights reserved (CC BY-NC)",
-   "obs": 120655579,
-   "place": "Guyana",
-   "date": "2021-10-17"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/267383304/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Nereston (Nelinho) Camargo, some rights reserved (CC BY-NC)",
@@ -36,10 +28,18 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252863880/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) kenny_well, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Martin Kennewell, some rights reserved (CC BY-NC)",
    "obs": 147000334,
    "place": "Upper Takutu-Upper Essequibo, GY",
    "date": "2022-12-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/204094858/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Carlos Sanchez, some rights reserved (CC BY-NC)",
+   "obs": 120655579,
+   "place": "Guyana",
+   "date": "2021-10-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601046814/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "White-bellied piculet",
   "url": "https://en.wikipedia.org/wiki/White-bellied_piculet",
-  "revision": 1340616624,
+  "revision": 1380729082,
   "sections": [
    {
     "h": null,

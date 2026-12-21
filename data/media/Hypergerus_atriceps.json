@@ -1,10 +1,10 @@
 {
  "sci": "Hypergerus atriceps",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 7705,
   "name": "Hypergerus atriceps",
-  "observations": 126,
+  "observations": 134,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Oriole_warbler",
   "common": "Oriole Warbler"
  },
@@ -18,20 +18,20 @@
    "date": "2024-10-31"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764650123/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) nickyamos, some rights reserved (CC BY-NC)",
+   "obs": 415277186,
+   "place": "Brufut Forest Reserve, The Gambia",
+   "date": "2026-11-10"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/693979084/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
    "obs": 379390081,
    "place": "West Gonja, Ghana",
    "date": "2026-03-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/357016243/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nick Moore, some rights reserved (CC BY-NC)",
-   "obs": 202174639,
-   "place": "Tema Metropolitan, Ghana",
-   "date": "2024-02-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/353542270/{size}.png",
@@ -42,6 +42,14 @@
    "date": "2024-02-14"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/357016243/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nick Moore, some rights reserved (CC BY-NC)",
+   "obs": 202174639,
+   "place": "Tema Metropolitan, Ghana",
+   "date": "2024-02-25"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/475494642/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) pygmaeus, some rights reserved (CC BY-NC)",
@@ -50,34 +58,26 @@
    "date": "2025-02-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/56289877/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Julien Renoult, some rights reserved (CC BY)",
-   "obs": 35685948,
-   "place": "Kédougou, Sénégal",
-   "date": "2019-02-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170854876/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC)",
-   "obs": 102235608,
-   "place": "Dangme West, Ghana",
-   "date": "2021-11-08"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/481060860/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Mariano Houngbédji, some rights reserved (CC BY-NC)",
    "obs": 267673090,
    "place": "Abomey-Calavi, Atlantique, Benin",
    "date": "2024-10-31"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/107927372/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) wimvz, some rights reserved (CC BY-NC)",
+   "obs": 66885267,
+   "place": "N33, Guinee",
+   "date": "2020-01-20"
   }
  ],
  "wiki": {
   "title": "Oriole warbler",
   "url": "https://en.wikipedia.org/wiki/Oriole_warbler",
-  "revision": 1314910453,
+  "revision": 1379926217,
   "sections": [
    {
     "h": null,

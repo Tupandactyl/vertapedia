@@ -1,22 +1,14 @@
 {
  "sci": "Chunga burmeisteri",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 16,
   "name": "Chunga burmeisteri",
-  "observations": 255,
+  "observations": 266,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Black-legged_seriema",
   "common": "Black-legged Seriema"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/295490481/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Luciano Massa, some rights reserved (CC BY)",
-   "obs": 170374067,
-   "place": "Toay, La Pampa, Argentina",
-   "date": "2023-06-30"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/115214342/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 70826994,
    "place": "Parque Nacional Teniente Enciso",
    "date": "2019-09-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/295490481/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Luciano Massa, some rights reserved (CC BY)",
+   "obs": 170374067,
+   "place": "Toay, La Pampa, Argentina",
+   "date": "2023-06-30"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63182906/{size}.jpg",
@@ -34,20 +34,20 @@
    "date": "2020-02-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/301145780/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) pkondrashov, some rights reserved (CC BY-NC)",
-   "obs": 173410578,
-   "place": "La Viña Department, Salta Province, Argentina",
-   "date": "2014-09-24"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/321988147/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Guillermo Menéndez, some rights reserved (CC BY-NC)",
    "obs": 184459217,
    "place": "Parque Nacional Teniente Agripino Enciso, Boquerón, Paraguay",
    "date": "2023-09-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/301145780/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) pkondrashov, some rights reserved (CC BY-NC)",
+   "obs": 173410578,
+   "place": "La Viña Department, Salta Province, Argentina",
+   "date": "2014-09-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/425250996/{size}.jpeg",

@@ -1,10 +1,10 @@
 {
  "sci": "Rhopophilus albosuperciliaris",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 367661,
   "name": "Rhopophilus albosuperciliaris",
-  "observations": 30,
+  "observations": 32,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Tarim_babbler",
   "common": "Tarim Babbler"
  },
@@ -34,20 +34,20 @@
    "date": "2025-08-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/705691439/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) 殘夜悄無言, some rights reserved (CC BY-NC)",
-   "obs": 385470907,
-   "place": "Haixi, Qinghai, CN",
-   "date": "2026-07-27"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/702591009/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) riverhamster, some rights reserved (CC BY-NC)",
    "obs": 383851392,
    "place": "中国青海省海西蒙古族藏族自治州乌兰县",
    "date": "2026-07-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/705691439/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) 殘夜悄無言, some rights reserved (CC BY-NC)",
+   "obs": 385470907,
+   "place": "Haixi, Qinghai, CN",
+   "date": "2026-07-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/519786349/{size}.jpg",
@@ -64,12 +64,20 @@
    "obs": 398928203,
    "place": "中国青海省海西蒙古族藏族自治州都兰县",
    "date": "2026-07-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/395649633/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 223302962,
+   "place": "Luntai County, Bayingolin Mongol Autonomous Prefecture, Xinjiang, China",
+   "date": "2017-07-19"
   }
  ],
  "wiki": {
   "title": "Tarim babbler",
   "url": "https://en.wikipedia.org/wiki/Tarim_babbler",
-  "revision": 1375950094,
+  "revision": 1379872887,
   "sections": [
    {
     "h": null,

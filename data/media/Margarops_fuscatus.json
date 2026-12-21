@@ -1,10 +1,10 @@
 {
  "sci": "Margarops fuscatus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 14984,
   "name": "Margarops fuscatus",
-  "observations": 3576,
+  "observations": 3821,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Pearly-eyed_thrasher",
   "common": "Pearly-eyed Thrasher"
  },
@@ -16,6 +16,14 @@
    "obs": 5192589,
    "place": "Anguilla",
    "date": "2017-02-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/352577498/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Jean-Sébastien Chartier-Dumais, some rights reserved (CC BY-NC-SA)",
+   "obs": 199892885,
+   "place": "Isla de Culebra, Puerto Rico",
+   "date": "2024-02-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/562449456/{size}.jpg",
@@ -42,14 +50,6 @@
    "date": "2023-09-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/467255671/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nick Moore, some rights reserved (CC BY-NC)",
-   "obs": 260212993,
-   "place": "Carenero, Guánica 00653, Puerto Rico",
-   "date": "2025-01-19"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/418414637/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Eric Koberle, some rights reserved (CC BY-NC)",
@@ -66,18 +66,18 @@
    "date": "2024-11-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/676892776/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/467255671/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Jaco Stasso, some rights reserved (CC BY-NC)",
-   "obs": 370523960,
-   "place": "Yeguada, Camuy 00627, Puerto Rico",
-   "date": "2025-07-20"
+   "attribution": "(c) Nick Moore, some rights reserved (CC BY-NC)",
+   "obs": 260212993,
+   "place": "Carenero, Guánica 00653, Puerto Rico",
+   "date": "2025-01-19"
   }
  ],
  "wiki": {
   "title": "Pearly-eyed thrasher",
   "url": "https://en.wikipedia.org/wiki/Pearly-eyed_thrasher",
-  "revision": 1373585161,
+  "revision": 1380706156,
   "sections": [
    {
     "h": null,

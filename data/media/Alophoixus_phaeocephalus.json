@@ -1,14 +1,22 @@
 {
  "sci": "Alophoixus phaeocephalus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 14633,
   "name": "Alophoixus phaeocephalus",
-  "observations": 364,
+  "observations": 374,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Yellow-bellied_bulbul",
   "common": "Yellow-bellied Bulbul"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/587044190/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) swildem, some rights reserved (CC BY-NC)",
+   "obs": 324353646,
+   "place": "Ranau, Sabah, Malaysia",
+   "date": "2025-07-24"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/164371321/{size}.jpeg",
    "license": "cc-by-nc",
@@ -16,30 +24,6 @@
    "obs": 98690733,
    "place": "Gunung Panti Recreational Forest, 81900 Kota Tinggi, Johor, Malaysia",
    "date": "2017-03-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/65524155/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) M. A. Naturalist, some rights reserved (CC BY-NC)",
-   "obs": 41313680,
-   "place": "Mahakam Ulu Regency, East Kalimantan, Indonesia",
-   "date": "2012-11-15"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/65424129/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) M. A. Naturalist, some rights reserved (CC BY-NC)",
-   "obs": 41252691,
-   "place": "Mahakam Ulu Regency, East Kalimantan, Indonesia",
-   "date": "2012-11-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/367803693/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) koenbetjes, some rights reserved (CC BY-NC)",
-   "obs": 207907072,
-   "place": "Tawau, Sabah, Malaysia",
-   "date": "2024-04-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/266539645/{size}.jpeg",
@@ -50,12 +34,20 @@
    "date": "2023-04-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/643542379/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/367803693/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Kevin Chen, some rights reserved (CC BY-NC)",
-   "obs": 352619777,
-   "place": "Borneo, Ranau, Sabah, MY",
-   "date": "2026-01-06"
+   "attribution": "(c) koenbetjes, some rights reserved (CC BY-NC)",
+   "obs": 207907072,
+   "place": "Tawau, Sabah, Malaysia",
+   "date": "2024-04-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/523365996/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) tkp123, some rights reserved (CC BY-NC)",
+   "obs": 290915304,
+   "place": "Sabah, MY",
+   "date": "2025-06-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/633105647/{size}.jpg",
@@ -66,18 +58,26 @@
    "date": "2025-09-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/523365996/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/643542379/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) tkp123, some rights reserved (CC BY-NC)",
-   "obs": 290915304,
-   "place": "Sabah, MY",
-   "date": "2025-06-10"
+   "attribution": "(c) Kevin Chen, some rights reserved (CC BY-NC)",
+   "obs": 352619777,
+   "place": "Borneo, Ranau, Sabah, MY",
+   "date": "2026-01-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/724682454/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Eric Cameron, some rights reserved (CC BY-NC)",
+   "obs": 395262673,
+   "place": "Pahang, Malaysia",
+   "date": "2026-08-11"
   }
  ],
  "wiki": {
   "title": "Yellow-bellied bulbul",
   "url": "https://en.wikipedia.org/wiki/Yellow-bellied_bulbul",
-  "revision": 1315211570,
+  "revision": 1379847939,
   "sections": [
    {
     "h": null,

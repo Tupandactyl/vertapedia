@@ -1,10 +1,10 @@
 {
  "sci": "Dicrurus densus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 8274,
   "name": "Dicrurus densus",
-  "observations": 172,
+  "observations": 182,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Wallacean_drongo",
   "common": "Wallacean Drongo"
  },
@@ -26,20 +26,20 @@
    "date": "2012-02-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/89531667/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Matt, some rights reserved (CC BY-NC)",
-   "obs": 56194021,
-   "place": "West Manggarai Regency, East Nusa Tenggara, Indonesia",
-   "date": "2018-12-18"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/502203003/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) kingbrown87, some rights reserved (CC BY-NC)",
    "obs": 279653994,
    "place": "Kabupaten Manggarai Barat, East Nusa Tenggara, ID",
    "date": "2025-05-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/89531667/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Matt, some rights reserved (CC BY-NC)",
+   "obs": 56194021,
+   "place": "West Manggarai Regency, East Nusa Tenggara, Indonesia",
+   "date": "2018-12-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459611355/{size}.jpeg",
@@ -50,20 +50,20 @@
    "date": "2024-11-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/132558600/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Mitch Rose, some rights reserved (CC BY-NC)",
-   "obs": 80855521,
-   "place": "Gleno, Timor-Leste",
-   "date": "2021-01-24"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/331788059/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) desertnaturalist, some rights reserved (CC BY)",
    "obs": 189404791,
    "place": "Pantar, Alor Regency, East Nusa Tenggara, Indonesia",
    "date": "2023-10-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/132558600/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Mitch Rose, some rights reserved (CC BY-NC)",
+   "obs": 80855521,
+   "place": "Gleno, Timor-Leste",
+   "date": "2021-01-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459611376/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Wallacean drongo",
   "url": "https://en.wikipedia.org/wiki/Wallacean_drongo",
-  "revision": 1315240384,
+  "revision": 1385172955,
   "sections": [
    {
     "h": null,
@@ -99,7 +99,7 @@
     "level": 2,
     "paras": [
      "The following six subspecies are recognized:",
-     "D. densus densus Bonaparte, 1850 Wallacean drongo",
+     "D. densus densus (Bonaparte, 1850) Wallacean drongo",
      "Roti, Timor, Wetar, and Sermata",
      "D. densus vicinus Rensch, 1928 Lesser Sunda drongo",
      "Lombok, Lesser Sunda Islands",

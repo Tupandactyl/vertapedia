@@ -1,14 +1,22 @@
 {
  "sci": "Anaplectes rubriceps",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 14148,
   "name": "Anaplectes rubriceps",
-  "observations": 1557,
+  "observations": 1722,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Red-headed_weaver",
   "common": "Red-headed Weaver"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474635583/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) brewmaster, some rights reserved (CC BY-NC)",
+   "obs": 264148056,
+   "place": "City of Tshwane Metropolitan Municipality, South Africa",
+   "date": "2024-10-31"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61217403/{size}.jpeg",
    "license": "cc-by-nc",
@@ -18,20 +26,20 @@
    "date": "2020-02-05"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757918915/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) marajua, some rights reserved (CC BY-NC)",
+   "obs": 411951535,
+   "place": "Mopani District Municipality, South Africa",
+   "date": "2026-10-30"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462369406/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) leuli, some rights reserved (CC BY-NC)",
    "obs": 257721134,
    "place": "Waterberg District Municipality, South Africa",
    "date": "2024-10-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474635583/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) brewmaster, some rights reserved (CC BY-NC)",
-   "obs": 264148056,
-   "place": "City of Tshwane Metropolitan Municipality, South Africa",
-   "date": "2024-10-31"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/726918314/{size}.jpg",
@@ -64,20 +72,12 @@
    "obs": 15638644,
    "place": "Elgeyo-Marakwet County, Kenya",
    "date": "2018-07-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/776353/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Martin Grimm, some rights reserved (CC BY-NC)",
-   "obs": 615891,
-   "place": "Mara, Tanzania",
-   "date": "2012-12-01"
   }
  ],
  "wiki": {
   "title": "Red-headed weaver",
   "url": "https://en.wikipedia.org/wiki/Red-headed_weaver",
-  "revision": 1359924411,
+  "revision": 1380728987,
   "sections": [
    {
     "h": null,

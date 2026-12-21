@@ -1,14 +1,22 @@
 {
  "sci": "Regulus madeirensis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 827402,
   "name": "Regulus madeirensis",
-  "observations": 465,
+  "observations": 492,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Madeira_firecrest",
   "common": "Madeira Firecrest"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/370463954/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 209340989,
+   "place": "Santo António da Serra, Portugal",
+   "date": "2024-04-25"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/526042739/{size}.jpg",
    "license": "cc-by-sa",
@@ -24,14 +32,6 @@
    "obs": 158992365,
    "place": "Porto Moniz, 9270, Portugal",
    "date": "2019-06-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/370463954/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 209340989,
-   "place": "Santo António da Serra, Portugal",
-   "date": "2024-04-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/259040699/{size}.jpg",
@@ -50,6 +50,14 @@
    "date": "2026-07-06"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/758836206/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Hubert Szczygieł, some rights reserved (CC BY-NC)",
+   "obs": 412400479,
+   "place": "Eira do Serrado (CF23), Portugal",
+   "date": "2026-11-02"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/712794882/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Stephen John Davies, some rights reserved (CC BY-NC)",
@@ -58,20 +66,12 @@
    "date": "2026-07-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/181932309/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/758321646/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Thijs Valkenburg, some rights reserved (CC BY-NC)",
-   "obs": 108095377,
-   "place": "Madeira, Portugal",
-   "date": "2008-04-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/186404910/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Helio Batista, some rights reserved (CC BY-NC)",
-   "obs": 110504200,
-   "place": "Levada do Caldeirão Verde, 9230, Portugal",
-   "date": "2022-04-01"
+   "attribution": "(c) yann_lnv, some rights reserved (CC BY-NC)",
+   "obs": 412149469,
+   "place": "Parc naturel de Madère, Santana, Madère, PT",
+   "date": "2026-10-31"
   }
  ],
  "wiki": {

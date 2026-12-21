@@ -1,14 +1,22 @@
 {
  "sci": "Phoenicircus nigricollis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 8891,
   "name": "Phoenicircus nigricollis",
-  "observations": 29,
+  "observations": 30,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black-necked_red_cotinga",
   "common": "Black-necked Red-Cotinga"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/750861881/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Manuel Fierro Canticus, some rights reserved (CC BY-NC)",
+   "obs": 408472037,
+   "place": "Leticia, Amazonas, CO",
+   "date": "2026-08-23"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/452823846/{size}.jpeg",
    "license": "cc-by-nc",
@@ -26,20 +34,20 @@
    "date": "2023-07-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246275903/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Wagner d'Oliveira Alvim, some rights reserved (CC BY-NC)",
-   "obs": 143589029,
-   "place": "São José do Rio Claro - MT, Brasil",
-   "date": "2021-07-18"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462411540/{size}.png",
    "license": "cc-by-nc",
    "attribution": "(c) André Perez, some rights reserved (CC BY-NC)",
    "obs": 257746965,
    "place": "Manacapuru, AM, 69400-000, Brasil",
    "date": "2022-10-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246275903/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Wagner d'Oliveira Alvim, some rights reserved (CC BY-NC)",
+   "obs": 143589029,
+   "place": "São José do Rio Claro - MT, Brasil",
+   "date": "2021-07-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3479288/{size}.jpg",
@@ -64,14 +72,6 @@
    "obs": 401752828,
    "place": "Parque Nacional Yasuní, Orellana, Orellana, EC",
    "date": "2026-09-18"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/538131170/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Tom Murray, some rights reserved (CC BY-NC)",
-   "obs": 298732308,
-   "place": "RN Allpahuayo Mishana--Instituto Nacional de Innovación Agraria, Peru",
-   "date": "2025-07-05"
   }
  ],
  "wiki": {

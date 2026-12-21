@@ -1,10 +1,10 @@
 {
  "sci": "Polytelis anthopeplus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 19251,
   "name": "Polytelis anthopeplus",
-  "observations": 778,
+  "observations": 824,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Regent_parrot",
   "common": "Regent Parrot"
  },
@@ -16,6 +16,14 @@
    "obs": 191406584,
    "place": "Unincorp. Riverland, AU-SA, AU",
    "date": "2023-11-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456073570/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Kerry + Darren, some rights reserved (CC BY-NC)",
+   "obs": 254601916,
+   "place": "Narrikup WA 6326, Australia",
+   "date": "2024-12-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/595631220/{size}.jpg",
@@ -42,14 +50,6 @@
    "date": "2024-11-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/485763829/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) India I’Anson, some rights reserved (CC BY-NC)",
-   "obs": 270127063,
-   "place": "Mildura - Pt B, AU-VI, AU",
-   "date": "2022-08-09"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/138855517/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Ken Harris EntSocVic, some rights reserved (CC BY-NC)",
@@ -58,20 +58,20 @@
    "date": "2013-10-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/510609422/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) India I’Anson, some rights reserved (CC BY-NC)",
-   "obs": 284135434,
-   "place": "Mildura - Pt B, AU-VI, AU",
-   "date": "2025-05-25"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/721225057/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Indra Bone, some rights reserved (CC BY-NC)",
    "obs": 393477999,
    "place": "Mildura - Pt B, AU-VI, AU",
    "date": "2026-04-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/510609422/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) India I’Anson, some rights reserved (CC BY-NC)",
+   "obs": 284135434,
+   "place": "Mildura - Pt B, AU-VI, AU",
+   "date": "2025-05-25"
   }
  ],
  "wiki": {

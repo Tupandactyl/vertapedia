@@ -1,10 +1,10 @@
 {
  "sci": "Gymnorhina tibicen",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 8575,
   "name": "Gymnorhina tibicen",
-  "observations": 67710,
+  "observations": 71959,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Australian_magpie",
   "common": "Australian Magpie"
  },
@@ -16,6 +16,14 @@
    "obs": 30737137,
    "place": "Brisbane QLD, Australia",
    "date": "2019-08-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/37631571/{size}.jpeg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Michael Keogh, some rights reserved (CC BY-NC-SA)",
+   "obs": 24337063,
+   "place": "Melbourne VIC, Australia",
+   "date": "2014-07-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/74496402/{size}.jpeg",
@@ -34,14 +42,6 @@
    "date": "2025-07-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/37631571/{size}.jpeg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Michael Keogh, some rights reserved (CC BY-NC-SA)",
-   "obs": 24337063,
-   "place": "Melbourne VIC, Australia",
-   "date": "2014-07-04"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251772978/{size}.gif",
    "license": "cc-by",
    "attribution": "(c) Thomas Jaeger, some rights reserved (CC BY)",
@@ -58,26 +58,26 @@
    "date": "2023-03-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345455897/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) miiralee, some rights reserved (CC BY-NC)",
-   "obs": 196247300,
-   "place": "New South Wales, AU",
-   "date": "2024-01-10"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/669342198/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) N Hackett, some rights reserved (CC BY-NC)",
    "obs": 366559206,
    "place": "Clarkson Rd, Maylands, WA, AU",
    "date": "2026-05-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345455897/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) miiralee, some rights reserved (CC BY-NC)",
+   "obs": 196247300,
+   "place": "New South Wales, AU",
+   "date": "2024-01-10"
   }
  ],
  "wiki": {
   "title": "Australian magpie",
   "url": "https://en.wikipedia.org/wiki/Australian_magpie",
-  "revision": 1378646963,
+  "revision": 1387868053,
   "sections": [
    {
     "h": null,
@@ -97,7 +97,7 @@
      "An early recorded vernacular name is piping poller, written on a painting by Thomas Watling, one of a group known collectively as the Port Jackson Painter, some time between 1788 and 1792. Other names used include piping crow-shrike, piping shrike, piper, maggie, flute-bird and organ-bird. The term bell-magpie was proposed to help distinguish it from corvid magpies but failed to gain wide acceptance.",
      "Tarra-won-nang, or djarrawunang, wibung, and marriyang were names used by the local Eora and Darug inhabitants of the Sydney Basin. Booroogong and garoogong were Wiradjuri words and Victorian terms included carrak (Jardwadjali), kuruk (Western Victorian languages), kiri (Dhauwurd Wurrung language) and kurikari (Wuluwurrung). Among the Kamilaroi, it is burrugaabu, galalu, or guluu. In Western Australia it is known as warndurla among the Yindjibarndi people of the central and western Pilbara, and koorlbardi among the south west Noongar peoples. In South Australia, where it is the State emblem, it is the kurraka (Kaurna), murru (Narungga), urrakurli (Adnyamathanha), goora (Barngarla), konlarru (Ngarrindjeri) and tuwal (Bunganditj).",
      "The bird was named for its similarity in colouration to the Eurasian magpie, because it was a common practice for early European settlers to name plants and animals after European counterparts. However, the Eurasian magpie is a member of the Corvidae, while its Australian counterpart is placed in the family Artamidae. They only share the same clade (Corvides). The affinity of the Australian magpie with butcherbirds and currawongs was recognised early, and John Albert Leach placed the three genera in the family Cracticidae in 1914, after he had studied their musculature. American ornithologists Charles Sibley and Jon Ahlquist recognised the close relationship between woodswallows and the butcherbirds in 1985, and combined them into a Cracticini clade, in the Artamidae.",
-     "The Australian magpie is placed in its own monotypic genus Gymnorhina, which was introduced by the English zoologist George Robert Gray in 1840. The name of the genus is from the Ancient Greek gumnos for \"naked\" or \"bare\" and rhis, rhinos \"nostrils\". Some authorities such as Glen Storr in 1952 and Leslie Christidis and Walter Boles in their 2008 checklist, have placed the Australian magpie in the butcherbird genus Cracticus, arguing that its adaptation to ground-living is not enough to consider it a separate genus.",
+     "The Australian magpie is placed in its own monotypic genus Gymnorhina, which was introduced by the English zoologist George Robert Gray in 1840. The name of the genus is from the Ancient Greek gumnos for \"naked\" or \"bare\" and rhis, rhinos \"nostrils\". Some authorities, such as Glen Storr in 1952 and Leslie Christidis and Walter Boles in their 2008 checklist, have placed the Australian magpie in the butcherbird genus Cracticus, arguing that its adaptation to ground-living is not enough to consider it a separate genus.",
      "A molecular genetic study published in 2013 showed that the Australian magpie is a sister taxon to the black butcherbird (Melloria quoyi), and that the two species are in turn sister to a clade that includes the other butcherbirds in the genus Cracticus. The ancestor to the two species is thought to have split from the other butcherbirds between 8.3 and 4.2 million years ago, during the late Miocene to early Pliocene, while the two species themselves diverged sometime during the Pliocene (5.8–3.0 million years ago).",
      "The Australian magpie was subdivided into three species in the literature for much of the twentieth century: the black-backed magpie (G. tibicen), the white-backed magpie (G. hypoleuca), and the western magpie (G. dorsalis). They were later noted to hybridise readily where their territories crossed, with hybrid grey or striped-backed magpies being quite common. They were reclassified as one species by Julian Ford in 1969, and most recent authors have followed suit."
     ]

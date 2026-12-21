@@ -1,14 +1,30 @@
 {
  "sci": "Phylloscopus magnirostris",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 117033,
   "name": "Phylloscopus magnirostris",
-  "observations": 372,
+  "observations": 399,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Large-billed_leaf_warbler",
   "common": "Large-billed Leaf Warbler"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/574214625/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Tejas M, some rights reserved (CC BY)",
+   "obs": 317755083,
+   "place": "PM6C+FMW, Tukaram Nagar, Talegaon Dabhade, Maharashtra 410506, India",
+   "date": "2025-09-30"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/731467981/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Nat Panda, some rights reserved (CC BY-NC-SA)",
+   "obs": 398737568,
+   "place": "Tongren, Guizhou, China",
+   "date": "2026-05-09"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252883756/{size}.jpg",
    "license": "cc-by-sa",
@@ -16,6 +32,14 @@
    "obs": 147009591,
    "place": "中國甘肅省隴南市宕昌縣官鵝溝",
    "date": "2019-07-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/155991740/{size}.jpeg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Manoj Karingamadathil, some rights reserved (CC BY-SA)",
+   "obs": 94065177,
+   "place": "Ponmudi",
+   "date": "2019-11-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/502742607/{size}.jpeg",
@@ -34,22 +58,6 @@
    "date": "2017-05-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/155991740/{size}.jpeg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Manoj Karingamadathil, some rights reserved (CC BY-SA)",
-   "obs": 94065177,
-   "place": "Ponmudi",
-   "date": "2019-11-17"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/731467981/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Nat Panda, some rights reserved (CC BY-NC-SA)",
-   "obs": 398737568,
-   "place": "Tongren, Guizhou, China",
-   "date": "2026-05-09"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/113921832/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) ed_shaw, some rights reserved (CC BY-NC)",
@@ -58,35 +66,47 @@
    "date": "2012-05-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/438580557/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/182976508/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) V.Arun, some rights reserved (CC BY-NC)",
-   "obs": 245744760,
-   "place": "63F3+G5Q Arunagiri Childrens Park, TSR Nagar, Tiruvannamalai, Tamil Nadu 606603, India",
-   "date": "2024-09-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/591930366/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) THOMSON SABURAJ, some rights reserved (CC BY-NC)",
-   "obs": 326795128,
-   "place": "Kerala, India",
-   "date": "2016-12-11"
+   "attribution": "(c) Fadzrun, some rights reserved (CC BY-NC)",
+   "obs": 108652006,
+   "place": "Nuwara Eliya, Sri Lanka",
+   "date": "2018-12-06"
   }
  ],
  "wiki": {
   "title": "Large-billed leaf warbler",
   "url": "https://en.wikipedia.org/wiki/Large-billed_leaf_warbler",
-  "revision": 1377020437,
+  "revision": 1388319199,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The large-billed leaf warbler (Phylloscopus magnirostris) is a species of migratory leaf warbler (family Phylloscopidae) found in Asia.",
-     "This is a somewhat large leaf warbler with a single wing bar and a prominent yellowish-whitesupercilium. A contrasting broad and dark eye stripe extending behind the eye, a large darkish upper mandible and a distinctive call set it apart from most other leaf warblers in its range. It has a dark crown and greyish ear-coverts. It can be confused with an Arctic warbler.",
-     "Breeding in central China and the Himalayas, it winters in Sri Lanka, the Western Ghats and associated hill ranges. It is found in dense vegetation. It has also been observed in urban areas on occasion.",
-     "It is more often heard than seen. The two note dir-tee call with the second note much higher is distinctive. Another call is a single faint note followed by a series of paired-notes descending evenly. They call often and at regular intervals."
+     "The large-billed leaf warbler (Phylloscopus magnirostris) is a species of leaf warbler in the family Phylloscopidae. A somewhat large warbler, it is migratory, spending summers breeding in central China and the Himalayas and winters in Sri Lanka and in the Western Ghats and associated hill ranges of India. It primarily inhabits areas of dense vegetation."
+    ]
+   },
+   {
+    "h": "Systematics",
+    "level": 2,
+    "paras": [
+     "The large-billed leaf warbler was first described in 1843 by Edward Blyth, with the type locality being \"Calcutta\". The specific name magnirostris is derived from the Latin magnus 'great' and -rostris '-billed' (via rostrum 'beak').",
+     "A 2018 molecular phylogenetics study of the leaf warblers recovered the species as part of a clade consisting of it, P. borealis, P. examinandus, P. xanthodryas, P. tenellipes and P. borealoides."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "Phylloscopus magnirostris is a somewhat large leaf warbler with a single wing bar and a prominent yellowish-white supercilium. A contrasting broad and dark eye stripe extending behind the eye, a large darkish upper mandible and a distinctive call set it apart from most other leaf warblers in its range. It has a dark crown and greyish ear-coverts. It can be confused with the Arctic warbler (Phylloscopus borealis).",
+     "Its song consists of sets of 5 whistle-like notes in a 1–2–2 pattern, the notes within a set having similar frequencies, but with the sets getting lower in frequency as the song goes on."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "Breeding in central China and the Himalayas, it winters in Sri Lanka and in the Western Ghats and associated hill ranges of India. It is found in dense vegetation. It has also been observed in urban areas on occasion."
     ]
    }
   ]

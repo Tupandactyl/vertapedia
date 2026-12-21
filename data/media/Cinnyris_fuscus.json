@@ -1,10 +1,10 @@
 {
  "sci": "Cinnyris fuscus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 145189,
   "name": "Cinnyris fuscus",
-  "observations": 836,
+  "observations": 885,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Dusky_sunbird",
   "common": "Dusky Sunbird"
  },
@@ -16,6 +16,14 @@
    "obs": 123062165,
    "place": "Colchester, Gqeberha, South Africa",
    "date": "2017-04-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451896308/{size}.jpeg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Miguel Castañeda-Zárate, some rights reserved (CC BY-NC-SA)",
+   "obs": 252438002,
+   "place": "John Taolo Gaetsewe District Municipality, South Africa",
+   "date": "2020-02-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/208439515/{size}.jpeg",
@@ -50,28 +58,20 @@
    "date": "2024-06-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451896308/{size}.jpeg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Miguel Castañeda-Zárate, some rights reserved (CC BY-NC-SA)",
-   "obs": 252438002,
-   "place": "John Taolo Gaetsewe District Municipality, South Africa",
-   "date": "2020-02-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/698004121/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/457931943/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Rails and roadtrips, some rights reserved (CC BY-NC)",
-   "obs": 381471593,
-   "place": "Karas Region, Namibia",
-   "date": "2026-07-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/25097118/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Russ Hoverman, some rights reserved (CC BY-NC)",
-   "obs": 16648040,
+   "attribution": "(c) serradura, some rights reserved (CC BY-NC)",
+   "obs": 255527518,
    "place": "Hardap Region, Namibia",
-   "date": "2018-08-21"
+   "date": "2024-12-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12928499/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Peter Erb, some rights reserved (CC BY-NC)",
+   "obs": 9493196,
+   "place": "Etosha National Park, Namibia",
+   "date": "2017-05-27"
   }
  ],
  "wiki": {

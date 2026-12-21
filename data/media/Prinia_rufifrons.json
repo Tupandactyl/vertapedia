@@ -1,10 +1,10 @@
 {
  "sci": "Prinia rufifrons",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 793230,
   "name": "Prinia rufifrons",
-  "observations": 92,
+  "observations": 100,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Red-fronted_prinia",
   "common": "Red-fronted Prinia"
  },
@@ -18,36 +18,20 @@
    "date": "2022-04-03"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/751240656/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC)",
+   "obs": 408659326,
+   "place": "Tsavo N. Park, Kenya",
+   "date": "2026-09-06"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/635465998/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) simonescrase, some rights reserved (CC BY-NC)",
    "obs": 348434638,
    "place": "Arusha Rural, Tanzania",
    "date": "2026-04-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/486372612/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Mary Kimberly, some rights reserved (CC BY-NC)",
-   "obs": 270443913,
-   "place": "Longido, TZ",
-   "date": "2025-03-31"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/477949879/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Tom Field, some rights reserved (CC BY)",
-   "obs": 266042427,
-   "place": "Korogwe Rural, Tanzania",
-   "date": "2023-10-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/455721979/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Alex, some rights reserved (CC BY-NC)",
-   "obs": 254426024,
-   "place": "Longido, Tanzania",
-   "date": "2024-12-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617672845/{size}.jpg",
@@ -58,26 +42,42 @@
    "date": "2025-12-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/633772950/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) peter maaskant, some rights reserved (CC BY-NC)",
-   "obs": 347581882,
-   "place": "Hargeisa, Somalia",
-   "date": "2025-04-01"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/477949879/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Tom Field, some rights reserved (CC BY)",
+   "obs": 266042427,
+   "place": "Korogwe Rural, Tanzania",
+   "date": "2023-10-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/455721811/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/486372612/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Mary Kimberly, some rights reserved (CC BY-NC)",
+   "obs": 270443913,
+   "place": "Longido, TZ",
+   "date": "2025-03-31"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/455721979/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Alex, some rights reserved (CC BY-NC)",
-   "obs": 254426022,
+   "obs": 254426024,
    "place": "Longido, Tanzania",
    "date": "2024-12-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/575163098/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Tobin Sparling (he/him), some rights reserved (CC BY-NC)",
+   "obs": 318254820,
+   "place": "Arusha Rural, Tanzania",
+   "date": "2025-10-02"
   }
  ],
  "wiki": {
   "title": "Red-fronted prinia",
   "url": "https://en.wikipedia.org/wiki/Red-fronted_prinia",
-  "revision": 1319464436,
+  "revision": 1380703031,
   "sections": [
    {
     "h": null,

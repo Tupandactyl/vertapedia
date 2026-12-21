@@ -1,10 +1,10 @@
 {
  "sci": "Poicephalus senegalus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 19052,
   "name": "Poicephalus senegalus",
-  "observations": 865,
+  "observations": 925,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Senegal_parrot",
   "common": "Senegal Parrot"
  },
@@ -42,14 +42,6 @@
    "date": "2025-07-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/455117883/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Thierry Helsens, some rights reserved (CC BY-NC)",
-   "obs": 254123936,
-   "place": "Ouagadougou, Burkina Faso",
-   "date": "2024-01-28"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/434542590/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Babajide Agboola, some rights reserved (CC BY-NC)",
@@ -66,18 +58,26 @@
    "date": "2024-05-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/362056654/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/455117883/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Almut Martens, some rights reserved (CC BY-NC)",
-   "obs": 204812359,
-   "place": "Foni Bintang Karenai, Gambia",
-   "date": "2024-03-22"
+   "attribution": "(c) Thierry Helsens, some rights reserved (CC BY-NC)",
+   "obs": 254123936,
+   "place": "Ouagadougou, Burkina Faso",
+   "date": "2024-01-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/754992344/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) mlanguy, some rights reserved (CC BY-NC)",
+   "obs": 410503005,
+   "place": "Parc Urbain Bangr Weogo",
+   "date": "2026-10-23"
   }
  ],
  "wiki": {
   "title": "Senegal parrot",
   "url": "https://en.wikipedia.org/wiki/Senegal_parrot",
-  "revision": 1378583690,
+  "revision": 1387265096,
   "sections": [
    {
     "h": null,

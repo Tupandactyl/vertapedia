@@ -1,10 +1,10 @@
 {
  "sci": "Zosterops ceylonensis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 17478,
   "name": "Zosterops ceylonensis",
-  "observations": 351,
+  "observations": 371,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Sri_Lanka_white-eye",
   "common": "Sri Lanka White-eye"
  },
@@ -26,36 +26,12 @@
    "date": "2017-02-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247978047/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Aleksey Levashkin, some rights reserved (CC BY-NC)",
-   "obs": 144484633,
-   "place": "Horton Plains, Nuwara Eliya, Nuwara Eliya, Sri Lanka",
-   "date": "2022-02-05"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/21130708/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) swgarnett, some rights reserved (CC BY-NC)",
    "obs": 14239184,
    "place": "Talawakelle, Sri Lanka",
    "date": "2018-05-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/343294863/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Sunandav, some rights reserved (CC BY-NC)",
-   "obs": 195179652,
-   "place": "Nuwara Eliya, Sri Lanka",
-   "date": "2023-12-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/349295904/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Maryse, some rights reserved (CC BY-NC)",
-   "obs": 198208522,
-   "place": "Horton Plains National Park, Sri Lanka",
-   "date": "2024-01-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/483419349/{size}.jpeg",
@@ -66,18 +42,42 @@
    "date": "2025-03-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/362126475/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/480818965/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Keith Martin-Smith, some rights reserved (CC BY-NC-SA)",
+   "obs": 267549836,
+   "place": "Nuwara Eliya, Sri Lanka",
+   "date": "2025-03-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/349295904/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Emily Osann, some rights reserved (CC BY-NC)",
-   "obs": 204848760,
-   "place": "Cejlon, Uva, LK",
-   "date": "2024-04-01"
+   "attribution": "(c) Maryse, some rights reserved (CC BY-NC)",
+   "obs": 198208522,
+   "place": "Horton Plains National Park, Sri Lanka",
+   "date": "2024-01-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/343294863/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sunandav, some rights reserved (CC BY-NC)",
+   "obs": 195179652,
+   "place": "Nuwara Eliya, Sri Lanka",
+   "date": "2023-12-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/614005920/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) dhfischer, some rights reserved (CC BY)",
+   "obs": 337725729,
+   "place": "Horton Plains NP",
+   "date": "2026-01-27"
   }
  ],
  "wiki": {
   "title": "Sri Lanka white-eye",
   "url": "https://en.wikipedia.org/wiki/Sri_Lanka_white-eye",
-  "revision": 1314994514,
+  "revision": 1392494762,
   "sections": [
    {
     "h": null,
@@ -90,7 +90,7 @@
     "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "A study showed that it is not sister to the other Sri Lankan species, the Indian White-eye (Zosterops palpebrosus), and it also suggested that it is the root species which gave rise to all white-eyes on Earth. This raises further questions on white-eye origins."
+     "A study showed that it is not sister to the other Sri Lankan species, the Indian White-eye (Zosterops palpebrosus), and it also suggested that it is the root species which gave rise to all Zosterops white-eyes on Earth. This raises further questions on white-eye origins."
     ]
    },
    {

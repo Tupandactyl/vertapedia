@@ -1,14 +1,22 @@
 {
  "sci": "Prinia inornata",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 7710,
   "name": "Prinia inornata",
-  "observations": 14068,
+  "observations": 14948,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Plain_prinia",
   "common": "Plain Prinia"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/73061646/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) 金翼白眉, some rights reserved (CC BY-NC)",
+   "obs": 46063059,
+   "place": "263台灣宜蘭縣壯圍鄉新南村霧罕路3號",
+   "date": "2020-05-16"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/207278862/{size}.jpg",
    "license": "cc-by-nc",
@@ -16,22 +24,6 @@
    "obs": 122425272,
    "place": "Shela, Gujarat, India",
    "date": "2022-06-18"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465622223/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Yanbo Wang, some rights reserved (CC BY-NC)",
-   "obs": 259390309,
-   "place": "Songjiazhou Park, Yongzhou, Hunan, CN",
-   "date": "2025-01-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57943967/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Anil Kumar Verma, some rights reserved (CC BY-NC)",
-   "obs": 36639809,
-   "place": "Mulund East, Mumbai, Maharashtra 400042, India",
-   "date": "2019-12-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/659130350/{size}.jpg",
@@ -42,20 +34,20 @@
    "date": "2026-02-11"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57943967/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Anil Kumar Verma, some rights reserved (CC BY-NC)",
+   "obs": 36639809,
+   "place": "Mulund East, Mumbai, Maharashtra 400042, India",
+   "date": "2019-12-14"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/650042629/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Elena Stefanova, some rights reserved (CC BY-NC)",
    "obs": 356453402,
    "place": "Phước Hạ, Phước Đồng, Nha Trang, Khánh Hòa, Вьетнам",
    "date": "2026-03-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/332541078/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Maitrey Chhaya, some rights reserved (CC BY-NC)",
-   "obs": 189775938,
-   "place": "GGP3+M92, Bhavnath, Gujarat 362004, India",
-   "date": "2023-11-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/497376407/{size}.jpg",
@@ -66,18 +58,26 @@
    "date": "2025-04-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/73061646/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/332541078/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) 金翼白眉, some rights reserved (CC BY-NC)",
-   "obs": 46063059,
-   "place": "263台灣宜蘭縣壯圍鄉新南村霧罕路3號",
-   "date": "2020-05-16"
+   "attribution": "(c) Maitrey Chhaya, some rights reserved (CC BY-NC)",
+   "obs": 189775938,
+   "place": "GGP3+M92, Bhavnath, Gujarat 362004, India",
+   "date": "2023-11-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617686003/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Swara Chandorkar, some rights reserved (CC BY-NC)",
+   "obs": 339535409,
+   "place": "Pune, IN-MH, IN",
+   "date": "2026-02-21"
   }
  ],
  "wiki": {
   "title": "Plain prinia",
   "url": "https://en.wikipedia.org/wiki/Plain_prinia",
-  "revision": 1373907601,
+  "revision": 1380730675,
   "sections": [
    {
     "h": null,

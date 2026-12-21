@@ -1,14 +1,22 @@
 {
  "sci": "Pheugopedius schulenbergi",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 1584936,
   "name": "Pheugopedius schulenbergi",
-  "observations": 10,
+  "observations": 12,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Grey-browed_wren",
   "common": "Gray-browed Wren"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/755157649/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gavin Edmondstone, some rights reserved (CC BY-NC)",
+   "obs": 410585372,
+   "place": "Bongará Province, Peru",
+   "date": "2019-09-21"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98130341/{size}.jpg",
    "license": "cc-by-nc",
@@ -29,7 +37,7 @@
  "wiki": {
   "title": "Grey-browed wren",
   "url": "https://en.wikipedia.org/wiki/Grey-browed_wren",
-  "revision": 1367462709,
+  "revision": 1379681479,
   "sections": [
    {
     "h": null,
@@ -77,16 +85,5 @@
    "photo": 98130341,
    "pos": 1
   }
- ],
- "commons": [
-  {
-   "src": "commons",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Gray-browed_Wren_Pheugopedius_schulenbergi_in_Amazonas%2C_Peru.png",
-   "page": "https://commons.wikimedia.org/wiki/File:Gray-browed_Wren_Pheugopedius_schulenbergi_in_Amazonas,_Peru.png",
-   "license": "CC BY 4.0",
-   "artist": "Jan Hansen",
-   "title": "Gray-browed Wren Pheugopedius schulenbergi in Amazonas, Peru.png"
-  }
- ],
- "commons_checked": "2026-11-16"
+ ]
 }

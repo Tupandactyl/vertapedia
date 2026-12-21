@@ -1,10 +1,10 @@
 {
  "sci": "Cinnyris venustus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 145188,
   "name": "Cinnyris venustus",
-  "observations": 2985,
+  "observations": 3161,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Variable_sunbird",
   "common": "Variable Sunbird"
  },
@@ -16,6 +16,14 @@
    "obs": 105833503,
    "place": "Dolly Estate, Tanzania",
    "date": "2019-10-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64306252/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) world_lineage, some rights reserved (CC BY-NC)",
+   "obs": 40574379,
+   "place": "Uhuru Monument, Arusha, Región de Arusha, TZ",
+   "date": "2020-03-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/336595424/{size}.jpg",
@@ -50,34 +58,26 @@
    "date": "2022-04-29"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/442203196/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 247576327,
+   "place": "Ololunga, Kenya",
+   "date": "2024-03-03"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/471293967/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Chris G Earley, some rights reserved (CC BY-NC)",
    "obs": 262339836,
    "place": "Langata, Nairobi, Kenya",
    "date": "2007-02-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/250083116/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Laura Gaudette, some rights reserved (CC BY)",
-   "obs": 145577497,
-   "place": "Arusha, Tanzania",
-   "date": "2023-01-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/197502147/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nik Borrow, some rights reserved (CC BY-NC)",
-   "obs": 116975900,
-   "place": "Ngorongoro, Tanzania",
-   "date": "2022-04-14"
   }
  ],
  "wiki": {
   "title": "Variable sunbird",
   "url": "https://en.wikipedia.org/wiki/Variable_sunbird",
-  "revision": 1297312413,
+  "revision": 1384652397,
   "sections": [
    {
     "h": null,

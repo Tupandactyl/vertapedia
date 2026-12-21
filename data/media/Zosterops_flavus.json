@@ -1,6 +1,6 @@
 {
  "sci": "Zosterops flavus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 17453,
   "name": "Zosterops flavus",
@@ -34,20 +34,20 @@
    "date": "2023-05-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/687774072/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Pandu Ilmi Prastyanto, some rights reserved (CC BY-NC)",
-   "obs": 376178203,
-   "place": "Jawa Timur, ID",
-   "date": "2026-06-28"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/391214349/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) frank_lambert, some rights reserved (CC BY-NC)",
    "obs": 220938331,
    "place": "Kalimantan Selatan, ID",
    "date": "2023-05-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/687774072/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Pandu Ilmi Prastyanto, some rights reserved (CC BY-NC)",
+   "obs": 376178203,
+   "place": "Jawa Timur, ID",
+   "date": "2026-06-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/597887218/{size}.jpg",
@@ -69,7 +69,7 @@
  "wiki": {
   "title": "Javan white-eye",
   "url": "https://en.wikipedia.org/wiki/Javan_white-eye",
-  "revision": 1372868762,
+  "revision": 1383374699,
   "sections": [
    {
     "h": null,
@@ -89,5 +89,13 @@
    }
   ]
  },
- "curated": []
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/322654972/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Refer Iqbal, some rights reserved (CC BY-NC), uploaded by Refer Iqbal",
+   "photo": 322654972,
+   "pos": 3
+  }
+ ]
 }

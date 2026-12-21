@@ -1,14 +1,22 @@
 {
  "sci": "Euplectes franciscanus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 13966,
   "name": "Euplectes franciscanus",
-  "observations": 1819,
+  "observations": 1925,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Northern_red_bishop",
   "common": "Northern Red Bishop"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112085880/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 69119047,
+   "place": "Fort Mason, San Francisco, CA, USA",
+   "date": "2021-02-05"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342572130/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,14 +32,6 @@
    "obs": 52749455,
    "place": "Shoreline Park, Mountain View, CA, US",
    "date": "2020-07-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112085880/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 69119047,
-   "place": "Fort Mason, San Francisco, CA, USA",
-   "date": "2021-02-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/44631474/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Northern red bishop",
   "url": "https://en.wikipedia.org/wiki/Northern_red_bishop",
-  "revision": 1347745104,
+  "revision": 1385761396,
   "sections": [
    {
     "h": null,

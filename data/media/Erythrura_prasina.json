@@ -1,10 +1,10 @@
 {
  "sci": "Erythrura prasina",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 13947,
   "name": "Erythrura prasina",
-  "observations": 217,
+  "observations": 226,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Pin-tailed_parrotfinch",
   "common": "Pin-tailed Parrotfinch"
  },
@@ -34,6 +34,22 @@
    "date": "2026-02-01"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/435297434/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) lunarjade, some rights reserved (CC BY)",
+   "obs": 244061233,
+   "place": "Jalan Gap-Bukit Fraser, Malaysia",
+   "date": "2024-09-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/228675031/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) desertnaturalist, some rights reserved (CC BY)",
+   "obs": 134182794,
+   "place": "Gap Area, Fraser's Hill, Pahang, Malaysia",
+   "date": "2022-08-24"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/73028610/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Khemthong Tonsakulrungruang, some rights reserved (CC BY-NC)",
@@ -50,22 +66,6 @@
    "date": "2025-07-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/435297434/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) lunarjade, some rights reserved (CC BY-NC)",
-   "obs": 244061233,
-   "place": "Jalan Gap-Bukit Fraser, Malaysia",
-   "date": "2024-09-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/228675031/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) desertnaturalist, some rights reserved (CC BY)",
-   "obs": 134182794,
-   "place": "Gap Area, Fraser's Hill, Pahang, Malaysia",
-   "date": "2022-08-24"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605308872/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) damiangan, some rights reserved (CC BY-NC)",
@@ -77,15 +77,35 @@
  "wiki": {
   "title": "Pin-tailed parrotfinch",
   "url": "https://en.wikipedia.org/wiki/Pin-tailed_parrotfinch",
-  "revision": 1314826910,
+  "revision": 1390076310,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
      "The pin-tailed parrotfinch (Erythrura prasina) is a common species of estrildid finch found in Southeast Asia: Malaysia, Brunei, Cambodia, Indonesia, Laos, Burma, Vietnam, Thailand and China. It has an estimated global extent of occurrence of 10,000,000 km2.",
-     "It is found in subtropical/tropical in both montane and lowland moist forest, and is also found in bamboo thickets and rice plantations. Flocks of this species can do great damage to rice crops, and in parts of its range it is classed as a pest. The IUCN has classified the species as being of least concern. It is a popular cage bird.",
-     "On August 2, 2007, scientists on an expedition to the upper ranges of Mount Mantalingahan in southern Palawan province in the Philippines announced the discovery, with other animals, of the pin-tailed parrot finch, according to Dr. Lawrence Heaney, a biologist from the Chicago Field Museum."
+     "It is found in subtropical/tropical in both montane and lowland moist forest, and is also found in bamboo thickets and rice plantations. Flocks of this species can do great damage to rice crops, and in parts of its range it is classed as a pest. The IUCN has classified the species as being of least concern."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "The pin-tailed parrotfinch reaches an average length of 15 cm (5.9 in) in males, while females are somewhat smaller at 11.5–12 cm (4.5–4.7 in). The average weight of the species is 14.7 g (0.52 oz). Adult males have green upperparts and buff to buffy-tan underparts. The face and throat are blue, with blackish lores. The median line of the stomach is red. The rump and tail are red. The bill is black, the legs are pinkish, and the eyring is grey. Females are duller in colour than males, with more restricted blue on the head and no red on the belly."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "The pin-tailed parrotfinch is found across a fairly large swathe of Southeast Asia. On the mainland, it is found from southern Myanmar down through Thailand and Malaysia, and east into Cambodia, Laos, and Vietnam. In the Greater Sundas, it can be found across Sumatra, Java, Borneo, and several of their outlying islands. It was discovered from Palawan in the Philippines in 2007, with its range there seeming to centre around Mount Mantalingajan. It has a large elevational range, being found from the low country up to altitudes of 1,500 m (4,900 ft) above sea level. It is a denizen of a variety of vegetated habitats, being known from secondary forests, woodland edges, paddy fields, scrubland, and bamboo thickets."
+    ]
+   },
+   {
+    "h": "Conservation",
+    "level": 2,
+    "paras": [
+     "The tricolored parrotfinch is considered to be of least concern by the IUCN on the IUCN Red List. Its abundance varies across its range, and it is considered a pest of rice fields in some areas."
     ]
    }
   ]

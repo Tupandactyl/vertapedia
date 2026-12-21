@@ -1,6 +1,6 @@
 {
  "sci": "Oenanthe phillipsi",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 12836,
   "name": "Oenanthe phillipsi",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Somali wheatear",
   "url": "https://en.wikipedia.org/wiki/Somali_wheatear",
-  "revision": 1354394387,
+  "revision": 1380714049,
   "sections": [
    {
     "h": null,
@@ -89,5 +89,41 @@
    }
   ]
  },
- "curated": []
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/600015381/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no hay derechos reservados, subido por Ahmed Awale",
+   "photo": 600015381,
+   "pos": 3
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/130420795/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Phil Benstead, algunos derechos reservados (CC BY-NC), subido por Phil Benstead",
+   "photo": 130420795,
+   "pos": 4
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/65607770/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nik Borrow, algunos derechos reservados (CC BY-NC), subido por Nik Borrow",
+   "photo": 65607770,
+   "pos": 5
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474762144/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) frank_lambert, algunos derechos reservados (CC BY-NC), subido por frank_lambert",
+   "photo": 474762144,
+   "pos": 6
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/689574282/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Abdi Hassen Farid, algunos derechos reservados (CC BY-NC), subido por Abdi Hassen Farid",
+   "photo": 689574282,
+   "pos": 7
+  }
+ ]
 }

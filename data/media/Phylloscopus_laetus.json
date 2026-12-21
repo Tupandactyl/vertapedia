@@ -1,14 +1,22 @@
 {
  "sci": "Phylloscopus laetus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 117030,
   "name": "Phylloscopus laetus",
-  "observations": 56,
+  "observations": 59,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Red-faced_woodland_warbler",
   "common": "Red-faced Woodland-Warbler"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768909116/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Marc Thibault, some rights reserved (CC BY-NC)",
+   "obs": 417425490,
+   "place": "Rubanda, Ouganda",
+   "date": "2026-07-15"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/93348306/{size}.jpg",
    "license": "cc-by-nc",
@@ -42,14 +50,6 @@
    "date": "2021-07-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/464962971/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 259066103,
-   "place": "Nyamasheke, Rwanda",
-   "date": "2025-01-20"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/280735021/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Lois Posey, some rights reserved (CC BY-NC)",
@@ -58,12 +58,12 @@
    "date": "2023-05-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/436826066/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) leithallb, some rights reserved (CC BY-NC)",
-   "obs": 244850420,
-   "place": "Bwindi Forest, Ruhija, Rubanda, Uganda",
-   "date": "2024-07-26"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/464962971/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 259066103,
+   "place": "Nyamasheke, Rwanda",
+   "date": "2025-01-20"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/554056366/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Red-faced woodland warbler",
   "url": "https://en.wikipedia.org/wiki/Red-faced_woodland_warbler",
-  "revision": 1315362406,
+  "revision": 1385825975,
   "sections": [
    {
     "h": null,

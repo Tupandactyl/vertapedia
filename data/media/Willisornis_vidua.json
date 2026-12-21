@@ -1,6 +1,6 @@
 {
  "sci": "Willisornis vidua",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 144251,
   "name": "Willisornis vidua",
@@ -18,14 +18,6 @@
    "date": "2011-11-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/415441740/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Karen Viste-Sparkman, some rights reserved (CC BY-NC)",
-   "obs": 233744381,
-   "place": "Novo Progresso, PA, BR",
-   "date": "2024-08-02"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/692342899/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) sandiamant, some rights reserved (CC BY-NC)",
@@ -34,12 +26,20 @@
    "date": "2026-07-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252941576/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/415441740/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Anderson Sandro, some rights reserved (CC BY-NC)",
-   "obs": 147039787,
-   "place": "São Félix do Xingu - PA, 68380-000, Brasil",
-   "date": "2023-01-21"
+   "attribution": "(c) Karen Viste-Sparkman, some rights reserved (CC BY-NC)",
+   "obs": 233744381,
+   "place": "Novo Progresso, PA, BR",
+   "date": "2024-08-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/552908629/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) abcdefgewing, some rights reserved (CC BY-NC)",
+   "obs": 306589691,
+   "place": "Novo Mundo, BR-MT, BR",
+   "date": "2025-07-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/420080570/{size}.jpg",
@@ -50,12 +50,12 @@
    "date": "2024-06-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/552908629/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252941576/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) abcdefgewing, some rights reserved (CC BY-NC)",
-   "obs": 306589691,
-   "place": "Novo Mundo, BR-MT, BR",
-   "date": "2025-07-27"
+   "attribution": "(c) Anderson Sandro, some rights reserved (CC BY-NC)",
+   "obs": 147039787,
+   "place": "São Félix do Xingu - PA, 68380-000, Brasil",
+   "date": "2023-01-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/266815645/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Xingu scale-backed antbird",
   "url": "https://en.wikipedia.org/wiki/Xingu_scale-backed_antbird",
-  "revision": 1315213683,
+  "revision": 1379851666,
   "sections": [
    {
     "h": null,

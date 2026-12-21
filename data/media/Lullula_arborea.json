@@ -1,10 +1,10 @@
 {
  "sci": "Lullula arborea",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 7363,
   "name": "Lullula arborea",
-  "observations": 10011,
+  "observations": 10218,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Woodlark",
   "common": "Woodlark"
  },
@@ -16,6 +16,14 @@
    "obs": 1976605,
    "place": "Loon op Zand, NL-NB, NL",
    "date": "2008-03-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/774558647/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Антон Виноградов, some rights reserved (CC BY-NC)",
+   "obs": 420208451,
+   "place": "Кировский р-н, Санкт-Петербург, Россия",
+   "date": "2026-12-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/456072955/{size}.jpg",
@@ -50,34 +58,26 @@
    "date": "2021-03-08"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/774430107/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Иван Абрамов, some rights reserved (CC BY-NC-SA)",
+   "obs": 420144129,
+   "place": "Кировский р-н, Санкт-Петербург, Россия",
+   "date": "2026-12-13"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5741186/{size}.jpeg",
    "license": "cc-by-sa",
    "attribution": "(c) Carles Pastor, some rights reserved (CC BY-SA)",
    "obs": 4740982,
    "place": "Lérida, España",
    "date": "2008-06-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/201036758/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Андрей Деев, some rights reserved (CC BY-NC)",
-   "obs": 118953364,
-   "place": "Суворовский р-н, Тульская обл., Россия",
-   "date": "2022-05-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/468620075/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) pablito59, some rights reserved (CC BY-NC)",
-   "obs": 260900903,
-   "place": "Cáceres, Spanje",
-   "date": "2022-10-07"
   }
  ],
  "wiki": {
   "title": "Woodlark",
   "url": "https://en.wikipedia.org/wiki/Woodlark",
-  "revision": 1373851814,
+  "revision": 1388827486,
   "sections": [
    {
     "h": null,

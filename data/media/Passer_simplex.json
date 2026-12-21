@@ -1,10 +1,10 @@
 {
  "sci": "Passer simplex",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 979867,
   "name": "Passer simplex",
-  "observations": 587,
+  "observations": 610,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Desert_sparrow",
   "common": "Desert Sparrow"
  },
@@ -42,14 +42,6 @@
    "date": "2026-09-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247199957/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Václav John, some rights reserved (CC BY-NC)",
-   "obs": 144072322,
-   "place": "Douz, Tunisko",
-   "date": "2019-02-13"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/483942810/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Valentin Moser, some rights reserved (CC BY)",
@@ -58,26 +50,34 @@
    "date": "2018-04-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255530293/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Сичинава Екатерина, some rights reserved (CC BY-NC)",
-   "obs": 148391599,
-   "place": "Errachidia Province, Morocco",
-   "date": "2023-01-05"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/194841234/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Sebastián Lescano, some rights reserved (CC BY-NC)",
    "obs": 115448573,
    "place": "Douz, TN-KB, TN",
    "date": "2022-05-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/268826017/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) natuurlijkbep, some rights reserved (CC BY-NC)",
+   "obs": 155514506,
+   "place": "Errachidia, Marokko",
+   "date": "2016-04-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/255530293/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Сичинава Екатерина, some rights reserved (CC BY-NC)",
+   "obs": 148391599,
+   "place": "Errachidia Province, Morocco",
+   "date": "2023-01-05"
   }
  ],
  "wiki": {
   "title": "Desert sparrow",
   "url": "https://en.wikipedia.org/wiki/Desert_sparrow",
-  "revision": 1354828237,
+  "revision": 1385816618,
   "sections": [
    {
     "h": null,

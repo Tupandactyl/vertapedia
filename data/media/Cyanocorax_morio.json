@@ -1,10 +1,10 @@
 {
  "sci": "Cyanocorax morio",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 1584194,
   "name": "Cyanocorax morio",
-  "observations": 8533,
+  "observations": 8865,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Brown_jay",
   "common": "Brown Jay"
  },
@@ -18,6 +18,14 @@
    "date": "2023-06-21"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612245862/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) shumpei, some rights reserved (CC BY-NC)",
+   "obs": 336865196,
+   "place": "Flores, Peten, GT",
+   "date": "2026-01-31"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/439195324/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Ivani Martínez, some rights reserved (CC BY-NC)",
@@ -26,12 +34,20 @@
    "date": "2024-10-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612245862/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/282150197/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 163149002,
+   "place": "La Pitaya, 91612 Xalapa-Enríquez, Ver., México",
+   "date": "2023-05-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/478846555/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) shumpei, some rights reserved (CC BY-NC)",
-   "obs": 336865196,
-   "place": "Flores, Peten, GT",
-   "date": "2026-01-31"
+   "attribution": "(c) abcdefgewing, some rights reserved (CC BY-NC)",
+   "obs": 266505905,
+   "place": "Campo Nuevo, Xalapa-Enríquez, Ver., Mexico",
+   "date": "2025-03-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/124387875/{size}.jpeg",
@@ -50,22 +66,6 @@
    "date": "2023-12-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/478846555/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) abcdefgewing, some rights reserved (CC BY-NC)",
-   "obs": 266505905,
-   "place": "Campo Nuevo, Xalapa-Enríquez, Ver., Mexico",
-   "date": "2025-03-05"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/282150197/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 163149002,
-   "place": "La Pitaya, 91612 Xalapa-Enríquez, Ver., México",
-   "date": "2023-05-22"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/529798456/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Eduardo Suárez Zapata, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Brown jay",
   "url": "https://en.wikipedia.org/wiki/Brown_jay",
-  "revision": 1314357143,
+  "revision": 1385818106,
   "sections": [
    {
     "h": null,

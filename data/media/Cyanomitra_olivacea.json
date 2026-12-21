@@ -1,10 +1,10 @@
 {
  "sci": "Cyanomitra olivacea",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 145136,
   "name": "Cyanomitra olivacea",
-  "observations": 1124,
+  "observations": 1183,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Olive_sunbird",
   "common": "Olive Sunbird"
  },
@@ -32,6 +32,14 @@
    "obs": 171192580,
    "place": "Merrick Hill, Mount Edgecombe, KZN, ZA",
    "date": "2023-07-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/618896923/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Fabian747, some rights reserved (CC BY-NC)",
+   "obs": 340126794,
+   "place": "Msambweni, Kwale, KE",
+   "date": "2026-02-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15786451/{size}.jpg",
@@ -64,20 +72,12 @@
    "obs": 102990328,
    "place": "Amatole, South Africa",
    "date": "2021-11-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/324774197/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Hendrik McCarthy, some rights reserved (CC BY-NC)",
-   "obs": 185911517,
-   "place": "Meer En See, Richards Bay, 3901, South Africa",
-   "date": "2021-07-07"
   }
  ],
  "wiki": {
   "title": "Olive sunbird",
   "url": "https://en.wikipedia.org/wiki/Olive_sunbird",
-  "revision": 1325101104,
+  "revision": 1380715750,
   "sections": [
    {
     "h": null,

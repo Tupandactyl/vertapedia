@@ -1,10 +1,10 @@
 {
  "sci": "Terpsiphone cyanescens",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 8357,
   "name": "Terpsiphone cyanescens",
-  "observations": 52,
+  "observations": 57,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Blue_paradise_flycatcher",
   "common": "Blue Paradise-Flycatcher"
  },
@@ -16,6 +16,14 @@
    "obs": 160005708,
    "place": "Puerto Princesa, Palawan, Philippines",
    "date": "2023-03-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764868479/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gideon Lam, some rights reserved (CC BY-NC)",
+   "obs": 413447924,
+   "place": "Puerto Princesa City, PH-PL, PH",
+   "date": "2026-11-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/365607527/{size}.jpeg",
@@ -58,14 +66,6 @@
    "date": "2024-12-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/690042783/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Jay Paroline, some rights reserved (CC BY)",
-   "obs": 377351344,
-   "place": "Irawan, Puerto Princesa City, Palawan, Philippines",
-   "date": "2026-06-12"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/42662696/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Sebastián Lescano, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Blue paradise flycatcher",
   "url": "https://en.wikipedia.org/wiki/Blue_paradise_flycatcher",
-  "revision": 1349120970,
+  "revision": 1391433866,
   "sections": [
    {
     "h": null,
@@ -91,6 +91,8 @@
     "h": "Description",
     "level": 2,
     "paras": [
+     "This species is describeed as a lmedium sized bird found inthe lowland forests of Palawan. This species exhibits sexual dimorphism. Almost the entirety of males, including its bill is powder blue. Only the lores and faint narrow breast band are black. Females has a rufous brown back and rump and white lower belly. Immature birds resemble females.",
+     "Its call is desccribed as a loud stacccato trill lasting around 4 seconds. It also gives a harsh and buzzy call with slight variation.",
      "This species is monotypic and has no subspecies."
     ]
    },

@@ -1,22 +1,14 @@
 {
  "sci": "Ara ararauna",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 19018,
   "name": "Ara ararauna",
-  "observations": 13695,
+  "observations": 14514,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Blue-and-yellow_macaw",
   "common": "Blue-and-yellow Macaw"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/104183129/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Alexis Deniz M, some rights reserved (CC BY-NC)",
-   "obs": 64767076,
-   "place": "Venezuela",
-   "date": "2020-11-10"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/126091037/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 77108333,
    "place": "Robinswood Hill, Gloucester GL4 0BH, UK",
    "date": "2008-02-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/104183129/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Alexis Deniz M, some rights reserved (CC BY-NC)",
+   "obs": 64767076,
+   "place": "Venezuela",
+   "date": "2020-11-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/181089999/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Blue-and-yellow macaw",
   "url": "https://en.wikipedia.org/wiki/Blue-and-yellow_macaw",
-  "revision": 1373739667,
+  "revision": 1387170321,
   "sections": [
    {
     "h": null,

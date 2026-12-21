@@ -1,10 +1,10 @@
 {
  "sci": "Gecinulus grantia",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 18422,
   "name": "Gecinulus grantia",
-  "observations": 61,
+  "observations": 66,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Pale-headed_woodpecker",
   "common": "Pale-headed Woodpecker"
  },
@@ -42,22 +42,6 @@
    "date": "2026-04-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469210633/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Lin, Zhanyi, some rights reserved (CC BY-NC)",
-   "obs": 261199398,
-   "place": "中国福建省福州市晋安区",
-   "date": "2023-09-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/614459364/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) 肯德基先生, some rights reserved (CC BY-NC)",
-   "obs": 337945076,
-   "place": "中国福州市晋安区福州国家森林公园 邮政编码: 350021",
-   "date": "2026-02-07"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/660849039/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) naturemates, some rights reserved (CC BY-NC)",
@@ -66,18 +50,34 @@
    "date": "2026-05-15"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469210633/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Lin, Zhanyi, some rights reserved (CC BY-NC)",
+   "obs": 261199398,
+   "place": "中国福建省福州市晋安区",
+   "date": "2023-09-02"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/599491739/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) chabai, some rights reserved (CC BY-NC)",
    "obs": 330581592,
    "place": "Fuzhou, CN-FJ, CN",
    "date": "2025-11-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/614459364/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) 肯德基先生, some rights reserved (CC BY-NC)",
+   "obs": 337945076,
+   "place": "中国福州市晋安区福州国家森林公园 邮政编码: 350021",
+   "date": "2026-02-07"
   }
  ],
  "wiki": {
   "title": "Pale-headed woodpecker",
   "url": "https://en.wikipedia.org/wiki/Pale-headed_woodpecker",
-  "revision": 1336321292,
+  "revision": 1385693104,
   "sections": [
    {
     "h": null,

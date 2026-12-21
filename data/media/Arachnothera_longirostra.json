@@ -1,10 +1,10 @@
 {
  "sci": "Arachnothera longirostra",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 202484,
   "name": "Arachnothera longirostra",
-  "observations": 1841,
+  "observations": 1936,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Little_spiderhunter",
   "common": "Little Spiderhunter"
  },
@@ -42,20 +42,20 @@
    "date": "2025-07-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/65593058/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) M. A. Naturalist, some rights reserved (CC BY-NC)",
-   "obs": 41352132,
-   "place": "Lundu, Sarawak, Malaysia",
-   "date": "2013-08-14"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/575109910/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) syuhada, some rights reserved (CC BY)",
    "obs": 318224196,
    "place": "East, KL East Park, Lot 201064, Jalan Melati Kuarza 3, 53100 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
    "date": "2025-06-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/65593058/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) M. A. Naturalist, some rights reserved (CC BY-NC)",
+   "obs": 41352132,
+   "place": "Malaysia",
+   "date": "2013-08-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449877003/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Little spiderhunter",
   "url": "https://en.wikipedia.org/wiki/Little_spiderhunter",
-  "revision": 1347311671,
+  "revision": 1379919892,
   "sections": [
    {
     "h": null,

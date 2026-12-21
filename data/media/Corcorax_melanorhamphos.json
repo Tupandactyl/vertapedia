@@ -1,10 +1,10 @@
 {
  "sci": "Corcorax melanorhamphos",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 8658,
   "name": "Corcorax melanorhamphos",
-  "observations": 6337,
+  "observations": 6764,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-winged_chough",
   "common": "White-winged Chough"
  },
@@ -16,6 +16,14 @@
    "obs": 324831907,
    "place": "Steiglitz VIC 3331, Australia",
    "date": "2021-02-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/192837722/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Kenton, some rights reserved (CC BY-NC)",
+   "obs": 114178095,
+   "place": "Melbourne VIC, Australia",
+   "date": "2022-05-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/278896817/{size}.jpeg",
@@ -34,14 +42,6 @@
    "date": "2020-12-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/192837722/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Kenton, some rights reserved (CC BY-NC)",
-   "obs": 114178095,
-   "place": "Melbourne VIC, Australia",
-   "date": "2022-05-01"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/309303080/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) ethmostigmus, some rights reserved (CC BY-NC)",
@@ -58,26 +58,26 @@
    "date": "2018-07-31"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/186553397/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) mshema, some rights reserved (CC BY-NC)",
-   "obs": 110574479,
-   "place": "Willmot Public School, Willmot, NSW, AU",
-   "date": "2022-04-06"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/189541916/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) lrathbone, some rights reserved (CC BY-NC)",
    "obs": 112221499,
    "place": "Ballarat  - Central, Victoria, Australia",
    "date": "2021-06-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/106429616/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Ashley Anderson, some rights reserved (CC BY-NC-SA)",
+   "obs": 66068107,
+   "place": "Melbourne VIC, Australia",
+   "date": "2020-12-03"
   }
  ],
  "wiki": {
   "title": "White-winged chough",
   "url": "https://en.wikipedia.org/wiki/White-winged_chough",
-  "revision": 1357124214,
+  "revision": 1380349315,
   "sections": [
    {
     "h": null,
@@ -107,7 +107,7 @@
     "h": "Behaviour",
     "level": 2,
     "paras": [
-     "Flight is a mixture of a slow, deep flapping and short glides: unlike their European namesakes, white-winged choughs are not particularly strong or agile fliers and spend the great majority of their time on the ground, foraging methodically through leaf litter for worms, insects, grain, and snails in a loose group, walking with a distinctive swagger, and calling softly to one another every few seconds. A rich find is the cause of general excitement and all come running in to share in it. The family group walks several kilometres each day through its large territory, foraging as it goes, taking to the air only if disturbed.",
+     "The flight of C. melanorhamphos is a mixture of a slow, deep flapping and short glides. Compared to their European namesakes, they are not as strong or agile of fliers and spend a majority of their time on the ground, foraging methodically through leaf litter for worms, insects, grain, and snails in a group. They walk in a distinctive swaying motion, and call softly to one another every few seconds. A large cache, if found, is communicated via vocalizations to other members of the group. The family group walks several kilometres each day through its large territory, foraging as it goes. They take to the air only if disturbed.",
      "Choughs are territorial and highly social, living in flocks of from about 4 up to about 20 birds, usually all the offspring of a single pair. Because raising of young is a group effort, bands of chough may kidnap fledglings from other family groups so that they will be able to help them to raise their chicks next year."
     ]
    },

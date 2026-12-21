@@ -1,10 +1,10 @@
 {
  "sci": "Zosterops minutus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 17487,
   "name": "Zosterops minutus",
-  "observations": 27,
+  "observations": 28,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Small_Lifou_white-eye",
   "common": "Small Lifou White-eye"
  },
@@ -42,6 +42,14 @@
    "date": "2021-09-03"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608844237/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jemaine Mulcahy, some rights reserved (CC BY-NC)",
+   "obs": 335177467,
+   "place": "Lifou, New Caledonia",
+   "date": "2026-01-14"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/162170694/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Pierre-Louis Stenger, some rights reserved (CC BY-NC)",
@@ -58,14 +66,6 @@
    "date": "2023-12-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608844237/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jemaine Mulcahy, some rights reserved (CC BY-NC)",
-   "obs": 335177467,
-   "place": "Lifou, New Caledonia",
-   "date": "2026-01-14"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608844852/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Jemaine Mulcahy, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Small Lifou white-eye",
   "url": "https://en.wikipedia.org/wiki/Small_Lifou_white-eye",
-  "revision": 1344531458,
+  "revision": 1379923415,
   "sections": [
    {
     "h": null,

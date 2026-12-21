@@ -1,10 +1,10 @@
 {
  "sci": "Poecile cinctus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 144822,
   "name": "Poecile cinctus",
-  "observations": 837,
+  "observations": 887,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Grey-headed_chickadee",
   "common": "Siberian Tit"
  },
@@ -52,18 +52,10 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/429676685/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Геннадий, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Геннадий Колотин, some rights reserved (CC BY-NC)",
    "obs": 241114327,
    "place": "Кольский р-н, Мурманская обл., Россия",
    "date": "2024-07-08"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/117383877/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Andrei, some rights reserved (CC BY-NC)",
-   "obs": 72042891,
-   "place": "Ладозеро, Сегежский р-н, Респ. Карелия, Россия",
-   "date": "2010-08-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244792775/{size}.jpeg",
@@ -72,12 +64,20 @@
    "obs": 142750718,
    "place": "Онгудайский р-н, Респ. Алтай, Россия",
    "date": "2021-03-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/117383877/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Andrei, some rights reserved (CC BY-NC)",
+   "obs": 72042891,
+   "place": "Ладозеро, Сегежский р-н, Респ. Карелия, Россия",
+   "date": "2010-08-13"
   }
  ],
  "wiki": {
   "title": "Grey-headed chickadee",
   "url": "https://en.wikipedia.org/wiki/Grey-headed_chickadee",
-  "revision": 1374261617,
+  "revision": 1380746075,
   "sections": [
    {
     "h": null,

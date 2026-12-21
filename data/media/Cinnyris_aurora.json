@@ -1,10 +1,10 @@
 {
  "sci": "Cinnyris aurora",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 1505010,
   "name": "Cinnyris aurora",
-  "observations": 158,
+  "observations": 192,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Palawan_sunbird",
   "common": "Palawan Sunbird"
  },
@@ -26,20 +26,20 @@
    "date": "2013-10-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/370829425/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) KJ, some rights reserved (CC BY-NC)",
-   "obs": 209575507,
-   "place": "Busuanga, Palawan, Filipijnen",
-   "date": "2024-03-08"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61058705/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Michael Meiring, some rights reserved (CC BY)",
    "obs": 38420800,
    "place": "Barangay Corong Corong, El Nido, Palawan, Philippines",
    "date": "2020-01-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/370829425/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) KJ, some rights reserved (CC BY-NC)",
+   "obs": 209575507,
+   "place": "Busuanga, Palawan, Filipijnen",
+   "date": "2024-03-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/421075201/{size}.jpeg",
@@ -50,14 +50,6 @@
    "date": "2024-08-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/326958014/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Nicola Crockford, some rights reserved (CC BY)",
-   "obs": 187016484,
-   "place": "Busuanga, 5316 Palawan, Philippines",
-   "date": "2023-10-05"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245902702/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Albert Kang, some rights reserved (CC BY-NC)",
@@ -66,18 +58,26 @@
    "date": "2022-11-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/365280794/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/481765172/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Aubrey Jayne Padilla, some rights reserved (CC BY-NC)",
-   "obs": 206528356,
-   "place": "Palawan, Narra, Palawan, PH",
-   "date": "2024-04-03"
+   "attribution": "(c) raboul, some rights reserved (CC BY-NC)",
+   "obs": 268043531,
+   "place": "El Nido, Province de Palawan, Philippines",
+   "date": "2025-04-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/326958014/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Nicola Crockford, some rights reserved (CC BY)",
+   "obs": 187016484,
+   "place": "Busuanga, 5316 Palawan, Philippines",
+   "date": "2023-10-05"
   }
  ],
  "wiki": {
   "title": "Palawan sunbird",
   "url": "https://en.wikipedia.org/wiki/Palawan_sunbird",
-  "revision": 1379210253,
+  "revision": 1390103769,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Cinnyris frenatus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 1504995,
   "name": "Cinnyris frenatus",
-  "observations": 3982,
+  "observations": 4279,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Sahul_sunbird",
   "common": "Sahul Sunbird"
  },
@@ -26,28 +26,20 @@
    "date": "2024-11-04"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/349627084/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) danicalockett, some rights reserved (CC BY-NC)",
+   "obs": 198372662,
+   "place": "Coondoo St, Kuranda, QLD, AU",
+   "date": "2024-02-04"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339540228/{size}.jpg",
    "license": "cc0",
    "attribution": "no rights reserved",
    "obs": 193294183,
    "place": "Cairns, Queensland, Australia",
    "date": "2018-06-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/183857676/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Geoff Walker, some rights reserved (CC BY-NC)",
-   "obs": 109122351,
-   "place": "Lockhart QLD 4892, Australia",
-   "date": "2013-08-22"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/552164896/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Bruce Ehrlich, some rights reserved (CC BY-NC)",
-   "obs": 306197870,
-   "place": "St Lawrence QLD 4707, Australia",
-   "date": "2025-06-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/147700331/{size}.jpg",
@@ -58,6 +50,14 @@
    "date": "2015-05-31"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/552164896/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Bruce Ehrlich, some rights reserved (CC BY-NC)",
+   "obs": 306197870,
+   "place": "St Lawrence QLD 4707, Australia",
+   "date": "2025-06-08"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/184780151/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Geoff Walker, some rights reserved (CC BY-NC)",
@@ -66,18 +66,18 @@
    "date": "2011-06-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/547777374/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/183857676/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Bridgette Gower, some rights reserved (CC BY-NC)",
-   "obs": 303891353,
-   "place": "Cairns QLD, Australia",
-   "date": "2019-02-12"
+   "attribution": "(c) Geoff Walker, some rights reserved (CC BY-NC)",
+   "obs": 109122351,
+   "place": "Lockhart QLD 4892, Australia",
+   "date": "2013-08-22"
   }
  ],
  "wiki": {
   "title": "Sahul sunbird",
   "url": "https://en.wikipedia.org/wiki/Sahul_sunbird",
-  "revision": 1379210360,
+  "revision": 1390067224,
   "sections": [
    {
     "h": null,

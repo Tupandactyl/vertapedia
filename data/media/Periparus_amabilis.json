@@ -1,10 +1,10 @@
 {
  "sci": "Periparus amabilis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 339690,
   "name": "Periparus amabilis",
-  "observations": 31,
+  "observations": 35,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Palawan_tit",
   "common": "Palawan Tit"
  },
@@ -50,6 +50,14 @@
    "date": "2026-01-16"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/760736285/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gideon Lam, some rights reserved (CC BY-NC)",
+   "obs": 413343297,
+   "place": "Puerto Princesa City, PH-PL, PH",
+   "date": "2026-11-07"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/334474829/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Gomen See, some rights reserved (CC BY-NC)",
@@ -64,20 +72,12 @@
    "obs": 282384743,
    "place": "Palawan, PH",
    "date": "2025-05-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/334874543/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Laurie Living, some rights reserved (CC BY-NC)",
-   "obs": 190957899,
-   "place": "Palawan, PH",
-   "date": "2023-04-06"
   }
  ],
  "wiki": {
   "title": "Palawan tit",
   "url": "https://en.wikipedia.org/wiki/Palawan_tit",
-  "revision": 1355308201,
+  "revision": 1385825890,
   "sections": [
    {
     "h": null,

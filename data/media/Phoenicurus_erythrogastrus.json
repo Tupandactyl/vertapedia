@@ -1,10 +1,10 @@
 {
  "sci": "Phoenicurus erythrogastrus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 73224,
   "name": "Phoenicurus erythrogastrus",
-  "observations": 1301,
+  "observations": 1376,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Güldenstädt's_redstart",
   "common": "White-winged Redstart"
  },
@@ -42,14 +42,6 @@
    "date": "2019-04-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/161219446/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Dmitry Dubikovskiy, some rights reserved (CC BY-NC)",
-   "obs": 96994205,
-   "place": "Kosh-Agachskiy rayon, Gorno-Altay, Russia",
-   "date": "2021-09-23"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/51503676/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Konstantin Romanov, some rights reserved (CC BY-NC)",
@@ -58,20 +50,28 @@
    "date": "2019-01-05"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/161219446/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dmitry Dubikovskiy, some rights reserved (CC BY-NC)",
+   "obs": 96994205,
+   "place": "Kosh-Agachskiy rayon, Gorno-Altay, Russia",
+   "date": "2021-09-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59418104/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Konstantin Romanov, some rights reserved (CC BY-NC)",
+   "obs": 37476764,
+   "place": "Kosh-Agachskiy rayon, RU-GA, RU",
+   "date": "2020-01-11"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/99304746/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Геннадий, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Геннадий Колотин, some rights reserved (CC BY-NC)",
    "obs": 62013103,
    "place": "Кош-Агачский р-н, Респ. Алтай, Россия",
    "date": "2020-09-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613721853/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Vyacheslav Luzanov, some rights reserved (CC BY-NC)",
-   "obs": 337585202,
-   "place": "Пригородный р-н, Респ. Северная Осетия — Алания, Россия",
-   "date": "2026-01-29"
   }
  ],
  "wiki": {

@@ -1,10 +1,10 @@
 {
  "sci": "Parayuhina diademata",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 1289463,
   "name": "Parayuhina diademata",
-  "observations": 389,
+  "observations": 408,
   "wikipedia_url": "https://en.wikipedia.org/wiki/White-collared_yuhina",
   "common": "White-collared Yuhina"
  },
@@ -18,20 +18,20 @@
    "date": "2024-01-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/541760987/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) ys Zhang, some rights reserved (CC BY-NC)",
-   "obs": 300670708,
-   "place": "中国四川省眉山市洪雅县",
-   "date": "2025-07-17"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348007943/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Jay Pruett, some rights reserved (CC BY)",
    "obs": 197568614,
    "place": "Wanglang Nature Preserve, Pingwu County, Mianyang, Sichuan, China",
    "date": "2013-05-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/541760987/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) ys Zhang, some rights reserved (CC BY-NC)",
+   "obs": 300670708,
+   "place": "中国四川省眉山市洪雅县",
+   "date": "2025-07-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/436932767/{size}.jpg",
@@ -77,14 +77,16 @@
  "wiki": {
   "title": "White-collared yuhina",
   "url": "https://en.wikipedia.org/wiki/White-collared_yuhina",
-  "revision": 1378891445,
+  "revision": 1388769089,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The white-collared yuhina (Parayuhina diademata) is a bird species in the white-eye family Zosteropidae.",
-     "It is found in China, Myanmar, and Vietnam. Its natural habitat is subtropical or tropical moist montane forests."
+     "The white-collared yuhina (Parayuhina diademata) is a bird species in the white-eye family Zosteropidae. It is found in central and southern China, northeastern Myanmar, and northern Vietnam. Its natural habitat is subtropical or tropical moist montane forests.",
+     "It is the only species in the genus Parayuhina. Two subspecies are accepted:",
+     "Parayuhina diademata ampelina (Rippon, 1900) — montane northeastern Myanmar, southwestern China, and northern Vietnam",
+     "Parayuhina diademata diademata (Verreaux, 1869) — montane central China"
     ]
    }
   ]

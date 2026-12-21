@@ -1,10 +1,10 @@
 {
  "sci": "Cinnyris superbus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 145184,
   "name": "Cinnyris superbus",
-  "observations": 154,
+  "observations": 159,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Superb_sunbird",
   "common": "Superb Sunbird"
  },
@@ -34,22 +34,6 @@
    "date": "2017-09-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12254316/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Dérozier Violette, some rights reserved (CC BY-NC)",
-   "obs": 9073897,
-   "place": "DR Congo - Mai",
-   "date": "2017-11-18"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/18010713/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Dérozier Violette, some rights reserved (CC BY-NC)",
-   "obs": 12480107,
-   "place": "Tshuapa, République démocratique du Congo",
-   "date": "2018-05-15"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/479911697/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Michael Roy, some rights reserved (CC BY-NC)",
@@ -58,12 +42,28 @@
    "date": "2025-03-15"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12254316/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dérozier Violette, some rights reserved (CC BY-NC)",
+   "obs": 9073897,
+   "place": "DR Congo - Mai",
+   "date": "2017-11-18"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/107989070/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) wimvz, some rights reserved (CC BY-NC)",
    "obs": 66918113,
    "place": "Unnamed Road, Guinee",
    "date": "2020-01-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/18010713/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dérozier Violette, some rights reserved (CC BY-NC)",
+   "obs": 12480107,
+   "place": "Tshuapa, République démocratique du Congo",
+   "date": "2018-05-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/606743320/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Superb sunbird",
   "url": "https://en.wikipedia.org/wiki/Superb_sunbird",
-  "revision": 1315199021,
+  "revision": 1380713567,
   "sections": [
    {
     "h": null,

@@ -1,14 +1,30 @@
 {
  "sci": "Corvus moneduloides",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 8032,
   "name": "Corvus moneduloides",
-  "observations": 175,
+  "observations": 184,
   "wikipedia_url": "http://en.wikipedia.org/wiki/New_Caledonian_crow",
   "common": "New Caledonian Crow"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58137193/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Frédéric Desmoulins, some rights reserved (CC BY-NC)",
+   "obs": 36746799,
+   "place": "Yaté, Nouvelle-Calédonie",
+   "date": "2019-12-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2857989/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jakob Fahr, some rights reserved (CC BY-NC)",
+   "obs": 2564652,
+   "place": "Houaïlou, NC-NO, NC",
+   "date": "2015-11-23"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/518560421/{size}.gif",
    "license": "cc-by-nc",
@@ -34,12 +50,12 @@
    "date": "2026-07-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/197704969/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Frédéric Desmoulins, some rights reserved (CC BY-NC)",
-   "obs": 117089622,
-   "place": "Yaté, Nouvelle-Calédonie",
-   "date": "2022-05-14"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/718441874/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Donald Davesne, some rights reserved (CC BY)",
+   "obs": 392054191,
+   "place": "Portes de Fer, Nouméa 98800, New Caledonia",
+   "date": "2026-07-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/506958703/{size}.jpg",
@@ -50,34 +66,18 @@
    "date": "2025-05-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2857989/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jakob Fahr, some rights reserved (CC BY-NC)",
-   "obs": 2564652,
-   "place": "Houaïlou, NC-NO, NC",
-   "date": "2015-11-23"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/40425936/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Lennart Hudel, some rights reserved (CC BY)",
    "obs": 26056664,
    "place": "Yaté, Neukaledonien",
    "date": "2019-02-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/620085910/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) diana_shang, some rights reserved (CC BY-NC)",
-   "obs": 340715788,
-   "place": "Hienghene, New Caledonia",
-   "date": "2026-03-01"
   }
  ],
  "wiki": {
   "title": "New Caledonian crow",
   "url": "https://en.wikipedia.org/wiki/New_Caledonian_crow",
-  "revision": 1369896991,
+  "revision": 1379926209,
   "sections": [
    {
     "h": null,

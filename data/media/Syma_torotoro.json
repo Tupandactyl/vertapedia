@@ -1,10 +1,10 @@
 {
  "sci": "Syma torotoro",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 2690,
   "name": "Syma torotoro",
-  "observations": 179,
+  "observations": 190,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Yellow-billed_kingfisher",
   "common": "Yellow-billed Kingfisher"
  },
@@ -50,6 +50,14 @@
    "date": "2026-01-29"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/717060757/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) burkh4rt, some rights reserved (CC BY-NC)",
+   "obs": 391341575,
+   "place": "Kairuku-Hiri District, Central Province, Papua New Guinea",
+   "date": "2026-08-15"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345280009/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Eric Carpenter, some rights reserved (CC BY-NC)",
@@ -64,20 +72,12 @@
    "obs": 185934396,
    "place": "Iron Range QLD 4892, Australia",
    "date": "2022-12-15"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/466498563/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Snow Dennis, some rights reserved (CC BY-NC)",
-   "obs": 259828509,
-   "place": "Iron Range QLD, Australia",
-   "date": "2016-10-16"
   }
  ],
  "wiki": {
   "title": "Yellow-billed kingfisher",
   "url": "https://en.wikipedia.org/wiki/Yellow-billed_kingfisher",
-  "revision": 1315189007,
+  "revision": 1386299128,
   "sections": [
    {
     "h": null,
@@ -92,8 +92,7 @@
     "paras": [
      "Three subspecies are recognised:",
      "Syma torotoro torotoro (Lesson, 1827) found in West Papuan islands, lowland New Guinea, Yapen Island and Aru",
-     "S. t. flavirostris (Gould, 1850) found in Cape York Peninsula in northeastern Australia",
-     "S. t. ochracea (Rothschild and Hartert, 1901) found in the D'Entrecasteaux Islands of eastern Papua New Guinea"
+     "S. t. flavirostris (Gould, 1850) found in Cape York Peninsula in northeastern Australia"
     ]
    },
    {

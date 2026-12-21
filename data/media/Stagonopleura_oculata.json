@@ -1,22 +1,14 @@
 {
  "sci": "Stagonopleura oculata",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 14091,
   "name": "Stagonopleura oculata",
-  "observations": 715,
+  "observations": 756,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Red-eared_firetail",
   "common": "Red-eared Firetail"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/169343491/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Garin Taylor, some rights reserved (CC BY-NC)",
-   "obs": 101401128,
-   "place": "Greater Beedelup, Manjimup, Western Australia, Australia",
-   "date": "2021-03-06"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/610832764/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,12 +18,20 @@
    "date": "2026-01-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29252181/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/169343491/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) David McCorquodale, some rights reserved (CC BY-NC)",
-   "obs": 19067100,
-   "place": "Albany WA 6330, Australia",
-   "date": "2018-11-03"
+   "attribution": "(c) Garin Taylor, some rights reserved (CC BY-NC)",
+   "obs": 101401128,
+   "place": "Greater Beedelup, Manjimup, Western Australia, Australia",
+   "date": "2021-03-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/761623357/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gary, some rights reserved (CC BY-NC)",
+   "obs": 413784295,
+   "place": "Seppings WA 6330, Australia",
+   "date": "2026-11-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/497959759/{size}.jpeg",
@@ -40,6 +40,14 @@
    "obs": 277318401,
    "place": "Narrikup WA 6326, Australia",
    "date": "2025-04-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29252181/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) David McCorquodale, some rights reserved (CC BY-NC)",
+   "obs": 19067100,
+   "place": "Albany WA 6330, Australia",
+   "date": "2018-11-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/333550886/{size}.jpeg",
@@ -64,20 +72,12 @@
    "obs": 335829396,
    "place": "Walpole WA 6398, Australia",
    "date": "2026-01-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351346945/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) juliesarna, some rights reserved (CC BY-NC)",
-   "obs": 199246633,
-   "place": "Mason and Bird Heritage Trail, Carmel WA 6076, Australia",
-   "date": "2024-01-23"
   }
  ],
  "wiki": {
   "title": "Red-eared firetail",
   "url": "https://en.wikipedia.org/wiki/Red-eared_firetail",
-  "revision": 1371171880,
+  "revision": 1387036533,
   "sections": [
    {
     "h": null,

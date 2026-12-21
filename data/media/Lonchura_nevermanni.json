@@ -1,10 +1,10 @@
 {
  "sci": "Lonchura nevermanni",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 13912,
   "name": "Lonchura nevermanni",
-  "observations": 6,
+  "observations": 19,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Grey-crowned_mannikin",
   "common": "Grey-crowned Munia"
  },
@@ -24,12 +24,28 @@
    "obs": 45865933,
    "place": "Sota, Kabupaten Merauke, Papua, Indonesien",
    "date": "2017-03-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/577534078/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Wahhab Al'azis, some rights reserved (CC BY-NC)",
+   "obs": 319328166,
+   "place": "Merauke Regency, Papua, Indonesia",
+   "date": "2020-06-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/760599029/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 413274735,
+   "place": "Wasur, Merauke, Merauke Regency, South Papua, Indonesia",
+   "date": "2026-11-03"
   }
  ],
  "wiki": {
   "title": "Grey-crowned mannikin",
   "url": "https://en.wikipedia.org/wiki/Grey-crowned_mannikin",
-  "revision": 1315015234,
+  "revision": 1384238001,
   "sections": [
    {
     "h": null,
@@ -49,32 +65,5 @@
    "photo": 72742727,
    "pos": 1
   }
- ],
- "commons": [
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Naturalis_Biodiversity_Center_-_RMNH.AVES.42676_1_-_Lonchura_nevermanni_Stresemann%2C_1934_-_Estrildidae_-_bird_skin_specimen.jpeg/960px-Naturalis_Biodiversity_Center_-_RMNH.AVES.42676_1_-_Lonchura_nevermanni_Stresemann%2C_1934_-_Estrildidae_-_bird_skin_specimen.jpeg",
-   "page": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.AVES.42676_1_-_Lonchura_nevermanni_Stresemann,_1934_-_Estrildidae_-_bird_skin_specimen.jpeg",
-   "license": "CC0",
-   "artist": "Stresemann, 1934",
-   "title": "Naturalis Biodiversity Center - RMNH.AVES.42676 1 - Lonchura nevermanni Stresemann, 1934 - Estrildidae - bird skin specimen.jpeg"
-  },
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Lonchura_nevermanni_-_James_Eaton_-_760599029.jpeg/960px-Lonchura_nevermanni_-_James_Eaton_-_760599029.jpeg",
-   "page": "https://commons.wikimedia.org/wiki/File:Lonchura_nevermanni_-_James_Eaton_-_760599029.jpeg",
-   "license": "CC0",
-   "artist": "James Eaton",
-   "title": "Lonchura nevermanni - James Eaton - 760599029.jpeg"
-  },
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Lonchura_nevermanni_-_James_Eaton_-_760599055.jpeg/960px-Lonchura_nevermanni_-_James_Eaton_-_760599055.jpeg",
-   "page": "https://commons.wikimedia.org/wiki/File:Lonchura_nevermanni_-_James_Eaton_-_760599055.jpeg",
-   "license": "CC0",
-   "artist": "James Eaton",
-   "title": "Lonchura nevermanni - James Eaton - 760599055.jpeg"
-  }
- ],
- "commons_checked": "2026-11-16"
+ ]
 }

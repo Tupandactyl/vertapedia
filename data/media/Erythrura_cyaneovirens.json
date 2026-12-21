@@ -1,10 +1,10 @@
 {
  "sci": "Erythrura cyaneovirens",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 13944,
   "name": "Erythrura cyaneovirens",
-  "observations": 10,
+  "observations": 11,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Red-headed_parrotfinch",
   "common": "Royal Parrotfinch"
  },
@@ -42,33 +42,51 @@
    "date": "2023-03-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/560370641/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David J Barton, some rights reserved (CC BY-NC)",
-   "obs": 310486729,
-   "place": "Tuamasaga, Samoa",
-   "date": "2025-08-18"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/726631914/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Charley Hesse, some rights reserved (CC BY-NC)",
    "obs": 396234071,
    "place": "4725+5C Apia, Samoa",
    "date": "2026-08-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/560370641/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) David J Barton, some rights reserved (CC BY-NC)",
+   "obs": 310486729,
+   "place": "Tuamasaga, Samoa",
+   "date": "2025-08-18"
   }
  ],
  "wiki": {
   "title": "Red-headed parrotfinch",
   "url": "https://en.wikipedia.org/wiki/Red-headed_parrotfinch",
-  "revision": 1363418717,
+  "revision": 1386737261,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The red-headed parrotfinch (Erythrura cyaneovirens) is a common species of estrildid finch found in Samoa. It has an estimated global extent of occurrence of 20,000 to 50,000 km2.",
-     "It is found in subtropical/tropical lowland moist forest."
+     "The red-headed parrotfinch (Erythrura cyaneovirens) (Segaula) is a common species of estrildid finch found in Samoa. It has an estimated global extent of occurrence of 20,000 to 50,000 km2. It is found in subtropical/tropical lowland moist forest and eats insects and fruit, foraging in the canopy of large trees. Previously classified as near-threatened due to its small estimated population and habitat loss, it is now classified as a Least-concern species."
+    ]
+   },
+   {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
+     "The Red-headed parrotfinch was formally described in 1848 or 1849 by American naturalist Titian Peale in volume VIII of the report of the United States Exploring Expedition. He placed it with Darwin's finches in the genus Geospiza and coined the binomial name Geospiza cyaneovirens. He based his description on samples and observations taken on Upolu during the expedition. The red-headed parrotfinch is now one of 12 parrotfinches placed in the genus Erythrura that was introduced in 1837 by the English naturalist William Swainson.",
+     "There are 2 recognised subspecies:",
+     "E. c. gaughrani duPont, 1972",
+     "E. c. cyaneovirens Peale, 1849",
+     "Taxonomists disagree on whether the Royal parrotfinch of Vanuatu is a standalone species or a subspecies. As of 2026, the HBW/IUCN, Clements, and AviList taxonomies consider it a subspecies, E. c. regia. IOC taxonomy retains it as a separate species, Erythrura regia."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "A small bird, 10cm long, with blue-green upperparts, green wings, a red tail, and red face.",
+     "It breeds in January-April, and July and August, building an elliptical or ball-like nest and laying a clutch of three to four eggs."
     ]
    }
   ]

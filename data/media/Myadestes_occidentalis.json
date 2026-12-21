@@ -1,14 +1,22 @@
 {
  "sci": "Myadestes occidentalis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 12949,
   "name": "Myadestes occidentalis",
-  "observations": 3185,
+  "observations": 3258,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Brown-backed_solitaire",
   "common": "Brown-backed Solitaire"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/358457196/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Roberto González, some rights reserved (CC BY-NC)",
+   "obs": 202929156,
+   "place": "Galeana, N.L., México",
+   "date": "2024-03-15"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/402919435/{size}.jpeg",
    "license": "cc-by-nc",
@@ -42,14 +50,6 @@
    "date": "2025-05-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/193245659/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Alberto Sánchez, some rights reserved (CC BY)",
-   "obs": 114440181,
-   "place": "Cd. de México, México",
-   "date": "2022-05-01"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/241168877/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Miguel Ángel Mota Ayala, some rights reserved (CC BY-NC)",
@@ -58,26 +58,26 @@
    "date": "2022-10-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/492847440/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) eric_wilmot, some rights reserved (CC BY-NC)",
-   "obs": 274113904,
-   "place": "Quezaltepeque, El Salvador",
-   "date": "2025-04-16"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/193245659/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Alberto Sánchez, some rights reserved (CC BY)",
+   "obs": 114440181,
+   "place": "Cd. de México, México",
+   "date": "2022-05-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12731894/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/752862921/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Lab. Ecología de la restauración UMSNH, some rights reserved (CC BY-NC)",
-   "obs": 9375180,
-   "place": "Michoacán, MX",
-   "date": "2014-05-13"
+   "attribution": "(c) David Ruíz Domínguez, some rights reserved (CC BY-NC)",
+   "obs": 409458358,
+   "place": "Uruapan",
+   "date": "2026-10-17"
   }
  ],
  "wiki": {
   "title": "Brown-backed solitaire",
   "url": "https://en.wikipedia.org/wiki/Brown-backed_solitaire",
-  "revision": 1366292372,
+  "revision": 1384668508,
   "sections": [
    {
     "h": null,
@@ -90,7 +90,7 @@
     "h": "Taxonomy and systematics",
     "level": 2,
     "paras": [
-     "The brown-backed solitaire was originally described as Myadestes obscurus. In 1882, Stejneger split it as the mainland Myadestes obscurus var occidentalis and Myadestes obscurus var. insularis, endemic to the Tres Marías Islands. However, the binomial Myadestes obscurus was later found to have been assigned to another species. By the principle of priority, Stejneger's two taxa were then named M. occidentalis occidentalis and M. occidentalis insularis.",
+     "The brown-backed solitaire was originally described as Myadestes obscurus. In 1882, Stejneger split it as the mainland Myadestes obscurus var occidentalis and Myadestes obscurus var. insularis, endemic to the Tres Marías Islands. However, the merger of the Hawaiian genus Phaeornis into Myadestes created a case of secondary homonymy, as the ʻŌmaʻo, originally described as Muscicapa obscura Gmelin, 1789, also became known as Myadestes obscurus. Since Gmelin's name had priority over Myadestes obscurus Lafresnaye, 1839, the latter was replaced by the next available name, Myadestes occidentalis Stejneger, 1882.",
      "In addition to the subspecies M. o. occidentalis and M. o. insularis (both Stejneger, 1882), the brown-backed solitaire has a third subspecies, M. o. oberhoseri (Dickey & van Rossem, 1925), which is found further south than the other two."
     ]
    },

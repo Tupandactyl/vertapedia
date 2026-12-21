@@ -1,10 +1,10 @@
 {
  "sci": "Bathmocercus rufus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 15624,
   "name": "Bathmocercus rufus",
-  "observations": 47,
+  "observations": 49,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black-faced_rufous_warbler",
   "common": "Black-faced Rufous-Warbler"
  },
@@ -42,14 +42,6 @@
    "date": "2024-01-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/460029044/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) max_hof_mann, some rights reserved (CC BY-NC)",
-   "obs": 256560564,
-   "place": "Shinyalu, Kenia",
-   "date": "2024-07-22"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/393648465/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Rafael Würtemberger, some rights reserved (CC BY)",
@@ -66,6 +58,14 @@
    "date": "2012-08-11"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/460029044/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) max_hof_mann, some rights reserved (CC BY-NC)",
+   "obs": 256560564,
+   "place": "Shinyalu, Kenia",
+   "date": "2024-07-22"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/416997953/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Curtis Dowhaniuk, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Black-faced rufous warbler",
   "url": "https://en.wikipedia.org/wiki/Black-faced_rufous_warbler",
-  "revision": 1313969226,
+  "revision": 1380595029,
   "sections": [
    {
     "h": null,

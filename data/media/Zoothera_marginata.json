@@ -1,10 +1,10 @@
 {
  "sci": "Zoothera marginata",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 13026,
   "name": "Zoothera marginata",
-  "observations": 97,
+  "observations": 102,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Dark-sided_thrush",
   "common": "Dark-sided Thrush"
  },
@@ -26,6 +26,14 @@
    "date": "2025-02-26"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/258671881/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sam Hambly, some rights reserved (CC BY-NC)",
+   "obs": 150055658,
+   "place": "Ban Luang, Chom Thong District, Chiang Mai, Thailand",
+   "date": "2023-03-01"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/395181268/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Avinash Bhagat, some rights reserved (CC BY-NC)",
@@ -34,12 +42,20 @@
    "date": "2024-02-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/512393526/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/678822630/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Srijan, some rights reserved (CC BY-NC)",
-   "obs": 285079791,
-   "place": "Sattal, Uttarakhand 263136, India",
-   "date": "2025-04-23"
+   "attribution": "(c) Peter Ericsson, some rights reserved (CC BY-NC)",
+   "obs": 371528167,
+   "place": "Ban Luang, Chom Thong District, Chiang Mai, Thailand",
+   "date": "2019-02-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472001620/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) grandmowlet, some rights reserved (CC BY-NC)",
+   "obs": 262803739,
+   "place": "Tengchong, Baoshan, Yunnan, China",
+   "date": "2025-02-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/303364095/{size}.jpeg",
@@ -56,22 +72,6 @@
    "obs": 174611709,
    "place": "Ban Luang, Chom Thong District, Chiang Mai, Thailand",
    "date": "2023-04-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472001620/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) grandmowlet, some rights reserved (CC BY-NC)",
-   "obs": 262803739,
-   "place": "Tengchong, Baoshan, Yunnan, China",
-   "date": "2025-02-08"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/678822630/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Peter Ericsson, some rights reserved (CC BY-NC)",
-   "obs": 371528167,
-   "place": "Ban Luang, Chom Thong District, Chiang Mai, Thailand",
-   "date": "2019-02-22"
   }
  ],
  "wiki": {

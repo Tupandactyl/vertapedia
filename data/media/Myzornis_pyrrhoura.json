@@ -1,10 +1,10 @@
 {
  "sci": "Myzornis pyrrhoura",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 15562,
   "name": "Myzornis pyrrhoura",
-  "observations": 118,
+  "observations": 125,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Fire-tailed_myzornis",
   "common": "Fire-tailed Myzornis"
  },
@@ -32,6 +32,14 @@
    "obs": 30363816,
    "place": "Singalila Forest, West Bengal, India",
    "date": "2018-10-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469691205/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Rozan Dhungel, some rights reserved (CC BY-NC)",
+   "obs": 261440675,
+   "place": "Sikkim, India",
+   "date": "2023-05-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170562826/{size}.jpg",
@@ -64,20 +72,12 @@
    "obs": 269333332,
    "place": "West Kameng, IN-AR, IN",
    "date": "2025-03-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/266783449/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Pema yangden, some rights reserved (CC BY-NC)",
-   "obs": 154401273,
-   "place": "Pentong North Sikkim, Sikkim, India",
-   "date": "2023-04-08"
   }
  ],
  "wiki": {
   "title": "Fire-tailed myzornis",
   "url": "https://en.wikipedia.org/wiki/Fire-tailed_myzornis",
-  "revision": 1376734228,
+  "revision": 1379246589,
   "sections": [
    {
     "h": null,

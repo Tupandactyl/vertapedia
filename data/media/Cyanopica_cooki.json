@@ -1,14 +1,22 @@
 {
  "sci": "Cyanopica cooki",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 339684,
   "name": "Cyanopica cooki",
-  "observations": 6860,
+  "observations": 7161,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Iberian_magpie",
   "common": "Iberian Magpie"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/645497703/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Diego González Dopico, some rights reserved (CC BY)",
+   "obs": 353815038,
+   "place": "Córdoba, España",
+   "date": "2026-04-25"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/664888471/{size}.jpg",
    "license": "cc-by-nc",
@@ -42,14 +50,6 @@
    "date": "2023-04-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8044931/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) belyykit, some rights reserved (CC BY-NC)",
-   "obs": 6195307,
-   "place": "Caminho dos Pinhais 48464 8125-507 Quarteira",
-   "date": "2017-05-13"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/183596468/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Angel, some rights reserved (CC BY-NC)",
@@ -58,20 +58,20 @@
    "date": "2022-03-01"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/8044931/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) belyykit, some rights reserved (CC BY-NC)",
+   "obs": 6195307,
+   "place": "Caminho dos Pinhais 48464 8125-507 Quarteira",
+   "date": "2017-05-13"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/614037336/{size}.jpg",
    "license": "cc0",
    "attribution": "no rights reserved",
    "obs": 337740229,
    "place": "Alcochete, Portugal",
    "date": "2026-02-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/484105587/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Christoph Moning, some rights reserved (CC BY)",
-   "obs": 269257110,
-   "place": "Huelva, Spain",
-   "date": "2025-02-27"
   }
  ],
  "wiki": {

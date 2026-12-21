@@ -1,10 +1,10 @@
 {
  "sci": "Cisticola erythrops",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 7653,
   "name": "Cisticola erythrops",
-  "observations": 371,
+  "observations": 387,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Red-faced_cisticola",
   "common": "Red-faced Cisticola"
  },
@@ -18,12 +18,36 @@
    "date": "2023-12-17"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/178630615/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Kevin Metcalf, some rights reserved (CC BY-NC)",
+   "obs": 106346194,
+   "place": "Kabarole, Uganda",
+   "date": "2021-12-10"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/181981683/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Peter Lupton, some rights reserved (CC BY-NC)",
    "obs": 108124661,
    "place": "Mopani, South Africa",
    "date": "2022-02-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/556381674/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Zach Johnson, some rights reserved (CC BY)",
+   "obs": 308393874,
+   "place": "Kinyinya I, Kinyinya, Burundi",
+   "date": "2025-08-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/589967592/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) simonescrase, some rights reserved (CC BY-NC)",
+   "obs": 325813466,
+   "place": "uMkhanyakude District Municipality, South Africa",
+   "date": "2025-11-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/680374549/{size}.jpg",
@@ -42,42 +66,18 @@
    "date": "2025-08-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/178630615/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/660211910/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Kevin Metcalf, some rights reserved (CC BY-NC)",
-   "obs": 106346194,
-   "place": "Kabarole, Uganda",
-   "date": "2021-12-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/589967592/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) simonescrase, some rights reserved (CC BY-NC)",
-   "obs": 325813466,
-   "place": "uMkhanyakude District Municipality, South Africa",
-   "date": "2025-11-08"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/556381674/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Zach Johnson, some rights reserved (CC BY)",
-   "obs": 308393874,
-   "place": "Kinyinya I, Kinyinya, Burundi",
-   "date": "2025-08-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245889134/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Stephen John Davies, some rights reserved (CC BY-NC)",
-   "obs": 143382280,
-   "place": "Bunyaruguru, Bushenyi, Queen Elizabeth, Uganda",
-   "date": "2022-10-29"
+   "attribution": "(c) JunjleboiB, some rights reserved (CC BY-NC)",
+   "obs": 361748490,
+   "place": "Nakifuma, Central, UG",
+   "date": "2026-03-19"
   }
  ],
  "wiki": {
   "title": "Red-faced cisticola",
   "url": "https://en.wikipedia.org/wiki/Red-faced_cisticola",
-  "revision": 1360642358,
+  "revision": 1379847756,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Pycnonotus xanthopygos",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 14600,
   "name": "Pycnonotus xanthopygos",
-  "observations": 3047,
+  "observations": 3259,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-spectacled_bulbul",
   "common": "White-spectacled Bulbul"
  },
@@ -16,14 +16,6 @@
    "obs": 35164808,
    "place": "Rotem",
    "date": "2019-11-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28830007/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Dr. Nasser Halaweh, some rights reserved (CC BY)",
-   "obs": 18821458,
-   "place": "Ramallah",
-   "date": "2011-02-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/203059096/{size}.jpeg",
@@ -40,6 +32,14 @@
    "obs": 244334372,
    "place": "תל אביב-יפו, ישראל",
    "date": "2024-09-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28830007/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Dr. Nasser Halaweh, some rights reserved (CC BY)",
+   "obs": 18821458,
+   "place": "Ramallah",
+   "date": "2011-02-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/191676616/{size}.jpeg",
@@ -77,21 +77,38 @@
  "wiki": {
   "title": "White-spectacled bulbul",
   "url": "https://en.wikipedia.org/wiki/White-spectacled_bulbul",
-  "revision": 1378621191,
+  "revision": 1388258622,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The white-spectacled bulbul (Pycnonotus xanthopygos) is a member of the bulbul family. It is 20–25 cm (7.9–9.8 in) in length with a wingspan of 20–25 cm (7.9–9.8 in). These birds live in fruit plantations, gardens, and cities. It is the most common member of the bulbul family in Israel and Lebanon. In Turkey, it is mainly found in the coastal Mediterranean region, but its range extends from Patara/Gelemiş near Kaş in the west to Türkoğlu in the east. Breeding populations are found from Central and Southern Turkey to Western Syria, Lebanon, Western Jordan, Israel, Sinai and western, central and southern Arabia.",
-     "Both sexes are similar; juveniles have a browner hood and less obvious eye-rings than the adults. The nest – a small cup of thin twigs, grass stems, leaves and moss – is generally located in bushes and lined with hair, shredded bark and small roots."
+     "The white-spectacled bulbul (Pycnonotus xanthopygos) is a species of bulbul (family Pycnonotidae) native to the Middle East. They live in a wide variety of semi-open habitats and form monagamous couples. They feed primarily on fruit and usually weigh 36–44 g (1.3–1.6 oz)."
     ]
    },
    {
-    "h": "Taxonomy and systematics",
+    "h": "Systematics",
     "level": 2,
     "paras": [
-     "The white-spectacled bulbul was originally described in the genus Ixos. The white-spectacled bulbul is considered to belong to a superspecies along with the Himalayan bulbul, white-eared bulbul, African red-eyed bulbul, Cape bulbul, and the common bulbul. Alternate names for the white-spectacled bulbul include the  several names used for other species (black-capped, dark-capped, spectacled and yellow-vented bulbul) and one name (white-eyed bulbul) shared with the cream-vented bulbul."
+     "The white-spectacled bulbul was first described in 1833 by Wilhelm Friedrich Hemprich and Christian Gottfried Ehrenberg, who assigned the species to the genus Ixos. The type locality was originally given as \"Arabia\", and restricted by George Latimer Bates to \"Muwailah on coast near north end of Red Sea\" in 1935. The specific name xanthopygos is derived from the Greek xanthos 'yellow' and -pugos '-rumped'. It was subsequently reassigned to Pycnonotus.",
+     "It is part of a species complex that includes itself and the Himalayan bulbul, white-eared bulbul, African red-eyed bulbul, Cape bulbul, and the common bulbul."
+    ]
+   },
+   {
+    "h": "Description and behaviour",
+    "level": 2,
+    "paras": [
+     "Adult white-spectacled bulbuls normally have 8–9.5 cm (3.1–3.7 in) long tails and 9–10 cm (3.5–3.9 in) long wings, and weigh 36–44 g (1.3–1.6 oz).",
+     "They begin to breed in their second year of life, forming monagamous couples after mating displays are performed, taking place on the ground, with the occasional jump into the air. Once paired up, couples share resources for the duration of the breeding season. They construct cup-shaped nests in shrubs, bushes, vines or trees, where 3.55 g (0.125 oz) eggs are laid in clutches of 2–4.",
+     "The average generation length is 3.54 years according to a 2024 estimation by BirdLife International. They are known to be capable of living for a bit more than 13 years.",
+     "Their diet consists mostly of fruits, but also includes seeds, invertebrates and, less frequently, nectar, leaves and flowers."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "The white-spectaled bulbul's distribution stretches from far west on the southern coast of Turkey, along the coast of the Mediterranean down into Sinai Peninsula, then along the coast of the Arabian Peninsula, along the Red Sea, the Gulf of Aden and the Arabian Sea before ceasing near Salalah, Oman, then resuming along the coast on the Gulf of Oman and stretching up to the Strait of Hormuz. It is found in a wide variety of semi-open habitats."
     ]
    }
   ]

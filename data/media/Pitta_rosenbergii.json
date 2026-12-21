@@ -1,10 +1,10 @@
 {
  "sci": "Pitta rosenbergii",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 1508573,
   "name": "Pitta rosenbergii",
-  "observations": 7,
+  "observations": 9,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Biak_hooded_pitta",
   "common": "Biak Hooded Pitta"
  },
@@ -26,6 +26,22 @@
    "date": "2022-06-21"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/758723802/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) peter maaskant, some rights reserved (CC BY-NC)",
+   "obs": 412346044,
+   "place": "Biak Numfor, ID-PA, ID",
+   "date": "2026-09-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757439972/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) peter maaskant, some rights reserved (CC BY-NC)",
+   "obs": 411708387,
+   "place": "Biak Numfor, ID-PA, ID",
+   "date": "2026-09-02"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/670815918/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Zara, some rights reserved (CC BY)",
@@ -37,7 +53,7 @@
  "wiki": {
   "title": "Biak hooded pitta",
   "url": "https://en.wikipedia.org/wiki/Biak_hooded_pitta",
-  "revision": 1344528242,
+  "revision": 1391474849,
   "sections": [
    {
     "h": null,
@@ -51,7 +67,31 @@
     "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "The Biak hooded pitta was formally described in 1871 by the German naturalist Hermann Schlegel from a specimen that had been collected by Hermann von Rosenberg. Schlegel coined the binomial name Pitta rosenbergii where the specific epithet was chosen to honour the collector. The Biak hooded pitta was formerly considered to be a subspecies of the hooded pitta (Pitta sordida) (renamed as the western hooded pitta). It is now considered as a separate species based on the genetic,  morphological and vocal differences. The species is monotypic: no subspecies are recognised."
+     "The Biak hooded pitta was formally described in 1871 by the German naturalist Hermann Schlegel from a specimen that had been collected by Hermann von Rosenberg. Schlegel coined the binomial name Pitta rosenbergii where the specific epithet was chosen to honour the collector. The Biak hooded pitta was formerly considered to be a subspecies of the hooded pitta (Pitta sordida) (renamed as the western hooded pitta). It is now considered as a separate species based on the genetic, morphological and vocal differences. The species is monotypic: no subspecies are recognised."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "This species has a length of 16.5-19 cm and is the only pitta on the island of Biak. Compared to the western hooded pitta, this species lacks the chestnut crown and has extensive deep blue flanks. It differs from subspecies mefoorana of the eastern hooded pitta from nearby Numfor in lacking the metallic gloss on the underparts and the black belly patch. This species also has a more extensive black hood than either of the two species.",
+     "The entire head, neck and throat is black, extending to the upper breast and mantle to from a large black hood. The body is a dark oily green, and the wings are like those of other hooded pittas. The underparts are more colorful than the eastern hooded pitta, with more extensive and deeper violet-blue lower-breast and flanks. The uppertail-coverts and lower-rump are blue and the tail is black. Males have a blue wash to breast. The bill is black, the legs are pink, and the eyes are brown."
+    ]
+   },
+   {
+    "h": "Voice",
+    "level": 2,
+    "paras": [
+     "The song is a drawn out and two-noted, with almost no gap between the notes. It is not similar to the rapid undulating songs of the hooded pittas on nearby islands, such as Numfor. The song of this species is given at 4.2-11.1 second intervals with the bird on or near the ground.",
+     "The first note of its song is about 0.48-0.52 seconds long with a maximum frequency of about 2500 Hz. The note starts at a frequency of 1300-1500 Hz, rises to its maximum frequency, and drops again to 1680-1700 Hz. The second note, which is given after a gap of c.0.04 s, is about 0.36-0.42 seconds long."
+    ]
+   },
+   {
+    "h": "Habitat",
+    "level": 2,
+    "paras": [
+     "This species inhabits humid lowland rainforest but prefers taller forest and is particularly common in suitable habitats. On Supiori, it is present in tall secondary, selectively logged and primary lowland forest to at least 305 m.",
+     "It is widespread and common in the southern lowlands of Supiori. The island of Biak has an area of 1750 square kilometres but large areas of the island lack forest and are unsuitable for this species. This species is considered Near-Threatened by the IUCN and its population is estimated to be 13000-18000 mature individuals, all in a single subpopulation. This species is likely to be in decline due to ongoing habitat loss."
     ]
    }
   ]

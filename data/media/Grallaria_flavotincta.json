@@ -1,14 +1,22 @@
 {
  "sci": "Grallaria flavotincta",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 116897,
   "name": "Grallaria flavotincta",
-  "observations": 331,
+  "observations": 351,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Yellow-breasted_antpitta",
   "common": "Yellow-breasted Antpitta"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/748614848/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Dean Hester, some rights reserved (CC BY)",
+   "obs": 407381938,
+   "place": "Refugio Paz de las aves, 170168 Nanegalito, Ecuador",
+   "date": "2026-08-05"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/104927893/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,28 +34,12 @@
    "date": "2022-11-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/710520153/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764368783/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Holger Beck, some rights reserved (CC BY-NC)",
-   "obs": 387987534,
-   "place": "Metropolitan District of Quito, Ecuador",
-   "date": "2026-07-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/548597450/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Simon Bradfield, some rights reserved (CC BY-NC)",
-   "obs": 304322294,
-   "place": "Refugio Paz de Las Aves, Refugio Paz de las aves, Nanegalito 170168, Ecuador",
-   "date": "2023-08-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/554441732/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) kwat, some rights reserved (CC BY-NC)",
-   "obs": 307392344,
-   "place": "Refugio Paz de Las Aves, Refugio Paz de las aves, Nanegalito 170168, Ecuador",
-   "date": "2025-06-18"
+   "attribution": "(c) Bob McCall, some rights reserved (CC BY-NC)",
+   "obs": 415139833,
+   "place": "Refugio Paz de las Aves",
+   "date": "2026-11-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/188187844/{size}.png",
@@ -58,20 +50,28 @@
    "date": "2022-04-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/51866369/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nelson Apolo, some rights reserved (CC BY-NC)",
-   "obs": 33043478,
-   "place": "Nanegalito, Ecuador",
-   "date": "2019-09-19"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/157685908/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Jana Václavíková, some rights reserved (CC BY-NC)",
    "obs": 95015018,
    "place": "Refugio Paz de las aves, Nanegalito 170168, Ekvádor",
    "date": "2021-08-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/595022365/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) bcur155, some rights reserved (CC BY-NC)",
+   "obs": 328379319,
+   "place": "Metropolitan District of Quito, Ecuador",
+   "date": "2025-11-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/51866369/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nelson Apolo, some rights reserved (CC BY-NC)",
+   "obs": 33043478,
+   "place": "Nanegalito, Ecuador",
+   "date": "2019-09-19"
   }
  ],
  "wiki": {

@@ -1,10 +1,10 @@
 {
  "sci": "Psophodes occidentalis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 117076,
   "name": "Psophodes occidentalis",
-  "observations": 152,
+  "observations": 166,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Chiming_wedgebill",
   "common": "Chiming Wedgebill"
  },
@@ -26,14 +26,6 @@
    "date": "2022-07-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/264527842/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) chorthippus, some rights reserved (CC BY-NC)",
-   "obs": 153176899,
-   "place": "Denham Western Australia 6537, Australien",
-   "date": "2022-11-27"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/688226073/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Rob and Geraldine, some rights reserved (CC BY-NC)",
@@ -42,12 +34,12 @@
    "date": "2024-09-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60510583/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/264527842/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Bryce van der Heide, some rights reserved (CC BY-NC)",
-   "obs": 38103897,
-   "place": "Hamelin Pool WA 6532, Australia",
-   "date": "2019-10-02"
+   "attribution": "(c) chorthippus, some rights reserved (CC BY-NC)",
+   "obs": 153176899,
+   "place": "Denham Western Australia 6537, Australien",
+   "date": "2022-11-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/558392503/{size}.jpg",
@@ -56,6 +48,14 @@
    "obs": 309438979,
    "place": "Gascoyne-Minilya Ward, Inggarda, WA, AU",
    "date": "2025-08-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60510583/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Bryce van der Heide, some rights reserved (CC BY-NC)",
+   "obs": 38103897,
+   "place": "Hamelin Pool WA 6532, Australia",
+   "date": "2019-10-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/587829909/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Chiming wedgebill",
   "url": "https://en.wikipedia.org/wiki/Chiming_wedgebill",
-  "revision": 1304936275,
+  "revision": 1380009255,
   "sections": [
    {
     "h": null,

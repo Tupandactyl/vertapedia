@@ -1,22 +1,14 @@
 {
  "sci": "Zoothera imbricata",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 115280,
   "name": "Zoothera imbricata",
-  "observations": 47,
+  "observations": 50,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Sri_Lanka_thrush",
   "common": "Sri Lanka Thrush"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/602910275/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Sebastian Ow, some rights reserved (CC BY-NC)",
-   "obs": 332241720,
-   "place": "Sinharaja Forest Reserve, Sri Lanka",
-   "date": "2025-12-18"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63119363/{size}.jpg",
    "license": "cc-by",
@@ -24,6 +16,22 @@
    "obs": 39775698,
    "place": "Kalawana, Ratnapura, Sri Lanka",
    "date": "2020-02-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/407284945/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Marco Chan, some rights reserved (CC BY)",
+   "obs": 229445587,
+   "place": "Sri Lanka",
+   "date": "2024-07-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/602910275/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sebastian Ow, some rights reserved (CC BY-NC)",
+   "obs": 332241720,
+   "place": "Sinharaja Forest Reserve, Sri Lanka",
+   "date": "2025-12-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/602910278/{size}.jpg",
@@ -58,14 +66,6 @@
    "date": "2025-12-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/407284945/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Marco Chan, some rights reserved (CC BY)",
-   "obs": 229445587,
-   "place": "Sri Lanka",
-   "date": "2024-07-04"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/522759800/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Edward, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Sri Lanka thrush",
   "url": "https://en.wikipedia.org/wiki/Sri_Lanka_thrush",
-  "revision": 1315267698,
+  "revision": 1379922807,
   "sections": [
    {
     "h": null,

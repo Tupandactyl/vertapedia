@@ -1,10 +1,10 @@
 {
  "sci": "Sialia currucoides",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 12936,
   "name": "Sialia currucoides",
-  "observations": 23107,
+  "observations": 23684,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Mountain_bluebird",
   "common": "Mountain Bluebird"
  },
@@ -42,14 +42,6 @@
    "date": "2024-03-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253813306/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) guyincognito, some rights reserved (CC BY-NC)",
-   "obs": 147496242,
-   "place": "Northwest Redlands, Loma Linda, CA, USA",
-   "date": "2023-01-27"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/297876310/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Cameron Eckert, some rights reserved (CC BY-NC)",
@@ -58,12 +50,20 @@
    "date": "2023-06-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/618609068/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253813306/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Christine Jacobs, some rights reserved (CC BY-NC)",
-   "obs": 339989612,
-   "place": "Riverside County, CA, USA",
-   "date": "2026-02-22"
+   "attribution": "(c) guyincognito, some rights reserved (CC BY-NC)",
+   "obs": 147496242,
+   "place": "Northwest Redlands, Loma Linda, CA, USA",
+   "date": "2023-01-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449232266/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 251104585,
+   "place": "Central Waterfront, San Francisco, CA, USA",
+   "date": "2024-11-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/70098564/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Mountain bluebird",
   "url": "https://en.wikipedia.org/wiki/Mountain_bluebird",
-  "revision": 1379067514,
+  "revision": 1389276827,
   "sections": [
    {
     "h": null,
@@ -132,7 +132,7 @@
     "h": "Relationship to humans",
     "level": 2,
     "paras": [
-     "The mountain bluebird is the state bird of Idaho and Nevada. More generally, the bluebird has lived in writers' and poets' imaginations as age-old bearers of joy and reverie. The Twitter bird logo is based on the mountain bluebird."
+     "The mountain bluebird is the state bird of Idaho and Nevada. More generally, the bluebird has lived in writers' and poets' imaginations as age-old bearers of joy and reverie. The Twitter bird logo was based on the mountain bluebird."
     ]
    },
    {

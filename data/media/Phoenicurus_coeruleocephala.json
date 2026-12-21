@@ -1,14 +1,22 @@
 {
  "sci": "Phoenicurus coeruleocephala",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 523153,
   "name": "Phoenicurus coeruleocephala",
-  "observations": 448,
+  "observations": 475,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Blue-capped_redstart",
   "common": "Blue-capped Redstart"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/745238599/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ivan Smorkalov, some rights reserved (CC BY-NC)",
+   "obs": 405699884,
+   "place": "Медеуский район, Алматы, Казахстан",
+   "date": "2026-09-26"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/267783317/{size}.jpeg",
    "license": "cc-by",
@@ -18,28 +26,20 @@
    "date": "2023-04-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/324723186/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766320523/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) nkanunnikov, some rights reserved (CC BY-NC)",
-   "obs": 185906596,
-   "place": "Медеуский район, Алматы, Казахстан",
-   "date": "2023-10-01"
+   "attribution": "(c) qy17, some rights reserved (CC BY-NC)",
+   "obs": 416131330,
+   "place": "Changji Hui, CN-XJ, CN",
+   "date": "2026-08-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/297684692/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727456128/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Avinash Bhagat, some rights reserved (CC BY-NC)",
-   "obs": 171545331,
-   "place": "Sattal- Pangot, Uttarakhand 263136, India",
-   "date": "2017-12-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/123989633/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nurqoja Ersayın, some rights reserved (CC BY-NC)",
-   "obs": 75766660,
-   "place": "Бостандық ауданы, Алматы, Қазақстан",
-   "date": "2021-04-30"
+   "attribution": "(c) agorkov, some rights reserved (CC BY-NC)",
+   "obs": 396677405,
+   "place": "Chüy, KG",
+   "date": "2026-08-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/283306447/{size}.jpeg",
@@ -50,12 +50,12 @@
    "date": "2021-12-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/175140910/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/619152265/{size}.jpg",
    "license": "cc-by",
-   "attribution": "(c) Jagdish Singh Negi, some rights reserved (CC BY)",
-   "obs": 104514671,
-   "place": "Nainital, IN-UT, IN",
-   "date": "2022-01-05"
+   "attribution": "(c) Tejas M, some rights reserved (CC BY)",
+   "obs": 340252050,
+   "place": "Apna Bazar, Mallital, Nainital, Uttarakhand 263001, India",
+   "date": "2026-02-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/136773694/{size}.jpeg",
@@ -77,15 +77,28 @@
  "wiki": {
   "title": "Blue-capped redstart",
   "url": "https://en.wikipedia.org/wiki/Blue-capped_redstart",
-  "revision": 1366005718,
+  "revision": 1389209556,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The blue-capped redstart (Phoenicurus coeruleocephala) is a species of bird in the family Muscicapidae.",
-     "Its range extends in an arch across the eastern Alpide belt : from the Altai Mountains to central Nepal.",
-     "Its natural habitat is temperate forests."
+     "The blue-capped redstart (Phoenicurus coeruleocephala) is a species of bird in the family Muscicapidae. Its range extends in an arch across the eastern Alpide belt : from the Altai Mountains to central Nepal. Its natural habitat is temperate forests."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "The blue-capped redstart is a small bird, reaching an average length of 15 cm (5.9 in) and a weight of 13–17 g (0.46–0.60 oz). Despite its name, males have no red in its plumage, being the only redstarts with this trait. Instead, they have greyish-blue heads, black faces and breasts, blackish upperparts with a white stripe on the shoulder, and white stomachs and bellies. Females are mostly greyish-brown with two white wingbars, white vents, and chestnut rumps."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "The blue-capped redstart is widely distributed across Central Asia, with an arch-shaped range that stretches from the Tian Shan mountains of Kazakhstan and Xinjiang in China, south through Tajikistan and Kyrgyzstan into eastern Afghanistan, before going southeast through the Himalayas of Pakistan, northern India, and Nepal. Most blue-capped redstarts migrate from their breeding grounds north of the Himalayas to the Himalayas every winter, but some birds spend all year in their breeding range.",
+     "During the breeding season, it inhabits open temperate forests that lack extensive undergrowth, such as those dominated by pine-cypress, deodar, birch, or juniper. It is also known from thickets and scrubland. During the non-breeding season, it is a bird of valleys and hillsides without dense vegetation. It is known from elevations of 2,400–3,900 m (7,900–12,800 ft) in the Himalayas, 2,400–4,300 m (7,900–14,100 ft) when breeding in China, and 1,200–3,500 m (3,900–11,500 ft) during the non-breeding season."
     ]
    }
   ]

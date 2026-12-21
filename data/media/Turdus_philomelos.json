@@ -1,10 +1,10 @@
 {
  "sci": "Turdus philomelos",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 12748,
   "name": "Turdus philomelos",
-  "observations": 81777,
+  "observations": 84159,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Song_thrush",
   "common": "Song Thrush"
  },
@@ -16,6 +16,22 @@
    "obs": 35973039,
    "place": "Ленинский р-н, Новосибирск, Новосибирская обл., Россия",
    "date": "2019-11-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605403259/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) katerina_zhitnikova, some rights reserved (CC BY-NC)",
+   "obs": 333463072,
+   "place": "Семиричи, Брянская обл., Россия, 242835",
+   "date": "2026-01-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585891585/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dan Brown, some rights reserved (CC BY-NC)",
+   "obs": 323766751,
+   "place": "Utqiagvik, AK 99723, USA",
+   "date": "2025-10-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247541460/{size}.jpeg",
@@ -34,14 +50,6 @@
    "date": "2021-07-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605403259/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) katerina_zhitnikova, some rights reserved (CC BY-NC)",
-   "obs": 333463072,
-   "place": "Семиричи, Брянская обл., Россия, 242835",
-   "date": "2026-01-03"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604198896/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Вадим Рыбаков, some rights reserved (CC BY-NC)",
@@ -58,14 +66,6 @@
    "date": "2017-06-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585891585/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Dan Brown, some rights reserved (CC BY-NC)",
-   "obs": 323766751,
-   "place": "Utqiagvik, AK 99723, USA",
-   "date": "2025-10-13"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/238156164/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Luigi Andena, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Song thrush",
   "url": "https://en.wikipedia.org/wiki/Song_thrush",
-  "revision": 1371949296,
+  "revision": 1379879117,
   "sections": [
    {
     "h": null,

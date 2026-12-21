@@ -1,22 +1,14 @@
 {
  "sci": "Hylia prasina",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 15545,
   "name": "Hylia prasina",
-  "observations": 129,
+  "observations": 132,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Green_hylia",
   "common": "Green Hylia"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/154671330/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC)",
-   "obs": 93330093,
-   "place": "Loandjili, CG-KO, CG",
-   "date": "2013-10-15"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53956245/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 34295573,
    "place": "Imbalanga",
    "date": "2019-10-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/154671330/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC)",
+   "obs": 93330093,
+   "place": "Loandjili, CG-KO, CG",
+   "date": "2013-10-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/200253879/{size}.jpeg",
@@ -50,20 +50,20 @@
    "date": "2022-11-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/257557536/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Tommy Andriollo, some rights reserved (CC BY)",
-   "obs": 149464515,
-   "place": "Hoima, Ouganda",
-   "date": "2023-02-18"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/477846488/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Zac Peterson, some rights reserved (CC BY)",
    "obs": 265983603,
    "place": "Odumase Abrafo, Ghana",
    "date": "2025-02-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/257557536/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Tommy Andriollo, some rights reserved (CC BY)",
+   "obs": 149464515,
+   "place": "Hoima, Ouganda",
+   "date": "2023-02-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248494986/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Green hylia",
   "url": "https://en.wikipedia.org/wiki/Green_hylia",
-  "revision": 1313791618,
+  "revision": 1390032081,
   "sections": [
    {
     "h": null,

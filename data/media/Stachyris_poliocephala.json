@@ -1,14 +1,30 @@
 {
  "sci": "Stachyris poliocephala",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 15514,
   "name": "Stachyris poliocephala",
-  "observations": 114,
+  "observations": 120,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Grey-headed_babbler",
   "common": "Gray-headed Babbler"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/37680549/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Hong, some rights reserved (CC BY-NC)",
+   "obs": 24368684,
+   "place": "馬來西亞沙巴蘭腦邮政编码: 89300",
+   "date": "2013-08-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/25268684/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Tan Kok Hui, some rights reserved (CC BY-NC)",
+   "obs": 16743637,
+   "place": "Kahang, Johor, Malaysia",
+   "date": "2018-08-19"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/260032163/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,44 +42,28 @@
    "date": "2016-04-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/25268684/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Tan Kok Hui, some rights reserved (CC BY-NC)",
-   "obs": 16743637,
-   "place": "Kahang, Johor, Malaysia",
-   "date": "2018-08-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/37680549/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Hong, some rights reserved (CC BY-NC)",
-   "obs": 24368684,
-   "place": "馬來西亞沙巴蘭腦邮政编码: 89300",
-   "date": "2013-08-06"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/65591010/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) M. A. Naturalist, some rights reserved (CC BY-NC)",
    "obs": 41351020,
-   "place": "Lundu, Sarawak, Malaysia",
+   "place": "Malaysia",
    "date": "2013-06-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/368856054/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/295307251/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) koenbetjes, some rights reserved (CC BY-NC)",
-   "obs": 208472873,
-   "place": "Tawau, Sabah, Malaysia",
-   "date": "2024-03-16"
+   "attribution": "(c) Yingyod Lapwong, some rights reserved (CC BY-NC)",
+   "obs": 170275527,
+   "place": "สข. 5071, Amphoe Hat Yai, Songkhla, TH",
+   "date": "2023-06-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64976346/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11029481/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) M. A. Naturalist, some rights reserved (CC BY-NC)",
-   "obs": 40980126,
-   "place": "Mahakam Ulu Regency, East Kalimantan, Indonesia",
-   "date": "2012-09-18"
+   "attribution": "(c) Tan Kok Hui, some rights reserved (CC BY-NC)",
+   "obs": 8307973,
+   "place": "Gunung Panti Recreational Forest, 81900 Kota Tinggi, Johor, Malaysia",
+   "date": "2010-03-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/590150069/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Grey-headed babbler",
   "url": "https://en.wikipedia.org/wiki/Grey-headed_babbler",
-  "revision": 1314859434,
+  "revision": 1385827117,
   "sections": [
    {
     "h": null,

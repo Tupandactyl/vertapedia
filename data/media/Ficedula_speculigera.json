@@ -1,10 +1,10 @@
 {
  "sci": "Ficedula speculigera",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 145067,
   "name": "Ficedula speculigera",
-  "observations": 182,
+  "observations": 183,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Atlas_pied_flycatcher",
   "common": "Atlas Flycatcher"
  },
@@ -34,20 +34,20 @@
    "date": "2026-05-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/333369210/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) walidsoukkou, some rights reserved (CC BY-NC)",
-   "obs": 190206628,
-   "place": "Djimla, Algérie",
-   "date": "2023-07-04"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/442986575/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Karim Haddad, some rights reserved (CC BY)",
    "obs": 247974544,
    "place": "Algeria",
    "date": "2024-05-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/333369210/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) walidsoukkou, some rights reserved (CC BY-NC)",
+   "obs": 190206628,
+   "place": "Djimla, Algérie",
+   "date": "2023-07-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/40011442/{size}.jpeg",
@@ -64,14 +64,6 @@
    "obs": 282790028,
    "place": "Ifrane, Morocco",
    "date": "2025-05-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/73712310/{size}.png",
-   "license": "cc-by-sa",
-   "attribution": "(c) Aissa Djamel Filali, some rights reserved (CC BY-SA)",
-   "obs": 46474488,
-   "place": "Djebel El Ouahch, Constantine, Algérie",
-   "date": "2017-04-22"
   }
  ],
  "wiki": {
@@ -93,28 +85,28 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/25655905/{size}.jpeg",
    "license": "cc-by",
-   "attribution": "(c) Karim Haddad,  זכויות יוצרים חלקיות (CC BY), הועלה על ידי Karim Haddad",
+   "attribution": "(c) Karim Haddad, some rights reserved (CC BY), uploaded by Karim Haddad",
    "photo": 25655905,
    "pos": 0
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/25655973/{size}.jpeg",
    "license": "cc-by",
-   "attribution": "(c) Karim Haddad,  זכויות יוצרים חלקיות (CC BY), הועלה על ידי Karim Haddad",
+   "attribution": "(c) Karim Haddad, some rights reserved (CC BY), uploaded by Karim Haddad",
    "photo": 25655973,
    "pos": 2
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/23629558/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Raouf Guechi,  זכויות יוצרים חלקיות (CC BY-NC), הועלה על ידי Raouf Guechi",
+   "attribution": "(c) Raouf Guechi, some rights reserved (CC BY-NC), uploaded by Raouf Guechi",
    "photo": 23629558,
    "pos": 3
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/73712310/{size}.png",
    "license": "cc-by-sa",
-   "attribution": "(c) Aissa Djamel Filali,  זכויות יוצרים חלקיות (CC BY-SA), הועלה על ידי Aissa Djamel Filali",
+   "attribution": "(c) Aissa Djamel Filali, some rights reserved (CC BY-SA), uploaded by Aissa Djamel Filali",
    "photo": 73712310,
    "pos": 4
   }

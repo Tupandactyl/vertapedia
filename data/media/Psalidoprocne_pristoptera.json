@@ -1,22 +1,14 @@
 {
  "sci": "Psalidoprocne pristoptera",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 11953,
   "name": "Psalidoprocne pristoptera",
-  "observations": 797,
+  "observations": 859,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black_saw-wing",
   "common": "Black Sawwing"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109083884/{size}.gif",
-   "license": "cc-by-nc",
-   "attribution": "(c) Sally Adam, some rights reserved (CC BY-NC)",
-   "obs": 67507494,
-   "place": "Second pool",
-   "date": "2021-01-02"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/303233896/{size}.jpeg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 174543982,
    "place": "Milnerton, Cape Town, South Africa",
    "date": "2023-07-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109083884/{size}.gif",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sally Adam, some rights reserved (CC BY-NC)",
+   "obs": 67507494,
+   "place": "Second pool",
+   "date": "2021-01-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/443942828/{size}.jpeg",
@@ -44,7 +44,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/355696269/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Геннадий, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Геннадий Колотин, some rights reserved (CC BY-NC)",
    "obs": 201494703,
    "place": "Уэстерн Дистрикт, Южная Африка",
    "date": "2024-02-19"
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Black saw-wing",
   "url": "https://en.wikipedia.org/wiki/Black_saw-wing",
-  "revision": 1313712312,
+  "revision": 1380702941,
   "sections": [
    {
     "h": null,

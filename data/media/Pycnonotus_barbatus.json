@@ -1,10 +1,10 @@
 {
  "sci": "Pycnonotus barbatus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 14588,
   "name": "Pycnonotus barbatus",
-  "observations": 16710,
+  "observations": 17804,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Common_bulbul",
   "common": "Common Bulbul"
  },
@@ -16,6 +16,14 @@
    "obs": 358958082,
    "place": "Muzi Camp",
    "date": "2026-04-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252664009/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Alexandra Laking, some rights reserved (CC BY-NC)",
+   "obs": 146900351,
+   "place": "District 4, Sheikh Zayed City, Giza Governorate, Egypt",
+   "date": "2023-01-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/511412641/{size}.jpg",
@@ -32,14 +40,6 @@
    "obs": 70349493,
    "place": "Pilanesberg National Park, South Africa",
    "date": "2007-08-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252664009/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Alexandra Laking, some rights reserved (CC BY-NC)",
-   "obs": 146900351,
-   "place": "District 4, Sheikh Zayed City, Giza Governorate, Egypt",
-   "date": "2023-01-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/508384540/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Common bulbul",
   "url": "https://en.wikipedia.org/wiki/Common_bulbul",
-  "revision": 1377045521,
+  "revision": 1385303590,
   "sections": [
    {
     "h": null,

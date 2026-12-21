@@ -1,14 +1,22 @@
 {
  "sci": "Aethopyga shelleyi",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 13425,
   "name": "Aethopyga shelleyi",
-  "observations": 73,
+  "observations": 86,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Lovely_sunbird",
   "common": "Lovely Sunbird"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/760738740/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gideon Lam, some rights reserved (CC BY-NC)",
+   "obs": 413344755,
+   "place": "RM2W+9WV, Puerto Princesa City, Palawan, Philippines",
+   "date": "2026-11-07"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/415242369/{size}.jpeg",
    "license": "cc-by-nc",
@@ -16,14 +24,6 @@
    "obs": 233638735,
    "place": "Palawan, Puerto Princesa, Palawan, PH",
    "date": "2024-08-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470709059/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) patuyoisland, some rights reserved (CC BY-NC)",
-   "obs": 261955648,
-   "place": "Linapacan, Palawan, Filippinerne",
-   "date": "2025-02-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/388664783/{size}.jpeg",
@@ -34,6 +34,14 @@
    "date": "2024-04-27"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470709059/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) patuyoisland, some rights reserved (CC BY-NC)",
+   "obs": 261955648,
+   "place": "Linapacan, Palawan, Filippinerne",
+   "date": "2025-02-08"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598789235/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Alex, some rights reserved (CC BY-NC)",
@@ -42,42 +50,34 @@
    "date": "2025-11-06"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/775520559/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) mikejdo, some rights reserved (CC BY-NC)",
+   "obs": 420686927,
+   "place": "Napsan – Apurawan Road, Puerto Princesa, Mimaropa, PH",
+   "date": "2026-12-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/770394395/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) soho_fr, some rights reserved (CC BY-NC)",
+   "obs": 418167446,
+   "place": "Busuanga Island, Coron, Mimaropa, PH",
+   "date": "2026-11-26"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/258789083/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Simon M Bell, some rights reserved (CC BY-NC)",
    "obs": 150119329,
    "place": "Busuanga Island, Coron, Palawan, PH",
    "date": "2023-03-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61656600/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Elliot Janca, some rights reserved (CC BY-NC)",
-   "obs": 38762287,
-   "place": "Puerto Princesa Subterranean Cave",
-   "date": "2019-05-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611065710/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) twitchyjim, some rights reserved (CC BY-NC)",
-   "obs": 336284309,
-   "place": "Cabayugan, Puerto Princesa City, Palawan, Philippines",
-   "date": "2026-01-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/698281/{size}.JPG",
-   "license": "cc-by-nc",
-   "attribution": "(c) Carmelo López Abad, some rights reserved (CC BY-NC)",
-   "obs": 546785,
-   "place": "Saint Paul Subterranean River National Park, Sabang, Palawan, Philippines.",
-   "date": "2013-10-16"
   }
  ],
  "wiki": {
   "title": "Lovely sunbird",
   "url": "https://en.wikipedia.org/wiki/Lovely_sunbird",
-  "revision": 1373757205,
+  "revision": 1385825738,
   "sections": [
    {
     "h": null,

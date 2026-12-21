@@ -1,10 +1,10 @@
 {
  "sci": "Stachyris nigricollis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 15515,
   "name": "Stachyris nigricollis",
-  "observations": 113,
+  "observations": 122,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black-throated_babbler",
   "common": "Black-throated Babbler"
  },
@@ -34,14 +34,6 @@
    "date": "2008-08-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/546786456/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Ian Dugdale, some rights reserved (CC BY)",
-   "obs": 303370488,
-   "place": "Nakhon Si Thammarat, TH",
-   "date": "2015-04-22"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/289258034/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Yingyod Lapwong, some rights reserved (CC BY-NC)",
@@ -56,6 +48,14 @@
    "obs": 270975589,
    "place": "Thailand",
    "date": "2025-04-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/546786456/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Ian Dugdale, some rights reserved (CC BY)",
+   "obs": 303370488,
+   "place": "Nakhon Si Thammarat, TH",
+   "date": "2015-04-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/487379374/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Black-throated babbler",
   "url": "https://en.wikipedia.org/wiki/Black-throated_babbler",
-  "revision": 1314198811,
+  "revision": 1385826759,
   "sections": [
    {
     "h": null,

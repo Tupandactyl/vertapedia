@@ -1,10 +1,10 @@
 {
  "sci": "Zoothera monticola",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 13028,
   "name": "Zoothera monticola",
-  "observations": 63,
+  "observations": 64,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Long-billed_thrush",
   "common": "Long-billed Thrush"
  },
@@ -26,22 +26,6 @@
    "date": "2023-03-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253861556/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Ben Costamagna, some rights reserved (CC BY)",
-   "obs": 147521359,
-   "place": "Nainital, IN-UT, IN",
-   "date": "2023-01-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/527952013/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Rofikul Islam, some rights reserved (CC BY-NC)",
-   "obs": 293329282,
-   "place": "Tawang, Arunachal Pradesh, IN",
-   "date": "2025-05-30"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/278006995/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Rajendra Koranga, some rights reserved (CC BY-NC)",
@@ -56,6 +40,22 @@
    "obs": 107044094,
    "place": "Kalamuni, Uttarakhand 262553",
    "date": "2022-02-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253861556/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Ben Costamagna, some rights reserved (CC BY)",
+   "obs": 147521359,
+   "place": "Nainital, IN-UT, IN",
+   "date": "2023-01-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/527952013/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Rofikul Islam, some rights reserved (CC BY-NC)",
+   "obs": 293329282,
+   "place": "Tawang, Arunachal Pradesh, IN",
+   "date": "2025-05-30"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472729155/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Long-billed thrush",
   "url": "https://en.wikipedia.org/wiki/Long-billed_thrush",
-  "revision": 1314896221,
+  "revision": 1385823529,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Platysteira concreta",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 8455,
   "name": "Platysteira concreta",
-  "observations": 44,
+  "observations": 46,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Yellow-bellied_wattle-eye",
   "common": "Yellow-bellied Wattle-eye"
  },
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Yellow-bellied wattle-eye",
   "url": "https://en.wikipedia.org/wiki/Yellow-bellied_wattle-eye",
-  "revision": 1328410013,
+  "revision": 1388511934,
   "sections": [
    {
     "h": null,
@@ -89,5 +89,27 @@
    }
   ]
  },
- "curated": []
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/108007445/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) wimvz, some rights reserved (CC BY-NC), uploaded by wimvz",
+   "photo": 108007445,
+   "pos": 1
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/500436676/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC), uploaded by Niall Perrins",
+   "photo": 500436676,
+   "pos": 5
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605331495/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC), uploaded by Niall Perrins",
+   "photo": 605331495,
+   "pos": 7
+  }
+ ]
 }

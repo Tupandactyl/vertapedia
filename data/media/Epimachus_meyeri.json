@@ -1,21 +1,29 @@
 {
  "sci": "Epimachus meyeri",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 8439,
   "name": "Epimachus meyeri",
-  "observations": 76,
+  "observations": 80,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Brown_sicklebill",
   "common": "Brown Sicklebill"
  },
  "photos": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/399320340/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jim Moore (Maryland), some rights reserved (CC BY-NC)",
+   "license": "cc-by",
+   "attribution": "(c) Jim Moore (Maryland), some rights reserved (CC BY)",
    "obs": 225244702,
    "place": "Kumul Lodge, Highlands Hwy, Papua New Guinea",
    "date": "2023-06-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/681407245/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC)",
+   "obs": 372881200,
+   "place": "Tambul District, Western Highlands Province, Papua New Guinea",
+   "date": "2018-07-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/220904881/{size}.jpg",
@@ -24,6 +32,22 @@
    "obs": 129942762,
    "place": "Western Highlands, PG",
    "date": "2022-07-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/738664665/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) leonid63, some rights reserved (CC BY-NC)",
+   "obs": 402374718,
+   "place": "Western Highlands, PG",
+   "date": "2026-09-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/620844800/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) manuelquiroga1, some rights reserved (CC BY-NC)",
+   "obs": 341089265,
+   "place": "Tambul-Nebilyer, PG-WL, PG",
+   "date": "2025-06-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/682523489/{size}.jpg",
@@ -48,36 +72,12 @@
    "obs": 191125300,
    "place": "Ambua Lodge, Tigisbi, Papua New Guinea",
    "date": "2017-07-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30419124/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David Jeffrey Ringer, some rights reserved (CC BY-NC)",
-   "obs": 19742652,
-   "place": "Kumul Lodge, Papua New Guinea",
-   "date": "2006-11-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/286440731/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Keith Martin-Smith, some rights reserved (CC BY-NC-SA)",
-   "obs": 165470884,
-   "place": "Tambul District, Papua New Guinea",
-   "date": "2006-07-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/681407245/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Niall Perrins, some rights reserved (CC BY-NC)",
-   "obs": 372881200,
-   "place": "Tambul District, Western Highlands Province, Papua New Guinea",
-   "date": "2018-07-03"
   }
  ],
  "wiki": {
   "title": "Brown sicklebill",
   "url": "https://en.wikipedia.org/wiki/Brown_sicklebill",
-  "revision": 1314082270,
+  "revision": 1380441808,
   "sections": [
    {
     "h": null,

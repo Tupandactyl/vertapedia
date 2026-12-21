@@ -1,14 +1,22 @@
 {
  "sci": "Leiothrix lutea",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 15560,
   "name": "Leiothrix lutea",
-  "observations": 4021,
+  "observations": 4210,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Red-billed_leiothrix",
   "common": "Red-billed Leiothrix"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/379282252/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Yuwaraj Gurjar, some rights reserved (CC BY-NC)",
+   "obs": 214572901,
+   "place": "8QR5+CQF Pangolakha Wildlife Sanctuary, Sikkim 737131, India",
+   "date": "2024-04-22"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/92401592/{size}.jpg",
    "license": "cc-by-nc",
@@ -18,12 +26,20 @@
    "date": "2020-07-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/379282252/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/455750711/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Donald Davesne, some rights reserved (CC BY)",
+   "obs": 254439551,
+   "place": "95390 Saint-Prix, France",
+   "date": "2024-12-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/759198943/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Yuwaraj Gurjar, some rights reserved (CC BY-NC)",
-   "obs": 214572901,
-   "place": "8QR5+CQF Pangolakha Wildlife Sanctuary, Sikkim 737131, India",
-   "date": "2024-04-22"
+   "attribution": "(c) Louis Arseguet, some rights reserved (CC BY-NC)",
+   "obs": 412590252,
+   "place": "65220 Puydarrieux, France",
+   "date": "2026-10-31"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177233115/{size}.jpg",
@@ -50,34 +66,18 @@
    "date": "2023-03-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/619543204/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/638475635/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) 管牧山, some rights reserved (CC BY-NC)",
-   "obs": 340449760,
-   "place": "中国四川省广元市青川县",
-   "date": "2026-02-08"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/558781668/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Samay Srivastava, some rights reserved (CC BY-NC)",
-   "obs": 309644024,
-   "place": "Kumaon Division, Uttarakhand, India",
-   "date": "2025-06-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/412177095/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) peterchristiaen, some rights reserved (CC BY-NC)",
-   "obs": 232029911,
-   "place": "19018 Vernazza, SP, Italy",
-   "date": "2024-07-10"
+   "attribution": "(c) HB Pencil, some rights reserved (CC BY-NC)",
+   "obs": 349965769,
+   "place": "中国云南省保山市隆阳区",
+   "date": "2026-04-08"
   }
  ],
  "wiki": {
   "title": "Red-billed leiothrix",
   "url": "https://en.wikipedia.org/wiki/Red-billed_leiothrix",
-  "revision": 1369517524,
+  "revision": 1385815640,
   "sections": [
    {
     "h": null,
@@ -103,14 +103,14 @@
     "h": "Description",
     "level": 2,
     "paras": [
-     "The leiothrix is 14–15.5 cm long, generally olive green, and has a yellow throat with orange shading on the breast. It also has a yellowish-white ring around the eye that extends to the beak. The edges of the wing feathers are brightly coloured with yellow, orange, red and black and the forked tail is olive brown and blackish at the tip. The cheeks and side of the neck are a bluish grey colour. The eye is brown, the bill red, and the legs and feet pinkish. The sexes are similar, though the females are slightly smaller and duller, with less red on the wing; juveniles even duller. The subspecies differ in the extent and intensity of the colours on the back and wings. It is very active and an excellent singer but is often secretive and difficult to see."
+     "The leiothrix is 14–15.5 cm (5.5–6.1 in) long, generally olive green, and has a yellow throat with orange shading on the breast. It also has a yellowish-white ring around the eye that extends to the beak. The edges of the wing feathers are brightly coloured with yellow, orange, red and black and the forked tail is olive brown and blackish at the tip. The cheeks and side of the neck are a bluish grey colour. The eye is brown, the bill red, and the legs and feet pinkish. The sexes are similar, though the females are slightly smaller and duller, with less red on the wing; juveniles even duller. The subspecies differ in the extent and intensity of the colours on the back and wings. It is very active and an excellent singer but is often secretive and difficult to see."
     ]
    },
    {
     "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "The red-billed leiothrix is native throughout southern and eastern China, and west along the Himalaya in northern India, Bhutan, Nepal, Burma and parts of Tibet. It is a bird of the forests, found in every type of jungle though it prefers pine forests with dense bushes and undergrowth. It occurs from sea level to 3,400 metres (11,200 ft) altitude. It is generally resident, but in Bhutan, some altitudinal migration is recorded, with birds breeding at 1,800–3,400 m in summer, and descending to 600–2,800 m in winter."
+     "The red-billed leiothrix is native throughout southern and eastern China, and west along the Himalaya in northern India, Bhutan, Nepal, Burma and parts of Tibet. It is a bird of the forests, found in every type of jungle though it prefers pine forests with dense bushes and undergrowth. It occurs from sea level to 3,400 metres (11,200 ft) altitude. It is generally resident, but in Bhutan, some altitudinal migration is recorded, with birds breeding at 1,800–3,400 m (5,900–11,200 ft) in summer, and descending to 600–2,800 m (2,000–9,200 ft) in winter."
     ]
    },
    {
@@ -131,7 +131,7 @@
     "h": "Diet",
     "level": 3,
     "paras": [
-     "It eats invertebrates including various species of insects (including Diptera, Lepidoptera, Hymenoptera), spiders, millipedes, and molluscs; and fruit such as strawberries, ripened papaya, guava, and seeds, including grass seeds. Its food is usually gathered from foliage and dead wood and it usually searches for food in lower strata of vegetation below 3 m above ground level, but also flycatches for flying insects and picks insects off foliage higher up in trees."
+     "It eats invertebrates including various species of insects (including Diptera, Lepidoptera, Hymenoptera), spiders, millipedes, and molluscs; and fruit such as strawberries, ripened papaya, guava, and seeds, including grass seeds. Its food is usually gathered from foliage and dead wood and it usually searches for food in lower strata of vegetation below 3 m (9.8 ft) above ground level, but also flycatches for flying insects and picks insects off foliage higher up in trees."
     ]
    },
    {
@@ -139,7 +139,7 @@
     "level": 3,
     "paras": [
      "The leiothrix can usually be found in a group of about 10–30 birds during the non-breeding season; however, during the breeding season the birds break off into pairs and become territorial. These birds have a song which consists of short powerful notes that are repeated continuously throughout the year but it is more persistent during the breeding season. This period usually lasts from early April until September and they are usually found around well watered areas. The males sing long complex songs with a wide array of syllables to attempt to attract the female.",
-     "The leiothrix is an open cup nester. The nests of the red-billed leiothrix are composed of dry leaves, moss and lichen; however, they are not well hidden because concealment is not really a primary factor when determining a nest site. Nests are found between April and June and are placed within 3 m of the ground. Dense vegetation provides the shrub nesting species protection against predators.",
+     "The leiothrix is an open cup nester. The nests of the red-billed leiothrix are composed of dry leaves, moss and lichen; however, they are not well hidden because concealment is not really a primary factor when determining a nest site. Nests are found between April and June and are placed within 3 m (9.8 ft) of the ground. Dense vegetation provides the shrub nesting species protection against predators.",
      "The eggs are laid in clutches of three to five eggs with an average of 3.4. They are broad and blunt in shape with some gloss on the outside and they also have a pale blue colour and red like brown spots that encircle the larger end of the eggs. The newly hatched birds have bright red skin and a rich orange red gape."
     ]
    }

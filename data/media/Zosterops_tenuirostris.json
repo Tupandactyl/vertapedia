@@ -1,10 +1,10 @@
 {
  "sci": "Zosterops tenuirostris",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 17440,
   "name": "Zosterops tenuirostris",
-  "observations": 54,
+  "observations": 57,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Slender-billed_white-eye",
   "common": "Slender-billed White-eye"
  },
@@ -42,20 +42,20 @@
    "date": "2026-04-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/236214300/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Graeme Rigg, some rights reserved (CC BY-NC)",
-   "obs": 138223485,
-   "place": "Burnt Pine 2899, Norfolk Island",
-   "date": "2022-10-03"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/296897889/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Tony Palliser, some rights reserved (CC BY-NC)",
    "obs": 171119220,
    "place": "Norfolk Island",
    "date": "2008-10-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/236214300/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Graeme Rigg, some rights reserved (CC BY-NC)",
+   "obs": 138223485,
+   "place": "Burnt Pine 2899, Norfolk Island",
+   "date": "2022-10-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/445861383/{size}.jpg",
@@ -77,15 +77,47 @@
  "wiki": {
   "title": "Slender-billed white-eye",
   "url": "https://en.wikipedia.org/wiki/Slender-billed_white-eye",
-  "revision": 1344526487,
+  "revision": 1385087038,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The slender-billed white-eye (Zosterops tenuirostris) is a species of bird in the family Zosteropidae. It is endemic to Norfolk Island.",
-     "Its natural habitat is subtropical or tropical moist lowland forest. It is threatened by habitat loss.",
-     "Its predators include the Norfolk Island morepork."
+     "The slender-billed white-eye (Zosterops tenuirostris) is a species of bird in the family Zosteropidae. It is endemic to Norfolk Island. It was first described by John Gould in 1833."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "It is about 12–13 centimetres (4.7–5.1 in) long and weighs around 8–12 grams (0.28–0.42 oz), with a wingspan of around 16–18 centimetres (6.3–7.1 in). As its name suggests, it has a slenderer bill than its close relatives, indicating that it has evolved to better feed on nectar and insects.",
+     "Its plumage is mostly olive green on its upper parts and paler underneath, often yellowish-green or buff. Its eyes are encircled by a bright white ring of feathers. The legs and feet are usually greyish.",
+     "There is little sexual dimorphism: there is little difference in size and coloration between males and females."
+    ]
+   },
+   {
+    "h": "Behavior and feeding",
+    "level": 2,
+    "paras": [
+     "Its natural habitat is subtropical moist lowland forests.",
+     "It is an omnivore, feeding on nectar, fruits and berries and insects. It feeds at all forest levels, but prefers the mid-level, where insects and nectar-rich flowers are most abundant. Its slender beak, slightly curved downward, makes it better able to grab insects and spiders from crevices and to obtain nectar from plants.",
+     "Individuals often forage in small groups, engage in grooming and warn each other of possible threats."
+    ]
+   },
+   {
+    "h": "Breeding",
+    "level": 2,
+    "paras": [
+     "The breeding season is in spring and summer, September to January. The incubation period is around 12-14 days and usually produces two or three eggs. During this time, the male may protect the nest and feed the female.",
+     "Both parents engage in chick rearing. Chicks are altricial, i.e. born helpless, and are fed for two weeks before fledging. They remain with the parents for several weeks more before joining a flock."
+    ]
+   },
+   {
+    "h": "Preservation status",
+    "level": 2,
+    "paras": [
+     "It is threatened by habitat loss and is rated by the International Union for Conservation of Nature as vulnerable.",
+     "Its predators include the Norfolk Island morepork, black rats and feral cats."
     ]
    }
   ]

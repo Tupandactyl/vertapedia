@@ -1,10 +1,10 @@
 {
  "sci": "Cryptosylvicola randrianasoloi",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 116874,
   "name": "Cryptosylvicola randrianasoloi",
-  "observations": 19,
+  "observations": 22,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Cryptic_warbler",
   "common": "Cryptic Warbler"
  },
@@ -26,6 +26,14 @@
    "date": "2015-11-10"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/770215178/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Tom Heijnen, some rights reserved (CC BY)",
+   "obs": 418083856,
+   "place": "Moramanga, Madagascar",
+   "date": "2026-11-17"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/455095501/{size}.jpg",
    "license": "cc0",
    "attribution": "no rights reserved",
@@ -36,7 +44,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/739082962/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Philipp, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Litty and Philipp, some rights reserved (CC BY-NC)",
    "obs": 402592353,
    "place": "Ifanadiana, Madagascar",
    "date": "2026-08-06"
@@ -50,14 +58,6 @@
    "date": "2024-11-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/242557386/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) avocat, some rights reserved (CC BY)",
-   "obs": 141567042,
-   "place": "Alaotra-Mangoro, Toamasina, Madagascar",
-   "date": "2022-10-04"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/543291980/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) gauvain_saucy, some rights reserved (CC BY-NC)",
@@ -66,12 +66,12 @@
    "date": "2024-11-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/606369226/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) gauvain_saucy, some rights reserved (CC BY-NC)",
-   "obs": 333964141,
-   "place": "Moramanga, Madagascar",
-   "date": "2024-12-03"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/242557386/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) avocat, some rights reserved (CC BY)",
+   "obs": 141567042,
+   "place": "Alaotra-Mangoro, Toamasina, Madagascar",
+   "date": "2022-10-04"
   }
  ],
  "wiki": {

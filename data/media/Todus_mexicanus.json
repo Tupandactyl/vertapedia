@@ -1,22 +1,14 @@
 {
  "sci": "Todus mexicanus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-20",
  "inat": {
   "id": 2121,
   "name": "Todus mexicanus",
-  "observations": 962,
+  "observations": 1022,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Puerto_Rican_tody",
   "common": "Puerto Rican Tody"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/277601009/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Isaac Salazar Herrera, some rights reserved (CC BY-NC)",
-   "obs": 160639951,
-   "place": "Sabana Eneas, San Germán, Puerto Rico",
-   "date": "2023-05-08"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/136184948/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 82948193,
    "place": "Maricao Afuera, Maricao, Puerto Rico",
    "date": "2021-05-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/277601009/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Isaac Salazar Herrera, some rights reserved (CC BY-NC)",
+   "obs": 160639951,
+   "place": "Sabana Eneas, San Germán, Puerto Rico",
+   "date": "2023-05-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/195933976/{size}.jpeg",
@@ -34,20 +34,20 @@
    "date": "2022-03-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/213694830/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Phil Chaon, some rights reserved (CC BY-NC)",
-   "obs": 125976427,
-   "place": "Hato Viejo, Arecibo, Puerto Rico",
-   "date": "2022-06-30"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179446738/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Daniel Onea, some rights reserved (CC BY-NC)",
    "obs": 106776221,
    "place": "Mameyes II, Río Grande 00745, Puerto Rico",
    "date": "2022-02-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/564637686/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Heidi Pasch de Viteri, some rights reserved (CC BY-NC)",
+   "obs": 312713397,
+   "place": "Puerto Rico",
+   "date": "2025-08-20"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/373252602/{size}.jpg",
@@ -58,18 +58,26 @@
    "date": "2024-04-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/564637686/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Heidi Pasch de Viteri, some rights reserved (CC BY-NC)",
-   "obs": 312713397,
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/639299197/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+   "obs": 350387274,
+   "place": "Guanica State Forest, Guánica, PR, US",
+   "date": "2026-04-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172172784/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Tom Kennedy, some rights reserved (CC BY)",
+   "obs": 102934801,
    "place": "Puerto Rico",
-   "date": "2025-08-20"
+   "date": "2011-03-14"
   }
  ],
  "wiki": {
   "title": "Puerto Rican tody",
   "url": "https://en.wikipedia.org/wiki/Puerto_Rican_tody",
-  "revision": 1360315534,
+  "revision": 1380701444,
   "sections": [
    {
     "h": null,

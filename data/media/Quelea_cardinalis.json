@@ -1,10 +1,10 @@
 {
  "sci": "Quelea cardinalis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-21",
  "inat": {
   "id": 14007,
   "name": "Quelea cardinalis",
-  "observations": 65,
+  "observations": 70,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Cardinal_quelea",
   "common": "Cardinal Quelea"
  },
@@ -50,14 +50,6 @@
    "date": "2006-03-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624992579/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) alanbedfordshaw, some rights reserved (CC BY-SA)",
-   "obs": 343140576,
-   "place": "Karenga, Uganda",
-   "date": "2022-07-07"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245667472/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Stephen John Davies, some rights reserved (CC BY-NC)",
@@ -72,12 +64,20 @@
    "obs": 164700946,
    "place": "Ngorongoro Conservation Area, Tanzania",
    "date": "2023-04-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/286482500/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Paul Tavares, some rights reserved (CC BY-NC)",
+   "obs": 165495749,
+   "place": "Serengeti National Park, Tanzania",
+   "date": "2023-04-10"
   }
  ],
  "wiki": {
   "title": "Cardinal quelea",
   "url": "https://en.wikipedia.org/wiki/Cardinal_quelea",
-  "revision": 1318477914,
+  "revision": 1379847424,
   "sections": [
    {
     "h": null,
