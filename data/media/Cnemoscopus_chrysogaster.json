@@ -1,22 +1,14 @@
 {
  "sci": "Cnemoscopus chrysogaster",
- "fetched": "2026-10-23",
+ "fetched": "2026-12-23",
  "inat": {
   "id": 1651012,
   "name": "Cnemoscopus chrysogaster",
   "observations": 15,
-  "wikipedia_url": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Black-billed_cnemoscopus",
   "common": "Black-billed Cnemoscopus"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177042881/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) ken_simonite, some rights reserved (CC BY-NC)",
-   "obs": 105508337,
-   "place": "Paucartambo Province, Peru",
-   "date": "2014-10-24"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/704873708/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 385058539,
    "place": "Bongará Province, Peru",
    "date": "2019-10-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177042881/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) ken_simonite, some rights reserved (CC BY-NC)",
+   "obs": 105508337,
+   "place": "Paucartambo Province, Peru",
+   "date": "2014-10-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/223266004/{size}.jpeg",
@@ -42,20 +42,20 @@
    "date": "2020-08-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/404842815/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ben Zerante, some rights reserved (CC BY-NC)",
-   "obs": 228157266,
-   "place": "08680, Peru",
-   "date": "2024-07-05"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/427689489/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Erik Atwell, some rights reserved (CC BY-NC)",
    "obs": 240140122,
    "place": "Satipo Province, Peru",
    "date": "2023-08-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/404842815/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ben Zerante, some rights reserved (CC BY-NC)",
+   "obs": 228157266,
+   "place": "08680, Peru",
+   "date": "2024-07-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/176314931/{size}.jpg",
@@ -93,8 +93,7 @@
      "The black-billed cnemoscopus was formally described in 1875 by the Polish zoologist Władysław Taczanowski under the binomial name Chlorospingus chrysogaster based on a specimen collected at Tambapota (now Tambopata) in the southeastern Peru. The specific epithet combines the Ancient Greek χρυσος/khrusos meaning \"gold\" with γαστηρ/gastēr, γαστρος/gastros meaning \"belly\". This species was formerly treated as a subspecies of the pink-billed cnemoscopus (Cnemoscopus rubrirostris)."
     ]
    }
-  ],
-  "found_by": "Cnemoscopus chrysogaster"
+  ]
  },
  "curated": [
   {

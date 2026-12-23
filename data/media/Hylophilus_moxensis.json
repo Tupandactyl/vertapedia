@@ -1,18 +1,35 @@
 {
  "sci": "Hylophilus moxensis",
- "fetched": "2026-10-23",
+ "fetched": "2026-12-23",
  "inat": {
   "id": 1686963,
   "name": "Hylophilus moxensis",
-  "observations": 0,
-  "wikipedia_url": null,
+  "observations": 4,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Beni_greenlet",
   "common": "Beni Greenlet"
  },
- "photos": [],
+ "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/85167151/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) abcdefgewing, some rights reserved (CC BY-NC)",
+   "obs": 53547484,
+   "place": "Cercado, Bolivia",
+   "date": "2018-10-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/320908660/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Debara, some rights reserved (CC BY-NC)",
+   "obs": 183898586,
+   "place": "Beni, BO",
+   "date": "2023-09-10"
+  }
+ ],
  "wiki": {
   "title": "Beni greenlet",
   "url": "https://en.wikipedia.org/wiki/Beni_greenlet",
-  "revision": 1353254301,
+  "revision": 1390157937,
   "sections": [
    {
     "h": null,
@@ -46,10 +63,17 @@
      "H. moxensis can be told apart from the rufous-crowned greenlet by the lack of a large grey patch on the forehead and by the absence of a distinct black patch on the ear area, even though some individuals share grey coloring between the eye and bill with that species."
     ]
    }
-  ],
-  "found_by": "Hylophilus moxensis"
+  ]
  },
- "curated": [],
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/85167151/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) abcdefgewing, some rights reserved (CC BY-NC), uploaded by abcdefgewing",
+   "photo": 85167151,
+   "pos": 0
+  }
+ ],
  "commons": [],
  "commons_checked": "2026-11-16"
 }

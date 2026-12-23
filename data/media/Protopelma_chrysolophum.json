@@ -1,30 +1,14 @@
 {
  "sci": "Protopelma chrysolophum",
- "fetched": "2026-10-23",
+ "fetched": "2026-12-23",
  "inat": {
   "id": 1651344,
   "name": "Protopelma chrysolophum",
-  "observations": 122,
+  "observations": 132,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Serra_do_Mar_tyrant-manakin",
   "common": "Serra do Mar Tyrant-Manakin"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458941895/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) AGNALDO CORREA DE ASSIS, some rights reserved (CC BY-NC)",
-   "obs": 256029233,
-   "place": "Delfim Moreira - MG, 37514-000, Brasil",
-   "date": "2021-10-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/316214279/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Vanessa Trally Bard, some rights reserved (CC BY-NC)",
-   "obs": 181462087,
-   "place": "Paraibuna - SP, 12260-000, Brasil",
-   "date": "2019-10-16"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246137787/{size}.jpg",
    "license": "cc-by-nc",
@@ -42,12 +26,36 @@
    "date": "2020-11-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/447463900/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/758957093/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Volpe, some rights reserved (CC BY-NC)",
+   "obs": 412461428,
+   "place": "Quatinga, Mogi das Cruzes - SP, Brasil",
+   "date": "2026-10-31"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/316214279/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Vanessa Trally Bard, some rights reserved (CC BY-NC)",
+   "obs": 181462087,
+   "place": "Paraibuna - SP, 12260-000, Brasil",
+   "date": "2019-10-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458941895/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) AGNALDO CORREA DE ASSIS, some rights reserved (CC BY-NC)",
-   "obs": 250223593,
-   "place": "Resende Costa, MG, 36340-000, Brasil",
-   "date": "2024-10-26"
+   "obs": 256029233,
+   "place": "Delfim Moreira - MG, 37514-000, Brasil",
+   "date": "2021-10-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/334104371/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 190566196,
+   "place": "Delfim Moreira - State of Minas Gerais, 37514-000, Brazil",
+   "date": "2023-11-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/665192653/{size}.jpg",
@@ -56,18 +64,26 @@
    "obs": 364393280,
    "place": "Santo Antônio do Pinhal, SP, 12450-000, Brasil",
    "date": "2025-07-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/447463900/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) AGNALDO CORREA DE ASSIS, some rights reserved (CC BY-NC)",
+   "obs": 250223593,
+   "place": "Resende Costa, MG, 36340-000, Brasil",
+   "date": "2024-10-26"
   }
  ],
  "wiki": {
   "title": "Serra do Mar tyrant-manakin",
   "url": "https://en.wikipedia.org/wiki/Serra_do_Mar_tyrant-manakin",
-  "revision": 1322851662,
+  "revision": 1381660566,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The Serra do Mar tyrant-manakin (Neopelma chrysolophum), also known as the Serra do Mar neopelma and Serra tyrant-manakin, is a species of bird in the family Pipridae, the manakins. It is endemic to Brazil."
+     "The Serra do Mar tyrant-manakin (Protopelma chrysolophum), also known as the Serra do Mar neopelma and Serra tyrant-manakin, is a species of bird in the family Pipridae, the manakins. It is the only species in the genus Protopelma. It is endemic to Brazil."
     ]
    },
    {
@@ -75,7 +91,7 @@
     "level": 2,
     "paras": [
      "The Serra do Mar tyrant-manakin was originally described in 1944 as a subspecies of Wied's tyrant-manakin (Neopelma aurifrons). They were separated based on a study published in 1995.",
-     "The Serra do Mar tyrant-manakin's further taxonomy is unsettled. Worldwide taxonomic systems assign it to genus Neopelma. However, the independent South American Classification Committee follows the recommendation of a paper published in 2023 and assigns it to its own genus, Protopelma.",
+     "Previously, this species was classified under the genus Neopelma in classification systems worldwide. However, a large-scale analysis of suboscine passerines conducted in 2020 revealed that Neopelma is paraphyletic due to this species. To resolve paraphyly, the monotypic genus Protopelma was described in 2023, as this species represents a distinct lineage that diverged from other Neopelma and Tyranneutes species more than 10 million years ago. The genus was subsequently adopted by most authorities.",
      "The Serra do Mar tyrant-manakin is monotypic."
     ]
    },
