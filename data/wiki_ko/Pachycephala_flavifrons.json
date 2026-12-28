@@ -2,15 +2,18 @@
  "sci": "Pachycephala flavifrons",
  "title": "Samoan whistler",
  "url": "https://en.wikipedia.org/wiki/Samoan_whistler",
- "revision": 1347770159,
+ "revision": 1386735812,
  "translator": "Claude",
- "date": "2026-11-13",
+ "date": "2026-12-29",
  "names": {
   "Pachycephala flavifrons": [
    "사모아피리새"
   ],
   "Pachycephalidae": [
    "피리새과"
+  ],
+  "Pachycephala": [
+   "피리새속"
   ],
   "Pachycephala pectoralis": [
    "금빛피리새"
@@ -24,7 +27,7 @@
    "paras": [
     {
      "ref": "0.0",
-     "text": "사모아피리새(Samoan whistler, yellow-fronted whistler라고도 한다, *Pachycephala flavifrons*)는 피리새과(Pachycephalidae)에 속하는 새의 한 종이다. 사모아 고유종으로, 숲, 농장, 정원에서 발견된다."
+     "text": "사모아피리새(Samoan whistler, *Pachycephala flavifrons*)는 Vasavasa 또는 yellow-fronted whistler라고도 하며 피리새과에 속하는 새의 한 종이다. 사모아의 고유종으로 우폴루, 사바이, 누우텔레 섬의 숲, 농장, 정원에서 발견된다."
     }
    ]
   },
@@ -35,7 +38,11 @@
    "paras": [
     {
      "ref": "1.0",
-     "text": "사모아피리새는 원래 *Eopsaltria*속으로 기재되었다. 예전에는 금빛피리새(Australian golden whistler, *Pachycephala pectoralis*)의 아종 *P. pectoralis flavifrons*로 여겨졌다."
+     "text": "사모아피리새는 1848년 또는 1849년에 미국의 박물학자 티티안 필(Titian Peale)이 미국 탐험 원정대(United States Exploring Expedition) 보고서 제8권에서 정식으로 기재했다. 그는 이 새를 오스트레일리아의 yellow robin류와 함께 *Eopsaltria*속에 두고 *Eopsaltria flavifrons*라는 학명을 붙였다. 원정 중에 얻은 표본과 관찰을 바탕으로 기재했으며, 부리 모양을 빼면 아메리카의 Yellow-breasted chat과 비슷하다고 보았다. 지금은 피리새속으로 분류되는 51종 가운데 하나이다."
+    },
+    {
+     "ref": "1.1",
+     "text": "예전에는 금빛피리새(Australian golden whistler, *Pachycephala pectoralis*)의 아종인 *P. pectoralis flavifrons*로 여겨졌다."
     }
    ]
   },
@@ -46,11 +53,28 @@
    "paras": [
     {
      "ref": "2.0",
-     "text": "사모아피리새는 금빛피리새를 닮았지만, 수컷은 몸 위쪽이 더 검고 이마가 노랗거나 희며 목은 칙칙한 검은색에 노란색이나 흰색의 얼룩이 짙게 있고 검은 가슴띠가 없다. 암컷은 수컷을 더 칙칙하게 한 모습이며 목이 옅은 회색이다."
+     "text": "사모아피리새는 몸길이 16–18 cm, 날개편길이 23–26 cm의 작은 새이다. 윗면은 어두운 올리브빛 녹색이나 갈색이고 멱은 옅으며 가슴은 밝은 노란색이지만 개체 간 변이가 상당히 크다. 암컷은 수컷보다 색이 칙칙하고 멱이 옅은 회색이다."
+    }
+   ]
+  },
+  {
+   "h": "행동",
+   "en": "Behaviour",
+   "level": 2,
+   "paras": [
+    {
+     "ref": "3.0",
+     "text": "사모아피리새는 해수면에서 1,400 m까지의 숲과 숲 가장자리, 농장과 마을 정원에 산다. 곤충을 먹는 새로 숲의 중간층에서 먹이를 찾지만 과일도 먹는다. 3월 말에 둥지를 틀고 5월에서 11월까지 번식한다. 울음소리에는 짧은 휘파람 소리, 짹짹거리는 소리, 그리고 더 긴 \"tweet-chew-twee-titi-chew-weet\" 소리가 있다."
     }
    ]
   }
  ],
  "skipped": [],
- "notes": []
+ "notes": [
+  {
+   "ref": "3.0",
+   "type": "확인 필요",
+   "text": "원문의 '3월 말에 둥지를 틀고 5월에서 11월까지 번식한다'는 서로 잘 맞지 않는다."
+  }
+ ]
 }

@@ -2,18 +2,15 @@
  "sci": "Pachycephala jacquinoti",
  "title": "Tongan whistler",
  "url": "https://en.wikipedia.org/wiki/Tongan_whistler",
- "revision": 1347770104,
+ "revision": 1387257183,
  "translator": "Claude",
- "date": "2026-11-13",
+ "date": "2026-12-29",
  "names": {
   "Pachycephala jacquinoti": [
    "통가피리새"
   ],
   "Pachycephalidae": [
    "피리새과"
-  ],
-  "Pachycephala pectoralis": [
-   "금빛피리새"
   ]
  },
  "sections": [
@@ -24,7 +21,18 @@
    "paras": [
     {
      "ref": "0.0",
-     "text": "통가피리새(Tongan whistler, *Pachycephala jacquinoti*)는 피리새과(Pachycephalidae)에 속하는 새의 한 종이다."
+     "text": "통가피리새(Tongan whistler, *Pachycephala jacquinoti*)는 피리새과에 속하는 새의 한 종이다. 통가의 고유종으로 바바우(Vava'u)섬과 라테(Late)섬의 숲에서 발견된다. 성체의 평균 몸길이는 17–18.5 cm, 평균 몸무게는 33–39 g이다. 수컷 성조는 노란색이며 머리가 검고 등은 올리브빛 노란색이다. 암컷은 머리가 올리브빛 회색이고 멱이 희며 윗면이 더 칙칙하다."
+    }
+   ]
+  },
+  {
+   "h": "분류",
+   "en": "Taxonomy",
+   "level": 2,
+   "paras": [
+    {
+     "ref": "1.0",
+     "text": "통가피리새는 자크 퓌슈랑(Jacques Pucheran)도 *Eopsaltria*속으로 기재했으며, 때로는 golden whistler의 아종으로 여겨졌다. 일부 학자들이 종소명 *jacquinoti*를 무자격명(nomen nudum)으로 잘못 여겨, 예전에는 *melanops*가 대신 쓰이기도 했다."
     }
    ]
   },
@@ -34,8 +42,30 @@
    "level": 2,
    "paras": [
     {
-     "ref": "1.0",
-     "text": "통가의 바바우 제도와 레테섬 고유종이다. 주로 열대 원시림에서 발견되지만 때로는 이차림이나 나무가 있는 농장에서도 볼 수 있다. 겉모습은 금빛피리새(Australian golden whistler)와 비슷하지만 수컷의 머리와 목이 온통 검고 암컷의 아랫면이 노랗다. 통가피리새는 서식지 손실로 위협받고 있다. 통가피리새는 자크 퓌슈랑(Jacques Pucheran)이 *Eopsaltria*속으로도 기재한 적이 있으며, golden whistler의 아종으로 보기도 했다."
+     "ref": "2.0",
+     "text": "통가피리새의 평균 몸길이는 17–18.5 cm, 평균 몸무게는 33–39 g이다. 수컷 성조는 가슴과 뒷목까지 머리 전체가 검다. 아랫면은 노랗고 윗면은 올리브빛 노란색이며, 목의 노란 띠가 검은색과 올리브빛 노란색을 가른다. 꼬리는 흑갈색이고 부리와 다리는 검다. 암컷은 생김새가 뚜렷이 달라, 머리는 담황색 기가 도는 올리브빛 회색이고 턱밑과 멱은 희며 윗면은 덜 선명한 올리브빛 노란색이고 목에는 올리브빛 노란색 띠가 있다."
+    }
+   ]
+  },
+  {
+   "h": "분포와 서식지",
+   "en": "Distribution and habitat",
+   "level": 2,
+   "paras": [
+    {
+     "ref": "3.0",
+     "text": "통가의 바바우섬과 라테섬 고유종이다. 주로 열대 원시림에서 발견되지만 때로는 이차림이나 수목 농장에서도 볼 수 있다."
+    }
+   ]
+  },
+  {
+   "h": "보전",
+   "en": "Conservation",
+   "level": 2,
+   "paras": [
+    {
+     "ref": "4.0",
+     "text": "통가피리새는 IUCN에서 준위협(NT)으로 평가한다. 서식지 감소의 위협을 받고 있다."
     }
    ]
   }
@@ -43,9 +73,14 @@
  "skipped": [],
  "notes": [
   {
-   "ref": "1.0",
-   "type": "번역 메모",
-   "text": "Australian golden whistler는 사이트 국명 금빛피리새(*Pachycephala pectoralis*)에 해당한다. 섬 이름은 음역했다."
+   "ref": "0.0",
+   "type": "수정",
+   "text": "원문은 몸무게 33–39 g을 '평균 높이 33–39 cm'로 잘못 적고 있어 고쳤다."
+  },
+  {
+   "ref": "2.0",
+   "type": "수정",
+   "text": "원문의 '평균 몸무게 33–39 cm'는 단위 오류여서 g으로 고쳤다."
   }
  ]
 }

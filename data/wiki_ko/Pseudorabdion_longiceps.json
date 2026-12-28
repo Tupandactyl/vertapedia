@@ -2,12 +2,15 @@
  "sci": "Pseudorabdion longiceps",
  "title": "Pseudorabdion longiceps",
  "url": "https://en.wikipedia.org/wiki/Pseudorabdion_longiceps",
- "revision": 1355162640,
+ "revision": 1390334272,
  "translator": "Claude",
- "date": "2026-12-06",
+ "date": "2026-12-29",
  "names": {
   "Colubridae": [
    "뱀과"
+  ],
+  "Enicurus schistaceus": [
+   "잿빛여울딱새"
   ]
  },
  "sections": [
@@ -18,7 +21,18 @@
    "paras": [
     {
      "ref": "0.0",
-     "text": "*Pseudorabdion longiceps*(dwarf reed snake, Cantor's dwarf reed snake, *Pseudorabdion longiceps*)는 뱀과(Colubridae)에 속하는 뱀의 한 종이다. 인도네시아, 말레이시아, 브루나이, 싱가포르, 태국, 필리핀에서 발견된다."
+     "text": "*Pseudorabdion longiceps*(dwarf reed snake, Cantor's dwarf reed snake)는 뱀과(Colubridae)에 속하는 뱀의 한 종이다. 인도네시아, 말레이시아, 브루나이, 싱가포르, 태국, 필리핀에 분포한다."
+    }
+   ]
+  },
+  {
+   "h": "분류",
+   "en": "Classification",
+   "level": 2,
+   "paras": [
+    {
+     "ref": "1.0",
+     "text": "이 종은 1847년 시어도어 캔터(Theodore Cantor)가 *Calamaria longiceps*라는 이름으로 처음 기재했다. 모식표본은 페낭(Penang)에서 채집되었으며 현재 런던 자연사박물관에 소장되어 있다."
     }
    ]
   },
@@ -28,8 +42,31 @@
    "level": 2,
    "paras": [
     {
-     "ref": "1.0",
-     "text": "dwarf reed snake는 도망치는 수단으로 '수레바퀴 돌기'를 하는 모습이 촬영되었는데, 겉보기에는 전설 속 hoop snake의 행동과 비슷하다."
+     "ref": "2.0",
+     "text": "이 뱀은 야행성이고 반지중성(땅속 생활에 적응함)이며 겁이 많다. 땅 위에 있을 때는 흔히 물체 밑이나 낙엽 사이에 숨는다. 발견하기 어려운 탓도 있어 충분히 연구되지 않았다. 몸길이는 11~28 cm이다."
+    },
+    {
+     "ref": "2.1",
+     "text": "더 큰 뱀(banded coral snake, *Calliophis intestinalis* 등), 잿빛여울딱새(slaty-backed forktail) 같은 새, 그리고 초대형 지네의 한 종인 *Scolopendra subspinipes*에게 잡아먹히는 것으로 알려져 있다."
+    }
+   ]
+  },
+  {
+   "h": "옆구르기",
+   "en": "Cartwheeling",
+   "level": 3,
+   "paras": [
+    {
+     "ref": "3.0",
+     "text": "2023년의 한 연구는 이 뱀이 놀랐을 때 '옆구르기(cartwheeling)'로 달아나는 모습을 기록했다. 이 구르는 동작은 평소의 기어가기보다 네 배 빠르며 속도가 약 14 km/h에 이르고, 에너지가 많이 들어 당장의 위협 같은 비상시에만 쓰인다. 2023년 논문의 저자들은 몸의 아주 작은 부분만 땅에 닿기 때문에, 이 동작이 포식자를 혼란시키거나 냄새 자국을 따라오기 어렵게 만들어 포식자를 방해할 수도 있다고 추측했다. 옆구르기는 여러 뱀 무리에서 알려진 더 단순한 도약(saltation) 방어 기제에서 진화했을 수 있다."
+    },
+    {
+     "ref": "3.1",
+     "text": "2026년의 한 논문은 옆구르기가 복잡하고 정밀한 일련의 비틀기 동작으로 만들어지며, 덕분에 뱀이 고속으로 구를 때에도 머리를 대체로 안정되게 유지할 수 있음을 밝혔다. 이 연구는 같은 속의 *Pseudorabdion saravacense*와 *Pseudorabdion collaris*에서도 같은 행동을 관찰했다. (네 번째 종인 *Pseudorabdion albonuchalis*도 실험실 환경은 아니지만 옆구르기를 하는 것이 보고되고 영상에 담겼다.) 2026년 연구는 대조군으로 *Calamaria*속의 (왜소하지 않은) 뱀을 사용했는데, 이들은 옆구르기를 하지 않았다. 옆구르기가 *Pseudorabdion*속의 해부 구조나 뇌 구조의 고유한 특징에 의존하는지, 아니면 다른 뱀도 신체적으로는 가능하지만 그 행동을 발달시키지 않았을 뿐인지는 아직 알려지지 않았다."
+    },
+    {
+     "ref": "3.2",
+     "text": "이 옆구르기는 북아메리카와 오스트레일리아 민담에 나오는 굴렁쇠뱀(hoop snake)의 행동을 떠올리게 한다."
     }
    ]
   }
@@ -37,9 +74,9 @@
  "skipped": [],
  "notes": [
   {
-   "ref": "0.0",
-   "type": "번역 메모",
-   "text": "사이트 국명이 없어 학명으로 표기했다."
+   "ref": "3.0",
+   "type": "확인 필요",
+   "text": "'약 14 km/h'라는 속도는 작은 뱀으로서는 매우 큰 값이며, 원 논문과 대조하지 못했다."
   }
  ]
 }

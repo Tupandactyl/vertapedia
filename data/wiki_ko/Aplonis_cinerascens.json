@@ -2,12 +2,15 @@
  "sci": "Aplonis cinerascens",
  "title": "Rarotonga starling",
  "url": "https://en.wikipedia.org/wiki/Rarotonga_starling",
- "revision": 1378648993,
+ "revision": 1383820530,
  "translator": "Claude",
- "date": "2026-12-07",
+ "date": "2026-12-29",
  "names": {
   "Sturnidae": [
    "찌르레기과"
+  ],
+  "Acridotheres tristis": [
+   "검은머리갈색찌르레기"
   ]
  },
  "sections": [
@@ -18,11 +21,49 @@
    "paras": [
     {
      "ref": "0.0",
-     "text": "*Aplonis cinerascens*(Rarotonga starling)는 찌르레기과(Sturnidae)에 속하는 찌르레기의 한 종이다. 쿡 제도의 라로통가(Rarotonga) 고유종이다."
+     "text": "*Aplonis cinerascens*(Rarotonga starling)는 찌르레기과에 속하는 찌르레기의 한 종이다. 쿡 제도의 라로통가섬에만 사는 고유종이며, 국제자연보전연맹(IUCN) 적색목록에서 2000년부터 2023년까지 취약(VU)으로 평가되다가 그해 준위협(NT)으로 바뀌었다."
+    }
+   ]
+  },
+  {
+   "h": "형태",
+   "en": "Description",
+   "level": 2,
+   "paras": [
+    {
+     "ref": "1.0",
+     "text": "\"가늘고 어두운 눈 가면 무늬와 옅은 노란색 눈을 지닌, 중간 크기의 회색 및 회갈색 찌르레기\"이며 \"밝은 흰색의 아래꼬리덮깃\"이 있다고 묘사된다. 몸길이는 20 cm이고 꼬리는 짧으며 부리는 \"수수한\" 크기이다. 경계심이 많다."
     },
     {
-     "ref": "0.1",
-     "text": "자연 서식지는 아열대 또는 열대의 습한 산지림이다. 다양한 먹이를 먹는 것으로 여겨지며 꿀, 열매, 곤충을 먹는다. 서식지 손실로 위협받고 있다."
+     "ref": "1.1",
+     "text": "섬 내륙의 해발 150–600 m 열대 산지 운무림에 살지만 30 m까지 낮은 곳에서도 관찰되었다."
+    },
+    {
+     "ref": "1.2",
+     "text": "혼자 또는 쌍으로 먹이를 찾으며 꿀, 과일, 곤충을 먹는데, 특히 자신이 꽃가루를 옮기는 *Fitchia speciosa*의 꽃에서 먹이를 얻는다. *Bischofia javanica*, *Homalium acuminatum*, *Hernandia moerenhoutiana* 같은 나무에 둥지 틀기를 선호하는 듯하며, 둥지는 다음 해에 다시 쓴다. 번식기는 8월에서 12월까지이고 한배에 알을 둘 이상 낳는다."
+    },
+    {
+     "ref": "1.3",
+     "text": "수명은 약 4년이다."
+    },
+    {
+     "ref": "1.4",
+     "text": "개체수 추정치는 1980년대의 100마리 미만에서 1997년 500마리, 2010년 1200마리 또는 2010년 성조 2350마리에 이르기까지 다양하다."
+    },
+    {
+     "ref": "1.5",
+     "text": "울음소리는 주로 \"삑삑거리는 소리, 휘파람 소리, 종소리 같은 음\"으로 이루어진다."
+    }
+   ]
+  },
+  {
+   "h": "위협",
+   "en": "Threats",
+   "level": 2,
+   "paras": [
+    {
+     "ref": "2.0",
+     "text": "검은머리갈색찌르레기(common myna, *Acridotheres tristis*)와 곰쥐가 위협이 될 수 있다. 서식지 감소와 이 새가 면역을 지니지 못한 \"외래 조류 질병\"도 위험 요소로 여겨진다."
     }
    ]
   }
@@ -30,9 +71,9 @@
  "skipped": [],
  "notes": [
   {
-   "ref": "0.0",
-   "type": "번역 메모",
-   "text": "사이트에 국명이 없어 학명으로 썼다."
+   "ref": "1.4",
+   "type": "확인 필요",
+   "text": "2010년 개체수를 1200마리와 성조 2350마리의 두 값으로 적고 있어 서로 어긋난다."
   }
  ]
 }
