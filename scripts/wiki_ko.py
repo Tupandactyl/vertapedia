@@ -65,7 +65,7 @@ def merged(stem):
     return tr
 
 
-def prep(names):
+def prep(names, again=()):
     sys.path.insert(0, str(ROOT / "scripts"))
     from ko_link import Linker
 
@@ -110,7 +110,13 @@ def prep(names):
                    glossary=gloss, heads=heads, paras=paras,
                    skipped=[s.get("h") for i, s in enumerate(secs) if i not in keep and s.get("h")])
         (IN / fname(sci)).write_text(json.dumps(rec, ensure_ascii=False, indent=1), encoding="utf-8")
-        stem, have = sci.replace(" ", "_"), merged(sci.replace(" ", "_"))
+        stem = sci.replace(" ", "_")
+        if sci in again:  # 원문이 늘어난 문서: 옛 번역 조각은 translation_review/old/ 로 옮기고 처음부터
+            (ROOT / "translation_review" / "old").mkdir(exist_ok=True)
+            for x in OUT.glob(stem + "*.json"):
+                if x.stem == stem or x.stem.startswith(stem + "."):
+                    x.replace(ROOT / "translation_review" / "old" / x.name)
+        have = merged(stem)
         if have["ko"]:  # 일부만 번역된 문서: 빠진 문단만 따로
             todo = {k: v for k, v in paras.items() if k not in have["ko"] and k not in have["omit"]}
             hd = {k: v for k, v in heads.items() if k not in have["heads"]}
@@ -175,6 +181,27 @@ def queue():
             if w.get("sections"):
                 seen.add(t["sci"])
                 out.append((t["sci"], sum(len(p) for s in w["sections"] for p in s["paras"])))
+    # 5순위(2026-12-29): 번역한 뒤 원문이 크게 늘어난 문서. 문단 번호가 바뀌었을 수 있어 처음부터 다시 번역한다
+    out += [(s, c) for s, c in grown() if s not in seen]
+    return out
+
+
+def grown():
+    """번역본과 같은 위키 문서인데, 지금 원문 문단이 번역본보다 2개 이상 많고 번역본이 원문 문단의 70%에 못 미치는 종"""
+    out = []
+    for t in load(DATA / "names.json", []):
+        if t.get("rank") != "species":
+            continue
+        tr = load(FINAL / fname(t["sci"]))
+        if not tr:
+            continue
+        w = wiki_of(t["sci"])
+        if not w.get("sections") or tr.get("title") != w.get("title"):
+            continue
+        n_src = sum(len(s["paras"]) for s in w["sections"])
+        n_tr = sum(len(s.get("paras", [])) for s in tr.get("sections", []))
+        if n_src >= n_tr + 2 and n_tr < n_src * 0.7:
+            out.append((t["sci"], sum(len(p) for s in w["sections"] for p in s["paras"])))
     return out
 
 
@@ -227,7 +254,7 @@ def next_batch(chars, reptile_share=REPTILE_SHARE):
         k, c = take(reps, chars - cb - cr, nr)
         nr, cr = nr + k, cr + c
     picked = [s for s, _ in birds[:nb]] + [s for s, _ in reps[:nr]]
-    prep(picked)
+    prep(picked, again={s for s, _ in grown()} & set(picked))
     print(f"이번 {len(picked)}종 {cb + cr:,}자 (조류 {nb}종 {cb:,}자 · 파충류 {nr}종 {cr:,}자)"
           f" · 남은 전체 {len(q):,}종 {sum(c for _, c in q):,}자")
 
