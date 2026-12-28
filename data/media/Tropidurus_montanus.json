@@ -1,14 +1,22 @@
 {
  "sci": "Tropidurus montanus",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 38980,
   "name": "Tropidurus montanus",
-  "observations": 175,
+  "observations": 189,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Tropidurus_montanus",
   "common": null
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/744755386/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Eduardo Franco, some rights reserved (CC BY-NC)",
+   "obs": 405460845,
+   "place": "Parque Nacional da Serra da Canastra - MG-341, São Roque de Minas - MG, 37928-000, Brazil",
+   "date": "2026-09-26"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/583396965/{size}.jpg",
    "license": "cc-by-nc",
@@ -18,12 +26,28 @@
    "date": "2025-10-18"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177581753/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Marco Aurelio de Sena, some rights reserved (CC BY-NC)",
+   "obs": 105790172,
+   "place": "Itabira - MG, Brasil",
+   "date": "2011-11-08"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/229745313/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Danilo Pacheco Cordeiro, some rights reserved (CC BY-NC)",
    "obs": 134754306,
    "place": "Serra do Cipó, Santana do Riacho - MG, Brasil",
    "date": "2022-09-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/218579733/{size}.png",
+   "license": "cc-by",
+   "attribution": "(c) Arthur Bruck, some rights reserved (CC BY)",
+   "obs": 128672194,
+   "place": "Santana do Riacho - MG, 35845-000, Brasil",
+   "date": "2022-07-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114830378/{size}.jpeg",
@@ -42,35 +66,11 @@
    "date": "2025-05-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177581753/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/432696616/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Marco Aurelio de Sena, some rights reserved (CC BY-NC)",
-   "obs": 105790172,
-   "place": "Itabira - MG, Brasil",
-   "date": "2011-11-08"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/218579733/{size}.png",
-   "license": "cc-by",
-   "attribution": "(c) Arthur Bruck, some rights reserved (CC BY)",
-   "obs": 128672194,
-   "place": "Santana do Riacho - MG, 35845-000, Brasil",
-   "date": "2022-07-08"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568578157/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Josi Guimarães, some rights reserved (CC BY)",
-   "obs": 314782113,
-   "place": "Conceição do Mato Dentro - MG, Brasil",
-   "date": "2024-03-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/432012328/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Tom Forwood Jr., some rights reserved (CC BY-NC)",
-   "obs": 242329321,
-   "place": "Catas Altas, BR-MG, BR",
+   "attribution": "(c) guttenbirder, some rights reserved (CC BY-NC)",
+   "obs": 242705474,
+   "place": "Trilhas do Lobo Guará, Catas Altas, MG, BR",
    "date": "2024-09-17"
   }
  ],

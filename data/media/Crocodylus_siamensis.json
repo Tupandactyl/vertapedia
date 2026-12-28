@@ -1,10 +1,10 @@
 {
  "sci": "Crocodylus siamensis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 26044,
   "name": "Crocodylus siamensis",
-  "observations": 764,
+  "observations": 827,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Siamese_crocodile",
   "common": "Siamese Crocodile"
  },
@@ -26,12 +26,12 @@
    "date": "2024-08-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/352896396/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/771903046/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Phakawat Kittikhunodom, some rights reserved (CC BY-NC)",
-   "obs": 200060273,
-   "place": "Nakhon Sawan, TH",
-   "date": "2024-02-19"
+   "attribution": "(c) Samuel Beerkens, some rights reserved (CC BY-NC)",
+   "obs": 418914694,
+   "place": "Vietnam",
+   "date": "2026-12-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/204808359/{size}.jpeg",
@@ -40,6 +40,14 @@
    "obs": 121053313,
    "place": "Vietnam",
    "date": "2022-06-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/352896396/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Phakawat Kittikhunodom, some rights reserved (CC BY-NC)",
+   "obs": 200060273,
+   "place": "Nakhon Sawan, TH",
+   "date": "2024-02-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/615920546/{size}.jpg",
@@ -64,20 +72,12 @@
    "obs": 280248271,
    "place": "Vietnam",
    "date": "2025-05-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13401182/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Scott Bowers, some rights reserved (CC BY-NC)",
-   "obs": 9788828,
-   "place": "Thailand",
-   "date": "2013-02-10"
   }
  ],
  "wiki": {
   "title": "Siamese crocodile",
   "url": "https://en.wikipedia.org/wiki/Siamese_crocodile",
-  "revision": 1377509638,
+  "revision": 1392251288,
   "sections": [
    {
     "h": null,
@@ -111,9 +111,12 @@
     "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "The Siamese crocodile inhabits a wide range of freshwater habitats, including slow-moving rivers and streams, lakes, seasonal oxbow lakes, marshes and swamps.",
-     "Since 2000, around 30 sites have been identified in Cambodia harbouring Siamese crocodiles, conservatively estimated to number between 200 and 400 individuals; small population survive in Thailand and Vietnam and in Laos. In March 2005, conservationists found a nest containing juvenile Siamese crocodiles in the southern Lao province of Savannakhet.",
-     "A small but important population lives in East Kalimantan, Indonesia."
+     "The Siamese crocodile inhabits a wide range of freshwater habitats, including slow-moving rivers and streams, lakes, seasonal oxbow lakes, marshes and swamps. It has been documented up to an elevation of 730 m (2,400 ft).",
+     "In Cambodia, the presence of the Siamese crocodile has been documented in 11 provinces at 35 sites during surveys from 2000 to 2014; this population was thought to encompass 200–400 individuals.",
+     "In September 2021, eight hatchlings were found in a wildlife sanctuary in eastern Cambodia.",
+     "Small population survive in Thailand and Laos.",
+     "In March 2005, conservationists found a nest containing juvenile Siamese crocodiles in the southern Lao Savannakhet Province.",
+     "A small population lives in East Kalimantan, Indonesia."
     ]
    },
    {
@@ -131,15 +134,14 @@
     "level": 2,
     "paras": [
      "The Siamese crocodile is one of the most endangered crocodiles; the global population has been severely reduced by over 80% since the 1940s, mainly due to hunting, and all population units are small and fragmented. It is threatened by human disturbance and habitat occupation, which is forcing remaining populations to the edges of their former range.",
-     "In 1992, it was thought to be extremely close to or fully extinct in the wild until 2000 when scientists from Fauna and Flora International and the Government of Cambodia's Forestry Administration confirmed the presence of Siamese crocodiles in the Cardamom Mountains in southwest Cambodia.",
-     "There are no recent records in Malaysia, Burma or Brunei."
+     "As of 2012, it was thought to be possibly extinct in Indonesia, and its presence was uncertain in Myanmar and Malaysia."
     ]
    },
    {
     "h": "Habitat degradation",
     "level": 3,
     "paras": [
-     "Factors causing loss of habitat include conversion of wetlands for agriculture, use of chemical fertilisers, pesticides in rice production, and an increase of the cattle population. The effects of warfare stemming from the conflicts in Vietnam, Laos, and Cambodia during the Vietnam War (from land mines to aerial bombardment) have also been factored.",
+     "Factors causing loss of habitat include conversion of wetlands for agriculture, use of chemical fertilisers, pesticides in rice production, and an increase of the cattle population. The effects of warfare stemming from the conflicts in Vietnam, Laos and Cambodia during the Vietnam War (from land mines to aerial bombardment) have also been factored.",
      "Many river systems, including those in protected areas, have hydroelectric power dams approved or proposed, which are likely to cause the loss of about half of the remaining breeding colonies within the next ten years. One cause for habitat degradation via hydrological changes, for the Siamese crocodile, is the implementation of dams on the upper Mekong River and its major tributaries. Potential impacts of dam construction include wetland loss and altered flooding cycle with a dry season flow 50% greater than under natural conditions."
     ]
    },
@@ -159,11 +161,10 @@
     "level": 2,
     "paras": [
      "The Siamese crocodile is classified as critically endangered on the IUCN Red List, and is listed on Appendix I of CITES.",
-     "In Cambodia Fauna and Flora International and the Government of Cambodia's Forestry Administration have established the Cambodian Crocodile Conservation Programme for the protection and recovery of the Siamese crocodile. This programme works with a network of indigenous villages who are helping to protect key sites such as Veal Veng Marsh (Veal Veng District), the Tatai River (Thmar Bang District) and the Araeng River. The latter is considered to have the second largest population of Siamese crocodiles in the world, but is currently threatened by the proposed construction of a massive dam in the river.  During the heavy monsoon period of June–November, Siamese crocodiles take advantage of the increase in water levels to move out of the river and onto large lakes and other local bodies of water, returning to their original habitat once water levels start receding back to their usual levels.",
-     "Pang Sida National Park in Thailand, near Cambodia, has a project to reintroduce Siamese crocodile into the wild. A number of young crocodiles have been released into a small and remote river in the park, not accessible to visitors.",
-     "In September 2021, eight hatchlings were found in a wildlife sanctuary in eastern Cambodia.",
+     "In Cambodia, Fauna and Flora International and the Government of Cambodia's Forestry Administration have established the Cambodian Crocodile Conservation Programme for the protection and recovery of the Siamese crocodile. This programme works with a network of indigenous people who are helping to protect key sites such as a marsh in Veal Veng district, the Tatai River in Thma Bang District and the Araeng River. The latter is thought to host the second largest of Siamese crocodile population in the world, but is currently threatened by the proposed construction of a massive dam. When water level rise during the monsoon season of June–November, Siamese crocodiles move out of the river and onto large lakes and other water bodies; they return to the rivers once water levels start receding.",
      "In Cambodia's Southern Cardamom National Park, sixty Siamese crocodiles from five distinct nests successfully hatched in July 2024. This marks the largest wild breeding record of the species this century and significantly enhances the survival prospects of the species.",
-     "In July 2026, a 315-hectare wetland in Pursat province, home to at least forty Siamese crocodiles, was formally designated as a genetic conservation area by Cambodia's Ministry of Environment."
+     "In July 2026, Cambodia's Ministry of Environment designated a 315 ha (780 acres) wetland in Pursat province as a conservation area, which is home to at least forty Siamese crocodiles.",
+     "Pang Sida National Park in Thailand has a project to reintroduce Siamese crocodile into the wild. A number of young crocodiles have been released into a small and remote river inside the park."
     ]
    },
    {
@@ -172,6 +173,13 @@
     "paras": [
      "Several countries in Southeast Asia are involved in captive breeding programs for commercial use.",
      "The Wildlife Conservation Society is working with the government of Laos on a new programme to save the Siamese crocodile and its wetland habitat. In August 2011, a press release announced the successful hatching of a clutch of 20 Siamese crocodiles. These eggs were then incubated at the Laos Zoo. This project represents a new effort by WCS to conserve the biodiversity and habitat of Laos' Savannakhet Province, promotes conservation of biodiversity for the whole landscape, and relies on community involvement from local residents."
+    ]
+   },
+   {
+    "h": "Hybridization and captive genetics",
+    "level": 2,
+    "paras": [
+     "Captive Siamese crocodile in Thailand retain high genetic diversity, supporting their use as a source for reintroduction. Hybridization with the saltwater crocodile is common on farms; genome-wide SNP analysis identified 8,051 species-diagnostic loci for the Siamese crocodile and 1,288 for the saltwater crocodile, which can screen individuals before release. The IUCN Crocodile Specialist Group action plan also reports widespread hybridization with Cuban and saltwater crocodiles on farms and calls for genetic screening before release. Species-specific mitochondrial markers and deep metric learning on ventral scale patterns for individual identification have also been developed."
     ]
    },
    {

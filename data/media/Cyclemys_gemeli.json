@@ -1,22 +1,14 @@
 {
  "sci": "Cyclemys gemeli",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 98829,
   "name": "Cyclemys gemeli",
-  "observations": 32,
+  "observations": 33,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Assam_leaf_turtle",
   "common": "Assam leaf turtle"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465310912/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Marc Thibault, some rights reserved (CC BY-NC)",
-   "obs": 259237693,
-   "place": "Assam, IN",
-   "date": "2024-12-13"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172865689/{size}.jpeg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 103306062,
    "place": "Sylhet, BD",
    "date": "2019-03-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465310912/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Marc Thibault, some rights reserved (CC BY-NC)",
+   "obs": 259237693,
+   "place": "Assam, IN",
+   "date": "2024-12-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/302320850/{size}.jpeg",
@@ -58,67 +58,55 @@
    "date": "2021-01-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172953765/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Hassan Al-Razi, some rights reserved (CC BY-NC)",
-   "obs": 103353175,
-   "place": "Sylhet, BD",
-   "date": "2020-06-09"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/217248074/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Paulmathi Vinod, some rights reserved (CC BY)",
    "obs": 127931257,
    "place": "West Bengal, IN",
    "date": "2022-04-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172953765/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Hassan Al-Razi, some rights reserved (CC BY-NC)",
+   "obs": 103353175,
+   "place": "Sylhet, BD",
+   "date": "2020-06-09"
   }
  ],
  "wiki": {
   "title": "Assam leaf turtle",
   "url": "https://en.wikipedia.org/wiki/Assam_leaf_turtle",
-  "revision": 1354659238,
+  "revision": 1386747687,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The Assam leaf turtle (Cyclemys gemeli) is a species of turtle in the family Geoemydidae. The species is native to India, Nepal, Bhutan, and Bangladesh."
+     "The Assam leaf turtle (Cyclemys gemeli) is a species of turtle in the family Geoemydidae. The species is found in India, Nepal, Bhutan, Bangladesh and Myanmar."
     ]
    },
    {
-    "h": "Etymology",
+    "h": "Systematics",
     "level": 2,
     "paras": [
-     "The specific name, gemeli, is in honor of Austrian herpetologist Richard Gemel (born 1948)."
+     "The species was first described, alongside C. fusca and C. enigmatica, in 2008 by Uwe Fritz, Daniela Guicking, Markus Auer, Robert S. Sommer, Michael Wink and Anna K. Hundsdörfer. The specific name, gemeli, is in honor of Austrian herpetologist Richard Gemel, who collected the holotype for the species in 2003. The type locality is given by Gemel as \"street from Tezpur to Arunachal Pradesh, 5 km to border of Arunachal Pradesh, Jia Bhoroli River Region, Assam, India.\"",
+     "The populations that constitute C. gemeli and C. fusca were considered to belong to C. oldhami (C. enigmatica instead  to C. dentata) prior to the 2008 study that first described them. The species were able to be separated from each other thanks in part to a molecular phylogenetics analysis and in part to a morpholological assessment. The molecular phylogenetic analysis concluded that C. gemeli and C. fusca constituted a sister group to the rest of Cyclemys."
     ]
    },
    {
     "h": "Description",
     "level": 2,
     "paras": [
-     "The carapace of C. gemeli lacks patterns in adults. It is elongated and relatively flat, with nearly parallel sides. The plastron is unpatterned and dark brown. The head is brown, and the throat and neck are uniformly dark. The bridge is also dark brown."
+     "The carapace of the Assam leaf turtle lacks patterns in adults. It is elongated and relatively flat, with nearly parallel sides. The plastron and is unpatterned and dark brown. The bridge is also dark brown. The head is brown, and the throat and neck are uniformly dark.",
+     "The turtle reaches sexual maturity at around five years of age, and has a generation time of around fifteen years."
     ]
    },
    {
-    "h": "Geographic range",
+    "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "The Assam leaf turtle can be found in northeastern India, Nepal, Bhutan, and Bangladesh. Its geographic range may extend into Myanmar."
-    ]
-   },
-   {
-    "h": "Habitat",
-    "level": 2,
-    "paras": [
-     "The preferred natural habitats of C. gemeli are freshwater wetlands and forest."
-    ]
-   },
-   {
-    "h": "Reproduction",
-    "level": 2,
-    "paras": [
-     "C. gemeli reaches sexual maturity at around five years of age. Like all turtles, it is oviparous."
+     "The Assam leaf turtle is found in northeastern India, Nepal, Bhutan, Bangladesh and western Myanmar. Its preferred habitats are freshwater wetlands and forest, often found in streams with boulders in hilly areas, but also on forest floor in connection to dry river beds, in slow-moving rivers and in oxbow lakes. Due to a suspected decline in population as a result of ongoing habitat loss, the 2018 IUCN Red List assessment for the Assam leaf turtle listed it as a near-threatened species."
     ]
    }
   ]

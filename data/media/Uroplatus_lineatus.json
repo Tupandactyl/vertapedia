@@ -1,14 +1,22 @@
 {
  "sci": "Uroplatus lineatus",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 33523,
   "name": "Uroplatus lineatus",
-  "observations": 69,
+  "observations": 76,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Uroplatus_lineatus",
   "common": "Lined Flat-tail Gecko"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/321653902/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC)",
+   "obs": 184286042,
+   "place": "Sambava, Madagascar",
+   "date": "2015-11-14"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180322564/{size}.jpg",
    "license": "cc-by-nc",
@@ -58,20 +66,12 @@
    "date": "2014-10-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/590887801/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/261948234/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Darrell Parsons, some rights reserved (CC BY-NC)",
-   "obs": 326275410,
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC)",
+   "obs": 151786901,
    "place": "Sambava, Madagascar",
-   "date": "2025-09-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1973441/{size}.JPG",
-   "license": "cc-by-nc",
-   "attribution": "(c) Kyle Smith, some rights reserved (CC BY-NC)",
-   "obs": 1604919,
-   "place": "Marojejy National Park",
-   "date": "2014-06-02"
+   "date": "2016-11-01"
   }
  ],
  "wiki": {

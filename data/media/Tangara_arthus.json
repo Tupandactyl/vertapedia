@@ -1,10 +1,10 @@
 {
  "sci": "Tangara arthus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 9560,
   "name": "Tangara arthus",
-  "observations": 2901,
+  "observations": 3057,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Golden_tanager",
   "common": "Golden Tanager"
  },
@@ -26,14 +26,6 @@
    "date": "2021-11-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247423396/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Edwin Múnera Chavarría, some rights reserved (CC BY-NC)",
-   "obs": 144187829,
-   "place": "Yarumal, Antioquia, Colombia",
-   "date": "2022-12-06"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/616267592/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Liam Wolff, some rights reserved (CC BY-NC)",
@@ -42,12 +34,12 @@
    "date": "2026-01-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/651862642/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247423396/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Kevin Metcalf, some rights reserved (CC BY-NC)",
-   "obs": 357398457,
-   "place": "Mashpi Amagusa, Quito, Ecuador",
-   "date": "2026-03-25"
+   "attribution": "(c) Edwin Múnera Chavarría, some rights reserved (CC BY-NC)",
+   "obs": 144187829,
+   "place": "Yarumal, Antioquia, Colombia",
+   "date": "2022-12-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/168577415/{size}.jpg",
@@ -56,6 +48,14 @@
    "obs": 100970629,
    "place": "Alambi Reserve, Quito, Ecuador",
    "date": "2017-06-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/651862642/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Kevin Metcalf, some rights reserved (CC BY-NC)",
+   "obs": 357398457,
+   "place": "Mashpi Amagusa, Quito, Ecuador",
+   "date": "2026-03-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5172393/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Golden tanager",
   "url": "https://en.wikipedia.org/wiki/Golden_tanager",
-  "revision": 1352982501,
+  "revision": 1390066923,
   "sections": [
    {
     "h": null,

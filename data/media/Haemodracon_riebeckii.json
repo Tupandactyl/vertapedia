@@ -1,10 +1,10 @@
 {
  "sci": "Haemodracon riebeckii",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 34538,
   "name": "Haemodracon riebeckii",
-  "observations": 13,
+  "observations": 15,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Haemodracon_riebeckii",
   "common": "Socotra Giant Gecko"
  },
@@ -58,67 +58,56 @@
    "date": "2024-12-07"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/619783793/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) My World of Bird Photography, some rights reserved (CC BY-NC)",
+   "obs": 340564790,
+   "place": "Hadibu, Yemen",
+   "date": "2022-03-20"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/450603717/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Rob Felix, some rights reserved (CC BY)",
    "obs": 251792640,
    "place": "Hadibu, Yemen",
    "date": "2009-02-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/245819243/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Vojtěch Víta, some rights reserved (CC BY-NC)",
-   "obs": 143342708,
-   "place": "Arkhabil Suqutrá، Jemen",
-   "date": "2009-06-10"
   }
  ],
  "wiki": {
   "title": "Haemodracon riebeckii",
   "url": "https://en.wikipedia.org/wiki/Haemodracon_riebeckii",
-  "revision": 1355135917,
+  "revision": 1388072557,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "Haemodracon riebeckii, known as the dragon-tree gecko or blood dragon gecko, is a species of lizard in the family Phyllodactylidae. The species is endemic to the Socotra archipelago, Yemen."
+     "Haemodracon riebeckii, known commonly as the Socotra Giant gecko, dragon-tree gecko or blood dragon gecko, is a species of gecko in the family Phyllodactylidae. The species is endemic to the Socotra archipelago of Yemen."
     ]
    },
    {
-    "h": "Etymology",
+    "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "The specific name, riebeckii, is in honor of German ethnologist Emil Riebeck."
+     "The species was first described in 1882 by Wilhelm Peters, who assigned it to the genus Diplodactylus. The specific name riebeckii is in honor of German explorer, ethnologist and mineralogist Emil Riebeck, who collected the holotype of the species while exploring Socotra.",
+     "The species was reassigned to the genus Phyllodactylus by George Albert Boulenger in 1885, remaining there until 1997, when Aaron Bauer, David Good and William Branch made it the made type species of a new genus, Haemodracon, which it shares with Haemodracon trachyrhinus. The name Haemodracon is derived from the Latinized Greek haema- 'blood' and dracon 'dragon', in reference to the dragon's blood resin of the tree Dracaena cinnabari, which like the two member species of Haemodracon is native to Socotra."
     ]
    },
    {
-    "h": "Geographic range",
+    "h": "Description",
     "level": 2,
     "paras": [
-     "H. riebeckii is found on Socotra Island and nearby Samhah Island. Both Islands belong to Yemen."
+     "Haemodracon riebeckii is a nocturnal and oviparous species."
     ]
    },
    {
-    "h": "Habitat",
+    "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "The preferred habitats of H. riebeckii are rocky areas and shrubland, at altitudes of 0–938 m (0–3,077 ft)."
-    ]
-   },
-   {
-    "h": "Behavior",
-    "level": 2,
-    "paras": [
-     "H. riebeckii is active at night."
-    ]
-   },
-   {
-    "h": "Reproduction",
-    "level": 2,
-    "paras": [
-     "H. riebeckii is oviparous."
+     "Haemodracon riebeckii is endemic to the Socotra archipelago of Yemen, being found on the main island of Socotra and the nearby island of Samhah.",
+     "The natural habitats of the species include rocky areas, trees and bushlands, at elevations ranging from sea level to 938 m (3,077 ft). When they are active at night they can be found on cliffs, rocks, large boulders, caves and the trunks of trees in the genera Dracaena, Phoenyx, Tamarix and Adenium. For Dracaena trees, it can also be found hiding out below them during the day. Other spots they are known to hide out during the day include underneath rocks in Croton bushlands and inside of tree holes. In addition to its natural habitats, it has also been observed inside buildings during the night.",
+     "It is not known to be facing any major threats, and was listed as a least-concern species by its 2011 IUCN Red List assessment."
     ]
    }
   ]

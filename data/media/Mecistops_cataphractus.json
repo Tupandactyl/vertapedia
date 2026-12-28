@@ -1,22 +1,14 @@
 {
  "sci": "Mecistops cataphractus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 964788,
   "name": "Mecistops cataphractus",
-  "observations": 90,
+  "observations": 94,
   "wikipedia_url": "https://en.wikipedia.org/wiki/West_African_slender-snouted_crocodile",
   "common": "West African slender-snouted crocodile"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/297672907/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Tom JAMONNEAU, some rights reserved (CC BY-NC)",
-   "obs": 171537646,
-   "place": "Côte d'Ivoire",
-   "date": "1980-01-01"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13236951/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 9682905,
    "place": "Sierra Leone",
    "date": "2017-06-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/297672907/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Tom JAMONNEAU, some rights reserved (CC BY-NC)",
+   "obs": 171537646,
+   "place": "Côte d'Ivoire",
+   "date": "1980-01-01"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/453048837/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "West African slender-snouted crocodile",
   "url": "https://en.wikipedia.org/wiki/West_African_slender-snouted_crocodile",
-  "revision": 1378056897,
+  "revision": 1392706783,
   "sections": [
    {
     "h": null,

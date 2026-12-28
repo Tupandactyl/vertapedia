@@ -1,10 +1,10 @@
 {
  "sci": "Sphaerodactylus rhabdotus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 33670,
   "name": "Sphaerodactylus rhabdotus",
-  "observations": 2,
+  "observations": 4,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Sphaerodactylus_rhabdotus",
   "common": "Two-striped sphaero"
  },
@@ -24,6 +24,14 @@
    "obs": 216692097,
    "place": "Dominican Republic",
    "date": "2024-05-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769994354/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Judá Isaí Martínez Uribe, some rights reserved (CC BY)",
+   "obs": 417996563,
+   "place": "Dominican Republic",
+   "date": "2026-05-06"
   }
  ],
  "wiki": {
@@ -55,16 +63,5 @@
    "photo": 383256902,
    "pos": 1
   }
- ],
- "commons": [
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Sphaerodactylus_rhabdotus_MG_0572.jpg/960px-Sphaerodactylus_rhabdotus_MG_0572.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Sphaerodactylus_rhabdotus_MG_0572.jpg",
-   "license": "CC BY-SA 4.0",
-   "artist": "M.R.Bobadilla",
-   "title": "Sphaerodactylus rhabdotus MG 0572.jpg"
-  }
- ],
- "commons_checked": "2026-11-16"
+ ]
 }

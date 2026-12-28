@@ -1,6 +1,6 @@
 {
  "sci": "Ebenavia maintimainty",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 34687,
   "name": "Ebenavia maintimainty",
@@ -8,7 +8,16 @@
   "wikipedia_url": "http://en.wikipedia.org/wiki/Ebenavia_maintimainty",
   "common": "Toliara Clawless Gecko"
  },
- "photos": [],
+ "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/304133065/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC)",
+   "obs": 36032,
+   "place": "Atsimo-Andrefana, MG-TL, MG",
+   "date": "2004-10-22"
+  }
+ ],
  "wiki": {
   "title": "Ebenavia maintimainty",
   "url": "https://en.wikipedia.org/wiki/Ebenavia_maintimainty",
@@ -23,7 +32,29 @@
    }
   ]
  },
- "curated": [],
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/304133065/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC), uploaded by Daniel Austin",
+   "photo": 304133065,
+   "pos": 0
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/304133066/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC), uploaded by Daniel Austin",
+   "photo": 304133066,
+   "pos": 1
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60930/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC), uploaded by Daniel Austin",
+   "photo": 60930,
+   "pos": 2
+  }
+ ],
  "commons": [],
  "commons_checked": "2026-11-16"
 }

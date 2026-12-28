@@ -1,10 +1,10 @@
 {
  "sci": "Carpodacus synoicus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 367709,
   "name": "Carpodacus synoicus",
-  "observations": 251,
+  "observations": 265,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Sinai_rosefinch",
   "common": "Sinai Rosefinch"
  },
@@ -58,26 +58,26 @@
    "date": "2008-11-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/267051408/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/592897864/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Luca Boscain, some rights reserved (CC BY-NC)",
-   "obs": 154546414,
-   "place": "Wadi Musa, Ma`an, Jordan",
-   "date": "2023-04-04"
+   "attribution": "(c) Simon Plat, some rights reserved (CC BY-NC)",
+   "obs": 327282696,
+   "place": "Saint Catherine, South Sinai Governorate, Egypte",
+   "date": "1996-03-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/734274629/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) משה נאמן, some rights reserved (CC BY-NC)",
-   "obs": 400164303,
-   "place": "רמת הנגב, ישראל",
-   "date": "2026-09-11"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60382347/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) datadan, some rights reserved (CC BY)",
+   "obs": 38031152,
+   "place": "Quairah District, Jordan",
+   "date": "2020-01-25"
   }
  ],
  "wiki": {
   "title": "Sinai rosefinch",
   "url": "https://en.wikipedia.org/wiki/Sinai_rosefinch",
-  "revision": 1365417921,
+  "revision": 1390040555,
   "sections": [
    {
     "h": null,
@@ -87,7 +87,14 @@
     ]
    },
    {
-    "h": "Jordan's national bird",
+    "h": "Distribution",
+    "level": 2,
+    "paras": [
+     "The Sinai rosefinch is endemic to the Levant, Sinai peninsula, and portions of Arabia. It is found from the Negev desert of Israel and the West Bank south into Jordan, the Sinai of Egypt, and portions of northern Saudi Arabia. It inhabits arid desert habitats that lack trees. It can be seen in mountains, wadis, scrublands, cliffs, gorges, and rocky deserts. During the non-breeding season, they stay close to water bodies. The rosefinch is usually found at altitudes of 1,000–2,000 m (3,300–6,600 ft) above sea level. It is an altitudinal migrant during more severe winters and can stray down as low as sea level, while remaining sedentary in more favourable winters."
+    ]
+   },
+   {
+    "h": "Relationship with humans",
     "level": 2,
     "paras": [
      "The Sinai rosefinch was chosen as Jordan's national bird due to its similarity in color to the red sandstone on Petra."
@@ -99,14 +106,14 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345655323/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Dmitrii, bazı hakları saklıdır (CC BY-NC), yükleyen: Dmitrii",
+   "attribution": "(c) Dmitrii, some rights reserved (CC BY-NC), uploaded by Dmitrii",
    "photo": 345655323,
    "pos": 0
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/175191402/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Peter Taylor, bazı hakları saklıdır (CC BY-NC), yükleyen: Peter Taylor",
+   "attribution": "(c) Peter Taylor, some rights reserved (CC BY-NC), uploaded by Peter Taylor",
    "photo": 175191402,
    "pos": 5
   }

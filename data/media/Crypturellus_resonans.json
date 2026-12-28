@@ -1,11 +1,11 @@
 {
  "sci": "Crypturellus resonans",
- "fetched": "2026-10-25",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 1718593,
   "name": "Crypturellus resonans",
-  "observations": 3,
-  "wikipedia_url": null,
+  "observations": 4,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Slaty-masked_tinamou",
   "common": "Slaty-masked Tinamou"
  },
  "photos": [
@@ -24,12 +24,20 @@
    "obs": 333315901,
    "place": "Parque Nacional Sierra del Divisor, Mâncio Lima, AC, BR",
    "date": "2025-12-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772119199/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Leonardo Breder Passalacqua, some rights reserved (CC BY-NC)",
+   "obs": 419024362,
+   "place": "Mâncio Lima - AC, Brasil",
+   "date": "2026-11-23"
   }
  ],
  "wiki": {
   "title": "Slaty-masked tinamou",
   "url": "https://en.wikipedia.org/wiki/Slaty-masked_tinamou",
-  "revision": 1383882033,
+  "revision": 1388701106,
   "sections": [
    {
     "h": null,
@@ -97,8 +105,7 @@
      "The known range of the slaty-masked tinamou lies within a federally protected national park. However, the area has been identified as facing potential future threats, including proposed changes in land use designation and plans for infrastructure development and mining activities. The restricted distribution and small estimated population suggest potential vulnerability to habitat disturbance."
     ]
    }
-  ],
-  "found_by": "Crypturellus resonans"
+  ]
  },
  "curated": [
   {
@@ -129,48 +136,5 @@
    "photo": 604324608,
    "pos": 3
   }
- ],
- "commons": [
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Tinamus_resonans_Slaty-masked_Tinamou_1.jpg/960px-Tinamus_resonans_Slaty-masked_Tinamou_1.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Tinamus_resonans_Slaty-masked_Tinamou_1.jpg",
-   "license": "CC BY-SA 4.0",
-   "artist": "Luis Moraes",
-   "title": "Tinamus resonans Slaty-masked Tinamou 1.jpg"
-  },
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Crypturellus_resonans_-_Luis_Morais_-_604324608.jpeg/960px-Crypturellus_resonans_-_Luis_Morais_-_604324608.jpeg",
-   "page": "https://commons.wikimedia.org/wiki/File:Crypturellus_resonans_-_Luis_Morais_-_604324608.jpeg",
-   "license": "CC BY-SA 4.0",
-   "artist": "Luis Morais",
-   "title": "Crypturellus resonans - Luis Morais - 604324608.jpeg"
-  },
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Crypturellus_resonans_-_Luis_Morais_-_604324609.jpeg/960px-Crypturellus_resonans_-_Luis_Morais_-_604324609.jpeg",
-   "page": "https://commons.wikimedia.org/wiki/File:Crypturellus_resonans_-_Luis_Morais_-_604324609.jpeg",
-   "license": "CC BY-SA 4.0",
-   "artist": "Luis Morais",
-   "title": "Crypturellus resonans - Luis Morais - 604324609.jpeg"
-  },
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Crypturellus_resonans_-_Luis_Morais_-_604324611.jpeg/960px-Crypturellus_resonans_-_Luis_Morais_-_604324611.jpeg",
-   "page": "https://commons.wikimedia.org/wiki/File:Crypturellus_resonans_-_Luis_Morais_-_604324611.jpeg",
-   "license": "CC BY-SA 4.0",
-   "artist": "Luis Morais",
-   "title": "Crypturellus resonans - Luis Morais - 604324611.jpeg"
-  },
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Crypturellus_resonans_-_Luis_Morais_-_604324626.jpeg/960px-Crypturellus_resonans_-_Luis_Morais_-_604324626.jpeg",
-   "page": "https://commons.wikimedia.org/wiki/File:Crypturellus_resonans_-_Luis_Morais_-_604324626.jpeg",
-   "license": "CC BY-SA 4.0",
-   "artist": "Luis Morais",
-   "title": "Crypturellus resonans - Luis Morais - 604324626.jpeg"
-  }
- ],
- "commons_checked": "2026-12-14"
+ ]
 }

@@ -1,14 +1,22 @@
 {
  "sci": "Phrynosoma sherbrookei",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 537418,
   "name": "Phrynosoma sherbrookei",
-  "observations": 13,
+  "observations": 14,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Guerreran_horned_lizard",
   "common": "Guerreran horned lizard"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/770935783/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Adán Bautista-del Moral, some rights reserved (CC BY-NC)",
+   "obs": 418439315,
+   "place": "Chilapa de Álvarez, Gro., México",
+   "date": "2016-09-06"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/545243958/{size}.jpg",
    "license": "cc-by-nc",
@@ -48,7 +56,5 @@
    "photo": 44565105,
    "pos": 3
   }
- ],
- "commons": [],
- "commons_checked": "2026-11-16"
+ ]
 }

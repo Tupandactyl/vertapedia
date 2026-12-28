@@ -1,22 +1,14 @@
 {
  "sci": "Psammobates geometricus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 40057,
   "name": "Psammobates geometricus",
-  "observations": 78,
+  "observations": 82,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Geometric_tortoise",
   "common": "Geometric Tortoise"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/295241095/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Patrick Wiltshire, some rights reserved (CC BY-NC)",
-   "obs": 170239441,
-   "place": "Cape Winelands, ZA-WC, ZA",
-   "date": "2023-06-22"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/167005542/{size}.jpeg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 100091180,
    "place": "Western Cape, ZA",
    "date": "2020-12-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/295241095/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Patrick Wiltshire, some rights reserved (CC BY-NC)",
+   "obs": 170239441,
+   "place": "Cape Winelands, ZA-WC, ZA",
+   "date": "2023-06-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/377092596/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Geometric tortoise",
   "url": "https://en.wikipedia.org/wiki/Geometric_tortoise",
-  "revision": 1321346559,
+  "revision": 1387340097,
   "sections": [
    {
     "h": null,

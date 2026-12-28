@@ -1,10 +1,10 @@
 {
  "sci": "Mniotilta varia",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 10286,
   "name": "Mniotilta varia",
-  "observations": 52534,
+  "observations": 53910,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Black-and-white_warbler",
   "common": "Black-and-white Warbler"
  },
@@ -16,6 +16,14 @@
    "obs": 278088310,
    "place": "Brunswick, ME, USA",
    "date": "2025-05-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/190709984/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 112887571,
+   "place": "Carondelet Park, 3900 Holly Hills Blvd, St. Louis, MO 63116, USA",
+   "date": "2022-04-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3860910/{size}.jpg",
@@ -34,20 +42,20 @@
    "date": "2024-05-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/190709984/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 112887571,
-   "place": "Carondelet Park, 3900 Holly Hills Blvd, St. Louis, MO 63116, USA",
-   "date": "2022-04-24"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/73905175/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) ggittis, some rights reserved (CC BY-NC)",
    "obs": 46596380,
    "place": "John Heinz National Wildlife Refuge",
    "date": "2020-05-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/71502776/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Holly Merker, some rights reserved (CC BY-NC)",
+   "obs": 45100327,
+   "place": "Chester County, PA, USA",
+   "date": "2020-05-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3693452/{size}.jpg",
@@ -58,26 +66,18 @@
    "date": "2016-05-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/193693403/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/124284962/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Brennan Moore, some rights reserved (CC BY-NC)",
-   "obs": 114723276,
-   "place": "Prospect Park (incl. Brooklyn Botanic Garden), Kings, New York, United States",
-   "date": "2022-05-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7646488/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Heather Pickard, some rights reserved (CC BY-NC)",
-   "obs": 6110454,
-   "place": "Ottawa River Pathway, Ottawa, ON K2B 5X1, Canada",
-   "date": "2017-05-03"
+   "attribution": "(c) yellar09, some rights reserved (CC BY-NC)",
+   "obs": 75962667,
+   "place": "8601 Lindbergh Blvd., Philadelphia, PA 19153, USA",
+   "date": "2021-04-30"
   }
  ],
  "wiki": {
   "title": "Black-and-white warbler",
   "url": "https://en.wikipedia.org/wiki/Black-and-white_warbler",
-  "revision": 1378554967,
+  "revision": 1386471554,
   "sections": [
    {
     "h": null,
@@ -162,35 +162,35 @@
    "license": "cc-by-nc",
    "attribution": "(c) Brian Garrett, some rights reserved (CC BY-NC), uploaded by Brian Garrett",
    "photo": 217712800,
-   "pos": 1
+   "pos": 2
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/440387810/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) \nlwolfartist, some rights reserved (CC BY)",
    "photo": 440387810,
-   "pos": 2
+   "pos": 3
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/379513663/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Nathaniel Sharp, some rights reserved (CC BY-NC), uploaded by Nathaniel Sharp",
    "photo": 379513663,
-   "pos": 3
+   "pos": 4
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/176790393/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Noah Brinkman, some rights reserved (CC BY-NC), uploaded by Noah Brinkman",
    "photo": 176790393,
-   "pos": 5
+   "pos": 6
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/440389753/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) \nlwolfartist, some rights reserved (CC BY)",
    "photo": 440389753,
-   "pos": 6
+   "pos": 7
   }
  ]
 }

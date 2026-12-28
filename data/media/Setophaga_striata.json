@@ -1,10 +1,10 @@
 {
  "sci": "Setophaga striata",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 145240,
   "name": "Setophaga striata",
-  "observations": 15104,
+  "observations": 15861,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Blackpoll_warbler",
   "common": "Blackpoll Warbler"
  },
@@ -16,6 +16,14 @@
    "obs": 95742018,
    "place": "Chicago",
    "date": "2021-09-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/196401534/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 116355263,
+   "place": "Tower Grove Park, St. Louis, MO, USA",
+   "date": "2022-05-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629410286/{size}.jpg",
@@ -34,20 +42,20 @@
    "date": "2024-05-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/196401534/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 116355263,
-   "place": "Tower Grove Park, St. Louis, MO, USA",
-   "date": "2022-05-08"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/727006931/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Xavier Quantz, some rights reserved (CC BY-NC)",
    "obs": 396424536,
    "place": "Beaver County, AB T0B 4J3, Canada",
    "date": "2026-09-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/737398975/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) mouse_h, some rights reserved (CC BY-NC)",
+   "obs": 401739825,
+   "place": "Loop Rd, Waltham, MA, US",
+   "date": "2026-09-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/161128312/{size}.jpeg",
@@ -64,20 +72,12 @@
    "obs": 207990712,
    "place": "63715 Chacalilla, Nay., México",
    "date": "2021-05-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/132748115/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Syd Cannings, some rights reserved (CC BY)",
-   "obs": 80966849,
-   "place": "Whitehorse, YT, Canada",
-   "date": "2021-05-29"
   }
  ],
  "wiki": {
   "title": "Blackpoll warbler",
   "url": "https://en.wikipedia.org/wiki/Blackpoll_warbler",
-  "revision": 1359478396,
+  "revision": 1380656316,
   "sections": [
    {
     "h": null,
@@ -90,7 +90,7 @@
     "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "The blackpoll warbler was formally described in 1772 by the German naturalist Johann Reinhold Forster based on specimens collected near the Severn River on the west coast of Hudson Bay in Ontario, Canada. Forster placed the species in the genus Muscicapa and coined the binomial name Muscicapa striata. The specific epithet is Latin meaning \"striated\". The blackpoll warbler is now placed in the genus Setophaga that was introduced by the English naturalist William Swainson in 1827. The genus name Setophaga combines the Ancient Greek σης/sēs, σητος/sētos meaning \"moth\" with -φαγος/-phagos meaning \"-eating\". The species is monotypic: no subspecies are recognised."
+     "The blackpoll warbler was formally described in 1772 by the German naturalist Johann Reinhold Forster based on specimens collected near the Severn River on the west coast of Hudson Bay in Ontario, Canada. Forster placed the species in the genus Muscicapa and coined the binomial name Muscicapa striata. The specific epithet is Latin meaning \"striated\". The blackpoll warbler is now placed in the genus Setophaga that was introduced by the English naturalist William Swainson in 1827. The genus name Setophaga combines the Ancient Greek σης/sēs, σητος/sētos meaning \"moth\" with -φαγος/-phagos meaning \"-eating\". The species is monotypic: no subspecies are recognized."
     ]
    },
    {
@@ -98,8 +98,7 @@
     "level": 2,
     "paras": [
      "The blackpoll warbler is a fairly small bird which attains the weight of a ballpoint pen. However, it is one of the larger of the diverse genus Setophaga (formerly Dendroica). In the species, body length can vary from 12.5 to 15 cm (4.9 to 5.9 in) and wingspan can range from 20 to 25 cm (7.9 to 9.8 in). Body mass can vary from 9.7 to 21 g (0.34 to 0.74 oz), with an average bird anywhere between 12 and 15 g (0.42 and 0.53 oz). Among standard measurements, the wing chord is 6.6 to 8 cm (2.6 to 3.1 in), the tail is 4.5 to 5.4 cm (1.8 to 2.1 in), the bill is 0.8 to 1.2 cm (0.31 to 0.47 in) and the tarsus is 1.8 to 2 cm (0.71 to 0.79 in). The summer male blackpoll warblers have dark-streaked brown backs, white faces, and black crowns. Their underparts are white with black streaks, and they display two white wing bars. The adult females essentially resemble washed-out versions of the summer males, and in particular, the females lack the strong head patterns, and their crowns and faces are shades of gray. Another outstanding physical characteristic of the species is the bright orangish-pink legs.",
-     "Non-breeding birds of this species have greenish heads, dark-streaked greenish upperparts, and yellowish breasts, with the yellow extending to the belly in young birds. Their wing bars are always present.",
-     "The plumage of the blackpoll warbler is substantionally similar in appareance to the bay-breasted warbler during fall migration, resulting in the two birds sometimes being collectively called \"baypoll warblers\"."
+     "Non-breeding birds of this species have greenish heads, dark-streaked greenish upperparts, and yellowish breasts, with the yellow extending to the belly in young birds. Their wing bars are always present. The plumage of the blackpoll warbler is substantionally similar in appearance to the bay-breasted warbler during fall migration, resulting in the two birds sometimes being collectively called \"baypoll warblers\"."
     ]
    },
    {

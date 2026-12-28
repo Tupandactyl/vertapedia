@@ -1,22 +1,14 @@
 {
  "sci": "Mesoclemmys tuberculata",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 146286,
   "name": "Mesoclemmys tuberculata",
-  "observations": 181,
+  "observations": 194,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Mesoclemmys_tuberculata",
   "common": "Tuberculate Toad-headed Turtle"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/615997351/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Bruno Carvalho, some rights reserved (CC BY-NC)",
-   "obs": 338698160,
-   "place": "Damião, PB, BR",
-   "date": "2026-02-12"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/11881009/{size}.jpeg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 8842337,
    "place": "Poty, Paulista - PE, Brazil",
    "date": "2016-06-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/534082102/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Lucas Botelho, some rights reserved (CC BY-NC)",
+   "obs": 296602199,
+   "place": "Casa Nova, BA, 47300-000, Brasil",
+   "date": "2025-05-31"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61724557/{size}.jpg",
@@ -58,32 +58,73 @@
    "date": "2020-02-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/534082102/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Lucas Botelho, some rights reserved (CC BY-NC)",
-   "obs": 296602199,
-   "place": "Casa Nova, BA, 47300-000, Brasil",
-   "date": "2025-05-31"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/293267518/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Thomaz de Carvalho Callado, some rights reserved (CC BY)",
+   "obs": 169172568,
+   "place": "Currais Novos - RN, Brasil",
+   "date": "2023-06-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/9736528/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Fabiano, some rights reserved (CC BY-NC)",
-   "obs": 7478923,
-   "place": "Brazil",
-   "date": "2017-08-08"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/218780357/{size}.jpeg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) José Vinícius de Medeiros, some rights reserved (CC BY-NC-SA)",
+   "obs": 128783991,
+   "place": "Santa Cecilia, Patos - PB, Brasil",
+   "date": "2022-07-30"
   }
  ],
  "wiki": {
   "title": "Mesoclemmys tuberculata",
   "url": "https://en.wikipedia.org/wiki/Mesoclemmys_tuberculata",
-  "revision": 1244761368,
+  "revision": 1387327329,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "Mesoclemmys tuberculata is a species of turtle. It is found in northeastern Brazil."
+     "The tuberculate toad-headed turtle, Mesoclemmys tuberculata is a species of freshwater turtle. It is found in northeastern Brazil. The species was first described by the German-born Brazilian zoologist Hermann Luederwaldt in 1926 as Rhinemys tuberculata."
+    ]
+   },
+   {
+    "h": "Morphology",
+    "level": 2,
+    "paras": [
+     "The carapace ranges from light brown to black. The plastron is yellow-orange. The head and neck have a dark grey dorsal surface and a lighter yellow to gray ventral surface. The neck is protected by cone-shaped tubercules, from which the species derives its common name.",
+     "Female tuberculate toad-headed turtles are larger and heavier than males. Male turtles have a mean carapace length of around 18 cm while females average around 21 cm. The largest known specimen, a female in captivity, had a carapace length of 23.5 cm. Male turtles have longer and thicker tails than females."
+    ]
+   },
+   {
+    "h": "Distribution",
+    "level": 2,
+    "paras": [
+     "The tuberculate toad-headed turtle inhabits semi-arid and coastal ecosystems in northeastern Brazil. It lives in rivers, ponds, lakes, temporary streams and manmade ponds and reservoirs. The turtles show a preference for slow-moving bodies of water. They migrate between bodies of water, likely in response to resource availability."
+    ]
+   },
+   {
+    "h": "Ecology",
+    "level": 2,
+    "paras": [
+     "A survery of tuberculate toad-headed turtles in northeastern Brazil found that the species feeds mainly on Odonata (dragonfly and damselfly) nymphs. The turtles also fed on other aquatic insects. The remains of terrestrial insects, fish, shrimp, mollusks, and snakes (genus Epictia) have also been found among the stomach contents of studied individuals.",
+     "The turberculate toad-headed turtle is parasitized by helminths which the turtle likely acquires through the ingestion of the parasites primary host insects. The nematode Spiroxys figueiredoi has been shown to cause erosive ulceration of the turtle's gastric mucosa. The turtle is also parasitized by the nematodes Serpinema monospiculatus and Physaloptera retusa. One study noted a positive correlation between carapace length and helminth abundance, with larger individuals hosting more parasites than smaller individuals.",
+     "The argentine black and white tegu (Salvator merianae) has been observed preying on tuberculate toad-headed turtle nests."
+    ]
+   },
+   {
+    "h": "Reproduction",
+    "level": 2,
+    "paras": [
+     "Females are thought to reach reproductive maturity at around 12 − 13 cm in length. Females have been found to simultaneously carry eggs and developed vitellogenic follicles, suggesting that they lay more than one clutch of eggs in a single breeding season. The eggs are slightly ellipsoid in shape.",
+     "The carapaces of the hatchlings are dark brown with an orange border and black and gray spots. The carapace is more oval in shape than that of the adult turtle."
+    ]
+   },
+   {
+    "h": "Conservation status",
+    "level": 2,
+    "paras": [
+     "The tuberculate toad-headed turtle is threatened by habitat loss due to deforestation for agricultural purposes. The presence of invasive species such as Trachemys dorbigni, the T. scripta scripta, and T. scripta elegans may compete with the turberculate toad-headed turtle for resources. The presence of invasive turtle species also presents a disease risk to native turtle populations.",
+     "M. tuberculata is also consumed by local populations, used in traditional medicines, and occasionally sold for use in the pet trade.",
+     "The species has been successfully bred in captivity."
     ]
    }
   ]

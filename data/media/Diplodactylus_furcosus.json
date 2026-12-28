@@ -1,10 +1,10 @@
 {
  "sci": "Diplodactylus furcosus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 99345,
   "name": "Diplodactylus furcosus",
-  "observations": 158,
+  "observations": 166,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Diplodactylus_furcosus",
   "common": "Ranges Stone Gecko"
  },
@@ -26,28 +26,20 @@
    "date": "2020-10-16"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/590853156/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Third Silence, some rights reserved (CC BY-SA)",
+   "obs": 326256047,
+   "place": "Mid Murray, AU-SA, AU",
+   "date": "2025-11-06"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/488191158/{size}.jpg",
    "license": "cc0",
    "attribution": "no rights reserved",
    "obs": 271402664,
    "place": "Barmera SA 5345, Australia",
    "date": "2025-04-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/534762315/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Reaper von starlight, some rights reserved (CC BY-NC)",
-   "obs": 296948524,
-   "place": "Whyalla DC SA 5600, Australia",
-   "date": "2021-07-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363056358/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) aaron, some rights reserved (CC BY-NC)",
-   "obs": 205333064,
-   "place": "Middleback Range SA 5611, Australia",
-   "date": "2024-04-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237103006/{size}.jpg",
@@ -58,6 +50,14 @@
    "date": "2022-10-14"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/100509551/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 62702546,
+   "place": "Yattalunga SA 5114, Australia",
+   "date": "2020-10-14"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54458875/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Ted Johansen, some rights reserved (CC BY-NC)",
@@ -66,12 +66,12 @@
    "date": "2018-11-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/100509551/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 62702546,
-   "place": "Yattalunga SA 5114, Australia",
-   "date": "2020-10-14"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363056358/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) aaron, some rights reserved (CC BY-NC)",
+   "obs": 205333064,
+   "place": "Middleback Range SA 5611, Australia",
+   "date": "2024-04-02"
   }
  ],
  "wiki": {

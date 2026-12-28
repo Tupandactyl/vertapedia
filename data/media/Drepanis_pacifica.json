@@ -1,6 +1,6 @@
 {
  "sci": "Drepanis pacifica",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 10581,
   "name": "Drepanis pacifica",
@@ -50,7 +50,29 @@
    }
   ]
  },
- "curated": [],
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345272890/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jeff Steele, some rights reserved (CC BY-NC), uploaded by Jeff Steele",
+   "photo": 345272890,
+   "pos": 2
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345273425/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jeff Steele, some rights reserved (CC BY-NC), uploaded by Jeff Steele",
+   "photo": 345273425,
+   "pos": 3
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345272783/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jeff Steele, some rights reserved (CC BY-NC), uploaded by Jeff Steele",
+   "photo": 345272783,
+   "pos": 4
+  }
+ ],
  "commons": [
   {
    "src": "commons",

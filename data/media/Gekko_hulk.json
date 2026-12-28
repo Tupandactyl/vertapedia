@@ -1,14 +1,22 @@
 {
  "sci": "Gekko hulk",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 1367348,
   "name": "Gekko hulk",
-  "observations": 72,
+  "observations": 81,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Gekko_hulk",
   "common": "Southern Green-eyed Gecko"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769337304/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) James Donnelly, some rights reserved (CC BY-NC)",
+   "obs": 417637816,
+   "place": "Kuala Rompin, Pahang, MY",
+   "date": "2026-11-07"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/378274257/{size}.jpeg",
    "license": "cc-by-nc",
@@ -16,14 +24,6 @@
    "obs": 214032755,
    "place": "Sungai Tong, Terengganu, Malaysia",
    "date": "2022-04-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474294180/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Craig Robson, some rights reserved (CC BY-NC)",
-   "obs": 263961734,
-   "place": "Taman Negara National Park, 27000 Kuala Tahan, Pahang, Malaysia",
-   "date": "2004-08-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/702792560/{size}.jpg",
@@ -34,12 +34,12 @@
    "date": "2020-08-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/239094741/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474294180/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) natureescapejohor, some rights reserved (CC BY-NC)",
-   "obs": 139753995,
-   "place": "Endau-Rompin (Johor) National Park, Kahang, Johor, MY",
-   "date": "2022-10-23"
+   "attribution": "(c) Craig Robson, some rights reserved (CC BY-NC)",
+   "obs": 263961734,
+   "place": "Taman Negara National Park, 27000 Kuala Tahan, Pahang, Malaysia",
+   "date": "2004-08-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/306444733/{size}.jpg",
@@ -48,6 +48,14 @@
    "obs": 176275333,
    "place": "Taman Negara Johor Endau-Rompin, Kahang, Johore, MY",
    "date": "2023-07-31"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/239094741/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) natureescapejohor, some rights reserved (CC BY-NC)",
+   "obs": 139753995,
+   "place": "Endau-Rompin (Johor) National Park, Kahang, Johor, MY",
+   "date": "2022-10-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/743336161/{size}.jpg",

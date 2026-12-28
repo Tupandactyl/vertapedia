@@ -1,14 +1,22 @@
 {
  "sci": "Asaccus arnoldi",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 734591,
   "name": "Asaccus arnoldi",
-  "observations": 7,
+  "observations": 9,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Asaccus_arnoldi",
   "common": "Hajar Mountains Leaf-toed Gecko"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/773289445/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Eliot Fournial, some rights reserved (CC BY-NC)",
+   "obs": 419584472,
+   "place": "Mascate, Oman",
+   "date": "2026-11-04"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/233949287/{size}.jpg",
    "license": "cc-by-nc",
@@ -53,27 +61,34 @@
  "wiki": {
   "title": "Asaccus arnoldi",
   "url": "https://en.wikipedia.org/wiki/Asaccus_arnoldi",
-  "revision": 1375355795,
+  "revision": 1389157598,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "Asaccus arnoldi is a species of lizard in the family Phyllodactylidae. It, along with all other species in the genus Asaccus, is endemic to the Hajar Mountains of northern Oman."
+     "Asaccus arnoldi, also known as Arnold's leaf-toed gecko, is a species of lizard in the family Phyllodactylidae. It, along with all other species in the genus Asaccus, is endemic to the Hajar Mountains of northern Oman."
     ]
    },
    {
     "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "Asaccas arnoldi was first formally named in 2017. The specific name, arnoldi, is in honor of British herpetologist Edwin Nicholas \"Nick\" Arnold."
+     "Asaccas arnoldi was first formally named in 2017. The specific name, arnoldi, is in honor of British herpetologist Edwin Nicholas \"Nick\" Arnold. The species was formerly thought to be a population of Asaccus gallagheri from the Eastern Hajar Mountains of Oman before being recognized as a distinct species. These two species are each other's closest taxonomic relatives. This species has the English common name Arnold's leaf-toed gecko."
     ]
    },
    {
     "h": "Description",
     "level": 2,
     "paras": [
-     "Asaccus arnoldi is the smallest species in the genus Asaccus. The maximum recorded snout-to-vent length (SVL) of A. arnoldi is only 33.6 mm (1.32 in). It is most closely related to Asaccus gallagheri."
+     "Asaccus arnoldi is the smallest species in the genus Asaccus. The maximum recorded snout–vent length (SVL) of A. arnoldi is only 33.6 mm (1.32 in)."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "An Arabian endemic, Arnold's leaf-toed gecko is only found in the eastern Hajar Mountains of northern Oman. Its range stretches from the Wadi Sareen Nature Reserve to the Jebel Qahwan massif. It occurs at elevations of up to 1,683 m (5,520 ft) above sea level. It inhabits rocky areas and is often seen on boulders, in crevices, or on cliffs. It does not co-occur alongside the closely related Gallagher's leaf-toed gecko, with the two species's ranges being split by the Semail Valley. Arnold's leaf-toed gecko is nocturnal."
     ]
    }
   ]

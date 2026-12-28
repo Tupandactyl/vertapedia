@@ -1,10 +1,10 @@
 {
  "sci": "Kinosternon hirtipes",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 39734,
   "name": "Kinosternon hirtipes",
-  "observations": 497,
+  "observations": 514,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Rough-footed_mud_turtle",
   "common": "Chihuahuan Mud Turtle"
  },
@@ -50,6 +50,14 @@
    "date": "2023-05-07"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109780836/{size}.jpeg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Rocío Miranda Briones, some rights reserved (CC BY-SA)",
+   "obs": 67878470,
+   "place": "Durango, MX",
+   "date": "2021-01-10"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13107216/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) world_lineage, some rights reserved (CC BY-NC)",
@@ -64,20 +72,12 @@
    "obs": 169226417,
    "place": "Texas, US",
    "date": "2023-06-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/51444160/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) texasturtles, some rights reserved (CC BY-NC)",
-   "obs": 32785449,
-   "place": "Texas, US",
-   "date": "2015-07-18"
   }
  ],
  "wiki": {
   "title": "Rough-footed mud turtle",
   "url": "https://en.wikipedia.org/wiki/Rough-footed_mud_turtle",
-  "revision": 1363540665,
+  "revision": 1385833758,
   "sections": [
    {
     "h": null,

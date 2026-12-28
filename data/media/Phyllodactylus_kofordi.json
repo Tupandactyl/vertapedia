@@ -1,10 +1,10 @@
 {
  "sci": "Phyllodactylus kofordi",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 33981,
   "name": "Phyllodactylus kofordi",
-  "observations": 11,
+  "observations": 12,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Phyllodactylus_kofordi",
   "common": "Coastal Leaf-toed Gecko"
  },
@@ -16,6 +16,14 @@
    "obs": 101858148,
    "place": "Chiclayo, PE-LB, PE",
    "date": "2021-11-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/611055831/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) raul_ortiz_rios, some rights reserved (CC BY-NC)",
+   "obs": 336278660,
+   "place": "Olmos, Lambayeque Province, Peru",
+   "date": "2024-08-05"
   }
  ],
  "wiki": {
@@ -104,16 +112,5 @@
    "photo": 106177811,
    "pos": 2
   }
- ],
- "commons": [
-  {
-   "src": "commons",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Kofordi.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Kofordi.jpg",
-   "license": "CC BY-SA 2.5",
-   "artist": "Alessandro Catenazzi",
-   "title": "Kofordi.jpg"
-  }
- ],
- "commons_checked": "2026-11-16"
+ ]
 }

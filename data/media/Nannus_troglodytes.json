@@ -1,14 +1,22 @@
 {
  "sci": "Nannus troglodytes",
- "fetched": "2026-10-25",
+ "fetched": "2026-12-27",
  "inat": {
-  "id": 145363,
-  "name": "Troglodytes troglodytes",
-  "observations": 61428,
-  "wikipedia_url": "http://en.wikipedia.org/wiki/Eurasian_wren",
+  "id": 1720028,
+  "name": "Nannus troglodytes",
+  "observations": 63482,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Eurasian_wren",
   "common": "Eurasian Wren"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/773894956/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Francis Birlenbach, some rights reserved (CC BY-NC)",
+   "obs": 419884247,
+   "place": "Walferdingen, Luxemburg",
+   "date": "2026-12-12"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345867985/{size}.jpg",
    "license": "cc-by-nc",
@@ -16,6 +24,14 @@
    "obs": 196449149,
    "place": "г. Первоуральск, Свердловская обл., Россия",
    "date": "2023-06-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617005292/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Martin M, some rights reserved (CC BY)",
+   "obs": 339204284,
+   "place": "2020 Hollabrunn, Österreich",
+   "date": "2026-02-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/129432482/{size}.jpg",
@@ -50,42 +66,25 @@
    "date": "2021-01-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/623604819/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/439719060/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Mike King, some rights reserved (CC BY-NC)",
-   "obs": 342443291,
-   "place": "Gloucestershire, UK",
-   "date": "2026-03-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/244908144/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Denys Davydov, some rights reserved (CC BY-NC)",
-   "obs": 142811832,
-   "place": "Солом'янський район, Київ, Україна, 02000",
-   "date": "2022-11-22"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463546609/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Муртаза Снегирёв, some rights reserved (CC BY-NC)",
-   "obs": 258373114,
-   "place": "Архангельский р-н, Респ. Башкортостан, Россия",
-   "date": "2025-01-13"
+   "attribution": "(c) Vladimir Bryukhov, some rights reserved (CC BY-NC)",
+   "obs": 246323651,
+   "place": "Слободской р-н, Кировская обл., Россия",
+   "date": "2024-09-23"
   }
  ],
  "wiki": {
   "title": "Eurasian wren",
   "url": "https://en.wikipedia.org/wiki/Eurasian_wren",
-  "revision": 1381462064,
+  "revision": 1386476741,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
      "The Eurasian wren (Nannus troglodytes) is a very small insectivorous bird and the only member of the wren family found in the Old World, specifically in Eurasia and Africa (Maghreb). In Anglophone Europe, it is commonly known simply as the wren. It has a very short tail which is often held erect, a short neck and a relatively long thin bill. It is russet brown above, paler buff-brown below, overall finely barred darker, and has a cream buff supercilium. The sexes are alike.",
-     "The Eurasian wren occurs in Europe and across the Palearctic, including a belt of Asia from northern Iran and Afghanistan across to Japan. It is migratory in the northern (particularly northeastern), parts of its range, and sedentary in the west and south of its range. It is also highly polygynous, an unusual mating system for passerines. The species was formerly lumped together with winter wren (Nannus hiemalis) of eastern North America and Pacific wren (Nannus pacificus) of western North America under the merged name of northern wren. Furthermore, although these three species were previously classified in the genus Troglodytes, they have been moved to the genus Nannus due to the paraphyly of the genus.",
-     "The scientific name is taken from the Greek word \"troglodytes\" (from τρώγλη troglē \"hole\", and δῠ́ειν dyein, \"creep\"), meaning \"hole-dweller\", and refers to its habit of disappearing into cavities or crevices whilst hunting arthropods or to roost."
+     "The Eurasian wren occurs in Europe and across the Palearctic, including a belt of Asia from northern Iran and Afghanistan across to Japan. It is migratory in the northern (particularly northeastern), parts of its range, and sedentary in the west and south of its range. It is also highly polygynous, an unusual mating system for passerines. The species was formerly lumped together with winter wren (Nannus hiemalis) of eastern North America and Pacific wren (Nannus pacificus) of western North America under the merged name of northern wren. Furthermore, although these three species were previously classified in the genus Troglodytes, they have since been moved to the genus Nannus due to the paraphyly of the genus."
     ]
    },
    {
@@ -94,7 +93,7 @@
     "paras": [
      "The Eurasian wren was described by the Swedish naturalist Carl Linnaeus in 1758 in the tenth edition of his Systema Naturae under the binomial name Motacilla troglodytes. The specific epithet is from the Ancient Greek trōglodutēs meaning \"cave-dweller\". In 1555 the German naturalist Conrad Gessner had used the Latin name Passer troglodyte for the Eurasian wren in his Historiae animalium.",
      "The Eurasian wren was formerly considered conspecific with two North American species, the winter wren (Nannus hiemalis) and the Pacific wren (Nannus pacificus).",
-     "For a while after that, three species were all classified within the genus Troglodytes; however, as the genus was found to be paraphyletic, it had long been proposed that they be reclassified into the genus Nannus that was described by the Swedish naturalist Gustaf Johan Billberg in 1828 with the Eurasian wren as the type species.. The genus was recognized by the American Ornithological Society and AviList in 2026.",
+     "For a while after that, the three species were classified within the genus Troglodytes; however, as the genus was found to be paraphyletic, it had long been proposed that they be reclassified into the genus Nannus that was described by the Swedish naturalist Gustaf Johan Billberg in 1828 with the Eurasian wren as the type species.. The genus name Nannus is derived from the Ancient Greek word ναννος (nannos), meaning \"dwarf\". Nannus was recognized as a valid genus by the American Ornithological Society and AviList in 2026.",
      "It was estimated that Nannus pacificus and Nannus troglodytes last shared a common ancestor approximately 4.3 million years ago, long before the glacial cycles of the Pleistocene, thought to have promoted speciation in many avian lineages inhabiting the boreal forest of North America."
     ]
    },
@@ -215,25 +214,25 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/447128005/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Samuel Beyertt, some rights reserved (CC BY-NC), uploaded by Samuel Beyertt",
-   "photo": 447128005,
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/123587461/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) William Stephens, some rights reserved (CC BY), uploaded by William Stephens",
+   "photo": 123587461,
    "pos": 0
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/113892319/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Imran Shah, some rights reserved (CC BY-SA)",
+   "photo": 113892319,
+   "pos": 1
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/113892317/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) caroline legg, some rights reserved (CC BY)",
    "photo": 113892317,
-   "pos": 1
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/123587461/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) William Stephens, some rights reserved (CC BY), uploaded by William Stephens",
-   "photo": 123587461,
-   "pos": 2
+   "pos": 3
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/113892318/{size}.jpg",
@@ -247,14 +246,14 @@
    "license": "cc-by-nc",
    "attribution": "(c) Vyacheslav Luzanov, some rights reserved (CC BY-NC), uploaded by Vyacheslav Luzanov",
    "photo": 60193298,
-   "pos": 6
+   "pos": 7
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/113892319/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Imran Shah, some rights reserved (CC BY-SA)",
-   "photo": 113892319,
-   "pos": 7
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/447128005/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Samuel Beyertt, some rights reserved (CC BY-NC), uploaded by Samuel Beyertt",
+   "photo": 447128005,
+   "pos": 8
   }
  ]
 }

@@ -1,10 +1,10 @@
 {
  "sci": "Ptenopus garrulus",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 33891,
   "name": "Ptenopus garrulus",
-  "observations": 198,
+  "observations": 179,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Ptenopus_garrulus",
   "common": "Common Barking Gecko"
  },
@@ -26,6 +26,14 @@
    "date": "2018-12-09"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/691246334/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) sailebumbum, some rights reserved (CC BY-NC)",
+   "obs": 377976225,
+   "place": "Hardap Region, Namibia",
+   "date": "2022-09-11"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58870849/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) bryanmaritz, some rights reserved (CC BY-NC)",
@@ -42,22 +50,6 @@
    "date": "2025-03-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/463545050/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) leekelai, some rights reserved (CC BY-NC)",
-   "obs": 258372774,
-   "place": "纳米比亚哈达普",
-   "date": "2024-06-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/459951505/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Murray Lewis, some rights reserved (CC BY-NC)",
-   "obs": 256522098,
-   "place": "Hardap Region, Namibia",
-   "date": "2024-12-28"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/471536981/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Natanael S. Ndilenga, some rights reserved (CC BY-NC)",
@@ -72,6 +64,14 @@
    "obs": 80084285,
    "place": "Gobabeb, Namib-Naukluft Park, Namibia, Gobabeb, Namibia",
    "date": "2021-05-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15800242/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Ryan van Huyssteen, some rights reserved (CC BY)",
+   "obs": 11160769,
+   "place": "Barking Gecko",
+   "date": "2015-10-15"
   }
  ],
  "wiki": {

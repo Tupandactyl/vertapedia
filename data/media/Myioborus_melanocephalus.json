@@ -1,12 +1,12 @@
 {
  "sci": "Myioborus melanocephalus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 9447,
   "name": "Myioborus melanocephalus",
-  "observations": 1003,
+  "observations": 1073,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Spectacled_whitestart",
-  "common": "Spectacled Redstart"
+  "common": "Spectacled Whitestart"
  },
  "photos": [
   {
@@ -50,20 +50,20 @@
    "date": "2019-02-16"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/765163969/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Jonathan Juan Chancasana Villacorta, some rights reserved (CC BY)",
+   "obs": 415532602,
+   "place": "Huancayo, Perú",
+   "date": "2026-10-28"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/730345115/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) David F. Belmonte, some rights reserved (CC BY)",
    "obs": 398153911,
    "place": "Trocha Quimllo, Tayacaja, Perú",
    "date": "2026-09-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/343284345/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) kcarrol2, some rights reserved (CC BY-NC)",
-   "obs": 195173237,
-   "place": "Quijos, Ecuador",
-   "date": "2023-03-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/65650399/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Spectacled whitestart",
   "url": "https://en.wikipedia.org/wiki/Spectacled_whitestart",
-  "revision": 1378651684,
+  "revision": 1380737461,
   "sections": [
    {
     "h": null,

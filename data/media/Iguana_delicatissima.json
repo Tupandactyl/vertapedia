@@ -1,10 +1,10 @@
 {
  "sci": "Iguana delicatissima",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 35345,
   "name": "Iguana delicatissima",
-  "observations": 1156,
+  "observations": 1210,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Lesser_Antillean_iguana",
   "common": "Lesser Antillean Iguana"
  },
@@ -42,6 +42,14 @@
    "date": "2019-06-03"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/88641752/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Virgile Noble, some rights reserved (CC BY-NC)",
+   "obs": 55657621,
+   "place": null,
+   "date": "2020-08-06"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/240080148/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Jérémy Delolme, some rights reserved (CC BY-NC)",
@@ -58,14 +66,6 @@
    "date": "2025-06-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/88641752/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Virgile Noble, some rights reserved (CC BY-NC)",
-   "obs": 55657621,
-   "place": null,
-   "date": "2020-08-06"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585415260/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Matteo Bellucci, some rights reserved (CC BY)",
@@ -77,13 +77,13 @@
  "wiki": {
   "title": "Lesser Antillean iguana",
   "url": "https://en.wikipedia.org/wiki/Lesser_Antillean_iguana",
-  "revision": 1374745263,
+  "revision": 1388796422,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The Lesser Antillean iguana (Iguana delicatissima) is a large arboreal lizard endemic to the Lesser Antilles. It is one of two species of lizard of the genus Iguana and is in severe decline due to habitat destruction, introduced feral predators, hunting, and hybridization with its introduced sister species, the green iguana (Iguana iguana). Successful captive breeding of this species has been limited to only two instances, as most captive-laid eggs tend to be infertile.",
+     "The Lesser Antillean iguana (Iguana delicatissima) is a large arboreal lizard endemic to the Lesser Antilles. It is one of two species of lizard of the genus Iguana and is in severe decline due to habitat destruction, introduced feral predators, hunting, and hybridization with its introduced sister species, the green iguana (Iguana iguana).",
      "Other common names for it are Lesser Antillean green iguana or West Indian iguana."
     ]
    },

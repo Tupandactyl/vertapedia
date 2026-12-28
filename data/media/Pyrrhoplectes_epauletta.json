@@ -1,10 +1,10 @@
 {
  "sci": "Pyrrhoplectes epauletta",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 10498,
   "name": "Pyrrhoplectes epauletta",
-  "observations": 109,
+  "observations": 117,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Golden-naped_finch",
   "common": "Gold-naped Finch"
  },
@@ -26,12 +26,28 @@
    "date": "2014-04-01"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767028616/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 416483549,
+   "place": "Eaglenest Wildlife Sanctuary, Arunachal Pradesh 790003",
+   "date": "2026-04-02"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/365515128/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Benoît Segerer, some rights reserved (CC BY-NC)",
    "obs": 206691359,
    "place": "Jamuna 57300, Népal",
    "date": "2024-04-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/505169604/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Uday Agashe, some rights reserved (CC BY-NC)",
+   "obs": 281227758,
+   "place": "54V9+M8F Barsey Rhododendron Sanctuary, Hilley Forest Block, Sikkim 737121, India",
+   "date": "2025-05-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/667305694/{size}.jpg",
@@ -50,22 +66,6 @@
    "date": "2015-06-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/505169604/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Uday Agashe, some rights reserved (CC BY-NC)",
-   "obs": 281227758,
-   "place": "54V9+M8F Barsey Rhododendron Sanctuary, Hilley Forest Block, Sikkim 737121, India",
-   "date": "2025-05-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/287213912/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Sourav Halder, some rights reserved (CC BY-NC)",
-   "obs": 165890692,
-   "place": "Mishmi Hills, 792110",
-   "date": "2023-05-23"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/268144796/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Sourav Halder, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Golden-naped finch",
   "url": "https://en.wikipedia.org/wiki/Golden-naped_finch",
-  "revision": 1355123409,
+  "revision": 1385818902,
   "sections": [
    {
     "h": null,

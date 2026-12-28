@@ -1,10 +1,10 @@
 {
  "sci": "Lygodactylus gutturalis",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 34320,
   "name": "Lygodactylus gutturalis",
-  "observations": 68,
+  "observations": 72,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Lygodactylus_gutturalis",
   "common": "Chevron-throated dwarf gecko"
  },
@@ -50,6 +50,14 @@
    "date": "2010-10-11"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254339009/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Bart Wursten, some rights reserved (CC BY-NC)",
+   "obs": 147773731,
+   "place": "Bintang Bolong Lodge, The Gambia",
+   "date": "2023-01-06"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363836940/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) rinnyw, some rights reserved (CC BY-NC)",
@@ -64,14 +72,6 @@
    "obs": 324019411,
    "place": "Kuntaur, Gambia",
    "date": "2023-02-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/254339009/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Bart Wursten, some rights reserved (CC BY-NC)",
-   "obs": 147773731,
-   "place": "Bintang Bolong Lodge, The Gambia",
-   "date": "2023-01-06"
   }
  ],
  "wiki": {

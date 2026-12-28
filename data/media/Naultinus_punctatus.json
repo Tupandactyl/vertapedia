@@ -1,22 +1,14 @@
 {
  "sci": "Naultinus punctatus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 121130,
   "name": "Naultinus punctatus",
-  "observations": 287,
+  "observations": 293,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Wellington_green_gecko",
   "common": "Barking gecko"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/169792627/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) strewick, some rights reserved (CC BY)",
-   "obs": 101665116,
-   "place": "Manawatu-Wanganui, NZ",
-   "date": "2021-11-20"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/242137912/{size}.jpeg",
    "license": "cc-by-sa",
@@ -24,6 +16,22 @@
    "obs": 141352666,
    "place": "Wellington, NZ",
    "date": "2022-11-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757768709/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Jacob Littlejohn, some rights reserved (CC BY-SA)",
+   "obs": 411874502,
+   "place": "Wellington, NZ",
+   "date": "2026-10-31"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/169792627/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) strewick, some rights reserved (CC BY)",
+   "obs": 101665116,
+   "place": "Manawatu-Wanganui, NZ",
+   "date": "2021-11-20"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7348112/{size}.jpg",
@@ -42,14 +50,6 @@
    "date": "2021-05-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5323441/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) mmiller1, some rights reserved (CC BY-NC)",
-   "obs": 4425591,
-   "place": "New Zealand",
-   "date": "2016-10-24"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/438409111/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Anya Mowll, some rights reserved (CC BY-NC)",
@@ -58,26 +58,26 @@
    "date": "2024-10-05"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5323441/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) mmiller1, some rights reserved (CC BY-NC)",
+   "obs": 4425591,
+   "place": "New Zealand",
+   "date": "2016-10-24"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32111310/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) superhuels, some rights reserved (CC BY-NC)",
    "obs": 20819114,
    "place": "Wellington, NZ",
    "date": "2019-02-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1209808/{size}.",
-   "license": "cc-by-sa",
-   "attribution": "(c) Tony Wills, some rights reserved (CC BY-SA)",
-   "obs": 958420,
-   "place": "New Zealand",
-   "date": "2008-02-06"
   }
  ],
  "wiki": {
   "title": "Wellington green gecko",
   "url": "https://en.wikipedia.org/wiki/Wellington_green_gecko",
-  "revision": 1327825445,
+  "revision": 1387942165,
   "sections": [
    {
     "h": null,

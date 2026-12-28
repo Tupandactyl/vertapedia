@@ -1,10 +1,10 @@
 {
  "sci": "Notochelys platynota",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 39953,
   "name": "Notochelys platynota",
-  "observations": 199,
+  "observations": 206,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Malayan_flat-shelled_turtle",
   "common": "Malayan Flat-shelled Turtle"
  },
@@ -18,20 +18,20 @@
    "date": "2020-10-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/144177766/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 87449617,
-   "place": "Gunung Leuser, ID-SU, ID",
-   "date": "2012-09-06"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/62067662/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Matthew Radin, some rights reserved (CC BY-NC)",
    "obs": 39127018,
    "place": "Sabah, MY",
    "date": "2019-08-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/144177766/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 87449617,
+   "place": "Gunung Leuser, ID-SU, ID",
+   "date": "2012-09-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/379219811/{size}.jpeg",
@@ -77,28 +77,29 @@
  "wiki": {
   "title": "Malayan flat-shelled turtle",
   "url": "https://en.wikipedia.org/wiki/Malayan_flat-shelled_turtle",
-  "revision": 1348021508,
+  "revision": 1386439762,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The Malayan flat-shelled turtle (Notochelys platynota) is a species of turtle found in Southeast Asia.It is the only member of the monotypic genus Notochelys."
+     "The Malayan flat-shelled turtle (Notochelys platynota) is a species of turtle in the family Geoemydidae. It is found in Southeast Asia. It is the only member of the monotypic genus Notochelys."
     ]
    },
    {
-    "h": "Distribution",
+    "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "It is found in the mainland Southeast Asia (Thailand, Vietnam, Peninsular Malaysia, Myanmar, Cambodia, Singapore) and in parts of the Malay Archipelago (Sumatra, Java, Borneo).",
-     "Type locality: \"in India Orientali\", later restricted to \"Sumatra; Singapore\" by Gray (1863:177)."
+     "The species was first described in 1834 by John Edward Gray, who originally placed it in the genus Emys, moving it to Cyclemys in 1856 and then establishing the monotypic genus Notochelys for the species in 1863. He originally gave the type locality as \"Indiâ Orientali\", but later restricted it to Sumatra. The generic name Notochelys is derived from the Greek notos 'back' (in the anatomical sense) and chelys 'turtle', while the specific name platynota is derived from the Greek platys 'flat, broad, wide' and, again, notos, a reference to the turtle's carapace having a flat top."
     ]
    },
    {
-    "h": "Habitat",
+    "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "This species can be found in lowland forests and wetlands, including streams and small creeks."
+     "The Malayan flat-shell turtle is native to Southeast Asia, being found on the Malay Peninsula and in the Malay Archipelago. On the Malay Peninsula its range reaches up through Malaysia and Thailand to the southernmost parts of Myanmar. In the Malay Archipelago it can be found in Singapore, in each of Malaysia, Brunei and Indonesia on Borneo, and in Indonesia also on the Bunguran Islands, the Bangka Belitung Islands, Sumatra, the Mentawai Islands, and Java.",
+     "The species' naturally inhabits terrestrial freshwater habitats, being found in lowland forests and wetlands, including streams and small creeks. It can also be found in artificial habitats in the form of canals at oil palm plantations in Indonesia.",
+     "The species' population has experienced a decline, estimated at 30% over the previous 3 generations by its 2018 IUCN Red List assessment, due to being hunted for its meat by humans. It is, however, not a preferred species for the trade, due to a poor survival rate when being transported. In addition to this, there is a minor pet trade for the species, and there is also potential for it to face habitat loss as a result of the agriculture industry. These factors led the IUCN Red List assessment to list the turtle as a vulnerable species."
     ]
    }
   ]

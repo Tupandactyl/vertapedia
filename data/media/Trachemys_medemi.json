@@ -1,10 +1,10 @@
 {
  "sci": "Trachemys medemi",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 966807,
   "name": "Trachemys medemi",
-  "observations": 20,
+  "observations": 21,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Atrato_slider",
   "common": "Atrato Slider"
  },
@@ -24,6 +24,14 @@
    "obs": 349356179,
    "place": "Necoclí, Antioquia, Colombia",
    "date": "2026-04-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767154865/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jhon Mario Pedroza Escobar, some rights reserved (CC BY-NC)",
+   "obs": 416548032,
+   "place": "Comfama Parque Zungo - Comfamiliar Camacol, 62, Apartadó, Antioquia, Colombia",
+   "date": "2026-10-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617530140/{size}.jpg",
@@ -56,14 +64,6 @@
    "obs": 339497688,
    "place": "Turbo, Antioquia, Colombia",
    "date": "2026-01-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/229528211/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jerson Marín, some rights reserved (CC BY-NC)",
-   "obs": 134639745,
-   "place": "Rionegro, CO-AN, CO",
-   "date": "2022-09-11"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/620650710/{size}.jpg",
@@ -102,5 +102,13 @@
    }
   ]
  },
- "curated": []
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/229528211/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jerson Marín, some rights reserved (CC BY-NC), uploaded by Jerson Marín",
+   "photo": 229528211,
+   "pos": 0
+  }
+ ]
 }

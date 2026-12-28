@@ -1,10 +1,10 @@
 {
  "sci": "Phelsuma breviceps",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 34061,
   "name": "Phelsuma breviceps",
-  "observations": 43,
+  "observations": 45,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Phelsuma_breviceps",
   "common": "Short-headed Day Gecko"
  },
@@ -16,6 +16,14 @@
    "obs": 247319800,
    "place": "Atsimo-Andrefana, MG-TL, MG",
    "date": "2024-01-29"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/304944333/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC)",
+   "obs": 175465779,
+   "place": "Atsimo-Andrefana, MG-TL, MG",
+   "date": "2005-10-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/511342987/{size}.jpg",
@@ -50,28 +58,20 @@
    "date": "2026-01-12"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/748455878/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) skh83, some rights reserved (CC BY-NC)",
+   "obs": 407299643,
+   "place": "Atsimo-Andrefana, MG-TL, MG",
+   "date": "2026-10-10"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12893640/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Julien Renoult, some rights reserved (CC BY)",
    "obs": 9474671,
    "place": "Atsimo-Andrefana, MG-TL, MG",
    "date": "2007-12-18"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249602070/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Fabrice Prugnaud, some rights reserved (CC BY-NC)",
-   "obs": 145315767,
-   "place": "Atsimo-Andrefana, MG-TL, MG",
-   "date": "2022-12-19"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249602323/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Fabrice Prugnaud, some rights reserved (CC BY-NC)",
-   "obs": 145315927,
-   "place": "Atsimo-Andrefana, MG-TL, MG",
-   "date": "2022-12-28"
   }
  ],
  "wiki": {
@@ -151,6 +151,20 @@
    "attribution": "(c) Jean-Jacques Argoud, some rights reserved (CC BY-NC), uploaded by Jean-Jacques Argoud",
    "photo": 321598990,
    "pos": 1
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61123/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC), uploaded by Daniel Austin",
+   "photo": 61123,
+   "pos": 4
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61125/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC), uploaded by Daniel Austin",
+   "photo": 61125,
+   "pos": 6
   }
  ]
 }

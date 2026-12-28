@@ -1,10 +1,10 @@
 {
  "sci": "Chelonia mydas",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 39659,
   "name": "Chelonia mydas",
-  "observations": 48925,
+  "observations": 52077,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Green_sea_turtle",
   "common": "Green Sea Turtle"
  },
@@ -42,14 +42,6 @@
    "date": "2021-01-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/317059752/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Marilena Wilding, some rights reserved (CC BY-NC)",
-   "obs": 181905032,
-   "place": "Northern Cyprus",
-   "date": "2023-09-02"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/472616070/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Rockenlouis, some rights reserved (CC BY-NC)",
@@ -66,6 +58,14 @@
    "date": "2014-11-26"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/317059752/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Marilena Wilding, some rights reserved (CC BY-NC)",
+   "obs": 181905032,
+   "place": "Northern Cyprus",
+   "date": "2023-09-02"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5158990/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Charlie Shuetrim, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Green sea turtle",
   "url": "https://en.wikipedia.org/wiki/Green_sea_turtle",
-  "revision": 1379048038,
+  "revision": 1393036101,
   "sections": [
    {
     "h": null,
@@ -146,7 +146,7 @@
      "Nesting grounds are found all along the Mexican coast. These turtles feed in seagrass pastures in the Gulf of California. Green turtles belonging to the distinct Hawaiian subpopulation nest at the protected French Frigate Shoals some 800 kilometers (500 mi) west of the Hawaiian Islands.",
      "In the Philippines, green turtles nest in the Turtle Islands along with closely related hawksbill turtles.",
      "In December 2007, fishermen using a hulbot-hulbot (a type of fish net) accidentally caught an 80 kg (180 lb), 93 cm (37 in) long and 82 cm (32 in) wide turtle off Barangay Bolong, Zamboanga City, Philippines. December is breeding season near the Bolong beach.",
-     "An annual presence is recorded in the Gulf of Panama, on the Isla Parida island. Local activists also moving some turtle nests to the coast, in the vicinity of the small town of Malena, to save and increase the turtle population in the safe place.",
+     "An annual presence is recorded in the Gulf of Panama, on the Isla Parida island. Local activists also move some turtle nests to the coast, in the vicinity of the small town of Malena, to save and increase the turtle population in the safe place.",
      "Indonesia has a few nesting beaches, one in the Meru Betiri National Reserve in East Java.",
      "Off the north-eastern and northern coasts of Australia, the Great Barrier Reef has two genetically distinct populations; one north and one south. Within the reef, 20 separate locations consisting of small islands and cays were identified as nesting sites for either population of C. mydas. Of these, the most important is on Raine Island. In the Torres Strait there is a large rookery on Bramble Cay. The Coral Sea has nesting areas of world significance.",
      "Major nesting sites are common on either side of the Arabian Sea, both in Ash Sharqiyah, Oman, and along the coast of Karachi, Pakistan. Some specific beaches there, such as Hawke's Bay and Sandspit, are common to both C. mydas and L. olivacea subpopulation. Sandy beaches along Sindh and Balochistan are nesting sites. Some 25 kilometers (16 mi) off the Pakistani coast, Astola island is another nesting beach."
@@ -173,7 +173,7 @@
     "h": "Ecology and behavior",
     "level": 2,
     "paras": [
-     "As one of the first sea turtle species studied, much of what is known of sea turtle ecology comes from studies of green turtles. The ecology of C. mydas changes drastically with each stage of its life history. Newly emerged hatchlings are carnivorous, pelagic organisms, part of the open ocean mininekton. In contrast, immature juveniles and adults are commonly found in seagrass meadows closer inshore as herbivorous grazers."
+     "As one of the first sea turtle species studied, much of what is known of sea turtle ecology comes from studies of green turtles. The ecology of C. mydas changes drastically with each stage of its life history. Newly emerged hatchlings are carnivorous, pelagic organisms, part of the open ocean nekton. In contrast, immature juveniles and adults are commonly found in seagrass meadows closer inshore as herbivorous grazers."
     ]
    },
    {
@@ -252,7 +252,7 @@
     "level": 3,
     "paras": [
      "Human action presents both intentional and unintentional threats to the species' survival. Intentional threats include continued hunting, poaching and egg harvesting. More dangerous are unintentional threats, including boat strikes, fishermen's nets that lack turtle excluder devices, pollution and habitat destruction. Chemical pollution may create tumors; effluent from harbors near nesting sites may create disturbances; and light pollution may disorient hatchlings. With chemical pollution present, there is a development of tar balls that is often eaten by green sea turtles in a confusion of their food. Tar balls cause the green sea turtle to ingest toxins that can block their guts and cause swelling of the tissue, displacing the liver and intestines. Habitat loss usually occurs due to human development of nesting areas. Beach-front construction, land \"reclamation\" and increased tourism are examples of such development. An infectious tumor-causing disease, fibropapillomatosis, is also a problem in some populations. The disease kills a sizeable fraction of those it infects, though some individuals seem to resist the disease. In addition, at least in the Southwestern Atlantic (Río de la Plata, Uruguay), exotic invasive species such as the rapa whelk Rapana venosa, were reported massively bio-fouling immature green turtles, reducing buoyancy, increasing drag, and causing severe injuries to the carapace. Because of these threats, many populations are in a vulnerable state.",
-     "Pacific green turtles' foraging habitats are poorly understood and mostly unknown. These foraging grounds are most likely along the coast of Baja California, Mexico and southern California, in which these turtles have a high risk of incidental capture by coastal fisheries. The main mortality factor for these turtles is the shrimp trawlers in Mexico, in which many of these turtles go undocumented. The only foraging area that has been identified is San Diego Bay, but it is heavily polluted with metals and PCBs. These contaminants have a negative effect on the ocean environment, and have been shown to cause lesions and sometimes mortality. Green turtles also are threatened by entanglement and ingestion of plastic. In San Diego Bay, an adult green turtle was found dead with monofilament netting tightly packed in its esophagus. In addition there are indications that global climate change is affecting the ability of green turtle populations in Australia to produce males due to their temperature-dependent sex determination and the rising temperatures in the northern Great Barrier Reef region. Construction of new thermal power stations can raise local water temperature, which is also said to be a threat.",
+     "Pacific green turtles' foraging habitats are poorly understood and mostly unknown. These foraging grounds are most likely along the coast of Baja California, Mexico and southern California, in which these turtles have a high risk of incidental capture by coastal fisheries. The main mortality factor for these turtles is the shrimp trawlers in Mexico, in which many of these turtles go undocumented. The only foraging area that has been identified is San Diego Bay, but it is heavily polluted with metals and PCBs. These contaminants have a negative effect on the ocean environment, and have been shown to cause lesions and sometimes mortality. Green turtles also are threatened by entanglement and ingestion of plastic. In San Diego Bay, an adult green turtle was found d with monofilament netting tightly packed in its esophagus. In addition there are indications that global climate change is affecting the ability of green turtle populations in Australia to produce males due to their temperature-dependent sex determination and the rising temperatures in the northern Great Barrier Reef region. Construction of new thermal power stations can raise local water temperature, which is also said to be a threat.",
      "Green sea turtles are the most commonly traded species along Java's south coast and are sold in the form of whole, stuffed animals or turtle oil, locally known as \"minyak bulus\".",
      "The geographer James J. Parsons' book titled The Green Turtle and Man played a special role in the conservation movement to save the species from extinction."
     ]
@@ -306,31 +306,31 @@
    "pos": 0
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/675226735/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Luis P. B., some rights reserved (CC BY-NC), uploaded by Luis P. B.",
-   "photo": 675226735,
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/160686955/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Paul Asman and Jill Lenoble, some rights reserved (CC BY), uploaded by Paul Asman and Jill Lenoble",
+   "photo": 160686955,
    "pos": 1
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248337518/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Luis P. B., some rights reserved (CC BY-NC), uploaded by Luis P. B.",
-   "photo": 248337518,
-   "pos": 2
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/39375107/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Mountains to Sea Conservation Trust, some rights reserved (CC BY-NC), uploaded by Mountains to Sea Conservation Trust",
    "photo": 39375107,
+   "pos": 2
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/675226735/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Luis P. B., some rights reserved (CC BY-NC), uploaded by Luis P. B.",
+   "photo": 675226735,
    "pos": 3
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/160686955/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Paul Asman and Jill Lenoble, some rights reserved (CC BY), uploaded by Paul Asman and Jill Lenoble",
-   "photo": 160686955,
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248337518/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Luis P. B., some rights reserved (CC BY-NC), uploaded by Luis P. B.",
+   "photo": 248337518,
    "pos": 4
   },
   {

@@ -1,10 +1,10 @@
 {
  "sci": "Osteolaemus tetraspis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 26138,
   "name": "Osteolaemus tetraspis",
-  "observations": 596,
+  "observations": 642,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Dwarf_crocodile",
   "common": "Dwarf Crocodile"
  },
@@ -18,12 +18,12 @@
    "date": "2021-05-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/23836340/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585225435/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) John Sullivan, some rights reserved (CC BY-NC)",
-   "obs": 15932512,
-   "place": "Ashanti, GH",
-   "date": "2018-08-10"
+   "attribution": "(c) alphabalde, some rights reserved (CC BY-NC)",
+   "obs": 323432426,
+   "place": "Boké, Boké, GN",
+   "date": "2025-05-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335396596/{size}.jpeg",
@@ -32,6 +32,14 @@
    "obs": 191217216,
    "place": "Gabon",
    "date": "2023-07-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/23836340/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) John Sullivan, some rights reserved (CC BY-NC)",
+   "obs": 15932512,
+   "place": "Ashanti, GH",
+   "date": "2018-08-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55575928/{size}.jpeg",
@@ -58,14 +66,6 @@
    "date": "2025-02-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585225435/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) alphabalde, some rights reserved (CC BY-NC)",
-   "obs": 323432426,
-   "place": "Boké, Boké, GN",
-   "date": "2025-05-09"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/452152430/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) hammedojo, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Dwarf crocodile",
   "url": "https://en.wikipedia.org/wiki/Dwarf_crocodile",
-  "revision": 1376415086,
+  "revision": 1382598348,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Hemidactylus mabouia",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 68492,
   "name": "Hemidactylus mabouia",
-  "observations": 34073,
+  "observations": 36187,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Tropical_house_gecko",
   "common": "Tropical House Gecko"
  },
@@ -16,6 +16,14 @@
    "obs": 254794972,
    "place": "Miami-Dade County, FL, USA",
    "date": "2024-12-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251571600/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) cyberbird-proxy, some rights reserved (CC BY-NC)",
+   "obs": 146340536,
+   "place": "Espacio Riesco, Región Metropolitana, Chile",
+   "date": "2023-01-11"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/74964455/{size}.jpg",
@@ -34,28 +42,20 @@
    "date": "2018-10-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166148514/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 99642535,
-   "place": "University of South Florida, Tampa, FL, US",
-   "date": "2021-10-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/107753387/{size}.jpeg",
-   "license": "cc-by-sa",
-   "attribution": "(c) chloe ⋆˚꩜｡, some rights reserved (CC BY-SA)",
-   "obs": 66791744,
-   "place": "Treasure Island",
-   "date": "2020-11-25"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32760238/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Cole Wolf, some rights reserved (CC BY)",
    "obs": 21194656,
    "place": "Ehlanzeni, South Africa",
    "date": "2014-01-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166148514/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 99642535,
+   "place": "University of South Florida, Tampa, FL, US",
+   "date": "2021-10-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/161614714/{size}.jpg",
@@ -66,18 +66,18 @@
    "date": "2021-09-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60018832/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/586526405/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Ramiro Pereira Garbero, some rights reserved (CC BY-NC)",
-   "obs": 37812020,
-   "place": "11000 Montevideo, Departamento de Montevideo, Uruguay",
-   "date": "2020-01-21"
+   "attribution": "(c) Yasmin Kirby, some rights reserved (CC BY-NC)",
+   "obs": 324089255,
+   "place": "Saint Petersburg, FL, US",
+   "date": "2025-08-11"
   }
  ],
  "wiki": {
   "title": "Tropical house gecko",
   "url": "https://en.wikipedia.org/wiki/Tropical_house_gecko",
-  "revision": 1354926478,
+  "revision": 1392691268,
   "sections": [
    {
     "h": null,
@@ -118,7 +118,7 @@
     "h": "Behaviour",
     "level": 2,
     "paras": [
-     "The tropical house gecko is mainly nocturnal and a voracious hunter of nocturnal flying and crawling insects. It has learned to wait near outside wall-mounted lighting fixtures so as to catch the insects that are drawn to the light."
+     "The tropical house gecko is mainly nocturnal and a hunter of nocturnal flying and crawling insects. It has learned to wait near outside wall-mounted lighting fixtures so as to catch the insects that are drawn to the light."
     ]
    },
    {
@@ -133,17 +133,17 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769573049/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) JIN Pin-Tsen, some rights reserved (CC BY-NC), uploaded by JIN Pin-Tsen",
-   "photo": 769573049,
-   "pos": 0
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/148226455/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) David Torres, some rights reserved (CC BY-NC), uploaded by David Torres",
    "photo": 148226455,
+   "pos": 0
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769573049/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) JIN Pin-Tsen, some rights reserved (CC BY-NC), uploaded by JIN Pin-Tsen",
+   "photo": 769573049,
    "pos": 1
   },
   {

@@ -1,10 +1,10 @@
 {
  "sci": "Conolophus subcristatus",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 35324,
   "name": "Conolophus subcristatus",
-  "observations": 3379,
+  "observations": 3593,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Galapagos_land_iguana",
   "common": "Galápagos Land Iguana"
  },
@@ -34,12 +34,12 @@
    "date": "2019-07-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/468485750/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/95336181/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) jennifer_clifford, some rights reserved (CC BY-NC)",
-   "obs": 260837368,
-   "place": "Isabela, Parque Nacional Galápagos, EC-GA, EC",
-   "date": "2025-01-22"
+   "attribution": "(c) Pete Woodall, some rights reserved (CC BY-NC)",
+   "obs": 59655824,
+   "place": "Santa Cruz, Parque Nacional Galápagos, EC-GA, EC",
+   "date": "2007-08-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/211775933/{size}.jpg",
@@ -50,14 +50,6 @@
    "date": "2006-04-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/95336181/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Pete Woodall, some rights reserved (CC BY-NC)",
-   "obs": 59655824,
-   "place": "Santa Cruz, Parque Nacional Galápagos, EC-GA, EC",
-   "date": "2007-08-26"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629071920/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Javier Cruz Ormeño, some rights reserved (CC BY-NC)",
@@ -66,18 +58,26 @@
    "date": "2018-02-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/477171513/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/468485750/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) mckennagr, some rights reserved (CC BY-NC)",
-   "obs": 265641166,
-   "place": "Parque Nacional Galápagos, EC-GA, EC",
-   "date": "2025-02-25"
+   "attribution": "(c) jennifer_clifford, some rights reserved (CC BY-NC)",
+   "obs": 260837368,
+   "place": "Isabela, Parque Nacional Galápagos, EC-GA, EC",
+   "date": "2025-01-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/43682464/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Douglas J. Long, some rights reserved (CC BY-NC)",
+   "obs": 28039211,
+   "place": "Santa Cruz, Parque Nacional Galápagos, EC-GA, EC",
+   "date": "2006-06-26"
   }
  ],
  "wiki": {
   "title": "Galápagos land iguana",
   "url": "https://en.wikipedia.org/wiki/Gal%C3%A1pagos_land_iguana",
-  "revision": 1368779047,
+  "revision": 1388991924,
   "sections": [
    {
     "h": null,
@@ -90,7 +90,7 @@
     "h": "Taxonomy and etymology",
     "level": 2,
     "paras": [
-     "The land iguanas of the Galápagos islands (genus Conolophus) vary in morphology and coloration among different populations. In addition to the relatively widespread, well-known Galápagos land iguana (C. subcristatus), there are two other species within Conolophus: the Galápagos pink land iguana (C. marthae), of northern Isabela Island; and the Santa Fe land iguana (C. pallidus), of Santa Fe Island. Based on mtDNA, the ancestors of today's land iguanas and marine iguanas (Amblyrhynchus cristatus) separated about 8–10 million years ago (MYA). Within the land iguana genus, the oldest split (based on mtDNA—about 5.7 MYA) is between C. subcristatus and C. marthae. A more-recent study, which included both mtDNA and nuclear DNA, indicated that the marine iguana split from the land iguana about 4.5 MYA; among the land iguanas, C. subcristatus and C. marthae split from each other about 1.5 MYA. The differentiation between C. subcristatus and C. pallidus is less clear; it has been questioned whether they are separate species. Based on mtDNA and cytochrome b, they fall into three monophyletic groups: C. subcristatus of the western islands (Isabela and Fernandina), C. subcristatus of the central islands (Santa Cruz, Baltra and South Plaza), and C. pallidus. Although the exact pattern is uncertain, it is possible that C. pallidus is closer to one of the C. subcristatus groups than the two C. subcristatus groups are to each other.",
+     "The land iguanas of the Galápagos Islands (genus Conolophus) vary in morphology and coloration among different populations. In addition to the relatively widespread, well-known Galápagos land iguana (C. subcristatus), there are two other species within Conolophus: the Galápagos pink land iguana (C. marthae), of northern Isabela Island; and the Santa Fe land iguana (C. pallidus), of Santa Fe Island. Based on mtDNA, the ancestors of today's land iguanas and marine iguanas (Amblyrhynchus cristatus) separated about 8–10 million years ago (MYA). Within the land iguana genus, the oldest split (based on mtDNA—about 5.7 MYA) is between C. subcristatus and C. marthae. A more-recent study, which included both mtDNA and nuclear DNA, indicated that the marine iguana split from the land iguana about 4.5 MYA; among the land iguanas, C. subcristatus and C. marthae split from each other about 1.5 MYA. The differentiation between C. subcristatus and C. pallidus is less clear; it has been questioned whether they are separate species. Based on mtDNA and cytochrome b, they fall into three monophyletic groups: C. subcristatus of the western islands (Isabela and Fernandina), C. subcristatus of the central islands (Santa Cruz, Baltra and South Plaza), and C. pallidus. Although the exact pattern is uncertain, it is possible that C. pallidus is closer to one of the C. subcristatus groups than the two C. subcristatus groups are to each other.",
      "The specific name subcristatus is derived from the Latin words sub (meaning \"lesser\"):and cristatus (meaning \"crested\"), and refers to the low crest of spines along the animal's back, which is not as tall as in other iguanas, like the green iguana (Iguana iguana)."
     ]
    },

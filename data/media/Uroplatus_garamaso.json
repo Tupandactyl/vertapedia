@@ -1,10 +1,10 @@
 {
  "sci": "Uroplatus garamaso",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 1498942,
   "name": "Uroplatus garamaso",
-  "observations": 68,
+  "observations": 81,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Uroplatus_garamaso",
   "common": null
  },
@@ -34,6 +34,14 @@
    "date": "2022-11-26"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/744615833/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Laurent Barthe, some rights reserved (CC BY-NC)",
+   "obs": 405389976,
+   "place": "Betsimiranjana, Madagascar",
+   "date": "2026-10-02"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/401695145/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) globalherping, some rights reserved (CC BY-NC)",
@@ -42,36 +50,28 @@
    "date": "2013-01-06"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328663519/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC)",
+   "obs": 187876682,
+   "place": "Diana, MG-AS, MG",
+   "date": "2023-10-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766125008/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) jboreal, some rights reserved (CC BY-NC)",
+   "obs": 416031429,
+   "place": "Antsiranana, MG",
+   "date": "2026-11-20"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/221214722/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Aurélien Bour, some rights reserved (CC BY-NC)",
    "obs": 130111256,
    "place": "Antsiranana Urban, Madagascar",
    "date": "2022-04-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/396512865/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) globalherping, some rights reserved (CC BY-NC)",
-   "obs": 223759873,
-   "place": "Diana, MG-AS, MG",
-   "date": "2017-01-18"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/329183074/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Andrianiaina Angelo, some rights reserved (CC BY-NC)",
-   "obs": 188133147,
-   "place": "Moronjolava, Madagascar",
-   "date": "2023-10-17"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/509025/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) BingoBangoGringo, some rights reserved (CC BY-SA)",
-   "obs": 406948,
-   "place": "Ankarana, MG-AS-DI, MG-AS, MG",
-   "date": "2012-10-28"
   }
  ],
  "wiki": {
@@ -127,6 +127,13 @@
   ]
  },
  "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61674/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC), uploaded by Daniel Austin",
+   "photo": 61674,
+   "pos": 0
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/221214982/{size}.jpeg",
    "license": "cc-by-nc",

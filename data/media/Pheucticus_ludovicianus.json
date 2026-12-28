@@ -1,10 +1,10 @@
 {
  "sci": "Pheucticus ludovicianus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 10271,
   "name": "Pheucticus ludovicianus",
-  "observations": 57009,
+  "observations": 57904,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Rose-breasted_grosbeak",
   "common": "Rose-breasted Grosbeak"
  },
@@ -42,22 +42,6 @@
    "date": "2026-05-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/657393066/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Maeve O'Connor, some rights reserved (CC BY-NC)",
-   "obs": 360275690,
-   "place": "Lehigh Ave, Vestal, NY, US",
-   "date": "2026-05-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/654945510/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) sunflowers0805, some rights reserved (CC BY-NC)",
-   "obs": 358994026,
-   "place": "Pamela Dr, Strathroy-Caradoc, ON, CA",
-   "date": "2026-05-06"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/332729729/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Rob Van Epps, some rights reserved (CC BY-NC)",
@@ -72,12 +56,28 @@
    "obs": 362549384,
    "place": "Illinois, US",
    "date": "2026-05-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/228640982/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Craig K. Hunt, some rights reserved (CC BY-NC)",
+   "obs": 134162491,
+   "place": "Townshend, VT, USA",
+   "date": "2022-09-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/279136414/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) oculata, some rights reserved (CC BY-NC)",
+   "obs": 161490823,
+   "place": "Restore Rd, Waynesville, MO, US",
+   "date": "2023-05-07"
   }
  ],
  "wiki": {
   "title": "Rose-breasted grosbeak",
   "url": "https://en.wikipedia.org/wiki/Rose-breasted_grosbeak",
-  "revision": 1360656074,
+  "revision": 1386483469,
   "sections": [
    {
     "h": null,

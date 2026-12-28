@@ -1,10 +1,10 @@
 {
  "sci": "Glyptemys muhlenbergii",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 39864,
   "name": "Glyptemys muhlenbergii",
-  "observations": 67,
+  "observations": 68,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Bog_turtle",
   "common": "Bog Turtle"
  },
@@ -50,6 +50,14 @@
    "date": "2022-07-11"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/533864723/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gail Metzner, some rights reserved (CC BY-NC)",
+   "obs": 296488248,
+   "place": "Pennsylvania, US",
+   "date": "2025-07-09"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/272350789/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) rkluzco, some rights reserved (CC BY-NC)",
@@ -64,20 +72,12 @@
    "obs": 130717414,
    "place": "United States",
    "date": "2022-08-13"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/533864723/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Gail Metzner, some rights reserved (CC BY-NC)",
-   "obs": 296488248,
-   "place": "Pennsylvania, US",
-   "date": "2025-07-09"
   }
  ],
  "wiki": {
   "title": "Bog turtle",
   "url": "https://en.wikipedia.org/wiki/Bog_turtle",
-  "revision": 1373555433,
+  "revision": 1393482992,
   "sections": [
    {
     "h": null,

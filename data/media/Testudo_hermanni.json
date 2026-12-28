@@ -1,10 +1,10 @@
 {
  "sci": "Testudo hermanni",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 71212,
   "name": "Testudo hermanni",
-  "observations": 12051,
+  "observations": 12259,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Hermann's_tortoise",
   "common": "Hermann's Tortoise"
  },
@@ -34,20 +34,20 @@
    "date": "2021-06-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/366362069/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) misel-jelic, some rights reserved (CC BY-NC)",
-   "obs": 207137354,
-   "place": "Croatia",
-   "date": "2024-04-14"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451128820/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) wp-polzin, some rights reserved (CC BY-NC)",
    "obs": 252055251,
    "place": "Epirus, Epirus and Western Macedonia, GR",
    "date": "2015-05-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/366362069/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) misel-jelic, some rights reserved (CC BY-NC)",
+   "obs": 207137354,
+   "place": "Croatia",
+   "date": "2024-04-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/141124831/{size}.jpg",
@@ -77,13 +77,13 @@
  "wiki": {
   "title": "Hermann's tortoise",
   "url": "https://en.wikipedia.org/wiki/Hermann%27s_tortoise",
-  "revision": 1358091758,
+  "revision": 1389591028,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The Hermann's tortoise (Testudo hermanni) is a species of tortoise native to Europe."
+     "The Hermann's tortoise (Testudo hermanni) is a species of Mediterranean tortoise native to Europe."
     ]
    },
    {
@@ -149,14 +149,7 @@
     "h": "Hibernation",
     "level": 3,
     "paras": [
-     "In nature, Hermann's tortoises dig their nightly shelters out and spend the relatively mild Mediterranean winters there. During this time, their heart and breathing rates drop notably. Captive bred animals can be kept in the basement in a roomy rodent-proof box with a thick layer of dry leaves. The temperature should be around 5 °C. As an alternative, the box can be stored in a refrigerator. For this method to be used, the refrigerator should be in regular day-to-day use, to permit air flow. During hibernation, the ambient temperature must not fall below zero. Full-grown specimens may sleep four to five months at a time."
-    ]
-   },
-   {
-    "h": "In captivity",
-    "level": 2,
-    "paras": [
-     "Hermann's tortoise can be kept indoors with adequate living conditions provided by the owner. It requires a heat lamp set at around 26-35°C or 80-90°F  to provide a basking area. At night, they are fine with lower heats such as 15-21°C or 60-70°F. A UVB bulb is also needed to help process and create vitamin D3 and prevents issues such as metabolic bone disease."
+     "In nature, Hermann's tortoises dig their nightly shelters out and spend the relatively mild Mediterranean winters there. During this time, their heart and breathing rates drop notably. Captive bred animals can be kept in the basement in a roomy rodent-proof box with a thick layer of dry leaves. The temperature should be around 5 °C (41 °F). As an alternative, the box can be stored in a refrigerator. For this method to be used, the refrigerator should be in regular day-to-day use, to permit air flow. During hibernation, the ambient temperature must not fall below zero. Full-grown specimens may sleep four to five months at a time."
     ]
    },
    {

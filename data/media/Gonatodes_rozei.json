@@ -1,12 +1,12 @@
 {
  "sci": "Gonatodes rozei",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 200379,
   "name": "Gonatodes rozei",
-  "observations": 7,
+  "observations": 8,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Roze's_gecko",
-  "common": null
+  "common": "Roze's Gecko"
  },
  "photos": [
   {
@@ -16,6 +16,14 @@
    "obs": 91119493,
    "place": "Finca La Florida, Vargas, Venezuela",
    "date": "2021-07-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/753787491/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ashley Torrealba, some rights reserved (CC BY-NC)",
+   "obs": 409911767,
+   "place": "2320, Guárico, Venezuela",
+   "date": "2026-10-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/202920932/{size}.jpg",
@@ -104,7 +112,5 @@
    "photo": 744718698,
    "pos": 5
   }
- ],
- "commons": [],
- "commons_checked": "2026-11-16"
+ ]
 }

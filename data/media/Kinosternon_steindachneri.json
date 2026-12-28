@@ -1,14 +1,22 @@
 {
  "sci": "Kinosternon steindachneri",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 521326,
   "name": "Kinosternon steindachneri",
-  "observations": 125,
+  "observations": 148,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Florida_mud_turtle",
   "common": "Florida Mud Turtle"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/731297717/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Joshua Almansa, some rights reserved (CC BY-NC)",
+   "obs": 398637217,
+   "place": "Florida, US",
+   "date": "2026-08-28"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/343738717/{size}.jpeg",
    "license": "cc-by-nc",
@@ -42,6 +50,14 @@
    "date": "2015-11-26"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351365073/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Yinan Li, some rights reserved (CC BY-NC)",
+   "obs": 199255408,
+   "place": "Everglades National Park, US-FL, US",
+   "date": "2013-12-27"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/172652009/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Grover J. Brown, some rights reserved (CC BY-NC)",
@@ -56,34 +72,18 @@
    "obs": 398014048,
    "place": "Florida, US",
    "date": "2026-09-06"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/505758539/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) ajohnson2026, some rights reserved (CC BY-NC)",
-   "obs": 281539976,
-   "place": "Florida, US",
-   "date": "2025-05-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/678044906/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) ozzy_roberts0816, some rights reserved (CC BY-NC)",
-   "obs": 371116603,
-   "place": "Florida, US",
-   "date": "2026-06-12"
   }
  ],
  "wiki": {
   "title": "Florida mud turtle",
   "url": "https://en.wikipedia.org/wiki/Florida_mud_turtle",
-  "revision": 1374699181,
+  "revision": 1380739368,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The Florida mud turtle (Kinosternon steindachneri)  is a species of turtle in the family Kinosternidae. The species is endemic to the state of Florida in the United States. This species of turtle is extremely rare compared to others."
+     "The Florida mud turtle (Kinosternon steindachneri) is a species of turtle in the family Kinosternidae. The species is endemic to the state of Florida in the United States. This species of turtle is extremely rare compared to others."
     ]
    },
    {

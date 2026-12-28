@@ -1,10 +1,10 @@
 {
  "sci": "Urocotyledon inexpectata",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 33531,
   "name": "Urocotyledon inexpectata",
-  "observations": 24,
+  "observations": 27,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Seychelles_sucker-tailed_gecko",
   "common": "Seychelles Surprise Gecko"
  },
@@ -32,6 +32,14 @@
    "obs": 19611905,
    "place": "Morne Blanc trail, Mahé, Seychelles",
    "date": "2009-08-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/771916194/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Ewout Knoester, some rights reserved (CC BY-SA)",
+   "obs": 418920739,
+   "place": "Anse Major Trail, Bel Ombre, SC",
+   "date": "2026-03-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/623264391/{size}.jpg",
@@ -64,20 +72,12 @@
    "obs": 65515692,
    "place": "Seychelles, Plaisance, SC",
    "date": "2020-11-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105757724/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Sophie Morel, some rights reserved (CC BY-NC)",
-   "obs": 65642295,
-   "place": "Seychelles, Plaisance, SC",
-   "date": "2020-11-26"
   }
  ],
  "wiki": {
   "title": "Seychelles sucker-tailed gecko",
   "url": "https://en.wikipedia.org/wiki/Seychelles_sucker-tailed_gecko",
-  "revision": 1315355289,
+  "revision": 1389169707,
   "sections": [
    {
     "h": null,

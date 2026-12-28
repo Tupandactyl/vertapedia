@@ -1,10 +1,10 @@
 {
  "sci": "Amyda ornata",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 560414,
   "name": "Amyda ornata",
-  "observations": 75,
+  "observations": 78,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Southeast_Asian_softshell_turtle",
   "common": "Narrow-headed Asian Softshell Turtle"
  },
@@ -26,14 +26,6 @@
    "date": "2022-09-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/330743922/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) luluzookeeper, some rights reserved (CC BY-NC)",
-   "obs": 188892288,
-   "place": "Province de Nakhon Ratchasima, Thaïlande",
-   "date": "2023-01-19"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/720736483/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) nayte971, some rights reserved (CC BY-NC)",
@@ -42,12 +34,12 @@
    "date": "2026-08-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53028356/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/330743922/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Jonathan Hakim, some rights reserved (CC BY-NC)",
-   "obs": 33743210,
-   "place": "ถนนปราสาททอง Tambon Ban Len, Amphoe Bang Pa-in, Chang Wat Phra Nakhon Si Ayutthaya 13160, Thailand",
-   "date": "2011-01-15"
+   "attribution": "(c) luluzookeeper, some rights reserved (CC BY-NC)",
+   "obs": 188892288,
+   "place": "Province de Nakhon Ratchasima, Thaïlande",
+   "date": "2023-01-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55692398/{size}.jpeg",
@@ -58,26 +50,34 @@
    "date": "2014-11-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/443459968/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53028356/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Louis Saayman, some rights reserved (CC BY-NC)",
-   "obs": 248214194,
-   "place": "Vientiane, Laos",
-   "date": "2024-10-20"
+   "attribution": "(c) Jonathan Hakim, some rights reserved (CC BY-NC)",
+   "obs": 33743210,
+   "place": "ถนนปราสาททอง Tambon Ban Len, Amphoe Bang Pa-in, Chang Wat Phra Nakhon Si Ayutthaya 13160, Thailand",
+   "date": "2011-01-15"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/700030910/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Tan lerd, some rights reserved (CC BY-NC)",
+   "attribution": "(c) TLL, some rights reserved (CC BY-NC)",
    "obs": 382519712,
    "place": "Pathum Wan District, Bangkok, TH",
    "date": "2026-07-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/471713986/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) David Thompson, some rights reserved (CC BY)",
+   "obs": 262660116,
+   "place": "H3PW+QWM, Khum Pak Khlang, Cambodia",
+   "date": "2025-02-22"
   }
  ],
  "wiki": {
   "title": "Southeast Asian softshell turtle",
   "url": "https://en.wikipedia.org/wiki/Southeast_Asian_softshell_turtle",
-  "revision": 1294499425,
+  "revision": 1388192285,
   "sections": [
    {
     "h": null,
@@ -91,10 +91,10 @@
     "level": 2,
     "paras": [
      "It was formerly considered a subspecies of the Asiatic softshell turtle (A. cartilaginea), which is now thought to be restricted to the Malay Peninsula and the Malay Archipelago. A 2014 phylogenetic study found both to be distinct species from one another. The Reptile Database and Turtle Taxonomy Working Group also consider both to be distinct species.",
-     "There are two subspecies:",
+     "There are three subspecies:",
      "A. o. ornata (Gray, 1861) – Thailand, Laos, Vietnam, Cambodia",
      "A. o. phayrei (Theobald, 1868) – India, Bangladesh, Myanmar, Thailand",
-     "An undescribed subspecies is also known from Bangladesh, though the TTWG classifies it within A. o. phayrei."
+     "A. o. jongli (Praschag & Gemel, 2022) – Bangladesh, India, Myanmar"
     ]
    },
    {

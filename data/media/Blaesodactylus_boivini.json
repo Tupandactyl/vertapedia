@@ -1,10 +1,10 @@
 {
  "sci": "Blaesodactylus boivini",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 33505,
   "name": "Blaesodactylus boivini",
-  "observations": 107,
+  "observations": 121,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Blaesodactylus_boivini",
   "common": "Madagascar Velvet Gecko"
  },
@@ -42,12 +42,20 @@
    "date": "2007-01-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335043997/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54106645/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Franklin Charles Graham IV, some rights reserved (CC BY-NC)",
-   "obs": 191042972,
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC)",
+   "obs": 34383325,
    "place": "Diana, MG-AS, MG",
-   "date": "2023-03-10"
+   "date": "2019-10-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61729/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC)",
+   "obs": 36770,
+   "place": "Diana, MG-AS, MG",
+   "date": "2005-12-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617984016/{size}.jpg",
@@ -58,20 +66,12 @@
    "date": "2025-10-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114894004/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335043997/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) kenbehrens, some rights reserved (CC BY-NC)",
-   "obs": 70650002,
+   "attribution": "(c) Franklin Charles Graham IV, some rights reserved (CC BY-NC)",
+   "obs": 191042972,
    "place": "Diana, MG-AS, MG",
-   "date": "2021-03-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13335686/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Carmelo López Abad, some rights reserved (CC BY-NC)",
-   "obs": 9742693,
-   "place": "Diana, MG-AS, MG",
-   "date": "2017-10-18"
+   "date": "2023-03-10"
   }
  ],
  "wiki": {
@@ -125,6 +125,13 @@
    "pos": 0
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61667/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC), uploaded by Daniel Austin",
+   "photo": 61667,
+   "pos": 1
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/22759505/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Lennart Hudel, some rights reserved (CC BY), uploaded by Lennart Hudel",
@@ -151,13 +158,6 @@
    "attribution": "(c) Fortune Pierre, some rights reserved (CC BY-NC), uploaded by Fortune Pierre",
    "photo": 189022759,
    "pos": 5
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/256321092/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Ercot, some rights reserved (CC BY-NC), uploaded by Ercot",
-   "photo": 256321092,
-   "pos": 6
   }
  ]
 }

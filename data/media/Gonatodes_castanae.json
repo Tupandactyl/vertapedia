@@ -1,12 +1,12 @@
 {
  "sci": "Gonatodes castanae",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 1250209,
   "name": "Gonatodes castanae",
-  "observations": 2,
+  "observations": 3,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Gonatodes_castanae",
-  "common": null
+  "common": "Castaño’s Gecko"
  },
  "photos": [
   {
@@ -16,18 +16,33 @@
    "obs": 63585052,
    "place": "Puerto Rico, Tiquisio, Bolívar, Colombia",
    "date": "2020-10-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768044022/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) michelle_vazuqez09, some rights reserved (CC BY-NC)",
+   "obs": 416988792,
+   "place": "Mar Caribe, Bocas del Toro, PA",
+   "date": "2026-11-25"
   }
  ],
  "wiki": {
   "title": "Gonatodes castanae",
   "url": "https://en.wikipedia.org/wiki/Gonatodes_castanae",
-  "revision": 1275698689,
+  "revision": 1391399765,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "Gonatodes castanae, Castaño's gecko, is a species of lizard in the Sphaerodactylidae family found in Colombia."
+     "Gonatodes castanae, Castaño's gecko, is a species of lizard in the Sphaerodactylidae family found in the Serranía de San Lucas in the Bolívar Department of Colombia."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "Adult males have an average body size of 43mm (1.7 inches) SVL, while females range from 41.4-42.1mm (1.63-1.65 inches) SVL. Coloration in this species is sexually dimorphic. Males have a black dorsum covered in white spots which extend from the back to the tips of the legs and tail. The head and nape is a uniform red-orange color. Females of this species are green with black reticulations and small white spots on the head, flanks, and vertebral area. The fore and hind limbs are gray with small green stripes."
     ]
    }
   ]

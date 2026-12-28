@@ -1,10 +1,10 @@
 {
  "sci": "Sternotherus carinatus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 39708,
   "name": "Sternotherus carinatus",
-  "observations": 1261,
+  "observations": 1295,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Razor-backed_musk_turtle",
   "common": "Razor-backed Musk Turtle"
  },
@@ -16,6 +16,14 @@
    "obs": 9217681,
    "place": "United States",
    "date": "2017-09-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30058624/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Grover J. Brown, some rights reserved (CC BY-NC)",
+   "obs": 19531136,
+   "place": "Mississippi, US",
+   "date": "2019-01-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/37640435/{size}.jpeg",
@@ -42,14 +50,6 @@
    "date": "2018-05-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30058624/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Grover J. Brown, some rights reserved (CC BY-NC)",
-   "obs": 19531136,
-   "place": "Mississippi, US",
-   "date": "2019-01-08"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/35287748/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Kory Roberts, some rights reserved (CC BY-NC)",
@@ -58,26 +58,26 @@
    "date": "2017-07-15"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63663051/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ben Grizzle, some rights reserved (CC BY-NC)",
+   "obs": 40084518,
+   "place": "Louisiana, US",
+   "date": "2020-03-11"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/50680042/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Andrew Brinker, some rights reserved (CC BY-NC)",
    "obs": 32319843,
    "place": "W Lancaster Ave, Fort Worth, TX, US",
    "date": "2019-09-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/144556545/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) RJ Baltierra, some rights reserved (CC BY)",
-   "obs": 87663730,
-   "place": "Tom, OK 74740, USA",
-   "date": "2021-05-17"
   }
  ],
  "wiki": {
   "title": "Razor-backed musk turtle",
   "url": "https://en.wikipedia.org/wiki/Razor-backed_musk_turtle",
-  "revision": 1358569804,
+  "revision": 1390396962,
   "sections": [
    {
     "h": null,

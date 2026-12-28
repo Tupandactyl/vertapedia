@@ -1,10 +1,10 @@
 {
  "sci": "Quedenfeldtia trachyblepharus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 33869,
   "name": "Quedenfeldtia trachyblepharus",
-  "observations": 312,
+  "observations": 337,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Atlas_day_gecko",
   "common": "Atlas Day Gecko"
  },
@@ -32,6 +32,14 @@
    "obs": 253902128,
    "place": "Al Haouz, MA-MK, MA",
    "date": "2024-10-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/777707149/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) lygodactylus, some rights reserved (CC BY-NC)",
+   "obs": 421749571,
+   "place": "Al Haouz, MA-MK, MA",
+   "date": "2026-12-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/391846270/{size}.jpeg",
@@ -64,26 +72,18 @@
    "obs": 86227440,
    "place": null,
    "date": "2014-05-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/457451776/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) lindernia-w, some rights reserved (CC BY-NC)",
-   "obs": 255278244,
-   "place": "Al Haouz, MA-MK, MA",
-   "date": "2012-05-13"
   }
  ],
  "wiki": {
   "title": "Atlas day gecko",
   "url": "https://en.wikipedia.org/wiki/Atlas_day_gecko",
-  "revision": 1354936268,
+  "revision": 1390007587,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The Atlas day gecko (Quedenfeldtia trachyblepharus) is a species of lizard in the family Sphaerodactylidae. The species is endemic to Morocco."
+     "The Atlas day gecko (Quedenfeldtia trachyblepharus) is a species of lizard in the family Sphaerodactylidae. The species is endemic to the High Atlas Mountains of Morocco."
     ]
    },
    {
@@ -98,6 +98,13 @@
     "level": 2,
     "paras": [
      "Q. trachyblepharus is diurnal, and is adapted to cold climates.  Its natural habitat is rocky areas. Q. trachyblepharus is the dominant species in the alpine lizard assemblage above 2,500 m (8,200 ft). It is an oviparous species."
+    ]
+   },
+   {
+    "h": "Throat Coloration",
+    "level": 3,
+    "paras": [
+     "Juveniles and adults of both sexes exhibit orange, white, or yellow throat coloration. The three morphs occur equally in the wild and are not significantly correlated with body size or condition, although orange males have longer jaws than white or yellow males. A subsequent study found differences in cell-mediated immune response among morphs, with orange individuals exhibiting the highest responses. The social relevance of color polymorphism in this species is unknown."
     ]
    }
   ]

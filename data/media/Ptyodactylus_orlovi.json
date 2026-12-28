@@ -1,14 +1,22 @@
 {
  "sci": "Ptyodactylus orlovi",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 564489,
   "name": "Ptyodactylus orlovi",
-  "observations": 232,
+  "observations": 247,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Ptyodactylus_orlovi",
   "common": "Eastern Arabian Fan-toed Gecko"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/684391750/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Khalid Alastad, some rights reserved (CC BY-NC-SA)",
+   "obs": 374435759,
+   "place": "Wadi Weshee - Khor Fakkan - United Arab Emirates",
+   "date": "2024-04-25"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/259550265/{size}.jpg",
    "license": "cc-by",
@@ -26,36 +34,20 @@
    "date": "2016-11-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/652872958/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Theo Busschau, some rights reserved (CC BY)",
-   "obs": 357923353,
-   "place": "88R7+WJ - Wadi Weshee - Sharjah - United Arab Emirates",
-   "date": "2026-05-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/119121087/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David Fonseca, some rights reserved (CC BY-NC)",
-   "obs": 73001084,
-   "place": "Fujairah - United Arab Emirates",
-   "date": "2015-05-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/93228946/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) dhfischer, some rights reserved (CC BY)",
-   "obs": 58395566,
-   "place": "Ad Dakhiliyah ‍Governorate, Oman",
-   "date": "2013-06-11"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/164776736/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Kseniia Marianna Prondzynska, some rights reserved (CC BY)",
    "obs": 98907472,
    "place": "Tanuf, Oman",
    "date": "2021-10-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446746736/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Amaël Borzée, some rights reserved (CC BY-NC)",
+   "obs": 249864760,
+   "place": "Ras Al Khaymah, AE",
+   "date": "2024-10-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/452173272/{size}.jpeg",
@@ -66,18 +58,26 @@
    "date": "2024-11-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446746736/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Amaël Borzée, some rights reserved (CC BY-NC)",
-   "obs": 249864760,
-   "place": "Ras Al Khaymah, AE",
-   "date": "2024-10-29"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/652872958/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Theo Busschau, some rights reserved (CC BY)",
+   "obs": 357923353,
+   "place": "88R7+WJ - Wadi Weshee - Sharjah - United Arab Emirates",
+   "date": "2026-05-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/93228946/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) dhfischer, some rights reserved (CC BY)",
+   "obs": 58395566,
+   "place": "Ad Dakhiliyah ‍Governorate, Oman",
+   "date": "2013-06-11"
   }
  ],
  "wiki": {
   "title": "Ptyodactylus orlovi",
   "url": "https://en.wikipedia.org/wiki/Ptyodactylus_orlovi",
-  "revision": 1355136418,
+  "revision": 1390041314,
   "sections": [
    {
     "h": null,

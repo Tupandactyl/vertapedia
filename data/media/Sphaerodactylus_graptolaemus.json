@@ -1,22 +1,14 @@
 {
  "sci": "Sphaerodactylus graptolaemus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 33736,
   "name": "Sphaerodactylus graptolaemus",
-  "observations": 186,
+  "observations": 191,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Costa_Rica_least_gecko",
   "common": "Pacific Dwarf Gecko"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/171815980/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) gcantillo, some rights reserved (CC BY-NC)",
-   "obs": 102745079,
-   "place": "Golfito, Puntarenas, CR",
-   "date": "2021-12-08"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/378193846/{size}.jpeg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 213987282,
    "place": "Golfito, Provincia de Puntarenas, Golfito, Costa Rica",
    "date": "2024-05-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/171815980/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) gcantillo, some rights reserved (CC BY-NC)",
+   "obs": 102745079,
+   "place": "Golfito, Puntarenas, CR",
+   "date": "2021-12-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170974306/{size}.jpg",
@@ -42,20 +42,12 @@
    "date": "2022-07-02"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/182163197/{size}.jpeg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Rich Hoyer, some rights reserved (CC BY-NC-SA)",
-   "obs": 108219112,
-   "place": "Golfito, Puntarenas, Costa Rica",
-   "date": "2022-02-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/489876936/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248245619/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) cim0901, some rights reserved (CC BY-NC)",
-   "obs": 272298734,
-   "place": "Golfito, Puntarenas, CR",
-   "date": "2025-04-22"
+   "attribution": "(c) Mason Salem, some rights reserved (CC BY-NC)",
+   "obs": 144616840,
+   "place": "Vía 245, Golfito, Puntarenas, CR",
+   "date": "2022-12-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253124593/{size}.jpg",
@@ -66,12 +58,20 @@
    "date": "2023-01-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248245619/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/605813245/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Emily Franzen, some rights reserved (CC BY)",
+   "obs": 333689448,
+   "place": "Golfito, Puntarenas, CR",
+   "date": "2026-01-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/489876936/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Mason Salem, some rights reserved (CC BY-NC)",
-   "obs": 144616840,
-   "place": "Vía 245, Golfito, Puntarenas, CR",
-   "date": "2022-12-18"
+   "attribution": "(c) cim0901, some rights reserved (CC BY-NC)",
+   "obs": 272298734,
+   "place": "Golfito, Puntarenas, CR",
+   "date": "2025-04-22"
   }
  ],
  "wiki": {

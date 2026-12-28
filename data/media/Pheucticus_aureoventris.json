@@ -1,10 +1,10 @@
 {
  "sci": "Pheucticus aureoventris",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 10273,
   "name": "Pheucticus aureoventris",
-  "observations": 1502,
+  "observations": 1569,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Black-backed_grosbeak",
   "common": "Black-backed Grosbeak"
  },
@@ -24,6 +24,14 @@
    "obs": 103265309,
    "place": "Parroquia Celiano Monge, Ambato, Ecuador",
    "date": "2021-12-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55010802/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Camden Bruner, some rights reserved (CC BY-NC)",
+   "obs": 34915240,
+   "place": "Ollantaytambo, Peru",
+   "date": "2019-10-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/362381378/{size}.jpg",
@@ -61,7 +69,7 @@
  "wiki": {
   "title": "Black-backed grosbeak",
   "url": "https://en.wikipedia.org/wiki/Black-backed_grosbeak",
-  "revision": 1314015545,
+  "revision": 1389063180,
   "sections": [
    {
     "h": null,
@@ -79,7 +87,7 @@
      "P. a. uropygialis Sclater, PL & Salvin, 1871",
      "P. a. crissalis Sclater, PL & Salvin, 1877",
      "P. a. terminalis Chapman, 1919",
-     "P. a. aureoventris (d'Orbigny & Lafresnaye, 1837)",
+     "P. a. aureoventris (d'Orbigny & de Lafresnaye, 1838)",
      "There is some evidence that the black-backed grosbeak may be paraphyletic with respect to golden grosbeak (Pheucticus chrysogaster). Their ranges overlap in Peru."
     ]
    },

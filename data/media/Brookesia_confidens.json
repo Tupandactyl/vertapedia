@@ -1,10 +1,10 @@
 {
  "sci": "Brookesia confidens",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 145977,
   "name": "Brookesia confidens",
-  "observations": 5,
+  "observations": 6,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Brookesia_confidens",
   "common": "Ankarana Leaf Chameleon"
  },
@@ -16,12 +16,28 @@
    "obs": 188768672,
    "place": "Diana, MG-AS, MG",
    "date": "2023-10-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61724/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC)",
+   "obs": 36772,
+   "place": "Diana, MG-AS, MG",
+   "date": "2005-12-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61723/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC)",
+   "obs": 36771,
+   "place": "Diana, MG-AS, MG",
+   "date": "2005-12-21"
   }
  ],
  "wiki": {
   "title": "Brookesia confidens",
   "url": "https://en.wikipedia.org/wiki/Brookesia_confidens",
-  "revision": 1376705270,
+  "revision": 1390641973,
   "sections": [
    {
     "h": null,
@@ -55,38 +71,18 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61723/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC), uploaded by Daniel Austin",
+   "photo": 61723,
+   "pos": 0
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/330490853/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) terezasenfeld, some rights reserved (CC BY-NC)",
    "photo": 330490853,
    "pos": 1
   }
- ],
- "commons": [
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Female_Brookesia_confidens_from_Ankarana.png/960px-Female_Brookesia_confidens_from_Ankarana.png",
-   "page": "https://commons.wikimedia.org/wiki/File:Female_Brookesia_confidens_from_Ankarana.png",
-   "license": "CC BY-SA 2.5",
-   "artist": "Glaw F 외 (2012)",
-   "title": "Female Brookesia confidens from Ankarana.png"
-  },
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Male_Brookesia_confidens_from_Ankarana.png/960px-Male_Brookesia_confidens_from_Ankarana.png",
-   "page": "https://commons.wikimedia.org/wiki/File:Male_Brookesia_confidens_from_Ankarana.png",
-   "license": "CC BY-SA 2.5",
-   "artist": "Glaw F 외 (2012)",
-   "title": "Male Brookesia confidens from Ankarana.png"
-  },
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Brookesia_species_male_female_%28Journal.pone.0031314.g010%29.png/960px-Brookesia_species_male_female_%28Journal.pone.0031314.g010%29.png",
-   "page": "https://commons.wikimedia.org/wiki/File:Brookesia_species_male_female_(Journal.pone.0031314.g010).png",
-   "license": "CC BY-SA 4.0",
-   "artist": "Frank Glaw 외",
-   "title": "Brookesia species male female (Journal.pone.0031314.g010).png"
-  }
- ],
- "commons_checked": "2026-11-16"
+ ]
 }

@@ -1,6 +1,6 @@
 {
  "sci": "Blaesodactylus ganzhorni",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 1681652,
   "name": "Blaesodactylus ganzhorni",
@@ -8,9 +8,41 @@
   "wikipedia_url": null,
   "common": "Bendrao Velvet Gecko"
  },
- "photos": [],
+ "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/610439277/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Arne Hartig, some rights reserved (CC BY-NC)",
+   "obs": 335969072,
+   "place": "Boeny, MG-MA, MG",
+   "date": "2022-11-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/610439934/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Arne Hartig, some rights reserved (CC BY-NC)",
+   "obs": 335969416,
+   "place": "Menabe, MG-TL, MG",
+   "date": "2008-12-07"
+  }
+ ],
  "wiki": null,
- "curated": [],
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/610439934/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Arne Hartig, some rights reserved (CC BY-NC), uploaded by Arne Hartig",
+   "photo": 610439934,
+   "pos": 0
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/610439302/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Arne Hartig, some rights reserved (CC BY-NC), uploaded by Arne Hartig",
+   "photo": 610439302,
+   "pos": 1
+  }
+ ],
  "commons": [],
  "commons_checked": "2026-11-16"
 }

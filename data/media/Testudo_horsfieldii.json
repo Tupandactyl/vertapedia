@@ -1,10 +1,10 @@
 {
  "sci": "Testudo horsfieldii",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 40032,
   "name": "Testudo horsfieldii",
-  "observations": 2061,
+  "observations": 2145,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Russian_tortoise",
   "common": "Afghan Tortoise"
  },
@@ -34,20 +34,20 @@
    "date": "2023-05-03"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/243929/{size}.JPG",
+   "license": "cc-by-nc",
+   "attribution": "(c) Chace Holzheuser, some rights reserved (CC BY-NC)",
+   "obs": 189688,
+   "place": "Wolmamay, AF-PK, AF",
+   "date": "2008-06-12"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/383311322/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Alyona Kaptyonkina, some rights reserved (CC BY-NC)",
    "obs": 216718470,
    "place": "Moyynkumskiy, KZ-ZM, KZ",
    "date": "2024-04-17"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/396757937/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Alexander A. Fomichev, some rights reserved (CC BY)",
-   "obs": 223896469,
-   "place": "Rudaki, TJ-RR, TJ",
-   "date": "2024-04-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/123407903/{size}.jpeg",
@@ -58,20 +58,20 @@
    "date": "2021-04-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/243548/{size}.JPG",
-   "license": "cc-by-nc",
-   "attribution": "(c) Chace Holzheuser, some rights reserved (CC BY-NC)",
-   "obs": 189386,
-   "place": "Baghlan, AF",
-   "date": "2011-10-27"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177003250/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Иван Пристрем, some rights reserved (CC BY)",
    "obs": 105487832,
    "place": "Beyneuskiy, KZ-MG, KZ",
    "date": "2017-06-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/396757937/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Alexander A. Fomichev, some rights reserved (CC BY)",
+   "obs": 223896469,
+   "place": "Rudaki, TJ-RR, TJ",
+   "date": "2024-04-22"
   }
  ],
  "wiki": {

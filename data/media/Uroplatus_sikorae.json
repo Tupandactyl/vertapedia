@@ -1,10 +1,10 @@
 {
  "sci": "Uroplatus sikorae",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 33517,
   "name": "Uroplatus sikorae",
-  "observations": 879,
+  "observations": 972,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Uroplatus_sikorae",
   "common": "Mossy Leaf-tailed Gecko"
  },
@@ -42,12 +42,12 @@
    "date": "2006-10-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63075112/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/400796757/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Tommy Hui, some rights reserved (CC BY-NC)",
-   "obs": 39738463,
-   "place": "Andasibe, Madagascar",
-   "date": "2019-08-14"
+   "attribution": "(c) globalherping, some rights reserved (CC BY-NC)",
+   "obs": 226022696,
+   "place": "Vatovavy Fitovinany, MG-FI, MG",
+   "date": "2012-02-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/509569337/{size}.jpg",
@@ -58,20 +58,20 @@
    "date": "2025-05-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2348869/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jenny Donald, some rights reserved (CC BY-NC)",
-   "obs": 1921640,
-   "place": "Manafiafy, Madagascar",
-   "date": "2014-07-26"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/279998568/{size}.jpeg",
    "license": "cc0",
    "attribution": "no rights reserved",
    "obs": 161962506,
    "place": "District d'Ifanadiana, Madagascar",
    "date": "2022-05-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2348869/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jenny Donald, some rights reserved (CC BY-NC)",
+   "obs": 1921640,
+   "place": "Manafiafy, Madagascar",
+   "date": "2014-07-26"
   }
  ],
  "wiki": {
@@ -175,6 +175,13 @@
    "attribution": "(c) Nick Block, some rights reserved (CC BY), uploaded by Nick Block",
    "photo": 2952598,
    "pos": 8
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61593/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC), uploaded by Daniel Austin",
+   "photo": 61593,
+   "pos": 10
   }
  ]
 }

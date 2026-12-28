@@ -1,10 +1,10 @@
 {
  "sci": "Emberiza stewarti",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 9213,
   "name": "Emberiza stewarti",
-  "observations": 235,
+  "observations": 242,
   "wikipedia_url": "http://en.wikipedia.org/wiki/White-capped_bunting",
   "common": "White-capped Bunting"
  },
@@ -26,12 +26,28 @@
    "date": "2025-11-21"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/504357716/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Василий Егоров, some rights reserved (CC BY-NC)",
+   "obs": 280798331,
+   "place": "Бостанлыкский район, Ташкентская область, Узбекистан",
+   "date": "2025-05-04"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/635550107/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Mathieu Soetens, some rights reserved (CC BY)",
    "obs": 348476067,
    "place": "Bhaktuda, Sattal Main Road, Sukha, Uttarakhand 263127, India",
    "date": "2026-04-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112207707/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Ramnarayan K, some rights reserved (CC BY)",
+   "obs": 69185586,
+   "place": "Peora",
+   "date": "2021-02-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338030247/{size}.jpeg",
@@ -50,40 +66,45 @@
    "date": "2025-05-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/504357716/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/678825084/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Василий Егоров, some rights reserved (CC BY-NC)",
-   "obs": 280798331,
-   "place": "Бостанлыкский район, Ташкентская область, Узбекистан",
-   "date": "2025-05-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112207707/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Ramnarayan K, some rights reserved (CC BY)",
-   "obs": 69185586,
-   "place": "Peora",
-   "date": "2021-02-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/482150685/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Pål A. Olsvik, some rights reserved (CC BY)",
-   "obs": 268247623,
-   "place": "Ranthambhore Fort, Rajasthan, India",
-   "date": "2024-12-14"
+   "attribution": "(c) Beta Wildlife, some rights reserved (CC BY-NC)",
+   "obs": 371531212,
+   "place": "Ургутский район, Самаркандская область, Узбекистан",
+   "date": "2026-04-29"
   }
  ],
  "wiki": {
   "title": "White-capped bunting",
   "url": "https://en.wikipedia.org/wiki/White-capped_bunting",
-  "revision": 1375767437,
+  "revision": 1391463920,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The white-capped bunting or chestnut-breasted bunting (Emberiza stewarti) is a species of bird in the family Emberizidae. It is found in Afghanistan, India, Iran, Kazakhstan, Kyrgyzstan, Nepal, Pakistan, Tajikistan, Turkmenistan, and Uzbekistan. Its natural habitats are boreal forests, boreal shrubland, and temperate grassland."
+     "The white-capped bunting or chestnut-breasted bunting (Emberiza stewarti) is a species of bird in the family Emberizidae. A migratory bird, it spends its summers in the mountains of Central Asia before heading southwards into the Indian subcontinent for winters. They are on average 15 cm (5.9 in) in length and have an average weight of 13–21 g (0.46–0.74 oz)."
+    ]
+   },
+   {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
+     "The white-capped bunting was first described by Edward Blyth in 1854, then as Euspiza stewarti, with the type locality being \"Landour and Dehra Dun, Punjab\" (today Uttar Pradesh). The specific name stewarti is an eponym honouring Surgeon-General Ludovick Charles Stewart, who outside of his position with British military forces in India was a naturalist."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "The white-capped bunting has an average length of 15 cm (5.9 in) and an average weight of 13–21 g (0.46–0.74 oz). The male bird has a unique black-and-white pattern on its face; the female bird, which is mostly plain, streaky brown, has a weak hint of this pattern on its face, in addition to a faint white eye-ring and small white spots on its ears."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "The white-capped bunting is found across much of montane Central and South Asia. During the breeding season, it inhabits the mountains of Central Asia. It is found from the Karatau Mountains of Kazakhstan south through Uzbekistan, Kyrgyzstan, Tajikistan, and Turkmenistan into Afghanistan, northwestern Pakistan, and parts of the Himalayas of northern India down to Himachal Pradesh. In the winter, it is found across Afghanistan, Pakistan, and India, with the southernmost extent of the non-breeding range being Gujarat, Madhya Pradesh, and Maharashtra. It has also been documented from Xinjiang in China. It is a high-elevation species and is most common at altitudes of 1,200–2,500 m (3,900–8,200 ft) above sea level, although it can stray as high as 3,600 m (11,800 ft). It inhabits dry montane woodlands and is partial to juniper scrublands and chilgoza pine forests. Wintering birds spend their time in scrubland, foothills, and non-productive farmland."
     ]
    }
   ]

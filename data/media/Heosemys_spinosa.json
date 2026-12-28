@@ -1,10 +1,10 @@
 {
  "sci": "Heosemys spinosa",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 40005,
   "name": "Heosemys spinosa",
-  "observations": 514,
+  "observations": 549,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Spiny_turtle",
   "common": "Spiny Terrapin"
  },
@@ -24,6 +24,14 @@
    "obs": 220629316,
    "place": "Kapuas, ID-KT, ID",
    "date": "2024-05-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/539961012/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) zandra1123, some rights reserved (CC BY-NC)",
+   "obs": 299707719,
+   "place": "China",
+   "date": "2025-07-20"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/97739962/{size}.jpg",
@@ -58,14 +66,6 @@
    "date": "2019-06-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/539961012/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) zandra1123, some rights reserved (CC BY-NC)",
-   "obs": 299707719,
-   "place": "China",
-   "date": "2025-07-20"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237846973/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Green Hill - Bukit Lawang (Andrea Molyneaux), some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Spiny turtle",
   "url": "https://en.wikipedia.org/wiki/Spiny_turtle",
-  "revision": 1348180181,
+  "revision": 1383282810,
   "sections": [
    {
     "h": null,
@@ -90,7 +90,7 @@
     "h": "Description",
     "level": 2,
     "paras": [
-     "The spiny turtle is a medium-sized tortoise with a brown shell and red-spotted head. Also known as the \"cog-wheel turtle,\" it derives its name from its spiky-edged carapace, marginal scutes, and spiny keel. As juvenile spiny turtles become adults, the black striped and yellow underside of their shell fades in color. In addition, the juveniles' serrations, or jagged edges, at the carapace margin decrease in size and become restricted to the carapace's rear margin. These changes of the spine and carapace serve as evolutionary adaptations attempting to prevent predators from preying on juvenile turtles."
+     "The spiny turtle is a medium-sized turtle with a brown shell and red-spotted head. Also known as the \"cog-wheel turtle,\" it derives its name from its spiky-edged carapace, marginal scutes, and spiny keel. As juvenile spiny turtles become adults, the black striped and yellow underside of their shell fades in color. In addition, the juveniles' serrations, or jagged edges, at the carapace margin decrease in size and become restricted to the carapace's rear margin. These changes of the spine and carapace serve as evolutionary adaptations attempting to prevent predators from preying on juvenile turtles."
     ]
    },
    {

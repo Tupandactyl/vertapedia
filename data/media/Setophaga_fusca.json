@@ -1,10 +1,10 @@
 {
  "sci": "Setophaga fusca",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 145237,
   "name": "Setophaga fusca",
-  "observations": 20338,
+  "observations": 20893,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Blackburnian_warbler",
   "common": "Blackburnian Warbler"
  },
@@ -24,6 +24,14 @@
    "obs": 351613013,
    "place": "Q395+5HM Owltown, GA",
    "date": "2026-04-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/288705716/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) John Matthew Erickson, some rights reserved (CC BY)",
+   "obs": 166705614,
+   "place": "Swain County, NC, USA",
+   "date": "2023-06-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/408727804/{size}.jpeg",
@@ -64,20 +72,12 @@
    "obs": 98383055,
    "place": "Virginia, US",
    "date": "2021-05-13"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/84155123/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Allan MacMillan, some rights reserved (CC BY-NC)",
-   "obs": 52923001,
-   "place": "Victoria County, NS, Canada",
-   "date": "2020-07-11"
   }
  ],
  "wiki": {
   "title": "Blackburnian warbler",
   "url": "https://en.wikipedia.org/wiki/Blackburnian_warbler",
-  "revision": 1374170117,
+  "revision": 1380656239,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Setophaga aestiva",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 1188207,
   "name": "Setophaga aestiva",
-  "observations": 86814,
+  "observations": 88347,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Yellow_warbler",
   "common": "Northern Yellow Warbler"
  },
@@ -16,6 +16,14 @@
    "obs": 24620279,
    "place": "Dummerston, VT, USA",
    "date": "2019-05-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/19302642/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 13202356,
+   "place": "Bethel, ME, USA",
+   "date": "2018-06-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/193214440/{size}.jpg",
@@ -34,12 +42,12 @@
    "date": "2023-08-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/19302642/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 13202356,
-   "place": "Bethel, ME, USA",
-   "date": "2018-06-07"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/656051424/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) nancylightfoot, some rights reserved (CC BY-NC)",
+   "obs": 359569893,
+   "place": "Monroe County, IN, USA",
+   "date": "2026-04-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/277258436/{size}.jpg",
@@ -48,14 +56,6 @@
    "obs": 160451545,
    "place": "North Ridgeville, OH, USA",
    "date": "2023-05-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/656051424/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) nancylightfoot, some rights reserved (CC BY-NC)",
-   "obs": 359569893,
-   "place": "Monroe County, IN, USA",
-   "date": "2026-04-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/285523216/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "American yellow warbler",
   "url": "https://en.wikipedia.org/wiki/American_yellow_warbler",
-  "revision": 1378320936,
+  "revision": 1390439440,
   "sections": [
    {
     "h": null,

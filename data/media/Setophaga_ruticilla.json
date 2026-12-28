@@ -1,10 +1,10 @@
 {
  "sci": "Setophaga ruticilla",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 10247,
   "name": "Setophaga ruticilla",
-  "observations": 56903,
+  "observations": 58177,
   "wikipedia_url": "http://en.wikipedia.org/wiki/American_redstart",
   "common": "American Redstart"
  },
@@ -18,12 +18,12 @@
    "date": "2021-10-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/491451153/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Abram Fleishman, some rights reserved (CC BY-NC-SA)",
-   "obs": 273227123,
-   "place": "Los Cabos, BCS, Mexico",
-   "date": "2025-04-14"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/618581507/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 339975877,
+   "place": "Richmond, ME 04357, USA",
+   "date": "2024-06-23"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2770073/{size}.jpg",
@@ -34,12 +34,28 @@
    "date": "2013-04-26"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/491451153/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Abram Fleishman, some rights reserved (CC BY-NC-SA)",
+   "obs": 273227123,
+   "place": "Los Cabos, BCS, Mexico",
+   "date": "2025-04-14"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/91847126/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) kellyfrank98, some rights reserved (CC BY-NC)",
    "obs": 57575939,
    "place": "2955 Edge Hill Rd, Huntingdon Valley, PA 19006, USA",
    "date": "2020-08-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/339600708/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 193327356,
+   "place": "Summit County, US-OH, US",
+   "date": "2021-05-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/201003100/{size}.jpg",
@@ -56,28 +72,12 @@
    "obs": 185163865,
    "place": "Odell Rd, Fowlerville, MI 48836, USA",
    "date": "2023-09-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31539046/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Casey Weissburg, some rights reserved (CC BY-NC)",
-   "obs": 20428688,
-   "place": "7355 Padre Blvd, South Padre Island, TX 78597, USA",
-   "date": "2018-10-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/618581507/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 339975877,
-   "place": "Richmond, ME 04357, USA",
-   "date": "2024-06-23"
   }
  ],
  "wiki": {
   "title": "American redstart",
   "url": "https://en.wikipedia.org/wiki/American_redstart",
-  "revision": 1357692116,
+  "revision": 1386455997,
   "sections": [
    {
     "h": null,

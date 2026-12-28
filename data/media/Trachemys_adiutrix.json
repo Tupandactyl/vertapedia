@@ -1,6 +1,6 @@
 {
  "sci": "Trachemys adiutrix",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 1367279,
   "name": "Trachemys adiutrix",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Maranhão slider",
   "url": "https://en.wikipedia.org/wiki/Maranh%C3%A3o_slider",
-  "revision": 1377208912,
+  "revision": 1379607184,
   "sections": [
    {
     "h": null,
@@ -115,5 +115,27 @@
    }
   ]
  },
- "curated": []
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/200616043/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) adelsonn, certains droits réservés (CC BY-NC)",
+   "photo": 200616043,
+   "pos": 1
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/398238940/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Maël Dewynter, certains droits réservés (CC BY-NC), publiées par Maël Dewynter",
+   "photo": 398238940,
+   "pos": 3
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/398239029/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Maël Dewynter, certains droits réservés (CC BY-NC), publiées par Maël Dewynter",
+   "photo": 398239029,
+   "pos": 4
+  }
+ ]
 }

@@ -1,6 +1,6 @@
 {
  "sci": "Pelusios williamsi",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 40120,
   "name": "Pelusios williamsi",
@@ -16,6 +16,38 @@
    "obs": 61655392,
    "place": "Kanungu, Uganda",
    "date": "2013-06-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31991692/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) David Bygott, some rights reserved (CC BY-NC)",
+   "obs": 20747978,
+   "place": "Manyago, Entebbe, Uganda",
+   "date": "2019-02-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5677875/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Matt Muir, some rights reserved (CC BY)",
+   "obs": 4679106,
+   "place": "Queen Elizabeth National Park",
+   "date": "2016-11-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/731903146/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) photoserpente, some rights reserved (CC BY-NC)",
+   "obs": 398949292,
+   "place": "Rubirizi, Uganda",
+   "date": "2026-01-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6684198/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) kieser1, some rights reserved (CC BY-NC)",
+   "obs": 5433377,
+   "place": "Bundibugyo, , Hoima, UG",
+   "date": "2017-02-25"
   }
  ],
  "wiki": {
@@ -77,16 +109,5 @@
    "photo": 98682715,
    "pos": 4
   }
- ],
- "commons": [
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/William%27s_African_Mud_Turtle_%28Pelusios_williamsi%29_%287080593585%29.jpg/960px-William%27s_African_Mud_Turtle_%28Pelusios_williamsi%29_%287080593585%29.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:William%27s_African_Mud_Turtle_(Pelusios_williamsi)_(7080593585).jpg",
-   "license": "CC BY-SA 2.0",
-   "artist": "Bernard DUPONT",
-   "title": "William's African Mud Turtle (Pelusios williamsi) (7080593585).jpg"
-  }
- ],
- "commons_checked": "2026-11-16"
+ ]
 }

@@ -1,6 +1,6 @@
 {
  "sci": "Saltuarius eximius",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 540185,
   "name": "Saltuarius eximius",
@@ -16,6 +16,14 @@
    "obs": 396559430,
    "place": "Cook, AU-QL, AU",
    "date": "2013-12-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/755824476/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Gary Rethus, some rights reserved (CC BY-NC)",
+   "obs": 410908749,
+   "place": "Cook, AU-QL, AU",
+   "date": "2026-10-09"
   }
  ],
  "wiki": {
@@ -41,16 +49,5 @@
    "photo": 727247409,
    "pos": 0
   }
- ],
- "commons": [
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/The_Cape_Melville_Leaf-tailed_Gecko_%28Saltuarius_eximius%29._Photo_by_Conrad_Hoskin.jpg/960px-The_Cape_Melville_Leaf-tailed_Gecko_%28Saltuarius_eximius%29._Photo_by_Conrad_Hoskin.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:The_Cape_Melville_Leaf-tailed_Gecko_(Saltuarius_eximius)._Photo_by_Conrad_Hoskin.jpg",
-   "license": "CC BY-SA 3.0",
-   "artist": "Conrad Hoskin",
-   "title": "The Cape Melville Leaf-tailed Gecko (Saltuarius eximius). Photo by Conrad Hoskin.jpg"
-  }
- ],
- "commons_checked": "2026-11-16"
+ ]
 }

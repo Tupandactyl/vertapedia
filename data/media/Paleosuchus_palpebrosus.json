@@ -1,18 +1,18 @@
 {
  "sci": "Paleosuchus palpebrosus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 116538,
   "name": "Paleosuchus palpebrosus",
-  "observations": 606,
+  "observations": 647,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Cuvier's_dwarf_caiman",
   "common": "Cuvier's Dwarf Caiman"
  },
  "photos": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177277380/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Khristian Venegas Valencia, some rights reserved (CC BY-NC)",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Khristian Venegas Valencia, some rights reserved (CC BY-NC-SA)",
    "obs": 105634123,
    "place": "Puerto Gaitán, CO-ME, CO",
    "date": "2021-11-27"
@@ -24,6 +24,14 @@
    "obs": 146344750,
    "place": "Puerto Gaitán, Puerto Gaitán, Meta, CO",
    "date": "2022-12-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/760914438/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Leonardo Bordin, some rights reserved (CC BY-NC)",
+   "obs": 413432599,
+   "place": "Dourados, MS, BR",
+   "date": "2026-11-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/109053161/{size}.jpg",
@@ -64,14 +72,6 @@
    "obs": 11883298,
    "place": "Riberalta, Bolivia",
    "date": "2018-04-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/474005482/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Yash Bhagwanji, some rights reserved (CC BY-NC)",
-   "obs": 263816279,
-   "place": "Surama",
-   "date": "2025-03-03"
   }
  ],
  "wiki": {

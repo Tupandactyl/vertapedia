@@ -1,10 +1,10 @@
 {
  "sci": "Corvinella corvina",
- "fetched": "2026-10-25",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 12057,
   "name": "Corvinella corvina",
-  "observations": 1204,
+  "observations": 1267,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Yellow-billed_shrike",
   "common": "Yellow-billed Shrike"
  },
@@ -42,6 +42,14 @@
    "date": "2025-01-19"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768225283/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sam Schaack, some rights reserved (CC BY-NC)",
+   "obs": 417080066,
+   "place": "Kombo Central, The Gambia",
+   "date": "2026-11-16"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449138363/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) mlanguy, some rights reserved (CC BY-NC)",
@@ -50,34 +58,26 @@
    "date": "2024-11-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/572632812/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111791329/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Abubakar S. Ringim, some rights reserved (CC BY-NC)",
-   "obs": 316919419,
-   "place": "Mazoji A 824101, Katsina, Nigeria",
-   "date": "2025-09-16"
+   "attribution": "(c) bureaubenjamin, some rights reserved (CC BY-NC)",
+   "obs": 68960916,
+   "place": "Bakel, Senegal",
+   "date": "2019-06-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/201186177/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) AMADOU BAHLEMAN FARID, some rights reserved (CC BY-NC)",
-   "obs": 119036657,
-   "place": "Matéri, Bénin",
-   "date": "2022-05-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/365093368/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Frédéric Bacuez, some rights reserved (CC BY-NC)",
-   "obs": 206428702,
-   "place": "Karenga, Ouganda",
-   "date": "2019-07-27"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248597680/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) brian fisher, some rights reserved (CC BY-NC-SA)",
+   "obs": 144797012,
+   "place": "Fajara, Serrekunda, The Gambia",
+   "date": "2022-12-21"
   }
  ],
  "wiki": {
   "title": "Yellow-billed shrike",
   "url": "https://en.wikipedia.org/wiki/Yellow-billed_shrike",
-  "revision": 1376658819,
+  "revision": 1387558406,
   "sections": [
    {
     "h": null,
@@ -90,7 +90,7 @@
     "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "The yellow-billed shrike was formally described in 1809 as Lanius corvinus by the English naturalist George Shaw. The specific epithet is from Latin meaning \"raven-like\". Shaw based his account on \"La Grande-pie-grieche\" that had been described and illustrated in 1799 by the French naturalist François Levaillant. Levaillant had acquired a preserved specimen from a dealer and did not know its origin. In 1831 the French naturalist René Lesson introduced the genus Corvinella to accommodate the yellow-billed shrike and also designated the type location as Senegal. Based on the results of molecular genetic studies, this species has sometimes been placed in the genus Lanius, but the phylogenetic relationships are poorly resolved and taxon sampling is incomplete.",
+     "The yellow-billed shrike was formally described in 1809 as Lanius corvinus by the English naturalist George Shaw. The specific epithet is from Latin meaning \"raven-like\". Shaw based his account on \"La Grande-pie-grieche\" that had been described and illustrated in 1799 by the French naturalist François Levaillant. Levaillant had acquired a preserved specimen from a dealer and did not know its origin. In 1831, the French naturalist René Lesson introduced the genus Corvinella to accommodate the yellow-billed shrike and also designated the type location as Senegal. Based on the results of molecular genetic studies, this species has sometimes been placed in the genus Lanius, but the phylogenetic relationships are poorly resolved and taxon sampling is incomplete.",
      "Three subspecies are recognised:",
      "C. c. corvina (Shaw, G, 1809) – southern Mauritania and Senegal to Mali and northwestern Nigeria",
      "C. c. togoensis Neumann, OR, 1900 – Guinea and Sierra Leone to southern Chad and Sudan (Darfur)",
@@ -108,15 +108,15 @@
     "h": "Distribution",
     "level": 2,
     "paras": [
-     "The species is resident in tropical Africa, south of the Sahara and north of the equator, but is not present in the Horn of Africa. It is present in Benin, Burkina Faso, Cameroon, Central African Republic, Chad, Congo, the Democratic Republic of Congo, Côte d'Ivoire, Gambia, Ghana, Guinea, Guinea-Bissau, Kenya, Mali, Mauritania, Niger, Nigeria, Senegal, Sierra Leone, South Sudan, Sudan, Togo, and Uganda. It makes localised movements, but these have been little studied."
+     "The species is resident in tropical Africa, south of the Sahara and north of the Equator, but is not present in the Horn of Africa. It is present in Benin, Burkina Faso, Cameroon, Central African Republic, Chad, Congo, the Democratic Republic of Congo, Côte d'Ivoire, Gambia, Ghana, Guinea, Guinea-Bissau, Kenya, Mali, Mauritania, Niger, Nigeria, Senegal, Sierra Leone, South Sudan, Sudan, Togo, and Uganda. It makes localised movements, but these have been little studied."
     ]
    },
    {
     "h": "Behaviour and ecology",
     "level": 2,
     "paras": [
-     "This is a conspicuous and gregarious bird and a cooperative breeder, always seen in groups, often lined up on telephone wires. The nest is a cup structure in a bush or tree into which four or five eggs are laid. Only one female in a group breeds at a given time, with other members providing protection and food.",
-     "The yellow-billed shrike feeds on insects, which it locates from prominent look-out perches in trees, wires, or posts. They also sometimes eat small frogs, reptiles, and mice, but are not known to eat other birds or to form larders."
+     "This is a conspicuous and gregarious bird and a cooperative breeder, always seen in groups, often lined up on telephone lines. The nest is a cup structure in a bush or tree into which four or five eggs are laid. Only one female in a group breeds at a given time, with other members providing protection and food.",
+     "The yellow-billed shrike preys on insects and worms, which it locates from prominent look-out perches in trees, wires, or posts. They also sometimes prey on small frogs, reptiles, and mice, but are not known to prey on other birds or to form larders."
     ]
    },
    {

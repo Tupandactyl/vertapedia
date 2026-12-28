@@ -1,14 +1,22 @@
 {
  "sci": "Dactylocnemis pacificus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 102936,
   "name": "Dactylocnemis pacificus",
-  "observations": 244,
+  "observations": 259,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Dactylocnemis",
   "common": "Pacific Gecko"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629711952/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) roaming_eye, some rights reserved (CC BY-NC)",
+   "obs": 345530319,
+   "place": "Western Bay of Plenty, NZ-BP, NZ",
+   "date": "2026-03-27"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31204729/{size}.jpeg",
    "license": "cc-by",
@@ -24,14 +32,6 @@
    "obs": 244989251,
    "place": "Thames-Coromandel, NZ-WK, NZ",
    "date": "2024-09-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/629711952/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) roaming_eye, some rights reserved (CC BY-NC)",
-   "obs": 345530319,
-   "place": "Western Bay of Plenty, NZ-BP, NZ",
-   "date": "2026-03-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/683215043/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Dactylocnemis",
   "url": "https://en.wikipedia.org/wiki/Dactylocnemis",
-  "revision": 1369647021,
+  "revision": 1393549762,
   "sections": [
    {
     "h": null,

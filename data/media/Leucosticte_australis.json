@@ -1,14 +1,22 @@
 {
  "sci": "Leucosticte australis",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 9612,
   "name": "Leucosticte australis",
-  "observations": 985,
+  "observations": 1046,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Brown-capped_rosy_finch",
   "common": "Brown-capped Rosy-Finch"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/213624058/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Dean Hester, some rights reserved (CC BY)",
+   "obs": 125936503,
+   "place": "Trail Ridge Rd, Estes Park, CO 80517, USA",
+   "date": "2022-07-05"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/457915213/{size}.jpeg",
    "license": "cc-by-nc",
@@ -34,20 +42,20 @@
    "date": "2024-11-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177731360/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Tom Kennedy, some rights reserved (CC BY)",
-   "obs": 105867878,
-   "place": "Sandoval County, NM, USA",
-   "date": "2013-02-16"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/237068733/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Richard Littauer, some rights reserved (CC BY)",
    "obs": 138675008,
    "place": "Jefferson, CO 80456, USA",
    "date": "2020-01-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177731360/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Tom Kennedy, some rights reserved (CC BY)",
+   "obs": 105867878,
+   "place": "Sandoval County, NM, USA",
+   "date": "2013-02-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/383547440/{size}.jpg",
@@ -64,14 +72,6 @@
    "obs": 178928087,
    "place": "Bernalillo County, NM, USA",
    "date": "2010-02-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/176770782/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Tom Kennedy, some rights reserved (CC BY)",
-   "obs": 105363589,
-   "place": "Bernalillo County, NM, USA",
-   "date": "2010-12-12"
   }
  ],
  "wiki": {

@@ -1,10 +1,10 @@
 {
  "sci": "Anolis australis",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 1148909,
   "name": "Anolis australis",
-  "observations": 35,
+  "observations": 36,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Anolis_australis",
   "common": "Southern Stout Anole"
  },
@@ -50,6 +50,14 @@
    "date": "2021-10-05"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/762594068/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Omar Daniel Leon-Alvarado, some rights reserved (CC BY-NC)",
+   "obs": 414264096,
+   "place": "Pedernales, Dominican Republic",
+   "date": "2026-09-15"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/217579344/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Grown In Haiti, some rights reserved (CC BY-NC)",
@@ -64,14 +72,6 @@
    "obs": 256340389,
    "place": "La Hispaniola, Sud Department, HT",
    "date": "2018-04-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/256438809/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) gavin_miller, some rights reserved (CC BY-NC)",
-   "obs": 148868872,
-   "place": "José Francisco Peña Gómez (D. M.)., Dominican Republic",
-   "date": "2023-02-15"
   }
  ],
  "wiki": {

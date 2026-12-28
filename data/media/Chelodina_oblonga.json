@@ -1,10 +1,10 @@
 {
  "sci": "Chelodina oblonga",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 1304684,
   "name": "Chelodina oblonga",
-  "observations": 848,
+  "observations": 977,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Oblong_turtle",
   "common": "Southwestern Snake-necked Turtle"
  },
@@ -26,28 +26,20 @@
    "date": "2025-06-19"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/634115742/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) billbelson, some rights reserved (CC BY-NC)",
+   "obs": 347751964,
+   "place": "Geraldton WA, Australia",
+   "date": "2026-04-06"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28318031/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Cal Wood, some rights reserved (CC BY)",
    "obs": 18513705,
    "place": "Bindaree Park, Kingsley, WA, AU",
    "date": "2018-09-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/203095371/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) thebirdsites-com, some rights reserved (CC BY-NC)",
-   "obs": 120099996,
-   "place": "Perth WA, Australia",
-   "date": "2018-12-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/94723856/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Bryce van der Heide, some rights reserved (CC BY-NC)",
-   "obs": 59289846,
-   "place": "Albany, AU-WA, AU",
-   "date": "2020-09-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/447198661/{size}.jpeg",
@@ -58,33 +50,41 @@
    "date": "2024-11-02"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/94723856/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Bryce van der Heide, some rights reserved (CC BY-NC)",
+   "obs": 59289846,
+   "place": "Albany, AU-WA, AU",
+   "date": "2020-09-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/203095371/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) thebirdsites-com, some rights reserved (CC BY-NC)",
+   "obs": 120099996,
+   "place": "Perth WA, Australia",
+   "date": "2018-12-11"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/256353380/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Martin Costechareire, some rights reserved (CC BY-NC)",
    "obs": 148822969,
    "place": "Claremont Australie-Occidentale 6010, Australie",
    "date": "2022-11-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/512846423/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Dominic Williams, some rights reserved (CC BY)",
-   "obs": 285320553,
-   "place": "Western Australia, AU",
-   "date": "2025-05-29"
   }
  ],
  "wiki": {
   "title": "Oblong turtle",
   "url": "https://en.wikipedia.org/wiki/Oblong_turtle",
-  "revision": 1379311038,
+  "revision": 1390973904,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
      "The oblong turtle (Chelodina oblonga), also known commonly as the narrow-breasted snake-necked turtle, southwestern snake-necked turtle, (western) long-neck(ed) turtle, and as yaakan or booyi in Noongar language, is a species of turtle in the family Chelidae. The species is endemic to the southwestern part of Western Australia.",
-     "The species has been successfully bred in captivity in Cologne Zoological Garden and was once largely bred in captivity for the pet trade in Western Australia. with its lifespan well exceeding 40 years, with some reports indicating they may live for up to twice that long.",
+     "The species has been successfully bred in captivity in Cologne Zoological Garden and was once largely bred in captivity for the pet trade in Western Australia. There’s currently not enough research to determine the species’ exact lifespan, but it’s widely agreed upon that they live for at least 40 years, with many reports indicating they likely live for up to twice that long.",
      "While all turtles were once believed to be mute, a 2009 study found the reptile to have an acoustic repertoire of 12 unique vocalisations. Not only did this discovery lead to other related turtle species being disproven to be mute, it clearly indicates that C. oblonga is a socially interactive species, with a unique life cycle of no parental care during the incubation phase, no parental care in the nest to water phase, but a socially interactive and communal lifestyle as it develops. Being a long lived, social animal, reaching sexual maturity at an age of 12-15 years, along with its multiple displayed signs of learned behaviour are all characteristics that suggest this is an intelligent, highly misunderstood species."
     ]
    },
@@ -116,7 +116,7 @@
     "level": 2,
     "paras": [
      "Several non-native species of freshwater turtles have been introduced to the Perth region, including the red-eared slider (Trachemys scripta elegans), Murray River turtle (Emydura macquarii), and eastern snake-necked turtle (Chelodina longicollis). These are likely to be pet animals that have been released into waterways or lakes after being transported from the eastern side of the country.",
-     "While a pattern of isolation-by-distance drives population genomic structure across the oblong turtle distribution, several populations have been found to contain hybrid individuals of Chelodina longicollis x oblonga. Some of these individuals appeared to show genetic ancestry consistent with backcrossing between an F1 hybrid C. longicollis x oblonga and a pure C. oblonga individual, suggesting that hybrid offspring are fertile. This was further supported by the discovery and collection of a hybrid male  C. longicollis x oblonga and a pure female C. oblonga in July/August 2024, where a hatchling had also been observed. No other turtles were present in the enclosed waterbody which was further trapped after the collection of the second turtle.  DNA sequencing determined the male (collected by D. Williams on 31/07/2024) to be a hybrid, while the female (collected by the same person on 14/08/2024) was determined a pure C. longicollis. The known presence of the hatchling made this the first observed wild hybridisation event and the key evidence that backcrossing was likely occurring in wild populations. The implications of gene flow from C. longicollis into C. oblonga are currently unclear. It is also possible that oblong turtles are being moved across Australia, evidenced by the introduced population around Geraldton."
+     "While a pattern of isolation-by-distance drives population genomic structure across the oblong turtle distribution, several populations have been found to contain hybrid individuals of Chelodina longicollis x oblonga. Some of these individuals appeared to show genetic ancestry consistent with backcrossing between an F1 hybrid C. longicollis x oblonga and a pure C. oblonga individual, suggesting that hybrid offspring are fertile. It has also been found that hybrids can breed with C. longicollis and produce offspring, but it’s not yet clear if these individuals are fertile. This discovery was made upon the  collection of a hybrid male  C. longicollis x oblonga and a pure female C. longicollis in July/August 2024, where a hatchling had also been observed. No other turtles were present in the enclosed waterbody which was further trapped after the collection of the second turtle.  DNA sequencing determined the male (collected by D. Williams on 31/07/2024) to be a hybrid, while the female (collected by the same person on 14/08/2024) was determined a pure C. longicollis. The known presence of the hatchling made this the first observed wild hybridisation event and the key evidence that backcrossing was likely occurring in wild populations. The implications of gene flow from C. longicollis into C. oblonga are currently unclear. It is also possible that oblong turtles are being moved across Australia, evidenced by the introduced population around Geraldton."
     ]
    },
    {

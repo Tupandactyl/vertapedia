@@ -1,10 +1,10 @@
 {
  "sci": "Goniurosaurus kwangsiensis",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 539750,
   "name": "Goniurosaurus kwangsiensis",
-  "observations": 8,
+  "observations": 9,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Goniurosaurus_kwangsiensis",
   "common": "Guangxi cave gecko"
  },
@@ -26,6 +26,14 @@
    "date": "2026-09-04"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/118406058/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) dongfang-xiaoyao, some rights reserved (CC BY-NC)",
+   "obs": 72605485,
+   "place": "Guangxi, CN",
+   "date": "2021-04-01"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/432657084/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) ong-siau-kun, some rights reserved (CC BY-NC)",
@@ -37,7 +45,7 @@
  "wiki": {
   "title": "Goniurosaurus kwangsiensis",
   "url": "https://en.wikipedia.org/wiki/Goniurosaurus_kwangsiensis",
-  "revision": 1368817380,
+  "revision": 1386049699,
   "sections": [
    {
     "h": null,
@@ -48,5 +56,13 @@
    }
   ]
  },
- "curated": []
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/739441826/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) fugee, some rights reserved (CC BY-NC), uploaded by fugee",
+   "photo": 739441826,
+   "pos": 4
+  }
+ ]
 }

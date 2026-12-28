@@ -1,10 +1,10 @@
 {
  "sci": "Carpodacus rubicilloides",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 9651,
   "name": "Carpodacus rubicilloides",
-  "observations": 114,
+  "observations": 122,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Streaked_rosefinch",
   "common": "Streaked Rosefinch"
  },
@@ -34,12 +34,28 @@
    "date": "2017-07-15"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/770072657/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) 龙栩川, some rights reserved (CC BY-NC)",
+   "obs": 418005725,
+   "place": "中国西藏自治区拉萨市曲水县",
+   "date": "2026-02-13"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/609421669/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Kelly Hu, some rights reserved (CC BY-NC)",
    "obs": 335462694,
    "place": "哈熊沟",
    "date": "2025-07-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/777050369/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) p_concolor, some rights reserved (CC BY-NC)",
+   "obs": 421428924,
+   "place": "Inside Luobu Linka, No.21, Luobu Linka Road, Lhasa, Xizang Zizhiqu, CN",
+   "date": "2026-02-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/633847639/{size}.jpg",
@@ -56,22 +72,6 @@
    "obs": 290116462,
    "place": "Xiaojin County, Ngawa Tibetan and Qiang Autonomous Prefecture, Sichuan, China",
    "date": "2025-06-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601320801/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Jiao Sun (孙娇), some rights reserved (CC BY)",
-   "obs": 331469033,
-   "place": "Yadong County, Shigatse, Tibet, China",
-   "date": "2024-06-18"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/519680425/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Lin, Zhanyi, some rights reserved (CC BY-NC)",
-   "obs": 288951445,
-   "place": "中国青海省海北藏族自治州门源回族自治县",
-   "date": "2025-06-07"
   }
  ],
  "wiki": {

@@ -1,10 +1,10 @@
 {
  "sci": "Lepidochelys olivacea",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 39670,
   "name": "Lepidochelys olivacea",
-  "observations": 6460,
+  "observations": 6798,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Olive_ridley_sea_turtle",
   "common": "Olive Ridley Sea Turtle"
  },
@@ -18,6 +18,14 @@
    "date": "2014-12-14"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53071004/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) gavinh, some rights reserved (CC BY-NC)",
+   "obs": 33769285,
+   "place": "Vancouver Island, Port Alberni, BC, CA",
+   "date": "2019-09-30"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/158956388/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Bill Levine, some rights reserved (CC BY)",
@@ -26,12 +34,12 @@
    "date": "2021-09-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53071004/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) gavinh, some rights reserved (CC BY-NC)",
-   "obs": 33769285,
-   "place": "Vancouver Island, Port Alberni, BC, CA",
-   "date": "2019-09-30"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/586061579/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Esteban Saavedra Del Rayo, some rights reserved (CC BY-NC-SA)",
+   "obs": 323856582,
+   "place": "Mexico",
+   "date": "2025-10-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/612519569/{size}.jpg",
@@ -64,26 +72,18 @@
    "obs": 126821262,
    "place": "Hawaii, US",
    "date": "2012-07-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/464127726/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Teja Yantrapalli, some rights reserved (CC BY)",
-   "obs": 258655742,
-   "place": "Andhra Pradesh, IN",
-   "date": "2025-01-15"
   }
  ],
  "wiki": {
   "title": "Olive ridley sea turtle",
   "url": "https://en.wikipedia.org/wiki/Olive_ridley_sea_turtle",
-  "revision": 1378052141,
+  "revision": 1390842731,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The olive ridley sea turtle (Lepidochelys olivacea), also known commonly as the Pacific ridley sea turtle, is a species of turtle in the family Cheloniidae. The species is the second-smallest and most abundant of all sea turtles found in the world. L. olivacea is found in warm and tropical waters, primarily in the Pacific and Indian Oceans, but also in the warm waters of the Atlantic Ocean.",
+     "The olive ridley sea turtle (Lepidochelys olivacea), also known commonly as the Pacific ridley sea turtle, is a species of turtle in the family Cheloniidae. The species is the second-smallest and most abundant of all sea turtles found in the world . L. olivacea is found in warm and tropical waters, primarily in the Pacific and Indian Oceans, but also in the warm waters of the Atlantic Ocean.",
      "This turtle and the related Kemp's ridley sea turtle are best known for their unique synchronised mass nestings called arribadas, where thousands of females come together on the same beach to lay eggs."
     ]
    },
@@ -122,6 +122,7 @@
      "Olive ridley turtles exhibit two different nesting behaviours: solitary nesting (the most prevalent) and synchronized mass nesting, termed arribadas. They are unique among sea turtle species in the latter behaviour, for which they are best known. Females return to the same beach from where they hatched, to lay their eggs. They lay their eggs in conical nests about 1.5 ft (0.46 m) deep, which they laboriously dig with their hind flippers. In the Indian Ocean, Arabian Sea near Honavar in Karnataka , the majority of Olive Ridleys nest in two or three large assemblies near Gahirmatha in Odisha. The coast of Odisha in India is one of the largest mass nesting sites for the Olive Ridley, along with the coasts of Mexico and Costa Rica. In 1991, over 600,000 turtles nested along the coast of Odisha in one week. Solitary nesting also occurs in Lothian Island Wildlife Sanctuary in West Bengal and along the Coromandel Coast and Sri Lanka, but in scattered locations. However, olive ridleys are considered a rarity in most areas of the Indian Ocean. Some nesting populations exist in islands of Bangladesh near Cox's Bazar.",
      "They are also rare in the western and central Pacific, with known arribadas occurring only within the tropical eastern Pacific, in Central America and Mexico. In Costa Rica, they occur at Nancite and Ostional beach, and a third arribada beach seems to be emerging at Corozalito. Two active arribada beaches are located in Nicaragua, Chacocente and La Flor, with a smaller arribada beach of unknown status on the Pacific coast of Panama. Historically, arribadas happened at several beaches in Mexico, but in the present arribadas are only observed at Playa Escobilla and Morro Ayuda in Oaxaca, and Ixtapilla in Michoacan.",
      "Although olive ridleys are famed for their arribadas, most of the known nesting beaches are only frequented by solitarily nesting females and support a relatively small quantity of nests (100 to 3,000 nests). The overall contribution and importance of solitary nesting females to the population may be underestimated by the scientific community as the hatching success rate of nests at arribada beaches is generally low, but high at solitary nesting beaches.",
+     "Recently the turtles have been found nesting on Torrance Beach (Los Angeles County) and Seal Beach (Orange County) in Southern California.",
      "Isolated, irregular nesting events also sporadically occur within the species' range."
     ]
    },

@@ -1,10 +1,10 @@
 {
  "sci": "Paralaudakia caucasia",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 318730,
   "name": "Paralaudakia caucasia",
-  "observations": 2020,
+  "observations": 2065,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Laudakia_caucasia",
   "common": "Caucasian Agama"
  },
@@ -12,7 +12,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/202249612/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Геннадий, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Геннадий Колотин, some rights reserved (CC BY-NC)",
    "obs": 119628986,
    "place": "Буйнакский р-н, Респ. Дагестан, Россия",
    "date": "2022-05-02"
@@ -58,20 +58,20 @@
    "date": "2021-04-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/89120314/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) rolandgschier, some rights reserved (CC BY-NC)",
-   "obs": 55948282,
-   "place": "Shemiranat, Tehran Province, Iran",
-   "date": "2020-08-09"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/708236812/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Houman Doroudi, some rights reserved (CC BY-NC)",
    "obs": 386798735,
    "place": "Shemiranat, Tehran Province, Iran",
    "date": "2015-04-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/89120314/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) rolandgschier, some rights reserved (CC BY-NC)",
+   "obs": 55948282,
+   "place": "Shemiranat, Tehran Province, Iran",
+   "date": "2020-08-09"
   }
  ],
  "wiki": {

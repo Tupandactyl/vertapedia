@@ -1,10 +1,10 @@
 {
  "sci": "Himatione sanguinea",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 10684,
   "name": "Himatione sanguinea",
-  "observations": 2635,
+  "observations": 2733,
   "wikipedia_url": "https://en.wikipedia.org/wiki/ʻApapane",
   "common": "ʻApapane"
  },
@@ -27,8 +27,8 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/173351426/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David Rankin, some rights reserved (CC BY-NC)",
+   "license": "cc-by",
+   "attribution": "(c) David Rankin, some rights reserved (CC BY)",
    "obs": 103559852,
    "place": "Hawaii County, HI, USA",
    "date": "2011-02-15"
@@ -50,20 +50,20 @@
    "date": "2025-02-13"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/552940847/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 306606415,
+   "place": "Hawaii County, HI, USA",
+   "date": "2025-01-09"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248013934/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Grigory Heaton, some rights reserved (CC BY-NC)",
    "obs": 144497924,
    "place": "Kauai County, HI, USA",
    "date": "2022-12-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/480174331/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Balaji Devarajan, some rights reserved (CC BY-NC)",
-   "obs": 267211647,
-   "place": "Island of Hawai'i, Hawaii, USA",
-   "date": "2025-03-17"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/420490149/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "ʻApapane",
   "url": "https://en.wikipedia.org/wiki/%CA%BBApapane",
-  "revision": 1332447706,
+  "revision": 1391336414,
   "sections": [
    {
     "h": null,

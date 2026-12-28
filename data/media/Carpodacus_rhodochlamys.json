@@ -1,22 +1,14 @@
 {
  "sci": "Carpodacus rhodochlamys",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 204479,
   "name": "Carpodacus rhodochlamys",
-  "observations": 248,
+  "observations": 259,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Red-mantled_rosefinch",
   "common": "Red-mantled Rosefinch"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29066238/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Olga Sivokon, some rights reserved (CC BY-NC)",
-   "obs": 18957994,
-   "place": "Медеуский район, Алматы, Казахстан",
-   "date": "2017-12-27"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593944802/{size}.jpg",
    "license": "cc0",
@@ -26,12 +18,44 @@
    "date": "2025-05-05"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251311214/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dmitry Dubikovskiy, some rights reserved (CC BY-NC)",
+   "obs": 146204484,
+   "place": "Kosh-Agachskiy rayon, RU-GA, RU",
+   "date": "2023-01-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29066238/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Olga Sivokon, some rights reserved (CC BY-NC)",
+   "obs": 18957994,
+   "place": "Медеуский район, Алматы, Казахстан",
+   "date": "2017-12-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/752773248/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) beilan, some rights reserved (CC BY-NC)",
+   "obs": 409416144,
+   "place": "中国新疆维吾尔自治区塔城地区托里县",
+   "date": "2026-10-07"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/457426524/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Наталия, some rights reserved (CC BY-NC)",
    "obs": 255267952,
    "place": "Kosh-Agachskiy rayon, RU-GA, RU",
    "date": "2024-12-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/623557820/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) petr_hajduk, some rights reserved (CC BY-NC)",
+   "obs": 342417584,
+   "place": "MGXJ+67, Кашка-Суу, Кыргызстан",
+   "date": "2026-03-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/247980093/{size}.jpg",
@@ -48,44 +72,32 @@
    "obs": 146204492,
    "place": "Kosh-Agachskiy rayon, RU-GA, RU",
    "date": "2023-01-05"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/685179527/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Yuxuan Liu, some rights reserved (CC BY-NC)",
-   "obs": 374844291,
-   "place": "中国新疆维吾尔自治区伊犁哈萨克自治州新源县独库公路拉尔敦达坂",
-   "date": "2023-07-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/608593734/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Irina Kalashnikova, some rights reserved (CC BY-NC)",
-   "obs": 335051261,
-   "place": "Бостандыкский район, Алматы, Казахстан",
-   "date": "2026-01-17"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252506100/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Илья Сухов, some rights reserved (CC BY-NC)",
-   "obs": 146816725,
-   "place": "Кош-Агачский р-н, Респ. Алтай, Россия",
-   "date": "2023-01-05"
   }
  ],
  "wiki": {
   "title": "Red-mantled rosefinch",
   "url": "https://en.wikipedia.org/wiki/Red-mantled_rosefinch",
-  "revision": 1315281095,
+  "revision": 1390060789,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The red-mantled rosefinch (Carpodacus rhodochlamys) is a species of finch in the family Fringillidae.",
-     "It is found in Afghanistan, China, India, Iran, Kyrgyzstan, Kazakhstan, Mongolia, Pakistan, Russia, and Tajikistan.",
-     "Its natural habitats are temperate forest and boreal shrubland."
+     "The red-mantled rosefinch (Carpodacus rhodochlamys) is a species of finch in the family Fringillidae. It is found in Afghanistan, China, India, Iran, Kyrgyzstan, Kazakhstan, Mongolia, Pakistan, Russia, and Tajikistan. Its natural habitats are temperate forest and boreal shrubland."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "The red-mantled rosefinch reaches an average length of 15–18 cm (5.9–7.1 in). Males are largely pink-and-crimson. Their heads are a vibrant crimson-red, streaked blackish on the back of the neck, and with many frosted silvery-white feather tips across the face. The upperparts are largely a pink-hued brown with black streaking. The underparts are lilac pink, with a crimson throat. The rump is rich pink and the flanks have a brown wash. Females are pale greyish-brown birds with a heavily streaked appearance."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "The red-mantled rosefinch is native to high-elevation mountains and plateaus in Central Asia. It inhabits the Tian Shan mountain range from Afghanistan north into Xinjiang, Kazakhstan, and Mongolia. It is a denizen of highland juniper woodlands and connifer forests during the summer, when it is found at elevations of 2,700–4,900 m (8,900–16,100 ft). It descends to lower elevations in winter and can be seen down to 1,200 m (3,900 ft). It also occurs in a somewhat larger range of habitats, such as open woodland, gardens, and human settlements."
     ]
    }
   ]

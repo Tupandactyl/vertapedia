@@ -1,10 +1,10 @@
 {
  "sci": "Graptemys pseudogeographica",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 39847,
   "name": "Graptemys pseudogeographica",
-  "observations": 5245,
+  "observations": 5374,
   "wikipedia_url": "http://en.wikipedia.org/wiki/False_map_turtle",
   "common": "False Map Turtle"
  },
@@ -26,14 +26,6 @@
    "date": "2018-05-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98196553/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jared Gorrell, some rights reserved (CC BY-NC)",
-   "obs": 61369737,
-   "place": "Cass County, IL, USA",
-   "date": "2020-09-30"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101831728/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Sal Scibetta, some rights reserved (CC BY-NC)",
@@ -42,20 +34,20 @@
    "date": "2020-10-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2973473/{size}.JPG",
-   "license": "cc-by-nc",
-   "attribution": "(c) Opuntia Cadereytensis, some rights reserved (CC BY-NC)",
-   "obs": 2647987,
-   "place": "Chicago Botanic Garden, Chicago, IL.",
-   "date": "2009-06-12"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66935550/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) texasturtles, some rights reserved (CC BY-NC)",
    "obs": 42165224,
    "place": "McLennan County, US-TX, US",
    "date": "2019-09-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2973473/{size}.JPG",
+   "license": "cc-by-nc",
+   "attribution": "(c) Opuntia Cadereytensis, some rights reserved (CC BY-NC)",
+   "obs": 2647987,
+   "place": "Chicago Botanic Garden, Chicago, IL.",
+   "date": "2009-06-12"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55502520/{size}.jpeg",
@@ -72,6 +64,14 @@
    "obs": 41083469,
    "place": "Texas, US",
    "date": "2019-06-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12470132/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Grover J. Brown, some rights reserved (CC BY-NC)",
+   "obs": 9217863,
+   "place": "Texas, US",
+   "date": "2017-06-12"
   }
  ],
  "wiki": {

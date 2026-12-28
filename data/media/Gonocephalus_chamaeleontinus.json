@@ -1,10 +1,10 @@
 {
  "sci": "Gonocephalus chamaeleontinus",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 31656,
   "name": "Gonocephalus chamaeleontinus",
-  "observations": 395,
+  "observations": 406,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Gonocephalus_chamaeleontinus",
   "common": "Chameleon Forest Dragon"
  },
@@ -18,20 +18,20 @@
    "date": "2025-12-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/165815782/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Auzan Sukaton, some rights reserved (CC BY-NC)",
-   "obs": 99467688,
-   "place": "Pandeglang Regency, Banten, Indonesia",
-   "date": "2021-07-29"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/168754460/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Ahmad Rizaldi, some rights reserved (CC BY-NC)",
    "obs": 101071664,
    "place": "Lampung, ID",
    "date": "2021-11-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/165815782/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Auzan Sukaton, some rights reserved (CC BY-NC)",
+   "obs": 99467688,
+   "place": "Pandeglang Regency, Banten, Indonesia",
+   "date": "2021-07-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/258341904/{size}.jpeg",
@@ -50,14 +50,6 @@
    "date": "2024-03-16"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/543222360/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Guillermo C. Amico, some rights reserved (CC BY-NC)",
-   "obs": 301458244,
-   "place": "Mersing, Johor, Malasia",
-   "date": "2025-07-07"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/563268355/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Damar, some rights reserved (CC BY-NC)",
@@ -66,12 +58,20 @@
    "date": "2025-09-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/454177272/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/543222360/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Awan Triaji, some rights reserved (CC BY-NC)",
-   "obs": 253629684,
-   "place": "Banyunganti, Jatimulyo, Kec. Girimulyo, Kabupaten Kulon Progo, Daerah Istimewa Yogyakarta, Indonesia",
-   "date": "2024-11-30"
+   "attribution": "(c) Guillermo C. Amico, some rights reserved (CC BY-NC)",
+   "obs": 301458244,
+   "place": "Mersing, Johor, Malasia",
+   "date": "2025-07-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/554133667/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Finn Klessmann, some rights reserved (CC BY-NC)",
+   "obs": 307235822,
+   "place": "Aceh Tenggara, Aceh, Indonesien",
+   "date": "2025-04-13"
   }
  ],
  "wiki": {

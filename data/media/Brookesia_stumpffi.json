@@ -1,10 +1,10 @@
 {
  "sci": "Brookesia stumpffi",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 32923,
   "name": "Brookesia stumpffi",
-  "observations": 331,
+  "observations": 367,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Brookesia_stumpffi",
   "common": "Plated Leaf Chameleon"
  },
@@ -18,12 +18,28 @@
    "date": "2014-01-03"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/184823174/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 109639264,
+   "place": "Amber Mountain National Park, Madagascar",
+   "date": "2005-10-09"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/598972936/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Samuel GUIRAUDOU, some rights reserved (CC BY)",
    "obs": 330343750,
    "place": "Nosy-Be, Madagascar",
    "date": "2025-11-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/104120438/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 64732809,
+   "place": "Tanambao Marivorahona, Diana, Madagascar",
+   "date": "2015-02-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/48863769/{size}.jpeg",
@@ -56,22 +72,6 @@
    "obs": 205543266,
    "place": "Mont Lokobe, Province d'Antsiranana, MG",
    "date": "2024-04-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253989346/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jean-Jacques Argoud, some rights reserved (CC BY-NC)",
-   "obs": 147588828,
-   "place": "Madagascar",
-   "date": "2007-01-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251882995/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) sarahm51, some rights reserved (CC BY-NC)",
-   "obs": 146500286,
-   "place": "J86R+69M, Ampasipohy, Madagascar",
-   "date": "2022-12-11"
   }
  ],
  "wiki": {
@@ -144,5 +144,34 @@
    }
   ]
  },
- "curated": []
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61706/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC), uploaded by Daniel Austin",
+   "photo": 61706,
+   "pos": 0
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61708/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC), uploaded by Daniel Austin",
+   "photo": 61708,
+   "pos": 1
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/62694/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC), uploaded by Daniel Austin",
+   "photo": 62694,
+   "pos": 2
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61676/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC), uploaded by Daniel Austin",
+   "photo": 61676,
+   "pos": 3
+  }
+ ]
 }

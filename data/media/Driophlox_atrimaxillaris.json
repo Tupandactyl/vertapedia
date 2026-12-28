@@ -1,22 +1,14 @@
 {
  "sci": "Driophlox atrimaxillaris",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 1586411,
   "name": "Driophlox atrimaxillaris",
-  "observations": 183,
+  "observations": 192,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Black-cheeked_ant_tanager",
   "common": "Black-cheeked Ant-Tanager"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/388258846/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) claytaylor, some rights reserved (CC BY-NC)",
-   "obs": 219361968,
-   "place": "Puntarenas, CR",
-   "date": "2023-06-29"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345927048/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 196477873,
    "place": "Golfito, CR-PU, CR",
    "date": "2024-01-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/388258846/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) claytaylor, some rights reserved (CC BY-NC)",
+   "obs": 219361968,
+   "place": "Puntarenas, CR",
+   "date": "2023-06-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/420351990/{size}.jpeg",
@@ -42,14 +42,6 @@
    "date": "2023-11-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/412697980/{size}.png",
-   "license": "cc-by-nc",
-   "attribution": "(c) Michael Shoop, some rights reserved (CC BY-NC)",
-   "obs": 232316468,
-   "place": "Puntarenas, CR",
-   "date": "2024-07-22"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/352270462/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Desmond MacNeal, some rights reserved (CC BY-NC)",
@@ -58,12 +50,12 @@
    "date": "2024-01-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348771991/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Ken-ichi Ueda, some rights reserved (CC BY)",
-   "obs": 197947217,
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/412697980/{size}.png",
+   "license": "cc-by-nc",
+   "attribution": "(c) Michael Shoop, some rights reserved (CC BY-NC)",
+   "obs": 232316468,
    "place": "Puntarenas, CR",
-   "date": "2024-01-24"
+   "date": "2024-07-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/537672506/{size}.jpg",
@@ -72,6 +64,14 @@
    "obs": 298494584,
    "place": "Puntarenas, CR",
    "date": "2018-10-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/348771991/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Ken-ichi Ueda, some rights reserved (CC BY)",
+   "obs": 197947217,
+   "place": "Puntarenas, CR",
+   "date": "2024-01-24"
   }
  ],
  "wiki": {

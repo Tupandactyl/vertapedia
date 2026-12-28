@@ -1,10 +1,10 @@
 {
  "sci": "Lophosaurus boydii",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 539911,
   "name": "Lophosaurus boydii",
-  "observations": 1286,
+  "observations": 1425,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Boyd's_forest_dragon",
   "common": "Boyd's Forest Dragon"
  },
@@ -34,14 +34,6 @@
    "date": "2026-07-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/99013088/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) hjkiernan, some rights reserved (CC BY-NC)",
-   "obs": 61844203,
-   "place": "Cape Tribulation Road, Cape Tribulation, QLD, AU",
-   "date": "2020-10-06"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354327961/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) samdistefano, some rights reserved (CC BY-NC)",
@@ -56,6 +48,14 @@
    "obs": 335696994,
    "place": "Malanda QLD 4885, Australia",
    "date": "2026-01-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/99013088/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) hjkiernan, some rights reserved (CC BY-NC)",
+   "obs": 61844203,
+   "place": "Cape Tribulation Road, Cape Tribulation, QLD, AU",
+   "date": "2020-10-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/108132857/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Boyd's forest dragon",
   "url": "https://en.wikipedia.org/wiki/Boyd%27s_forest_dragon",
-  "revision": 1378387609,
+  "revision": 1392094878,
   "sections": [
    {
     "h": null,

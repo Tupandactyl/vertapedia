@@ -1,18 +1,18 @@
 {
  "sci": "Corytophanes cristatus",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 83516,
   "name": "Corytophanes cristatus",
-  "observations": 3645,
+  "observations": 3833,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Helmeted_iguana",
   "common": "Helmeted Iguana"
  },
  "photos": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/38310918/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Khristian Venegas Valencia, some rights reserved (CC BY-NC)",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Khristian Venegas Valencia, some rights reserved (CC BY-NC-SA)",
    "obs": 24772188,
    "place": "Reserva Natural Hacienda San Pedro",
    "date": "2019-05-06"
@@ -42,20 +42,20 @@
    "date": "2021-10-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/116071338/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Josue Ramos Galdamez, some rights reserved (CC BY-NC)",
-   "obs": 71307801,
-   "place": "La Ceiba, Honduras",
-   "date": "2020-01-04"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/187949275/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Zulma Correa Bernal, some rights reserved (CC BY-NC)",
    "obs": 111342366,
    "place": "Puerto Boyacá, Boyacá, Colombia",
    "date": "2019-10-06"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/116071338/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Josue Ramos Galdamez, some rights reserved (CC BY-NC)",
+   "obs": 71307801,
+   "place": "La Ceiba, Honduras",
+   "date": "2020-01-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/343283479/{size}.jpeg",

@@ -1,10 +1,10 @@
 {
  "sci": "Testudo marginata",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 40038,
   "name": "Testudo marginata",
-  "observations": 3510,
+  "observations": 3665,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Marginated_tortoise",
   "common": "Marginated Tortoise"
  },
@@ -26,11 +26,27 @@
    "date": "2021-10-27"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/607481718/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Matteo Bonvicini, some rights reserved (CC BY-NC)",
+   "obs": 334508463,
+   "place": "Keramikos, Athens, Greece",
+   "date": "2024-04-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/758374405/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Valentina, some rights reserved (CC BY-NC)",
+   "obs": 412174895,
+   "place": "Italy",
+   "date": "2026-11-01"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53110667/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) lpd2, some rights reserved (CC BY-NC)",
    "obs": 33791453,
-   "place": "Alpes-Maritimes, Provence-Alpes-Côte d'Azur, FR",
+   "place": "06410 Biot, France",
    "date": "2019-10-03"
   },
   {
@@ -56,28 +72,12 @@
    "obs": 354733127,
    "place": "Medio Campidano, Sardegna, IT",
    "date": "2026-04-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/316872027/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Michał Górski, some rights reserved (CC BY-NC)",
-   "obs": 181808350,
-   "place": "Italy",
-   "date": "2018-09-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/390300487/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) msb1954thornhill, some rights reserved (CC BY-NC)",
-   "obs": 220446421,
-   "place": "Athens, Greece",
-   "date": "2024-05-12"
   }
  ],
  "wiki": {
   "title": "Marginated tortoise",
   "url": "https://en.wikipedia.org/wiki/Marginated_tortoise",
-  "revision": 1354641597,
+  "revision": 1384837674,
   "sections": [
    {
     "h": null,
@@ -92,8 +92,7 @@
     "paras": [
      "The marginated tortoise was formally described by German naturalist Johann David Schoepff in 1789; its specific epithet marginata is a straightforward derivation from the Latin term for 'marginated'.",
      "The nominate subspecies is the Greek marginated tortoise, Testudo marginata marginata. Three additional subspecies of marginated tortoises have been named:",
-     "The Sardinian marginated tortoise (T. m. sarda) is the name usually used to separate the population on the island of Sardinia. These tortoises have less strongly bent tiles in the posterior of their carapaces, and the posterior of the carapace is almost smooth compared with the saw-like T. m. marginata. Clearly distinct according to morphology and entirely allopatric, it cannot be distinguished by mtDNA cytochrome b and nDNA ISSR sequence analysis. Lineage sorting has not occurred to a considerable degree; consequently, the more geographically isolated Sardinian population is presumably of quite recent origin.",
-     "Indeed, it appears to derive from a deliberate introduction by humans. Though it is not clear whether this occurred in prehistoric times or more recently, this might be resolved by dating subfossil remains. Sequence evolution at least in mtDNA is known to proceed much more slowly in some turtles and tortoises than in others; the rate of the mitochondrial 12S rRNA gene in Testudo is probably a rather low 1.0–1.6% per million years (as this fits best the paleobiogeographical situation), limiting the resolution provided by molecular systematics.",
+     "The Sardinian marginated tortoise (T. m. sarda) is the name usually used, but not scientifically accepted, to separate the population on the island of Sardinia. The population of Sardinia is, in fact, of recent origin as demonstrated by DNA analysis. Anecdotally, these tortoises have supposed to be distinguished by a few morphological characters (such as strongly bent tiles in the posterior of their carapaces and the shape of the posterior of the carapace), but scientific data recordings are lacking. Although entirely allopatric, it cannot be distinguished by mtDNA cytochrome b and nDNA ISSR sequence analysis. Lineage sorting has not occurred to a considerable degree; consequently, the more geographically isolated Sardinian population is presumably of quite recent origin and due to deliberate human introduction. Though it is not clear whether this occurred in prehistoric times or more recently, this might be resolved by dating subfossil remains. Sequence evolution at least in mtDNA is known to proceed much more slowly in some turtles and tortoises than in others; the rate of the mitochondrial 12S rRNA gene in Testudo is probably a rather low 1.0–1.6% per million years (as this fits best the paleobiogeographical situation), limiting the resolution provided by molecular systematics.",
      "An extinct subspecies described as T. m. cretensis persisted on Crete before the end of the last ice age, presumably larger than mainland tortoises. However, numerous additional fossils have since refuted the validity of this subspecies.",
      "A population of small and light-colored marginated tortoises exists on the southwestern coast of the Peloponnesus, between Kalamata and south of Stoupa. The so-called \"dwarf marginated tortoise\" was described as a new species Testudo weissingeri, but it is not recognizably distinct phylogenetically. Unlike the Sardinian population, it occupies an extremely restricted range with very arid habitat, and its apomorphies seem related to this. Considering ice age-associated climate and sea level changes, this population is probably not older than a few thousand years; as it is not geographically isolated, it should be considered a local form, and not even a subspecies T. m. weissingeri. Notably, a similar situation is found in Hermann's tortoises living in the same region.",
      "Testudo marginata is also closely related to the Greek or common tortoise (Testudo graeca). Both have very similar bodily characteristics—oblong carapaces, large scales on the front legs, large coverings for the head and cone-like scales on the upper thighs, undivided tail coverings, moveable stomach plates, and lack of tail spikes. Presumably, Testudo marginata diverged from ancestral Testudo graeca as a population more suited for life in the mountainous regions. Evidence in favor of this is the wide geographical region and the extremely large number of subspecies of Testudo graeca, including a subspecies in Turkey with strongly bent carapace tiles, like the marginated tortoise. Testudo marginata on the other hand, despite the two subspecies, presents a much more unified appearance, which points toward an earlier appearance in evolutionary history. In captivity, the two species often cross-breed, but this should be avoided.",

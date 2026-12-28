@@ -1,6 +1,6 @@
 {
  "sci": "Phelsuma roesleri",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 109258,
   "name": "Phelsuma roesleri",
@@ -16,6 +16,14 @@
    "obs": 190769557,
    "place": "Diana, MG-AS, MG",
    "date": "2022-04-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61695/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC)",
+   "obs": 36746,
+   "place": "Diana, MG-AS, MG",
+   "date": "2005-12-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112431086/{size}.jpg",
@@ -70,13 +78,18 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61695/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC), uploaded by Daniel Austin",
+   "photo": 61695,
+   "pos": 0
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112431086/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) kenbehrens, some rights reserved (CC BY-NC)",
    "photo": 112431086,
    "pos": 1
   }
- ],
- "commons": [],
- "commons_checked": "2026-11-16"
+ ]
 }

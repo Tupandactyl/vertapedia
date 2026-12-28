@@ -1,10 +1,10 @@
 {
  "sci": "Correlophus ciliatus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 200209,
   "name": "Correlophus ciliatus",
-  "observations": 1062,
+  "observations": 1126,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Crested_gecko",
   "common": "Crested Giant Gecko"
  },
@@ -18,6 +18,14 @@
    "date": "2019-02-28"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/758294815/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Carole BERNARD, some rights reserved (CC BY-NC)",
+   "obs": 412231215,
+   "place": "Sud, NC",
+   "date": "2026-11-01"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/33603685/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Lennart Hudel, some rights reserved (CC BY)",
@@ -26,20 +34,20 @@
    "date": "2019-03-17"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/215177264/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Peter Rowland, some rights reserved (CC BY-NC)",
-   "obs": 126801533,
-   "place": "Sud, NC",
-   "date": "1994-08-14"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/175657940/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Pierre-Louis Stenger, some rights reserved (CC BY-NC)",
    "obs": 104785300,
    "place": "Sud, NC",
    "date": "2022-01-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/215177264/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Peter Rowland, some rights reserved (CC BY-NC)",
+   "obs": 126801533,
+   "place": "Sud, NC",
+   "date": "1994-08-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/440517568/{size}.jpeg",
@@ -56,20 +64,12 @@
    "obs": 289755420,
    "place": "Sud, NC",
    "date": "2025-06-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/521188626/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) stephentho, some rights reserved (CC BY-NC)",
-   "obs": 289755579,
-   "place": "Sud, NC",
-   "date": "2025-06-07"
   }
  ],
  "wiki": {
   "title": "Crested gecko",
   "url": "https://en.wikipedia.org/wiki/Crested_gecko",
-  "revision": 1377405015,
+  "revision": 1387642933,
   "sections": [
    {
     "h": null,
@@ -112,7 +112,7 @@
     "h": "Habitat and behavior",
     "level": 3,
     "paras": [
-     "The crested gecko is a mostly arboreal species, preferring to inhabit the lower canopy and understory of the New Caledonia rainforests. It is able to jump long distances between branches to move to new locations. It is nocturnal and will generally spend the daylight hours sleeping in secure spots in high branches."
+     "The crested gecko is a mostly arboreal species, preferring to inhabit the lower canopy and understory of the New Caledonia rainforests.Crested geckos make a high pitched chirping sound to attract mates or scare off predators, and when startled, they may stand up on their hind legs and open their mouths wide to look threatening. It is able to jump long distances between branches to move to new locations. It is nocturnal and will generally spend the daylight hours sleeping in secure spots in high branches."
     ]
    },
    {
@@ -126,7 +126,7 @@
     "h": "Reproduction",
     "level": 3,
     "paras": [
-     "Little is known about the wild reproductive behavior of the crested gecko. Available information has been obtained from captive animals. Females generally lay two eggs per clutch, which hatch 60–150 days after they are laid. A female crested gecko only has to mate with a male once in order to lay 2 eggs every 4–6 weeks for a breeding cycle of upwards of 8–10 months. After a breeding cycle, females in the wild go through a \"cooling\" cycle, usually prompted by slight temperature and daylight changes over the winter season. During this time, the females are able to regain the body mass and nutrients they lost during egg-laying.",
+     "Little is known about the wild reproductive behavior of the crested gecko. Available information has been obtained from captive animals. Females generally lay two eggs per clutch, which hatch 60–150 days after they are laid. In crested geckos, the sex of the hatchlings is not determined by genetics, but by the temperature of the eggs during incubation warmer, temperatures produce more males, while cooler temperatures produce more females. A female crested gecko only has to mate with a male once in order to lay 2 eggs every 4–6 weeks for a breeding cycle of upwards of 8–10 months. After a breeding cycle, females in the wild go through a \"cooling\" cycle, usually prompted by slight temperature and daylight changes over the winter season. During this time, the females are able to regain the body mass and nutrients they lost during egg-laying.",
      "The crested gecko has two small sacs for calcium on the roof of its mouth. If an egg-laying female does not have enough calcium her sac will be depleted, and she can suffer from calcium deficiency. This can lead to a calcium crash, in which the female appears shaky or wobbly, lethargic, has a lack of appetite, and can even result in death. Calcium supplements exist for the crested gecko in captivity, although it is unknown how specimens in the wild sustain their supply.",
      "Newly hatched crested geckos will generally not eat until after they have shed and eaten their skin for the first time, having relied until then on the remains of their yolk sack for nutrition."
     ]

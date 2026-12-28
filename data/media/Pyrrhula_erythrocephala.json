@@ -1,10 +1,10 @@
 {
  "sci": "Pyrrhula erythrocephala",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 9467,
   "name": "Pyrrhula erythrocephala",
-  "observations": 197,
+  "observations": 204,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Red-headed_bullfinch",
   "common": "Red-headed Bullfinch"
  },
@@ -42,14 +42,6 @@
    "date": "2025-05-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/454430474/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) William K, some rights reserved (CC BY-NC)",
-   "obs": 253777739,
-   "place": "Bumthang, Bhutan",
-   "date": "2024-11-13"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/297663348/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Avinash Bhagat, some rights reserved (CC BY-NC)",
@@ -58,12 +50,20 @@
    "date": "2017-05-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/297663341/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/454430474/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Avinash Bhagat, some rights reserved (CC BY-NC)",
-   "obs": 171532811,
-   "place": "Sikkim, India",
-   "date": "2017-05-10"
+   "attribution": "(c) William K, some rights reserved (CC BY-NC)",
+   "obs": 253777739,
+   "place": "Bumthang, Bhutan",
+   "date": "2024-11-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/762479413/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Wessel Peters, some rights reserved (CC BY-NC)",
+   "obs": 414227420,
+   "place": "Langtang, Bagmati Province, Nepal",
+   "date": "2026-04-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/332106239/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Red-headed bullfinch",
   "url": "https://en.wikipedia.org/wiki/Red-headed_bullfinch",
-  "revision": 1315346509,
+  "revision": 1385823655,
   "sections": [
    {
     "h": null,

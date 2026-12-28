@@ -1,10 +1,10 @@
 {
  "sci": "Hypsilurus magnus",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 103204,
   "name": "Hypsilurus magnus",
-  "observations": 36,
+  "observations": 40,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Hypsilurus_magnus",
   "common": "Gariau Forest Dragon"
  },
@@ -50,14 +50,6 @@
    "date": "2005-11-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449621193/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Marc Thibault, some rights reserved (CC BY-NC)",
-   "obs": 251300566,
-   "place": "Jayapura, Papouasie, Indonésie",
-   "date": "2017-10-26"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/132083553/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Ganjar Cahyadi, some rights reserved (CC BY-NC)",
@@ -70,14 +62,22 @@
    "license": "cc-by-nc",
    "attribution": "(c) Muh Imam Ramdani, some rights reserved (CC BY-NC)",
    "obs": 178659046,
-   "place": "Kabupaten Tambrauw, Papua Bar., Indonesia",
+   "place": "Sorong, ID-IB, ID",
    "date": "2023-08-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449621193/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Marc Thibault, some rights reserved (CC BY-NC)",
+   "obs": 251300566,
+   "place": "Jayapura, Papouasie, Indonésie",
+   "date": "2017-10-26"
   }
  ],
  "wiki": {
   "title": "Hypsilurus magnus",
   "url": "https://en.wikipedia.org/wiki/Hypsilurus_magnus",
-  "revision": 1374685740,
+  "revision": 1389162882,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Setophaga tigrina",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 145231,
   "name": "Setophaga tigrina",
-  "observations": 19750,
+  "observations": 20632,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Cape_May_warbler",
   "common": "Cape May Warbler"
  },
@@ -26,6 +26,14 @@
    "date": "2023-02-24"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/18089935/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 12527236,
+   "place": "Boston Public Garden",
+   "date": "2018-05-15"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/498437878/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) James Davis, some rights reserved (CC BY-NC)",
@@ -42,22 +50,6 @@
    "date": "2026-03-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/18089935/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 12527236,
-   "place": "Boston Public Garden",
-   "date": "2018-05-15"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/39640861/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Jimmy Dee, some rights reserved (CC BY-SA)",
-   "obs": 25582054,
-   "place": "Minto, NB E4B, Canada",
-   "date": "2019-05-22"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469598488/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) René Durocher, some rights reserved (CC BY-NC)",
@@ -66,18 +58,26 @@
    "date": "2024-11-05"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252584054/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Gerardo Marrón, some rights reserved (CC BY-NC)",
-   "obs": 146857196,
-   "place": "Casa Ana Birding Bee Hummingbird",
-   "date": "2022-12-25"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/376859017/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) ikso_99, some rights reserved (CC BY-NC-SA)",
+   "obs": 213247883,
+   "place": "Essex, ON, Canada",
+   "date": "2024-05-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/39640861/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Jimmy Dee, some rights reserved (CC BY-SA)",
+   "obs": 25582054,
+   "place": "Minto, NB E4B, Canada",
+   "date": "2019-05-22"
   }
  ],
  "wiki": {
   "title": "Cape May warbler",
   "url": "https://en.wikipedia.org/wiki/Cape_May_warbler",
-  "revision": 1321180062,
+  "revision": 1380657656,
   "sections": [
    {
     "h": null,

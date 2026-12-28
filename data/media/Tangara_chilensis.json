@@ -1,10 +1,10 @@
 {
  "sci": "Tangara chilensis",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 9593,
   "name": "Tangara chilensis",
-  "observations": 1233,
+  "observations": 1305,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Paradise_tanager",
   "common": "Paradise Tanager"
  },
@@ -18,6 +18,14 @@
    "date": "2021-01-09"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/719341422/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Joao Quental, some rights reserved (CC BY)",
+   "obs": 392514179,
+   "place": "Serra Do Navio, AP, BR",
+   "date": "2026-07-21"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4315902/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Phil Kahler, some rights reserved (CC BY-NC)",
@@ -26,12 +34,12 @@
    "date": "2016-07-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/719341422/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Joao Quental, some rights reserved (CC BY)",
-   "obs": 392514179,
-   "place": "Serra Do Navio, AP, BR",
-   "date": "2026-07-21"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354489397/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) pkondrashov, some rights reserved (CC BY-NC)",
+   "obs": 200875243,
+   "place": "Alta Floresta - State of Mato Grosso, 78580-000, Brazil",
+   "date": "2022-09-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/457847244/{size}.jpg",
@@ -64,20 +72,12 @@
    "obs": 196639998,
    "place": "Archidona Canton, Ecuador",
    "date": "2021-12-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/394600650/{size}.jpg",
-   "license": "cc-by-sa",
-   "attribution": "(c) Mike Ostrowski, some rights reserved (CC BY-SA)",
-   "obs": 222745473,
-   "place": "Tena, Ecuador",
-   "date": "2024-06-01"
   }
  ],
  "wiki": {
   "title": "Paradise tanager",
   "url": "https://en.wikipedia.org/wiki/Paradise_tanager",
-  "revision": 1372376000,
+  "revision": 1385823573,
   "sections": [
    {
     "h": null,

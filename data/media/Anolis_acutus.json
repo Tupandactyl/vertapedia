@@ -1,14 +1,22 @@
 {
  "sci": "Anolis acutus",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 36580,
   "name": "Anolis acutus",
-  "observations": 288,
+  "observations": 323,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Anolis_acutus",
   "common": "Saint Croix Anole"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/626087826/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Krowe, some rights reserved (CC BY-NC)",
+   "obs": 343674653,
+   "place": "Hams Bluff Rd, Kingshill, United States Virgin Islands, US",
+   "date": "2026-03-12"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/56393733/{size}.jpeg",
    "license": "cc-by",
@@ -16,30 +24,6 @@
    "obs": 35740770,
    "place": "Southwest, St Croix 00840, USVI",
    "date": "2019-11-14"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/210497332/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) wilhejames, some rights reserved (CC BY-NC)",
-   "obs": 124203826,
-   "place": "Saint Croix, Kingshill, United States Virgin Islands, US",
-   "date": "2022-04-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/122406245/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) tickqueen2, some rights reserved (CC BY-NC)",
-   "obs": 74861983,
-   "place": "Northwest, St Croix 00840, USVI",
-   "date": "2018-07-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/352821591/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) apapa6, some rights reserved (CC BY-NC)",
-   "obs": 200022476,
-   "place": "Protestant Cay, Christiansted, St Croix 00822, USVI",
-   "date": "2024-02-21"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/144765981/{size}.jpg",
@@ -50,28 +34,44 @@
    "date": "2021-07-19"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/122406245/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) tickqueen2, some rights reserved (CC BY-NC)",
+   "obs": 74861983,
+   "place": "Northwest, St Croix 00840, USVI",
+   "date": "2018-07-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/210497332/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) wilhejames, some rights reserved (CC BY-NC)",
+   "obs": 124203826,
+   "place": "Saint Croix, Kingshill, United States Virgin Islands, US",
+   "date": "2022-04-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/352821591/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) apapa6, some rights reserved (CC BY-NC)",
+   "obs": 200022476,
+   "place": "Protestant Cay, Christiansted, St Croix 00822, USVI",
+   "date": "2024-02-21"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249086680/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Dani Alba, some rights reserved (CC BY)",
+   "license": "cc-by-nc",
+   "attribution": "(c) Dani Alba, some rights reserved (CC BY-NC)",
    "obs": 145049749,
    "place": "Butzberg, Christiansted, St Croix 00820, USVI",
    "date": "2017-06-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/664327975/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/251047017/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) quercusvirginiana, some rights reserved (CC BY-NC)",
-   "obs": 363916631,
-   "place": "Williams, Kingshill, United States Virgin Islands, US",
-   "date": "2026-05-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/117378313/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) badgersmith13, some rights reserved (CC BY-NC)",
-   "obs": 72034779,
-   "place": "Saint Croix, Frederiksted, United States Virgin Islands, US",
-   "date": "2021-03-19"
+   "attribution": "(c) Kristen Rose, some rights reserved (CC BY-NC)",
+   "obs": 146070522,
+   "place": "Saint Croix, Christiansted, United States Virgin Islands, US",
+   "date": "2023-01-07"
   }
  ],
  "wiki": {

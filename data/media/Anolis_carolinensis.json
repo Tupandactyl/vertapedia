@@ -1,22 +1,14 @@
 {
  "sci": "Anolis carolinensis",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 36514,
   "name": "Anolis carolinensis",
-  "observations": 154081,
+  "observations": 158847,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Carolina_anole",
   "common": "Green Anole"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60271898/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Lyndsey, some rights reserved (CC BY)",
-   "obs": 37968274,
-   "place": "Florida, US",
-   "date": "2020-01-25"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/523928837/{size}.jpg",
    "license": "cc-by",
@@ -24,6 +16,14 @@
    "obs": 291209300,
    "place": "Villages Of Bear Creek, TX 77449, USA",
    "date": "2025-06-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60271898/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Lyndsey, some rights reserved (CC BY)",
+   "obs": 37968274,
+   "place": "Florida, US",
+   "date": "2020-01-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/24540001/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Anolis carolinensis",
   "url": "https://en.wikipedia.org/wiki/Anolis_carolinensis",
-  "revision": 1378442405,
+  "revision": 1388276662,
   "sections": [
    {
     "h": null,
@@ -91,7 +91,7 @@
     "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "Anolis carolinensis is a species of the large lizard genus Anolis within the family Dactyloidae (anole lizards). This species was named by Friedrich Siegmund Voigt (1781-1850) in 1832.",
+     "Anolis carolinensis is a species of the large lizard genus Anolis within the family Dactyloidae (anole lizards). This species was named by Friedrich Siegmund Voigt (1781–1850) in 1832.",
      "Phylogenetic evidence indicates that the Carolina anole belongs to the Anolis carolinensis anole series, a wider clade of Caribbean Anolis which are all also known as \"green anoles\". This group is composed of mid-sized trunk-crown anoles with large, conspicuously elongated heads and extreme levels of sexual dimorphism. Other members of this thirteen-species clade include A. brunneus & A. smaragdinus from the Bahamas, A. longiceps from Navassa Island, A. maynardii from the Cayman Islands, and A. allisoni & A. porcatus from Cuba; A. carolinensis is the only member of this clade native to the American mainland. Genetic analysis indicates that A. carolinensis originates from an oceanic dispersal event of an ancestral green anole from Cuba to the southern United States during the late Miocene or Pliocene. This is a rare example of an insular species successfully colonizing the mainland of a continent rather than the more common vice versa, although several other Caribbean animal and plant groups have similarly successfully colonized mainland North America via Florida. The present diversity of Central and South American anoles is also thought to originate from a colonization of the American mainland by an insular Caribbean anole taxon."
     ]
    },

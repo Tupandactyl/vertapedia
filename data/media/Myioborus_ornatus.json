@@ -1,22 +1,14 @@
 {
  "sci": "Myioborus ornatus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 9450,
   "name": "Myioborus ornatus",
-  "observations": 860,
+  "observations": 909,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Golden-fronted_whitestart",
-  "common": "Golden-fronted Redstart"
+  "common": "Golden-fronted Whitestart"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/730613266/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Sergio Rivero Beneitez, some rights reserved (CC BY-NC-SA)",
-   "obs": 398289470,
-   "place": "VWXV+JJ, Zipaquirá, Chía, Cundinamarca, Colombia",
-   "date": "2026-07-06"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/703919293/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,12 +18,28 @@
    "date": "2021-11-06"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/730613266/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Sergio Rivero Beneitez, some rights reserved (CC BY-NC-SA)",
+   "obs": 398289470,
+   "place": "VWXV+JJ, Zipaquirá, Chía, Cundinamarca, Colombia",
+   "date": "2026-07-06"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/308921211/{size}.jpeg",
    "license": "cc0",
    "attribution": "no rights reserved",
    "obs": 177604820,
    "place": "Fomeque, Cundinamarca, Colombia",
    "date": "2023-07-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/219961747/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Omar Javier López Gómez, some rights reserved (CC BY-NC)",
+   "obs": 129438722,
+   "place": "El Rosal, Cundinamarca, Colombia",
+   "date": "2022-07-31"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/355044211/{size}.jpeg",
@@ -50,34 +58,26 @@
    "date": "2019-12-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/219961747/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Omar Javier López Gómez, some rights reserved (CC BY-NC)",
-   "obs": 129438722,
-   "place": "El Rosal, Cundinamarca, Colombia",
-   "date": "2022-07-31"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/479881/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Kristiina Hurme, some rights reserved (CC BY)",
-   "obs": 383887,
-   "place": "Alban, Colombia",
-   "date": "2013-08-10"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/649840638/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Ricardo Sánchez, some rights reserved (CC BY-NC)",
    "obs": 356357712,
    "place": "Bello, Antioquia, Colombia",
    "date": "2026-04-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/361094335/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Ryan F. Mandelbaum, some rights reserved (CC BY)",
+   "obs": 204305966,
+   "place": "San Antonio del Tequendama, Cundinamarca, Colombia",
+   "date": "2024-03-14"
   }
  ],
  "wiki": {
   "title": "Golden-fronted whitestart",
   "url": "https://en.wikipedia.org/wiki/Golden-fronted_whitestart",
-  "revision": 1379254034,
+  "revision": 1393286327,
   "sections": [
    {
     "h": null,

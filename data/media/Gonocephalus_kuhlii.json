@@ -1,14 +1,22 @@
 {
  "sci": "Gonocephalus kuhlii",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 31649,
   "name": "Gonocephalus kuhlii",
-  "observations": 341,
+  "observations": 376,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Gonocephalus_kuhlii",
   "common": "Kuhl's Anglehead Lizard"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766246499/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) aswad andriyanto, some rights reserved (CC BY-NC)",
+   "obs": 416091334,
+   "place": null,
+   "date": "2026-11-20"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/569152840/{size}.jpg",
    "license": "cc-by",
@@ -26,12 +34,28 @@
    "date": "2020-10-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105660056/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57833127/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Ahmad Yasin Chumaedi, some rights reserved (CC BY-NC)",
-   "obs": 65626383,
+   "attribution": "(c) Taufan N. Sulaeman, some rights reserved (CC BY-NC)",
+   "obs": 36575669,
    "place": "Jawa Barat, ID",
-   "date": "2020-10-03"
+   "date": "2019-12-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769776052/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Aditia Pratama, some rights reserved (CC BY)",
+   "obs": 417857062,
+   "place": "Jawa Barat, ID",
+   "date": "2026-11-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/619096259/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jory Teltser, some rights reserved (CC BY-NC)",
+   "obs": 340224455,
+   "place": "Indonesia",
+   "date": "2024-04-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7474701/{size}.jpg",
@@ -48,30 +72,6 @@
    "obs": 5981053,
    "place": "Jawa Barat, ID",
    "date": "2017-04-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57833127/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Taufan N. Sulaeman, some rights reserved (CC BY-NC)",
-   "obs": 36575669,
-   "place": "Jawa Barat, ID",
-   "date": "2019-12-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/214078927/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Caesar Adhitya, some rights reserved (CC BY-NC)",
-   "obs": 126186389,
-   "place": "Jawa Barat, ID",
-   "date": "2022-03-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/619096259/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jory Teltser, some rights reserved (CC BY-NC)",
-   "obs": 340224455,
-   "place": "Indonesia",
-   "date": "2024-04-08"
   }
  ],
  "wiki": {

@@ -1,10 +1,10 @@
 {
  "sci": "Ammodramus savannarum",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 10139,
   "name": "Ammodramus savannarum",
-  "observations": 11555,
+  "observations": 11801,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Grasshopper_sparrow",
   "common": "Grasshopper Sparrow"
  },
@@ -58,26 +58,26 @@
    "date": "2018-05-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/369160647/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Mike Stewart, some rights reserved (CC BY-NC)",
-   "obs": 208635960,
-   "place": "NALF",
-   "date": "2024-04-21"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36940870/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Jen Brumfield, some rights reserved (CC BY-NC)",
    "obs": 23874403,
    "place": "2301 E 9th St, Cleveland, OH, US",
    "date": "2019-04-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/369160647/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Mike Stewart, some rights reserved (CC BY-NC)",
+   "obs": 208635960,
+   "place": "NALF",
+   "date": "2024-04-21"
   }
  ],
  "wiki": {
   "title": "Grasshopper sparrow",
   "url": "https://en.wikipedia.org/wiki/Grasshopper_sparrow",
-  "revision": 1369038304,
+  "revision": 1384556046,
   "sections": [
    {
     "h": null,
@@ -92,18 +92,18 @@
     "paras": [
      "The grasshopper sparrow was described in 1713 by English parson and naturalist John Ray based on a specimen collected in Jamaica. It was described again and illustrated in 1725 by the naturalist and collector Hans Sloane. Both authors used the English name \"Savanna bird\". When the German naturalist Johann Friedrich Gmelin revised and expanded Carl Linnaeus's Systema Naturae in 1789 he included the grasshopper sparrow. He placed it with the finches in the genus Fringilla, coined the binomial name Fringilla savannarum and cited the earlier authors. The grasshopper sparrow is now placed with two other American sparrows in the genus Ammodramus that was introduced by William Swainson in 1827.",
      "Twelve subspecies are recognised:",
-     "A. s. perpallidus (Coues, 1872) – southwest Canada and central, west USA",
-     "A. s. ammolegus Oberholser, 1942 – south Arizona (southwest USA) and northwest Mexico",
-     "A. s. pratensis (Vieillot, 1818) – southeast Canada and east USA",
-     "A. s. floridanus  (Mearns, 1902) – Florida (southeast USA)",
-     "A. s. bimaculatus Swainson, 1827 – central, south Mexico, Guatemala, Nicaragua and Costa Rica",
+     "A. s. perpallidus (Coues, 1872) – southwest Canada and central/west USA",
+     "A. s. ammolegus Oberholser, 1942 – southern Arizona (southwest USA), northwest Mexico",
+     "A. s. pratensis (Vieillot, 1818) – southeast Canada, eastern USA; winters in Cuba and Central America",
+     "A. s. floridanus  (Mearns, 1902) – Florida grasshopper sparrow - south-central Florida (southeast USA)",
+     "A. s. bimaculatus Swainson, 1827 – central/south Mexico, Guatemala, Nicaragua and Costa Rica",
      "A. s. beatriceae Olson, 1980 – central Panama",
-     "A. s. cracens (Bangs & Peck, 1908) – north, east Guatemala, Belize, east Honduras and northeast Nicaragua",
-     "A. s. caucae Chapman, 1912 – Colombia",
+     "A. s. cracens (Bangs & Peck, 1908) – north/east Guatemala, Belize, east Honduras, northeast Nicaragua",
+     "A. s. caucae Chapman, 1912 – Colombia, Ecuador",
      "A. s. savannarum (Gmelin, JF, 1789) – Jamaica",
-     "A. s. intricatus Hartert, EJO, 1907 – Hispaniola",
+     "A. s. intricatus Hartert, EJO, 1907 – Hispaniola (Dominican Republic, Haiti)",
      "A. s. borinquensis Peters, JL, 1917 – Puerto Rico",
-     "A. s. caribaeus (Hartert, EJO, 1902) – Netherlands Antilles"
+     "A. s. caribaeus (Hartert, EJO, 1902) – ABC islands"
     ]
    },
    {
@@ -117,7 +117,7 @@
     "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "Their breeding habitat is open fields and prairie grasslands across southern Canada, the United States, Mexico and Central America, the Caribbean. There is a small endangered population in the Andes of Colombia and (perhaps only formerly) Ecuador. In the central USA, birds are quick to locate newly available habitat, and can be attracted to sites by playing conspecific song. The spatial distribution of territories on the landscape can be clumped with several individuals defending territories near to one another interspersed by large areas of unused and apparently suitable habitat. The reasons for this clumping are elusive; aggregation is not related to group defense against predators or brood parasite, cooperative care, extra-pair matings, or kin selection. Appropriate habitat is strongly influenced by plant structure and precipitation amounts during previous seasons. Grasshopper sparrows avoid woody vegetation, and in the wetter parts of their range, prefer fields that are burned every 2–3 years (which reduces encroachment of trees and shrubs) and seek out areas that are moderately grazed by cattle or bison."
+     "Their breeding habitat is open fields and prairie grasslands across southern Canada, the United States, Mexico and Central America, the Caribbean. There is a small endangered population in the Andes of Colombia and Ecuador. In the central USA, birds are quick to locate newly available habitat, and can be attracted to sites by playing conspecific song. The spatial distribution of territories on the landscape can be clumped with several individuals defending territories near to one another interspersed by large areas of unused and apparently suitable habitat. The reasons for this clumping are elusive; aggregation is not related to group defense against predators or brood parasite, cooperative care, extra-pair matings, or kin selection. Appropriate habitat is strongly influenced by plant structure and precipitation amounts during previous seasons. Grasshopper sparrows avoid woody vegetation, and in the wetter parts of their range, prefer fields that are burned every 2–3 years (which reduces encroachment of trees and shrubs) and seek out areas that are moderately grazed by cattle or bison."
     ]
    },
    {
@@ -159,7 +159,7 @@
      "Grasshopper sparrows are a common host of the brown-headed cowbird, a brood parasite which lays their eggs in the nests of other species. Cowbirds can be detrimental to host species because they often remove host eggs and nestlings or destroy nests to initiate another nesting attempt, allowing for future parasitism. However, they do not necessarily reduce the chances of nests successfully fledging young. The rate of brood parasitism by brown-headed cowbirds varies across the grasshopper sparrow's range and depends on habitat characteristics such as the amount of woody vegetation and whether the land is grazed. In surveyed populations, 2–65% of nests were parasitized by cowbirds.",
      "Causes of nest failure",
      "Only 30–50% of nests successfully raise at least one or more nestlings that fledge the nest. The majority of grasshopper sparrow nests fail as the result of predation. Snakes, small mammals such as rats, larger mammals such as skunks, armadillos, hogs, and opossums, and even ants have been observed eating eggs and nestlings. Other causes of nest failure include flooding of the nest cup due to rainfall, trampling by livestock or humans, and abandonment by the parents.",
-     "In Florida, grasshopper sparrows may be eaten by some growth stage of invasive snakes such as Burmese pythons, Reticulated pythons, Southern African rock pythons, Central African rock pythons, boa constrictors, yellow anacondas, Bolivian anacondas, dark-spotted anacondas, and green anacondas."
+     "In Florida, grasshopper sparrows may be eaten by some growth stage of invasive snakes such as Burmese pythons, reticulated pythons, Southern African rock pythons, Central African rock pythons, boa constrictors, yellow anacondas, Bolivian anacondas, dark-spotted anacondas, and green anacondas."
     ]
    },
    {

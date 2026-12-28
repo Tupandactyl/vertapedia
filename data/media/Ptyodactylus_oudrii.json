@@ -1,10 +1,10 @@
 {
  "sci": "Ptyodactylus oudrii",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 33872,
   "name": "Ptyodactylus oudrii",
-  "observations": 215,
+  "observations": 261,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Oudri's_fan-footed_gecko",
   "common": "Algerian Fan-fingered Gecko"
  },
@@ -50,12 +50,20 @@
    "date": "2025-06-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/242024084/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/759717922/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) penterd, some rights reserved (CC BY-NC)",
-   "obs": 141294807,
-   "place": "Souss - Massa - Draâ, MA",
-   "date": "2011-04-02"
+   "attribution": "(c) Alex Rebelo, some rights reserved (CC BY-NC)",
+   "obs": 412840353,
+   "place": "Bouskour",
+   "date": "2026-10-27"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/107829848/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jaro Schacht, some rights reserved (CC BY-NC)",
+   "obs": 66832634,
+   "place": "Sud, Ouarzazate, Souss-Massa-Draâ, MA",
+   "date": "2018-03-28"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/279784774/{size}.jpeg",
@@ -64,14 +72,6 @@
    "obs": 161847547,
    "place": "Tiznit, Marokko",
    "date": "2018-03-31"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/478608663/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) joaope1, some rights reserved (CC BY-NC)",
-   "obs": 266379333,
-   "place": "Ouarzazate, MA-SM, MA",
-   "date": "2025-03-22"
   }
  ],
  "wiki": {

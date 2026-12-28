@@ -1,23 +1,14 @@
 {
  "sci": "Mauremys annamensis",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 39975,
   "name": "Mauremys annamensis",
-  "observations": 36,
+  "observations": 37,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Vietnamese_pond_turtle",
   "common": "Annam Leaf Turtle"
  },
- "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27138188/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Tommy Hui, some rights reserved (CC BY-NC)",
-   "obs": 17787862,
-   "place": null,
-   "date": "2015-05-16"
-  }
- ],
+ "photos": [],
  "wiki": {
   "title": "Vietnamese pond turtle",
   "url": "https://en.wikipedia.org/wiki/Vietnamese_pond_turtle",
@@ -38,32 +29,11 @@
  },
  "curated": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27138195/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Tommy Hui, some rights reserved (CC BY-NC), uploaded by Tommy Hui",
-   "photo": 27138195,
-   "pos": 2
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27138188/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Tommy Hui, some rights reserved (CC BY-NC), uploaded by Tommy Hui",
-   "photo": 27138188,
-   "pos": 3
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63224467/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Brian Gratwicke, some rights reserved (CC BY-NC)",
    "photo": 63224467,
    "pos": 4
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27138204/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Tommy Hui, some rights reserved (CC BY-NC), uploaded by Tommy Hui",
-   "photo": 27138204,
-   "pos": 5
   }
  ],
  "commons": [

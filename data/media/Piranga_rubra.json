@@ -1,10 +1,10 @@
 {
  "sci": "Piranga rubra",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 9915,
   "name": "Piranga rubra",
-  "observations": 54775,
+  "observations": 56603,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Summer_tanager",
   "common": "Summer Tanager"
  },
@@ -34,6 +34,22 @@
    "date": "2022-05-01"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/653294587/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 358139703,
+   "place": "Pawnee County, OK, USA",
+   "date": "2026-05-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/692117126/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Pedro Ramalho, some rights reserved (CC BY-NC)",
+   "obs": 378429175,
+   "place": "Porto, Portugal",
+   "date": "2026-02-22"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/721602443/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Brooke J., some rights reserved (CC BY)",
@@ -50,22 +66,6 @@
    "date": "2024-09-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248107374/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jenny Iyer, some rights reserved (CC BY-NC)",
-   "obs": 144546112,
-   "place": "Downtown Riverside, Riverside, CA, USA",
-   "date": "2022-12-17"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/359612244/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Erica, some rights reserved (CC BY-NC)",
-   "obs": 203528700,
-   "place": "Balboa Park, San Diego, CA, US",
-   "date": "2024-03-22"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/501164303/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) michaelkalisek, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Summer tanager",
   "url": "https://en.wikipedia.org/wiki/Summer_tanager",
-  "revision": 1354820382,
+  "revision": 1386484717,
   "sections": [
    {
     "h": null,

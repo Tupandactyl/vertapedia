@@ -1,10 +1,10 @@
 {
  "sci": "Pogona minor",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 31413,
   "name": "Pogona minor",
-  "observations": 1260,
+  "observations": 1403,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Pogona_minor",
   "common": "Dwarf Bearded Dragon"
  },
@@ -32,6 +32,14 @@
    "obs": 401783230,
    "place": "Piazza Link Before Longnor Pwy, Alkimos WA 6038, Australia",
    "date": "2026-09-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769362010/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) hrkll, some rights reserved (CC BY-NC)",
+   "obs": 417650778,
+   "place": "Williams WA 6391, Australien",
+   "date": "2026-11-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/428181/{size}.jpg",
@@ -64,20 +72,12 @@
    "obs": 336235285,
    "place": "Mindarra WA 6503, Australia",
    "date": "2026-01-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/323201286/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Daniel Heald, some rights reserved (CC BY-NC)",
-   "obs": 185092868,
-   "place": "Treeby WA 6164, Australia",
-   "date": "2023-09-27"
   }
  ],
  "wiki": {
   "title": "Pogona minor",
   "url": "https://en.wikipedia.org/wiki/Pogona_minor",
-  "revision": 1373705414,
+  "revision": 1392372677,
   "sections": [
    {
     "h": null,
@@ -119,7 +119,7 @@
     "h": "Diet",
     "level": 2,
     "paras": [
-     "Due to its small size, it is likely that Pogona minor is insectivorous unlike most other bearded dragon species which are herbivorous."
+     "Due to its small size, it is likely that Pogona minor is insectivorous unlike most other bearded dragon species which are omnivorous."
     ]
    },
    {
@@ -130,7 +130,7 @@
      "Pogona minor minima (Loveridge, 1933)",
      "Pogona minor minor (Sternfeld, 1919)",
      "Pogona minor mitchelli (Badham, 1976)",
-     "Nota bene: A trinomial authority in parentheses indicates that the subspecies was oroginally described in a genus other than Pogona."
+     "Nota bene: A trinomial authority in parentheses indicates that the subspecies was originally described in a genus other than Pogona."
     ]
    },
    {

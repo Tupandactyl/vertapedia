@@ -1,10 +1,10 @@
 {
  "sci": "Asaccus caudivolvulus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 33545,
   "name": "Asaccus caudivolvulus",
-  "observations": 37,
+  "observations": 40,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Emirati_leaf-toed_gecko",
   "common": "Emirati Leaf-toed Gecko"
  },
@@ -50,18 +50,18 @@
    "date": "2026-10-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/745242396/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nadhila, some rights reserved (CC BY-NC)",
-   "obs": 405700672,
-   "place": null,
-   "date": "2026-10-03"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/744972253/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Maryna Dounar, some rights reserved (CC BY-NC)",
    "obs": 405570427,
+   "place": null,
+   "date": "2026-10-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/745242396/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nadhila, some rights reserved (CC BY-NC)",
+   "obs": 405700672,
    "place": null,
    "date": "2026-10-03"
   },
@@ -77,13 +77,28 @@
  "wiki": {
   "title": "Emirati leaf-toed gecko",
   "url": "https://en.wikipedia.org/wiki/Emirati_leaf-toed_gecko",
-  "revision": 1366401345,
+  "revision": 1387563098,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The Emirati leaf-toed gecko (Asaccus caudivolvulus) is a species of lizard in the family Phyllodactylidae. It is endemic to the United Arab Emirates."
+     "The Emirati leaf-toed gecko (Asaccus caudivolvulus) is a species of lizard in the family Phyllodactylidae. It is endemic to the United Arab Emirates. A critically endangered microendemic that is currently known only from one rocky outcrop in the Hajar Mountains of Fujairah, the gecko is classified as being critically endangered by the IUCN. Heavy construction, quarrying, and oil pollution all imperil this species's continued survival."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "A microendemic with an extremely tiny range in the Hajar Mountains, the Emirati leaf-toed gecko is the only reptile species endemic to the United Arab Emirates. It is known only from two localities in the emirates of Sharjah and Fujairah. The species has not been seen at the type locality of Jebel Ra's in Sharjah in over 50 years and is probably extirpated from that site. The only currently known population occurs at a small rock outcrop near Wadi Sharm in Fujairah. This site is currently facing heavy development pressure. The gecko may also inhabit other localities that have not been explored so far.",
+     "Emirati leaf-toed gecko is a nocturnal species that is partial to coastal, boulder-strewn cliffs. If approached with flashlights, they flee into cracks in the rock or over boulders. It is found at elevations of up to 20 m (70 ft). The breeding season lasts all year, with females laying one egg in each clutch."
+    ]
+   },
+   {
+    "h": "Conservation",
+    "level": 2,
+    "paras": [
+     "The Emirati leaf-toed gecko is classified as being critically endangered by the IUCN on the IUCN Red List because of its extremely small range, where it has already been extirpated from one site, and ongoing development at the only remaining locality it is known to inhabit. Heavy construction, quarrying, and oil pollution all imperil this species's continued survival. Urgent conservation action is recommended to protect the species, including rezoning of the Wadi Sharm locality and the establishment of ex situ populations on nearby islands that may provide suitable habitat."
     ]
    }
   ]

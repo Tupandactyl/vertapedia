@@ -1,10 +1,10 @@
 {
  "sci": "Clemmys guttata",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 50000,
   "name": "Clemmys guttata",
-  "observations": 6852,
+  "observations": 6918,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Spotted_turtle",
   "common": "Spotted Turtle"
  },
@@ -50,6 +50,14 @@
    "date": "2020-07-22"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61281779/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Ty Smith, some rights reserved (CC BY-NC)",
+   "obs": 38548072,
+   "place": "Virginia, US",
+   "date": "2020-02-11"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/24509793/{size}.jpg",
    "license": "cc-by-nc-sa",
    "attribution": "(c) Edward Hicks, some rights reserved (CC BY-NC-SA)",
@@ -64,14 +72,6 @@
    "obs": 70131915,
    "place": "Virginia, US",
    "date": "2021-02-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/71999959/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) jakekassel, some rights reserved (CC BY-NC)",
-   "obs": 45401241,
-   "place": "Horry County, US-SC, US",
-   "date": "2020-05-09"
   }
  ],
  "wiki": {

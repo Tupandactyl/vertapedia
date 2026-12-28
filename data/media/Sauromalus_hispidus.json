@@ -1,10 +1,10 @@
 {
  "sci": "Sauromalus hispidus",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 35340,
   "name": "Sauromalus hispidus",
-  "observations": 71,
+  "observations": 70,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Angel_Island_chuckwalla",
   "common": "Black Chuckwalla"
  },
@@ -42,6 +42,14 @@
    "date": "2019-06-15"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/688841480/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) fundulus, some rights reserved (CC BY-NC)",
+   "obs": 376730114,
+   "place": "San Quintín, B.C., Mexico",
+   "date": "2026-06-25"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/280214654/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) brandon_dietrich, some rights reserved (CC BY-NC)",
@@ -50,28 +58,20 @@
    "date": "2022-05-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/400860192/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 226054961,
-   "place": "San Quintín, B.C., México",
-   "date": "2024-06-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/419124446/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Suzanne Edmands, some rights reserved (CC BY-NC)",
-   "obs": 235652915,
-   "place": "San Quintín, B.C., Mexico",
-   "date": "2024-08-09"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/235320269/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Jay Ballard, some rights reserved (CC BY-NC)",
    "obs": 137749786,
    "place": "Ensenada, Baja California, MX",
    "date": "2022-08-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/400860192/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 226054961,
+   "place": "San Quintín, B.C., México",
+   "date": "2024-06-29"
   }
  ],
  "wiki": {

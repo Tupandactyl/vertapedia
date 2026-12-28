@@ -1,14 +1,30 @@
 {
  "sci": "Tarentola senegambiae",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 1403063,
   "name": "Tarentola senegambiae",
-  "observations": 112,
+  "observations": 124,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Tarentola_senegambiae",
   "common": "Senegambian Wall Gecko"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1843144/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Paul Cools, some rights reserved (CC BY-NC)",
+   "obs": 1487334,
+   "place": "Kanifing, GM-BJ, GM",
+   "date": "2012-07-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/445813733/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Luke Smith, some rights reserved (CC BY-NC)",
+   "obs": 249398954,
+   "place": "Gambia",
+   "date": "2024-10-27"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/452968213/{size}.jpeg",
    "license": "cc-by-nc",
@@ -16,14 +32,6 @@
    "obs": 253017210,
    "place": "Gambia",
    "date": "2024-11-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/462880415/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Luke Smith, some rights reserved (CC BY-NC)",
-   "obs": 258025261,
-   "place": "Gambia",
-   "date": "2025-01-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/166836036/{size}.jpeg",
@@ -64,20 +72,12 @@
    "obs": 174484833,
    "place": "Darou, Saint-Louis, Sénégal",
    "date": "2003-11-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2792330/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Roberto Sindaco, some rights reserved (CC BY-NC-SA)",
-   "obs": 521698,
-   "place": "Saly Portudal",
-   "date": "2000-02-29"
   }
  ],
  "wiki": {
   "title": "Tarentola senegambiae",
   "url": "https://en.wikipedia.org/wiki/Tarentola_senegambiae",
-  "revision": 1370521711,
+  "revision": 1390346259,
   "sections": [
    {
     "h": null,

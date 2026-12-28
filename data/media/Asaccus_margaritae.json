@@ -1,10 +1,10 @@
 {
  "sci": "Asaccus margaritae",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 516662,
   "name": "Asaccus margaritae",
-  "observations": 42,
+  "observations": 43,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Asaccus_margaritae",
   "common": "Wadi al Helo Leaf-toed Gecko"
  },
@@ -26,20 +26,20 @@
    "date": "2023-09-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249334920/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Vojtěch Víta, some rights reserved (CC BY-NC)",
-   "obs": 145174676,
-   "place": "Kalba - Šardžá - Spojené arabské emiráty",
-   "date": "2017-01-19"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20365767/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) gtonen, some rights reserved (CC BY-NC)",
    "obs": 13806365,
    "place": "Sharjah - Kalba Road, South Ras Al Khaimah, Ras al-Khaimah, AE",
    "date": "2018-06-26"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249334920/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Vojtěch Víta, some rights reserved (CC BY-NC)",
+   "obs": 145174676,
+   "place": "Kalba - Šardžá - Spojené arabské emiráty",
+   "date": "2017-01-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/498894884/{size}.jpg",
@@ -77,13 +77,35 @@
  "wiki": {
   "title": "Asaccus margaritae",
   "url": "https://en.wikipedia.org/wiki/Asaccus_margaritae",
-  "revision": 1350517323,
+  "revision": 1389157609,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
      "Asaccus margaritae, or Margarita's leaf-toed gecko, is a species of lizard in the family Phyllodactylidae. It is endemic to the Arabian Peninsula and occurs in the United Arab Emirates and Oman. It was first described in 2016."
+    ]
+   },
+   {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
+     "Margarita's leaf-toed gecko was formally described in 2016 on the basis of an adult male specimen collected from the Wadi Al Helo in the United Arab Emirates. The species is named as a tribute to Margarita Metallinou, a herpetologist who passed away in an accident prior to its description. It has the English common name Margarita's leaf-toed gecko and the Arabic common name وزغةمارغريتاورقيةالأصابع.",
+     "Margarita's leaf-toed gecko was, alongside Gardener's leaf-toed gecko, formerly considered to be simply a subpopulation of the Emirati leaf-toed gecko. Genetic data showed that these species were distinct despite their ranges being small and close together, with the complex geology and old origin of the Hajar Mountains facilitating the existence of these microendemic species."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "Margarita's leaf-toed gecko is medium-sized and reaches snout–vent lengths of 58.7 mm (2.31 in). The ground colour of the body is pale pink, with five orange stripes across the back and several more on the head. The tail has six bands running across it, the first three being orange and the last three being black. The iris is golden-yellow with dark veins."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "Margarita's leaf-toed gecko is a microendemic of the far northern Hajar Mountains, where it is found in Oman and the United Arab Emirates. It is a nocturnal species that lives in rocky habitats like wadis and boulders. It occurs at elevations of 1,315–1,434 m (4,310–4,700 ft) above sea level in Musandam and in lowlands (122–374 m (400–1,230 ft)) elsewhere in Oman and the UAE."
     ]
    }
   ]

@@ -1,10 +1,10 @@
 {
  "sci": "Quedenfeldtia moerens",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 33870,
   "name": "Quedenfeldtia moerens",
-  "observations": 173,
+  "observations": 184,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Quedenfeldtia_moerens",
   "common": null
  },
@@ -58,53 +58,61 @@
    "date": "1998-08-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/633180910/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) martinbjerg, some rights reserved (CC BY-NC)",
-   "obs": 347282249,
-   "place": "Tanalt, Marokko",
-   "date": "2026-04-04"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342676625/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Edouard Veuillet, some rights reserved (CC BY-NC)",
    "obs": 194876626,
    "place": "Tiznit, MA-SM, MA",
    "date": "2023-10-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/633180910/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) martinbjerg, some rights reserved (CC BY-NC)",
+   "obs": 347282249,
+   "place": "Tanalt, Marokko",
+   "date": "2026-04-04"
   }
  ],
  "wiki": {
   "title": "Quedenfeldtia moerens",
   "url": "https://en.wikipedia.org/wiki/Quedenfeldtia_moerens",
-  "revision": 1354936259,
+  "revision": 1392660460,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "Quedenfeldtia moerens, known commonly as the Atlas day gecko, is a species of lizard in the family Sphaerodactylidae. The species is endemic to  Morocco."
+     "Quedenfeldtia moerens, known commonly as the Atlas day gecko, is a species of lizard in the family Sphaerodactylidae. The species is endemic to Morocco."
     ]
    },
    {
     "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "This species, Quedenfeldtia moerens, should not be confused with a different species, Q. trachyblepharus, which is also known commonly as the Atlas day gecko."
+     "This species, Quedenfeldtia moerens, should not be confused with a different species, Q. trachyblepharus, which is also known commonly as the Atlas day gecko.",
+     "Analysis of mitochondrial and nuclear DNA markers indicate the possibility of additional cryptic species within the genus due high genetic variability associated with broad habitat usage."
     ]
    },
    {
     "h": "Geographic range",
     "level": 2,
     "paras": [
-     "Q. moerens is found in Morocco. It might also occur in Western Sahara."
+     "Q. moerens is found in Morocco within the Anti-Atlas Mountains. It might also occur in Western Sahara."
     ]
    },
    {
     "h": "Habitat",
     "level": 2,
     "paras": [
-     "The natural habitat of Q. moerens  is rocky areas."
+     "The natural habitat of Q. moerens is rocky areas. It is distributed within areas of variable thermal conditions in elevations up to 2,700 meters above sea level and favors arid conditions."
+    ]
+   },
+   {
+    "h": "Diet",
+    "level": 2,
+    "paras": [
+     "Q. moerens are foragers who feed exclusively on arthropods, including ants, beetles, Dipterans, and Hymenopterans."
     ]
    },
    {

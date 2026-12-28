@@ -1,10 +1,10 @@
 {
  "sci": "Ophidiocephalus taeniatus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 36975,
   "name": "Ophidiocephalus taeniatus",
-  "observations": 5,
+  "observations": 6,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Bronzeback_snake-lizard",
   "common": "Bronzeback Snake-lizard"
  },
@@ -24,12 +24,20 @@
    "obs": 251116839,
    "place": "Unincorp. Far North, AU-SA, AU",
    "date": "2024-11-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/763814451/{size}.jpg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Third Silence, some rights reserved (CC BY-SA)",
+   "obs": 414866047,
+   "place": "Unincorp. Far North, AU-SA, AU",
+   "date": "2019-11-04"
   }
  ],
  "wiki": {
   "title": "Bronzeback snake-lizard",
   "url": "https://en.wikipedia.org/wiki/Bronzeback_snake-lizard",
-  "revision": 1374652794,
+  "revision": 1389158081,
   "sections": [
    {
     "h": null,
@@ -55,7 +63,5 @@
    "photo": 342046535,
    "pos": 1
   }
- ],
- "commons": [],
- "commons_checked": "2026-11-16"
+ ]
 }

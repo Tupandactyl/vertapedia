@@ -1,10 +1,10 @@
 {
  "sci": "Liolaemus nitidus",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 73849,
   "name": "Liolaemus nitidus",
-  "observations": 1871,
+  "observations": 2048,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Liolaemus_nitidus",
   "common": "Shiny Smooth-throated Lizard"
  },
@@ -18,20 +18,28 @@
    "date": "2021-02-08"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/490478684/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) cristian-bravo, some rights reserved (CC BY-NC)",
+   "obs": 272623496,
+   "place": "Cordillera, Región Metropolitana, Chile",
+   "date": "2022-03-19"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/730886705/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Vanessa Ilukewitsch, some rights reserved (CC BY-NC)",
+   "obs": 398433321,
+   "place": "San Bernardo, Región Metropolitana, Chile",
+   "date": "2026-09-01"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/322596477/{size}.jpg",
    "license": "cc-by-sa",
    "attribution": "(c) Nicolás Villaseca Merino, some rights reserved (CC BY-SA)",
    "obs": 184780307,
    "place": "Yerba Loca",
    "date": "2023-09-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469684149/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Juan Gana Soto, some rights reserved (CC BY-NC)",
-   "obs": 261436816,
-   "place": "Algarrobo, Valparaíso, Chile",
-   "date": "2025-02-11"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/269125983/{size}.jpeg",
@@ -50,12 +58,12 @@
    "date": "2021-03-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/490478684/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/469684149/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) cristian-bravo, some rights reserved (CC BY-NC)",
-   "obs": 272623496,
-   "place": "Cordillera, Región Metropolitana, Chile",
-   "date": "2022-03-19"
+   "attribution": "(c) Juan Gana Soto, some rights reserved (CC BY-NC)",
+   "obs": 261436816,
+   "place": "Algarrobo, Valparaíso, Chile",
+   "date": "2025-02-11"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/211027801/{size}.jpeg",
@@ -64,14 +72,6 @@
    "obs": 124499107,
    "place": "Limarí, Coquimbo, Chile",
    "date": "2022-06-28"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/600661268/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Roberto San Román, some rights reserved (CC BY-NC)",
-   "obs": 331147184,
-   "place": "MMRH+85, Lo Barnechea, Región Metropolitana, Chile",
-   "date": "2025-12-17"
   }
  ],
  "wiki": {

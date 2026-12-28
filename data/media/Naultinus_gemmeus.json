@@ -1,10 +1,10 @@
 {
  "sci": "Naultinus gemmeus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 106628,
   "name": "Naultinus gemmeus",
-  "observations": 304,
+  "observations": 314,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Jewelled_gecko",
   "common": "Jewelled Gecko"
  },
@@ -42,14 +42,6 @@
    "date": "2025-12-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/152660995/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) chrismorse, some rights reserved (CC BY-NC)",
-   "obs": 92219930,
-   "place": "Canterbury, NZ",
-   "date": "2020-02-09"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/647474469/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Saryu Mae 前 朝琉, some rights reserved (CC BY)",
@@ -66,6 +58,14 @@
    "date": "2025-01-10"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/152660995/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) chrismorse, some rights reserved (CC BY-NC)",
+   "obs": 92219930,
+   "place": "Canterbury, NZ",
+   "date": "2020-02-09"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12843414/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Ben Weatherley, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Jewelled gecko",
   "url": "https://en.wikipedia.org/wiki/Jewelled_gecko",
-  "revision": 1354942931,
+  "revision": 1388233362,
   "sections": [
    {
     "h": null,

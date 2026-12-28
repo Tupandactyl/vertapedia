@@ -1,16 +1,39 @@
 {
  "sci": "Phyllodactylus lupitae",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 1633023,
   "name": "Phyllodactylus lupitae",
-  "observations": 0,
+  "observations": 7,
   "wikipedia_url": null,
   "common": null
  },
- "photos": [],
+ "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/211005951/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Luis Daniel Santana Moreno, some rights reserved (CC BY-NC)",
+   "obs": 124496816,
+   "place": "Bahía de Banderas, Nay., México",
+   "date": "2022-07-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/304859127/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Omar Carax, some rights reserved (CC BY-NC)",
+   "obs": 175419547,
+   "place": "63728 Nay., México",
+   "date": "2023-07-22"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/275304325/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) sofireed, some rights reserved (CC BY-NC)",
+   "obs": 159345822,
+   "place": "Casa ejidal Las Juntas y los Veranos",
+   "date": "2023-05-02"
+  }
+ ],
  "wiki": null,
- "curated": [],
- "commons": [],
- "commons_checked": "2026-11-16"
+ "curated": []
 }

@@ -1,10 +1,10 @@
 {
  "sci": "Carpodacus subhimachalus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 558597,
   "name": "Carpodacus subhimachalus",
-  "observations": 92,
+  "observations": 96,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Crimson-browed_finch",
   "common": "Crimson-browed Finch"
  },
@@ -42,20 +42,12 @@
    "date": "2026-04-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/402366046/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/582799824/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) shivaprakash, some rights reserved (CC BY-NC)",
-   "obs": 226846002,
-   "place": "West Kameng, IN-AR, IN",
-   "date": "2024-04-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/614163506/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) 白腰雪雀, some rights reserved (CC BY-NC)",
-   "obs": 337802270,
-   "place": "Lijiang, CN-YN, CN",
-   "date": "2026-01-21"
+   "attribution": "(c) 云鸮, some rights reserved (CC BY-NC)",
+   "obs": 322189424,
+   "place": "中国四川省成都市都江堰市",
+   "date": "2025-01-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/704635339/{size}.jpg",
@@ -66,12 +58,20 @@
    "date": "2026-07-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/582799824/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/614163506/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) 云鸮, some rights reserved (CC BY-NC)",
-   "obs": 322189424,
-   "place": "中国四川省成都市都江堰市",
-   "date": "2025-01-09"
+   "attribution": "(c) 白腰雪雀, some rights reserved (CC BY-NC)",
+   "obs": 337802270,
+   "place": "Lijiang, CN-YN, CN",
+   "date": "2026-01-21"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/402366046/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) shivaprakash, some rights reserved (CC BY-NC)",
+   "obs": 226846002,
+   "place": "West Kameng, IN-AR, IN",
+   "date": "2024-04-24"
   }
  ],
  "wiki": {

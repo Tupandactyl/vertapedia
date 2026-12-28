@@ -1,10 +1,10 @@
 {
  "sci": "Geckolepis modesta",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 34648,
   "name": "Geckolepis typica",
-  "observations": 32,
+  "observations": 33,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Grandidier's_gecko",
   "common": "Mahafaly Fish-scale Gecko"
  },
@@ -16,6 +16,14 @@
    "obs": 48834325,
    "place": "Betioky-Atsimo, Madagascar",
    "date": "2013-04-25"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/304152122/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC)",
+   "obs": 36041,
+   "place": "4½km north of Anakao",
+   "date": "2004-11-02"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3776582/{size}.jpg",
@@ -42,20 +50,20 @@
    "date": "2018-11-17"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60931/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC)",
+   "obs": 36033,
+   "place": "4½km north of Anakao",
+   "date": "2004-10-26"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/18769248/{size}.jpg",
    "license": "cc-by-sa",
    "attribution": "(c) Andrew Hankey, some rights reserved (CC BY-SA)",
    "obs": 12920013,
    "place": "Madagascar",
    "date": "2007-04-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/115523299/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) a_f_r, some rights reserved (CC BY-NC)",
-   "obs": 70999799,
-   "place": "Atsimo-Andrefana, MG-TL, MG",
-   "date": "2017-03-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/333964573/{size}.jpg",
@@ -69,7 +77,7 @@
  "wiki": {
   "title": "Grandidier's gecko",
   "url": "https://en.wikipedia.org/wiki/Grandidier%27s_gecko",
-  "revision": 1328113090,
+  "revision": 1389162058,
   "sections": [
    {
     "h": null,
@@ -87,6 +95,13 @@
    "attribution": "(c) a_f_r, some rights reserved (CC BY-NC), uploaded by a_f_r",
    "photo": 115523285,
    "pos": 0
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60931/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC), uploaded by Daniel Austin",
+   "photo": 60931,
+   "pos": 2
   }
  ]
 }

@@ -1,21 +1,21 @@
 {
  "sci": "Calumma ambreense",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 32891,
   "name": "Calumma ambreense",
-  "observations": 131,
+  "observations": 150,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Calumma_ambreense",
   "common": "Mount Amber Globe-horned Chameleon"
  },
  "photos": [
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/695342523/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764339918/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) kristenmccarty, some rights reserved (CC BY-NC)",
-   "obs": 380094073,
+   "attribution": "(c) jboreal, some rights reserved (CC BY-NC)",
+   "obs": 415123932,
    "place": "Diana, MG-AS, MG",
-   "date": "2026-06-30"
+   "date": "2026-11-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/533632160/{size}.jpg",
@@ -26,20 +26,12 @@
    "date": "2022-10-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/360083712/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/695342523/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) jestodactylus, some rights reserved (CC BY-NC)",
-   "obs": 203805025,
+   "attribution": "(c) kristenmccarty, some rights reserved (CC BY-NC)",
+   "obs": 380094073,
    "place": "Diana, MG-AS, MG",
-   "date": "2019-10-04"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45603430/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) nielsbuuspedersen, some rights reserved (CC BY-NC)",
-   "obs": 29225751,
-   "place": "Diana, MG-AS, MG",
-   "date": "2009-11-21"
+   "date": "2026-06-30"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/143544367/{size}.jpg",
@@ -58,20 +50,28 @@
    "date": "2019-02-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/588055751/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/45603430/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) dschok, some rights reserved (CC BY-NC)",
-   "obs": 324848244,
+   "attribution": "(c) nielsbuuspedersen, some rights reserved (CC BY-NC)",
+   "obs": 29225751,
    "place": "Diana, MG-AS, MG",
-   "date": "2025-10-28"
+   "date": "2009-11-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/665043474/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/360083712/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Albert @ LeafLove Safari, some rights reserved (CC BY-NC)",
-   "obs": 364300334,
+   "attribution": "(c) jestodactylus, some rights reserved (CC BY-NC)",
+   "obs": 203805025,
    "place": "Diana, MG-AS, MG",
-   "date": "2026-05-23"
+   "date": "2019-10-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/457221952/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC)",
+   "obs": 255167400,
+   "place": "Diana, MG-AS, MG",
+   "date": "2024-12-15"
   }
  ],
  "wiki": {
@@ -89,6 +89,13 @@
   ]
  },
  "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61602/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC), uploaded by Daniel Austin",
+   "photo": 61602,
+   "pos": 0
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/143544367/{size}.jpg",
    "license": "cc-by-nc",

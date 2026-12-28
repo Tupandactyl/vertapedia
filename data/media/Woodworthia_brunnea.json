@@ -1,18 +1,18 @@
 {
  "sci": "Woodworthia brunnea",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 738058,
   "name": "Woodworthia brunnea",
-  "observations": 331,
+  "observations": 340,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Canterbury_gecko",
   "common": "Waitaha Gecko"
  },
  "photos": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60627453/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Alex Fergus, some rights reserved (CC BY-NC)",
+   "license": "cc-by",
+   "attribution": "(c) Alex Fergus, some rights reserved (CC BY)",
    "obs": 38171380,
    "place": "Christchurch including Banks Peninsula, NZ-CA, NZ",
    "date": "2020-01-29"
@@ -50,14 +50,6 @@
    "date": "2025-07-20"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57301115/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Dave Holland, some rights reserved (CC BY-NC)",
-   "obs": 36262783,
-   "place": "Christchurch including Banks Peninsula, NZ-CA, NZ",
-   "date": "2019-12-02"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/603860950/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) William Harland, some rights reserved (CC BY)",
@@ -66,18 +58,26 @@
    "date": "2025-12-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/680636192/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57301115/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) flynnnaysmith, some rights reserved (CC BY-NC)",
-   "obs": 372475083,
+   "attribution": "(c) Dave Holland, some rights reserved (CC BY-NC)",
+   "obs": 36262783,
+   "place": "Christchurch including Banks Peninsula, NZ-CA, NZ",
+   "date": "2019-12-02"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/388539667/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Oscar Dove, some rights reserved (CC BY)",
+   "obs": 219507245,
    "place": "Canterbury, NZ",
-   "date": "2025-12-22"
+   "date": "2024-05-31"
   }
  ],
  "wiki": {
   "title": "Canterbury gecko",
   "url": "https://en.wikipedia.org/wiki/Canterbury_gecko",
-  "revision": 1330638721,
+  "revision": 1380419746,
   "sections": [
    {
     "h": null,

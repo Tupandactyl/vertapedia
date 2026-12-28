@@ -1,10 +1,10 @@
 {
  "sci": "Heterospingus xanthopygius",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 10615,
   "name": "Heterospingus xanthopygius",
-  "observations": 170,
+  "observations": 172,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Scarlet-browed_tanager",
   "common": "Scarlet-browed Tanager"
  },
@@ -26,14 +26,6 @@
    "date": "2025-12-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/616701142/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) jessek, some rights reserved (CC BY-NC)",
-   "obs": 339056267,
-   "place": "Puerto Quito, Ecuador",
-   "date": "2022-08-07"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29269418/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Ken Chamberlain, some rights reserved (CC BY-NC)",
@@ -42,20 +34,12 @@
    "date": "2016-02-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345972457/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/616701142/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Don Marsille, some rights reserved (CC BY-NC)",
-   "obs": 196501684,
-   "place": "4VV5+XF8 Santuario de Aves Rio Silanche, Pedro Vicente Maldonado, Ecuador",
-   "date": "2023-12-17"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/183282149/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) El Chivizcoyo, some rights reserved (CC BY-NC)",
-   "obs": 108814125,
-   "place": "Ecuador",
-   "date": "2022-02-25"
+   "attribution": "(c) jessek, some rights reserved (CC BY-NC)",
+   "obs": 339056267,
+   "place": "Puerto Quito, Ecuador",
+   "date": "2022-08-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64840960/{size}.jpg",
@@ -72,6 +56,22 @@
    "obs": 65113392,
    "place": "Eloy Alfaro, Ecuador",
    "date": "2007-09-13"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345972457/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Don Marsille, some rights reserved (CC BY-NC)",
+   "obs": 196501684,
+   "place": "4VV5+XF8 Santuario de Aves Rio Silanche, Pedro Vicente Maldonado, Ecuador",
+   "date": "2023-12-17"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/183282149/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) El Chivizcoyo, some rights reserved (CC BY-NC)",
+   "obs": 108814125,
+   "place": "Ecuador",
+   "date": "2022-02-25"
   }
  ],
  "wiki": {

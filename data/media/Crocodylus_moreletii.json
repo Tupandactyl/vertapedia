@@ -1,10 +1,10 @@
 {
  "sci": "Crocodylus moreletii",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 26074,
   "name": "Crocodylus moreletii",
-  "observations": 6742,
+  "observations": 7136,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Morelet's_crocodile",
   "common": "Morelet's Crocodile"
  },
@@ -18,20 +18,20 @@
    "date": "2019-01-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14087957/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Robin Gwen Agarwal, some rights reserved (CC BY-NC)",
-   "obs": 10198667,
-   "place": "Ocosingo, MX-CH, MX",
-   "date": "2018-03-03"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/82139406/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Alvaro Monter Pozos, some rights reserved (CC BY-NC)",
    "obs": 51688375,
    "place": "Yucatán, MX",
    "date": "2020-07-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/14087957/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Robin Gwen Agarwal, some rights reserved (CC BY-NC)",
+   "obs": 10198667,
+   "place": "Ocosingo, MX-CH, MX",
+   "date": "2018-03-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/60523124/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Morelet's crocodile",
   "url": "https://en.wikipedia.org/wiki/Morelet%27s_crocodile",
-  "revision": 1366383706,
+  "revision": 1392706770,
   "sections": [
    {
     "h": null,

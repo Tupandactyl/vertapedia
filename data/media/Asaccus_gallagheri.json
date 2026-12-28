@@ -1,10 +1,10 @@
 {
  "sci": "Asaccus gallagheri",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 33543,
   "name": "Asaccus gallagheri",
-  "observations": 98,
+  "observations": 105,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Asaccus_gallagheri",
   "common": "Gallagher's Gecko"
  },
@@ -58,26 +58,26 @@
    "date": "2019-10-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/283419506/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Khalid Alastad, some rights reserved (CC BY-NC-SA)",
-   "obs": 163839063,
-   "place": "Al Tuwiyain Mountains - Fujairah - United Arab Emirates",
-   "date": "2023-05-05"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/207912600/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) inaturalistfahad, some rights reserved (CC BY-NC)",
    "obs": 122773406,
    "place": "Fujairah, AE",
    "date": "2022-06-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/716545452/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nora, some rights reserved (CC BY-NC)",
+   "obs": 391074839,
+   "place": "Showkah - Ras Al Khaimah - United Arab Emirates",
+   "date": "2026-08-13"
   }
  ],
  "wiki": {
   "title": "Asaccus gallagheri",
   "url": "https://en.wikipedia.org/wiki/Asaccus_gallagheri",
-  "revision": 1355135848,
+  "revision": 1387567155,
   "sections": [
    {
     "h": null,
@@ -87,24 +87,31 @@
     ]
    },
    {
-    "h": "Etymology",
+    "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "The specific name, gallagheri, is in honor of zoologist Michael Desmond Gallagher (born 1921)."
+     "The specific name, gallagheri, is in honor of zoologist Michael Desmond Gallagher (born 1921). Populations of Asaccus from the Eastern Hajar Mountains of Oman were previously thought to represent this species, but are now recognized as the distinct Asaccus arnoldi. These two species are each other's closest taxonomic relatives. Subpopulations inhabiting the Jebel Akhdar massif are quite differentiated genetically from the rest of the species."
     ]
    },
    {
-    "h": "Habitat",
+    "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "The preferred natural habitat of A. gallagheri is rocky areas, at altitudes from sea level to 1,700 m (5,600 ft)."
+     "An Arabian endemic, the Gallagher's leaf-toed gecko is only found in the Hajar Mountains in Oman and the United Arab Emirates. Its range stretches from the Musandam Peninsula to the Jebel Akhdar massif. It occurs at elevations of up to 1,900 m (6,230 ft) above sea level. It inhabits rocky areas and is often seen on boulders, in crevices, or on cliffs."
     ]
    },
    {
-    "h": "Reproduction",
+    "h": "Biology",
     "level": 2,
     "paras": [
-     "A. gallagheri is oviparous. Clutch size is two eggs."
+     "Asaccus gallagheri is nocturnal. It is oviparous with a clutch size of two eggs."
+    ]
+   },
+   {
+    "h": "Conservation",
+    "level": 2,
+    "paras": [
+     "Asaccus gallagheri is classified as being of least concern by the IUCN on the IUCN Red List due to its large range, presumably stable population, and lack of apparent threats to its survival. The vast majority of its range lies outside protected areas, but some Emirati populations live inside protected areas. The ability of the species to tolerate habitat disturbance is not well-studied and some populations may be impacted by development."
     ]
    }
   ]

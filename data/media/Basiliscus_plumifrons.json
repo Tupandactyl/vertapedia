@@ -1,10 +1,10 @@
 {
  "sci": "Basiliscus plumifrons",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 33119,
   "name": "Basiliscus plumifrons",
-  "observations": 6494,
+  "observations": 6871,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Plumed_basilisk",
   "common": "Green Basilisk"
  },
@@ -26,6 +26,14 @@
    "date": "2022-06-05"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449690812/{size}.jpg",
+   "license": "cc-by-nc-sa",
+   "attribution": "(c) Jeff Ward, some rights reserved (CC BY-NC-SA)",
+   "obs": 251335357,
+   "place": "Limón Province, Pococí, Costa Rica",
+   "date": "2024-09-01"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/232690620/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) douglascook, some rights reserved (CC BY-NC)",
@@ -42,42 +50,34 @@
    "date": "2025-06-25"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/117394668/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Kenneth Lorenzen, some rights reserved (CC BY-NC)",
+   "obs": 72044623,
+   "place": "Rio San Juan, Nicaragua",
+   "date": "2005-05-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/746732242/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Tony Iwane, some rights reserved (CC BY-NC)",
+   "obs": 406441267,
+   "place": "Heredia Province, Sarapiquí, Costa Rica",
+   "date": "2026-10-05"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/409775176/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Carlo, some rights reserved (CC BY-NC)",
    "obs": 230764251,
    "place": "Cahuita, Limón Province, Puerto Viejo de Talamanca, 70403, Costa Rica",
    "date": "2019-01-18"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/186766036/{size}.jpg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 110689140,
-   "place": "Heredia Province, Sarapiqui, Costa Rica",
-   "date": "2004-06-17"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470974725/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Bernd Dietrich, some rights reserved (CC BY-NC)",
-   "obs": 262118287,
-   "place": "Alajuela Province, San Carlos, Costa Rica",
-   "date": "2021-11-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449690812/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Jeff Ward, some rights reserved (CC BY-NC-SA)",
-   "obs": 251335357,
-   "place": "Limón Province, Pococí, Costa Rica",
-   "date": "2024-09-01"
   }
  ],
  "wiki": {
   "title": "Plumed basilisk",
   "url": "https://en.wikipedia.org/wiki/Plumed_basilisk",
-  "revision": 1372187563,
+  "revision": 1386681316,
   "sections": [
    {
     "h": null,
@@ -128,7 +128,7 @@
     "level": 2,
     "paras": [
      "Male plumed basilisks are territorial; a single male may defend a territory that several females inhabit, with which he mates. Plumed basilisks do not tolerate much handling when kept in captivity.",
-     "B. plumifrons is able to run short distances across the water using both its feet and tail for support, an ability shared with other basilisks and the Malaysian sail-finned lizard, When running, they create an air cavity which they use to push themselves forward with their feet which is mostly seen in adult basilisk lizards. The adults have a greater mass than juveniles so there is less hydrodynamic lag and they are able to run across the water in order to escape their predators. This has earned the plumed basilisk the nickname \"Jesus Christ lizard\". It is also an excellent swimmer and can stay underwater for up to an hour.",
+     "B. plumifrons is able to run short distances across the water using both its feet and tail for support, an ability shared with other basilisks and the Malaysian sail-finned lizard, When running, they create an air cavity which they use to push themselves forward with their feet which is mostly seen in adult basilisk lizards. The adults have a greater mass than juveniles so there is less hydrodynamic lag and they are able to run across the water in order to escape their predators. This has earned the plumed basilisk the nickname \"Jesus Christ lizard\", as a reference to the biblical event of Jesus walking on water. It is also an excellent swimmer and can stay underwater for up to an hour.",
      "Most distinct to the B. plumifrons is the ability to run across water. Plumed basilisks will employ this behaviour in response to perceived threats experienced from surrounding predators or predatory potential. They use this strategy most commonly when they are in fear or under duress. B. plumifrons run bipedally (applying the use of both hind legs), utilizing both the foot and shank for immersion into water when their limbs are outstretched. Other lizard species utilise similar threat responses (for example, Anolis aquaticus, A. barkeri). This behaviour may be more advantageous than other responses such as water diving or swimming used by other lizard species, as it allows for escape from other aquatic predators (such as snakes, crocodiles, and large fish).",
      "The speed at which the plumed basilisk is able to navigate water running is determined largely by each individual's hindlimb elongation potential. The hindlimb controls the locomotor gait and the stretch of the hindlimb allows for greater surface area and thus a greater velocity. In addition, it is proposed that the surface area of the lizard's foot is a considerable factor in gaining speed. This is a unique benefit to the B. plumifrons, as it has toes directed in a rotated orientation allowing for greater surface area of the foot to run across water. Typically the adult B. plumifrons is able to run across water at a speed of 2.14 m/s (7.0 ft/s) and lesser speed for juvenile B. plumifrons. While other species of lizards do employ water running behaviours, it has been shown that B. plumifrons are of the more preferential lizard species to water running and are typically less hesitant to utilize this skill."
     ]

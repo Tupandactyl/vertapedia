@@ -1,10 +1,10 @@
 {
  "sci": "Uroplatus fimbriatus",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 33526,
   "name": "Uroplatus fimbriatus",
-  "observations": 325,
+  "observations": 363,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Uroplatus_fimbriatus",
   "common": "Giant Leaf-tailed Gecko"
  },
@@ -50,6 +50,14 @@
    "date": "2016-12-10"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63301/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC)",
+   "obs": 37880,
+   "place": "Nosy Mangabe",
+   "date": "2009-12-04"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246456756/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Jason Fidorra, some rights reserved (CC BY-NC)",
@@ -64,14 +72,6 @@
    "obs": 226186482,
    "place": "Nosy Mangabe, Madagascar",
    "date": "2023-12-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/590162856/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) должанский, some rights reserved (CC BY-NC)",
-   "obs": 325908535,
-   "place": "Мораманга, Мадагаскар",
-   "date": "2016-10-12"
   }
  ],
  "wiki": {

@@ -1,14 +1,22 @@
 {
  "sci": "Rhinoclemmys melanosterna",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 39938,
   "name": "Rhinoclemmys melanosterna",
-  "observations": 358,
+  "observations": 397,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Colombian_wood_turtle",
   "common": "Colombian Wood Turtle"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/765557020/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) paulmina2001, some rights reserved (CC BY-NC)",
+   "obs": 415733580,
+   "place": "Eloy Alfaro, Ecuador",
+   "date": "2026-11-19"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/616326247/{size}.jpg",
    "license": "cc-by-nc",
@@ -58,26 +66,18 @@
    "date": "2026-01-25"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/368124438/{size}.jpeg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Gabriel Camilo Jaramillo Giraldo, some rights reserved (CC BY-NC-SA)",
-   "obs": 208079754,
-   "place": "Córdoba, CO",
-   "date": "2024-04-17"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/610832319/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/764738471/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Jeffrey H. Skevington, some rights reserved (CC BY-NC)",
-   "obs": 336167342,
+   "attribution": "(c) Nicolás Rangel, some rights reserved (CC BY-NC)",
+   "obs": 415321834,
    "place": "Tumaco, Nariño, CO",
-   "date": "2026-01-25"
+   "date": "2026-11-15"
   }
  ],
  "wiki": {
   "title": "Colombian wood turtle",
   "url": "https://en.wikipedia.org/wiki/Colombian_wood_turtle",
-  "revision": 1127697432,
+  "revision": 1387600487,
   "sections": [
    {
     "h": null,

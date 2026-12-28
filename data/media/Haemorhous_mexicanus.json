@@ -1,10 +1,10 @@
 {
  "sci": "Haemorhous mexicanus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 199840,
   "name": "Haemorhous mexicanus",
-  "observations": 345982,
+  "observations": 358891,
   "wikipedia_url": "http://en.wikipedia.org/wiki/House_finch",
   "common": "House Finch"
  },
@@ -26,6 +26,14 @@
    "date": "2019-12-02"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354041159/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) shawnann74, some rights reserved (CC BY-NC)",
+   "obs": 200646827,
+   "place": "E Peakview Pl, Aurora, CO, US",
+   "date": "2024-02-27"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/479788277/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Yinglun Li, some rights reserved (CC BY-NC)",
@@ -40,14 +48,6 @@
    "obs": 22667407,
    "place": "Αθήνα, Ελλάδα",
    "date": "2019-04-16"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/354041159/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) shawnann74, some rights reserved (CC BY-NC)",
-   "obs": 200646827,
-   "place": "E Peakview Pl, Aurora, CO, US",
-   "date": "2024-02-27"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30409081/{size}.jpg",
@@ -77,13 +77,13 @@
  "wiki": {
   "title": "House finch",
   "url": "https://en.wikipedia.org/wiki/House_finch",
-  "revision": 1376485709,
+  "revision": 1391531875,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The house finch (Haemorhous mexicanus) is a North American bird in the finch family. It is native to Mexico and southwestern United States, but has since been introduced to the eastern part of North America and Hawaiʻi, and is found year-round in almost all parts of the United States and most of Mexico, with breeding grounds well into Canada as far north as northern Alberta. There are estimated to be 40 million house finches across North America, making it the second-most populous finch, just behind the American goldfinch. The house finch and the other two American rosefinches (Cassin's and purple finch) are placed in the genus Haemorhous."
+     "The house finch (Haemorhous mexicanus) is a North American bird in the finch family. It is native to Mexico and southwestern United States, but has been introduced to the eastern part of North America and Hawaiʻi, and is found year-round in almost all parts of the United States and most of Mexico, with breeding grounds well into Canada as far north as northern Alberta. There are estimated to be 40 million house finches across North America, making it the second-most populous finch, just behind the American goldfinch. The house finch and the other two American rosefinches (Cassin's and purple finch) are placed in the genus Haemorhous."
     ]
    },
    {
@@ -93,8 +93,8 @@
      "House finches are mainly permanent residents throughout their range; some birds migrate to the south, with adult females moving longer distances than males. Their breeding habitat is urban and suburban areas across North America, as well as various semi-open areas in the west from southern Canada to the Mexican state of Oaxaca; the population in central Chiapas may be descended from escaped cagebirds. Analyses of nest records from house finches in California spanning more than a century found that egg‐laying occurred significantly earlier in warmer springs.",
      "Originally only a resident of Mexico and the southwestern United States, house finches were introduced to eastern North America in the 1940s. The birds were sold illegally in New York City as \"Hollywood finches\", a marketing artifice. To avoid prosecution under the Migratory Bird Treaty Act of 1918, vendors and owners released the birds. They have since become naturalized; in largely unforested land across the eastern U.S. they have displaced the native purple finch and even the non-native house sparrow. In the 19th century, they were introduced to Hawaiʻi, with the first birds being released in O'ahu at some point before 1870. By 1901, house finches had become abundant on all major islands except Niʻihau and Kahoʻolawe.",
      "The species is labeled as invasive by some organizations.",
-     "According to the Partners in Flight database, there are estimated to be 40 million house finches across North America.",
-     "Instances of naturalization originating in escapes or releases of cage birds have been recorded in Europe, such as in 2020 in Murcia, (Spain)."
+     "According to the Partners in Flight database, there were estimated to be 40 million house finches across North America in 2024.",
+     "Instances of naturalization originating from escapees or released cage birds have been recorded in Europe, such as in 2020 in Murcia, Spain."
     ]
    },
    {

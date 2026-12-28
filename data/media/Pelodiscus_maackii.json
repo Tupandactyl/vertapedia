@@ -1,22 +1,14 @@
 {
  "sci": "Pelodiscus maackii",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 109018,
   "name": "Pelodiscus maackii",
-  "observations": 489,
+  "observations": 512,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Northern_Chinese_softshell_turtle",
   "common": "Amur Softshell Turtle"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/719040554/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) hangnamori, some rights reserved (CC BY-NC)",
-   "obs": 392358307,
-   "place": "Gwangjin District, Seoul, South Korea",
-   "date": "2026-08-18"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/121058630/{size}.jpeg",
    "license": "cc-by-nc",
@@ -58,6 +50,14 @@
    "date": "2024-07-17"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/352573660/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) demonishia, some rights reserved (CC BY-NC)",
+   "obs": 199891005,
+   "place": "Нанайский р-н, Хабаровский край, Россия",
+   "date": "2019-05-25"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/42390992/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) sambiosis, some rights reserved (CC BY-NC)",
@@ -66,52 +66,55 @@
    "date": "2019-06-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/352573660/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/68275665/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) demonishia, some rights reserved (CC BY-NC)",
-   "obs": 199891005,
-   "place": "Нанайский р-н, Хабаровский край, Россия",
-   "date": "2019-05-25"
+   "attribution": "(c) bjarni, some rights reserved (CC BY-NC)",
+   "obs": 43000199,
+   "place": "Golden Gate Park, San Francisco, CA, USA",
+   "date": "2020-04-22"
   }
  ],
  "wiki": {
   "title": "Amur softshell turtle",
   "url": "https://en.wikipedia.org/wiki/Amur_softshell_turtle",
-  "revision": 1354664288,
+  "revision": 1386410708,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The Amur softshell turtle (Pelodiscus maackii), also commonly known as the northern Chinese softshell turtle, is a species of turtle in the family Trionychidae. The species is native to Asia."
+     "The Amur softshell turtle (Pelodiscus maackii), also commonly known as the northern Chinese softshell turtle, is a species of turtle in the family Trionychidae. The species is native to far eastern Asia."
     ]
    },
    {
-    "h": "Geographic range",
+    "h": "Systematics",
     "level": 2,
     "paras": [
-     "Pelodiscus maackii is found in the Russian Far East, northeastern China, Korea, and Japan. It is possible that the Japanese populations are the result of ancient introductions by humans."
+     "The species was first described in 1857 by Johann Friedrich von Brandt, who placed the species in the genus Trionyx. The specific name maackii is in honor of naturalist Richard Maack, who explored the Amur and collected the holotype of the species. The type locality, as restricted by Leonhard Stejneger in 1907, is \"Southern Amur R. and Ussuri R.\".",
+     "The species was moved to the genus Amyda in 1907 by Stejneger, but was subsequently synonymized with Pelodiscus sinensis up until 1987, when Vyacheslav Mikhailovich Chkhikvadze resurrected it. It was then moved to Pelodiscus in 1994 by Patrick David.",
+     "A 2022 molecular phylogeny study that mapped out the full mitochondrial genome of a member of the species found that Pelodiscus mackii and Pelodiscus sinensis are very closely related genetically."
     ]
    },
    {
     "h": "Description",
     "level": 2,
     "paras": [
-     "An aquatic species, Pelodiscus maackii may attain a straight carapace length of 32.5 cm (1.1 ft)."
+     "The Amur softshell turtle is morphologically very similar to the Chinese softshell turtle (Pelodiscus sinensis), but can be distinguished by a greater maximum carapace length, over 35 cm (14 in) in P. maackii and 23 cm (9.1 in) in P. sinensis, and various differences in patterns and colouring."
     ]
    },
    {
-    "h": "Breeding",
+    "h": "Ecology",
     "level": 2,
     "paras": [
-     "In China specifically, the breeding of the closely related Chinese softshell turtle (Pelodiscus sinensis) has been done for over 2,400 years, and the production has come to 340,000 annually due to the demand."
+     "The ecology of the Amur softshell turtle remained largely unstudied prior to 2026, when the first large-scale study entirely dedicated to the subject was published by Hou Xiaochen. The study found that the diet of the species varies heavily with size, the proportion of fish in it sharply increasing as the turtles get larger. Juveniles start out having diverse diets composed primarily of invertebrates, especially freshwater snails, before turning towards fish as their main source of food in the subadult and adult stages of their lives."
     ]
    },
    {
-    "h": "Etymology",
+    "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "The specific name, maackii, is in honor of Russian naturalist Richard Maack."
+     "The Amur softshell turtle is native to far eastern Asia, being found in the Russian Far East, Northeast China, North Korea, South Korea and Japan, in the latter possibly as a result of introductions by humans. The species has also been introduced to the United States, being found on the Hawaiian island of Oahu.",
+     "It inhabits freshwater habitats, such as watercourses and swamps."
     ]
    }
   ]

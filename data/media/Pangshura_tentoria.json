@@ -1,10 +1,10 @@
 {
  "sci": "Pangshura tentoria",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 73883,
   "name": "Pangshura tentoria",
-  "observations": 184,
+  "observations": 196,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Indian_tent_turtle",
   "common": "Indian Tent Turtle"
  },
@@ -32,6 +32,14 @@
    "obs": 61680114,
    "place": "Bhind, IN-MP, IN",
    "date": "2013-10-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/770686577/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) George Lynch, some rights reserved (CC BY-NC)",
+   "obs": 418312939,
+   "place": "Khandoli, Madhya Pradesh, India",
+   "date": "2026-11-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613562527/{size}.jpg",
@@ -64,26 +72,31 @@
    "obs": 196291380,
    "place": "Mahua, Uttar Pradesh, Inde",
    "date": "2018-01-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/253384568/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jonathan Hakim, some rights reserved (CC BY-NC)",
-   "obs": 147268473,
-   "place": "VW8G+8RM, Mukarimnagar, Hasanganj, Lucknow, Uttar Pradesh 226001, India",
-   "date": "2023-01-19"
   }
  ],
  "wiki": {
   "title": "Indian tent turtle",
   "url": "https://en.wikipedia.org/wiki/Indian_tent_turtle",
-  "revision": 1354643819,
+  "revision": 1387660315,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
      "The Indian tent turtle (Pangshura tentoria), or Indian gamp turtle, is a species of turtle in the family Geoemydidae. The species is found in India, Nepal, and Bangladesh."
+    ]
+   },
+   {
+    "h": "Systematics",
+    "level": 2,
+    "paras": [
+     "Three subspecies of P. tentoria are recognized as being valid, including the nominotypical subspecies.",
+     "Pangshura tentoria tentoria (Gray, 1834)",
+     "Pangshura tentoria circumdata (Mertens, 1969)",
+     "Pangshura tentoria flaviventer (Günther, 1864)",
+     "The species was first described in 1834 by John Edward Gray, who placed it in the genus Emys. The type locality was originally given as the Deccan region of India, and was subsequently restricted by Malcolm Arthur Smith to Daund, Pune district, in 1931. The specific name tentoria is derived from the Latin tentorium meaning 'tent', in reference to the shape of the species' carapace. The first instance of the species being placed in Pangshura was Gray's 1870 description of Pangshura leithii, later deemed a synonym of tentoria. The first use of Pangshura tentoria was by James A. Murray in 1886. This became the nominotypical subspecies Pangshura tentoria tentoria.",
+     "Pangshura tentoria flaviventer was first described in 1864 by Albert Günther, who classified it as its own species. Authors have varied in classifying it as its own species or as a subspecies of Pangshura tentoria. As of 2025 the Turtle Taxonomy Working Group considers it to be a subspecies.",
+     "Pangshura tentoria circumdata was first described in 1969 by Robert Mertens. It is also known commonly as the pink-ringed roofed turtle."
     ]
    },
    {
@@ -94,39 +107,14 @@
     ]
    },
    {
-    "h": "Subspecies",
-    "level": 2,
-    "paras": [
-     "Three subspecies of P. tentoria are recognized as being valid, including the nominotypical subspecies.",
-     "Pangshura tentoria tentoria (Gray, 1834)",
-     "Pangshura tentoria circumdata (Mertens, 1969)",
-     "Pangshura tentoria flaviventer (Günther, 1864)",
-     "Nota bene: A trinomial authority in parentheses indicates that the subspecies was originally described in a genus other than Pangshura."
-    ]
-   },
-   {
-    "h": "Geographic range",
+    "h": "Distribution and habitat",
     "level": 2,
     "paras": [
      "P. tentoria is found in Peninsular India, Nepal, and Bangladesh at elevations below 80 m (260 ft) asl.",
      "P. t. tentoria – Mahanadi and Godavari river drainages in India (country endemic)",
      "P. t. circumdata – upper and central Ganges river drainage in India and southern Nepal",
      "P. t. flaviventer – lower Ganges drainage in Bangladesh, India, and southern Nepal",
-     "Type locality: \"in Indiae Orientalis regione Dukhun [=Deccan] dicta \"; restricted by M.A. Smith 1931: 128, to \"Dhond, Poona Dist.\", India."
-    ]
-   },
-   {
-    "h": "Habitat",
-    "level": 2,
-    "paras": [
      "P. tentoria is primarily a riverine turtle that occurs in both small and large rivers. They bask on rocks and tree snags. Females are largely herbivores while males and juveniles are more carnivorous."
-    ]
-   },
-   {
-    "h": "Reproduction",
-    "level": 2,
-    "paras": [
-     "P. tentoria is oviparous."
     ]
    }
   ]

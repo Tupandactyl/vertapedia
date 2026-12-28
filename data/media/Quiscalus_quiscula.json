@@ -1,10 +1,10 @@
 {
  "sci": "Quiscalus quiscula",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 9602,
   "name": "Quiscalus quiscula",
-  "observations": 120617,
+  "observations": 122515,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Common_grackle",
   "common": "Common Grackle"
  },
@@ -50,6 +50,14 @@
    "date": "2016-10-12"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/265296529/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) brian stahls, some rights reserved (CC BY-NC)",
+   "obs": 153591815,
+   "place": "Ashbridge's Bay Park, Toronto, ON, Canada",
+   "date": "2023-04-04"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/267449833/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) michieldewit, some rights reserved (CC BY-NC)",
@@ -64,20 +72,12 @@
    "obs": 113136815,
    "place": "Clay County, SD, USA",
    "date": "2022-04-17"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/325410502/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) terence zahner, some rights reserved (CC BY-NC)",
-   "obs": 186234170,
-   "place": "Central Park, New York, NY, USA",
-   "date": "2023-05-19"
   }
  ],
  "wiki": {
   "title": "Common grackle",
   "url": "https://en.wikipedia.org/wiki/Common_grackle",
-  "revision": 1372833655,
+  "revision": 1390286249,
   "sections": [
    {
     "h": null,
@@ -110,7 +110,8 @@
     "level": 2,
     "paras": [
      "The breeding habitat is open and semiopen areas across North America east of the Rocky Mountains. The nest is a well-concealed cup in dense trees (particularly pine) or shrubs, usually near water; sometimes, the common grackle nests in cavities or in man-made structures. It often nests in colonies, some being quite large. Bird houses are also a suitable nesting site. Four to seven eggs are in a clutch.",
-     "This bird is a permanent resident in much of its range. Northern birds migrate in flocks to the Southeastern United States. The distribution of the common grackle is largely explained by annual mean temperature, and the species has expanded its range by greater than three-fold since the last glacial maximum, approximately 22,000 years ago."
+     "This bird is a permanent resident in much of its range. Northern birds migrate in flocks to the Southeastern United States. The distribution of the common grackle is largely explained by annual mean temperature, and the species has expanded its range by greater than three-fold since the last glacial maximum, approximately 22,000 years ago.",
+     "They are particularly found and comfortable in suburban parks and lawns."
     ]
    },
    {
@@ -131,14 +132,14 @@
     "h": "Vocals",
     "level": 3,
     "paras": [
-     "The grackle's song is particularly harsh, especially when these birds, in a flock, are calling. Songs vary from year-round chewink chewink to a more complex breeding season ooo whew, whew, whew, whew, whew call that gets faster and faster and ends with a loud crewhewwhew! It also occasionally sounds like a power line buzzing. The grackle can also mimic the sounds of other birds or even humans, though not as precisely as the mockingbird, which is known to share its habitat in the Southeastern United States."
+     "The grackle's song is particularly harsh, especially when these birds, in a flock, are calling. Songs vary from year-round chewink chewink to a more complex breeding season ooo whew, whew, whew, whew, whew call that gets faster and faster and ends with a loud crewhewwhew! It also occasionally sounds like a power line buzzing."
     ]
    },
    {
     "h": "Breeding",
     "level": 3,
     "paras": [
-     "In the breeding season, males tip their heads back and fluff up feathers to display and keep other males away. This same behavior is used as a defensive posture to attempt to intimidate predators. Male common grackles are less aggressive toward one another, and more cooperative and social, than the larger boat-tailed grackle species."
+     "In the breeding season, males tip their heads back and fluff up feathers to display and keep other males away. This same behavior is used as a defensive posture to attempt to intimidate predators. However, infrequency and brevity of aggressive behavior between males suggests that aggression between males does not play a dominant part in the formation and maintenance of pair bonds. This is in contrast to related Boat-tailed grackles, where males have a strong hierarchy and compete with each other in a harem mating system."
     ]
    },
    {

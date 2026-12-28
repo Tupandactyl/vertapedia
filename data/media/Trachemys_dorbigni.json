@@ -1,22 +1,14 @@
 {
  "sci": "Trachemys dorbigni",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 39797,
   "name": "Trachemys dorbigni",
-  "observations": 2556,
+  "observations": 2766,
   "wikipedia_url": "http://en.wikipedia.org/wiki/D'Orbigny's_slider",
   "common": "Black-bellied Slider"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63821653/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) RAP, some rights reserved (CC BY)",
-   "obs": 40178359,
-   "place": "Argentina",
-   "date": "2019-11-10"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/198968965/{size}.jpg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 117795773,
    "place": "Buenos Aires, AR",
    "date": "2018-01-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63821653/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) RAP, some rights reserved (CC BY)",
+   "obs": 40178359,
+   "place": "Argentina",
+   "date": "2019-11-10"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/30370301/{size}.jpeg",
@@ -34,12 +34,12 @@
    "date": "2014-10-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341879253/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) Leonel Roget, some rights reserved (CC BY)",
-   "obs": 194507701,
-   "place": "Santa Fe, AR",
-   "date": "2023-10-08"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53169890/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nelson Wisnik, some rights reserved (CC BY-NC)",
+   "obs": 33826246,
+   "place": "Parque Ecológico, Campinas - SP, Brasil",
+   "date": "2019-10-03"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/42066558/{size}.jpeg",
@@ -50,20 +50,20 @@
    "date": "2015-02-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53169890/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nelson Wisnik, some rights reserved (CC BY-NC)",
-   "obs": 33826246,
-   "place": "Parque Ecológico, Campinas - SP, Brasil",
-   "date": "2019-10-03"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/173747062/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Mauricio Silvera, some rights reserved (CC BY-NC)",
    "obs": 103765210,
    "place": "n.a3, UY-AR, UY",
    "date": "2018-12-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341879253/{size}.jpeg",
+   "license": "cc-by",
+   "attribution": "(c) Leonel Roget, some rights reserved (CC BY)",
+   "obs": 194507701,
+   "place": "Santa Fe, AR",
+   "date": "2023-10-08"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/579356177/{size}.jpg",

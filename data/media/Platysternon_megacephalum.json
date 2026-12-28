@@ -1,10 +1,10 @@
 {
  "sci": "Platysternon megacephalum",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 39688,
   "name": "Platysternon megacephalum",
-  "observations": 288,
+  "observations": 307,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Big-headed_turtle",
   "common": "big-headed turtle"
  },
@@ -26,20 +26,20 @@
    "date": "2026-01-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/208194728/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Toby Y, some rights reserved (CC BY)",
-   "obs": 122930444,
-   "place": null,
-   "date": "2022-06-22"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/153278816/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Yui Hong Chiu, some rights reserved (CC BY-NC)",
    "obs": 92561298,
    "place": null,
    "date": "2020-10-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/208194728/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Toby Y, some rights reserved (CC BY)",
+   "obs": 122930444,
+   "place": null,
+   "date": "2022-06-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/325974977/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Big-headed turtle",
   "url": "https://en.wikipedia.org/wiki/Big-headed_turtle",
-  "revision": 1376382457,
+  "revision": 1391338872,
   "sections": [
    {
     "h": null,

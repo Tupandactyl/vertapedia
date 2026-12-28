@@ -1,10 +1,10 @@
 {
  "sci": "Cyclemys oldhamii",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 1367358,
   "name": "Cyclemys oldhamii",
-  "observations": 226,
+  "observations": 238,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Oldham's_leaf_turtle",
   "common": "Oldham’s Leaf Turtle"
  },
@@ -34,12 +34,20 @@
    "date": "2023-10-28"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177646775/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/288598534/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Jefrim Keijzer, some rights reserved (CC BY-NC)",
-   "obs": 105824132,
+   "attribution": "(c) Eric Carpenter, some rights reserved (CC BY-NC)",
+   "obs": 166647903,
    "place": "Thailand",
-   "date": "2022-01-18"
+   "date": "2023-01-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/625554270/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Cameron Chevalier, some rights reserved (CC BY-NC)",
+   "obs": 343412867,
+   "place": "Thailand",
+   "date": "2026-02-26"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/216403613/{size}.jpg",
@@ -50,12 +58,12 @@
    "date": "2022-07-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/288598534/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177646775/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Eric Carpenter, some rights reserved (CC BY-NC)",
-   "obs": 166647903,
+   "attribution": "(c) Jefrim Keijzer, some rights reserved (CC BY-NC)",
+   "obs": 105824132,
    "place": "Thailand",
-   "date": "2023-01-20"
+   "date": "2022-01-18"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/480381458/{size}.jpeg",
@@ -64,20 +72,12 @@
    "obs": 267317010,
    "place": "Thailand",
    "date": "2025-03-24"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/625554270/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Cameron Chevalier, some rights reserved (CC BY-NC)",
-   "obs": 343412867,
-   "place": "Thailand",
-   "date": "2026-02-26"
   }
  ],
  "wiki": {
   "title": "Oldham's leaf turtle",
   "url": "https://en.wikipedia.org/wiki/Oldham%27s_leaf_turtle",
-  "revision": 1354731360,
+  "revision": 1389936131,
   "sections": [
    {
     "h": null,
@@ -97,7 +97,7 @@
     "h": "Geographic distribution",
     "level": 2,
     "paras": [
-     "Cyclemys oldhamii is found in Bangladesh, in the terai of mizoram, in Myanmar, Thailand, Vietnam, West Borneo, Sumatra and Java. In addition, Cyclemys oldhamii shanensis – sometimes considered a distinct species due to its shell pattern, oft described as looking similar to aged meat – occurs from central Myanmar to Thailand and Cambodia. The type locality was originally given as \"Mergui and Siam\", and restricted to Mergui by Smith (1931)."
+     "Cyclemys oldhamii is found in Bangladesh, in the terai of Mizoram, in Myanmar, Thailand, Vietnam, West Borneo, Sumatra and Java. In addition, Cyclemys oldhamii shanensis – sometimes considered a distinct species due to its shell pattern, oft described as looking similar to aged meat – occurs from central Myanmar to Thailand and Cambodia. The type locality was originally given as \"Mergui and Siam\", and restricted to Mergui by Smith (1931)."
     ]
    },
    {

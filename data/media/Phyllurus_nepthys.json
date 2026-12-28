@@ -1,6 +1,6 @@
 {
  "sci": "Phyllurus nepthys",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 33929,
   "name": "Phyllurus nepthys",
@@ -9,6 +9,14 @@
   "common": "Eungella Leaf-tailed Gecko"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/218724956/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) mscaus, some rights reserved (CC BY-NC)",
+   "obs": 128752617,
+   "place": "Eungella QLD 4757, Australia",
+   "date": "2016-10-06"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/655217207/{size}.jpg",
    "license": "cc-by-nc",
@@ -26,28 +34,12 @@
    "date": "2025-11-21"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/218724956/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) mscaus, some rights reserved (CC BY-NC)",
-   "obs": 128752617,
-   "place": "Eungella QLD 4757, Australia",
-   "date": "2016-10-06"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338763307/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) jordan_a_mulder, some rights reserved (CC BY-NC)",
    "obs": 192910066,
    "place": "Eungella National Park, Eungella, QLD, AU",
    "date": "2023-12-03"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449987544/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Aaron Bean, some rights reserved (CC BY-NC)",
-   "obs": 251484844,
-   "place": "Mirani, AU-QL, AU",
-   "date": "2024-11-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/661169546/{size}.jpg",
@@ -58,12 +50,12 @@
    "date": "2026-05-06"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/655535699/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/449987544/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) wyliecath, some rights reserved (CC BY-NC)",
-   "obs": 359303054,
-   "place": "Eungella National Park, Crediton, QLD, AU",
-   "date": "2026-05-07"
+   "attribution": "(c) Aaron Bean, some rights reserved (CC BY-NC)",
+   "obs": 251484844,
+   "place": "Mirani, AU-QL, AU",
+   "date": "2024-11-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/379620892/{size}.jpg",
@@ -72,6 +64,14 @@
    "obs": 214752263,
    "place": "Mirani, AU-QL, AU",
    "date": "2023-04-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/655535699/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) wyliecath, some rights reserved (CC BY-NC)",
+   "obs": 359303054,
+   "place": "Eungella National Park, Crediton, QLD, AU",
+   "date": "2026-05-07"
   }
  ],
  "wiki": {

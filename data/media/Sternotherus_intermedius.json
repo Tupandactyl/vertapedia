@@ -1,10 +1,10 @@
 {
  "sci": "Sternotherus intermedius",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 1119887,
   "name": "Sternotherus intermedius",
-  "observations": 342,
+  "observations": 359,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Intermediate_musk_turtle",
   "common": "Intermediate Musk Turtle"
  },
@@ -16,6 +16,14 @@
    "obs": 9508825,
    "place": "Florida, US",
    "date": "2015-05-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/210633718/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Eric Soehren, some rights reserved (CC BY-NC)",
+   "obs": 124280712,
+   "place": "Baldwin County, AL, USA",
+   "date": "2015-08-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/143237074/{size}.jpeg",
@@ -34,14 +42,6 @@
    "date": "2021-12-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/46863630/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Howard Horne, some rights reserved (CC BY-NC)",
-   "obs": 30009864,
-   "place": "Alabama, US",
-   "date": "2019-08-01"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12470343/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Grover J. Brown, some rights reserved (CC BY-NC)",
@@ -50,40 +50,50 @@
    "date": "2017-03-24"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/46863630/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Howard Horne, some rights reserved (CC BY-NC)",
+   "obs": 30009864,
+   "place": "Alabama, US",
+   "date": "2019-08-01"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/175234250/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Phil's 1stPix, some rights reserved (CC BY-NC)",
+   "obs": 104563300,
+   "place": "Bay County, FL, USA",
+   "date": "2021-10-01"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/134476669/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Wes Anderson, some rights reserved (CC BY)",
    "obs": 81962901,
    "place": "Alabama, US",
    "date": "2021-06-02"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/62193132/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) lukecarnley, some rights reserved (CC BY-NC)",
-   "obs": 39219446,
-   "place": "Alabama, US",
-   "date": "2020-02-25"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/108689832/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jeff Garner, some rights reserved (CC BY-NC)",
-   "obs": 67294325,
-   "place": "Alabama, US",
-   "date": "2008-05-20"
   }
  ],
  "wiki": {
   "title": "Intermediate musk turtle",
   "url": "https://en.wikipedia.org/wiki/Intermediate_musk_turtle",
-  "revision": 1334522698,
+  "revision": 1392112415,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "Sternotherus intermedius is a species of small turtle native to Alabama, United States. It is also known as the aliflora musk turtle or intermediate musk turtle due to its intermediate patterns on the shell. For a long time, it was thought to be a hybrid between the two subspecies of the loggerhead musk turtle (the loggerhead and striped-neck musk turtle), but in 2017, it was declared a new species based on DNA research. It is endemic to the Choctawhatchee River and Conecuh River basins."
+     "The intermediate musk turtle (Sternotherus intermedius), also known commonly as the aliflora musk turtle, is a species of small musk turtle endemic to the Choctawhatchee River and Conecuh River basins in the US states of Alabama and Florida."
+    ]
+   },
+   {
+    "h": "Systematics",
+    "level": 2,
+    "paras": [
+     "The intermediate musk turtle was first described by Peter A. Scott, Travis C. Glenn and Leslie J. Rissler, in a study of the phylogenetics of Sternotherus published in the March 2018 issue of Molecular Phylogenetics and Evolution. The type series (UAHC 68-810 to 815, 814 being the holotype) was collected by \"H. Harima, J. D. Williams and Dr. J. L. Wolfe\" along the Blackwater River of Florida, United States, on 25 August 1968. The type locality is a spot on the river located about 1.6 km (1.0 mi) northwest of Peter Prince Field, in Santa Rosa County, Florida.",
+     "Prior to the study by Scott, Glenn and Rissler, it was thought that the loggerhead musk turtle and the stripeneck musk turtle were a pair of subspecies – S. minor minor and S. minor peltifer – and since the 1950s the population that would come to be recognized as the intermediate musk turtle was thought to be a hybrid of the two subspecies. According to Scott, his expectation going into the study was that the hybrid hypothesis would be confirmed, but upon review of the genetic data it became evident that no hybridization was occurring; what was thought to be a hybridization zone was actually the range of an evolutionarily wholly distinct population of musk turtles.",
+     "The specific name intermedius, taken from Latin, meaning 'intermediate, in between', was chosen in reference to the turtle having been thought to be a hybrid.",
+     "The phylogeny recovered by the study also showed that S. minor is paraphyletic if considered to consist of the subspecies S. minor minor and S. minor peltifer, as intermedius is the sister taxon of intermedius, while depressus is the sister taxon of peltifer. As such, the loggerhead musk turtle and the stripeneck musk turtle were separated into their own species."
     ]
    }
   ]

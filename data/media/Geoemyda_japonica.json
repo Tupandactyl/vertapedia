@@ -1,10 +1,10 @@
 {
  "sci": "Geoemyda japonica",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 40015,
   "name": "Geoemyda japonica",
-  "observations": 130,
+  "observations": 145,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Ryukyu_black-breasted_leaf_turtle",
   "common": "Ryukyu black-breasted leaf turtle"
  },
@@ -58,34 +58,64 @@
    "date": "2018-09-07"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/285756012/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) wanyu_, some rights reserved (CC BY-NC)",
+   "obs": 165103059,
+   "place": "Okinawa, JP",
+   "date": "2022-08-13"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/329443680/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) wanyu_, some rights reserved (CC BY-NC)",
    "obs": 188258937,
    "place": "Okinawa, JP",
    "date": "2023-10-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/676425318/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Lucie LOWAGIE, some rights reserved (CC BY-NC)",
-   "obs": 370274005,
-   "place": "Okinawa, JP",
-   "date": "2026-06-07"
   }
  ],
  "wiki": {
   "title": "Ryukyu black-breasted leaf turtle",
   "url": "https://en.wikipedia.org/wiki/Ryukyu_black-breasted_leaf_turtle",
-  "revision": 1355328544,
+  "revision": 1389932706,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The Ryukyu black-breasted leaf turtle or Ryukyu leaf turtle (Geoemyda japonica) is a species of turtles in the family Geoemydidae (formerly Bataguridae) endemic to the Ryukyu Islands in Japan.  In 1975, the species was designated a National Natural Monument of Japan.  It grows to about 5–6 inches long.  In captivity, it feeds on worms, snails, insects, and fruit.  Due to its rarity and very attractive appearance, this species is highly coveted by turtle collectors worldwide.",
-     "At first it was considered a subspecies of Geoemyda spengleri, and named Geoemyda spengleri japonica.  It was redescribed as a separate species and given its current binomial name in 1992.",
+     "The Ryukyu black-breasted leaf turtle (Geoemyda japonica), also known commonly as the Okinawa black-breasted leaf turtle or the Ryukyu mountain turtle, is a species of turtle in the family Geoemydidae. It is endemic to the Ryukyu Islands in Japan, where it in 1975 was designated as a National Natural Monument after having been designated as a Local Natural Monument in Okinawa Prefecture in 1973."
+    ]
+   },
+   {
+    "h": "Systematics",
+    "level": 2,
+    "paras": [
+     "The taxon was first described by Tsang-How Fan in 1931, then as a subspecies of Geoemyda spengleri. The type locality was given as \"Japan and other Pacific Islands\"; as of 2026 there is no designated holotype for the species. It had previously been studied by Shigefumi Okada in 1891, then as a population of Geoemyda spengleri, under the name Emys spengleri, as that species had not yet been given its own genus. The taxon was reclassified as a species in its own right by Yuichirou Yasukawa, Hidetoshi Ota and Tsutomu Hikida in 1992.",
+     "The species is one of the two living members of Geoemyda, alongside Geomyda spengleri, and is closely related to the extinct Geoemyda amamiensis, known from the island of Tokunoshima."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "The Ryukyu black-breasted leaf turtle is a small species, having a carapace length of about 35.5 mm (1.40 in) as hatchlings and 65–155.7 mm (2.56–6.13 in) as adults. The carapace is elongated and slightly domed, with a base color that is variable but usually brownish. The plastron is large, elongated, rigid – with the exception of the hind lobes of mature females – and notched in both the front and the back, with a primarily black or dark brown color and light yellow to ivory margins towards the sides.",
+     "The head of the turtle is medium-sized, and the skull is elongated and flatter than usual for turtles. The base colour of the head is orange-yellow to yellowish, and is accompanied by irregular yellowish or reddish lines or spots. The limbs have a similar colouration, with a few light lines or spots on them."
+    ]
+   },
+   {
+    "h": "Ecology",
+    "level": 2,
+    "paras": [
+     "Ryukyu black-breasted leaf turtles is terrestrial, usually being found on the floors of primary and well-developed secondary forests, and they have an apparent preference for humid areas, often being found near mountain streams.",
+     "They use small caves, cracks and crevices in large rocks and spaces under rocks and fallen trees as shelters, and have been reported to stay in and near a chosen shelter for up to seven months before moving on.",
      "Hybrids between different genera of Geoemydidae are rather commonplace. This species is known to hybridize with Cuora flavomarginata males in captivity and in the wild."
+    ]
+   },
+   {
+    "h": "Distribution",
+    "level": 2,
+    "paras": [
+     "The species is endemic to the Japanese islands of Okinawa, Kume and Tokashiki, all three part of the Okinawa group of the Ryukyu Islands. It is threatened by habitat loss due to deforestation, which has led to it being listed as an endangered species on the IUCN Red List."
     ]
    }
   ]

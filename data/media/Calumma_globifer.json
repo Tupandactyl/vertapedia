@@ -1,10 +1,10 @@
 {
  "sci": "Calumma globifer",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 32899,
   "name": "Calumma globifer",
-  "observations": 134,
+  "observations": 151,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Globe-horned_chameleon",
   "common": "Globe-horned Chameleon"
  },
@@ -34,12 +34,12 @@
    "date": "2022-04-04"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/259039214/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/570348839/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Marcin Wiorek, some rights reserved (CC BY-NC)",
-   "obs": 150251591,
-   "place": "Analamanga, MG-AV, MG",
-   "date": "2020-03-14"
+   "attribution": "(c) hfs, some rights reserved (CC BY-NC)",
+   "obs": 315708492,
+   "place": "Madagascar",
+   "date": "2025-08-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/396585315/{size}.jpeg",
@@ -50,14 +50,6 @@
    "date": "2018-04-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351420339/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Parson Rakotonirina, some rights reserved (CC BY-NC)",
-   "obs": 199283425,
-   "place": "Analamanga, MG-AV, MG",
-   "date": "2024-01-18"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624277900/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Bobby Bok, some rights reserved (CC BY-NC)",
@@ -66,12 +58,20 @@
    "date": "2026-03-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/570348839/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/259039214/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) hfs, some rights reserved (CC BY-NC)",
-   "obs": 315708492,
+   "attribution": "(c) Marcin Wiorek, some rights reserved (CC BY-NC)",
+   "obs": 150251591,
+   "place": "Analamanga, MG-AV, MG",
+   "date": "2020-03-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/108703579/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 67301588,
    "place": "Madagascar",
-   "date": "2025-08-14"
+   "date": "2013-07-06"
   }
  ],
  "wiki": {

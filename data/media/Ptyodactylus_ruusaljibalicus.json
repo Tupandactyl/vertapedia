@@ -1,10 +1,10 @@
 {
  "sci": "Ptyodactylus ruusaljibalicus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 564488,
   "name": "Ptyodactylus ruusaljibalicus",
-  "observations": 25,
+  "observations": 26,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Ruus_al_Jibal_fan-footed_gecko",
   "common": "Ruus al Jibal Fan-toed Gecko"
  },
@@ -42,20 +42,20 @@
    "date": "2026-08-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111956828/{size}.jpg",
-   "license": "cc-by",
-   "attribution": "(c) Kseniia Marianna Prondzynska, some rights reserved (CC BY)",
-   "obs": 69050800,
-   "place": "Dhayah Fort, Ras Al Khaimah, UAE",
-   "date": "2021-02-04"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585885442/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) Theo Busschau, some rights reserved (CC BY)",
    "obs": 323763239,
    "place": "Oman",
    "date": "2023-08-05"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111956828/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Kseniia Marianna Prondzynska, some rights reserved (CC BY)",
+   "obs": 69050800,
+   "place": "Dhayah Fort, Ras Al Khaimah, UAE",
+   "date": "2021-02-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111956860/{size}.jpg",
@@ -77,13 +77,41 @@
  "wiki": {
   "title": "Ruus al Jibal fan-footed gecko",
   "url": "https://en.wikipedia.org/wiki/Ruus_al_Jibal_fan-footed_gecko",
-  "revision": 1348441719,
+  "revision": 1392320837,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The Ruus al Jibal fan-footed gecko (Ptyodactylus ruusaljibalicus) is a species of gecko. It is endemic to the Ru'us al-Jibal, the northernmost of the Hajar Mountains in the Musandam Peninsula shared by Oman and United Arab Emirates."
+     "The Ruus al Jibal fan-footed gecko (Ptyodactylus ruusaljibalicus) is a species of lizard belonging to the family  Phyllodactylidae and the genus Ptyodactylus, the fan-footed geckos. This gecko is endemic to the southeastern corner of the Arabian Peninsula."
+    ]
+   },
+   {
+    "h": "Taxonomy",
+    "level": 2,
+    "paras": [
+     "The Ruus al Jibal fan-footed gecko was first formally described in 2017 by Marc Simó-Riudalbas, Margarita Metallinou, Philip de Pous, Johannes Els, Sithum Jayasinghe, Erika Péntek-Zakar, Thomas Wilms, Saleh Al-Saadi and Salvador Carranza with its type locality given as Musandam in Oman at 26.04214N 56.36966E. The sister taxon of this species is P. orlovi, which is also the nearest species in geographical range to it. The genus Ptyodactylus is classified within the family Phyllodactylidae in the suborder Gekkota, the geckos, of the order Squamata, the lizards and snakes."
+    ]
+   },
+   {
+    "h": "Etymology",
+    "level": 2,
+    "paras": [
+     "The Ruus al Jibal fan-footed gecko belongs to the genus Pytodactylus, this name combines ptyo- a Greek verb meaning \"to spit\" or \"to spit out\", and the Greek word dactylos - meaning \"finger.\" or \"toe\", probably an allusion to the splayed toes of these geckos. The specific name, ruusaljibalicus, refers to Ruus Al Jibal, a name which means “Heads of the Mountains”, the area this species is likely to be endmeic to."
+    ]
+   },
+   {
+    "h": "Description",
+    "level": 2,
+    "paras": [
+     "The Ruus al Jibal fan-footed gecko is one of the larger Ptyodactylus species with a maximum recorded snout-vent length of 90.01 mm (3.544 in) for males and 85.94 mm (3.383 in) for the only known female. It has a slender head with a lengthy snout. There are  12 or 13 infralabial scales and between 12 and 14 supralabial scales. There are 9 to 11 irregular longitudinal rows of large round, enlarged and slightly keeled tubercles along the back. There are no enlarged tubercles on the upper sides of the feet; there are two obvious cloacal tubercles on either side of the base of the tail; The upper body is a uniform pale grey, with some specimens showing dark brown cross bands that run onto the tail. The lower body is white."
+    ]
+   },
+   {
+    "h": "Distribution and habitat",
+    "level": 2,
+    "paras": [
+     "The Ruus al Jibal fan-footed gecko is endemic to the Musandam Peninsula, also known as the Ruus Al Jibal in southeastern Arabia in Oman and the United Arab Emirates. This gecko is found in rocky mountainous regions including cliffs, caves, rocks and boulders."
     ]
    }
   ]

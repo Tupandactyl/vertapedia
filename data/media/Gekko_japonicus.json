@@ -1,22 +1,14 @@
 {
  "sci": "Gekko japonicus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 101316,
   "name": "Gekko japonicus",
-  "observations": 2676,
+  "observations": 2876,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Schlegel's_Japanese_gecko",
   "common": "Japanese Giant Gecko"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/120600104/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 73837141,
-   "place": "日本、〒780-8072 高知県高知市曙町 高知大学朝倉キャンパス",
-   "date": "2015-04-22"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/117752234/{size}.jpeg",
    "license": "cc-by-nc",
@@ -24,6 +16,14 @@
    "obs": 72242862,
    "place": "Japan",
    "date": "2021-03-28"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/120600104/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 73837141,
+   "place": "日本、〒780-8072 高知県高知市曙町 高知大学朝倉キャンパス",
+   "date": "2015-04-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/130023764/{size}.jpg",
@@ -34,20 +34,20 @@
    "date": "2021-05-19"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/554220616/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) tianji12138, some rights reserved (CC BY-NC)",
-   "obs": 307278443,
-   "place": "中国广西壮族自治区桂林市兴安县",
-   "date": "2025-08-13"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/580581844/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) 綾蛾Actias, some rights reserved (CC BY-NC)",
    "obs": 321060373,
    "place": "中国贵州省贵阳市云岩区",
    "date": "2025-10-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/554220616/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) tianji12138, some rights reserved (CC BY-NC)",
+   "obs": 307278443,
+   "place": "中国广西壮族自治区桂林市兴安县",
+   "date": "2025-08-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/233738690/{size}.jpg",
@@ -66,12 +66,12 @@
    "date": "2025-02-09"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/57445450/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/405670903/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Andrew Cleasby, some rights reserved (CC BY-NC)",
-   "obs": 36346600,
-   "place": "Nishishinjuku, Shinjuku City, Tokyo 160-0023, Japan",
-   "date": "2019-10-04"
+   "attribution": "(c) He Ziang, some rights reserved (CC BY-NC)",
+   "obs": 228595529,
+   "place": "金山区枫泾镇",
+   "date": "2024-07-11"
   }
  ],
  "wiki": {

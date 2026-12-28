@@ -1,6 +1,6 @@
 {
  "sci": "Draco caerulhians",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 31201,
   "name": "Draco caerulhians",
@@ -9,6 +9,14 @@
   "common": "Sangihe Flying Dragon"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/564078189/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Craig Robson, some rights reserved (CC BY-NC)",
+   "obs": 312424541,
+   "place": "Sangihe Island, Sangihe Islands Regency, North Sulawesi, Indonesia",
+   "date": "2025-09-07"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350822724/{size}.jpeg",
    "license": "cc-by-nc",
@@ -24,6 +32,14 @@
    "obs": 213886577,
    "place": "Kendahe II, Kendahe, GGJV+4HC, Hiung, Kec. Manganitu, Kabupaten Kepulauan Sangihe, Sulawesi Utara, Indonesia",
    "date": "2024-05-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/338190937/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jonathan Newman, some rights reserved (CC BY-NC)",
+   "obs": 192623714,
+   "place": "Sangihe Island, Sangihe Islands Regency, North Sulawesi, Indonesia",
+   "date": "2023-11-01"
   }
  ],
  "wiki": {
@@ -40,16 +56,5 @@
    }
   ]
  },
- "curated": [],
- "commons": [
-  {
-   "src": "commons",
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Draco_caerulhians_map.jpg/960px-Draco_caerulhians_map.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Draco_caerulhians_map.jpg",
-   "license": "CC BY-SA 4.0",
-   "artist": "Ubs6u!d-pongsakorn",
-   "title": "Draco caerulhians map.jpg"
-  }
- ],
- "commons_checked": "2026-11-16"
+ "curated": []
 }

@@ -1,10 +1,10 @@
 {
  "sci": "Gonatodes vittatus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 101707,
   "name": "Gonatodes vittatus",
-  "observations": 1657,
+  "observations": 1745,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Wiegmann's_striped_gecko",
   "common": "Wiegmann's Striped Gecko"
  },
@@ -28,26 +28,10 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/152960175/{size}.jpeg",
    "license": "cc-by",
-   "attribution": "(c) Henrry, some rights reserved (CC BY)",
+   "attribution": "(c) Henrry Villegas, some rights reserved (CC BY)",
    "obs": 92384241,
    "place": "Puente Zumbador, Boconó 3103, Trujillo, Venezuela",
    "date": "2021-08-20"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249520950/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Standa Pavouk, some rights reserved (CC BY-NC)",
-   "obs": 145273907,
-   "place": "San Juan-Laventille Regional Corporation, Trinidad a Tobago",
-   "date": "2021-11-08"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/628667092/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Marina Windevoxhel L., some rights reserved (CC BY-NC)",
-   "obs": 344999628,
-   "place": "F579+GQ8, Caracas 1061, Miranda, Venezuela",
-   "date": "2026-03-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102960313/{size}.jpeg",
@@ -58,6 +42,14 @@
    "date": "2017-11-23"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/249520950/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Standa Pavouk, some rights reserved (CC BY-NC)",
+   "obs": 145273907,
+   "place": "San Juan-Laventille Regional Corporation, Trinidad a Tobago",
+   "date": "2021-11-08"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/604106281/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Bryan Ramdeen, some rights reserved (CC BY-NC)",
@@ -66,12 +58,20 @@
    "date": "2025-12-29"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/183778852/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/628667092/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Saifudeen Muhammad, some rights reserved (CC BY-NC)",
-   "obs": 109080961,
-   "place": "GJ65+JV, Longdenville, Trinidad and Tobago",
-   "date": "2022-03-05"
+   "attribution": "(c) Marina Windevoxhel L., some rights reserved (CC BY-NC)",
+   "obs": 344999628,
+   "place": "F579+GQ8, Caracas 1061, Miranda, Venezuela",
+   "date": "2026-03-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/233468497/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Serene Ramjohn, some rights reserved (CC BY-NC)",
+   "obs": 136765894,
+   "place": "JJQ2+HV3, Trinidad and Tobago",
+   "date": "2022-09-20"
   }
  ],
  "wiki": {
@@ -106,7 +106,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/120483663/{size}.jpeg",
    "license": "cc-by",
-   "attribution": "(c) Henrry, some rights reserved (CC BY), uploaded by Henrry",
+   "attribution": "(c) Henrry Villegas, some rights reserved (CC BY), uploaded by Henrry Villegas",
    "photo": 120483663,
    "pos": 3
   },

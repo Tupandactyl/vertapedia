@@ -1,14 +1,22 @@
 {
  "sci": "Phelsuma dorsivittata",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 121107,
   "name": "Phelsuma dorsivittata",
-  "observations": 48,
+  "observations": 56,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Phelsuma_dorsivittata",
   "common": "Striped Day Gecko"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61057/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC)",
+   "obs": 36171,
+   "place": "Diana, MG-AS, MG",
+   "date": "2004-12-16"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/17254356/{size}.jpg",
    "license": "cc-by",
@@ -24,6 +32,22 @@
    "obs": 319916564,
    "place": "Diana, MG-AS, MG",
    "date": "2016-12-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/752138541/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Max S, some rights reserved (CC BY-NC)",
+   "obs": 409104098,
+   "place": "Diana, MG-AS, MG",
+   "date": "2024-09-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/239097958/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC)",
+   "obs": 139755673,
+   "place": "Diana, MG-AS, MG",
+   "date": "2022-10-07"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/623889839/{size}.jpg",
@@ -48,30 +72,6 @@
    "obs": 79191148,
    "place": "Diana, MG-AS, MG",
    "date": "2006-07-23"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13182386/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Carmelo López Abad, some rights reserved (CC BY-NC)",
-   "obs": 9650491,
-   "place": "Diana, MG-AS, MG",
-   "date": "2017-10-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/688980653/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) markus_b, some rights reserved (CC BY-NC)",
-   "obs": 376803112,
-   "place": "Antsiranana, MG",
-   "date": "2017-04-18"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/467254254/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Grace Bryant, some rights reserved (CC BY-NC)",
-   "obs": 260211964,
-   "place": "Diana, MG-AS, MG",
-   "date": "2016-05-21"
   }
  ],
  "wiki": {
@@ -90,11 +90,25 @@
  },
  "curated": [
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61057/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC), uploaded by Daniel Austin",
+   "photo": 61057,
+   "pos": 1
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/129682277/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Manuel Ruedi, some rights reserved (CC BY-NC), uploaded by Manuel Ruedi",
    "photo": 129682277,
    "pos": 3
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/239097958/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC), uploaded by Daniel Austin",
+   "photo": 239097958,
+   "pos": 5
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/17254356/{size}.jpg",
@@ -116,13 +130,6 @@
    "attribution": "(c) Manuel Ruedi, some rights reserved (CC BY-NC), uploaded by Manuel Ruedi",
    "photo": 129682254,
    "pos": 8
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1451880/{size}.JPG",
-   "license": "cc-by-nc",
-   "attribution": "(c) Antonio Rodríguez Arduengo, some rights reserved (CC BY-NC), uploaded by Antonio Rodríguez Arduengo",
-   "photo": 1451880,
-   "pos": 10
   }
  ]
 }

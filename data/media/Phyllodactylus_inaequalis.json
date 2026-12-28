@@ -1,14 +1,22 @@
 {
  "sci": "Phyllodactylus inaequalis",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 33976,
   "name": "Phyllodactylus inaequalis",
-  "observations": 2,
+  "observations": 9,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Peru_leaf-toed_gecko",
   "common": "Peru Leaf-toed Gecko"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/751400665/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) raul_ortiz_rios, some rights reserved (CC BY-NC)",
+   "obs": 408743769,
+   "place": "Chiclayo, Peru",
+   "date": "2026-09-27"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58217105/{size}.jpg",
    "license": "cc-by",
@@ -16,6 +24,14 @@
    "obs": 36792483,
    "place": "San Miguel Province, Peru",
    "date": "2019-05-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/751437200/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) raul_ortiz_rios, some rights reserved (CC BY-NC)",
+   "obs": 408760268,
+   "place": "Chiclayo, Peru",
+   "date": "2026-09-24"
   }
  ],
  "wiki": {
@@ -40,7 +56,5 @@
    "photo": 58217105,
    "pos": 0
   }
- ],
- "commons": [],
- "commons_checked": "2026-11-16"
+ ]
 }

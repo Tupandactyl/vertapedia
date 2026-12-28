@@ -1,10 +1,10 @@
 {
  "sci": "Pogona barbata",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 31419,
   "name": "Pogona barbata",
-  "observations": 8520,
+  "observations": 9368,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Eastern_bearded_dragon",
   "common": "Eastern Bearded Dragon"
  },
@@ -24,6 +24,14 @@
    "obs": 247273613,
    "place": "Stonyfell SA 5066, Australia",
    "date": "2024-10-14"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/98066927/{size}.jpeg",
+   "license": "cc-by-sa",
+   "attribution": "(c) tobyyy, some rights reserved (CC BY-SA)",
+   "obs": 61293082,
+   "place": "The Lagoon NSW 2795, Australia",
+   "date": "2020-09-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/72892716/{size}.jpeg",
@@ -64,14 +72,6 @@
    "obs": 250090235,
    "place": "Gunnedah NSW 2380, Australia",
    "date": "2024-11-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12307564/{size}.jpeg",
-   "license": "cc-by",
-   "attribution": "(c) ronavery, some rights reserved (CC BY)",
-   "obs": 9109464,
-   "place": "Wollemi NSW 2330, Australia",
-   "date": "2016-10-03"
   }
  ],
  "wiki": {
@@ -144,8 +144,8 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53095/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Arthur Chapman, some rights reserved (CC BY-NC-SA)",
+   "license": "cc-by-nc",
+   "attribution": "(c) Arthur Chapman, some rights reserved (CC BY-NC)",
    "photo": 53095,
    "pos": 2
   },
@@ -165,8 +165,8 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/53100/{size}.jpg",
-   "license": "cc-by-nc-sa",
-   "attribution": "(c) Arthur Chapman, some rights reserved (CC BY-NC-SA)",
+   "license": "cc-by-nc",
+   "attribution": "(c) Arthur Chapman, some rights reserved (CC BY-NC)",
    "photo": 53100,
    "pos": 7
   }

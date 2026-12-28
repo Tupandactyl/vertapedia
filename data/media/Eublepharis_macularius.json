@@ -1,14 +1,22 @@
 {
  "sci": "Eublepharis macularius",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 34675,
   "name": "Eublepharis macularius",
-  "observations": 3161,
+  "observations": 3270,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Leopard_gecko",
   "common": "Common Leopard Gecko"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180540442/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Graham Armstrong, some rights reserved (CC BY-NC)",
+   "obs": 107355755,
+   "place": "Sector 36B, Gurugram, Haryana 122004, India",
+   "date": "2004-08-11"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/418468506/{size}.jpeg",
    "license": "cc-by-nc",
@@ -18,12 +26,12 @@
    "date": "2024-08-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180540442/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/107932713/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Graham Armstrong, some rights reserved (CC BY-NC)",
-   "obs": 107355755,
-   "place": "Sector 36B, Gurugram, Haryana 122004, India",
-   "date": "2004-08-11"
+   "attribution": "(c) stevewalternature, some rights reserved (CC BY-NC)",
+   "obs": 66888155,
+   "place": "Weston, CT 06883, USA",
+   "date": "2002-08-09"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/180538725/{size}.jpeg",
@@ -42,6 +50,14 @@
    "date": "2025-04-19"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/480077493/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) khateebsherani, some rights reserved (CC BY-NC)",
+   "obs": 267159284,
+   "place": "Frontier region Dera Ismail Khan, Pakistan",
+   "date": "2024-09-08"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20110919/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Carl, some rights reserved (CC BY-NC)",
@@ -56,28 +72,12 @@
    "obs": 331015415,
    "place": "Horry County, US-SC, US",
    "date": "2025-12-15"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/480077493/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) khateebsherani, some rights reserved (CC BY-NC)",
-   "obs": 267159284,
-   "place": "Frontier region Dera Ismail Khan, Pakistan",
-   "date": "2024-09-08"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/47605735/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) magicwombat, some rights reserved (CC BY-NC)",
-   "obs": 30469162,
-   "place": "31375 Cala Carrasco, Temecula, CA, US",
-   "date": "2019-08-09"
   }
  ],
  "wiki": {
   "title": "Leopard gecko",
   "url": "https://en.wikipedia.org/wiki/Leopard_gecko",
-  "revision": 1368883097,
+  "revision": 1385624972,
   "sections": [
    {
     "h": null,
@@ -90,7 +90,7 @@
     "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "Leopard geckos were first described by zoologist Edward Blyth in 1854 as Eublepharis macularius. The generic name Eublepharis  is a combination of the Greek words eu (good) and blepharos (eyelid), as having mobile upper and lower eyelids is the primary characteristic that distinguishes members of this subfamily from other geckos, along with a lack of lamellae. The specific name macularius derives from the Latin word macula meaning \"spot\" or \"blemish\", referring to the animal's natural spotted markings.",
+     "Leopard geckos were first described by zoologist Edward Blyth in 1854 as Eublepharis macularius. The generic name Eublepharis  is a combination of the Greek words eu (good) and blepharos (eyelid), as having mobile upper and lower eyelids is the primary characteristic that distinguishes members of this family from other geckos, along with a lack of lamellae. The specific name macularius derives from the Latin word macula meaning \"spot\" or \"blemish\", referring to the animal's natural spotted markings.",
      "There are five subspecies of E. macularius:",
      "Eublepharis macularius afghanicus",
      "Eublepharis macularius fasciolatus",
@@ -154,7 +154,15 @@
     "h": "Relation to humans",
     "level": 2,
     "paras": [
-     "Leopard geckos are one of the most popular lizard pets, second only to the bearded dragon. They are possibly the first domesticated lizard species. They are easy to breed under captive conditions, so most sold are captive-bred rather than wild-caught. Due to extensive captive breeding and artificial selection, captive animals display a range of colors and patterns. Those found in the wild typically have more dull colorations than those kept in captivity as pets."
+     "Leopard geckos are one of the most popular lizard pets, second only to the bearded dragon. Leopard geckos were among the first lizard species to become widely established in the pet trade, owing in part to their adaptability to captive conditions and ability to breed readily in captivity. They are easy to breed under captive conditions, so most sold are captive-bred rather than wild-caught. Due to extensive captive breeding and artificial selection, captive animals display a range of colors and patterns called morphs. Those found in the wild typically have more dull colorations than those kept in captivity as pets."
+    ]
+   },
+   {
+    "h": "As a model organism",
+    "level": 3,
+    "paras": [
+     "Leopard geckos are widely used as model organisms in laboratory and experimental research. Their long history of captive breeding, relatively straightforward husbandry and extensive variation in colour and pattern make them useful for investigating the genetic basis of phenotypic variation in reptiles. Selectively bred colour morphs, including the Lemon Frost morph, have helped in investigating the genetic mechanisms responsible for variation in reptilian coloration.",
+     "The Lemon Frost morph is of particular scientific interest because of its association with iridophoromas, tumours arising from iridophores, which are pigment cells responsible for reflective coloration. This morph has been useful for studying the genetic mechanisms underlying pigment-cell development and tumour formation in reptiles."
     ]
    }
   ]

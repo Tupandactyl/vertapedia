@@ -1,10 +1,10 @@
 {
  "sci": "Terrapene carolina",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 39814,
   "name": "Terrapene carolina",
-  "observations": 111898,
+  "observations": 114568,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Common_box_turtle",
   "common": "Common Box Turtle"
  },
@@ -42,12 +42,20 @@
    "date": "2019-08-22"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/18191342/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/432691330/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Mark McKnight, some rights reserved (CC BY-NC)",
-   "obs": 12586841,
-   "place": "United States",
-   "date": "2018-05-18"
+   "attribution": "(c) Shreybae, some rights reserved (CC BY-NC)",
+   "obs": 242702825,
+   "place": "North Carolina, US",
+   "date": "2024-08-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170328752/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Michael Rice, some rights reserved (CC BY-NC)",
+   "obs": 101949943,
+   "place": null,
+   "date": "2021-06-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/33627531/{size}.jpeg",
@@ -58,26 +66,18 @@
    "date": "2017-04-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/25363468/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/18191342/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Susan Cerulean, some rights reserved (CC BY-NC)",
-   "obs": 16800922,
-   "place": "Florida, US",
-   "date": "2018-09-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170328752/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Michael Rice, some rights reserved (CC BY-NC)",
-   "obs": 101949943,
-   "place": null,
-   "date": "2021-06-06"
+   "attribution": "(c) Mark McKnight, some rights reserved (CC BY-NC)",
+   "obs": 12586841,
+   "place": "United States",
+   "date": "2018-05-18"
   }
  ],
  "wiki": {
   "title": "Common box turtle",
   "url": "https://en.wikipedia.org/wiki/Common_box_turtle",
-  "revision": 1346831643,
+  "revision": 1387339315,
   "sections": [
    {
     "h": null,

@@ -1,14 +1,22 @@
 {
  "sci": "Pristidactylus alvaroi",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 116554,
   "name": "Pristidactylus alvaroi",
-  "observations": 52,
+  "observations": 55,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Pristidactylus_alvaroi",
   "common": "Alvaro's Anole"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/776673670/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) diego soto, some rights reserved (CC BY-NC)",
+   "obs": 421247371,
+   "place": "Valparaíso, CL",
+   "date": "2026-12-20"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/271186116/{size}.jpg",
    "license": "cc-by",
@@ -42,6 +50,14 @@
    "date": "2016-01-14"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/606164066/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Nicolás Zañartu Bonnefont, some rights reserved (CC BY-NC)",
+   "obs": 332202160,
+   "place": null,
+   "date": "2025-12-26"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/585851272/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Nicolás García, some rights reserved (CC BY-NC)",
@@ -56,28 +72,12 @@
    "obs": 368163361,
    "place": "Valparaíso, CL",
    "date": "2025-10-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/606164066/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nicolás Zañartu Bonnefont, some rights reserved (CC BY-NC)",
-   "obs": 332202160,
-   "place": null,
-   "date": "2025-12-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61445825/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) mmora, some rights reserved (CC BY-NC)",
-   "obs": 38642696,
-   "place": "Región Metropolitana de Santiago, CL",
-   "date": "2019-01-02"
   }
  ],
  "wiki": {
   "title": "Pristidactylus alvaroi",
   "url": "https://en.wikipedia.org/wiki/Pristidactylus_alvaroi",
-  "revision": 1350420389,
+  "revision": 1389167346,
   "sections": [
    {
     "h": null,

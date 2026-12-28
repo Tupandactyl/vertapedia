@@ -1,10 +1,10 @@
 {
  "sci": "Delma grayii",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 36936,
   "name": "Delma grayii",
-  "observations": 13,
+  "observations": 15,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Delma_grayii",
   "common": "Side-barred Delma"
  },
@@ -50,9 +50,17 @@
    "date": "2026-09-21"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/768873624/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Madeline, some rights reserved (CC BY-NC)",
+   "obs": 417404329,
+   "place": "Martin WA 6110, Australia",
+   "date": "2026-11-28"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/594640685/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) wa_island_havens, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Russell Palmer, some rights reserved (CC BY-NC)",
    "obs": 328182538,
    "place": "Rat Island, Houtman Abrolhos WA, Australia",
    "date": "2025-11-16"
@@ -64,14 +72,6 @@
    "obs": 191654502,
    "place": "Birchmont, WA, AU",
    "date": "2023-10-30"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/594368330/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) wa_island_havens, some rights reserved (CC BY-NC)",
-   "obs": 328046606,
-   "place": "Rat Island, Houtman Abrolhos WA, Australiaa",
-   "date": "2025-11-16"
   }
  ],
  "wiki": {

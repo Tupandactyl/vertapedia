@@ -1,10 +1,10 @@
 {
  "sci": "Anolis krugi",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 36732,
   "name": "Anolis krugi",
-  "observations": 1385,
+  "observations": 1469,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Anolis_krugi",
   "common": "Krug's Anole"
  },
@@ -56,6 +56,22 @@
    "obs": 286041676,
    "place": "Puerto Rico",
    "date": "2025-05-20"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/406203907/{size}.jpeg",
+   "license": "cc-by-sa",
+   "attribution": "(c) Kurt Miller, some rights reserved (CC BY-SA)",
+   "obs": 228874997,
+   "place": "Miradero, Mayagüez, Puerto Rico",
+   "date": "2024-07-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/541026019/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Luis Agosto, some rights reserved (CC BY-NC)",
+   "obs": 300287060,
+   "place": "Anón, Ponce, Puerto Rico",
+   "date": "2025-07-05"
   }
  ],
  "wiki": {
@@ -120,21 +136,28 @@
    "license": "cc-by-nc",
    "attribution": "(c) John Sullivan, some rights reserved (CC BY-NC), uploaded by John Sullivan",
    "photo": 921242,
-   "pos": 0
+   "pos": 1
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342340076/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) beagsmn, some rights reserved (CC BY)",
+   "photo": 342340076,
+   "pos": 2
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/128258659/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) valeriaortiz2, some rights reserved (CC BY-NC)",
    "photo": 128258659,
-   "pos": 1
+   "pos": 4
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/63219511/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) ritirene, some rights reserved (CC BY), uploaded by ritirene",
    "photo": 63219511,
-   "pos": 2
+   "pos": 5
   }
  ]
 }

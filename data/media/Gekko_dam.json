@@ -1,11 +1,11 @@
 {
  "sci": "Gekko dam",
- "fetched": "2026-10-13",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 1693474,
   "name": "Gekko dam",
-  "observations": 18,
-  "wikipedia_url": null,
+  "observations": 25,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Black_Tokay_gecko",
   "common": "Black Tokay Gecko"
  },
  "photos": [
@@ -50,31 +50,44 @@
    "date": "2025-10-18"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/624503833/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/771985021/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) ronnaphon engchuan, some rights reserved (CC BY-NC)",
-   "obs": 342894664,
-   "place": "ถนนเรืองฤทธิ์จรูญซอย 3, อำเภอเมืองสตูล, จ.สตูล, TH",
-   "date": "2026-03-14"
+   "attribution": "(c) Eddy Oorthuysen, some rights reserved (CC BY-NC)",
+   "obs": 418954266,
+   "place": "Thailand",
+   "date": "2026-11-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/467324972/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/771293117/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Eddy Oorthuysen, some rights reserved (CC BY-NC)",
+   "obs": 418612832,
+   "place": "Thailand",
+   "date": "2026-11-11"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/766713351/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Siriwat Dangsri, some rights reserved (CC BY-NC)",
-   "obs": 260246368,
+   "obs": 416325853,
    "place": "Thailand",
-   "date": "2025-02-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363990032/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Alexius, some rights reserved (CC BY-NC)",
-   "obs": 205829616,
-   "place": "Malaysia",
-   "date": "2024-04-07"
+   "date": "2026-11-21"
   }
  ],
- "wiki": null,
+ "wiki": {
+  "title": "Black Tokay gecko",
+  "url": "https://en.wikipedia.org/wiki/Black_Tokay_gecko",
+  "revision": 1389444827,
+  "sections": [
+   {
+    "h": null,
+    "level": 1,
+    "paras": [
+     "The black Tokay gecko (Gekko dam) is a species of gecko in the family Gekkonidae, native to southern peninsular Thailand and northwestern peninsular Malaysia. It was described in 2026 and previously considered a dark-colored subspecies of the Tokay gecko."
+    ]
+   }
+  ]
+ },
  "curated": [
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/613557529/{size}.jpg",

@@ -1,10 +1,10 @@
 {
  "sci": "Drepanis coccinea",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 512251,
   "name": "Drepanis coccinea",
-  "observations": 1592,
+  "observations": 1672,
   "wikipedia_url": "http://en.wikipedia.org/wiki/ʻIʻiwi",
   "common": "ʻIʻiwi"
  },
@@ -32,6 +32,14 @@
    "obs": 271784750,
    "place": "Hakalau Forest National Wildlife Refuge, 60 Nowelo St, Hilo, HI 96720, USA",
    "date": "2025-03-31"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/173345290/{size}.jpg",
+   "license": "cc-by",
+   "attribution": "(c) Dean Hester, some rights reserved (CC BY)",
+   "obs": 103556453,
+   "place": "Hawaii County, HI, USA",
+   "date": "2021-12-13"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/442719501/{size}.jpg",
@@ -64,20 +72,12 @@
    "obs": 265226484,
    "place": "Haleakalā National Park, Kula, HI, US",
    "date": "2025-03-10"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/7806011/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Philip Thomas, some rights reserved (CC BY-NC)",
-   "obs": 6214378,
-   "place": "Waikamoi Preserve (private: access by permission only; contact The Nature Conservancy of Hawaii), Maui County, HI, USA",
-   "date": "2010-10-02"
   }
  ],
  "wiki": {
   "title": "ʻIʻiwi",
   "url": "https://en.wikipedia.org/wiki/%CA%BBI%CA%BBiwi",
-  "revision": 1369239951,
+  "revision": 1389899781,
   "sections": [
    {
     "h": null,

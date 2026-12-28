@@ -1,10 +1,10 @@
 {
  "sci": "Lepidochelys kempii",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 73844,
   "name": "Lepidochelys kempii",
-  "observations": 1033,
+  "observations": 1063,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Kemp's_ridley_sea_turtle",
   "common": "Kemp's Ridley Sea Turtle"
  },
@@ -16,6 +16,14 @@
    "obs": 254984283,
    "place": "Golfe du Saint-Laurent, Grosse-Île, QC, CA",
    "date": "2024-12-07"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/422850824/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) randy6410, some rights reserved (CC BY-NC)",
+   "obs": 237390594,
+   "place": "Suffolk County, US-NY, US",
+   "date": "2024-08-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/593067796/{size}.jpg",
@@ -42,14 +50,6 @@
    "date": "2020-08-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/422850824/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) randy6410, some rights reserved (CC BY-NC)",
-   "obs": 237390594,
-   "place": "Suffolk County, US-NY, US",
-   "date": "2024-08-22"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/642173191/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) julesamber, some rights reserved (CC BY-NC)",
@@ -58,26 +58,26 @@
    "date": "2026-04-17"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/773589653/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) T.Dellinger, some rights reserved (CC BY-NC)",
+   "obs": 419733385,
+   "place": "Portugal",
+   "date": "2001-02-28"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/175575513/{size}.png",
    "license": "cc-by-nc",
    "attribution": "(c) Gaspar Capetillo Aguilar, some rights reserved (CC BY-NC)",
    "obs": 102435740,
    "place": "Yucatán, MX",
    "date": "2021-05-08"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/418235169/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) johnjinjonny, some rights reserved (CC BY-NC)",
-   "obs": 235193379,
-   "place": null,
-   "date": "2024-08-11"
   }
  ],
  "wiki": {
   "title": "Kemp's ridley sea turtle",
   "url": "https://en.wikipedia.org/wiki/Kemp%27s_ridley_sea_turtle",
-  "revision": 1378612184,
+  "revision": 1390419040,
   "sections": [
    {
     "h": null,
@@ -122,7 +122,7 @@
     "h": "Feeding",
     "level": 3,
     "paras": [
-     "Kemp's ridley turtle feeds on mollusks, crustaceans (such as floating crabs and shrimp), jellyfish, fish, algae or seaweed, and sea urchins. Juveniles primarily are pelagic surface-feeders, while adults are opportunistic bottom-feeders that feed primarily on crabs. Research has shown that dives made by these turtles, including those made to forage, may be longer at night. Comparing dietary habits of head-started turtles (turtles raised in captivity before release) and wild turtles found little difference in variance in feeding habits, but variability exists in feeding habits due to habitat differences and maturation of the turtles. Variation in habitat region, as well as prey availability, was found to alter diet composition. Regional diet compositions aid in conservation efforts through enabling predicting food sources becoming affected by major events."
+     "Kemp's ridley turtle feeds on mollusks (such as Nassarius snails and bivalves Nuculana, Corbula, and Mulinia), crustaceans (such as the crabs Callinectes, Ovalipes, and Hepatus and shrimp), jellyfish, fish, algae or seaweed, and sea urchins. Juveniles primarily are pelagic surface-feeders, while adults are opportunistic bottom-feeders that feed primarily on crabs. Research has shown that dives made by these turtles, including those made to forage, may be longer at night. Comparing dietary habits of head-started turtles (turtles raised in captivity before release) and wild turtles found little difference in variance in feeding habits, but variability exists in feeding habits due to habitat differences and maturation of the turtles. Variation in habitat region, as well as prey availability, was found to alter diet composition. Regional diet compositions aid in conservation efforts through enabling predicting food sources becoming affected by major events."
     ]
    },
    {
@@ -167,42 +167,42 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/422850824/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) randy6410, certains droits réservés (CC BY-NC)",
+   "attribution": "(c) randy6410, some rights reserved (CC BY-NC)",
    "photo": 422850824,
    "pos": 0
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/649505972/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Joel Likes To Photo, certains droits réservés (CC BY-NC), publiées par Joel Likes To Photo",
+   "attribution": "(c) Joel Likes To Photo, some rights reserved (CC BY-NC), uploaded by Joel Likes To Photo",
    "photo": 649505972,
    "pos": 1
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/25865096/{size}.jpeg",
    "license": "cc-by",
-   "attribution": "(c) Zihao Wang, certains droits réservés (CC BY), publiées par Zihao Wang",
+   "attribution": "(c) Zihao Wang, some rights reserved (CC BY), uploaded by Zihao Wang",
    "photo": 25865096,
    "pos": 3
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/135374890/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Jon McIntyre, certains droits réservés (CC BY-NC), publiées par Jon McIntyre",
+   "attribution": "(c) Jon McIntyre, some rights reserved (CC BY-NC), uploaded by Jon McIntyre",
    "photo": 135374890,
    "pos": 4
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/175575513/{size}.png",
    "license": "cc-by-nc",
-   "attribution": "(c) Gaspar Capetillo Aguilar, certains droits réservés (CC BY-NC), publiées par Gaspar Capetillo Aguilar",
+   "attribution": "(c) Gaspar Capetillo Aguilar, some rights reserved (CC BY-NC), uploaded by Gaspar Capetillo Aguilar",
    "photo": 175575513,
    "pos": 5
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/90889344/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) mimistoltz, certains droits réservés (CC BY-NC)",
+   "attribution": "(c) mimistoltz, some rights reserved (CC BY-NC)",
    "photo": 90889344,
    "pos": 6
   }

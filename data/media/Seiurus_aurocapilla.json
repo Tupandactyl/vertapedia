@@ -1,10 +1,10 @@
 {
  "sci": "Seiurus aurocapilla",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 62550,
   "name": "Seiurus aurocapilla",
-  "observations": 32342,
+  "observations": 32938,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Ovenbird",
   "common": "Ovenbird"
  },
@@ -34,6 +34,22 @@
    "date": "2024-04-30"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/163213615/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 98072049,
+   "place": "Salesforce Park, South Beach, San Francisco, CA, USA",
+   "date": "2021-10-12"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/190649220/{size}.jpeg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 112852645,
+   "place": "Tower Grove Park, St. Louis, MO, USA",
+   "date": "2022-04-23"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/342279813/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) cgbb2004, some rights reserved (CC BY-NC)",
@@ -56,28 +72,12 @@
    "obs": 25417881,
    "place": "Hancock County, ME, USA",
    "date": "2010-06-11"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/163213615/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 98072049,
-   "place": "Salesforce Park, South Beach, San Francisco, CA, USA",
-   "date": "2021-10-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/190649220/{size}.jpeg",
-   "license": "cc0",
-   "attribution": "no rights reserved",
-   "obs": 112852645,
-   "place": "Tower Grove Park, St. Louis, MO, USA",
-   "date": "2022-04-23"
   }
  ],
  "wiki": {
   "title": "Ovenbird",
   "url": "https://en.wikipedia.org/wiki/Ovenbird",
-  "revision": 1377457023,
+  "revision": 1387263750,
   "sections": [
    {
     "h": null,

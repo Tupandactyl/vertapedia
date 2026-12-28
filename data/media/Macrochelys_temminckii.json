@@ -1,10 +1,10 @@
 {
  "sci": "Macrochelys temminckii",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 521318,
   "name": "Macrochelys temminckii",
-  "observations": 1410,
+  "observations": 1447,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Alligator_snapping_turtle",
   "common": "Alligator Snapping Turtle"
  },
@@ -24,6 +24,14 @@
    "obs": 7735579,
    "place": "Louisiana, US",
    "date": "2011-09-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/617330358/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) jhartg44, some rights reserved (CC BY-NC)",
+   "obs": 339361360,
+   "place": "Louisiana, US",
+   "date": "2026-02-19"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/226461279/{size}.png",
@@ -50,14 +58,6 @@
    "date": "2022-08-27"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12470140/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Grover J. Brown, some rights reserved (CC BY-NC)",
-   "obs": 9217867,
-   "place": "Texas, US",
-   "date": "2017-06-19"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/124641868/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) texasturtles, some rights reserved (CC BY-NC)",
@@ -66,18 +66,18 @@
    "date": "2021-04-24"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/20746175/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12470140/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Grover J. Brown, some rights reserved (CC BY-NC)",
-   "obs": 14022686,
-   "place": "Mississippi, US",
-   "date": "2018-06-29"
+   "obs": 9217867,
+   "place": "Texas, US",
+   "date": "2017-06-19"
   }
  ],
  "wiki": {
   "title": "Alligator snapping turtle",
   "url": "https://en.wikipedia.org/wiki/Alligator_snapping_turtle",
-  "revision": 1376870541,
+  "revision": 1393401864,
   "sections": [
    {
     "h": null,
@@ -98,7 +98,7 @@
     "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "The alligator snapping turtle is found primarily in freshwaters of the southeastern United States. It is found from the Florida Panhandle west to East Texas, north to southeastern Kansas, Missouri, southeastern Iowa, western Illinois, southern Indiana, west Michigan,  western Kentucky, Louisiana, and western Tennessee.",
+     "The alligator snapping turtle is found primarily in freshwaters of the southeastern United States. It is found from the Florida Panhandle west to East Texas, north to southeastern Kansas, Missouri, southeastern Iowa, western Illinois, southern Indiana, western Kentucky, Louisiana, and western Tennessee.",
      "Macrochelys temminckii often utilize core sites, characterized by specific microhabitat features such as an abundance of structural cover such as cut banks, root balls, and submerged trees and dense canopy cover. Typically, only nesting females venture onto open land.",
      "They are generally found only in bodies of water that flow into the Gulf of Mexico and usually do not occur in isolated wetlands or ponds. A study found that the turtles prefer places with canopy cover, overhanging trees, shrubs, dead submerged trees, and beaver dens. This species utilizes core sites within these habitats, and females tend to have larger movement patterns than males. The average home range for an individual is 750 m (2,460 ft). Females have larger home ranges than males."
     ]

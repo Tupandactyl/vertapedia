@@ -1,10 +1,10 @@
 {
  "sci": "Phrynosoma orbiculare",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 36307,
   "name": "Phrynosoma orbiculare",
-  "observations": 4078,
+  "observations": 4203,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Mexican_Plateau_horned_lizard",
   "common": "Mountain Horned Lizard"
  },
@@ -26,20 +26,28 @@
    "date": "2025-04-26"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/88092974/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) J. G. Loza-León, some rights reserved (CC BY-NC)",
+   "obs": 55327953,
+   "place": "Monte Caldera, S.L.P., México",
+   "date": "2018-11-16"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/703022145/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 384077083,
+   "place": "9CVR+3R, 25360 Los Lirios, Coah., México",
+   "date": "2026-07-18"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/671226893/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Nestor Quezadas, some rights reserved (CC BY-NC)",
    "obs": 367550384,
    "place": "San Felipe, Gto., México",
    "date": "2026-05-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/505323649/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) keniaj, some rights reserved (CC BY-NC)",
-   "obs": 281313182,
-   "place": "Cd. de México, México",
-   "date": "2022-07-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/38113591/{size}.jpeg",
@@ -50,12 +58,12 @@
    "date": "2009-05-15"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/88092974/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/505323649/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) J. G. Loza-León, some rights reserved (CC BY-NC)",
-   "obs": 55327953,
-   "place": "Monte Caldera, S.L.P., México",
-   "date": "2018-11-16"
+   "attribution": "(c) keniaj, some rights reserved (CC BY-NC)",
+   "obs": 281313182,
+   "place": "Cd. de México, México",
+   "date": "2022-07-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/421756410/{size}.jpeg",
@@ -64,20 +72,12 @@
    "obs": 237016828,
    "place": "Cadereyta de Montes, Qro., MX",
    "date": "2024-07-27"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/341028477/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) estrellaparedes04, some rights reserved (CC BY-NC)",
-   "obs": 194068008,
-   "place": "Avenida Unión, Chimalhuacán, Edo. Méx., MX",
-   "date": "2023-12-15"
   }
  ],
  "wiki": {
   "title": "Mexican Plateau horned lizard",
   "url": "https://en.wikipedia.org/wiki/Mexican_Plateau_horned_lizard",
-  "revision": 1354923875,
+  "revision": 1387340667,
   "sections": [
    {
     "h": null,

@@ -1,10 +1,10 @@
 {
  "sci": "Dogania subplana",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 39587,
   "name": "Dogania subplana",
-  "observations": 394,
+  "observations": 411,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Malayan_softshell_turtle",
   "common": "Malayan Softshell Turtle"
  },
@@ -26,14 +26,6 @@
    "date": "2022-11-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/103239317/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Sven Bacher, some rights reserved (CC BY-NC)",
-   "obs": 64237000,
-   "place": "Langkat Regency, North Sumatra, Indonesia",
-   "date": "2011-08-24"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/602032422/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) muangpaisuetrong, some rights reserved (CC BY-NC)",
@@ -42,12 +34,12 @@
    "date": "2025-12-23"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/542017943/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/103239317/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Luke Foster, some rights reserved (CC BY-NC)",
-   "obs": 300808754,
-   "place": "Kabupaten Langkat, North Sumatra, ID",
-   "date": "2025-06-29"
+   "attribution": "(c) Sven Bacher, some rights reserved (CC BY-NC)",
+   "obs": 64237000,
+   "place": "Langkat Regency, North Sumatra, Indonesia",
+   "date": "2011-08-24"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61817658/{size}.jpeg",
@@ -56,6 +48,14 @@
    "obs": 38873302,
    "place": "Sabah, MY",
    "date": "2019-08-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/542017943/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Luke Foster, some rights reserved (CC BY-NC)",
+   "obs": 300808754,
+   "place": "Kabupaten Langkat, North Sumatra, ID",
+   "date": "2025-06-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6724646/{size}.jpg",
@@ -77,42 +77,37 @@
  "wiki": {
   "title": "Malayan softshell turtle",
   "url": "https://en.wikipedia.org/wiki/Malayan_softshell_turtle",
-  "revision": 1346834096,
+  "revision": 1386392627,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "The Malayan softshell turtle (Dogania subplana) is a species of softshell turtle in the family Trionychidae. It is monotypic in its genus."
+     "The Malayan softshell turtle (Dogania subplana) is a species of turtle in the family Trionychidae, the softshell turtles. It is monotypic in its genus Dogania."
     ]
    },
    {
-    "h": "Geographic range",
+    "h": "Taxonomy",
     "level": 2,
     "paras": [
-     "It is found in Brunei, Indonesia (Sumatra, Java, Kalimantan), Malaysia (West Malaysia, Sabah, Sarawak), Myanmar, the Philippines, and Singapore."
+     "The species was first described by Étienne Geoffroy Saint-Hilaire in 1809, then under the name Trionyx subplanus. The type locality is unknown; Malaysia or Java has been discussed as alternatives, but no formal restriction has taken place. It was moved from Trionyx to Amyda in 1843 by Leopold Fitzinger, before John Edward Gray established the monotypic genus Dogania for the species in 1844.",
+     "The etymology of the generic name Dogania is unknown. The Turtle Taxonomy Working Group theorized that it might be an unknown vernacular name in an indigenous language within the species' range or an eponym honoring someone named Dogan or Dugan. The specific name subplana - originally subplanus – is derived from the Latin sub 'almost, under, below' and plana 'flat', in reference to the turtle's relatively flat carapace."
     ]
    },
    {
-    "h": "Description",
+    "h": "Description and ecology",
     "level": 2,
     "paras": [
-     "Adults may attain a carapace length of 35 cm (13.7 in). The head is large and muscular. The carapace is flat, and has straight sides. Juveniles are reddish on the sides of the neck, and have a few round black spots (ocelli) on the carapace.  These markings become obscure as the turtles age.",
-     "This turtle is a medium to dark brown-green. The nose is long and tapered as with members of the family, Trionychidae. It has eight pairs of pleuralia."
+     "Malayan softshell turtles may attain a carapace length of 35 cm (14 in) as adults. The head is large and muscular. The carapace is flat, and has straight sides. Juveniles are reddish on the sides of the neck, and have a few round black spots (ocelli) on the carapace.  These markings become obscure as the turtles age.",
+     "The turtle feeds on snails and other molluscs, crushing their shells with its powerful jaws."
     ]
    },
    {
-    "h": "Habitat",
+    "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "D. subplana prefers to live in the clean running water which is found in rocky streams at higher elevations."
-    ]
-   },
-   {
-    "h": "Diet",
-    "level": 2,
-    "paras": [
-     "It feeds on snails and other molluscs, crushing their shells with its powerful jaws."
+     "The Malayan softshell turtle is found in Myanmar, Thailand, Malaysia (Peninsular Malaysia, Sabah, Sarawak), Singapore, Indonesia (Riau Islands, Bangka Belitung Islands), Sumatra, Java, Kalimantan) Brunei and the Philippines (Palawan, Mindanao, Mindoro, Luzon).",
+     "The species prefers to live in the clean running water which is found in rocky streams at higher elevations.  It primarily inhabits forests, both primary and secondary ones, but has also been found in semi-urban areas, rice fields and abandoned mining ponds."
     ]
    }
   ]
@@ -134,8 +129,8 @@
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/133193720/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Franca Wermuth, some rights reserved (CC BY-NC), uploaded by Franca Wermuth",
+   "license": "cc-by-sa",
+   "attribution": "(c) Franca Wermuth, some rights reserved (CC BY-SA), uploaded by Franca Wermuth",
    "photo": 133193720,
    "pos": 6
   }

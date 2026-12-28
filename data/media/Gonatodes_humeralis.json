@@ -1,10 +1,10 @@
 {
  "sci": "Gonatodes humeralis",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 34570,
   "name": "Gonatodes humeralis",
-  "observations": 2650,
+  "observations": 2864,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Trinidad_gecko",
   "common": "Bridled Forest Gecko"
  },
@@ -16,6 +16,14 @@
    "obs": 311179229,
    "place": "Terminal - Jardim Botânico - Jorge Teixeira, Manaus - AM, 69099, Brasil",
    "date": "2025-08-31"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/723655647/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) jchrowland, some rights reserved (CC BY-NC)",
+   "obs": 394717398,
+   "place": "Loreto, PE",
+   "date": "2026-08-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/622766885/{size}.jpg",
@@ -64,26 +72,42 @@
    "obs": 262882089,
    "place": "San Martin, Peru",
    "date": "2024-07-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/631213030/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Nick Volpe, some rights reserved (CC BY-NC)",
-   "obs": 346289815,
-   "place": "Loreto, PE",
-   "date": "2025-02-05"
   }
  ],
  "wiki": {
   "title": "Trinidad gecko",
   "url": "https://en.wikipedia.org/wiki/Trinidad_gecko",
-  "revision": 1289342212,
+  "revision": 1391424389,
   "sections": [
    {
     "h": null,
     "level": 1,
     "paras": [
-     "Trinidad gecko (Gonatodes humeralis) is a species of gecko in the Sphaerodactylidae family native to northern South America and the Caribbean. It is known to occur in Trinidad, French Guiana, Suriname, Ecuador, Guyana, Peru, Bolivia, Venezuela, Colombia, and Brazil. The Gonatodes humeralis demonstrates sexual dimorphism in coloration, with males rapidly changing through vibrant colors like red, purple, and orange to respond to social interactions. In contrast, females tend to change to dull and camouflaged colors to ensure safety for themselves and their offspring."
+     "Trinidad gecko (Gonatodes humeralis) is a species of gecko in the Sphaerodactylidae family native to northern South America and the Caribbean. It is known to occur in Trinidad, French Guiana, Suriname, Ecuador, Guyana, Peru, Bolivia, Venezuela, Colombia, and Brazil."
+    ]
+   },
+   {
+    "h": "Habitat",
+    "level": 2,
+    "paras": [
+     "Gonatodes humeralis inhabits tropical forests, where it is commonly found on tree trunks and branches at heights of 5–200 cm above the ground. Microhabitat selection is influenced by the roughness of the tree trunk and the amount of surrounding leaf litter. Males generally perch higher above the ground in females, although both sexes make use of large tree trunks.",
+     "In Colombian populations, both sexes tend to perch closer to the ground compared to Amazonian populations."
+    ]
+   },
+   {
+    "h": "Diet",
+    "level": 2,
+    "paras": [
+     "G. humeralis are diurnal sit-and-wait foragers. Individuals feed mainly on arthropods, including beetles, ants, termites, and spiders, and gastropods. The importance of different prey groups varies between populations, and seasonal differences in diet have also been documented. In the Brazilian Amazon, both sexes specialize on termites in the dry season. During the wet season, however, females male have a preference for snails while males may specialize on beetles.",
+     "In Colombia, members of this species specialize on spiders and insect larvae."
+    ]
+   },
+   {
+    "h": "Reproduction",
+    "level": 2,
+    "paras": [
+     "Reproductive activity exhibits seasonal variation in some populations, with greater activity among females during the Amazonian rainy season. Females are oviparous and normally lay single eggs, although communal nesting has been documented. Eggs have been found in rotting tree trunks, termite nests, and discarded trash.",
+     "Gonatodes humeralis demonstrates sexual dimorphism in coloration, with males rapidly changing through vibrant colors like red, purple, and orange to respond to social interactions. In contrast, females tend to change to dull and camouflaged colors to ensure safety for themselves and their offspring."
     ]
    }
   ]

@@ -1,10 +1,10 @@
 {
  "sci": "Cardinalis phoeniceus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 9082,
   "name": "Cardinalis phoeniceus",
-  "observations": 384,
+  "observations": 391,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Vermilion_cardinal",
   "common": "Vermilion Cardinal"
  },
@@ -18,14 +18,6 @@
    "date": "2020-02-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346187041/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Allen Chartier, some rights reserved (CC BY-NC)",
-   "obs": 196667951,
-   "place": "Riohacha, La Guajira, Colombia",
-   "date": "2023-07-07"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363201429/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Don Marsille, some rights reserved (CC BY-NC)",
@@ -34,12 +26,28 @@
    "date": "2024-02-14"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/346187041/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Allen Chartier, some rights reserved (CC BY-NC)",
+   "obs": 196667951,
+   "place": "Riohacha, La Guajira, Colombia",
+   "date": "2023-07-07"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/453935902/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) dansmall, some rights reserved (CC BY-NC)",
    "obs": 253523149,
    "place": "Riohacha, La Guajira, Colombia",
    "date": "2023-06-08"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/259082393/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) doug_clarke, some rights reserved (CC BY-NC)",
+   "obs": 150272988,
+   "place": "Riohacha, La Guajira, Colombia",
+   "date": "2023-02-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/331047364/{size}.jpeg",
@@ -64,14 +72,6 @@
    "obs": 300266753,
    "place": "Riohacha, La Guajira, CO",
    "date": "2025-07-13"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179532627/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Oswaldo Hernández, some rights reserved (CC BY-NC)",
-   "obs": 106821216,
-   "place": "W2WJ+93F, Azaro 4150, Falcón, Venezuela",
-   "date": "2021-12-30"
   }
  ],
  "wiki": {
@@ -155,35 +155,35 @@
    "license": "cc-by-nc",
    "attribution": "(c) guyincognito, some rights reserved (CC BY-NC), uploaded by guyincognito",
    "photo": 61321990,
-   "pos": 1
+   "pos": 2
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/179532627/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Oswaldo Hernández, some rights reserved (CC BY-NC), uploaded by Oswaldo Hernández",
    "photo": 179532627,
-   "pos": 2
+   "pos": 3
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363201429/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Don Marsille, some rights reserved (CC BY-NC), uploaded by Don Marsille",
    "photo": 363201429,
-   "pos": 3
+   "pos": 4
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61321998/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) guyincognito, some rights reserved (CC BY-NC), uploaded by guyincognito",
    "photo": 61321998,
-   "pos": 4
+   "pos": 5
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/15474408/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Ken Chamberlain, some rights reserved (CC BY-NC), uploaded by Ken Chamberlain",
    "photo": 15474408,
-   "pos": 6
+   "pos": 7
   }
  ]
 }

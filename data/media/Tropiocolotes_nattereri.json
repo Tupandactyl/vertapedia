@@ -1,10 +1,10 @@
 {
  "sci": "Tropiocolotes nattereri",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 114593,
   "name": "Tropiocolotes nattereri",
-  "observations": 30,
+  "observations": 27,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Natterer's_gecko",
   "common": "Sinai Dwarf Gecko"
  },
@@ -34,14 +34,6 @@
    "date": "2012-04-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112612036/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) jonaspottier, some rights reserved (CC BY-NC)",
-   "obs": 69411118,
-   "place": "Israel",
-   "date": "2016-04-06"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/332200942/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Wolfgang Ahlmer, some rights reserved (CC BY)",
@@ -50,12 +42,12 @@
    "date": "2012-04-08"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64980379/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112612036/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) yakov_salaviz, some rights reserved (CC BY-NC)",
-   "obs": 40981015,
-   "place": null,
-   "date": "2019-11-29"
+   "attribution": "(c) jonaspottier, some rights reserved (CC BY-NC)",
+   "obs": 69411118,
+   "place": "Israel",
+   "date": "2016-04-06"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/465969197/{size}.jpg",
@@ -72,12 +64,20 @@
    "obs": 116408573,
    "place": "Israel",
    "date": "2022-05-10"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/367997913/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) reisegali, some rights reserved (CC BY-NC)",
+   "obs": 208013255,
+   "place": "Israel",
+   "date": "2007-02-13"
   }
  ],
  "wiki": {
   "title": "Natterer's gecko",
   "url": "https://en.wikipedia.org/wiki/Natterer%27s_gecko",
-  "revision": 1355117119,
+  "revision": 1385864386,
   "sections": [
    {
     "h": null,

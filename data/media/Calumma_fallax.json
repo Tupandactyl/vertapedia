@@ -1,10 +1,10 @@
 {
  "sci": "Calumma fallax",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 32910,
   "name": "Calumma fallax",
-  "observations": 332,
+  "observations": 350,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Calumma_fallax",
   "common": "Deceptive Chameleon"
  },
@@ -16,14 +16,6 @@
    "obs": 316554321,
    "place": "Fianarantsoa, MG",
    "date": "2025-07-17"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446454750/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Knut Jäger, some rights reserved (CC BY-NC)",
-   "obs": 249718506,
-   "place": "Madagaskar, Fianarantsoa, MG",
-   "date": "2024-10-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/279967887/{size}.jpeg",
@@ -42,20 +34,12 @@
    "date": "2026-01-12"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568801501/{size}.jpg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/446454750/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) elisabraz, some rights reserved (CC BY-NC)",
-   "obs": 314898851,
-   "place": "Ranomafana National Park, Madagascar",
-   "date": "2025-08-07"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54422221/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Sacha Heath, some rights reserved (CC BY-NC)",
-   "obs": 34572999,
-   "place": "Ifanadiana, Madagascar",
-   "date": "2019-06-04"
+   "attribution": "(c) Knut Jäger, some rights reserved (CC BY-NC)",
+   "obs": 249718506,
+   "place": "Madagaskar, Fianarantsoa, MG",
+   "date": "2024-10-29"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/238335165/{size}.jpg",
@@ -66,12 +50,28 @@
    "date": "2022-10-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/419266746/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345991826/{size}.jpeg",
    "license": "cc-by-nc",
-   "attribution": "(c) Maël Dewynter, some rights reserved (CC BY-NC)",
-   "obs": 235729221,
-   "place": "A-Ranomafana_nuit",
-   "date": "2024-08-12"
+   "attribution": "(c) sabinaphilippe, some rights reserved (CC BY-NC)",
+   "obs": 196509933,
+   "place": "District d'Ifanadiana, Madagascar",
+   "date": "2015-07-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54422221/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Sacha Heath, some rights reserved (CC BY-NC)",
+   "obs": 34572999,
+   "place": "Ifanadiana, Madagascar",
+   "date": "2019-06-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/568801501/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) elisabraz, some rights reserved (CC BY-NC)",
+   "obs": 314898851,
+   "place": "Ranomafana National Park, Madagascar",
+   "date": "2025-08-07"
   }
  ],
  "wiki": {

@@ -1,10 +1,10 @@
 {
  "sci": "Cyclura lewisi",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 121111,
   "name": "Cyclura lewisi",
-  "observations": 527,
+  "observations": 562,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Blue_iguana",
   "common": "Grand Cayman Blue Iguana"
  },
@@ -34,6 +34,14 @@
    "date": "2024-04-24"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/377849781/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) spirula, some rights reserved (CC BY-NC)",
+   "obs": 213775239,
+   "place": null,
+   "date": "2024-05-05"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/324358298/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Connor O’Brien, some rights reserved (CC BY-NC)",
@@ -48,14 +56,6 @@
    "obs": 37203085,
    "place": null,
    "date": "2019-12-26"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/377849781/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) spirula, some rights reserved (CC BY-NC)",
-   "obs": 213775239,
-   "place": null,
-   "date": "2024-05-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/58937973/{size}.jpeg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Blue iguana",
   "url": "https://en.wikipedia.org/wiki/Blue_iguana",
-  "revision": 1357625006,
+  "revision": 1393202822,
   "sections": [
    {
     "h": null,
@@ -194,7 +194,7 @@
     "level": 3,
     "paras": [
      "In 1990, the American Zoo and Aquarium Association designated the genus Cyclura as their highest priority for conservation. Their first project was an in situ captive breeding program for the blue iguana.",
-     "One of the early difficulties encountered was that the captive stock of the early 1990s was found not to be pure. It was discovered through DNA analysis that the captive population contained a number of animals that were hybrids with Cyclura nubila caymanensis. These hybrids were sterilized by means of hemipenectomies so that the program contain only pure-breeds. This program was created to determine the exact genealogies of the limited gene pool of the remaining animals and DNA analysis revealed that the entire North American captive population was descended from a single pair of animals.",
+     "One of the early difficulties encountered was that the captive stock of the early 1990s was found not to be pure. It was discovered through DNA analysis that the captive population contained a number of animals that were hybrids with Cyclura nubila caymanensis. These hybrids were sterilized by means of hemipenectomy (surgical removal of the hemipenis), so that the program would contain only pure-breeds. This program was created to determine the exact genealogies of the limited gene pool of the remaining animals and DNA analysis revealed that the entire North American captive population was descended from a single pair of animals.",
      "As a hedge against disaster striking the blue iguana population on Grand Cayman, in 2004 an ex situ captive population was established in 25 zoos in the US. A minimum of 20 founder lines represented by at least 225 individuals is being maintained by captive breeding and recorded in a studbook for the species by Tandora Grant of the San Diego Zoo's Center for Conservation and Research for Endangered Species. By 2002 the Indianapolis Zoo had success with breeding the blue iguana in captivity twice since the year 2000.",
      "In October 2006, hatchlings were released into the wild for the first time to boost the species and help bring them back from the brink of extinction. Each released blue iguana wears a string of colored beads through its nuchal crest for visual identification at a distance, backed up by an implanted microchip and a high-resolution photograph of its head scales. Head scale patterns are as unique among blue iguanas as fingerprints are among humans.",
      "The blue iguana is established in captivity, both in public and private collections. There are very few pure-bred animals in private collections, animals in captive breeding programs are often hybrids with the Lesser Caymans Iguana (C. nubila caymanensis) and occasional hybrids with the Cuban Iguana (C. nubila nubila). Breeding in the pet trade minimizes the demand for wild-caught specimens."

@@ -1,10 +1,10 @@
 {
  "sci": "Glyptemys insculpta",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 39865,
   "name": "Glyptemys insculpta",
-  "observations": 5597,
+  "observations": 5660,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Wood_turtle",
   "common": "Wood Turtle"
  },
@@ -50,20 +50,20 @@
    "date": "2026-10-03"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/382303681/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Craig K. Hunt, some rights reserved (CC BY-NC)",
-   "obs": 216184228,
-   "place": "Vermont, US",
-   "date": "2024-05-16"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/457773030/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Kent Ross, some rights reserved (CC BY-NC)",
    "obs": 255449965,
    "place": null,
    "date": "2024-05-24"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/382303681/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Craig K. Hunt, some rights reserved (CC BY-NC)",
+   "obs": 216184228,
+   "place": "Vermont, US",
+   "date": "2024-05-16"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/75228047/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Wood turtle",
   "url": "https://en.wikipedia.org/wiki/Wood_turtle",
-  "revision": 1378581920,
+  "revision": 1384716199,
   "sections": [
    {
     "h": null,
@@ -85,9 +85,9 @@
     "paras": [
      "The wood turtle (Glyptemys insculpta) is a semi-aquatic turtle species in the family Emydidae. The species inhabits the northeastern United States and Canada. The wood turtle exists in a broad geographic range extending from Nova Scotia in the north (and east) across the Great Lakes region to Minnesota in the west, and Virginia in the south. In the past, it was forced south by encroaching glaciers: skeletal remains have been found as far south as Georgia.",
      "The genus Glyptemys contains only one other species of turtle: the bog turtle (Glyptemys muhlenbergii). The specific name, insculpta, refers to the rough, sculptured surface of the carapace.",
-     "Wood turtles spend a great deal of time in or near trout streams, small rivers, preferring clear or tannin-stained streams with compacted and sandy bottoms. The wood turtle is a disturbance-dependent species that frequents forests and forest openings but will rarely be seen more than several hundred meters from flowing water. It is diurnal and is not overtly territorial. It spends the winter underwater in brumation and the hottest parts of the summer in estivation.",
+     "Wood turtles spend a great deal of time in or near trout streams and small rivers, preferring clear or tannin-stained streams with compacted and sandy bottoms. The wood turtle is a disturbance-dependent species that frequents forests and forest openings but will rarely be seen more than several hundred meters from flowing water. It is diurnal and is not overtly territorial. It spends the winter underwater in brumation and the hottest parts of the summer in estivation.",
      "The wood turtle is omnivorous and is capable of eating on land or in water. On an average day, a wood turtle will move 108 meters (354 ft), a decidedly long distance for a turtle. Many other animals that live in its habitat pose a threat to it. Raccoons are over-abundant in many places due to human activities and are a direct threat to all life stages of this species, excavating and eating the eggs, and chewing the limbs off adults.",
-     "Wood turtle populations are under high conservation concerns due to habitat destruction and fragmentation. Humans cause many deaths through habitat destruction, road traffic, farming machinery, and illegal collection. When unharmed, Wood Turtles can live at least 40 years in the wild and 58 years in captivity."
+     "Wood turtle populations are under high conservation concerns due to habitat destruction and fragmentation. Humans cause many deaths through habitat destruction, road traffic, farming machinery, and illegal collection. When unharmed, Wood turtles can live at least 40 years in the wild and 58 years in captivity."
     ]
    },
    {
@@ -112,7 +112,7 @@
     "h": "Distribution and habitat",
     "level": 2,
     "paras": [
-     "The wood turtle is found in most New England states, Nova Scotia, west to Michigan, northern Indiana and Minnesota, and south to Virginia. Overall, the distribution is disjunct with populations often being small and isolated.  Roughly 30% of its total population is in Canada.  It prefers slow-moving streams containing a sandy bottom and heavily vegetated banks. The soft bottoms and muddy shores of these streams are ideal for overwintering. Also, the areas bordering the streams (usually with open canopies ) are used for nesting. Spring to summer is spent in open areas including forests, fields, bogs, wet meadows, and beaver ponds. The rest of the year is spent in the aforementioned waterways.",
+     "The wood turtle is found in most New England states, Nova Scotia, west to Michigan, northern Indiana and Minnesota, and south to Virginia. Overall, the distribution is disjunct with populations often being small and isolated.  Roughly 30% of its total population is in Canada.  It prefers slow-moving streams containing a sandy bottom and heavily vegetated banks. The soft bottoms and muddy shores of these streams are ideal for overwintering. It also has a preference for inhabiting clear and tannin-stained rivers, as well as trout streams. The areas bordering the streams (usually with open canopies) are used for nesting. Spring to summer is spent in open areas including forests, fields, bogs, wet meadows, and beaver ponds. The rest of the year is spent in the aforementioned waterways.",
      "The densities of wood turtle populations have also been studied. In the northern portion of its range (Quebec and other areas of Canada), populations are fairly dilute, containing an average of 0.44 individuals per 1 hectare (2.5 acres), while in the south, over the same area, the densities varied largely from 6 to 90 turtles. In addition to this, it has been found that colonies often have more females than males.",
      "In the western portion of its range, wood turtles are more aquatic. In the east, wood turtles are decidedly more terrestrial, especially during the summer. During this time, they can be found in wooded areas with wide open canopies. However, even here, they are never far from water and will enter it every few days."
     ]
@@ -139,7 +139,7 @@
      "During colder weather, the wood turtle stays in the water for a larger percentage of the time. For this reason, during the winter months (and the late fall and early spring) it is considered an aquatic turtle. November through February or March is spent in hibernation at the bottom of a small, flowing river. The wood turtle may hibernate alone or in large groups. During this period, individuals bury themselves in the thick mud at the bottom of the river and rarely move. During hibernation, it is vulnerable to flash floods. Emergence does not occur until March or sometimes April, months that mark the beginning of its activation period (males are typically more active than females at this time).",
      "Males are known to be aggressive, with larger and older turtles being more dominant. Larger males rank higher on the social hierarchy often created by wood turtle colonies. In the wild, the submissive turtle is either forced to flee, or is bombarded with physical abuses, which include biting, shoving, and ramming. Larger and more dominant males will sometimes try to remove a subordinate male while he is mating with a female. The defender will, if he does not successfully fight for his position, lose the female to the larger male. Therefore, among males, there is a direct relationship between copulation opportunities and social rank. However, the outcome of encounters between two turtles is more aggression-dependent than size-dependent. The wood turtle that is more protective of his or her area is the victor. Physical bouts between wood turtles (regardless of sex) increases marginally during the fall and spring (times of mating).",
      "The wood turtle is omnivorous, feeding mainly on plant matter and animals both on land and in water. It eats prey such as beetles, millipedes, and slugs. Also, wood turtles consume specific fungi (Amanita muscaria and Leccinum arcolatum), mosses, grasses, various insects, and also carrion. On occasion, it can be seen stomping the ground with alternating hits of the left and right front feet, known as worm charming. This behavior imitates the vibrations caused by moles, sometimes causing earthworms to rise to the surface where they quickly become easy prey. When hunting, the wood turtle pokes its head into such areas as dead and decaying logs, the bottoms of bushes, and in other vegetation. In the water, it exhibits similar behavior, searching algae beds and cavities along the sides of the stream or river.",
-     "Many different animals are predators of or otherwise pose a threat to the wood turtle. They include snapping turtles, raccoons, otters, foxes, and cats. All of these species destroy unhatched eggs and prey upon hatchlings and juveniles. Several animals that often target wood turtle eggs are the common raven and coyote, which may completely destroy the nests they encounter. Evidence of predatory attacks (wounds to the skin and such) are common on individuals, but the northern populations tend to display more scarring than the southern ones. In addition to these threats, wood turtles also suffer from leech infestations."
+     "Many different animals are predators of or otherwise pose a threat to the wood turtle. They include snapping turtles, raccoons, otters, foxes, and cats. All of these species destroy unhatched eggs and prey upon hatchlings and juveniles. Raccoons have been observed chewing limbs off of adult wood turtles. Several animals that often target wood turtle eggs are the common raven and coyote, which may completely destroy the nests they encounter. Evidence of predatory attacks (wounds to the skin and such) are common on individuals, but the northern populations tend to display more scarring than the southern ones. In addition to these threats, wood turtles also suffer from leech infestations."
     ]
    },
    {

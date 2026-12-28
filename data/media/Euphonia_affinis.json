@@ -1,10 +1,10 @@
 {
  "sci": "Euphonia affinis",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 9291,
   "name": "Euphonia affinis",
-  "observations": 3707,
+  "observations": 3814,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Scrub_euphonia",
   "common": "Scrub Euphonia"
  },
@@ -26,14 +26,6 @@
    "date": "2015-07-14"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6555786/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Pedro Alanis, some rights reserved (CC BY-NC)",
-   "obs": 5297301,
-   "place": "Abraham López 110 Poblado La Lomita - El Terrero 67300 Santiago, N.L.",
-   "date": "2017-03-12"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/347829810/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) thephoxinus, some rights reserved (CC BY-NC)",
@@ -50,6 +42,14 @@
    "date": "2014-11-13"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/6555786/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Pedro Alanis, some rights reserved (CC BY-NC)",
+   "obs": 5297301,
+   "place": "Abraham López 110 Poblado La Lomita - El Terrero 67300 Santiago, N.L.",
+   "date": "2017-03-12"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/625931987/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Juan Ma Contortrix, some rights reserved (CC BY-NC)",
@@ -58,26 +58,26 @@
    "date": "2026-03-13"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112226440/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Isaí López, some rights reserved (CC BY-NC)",
-   "obs": 69194364,
-   "place": "Cabañas, Honduras",
-   "date": "2021-01-15"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/19931999/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) alexpacheco, some rights reserved (CC BY-NC)",
    "obs": 13559145,
    "place": "Lázaro Cárdenas, Q.R., México",
    "date": "2012-07-03"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112226440/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Isaí López, some rights reserved (CC BY-NC)",
+   "obs": 69194364,
+   "place": "Cabañas, Honduras",
+   "date": "2021-01-15"
   }
  ],
  "wiki": {
   "title": "Scrub euphonia",
   "url": "https://en.wikipedia.org/wiki/Scrub_euphonia",
-  "revision": 1348116719,
+  "revision": 1379930073,
   "sections": [
    {
     "h": null,

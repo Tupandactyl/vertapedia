@@ -1,10 +1,10 @@
 {
  "sci": "Cryptactites peringueyi",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 33366,
   "name": "Cryptactites peringueyi",
-  "observations": 38,
+  "observations": 43,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Peringuey's_leaf-toed_gecko",
   "common": "Coastal Leaf-toed Gecko"
  },
@@ -42,14 +42,6 @@
    "date": "2023-04-26"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13603745/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Alex Rebelo, some rights reserved (CC BY-NC)",
-   "obs": 9917098,
-   "place": "Eastern Cape, ZA",
-   "date": "2018-02-18"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/102206129/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) nature_with_krista, some rights reserved (CC BY-NC)",
@@ -66,6 +58,14 @@
    "date": "2023-10-08"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13603745/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Alex Rebelo, some rights reserved (CC BY-NC)",
+   "obs": 9917098,
+   "place": "Eastern Cape, ZA",
+   "date": "2018-02-18"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/720200011/{size}.jpg",
    "license": "cc-by-nc",
    "attribution": "(c) Marik Orrin, some rights reserved (CC BY-NC)",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Peringuey's leaf-toed gecko",
   "url": "https://en.wikipedia.org/wiki/Peringuey%27s_leaf-toed_gecko",
-  "revision": 1354936137,
+  "revision": 1390344644,
   "sections": [
    {
     "h": null,
@@ -97,28 +97,42 @@
     "h": "Description",
     "level": 2,
     "paras": [
-     "C. peringueyi is particularly tiny, not growing more than about 5 centimetres (2.0 in) in total length (including tail), making it the smallest lizard in the region, along with the striped dwarf leaf-toed gecko of the Western Cape. It has a red-brown body sometimes with thin, pale dark stripes."
+     "Cryptactites peringueyi is particularly tiny, not growing more than about 5 centimetres (2.0 in) in total length (tail included), making it the smallest lizard in the region, along with the striped dwarf leaf-toed gecko (Goggia lineata) of the Western Cape. C. peringueyi has a red-brown body sometimes with thin, pale dark stripes."
     ]
    },
    {
-    "h": "Behavior and reproduction",
+    "h": "Behavior",
     "level": 2,
     "paras": [
-     "Peringuey's leaf-toed gecko is nocturnal and lives in matted marsh vegetation where it lays two minute eggs in summer."
+     "Peringuey's leaf-toed gecko is nocturnal."
     ]
    },
    {
-    "h": "Geographic range and habitat",
+    "h": "Geographic distribution",
     "level": 2,
     "paras": [
-     "C. peringueyi is endemic to South Africa, being restricted to a few salt marshes in the Eastern Cape."
+     "Cryptactites peringueyi is found in Eastern Cape province, South Africa."
+    ]
+   },
+   {
+    "h": "Habitat",
+    "level": 2,
+    "paras": [
+     "The preferred natural habitat of Cryptactites peringueyi is salt marsh, at elevations from sea level to 30 m (98 ft)."
+    ]
+   },
+   {
+    "h": "Reproduction",
+    "level": 2,
+    "paras": [
+     "Cryptactites peringueyi is oviparous. In summer the female lays a clutch of two tiny eggs in matted marsh vegetation."
     ]
    },
    {
     "h": "Conservation status",
     "level": 2,
     "paras": [
-     "C. peringueyi was believed to be extinct for a long time, but a tiny population was rediscovered in 1992 by the estuary of the Kromme river."
+     "Cryptactites peringueyi was believed to be extinct for a long time, but in 1992 a tiny population was rediscovered near the estuary of the Kromme river."
     ]
    }
   ]

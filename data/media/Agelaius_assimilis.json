@@ -1,10 +1,10 @@
 {
  "sci": "Agelaius assimilis",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 9762,
   "name": "Agelaius assimilis",
-  "observations": 48,
+  "observations": 47,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Red-shouldered_blackbird",
   "common": "Red-shouldered Blackbird"
  },
@@ -50,20 +50,20 @@
    "date": "2023-04-07"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3801872/{size}.JPG",
-   "license": "cc-by-nc",
-   "attribution": "(c) Michael Gochfeld, some rights reserved (CC BY-NC)",
-   "obs": 3288542,
-   "place": "La Cuchilla, Cuba (north of Playa Giron)",
-   "date": "2016-04-14"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/186828594/{size}.jpg",
    "license": "cc-by",
    "attribution": "(c) avocat, some rights reserved (CC BY)",
    "obs": 110722112,
    "place": "Abreus, Cuba",
    "date": "2022-03-23"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3801872/{size}.JPG",
+   "license": "cc-by-nc",
+   "attribution": "(c) Michael Gochfeld, some rights reserved (CC BY-NC)",
+   "obs": 3288542,
+   "place": "La Cuchilla, Cuba (north of Playa Giron)",
+   "date": "2016-04-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/381278009/{size}.jpg",
@@ -77,7 +77,7 @@
  "wiki": {
   "title": "Red-shouldered blackbird",
   "url": "https://en.wikipedia.org/wiki/Red-shouldered_blackbird",
-  "revision": 1355586096,
+  "revision": 1380702155,
   "sections": [
    {
     "h": null,

@@ -1,14 +1,22 @@
 {
  "sci": "Tangara parzudakii",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 9573,
   "name": "Tangara parzudakii",
-  "observations": 1263,
+  "observations": 1335,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Flame-faced_tanager",
   "common": "Flame-faced Tanager"
  },
  "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/196717247/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) David Bishop, some rights reserved (CC BY-NC)",
+   "obs": 116531235,
+   "place": "Metropolitan District of Quito, Ecuador",
+   "date": "2016-06-06"
+  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/67138727/{size}.jpg",
    "license": "cc-by-sa",
@@ -34,20 +42,20 @@
    "date": "2014-05-30"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/259364674/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Jose Granizo, some rights reserved (CC BY-NC)",
-   "obs": 150418010,
-   "place": "Quijos, Ecuador",
-   "date": "2023-03-05"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/200391234/{size}.jpeg",
    "license": "cc-by",
    "attribution": "(c) Esteban Poveda, some rights reserved (CC BY)",
    "obs": 118594708,
    "place": "HHQR+M2X, Baños de Agua Santa, Ecuador",
    "date": "2022-05-15"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/259364674/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Jose Granizo, some rights reserved (CC BY-NC)",
+   "obs": 150418010,
+   "place": "Quijos, Ecuador",
+   "date": "2023-03-05"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/610833999/{size}.jpg",
@@ -64,20 +72,12 @@
    "obs": 297162833,
    "place": "San Antonio Del Tequendama, Cundinamarca, Colombia",
    "date": "2025-06-29"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/196717247/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) David Bishop, some rights reserved (CC BY-NC)",
-   "obs": 116531235,
-   "place": "Metropolitan District of Quito, Ecuador",
-   "date": "2016-06-06"
   }
  ],
  "wiki": {
   "title": "Flame-faced tanager",
   "url": "https://en.wikipedia.org/wiki/Flame-faced_tanager",
-  "revision": 1371444502,
+  "revision": 1389924483,
   "sections": [
    {
     "h": null,
@@ -147,7 +147,7 @@
     "h": "Status",
     "level": 2,
     "paras": [
-     "The flame-faced tanager is listed as a species of least concern by the International Union for Conservation of Nature (IUCN) on the IUCN Red List, due to its large range and relative commonness. However, its population is declining due to habitat destruction in its range. The subspecies lunigera, which is recognized as a separate species by the IUCN, is also classified as least concern for the above reasons."
+     "The flame-faced tanager is listed as a species of least concern by the International Union for Conservation of Nature (IUCN) on the IUCN Red List, due to its large range and relative commonness. However, its population is declining due to habitat destruction in its range."
     ]
    }
   ]

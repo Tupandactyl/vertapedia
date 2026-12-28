@@ -1,6 +1,6 @@
 {
  "sci": "Dibamus leucurus",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 99264,
   "name": "Dibamus leucurus",
@@ -8,7 +8,16 @@
   "wikipedia_url": "http://en.wikipedia.org/wiki/White_blind_skink",
   "common": "White Blind Skink"
  },
- "photos": [],
+ "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328823782/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) vojtobalaz, some rights reserved (CC BY-NC)",
+   "obs": 187959874,
+   "place": "Sabang, Aceh, Indonesia",
+   "date": "2022-09-06"
+  }
+ ],
  "wiki": {
   "title": "White blind skink",
   "url": "https://en.wikipedia.org/wiki/White_blind_skink",
@@ -23,7 +32,15 @@
    }
   ]
  },
- "curated": [],
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/328823782/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) vojtobalaz, some rights reserved (CC BY-NC)",
+   "photo": 328823782,
+   "pos": 0
+  }
+ ],
  "commons": [
   {
    "src": "commons",

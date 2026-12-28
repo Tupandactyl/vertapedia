@@ -1,22 +1,14 @@
 {
  "sci": "Crocodylus suchus",
- "fetched": "2026-10-08",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 341973,
   "name": "Crocodylus suchus",
-  "observations": 1507,
+  "observations": 1640,
   "wikipedia_url": "http://en.wikipedia.org/wiki/West_African_crocodile",
   "common": "West African Crocodile"
  },
  "photos": [
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5169956/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Massimo Meregalli, some rights reserved (CC BY-NC)",
-   "obs": 4305733,
-   "place": "Mauritania, Guelta de Matmata",
-   "date": "2007-01-24"
-  },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4708917/{size}.jpg",
    "license": "cc-by-nc-sa",
@@ -26,12 +18,28 @@
    "date": "2007-09-26"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5169956/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Massimo Meregalli, some rights reserved (CC BY-NC)",
+   "obs": 4305733,
+   "place": "Mauritania, Guelta de Matmata",
+   "date": "2007-01-24"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/115189849/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) G. VIGO, some rights reserved (CC BY-NC)",
    "obs": 70814374,
    "place": "Ennedi Ouest, Tchad",
    "date": "2016-02-18"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/606206074/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) christiaandevries, some rights reserved (CC BY-NC)",
+   "obs": 333882222,
+   "place": "Tambacounda, SN-TB, SN",
+   "date": "2025-01-25"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/78409213/{size}.jpg",
@@ -50,34 +58,26 @@
    "date": "2015-12-14"
   },
   {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/440938542/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Carlo, some rights reserved (CC BY-NC)",
+   "obs": 246939991,
+   "place": "Misraq Shewa, Éthiopie",
+   "date": "2020-01-11"
+  },
+  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/392126791/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Luke Smith, some rights reserved (CC BY-NC)",
    "obs": 221427079,
    "place": "Gambia",
    "date": "2024-06-08"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54356395/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) frasergear, some rights reserved (CC BY-NC)",
-   "obs": 34530639,
-   "place": "Ennedi Ouest, Chad",
-   "date": "2019-10-12"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/569485709/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) Gwili Gibbon, some rights reserved (CC BY-NC)",
-   "obs": 315252566,
-   "place": "Pool, CG",
-   "date": "2025-09-20"
   }
  ],
  "wiki": {
   "title": "West African crocodile",
   "url": "https://en.wikipedia.org/wiki/West_African_crocodile",
-  "revision": 1373417320,
+  "revision": 1388094669,
   "sections": [
    {
     "h": null,
@@ -99,8 +99,8 @@
     "h": "Characteristics",
     "level": 2,
     "paras": [
-     "The muzzle is short and thick. The distance between the eyes and the tip of the muzzle is 1.5 to 2 times longer than the width of the muzzle at the level of the front edge of the eyes (1.2 to 1.5 times in case of juveniles). The coloration is generally brown to olive. Juveniles are paler, with black bandings, especially on the tail. Like all other species of crocodiles, the West African crocodile's eyes reflect light at night allowing it to be spotted easily through a flashlight. It is found to be active day and night. It can stay submerged underwater for more than 30 minutes, and can reach speeds of up to 30 km/h (19 mph) in short bursts. On land, it is often observed basking motionless in the sun, often with its mouth agape.",
-     "Compared to the Nile crocodile, which can grow over 5 m (16 ft 5 in) in length, the West African crocodile is smaller. It typically grows between 2 and 3 m (6 ft 7 in and 9 ft 10 in) in length, with an occasional male growing over 4 m (13 ft 1 in) in rare cases. Adults weigh between 90 and 250 kg (200 and 550 lb), with particularly large male specimens exceeding 300 kg (660 lb) in weight."
+     "The muzzle is short and thick. The distance between the eyes and the tip of the muzzle is 1.5 to 2 times longer than the width of the muzzle at the level of the front edge of the eyes (1.2 to 1.5 times in case of juveniles). The coloration is generally brown to olive. Juveniles are paler, with black bandings, especially on the tail. Like all other species of crocodiles, the West African crocodile's eyes reflect light at night allowing it to be spotted easily with a flashlight. It is found to be active day and night. It can stay submerged underwater for more than 30 minutes, and can reach speeds of up to 30 km/h (19 mph) in short bursts. On land, it is often observed basking motionless in the sun, often with its mouth agape.",
+     "Compared to the Nile crocodile, which can grow over 5 m (16 ft 5 in) in length, the West African crocodile is smaller. It typically grows between 2 and 3 m (6 ft 7 in and 9 ft 10 in) in length. Rarely, males can grow over 4 m (13 ft 1 in). Adults weigh between 90 and 250 kg (200 and 550 lb), with particularly large male specimens exceeding 300 kg (660 lb) in weight."
     ]
    },
    {
@@ -122,7 +122,7 @@
     "h": "In ancient Egypt",
     "level": 3,
     "paras": [
-     "The people of ancient Egypt worshiped Sobek, a crocodile-god associated with fertility, protection, and the power of the pharaoh. They had an ambivalent relationship with Sobek, as they did (and do) with C. suchus: sometimes they hunted crocodiles and reviled Sobek, and sometimes they saw him as a protector and source of pharaonic power. C. suchus was known to be more docile than the Nile crocodile and was chosen by the ancient Egyptians for spiritual rites, including mummification. DNA testing found that all sampled mummified crocodiles from the grotto of Thebes, grotto of Samoun, and Upper Egypt belonged to this species whereas the ones from a burial pit at Qubbet el-Hawa are believed on the basis of anatomy to consist of a mix of the two species.",
+     "The people of ancient Egypt worshiped Sobek, a crocodile-god associated with fertility, protection, and the power of the pharaoh. They had an ambivalent relationship with Sobek, as they did with C. suchus: sometimes they hunted crocodiles and reviled Sobek, and sometimes they saw him as a protector and source of pharaonic power. C. suchus was known to be more docile than the Nile crocodile and was chosen by the ancient Egyptians for spiritual rites, including mummification. DNA testing found that all sampled mummified crocodiles from the grotto of Thebes, grotto of Samoun, and Upper Egypt belonged to this species whereas the ones from a burial pit at Qubbet el-Hawa are believed on the basis of anatomy to consist of a mix of the two species.",
      "Sobek was depicted as a crocodile, as a mummified crocodile, or as a man with the head of a crocodile. The center of his worship was in the Middle Kingdom city of Arsinoe in the Faiyum, known as \"Crocodilopolis\" by the Greeks. Another major temple to Sobek is in Kom Ombo; other temples were scattered across the country.",
      "Historically, C. suchus inhabited the Nile in Lower Egypt along with the Nile crocodile. Herodotus wrote that the Egyptian priests were selective when picking crocodiles. Priests were aware of the difference between the two species, C. suchus being smaller and more docile, making it easier to catch and tame. Herodotus also indicated that some Egyptians kept crocodiles as pampered pets. In Sobek's temple in Arsinoe, a crocodile was kept in the pool of the temple, where it was fed, covered with jewelry, and worshipped. When the crocodiles died, they were embalmed, mummified, placed in sarcophagi, and then buried in a sacred tomb. Many mummified C. suchus specimens and even crocodile eggs have been found in Egyptian tombs.",
      "Spells were used to appease crocodiles in ancient Egypt, and even in modern times Nubian fishermen stuff and mount crocodiles over their doorsteps to ward against evil."

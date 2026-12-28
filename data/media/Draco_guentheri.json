@@ -1,10 +1,10 @@
 {
  "sci": "Draco guentheri",
- "fetched": "2026-10-11",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 73762,
   "name": "Draco guentheri",
-  "observations": 23,
+  "observations": 25,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Draco_guentheri",
   "common": "Guenther's Flying Lizard"
  },
@@ -20,7 +20,7 @@
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/685881041/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Raine To, some rights reserved (CC BY-NC)",
+   "attribution": "(c) Ali, some rights reserved (CC BY-NC)",
    "obs": 375202344,
    "place": "Mindanao, Zamboanga, Zamboanga Peninsula, PH",
    "date": "2026-06-21"
@@ -32,6 +32,22 @@
    "obs": 202251438,
    "place": "Bongao, Tawi-Tawi, Philippines",
    "date": "2024-03-09"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/306325767/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Wilhelm Joshua Tan, some rights reserved (CC BY-NC)",
+   "obs": 176211096,
+   "place": "Zamboanga, Philippines",
+   "date": "2023-07-31"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/382468301/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) kevinpearce, some rights reserved (CC BY-NC)",
+   "obs": 216268588,
+   "place": "Zamboanga, Philippines",
+   "date": "2024-04-22"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/390618158/{size}.jpg",
@@ -56,28 +72,12 @@
    "obs": 202251440,
    "place": "Bongao, Tawi-Tawi, Philippines",
    "date": "2024-03-09"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/379315679/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) robhutchinson, some rights reserved (CC BY-NC)",
-   "obs": 214591167,
-   "place": "Pasonanca NP - Intake, Zamboanga, Philippines",
-   "date": "2024-05-05"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/451973622/{size}.jpeg",
-   "license": "cc-by-nc",
-   "attribution": "(c) kevinpearce, some rights reserved (CC BY-NC)",
-   "obs": 252476435,
-   "place": "Philippines",
-   "date": "2024-11-17"
   }
  ],
  "wiki": {
   "title": "Draco guentheri",
   "url": "https://en.wikipedia.org/wiki/Draco_guentheri",
-  "revision": 1355085215,
+  "revision": 1388989080,
   "sections": [
    {
     "h": null,
@@ -119,7 +119,7 @@
     "level": 2,
     "paras": [
      "This species was originally described in 1885 by the Belgian-British zoologist George Albert Boulenger, who named it Draco guentheri.",
-     "This species is also notable for having been collected by the Philippine national hero Jose Rizal during his exile in Dapitan, Mindanao in 1893. Rizal identified it as a new species of lizard which he tentatively named, Draco dapitani. Rizal sent specimens to Europe, to the German zoologist Benno Wandolleck. In 1900 Wandolleck, thinking Rizal's specimens represented a new species, described it and named it Draco rizali, thereby creating another synonym. Rizal's specimens, subsequently, were destroyed during the bombing of Dresden in World War II.",
+     "This species is also notable for having been collected by the Philippine national hero Jose Rizal during his exile in Dapitan, Mindanao in 1893. Rizal sent specimens to Europe, to the German zoologist Benno Wandolleck. In 1900 Wandolleck, thinking Rizal's specimens represented a new species, described it and named it Draco rizali, thereby creating another synonym. Rizal's specimens, subsequently, were destroyed during the bombing of Dresden in World War II.",
      "In 1936 German zoologist Willi Hennig considered this lizard to be part of what he called a subspecies, Draco volans reticulatus. In 1993 German herpetologist Maren Gaulke raised it to full species status as Draco reticulatus. And most recently, in 2000, American herpetologist Jimmy McGuire and Filipino herpetologist Angel Alcala once again recognized Boulenger's original Draco guentheri as a valid species."
     ]
    }

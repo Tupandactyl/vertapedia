@@ -1,10 +1,10 @@
 {
  "sci": "Gekko vittatus",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 34595,
   "name": "Gekko vittatus",
-  "observations": 196,
+  "observations": 203,
   "wikipedia_url": "http://en.wikipedia.org/wiki/Gekko_vittatus",
   "common": "Lined Gecko"
  },
@@ -34,28 +34,12 @@
    "date": "2018-04-11"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/575837454/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) noah_saleme, some rights reserved (CC BY-NC)",
-   "obs": 318600728,
-   "place": "Nuhu Roa, Kabupaten Maluku Tenggara, Moluccas, ID",
-   "date": "2025-10-04"
-  },
-  {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13283188/{size}.jpeg",
    "license": "cc-by-nc",
    "attribution": "(c) Massimiliano Finzi, some rights reserved (CC BY-NC)",
    "obs": 9712806,
    "place": "Raja Ampat, Papua Occidentale, Indonesia",
    "date": "2018-02-01"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363817685/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) ashalilly, some rights reserved (CC BY-NC)",
-   "obs": 205740072,
-   "place": "Nuku, PG-SA, PG",
-   "date": "2024-04-04"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458804484/{size}.jpeg",
@@ -66,12 +50,28 @@
    "date": "2024-12-01"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/478585823/{size}.jpeg",
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363817685/{size}.jpg",
    "license": "cc-by-nc",
-   "attribution": "(c) Muh Imam Ramdani, some rights reserved (CC BY-NC)",
-   "obs": 266368373,
-   "place": "East Halmahera Regency, North Maluku, Indonesia",
-   "date": "2025-03-13"
+   "attribution": "(c) ashalilly, some rights reserved (CC BY-NC)",
+   "obs": 205740072,
+   "place": "Nuku, PG-SA, PG",
+   "date": "2024-04-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/575837454/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Noah Saleme, some rights reserved (CC BY-NC)",
+   "obs": 318600728,
+   "place": "Nuhu Roa, Kabupaten Maluku Tenggara, Moluccas, ID",
+   "date": "2025-10-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/286018527/{size}.jpeg",
+   "license": "cc-by-nc",
+   "attribution": "(c) tiffany_beachy, some rights reserved (CC BY-NC)",
+   "obs": 165242362,
+   "place": "Madang, PG",
+   "date": "2023-06-01"
   }
  ],
  "wiki": {

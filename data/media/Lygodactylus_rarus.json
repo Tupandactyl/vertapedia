@@ -1,6 +1,6 @@
 {
  "sci": "Lygodactylus rarus",
- "fetched": "2026-10-10",
+ "fetched": "2026-12-28",
  "inat": {
   "id": 34263,
   "name": "Lygodactylus rarus",
@@ -8,7 +8,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Thin_dwarf_gecko",
   "common": "Thin Dwarf Gecko"
  },
- "photos": [],
+ "photos": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61693/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC)",
+   "obs": 36744,
+   "place": "Diana, MG-AS, MG",
+   "date": "2005-12-19"
+  }
+ ],
  "wiki": {
   "title": "Thin dwarf gecko",
   "url": "https://en.wikipedia.org/wiki/Thin_dwarf_gecko",
@@ -23,7 +32,15 @@
    }
   ]
  },
- "curated": [],
+ "curated": [
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61693/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) Daniel Austin, some rights reserved (CC BY-NC), uploaded by Daniel Austin",
+   "photo": 61693,
+   "pos": 0
+  }
+ ],
  "commons": [],
  "commons_checked": "2026-11-16"
 }

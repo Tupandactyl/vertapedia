@@ -1,10 +1,10 @@
 {
  "sci": "Setophaga americana",
- "fetched": "2026-10-09",
+ "fetched": "2026-12-27",
  "inat": {
   "id": 145233,
   "name": "Setophaga americana",
-  "observations": 35769,
+  "observations": 36661,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Northern_parula",
   "common": "Northern Parula"
  },
@@ -26,12 +26,12 @@
    "date": "2026-05-10"
   },
   {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350668898/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) - Laure Wilson Neish, some rights reserved (CC BY-NC)",
-   "obs": 198905386,
-   "place": "Monroe County, FL, USA",
-   "date": "2008-03-14"
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/670703669/{size}.jpg",
+   "license": "cc0",
+   "attribution": "no rights reserved",
+   "obs": 367275618,
+   "place": "North Lake, Golden Gate Park, San Francisco, CA, USA",
+   "date": "2026-05-31"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/501155038/{size}.jpeg",
@@ -40,6 +40,14 @@
    "obs": 279092848,
    "place": "Colorado County, TX, USA",
    "date": "2025-05-04"
+  },
+  {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/350668898/{size}.jpg",
+   "license": "cc-by-nc",
+   "attribution": "(c) - Laure Wilson Neish, some rights reserved (CC BY-NC)",
+   "obs": 198905386,
+   "place": "Monroe County, FL, USA",
+   "date": "2008-03-14"
   },
   {
    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/577597992/{size}.jpg",
@@ -64,20 +72,12 @@
    "obs": 299934681,
    "place": "Volusia County, FL, USA",
    "date": "2025-07-21"
-  },
-  {
-   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/315021314/{size}.jpg",
-   "license": "cc-by-nc",
-   "attribution": "(c) barbhbirder, some rights reserved (CC BY-NC)",
-   "obs": 180810409,
-   "place": "Morgan Ln, Collegeville, PA, US",
-   "date": "2023-08-29"
   }
  ],
  "wiki": {
   "title": "Northern parula",
   "url": "https://en.wikipedia.org/wiki/Northern_parula",
-  "revision": 1355787125,
+  "revision": 1386481747,
   "sections": [
    {
     "h": null,
@@ -91,7 +91,7 @@
     "level": 2,
     "paras": [
      "The northern parula was formally described in 1758 by the Swedish naturalist Carl Linnaeus in the tenth edition of his Systema Naturae. He placed it with the tits in the genus Parus and coined the binomial name Parus americanus. Linnaeus based his account on \"The Finch-Creeper\" that had been described and illustrated in 1731 by the English naturalist Mark Catesby in his book The Natural History of Carolina, Florida and the Bahama Islands. Linnaeus specified the type locality as northern America, but in 1931 this was restricted to South Carolina by the American Ornithologists' Union. The northern parula was moved from the genus Parus to the genus Setophaga based on a molecular phylogenetic study of the Parulidae that was published in 2010. The species is considered to be monotypic, with no subspecies recognized. Northern parulas will occasionally hybridize with yellow-throated warblers, resulting in a hybrid species known as Sutton's warblers.",
-     "The genus name Setophaga is from Ancient Greek ses, \"moth\", and phagos, \"eating\", and the specific  americana is Latin for \"American\". The common name \"Parula\" ultimately derives from Latin parrula, Tit (bird)."
+     "The genus name Setophaga is from Ancient Greek ses, \"moth\", and phagos, \"eating\", and the specific  americana is Latin for \"American\". The common name \"Parula\" ultimately derives from Latin parrula, referring to the tit family, and not from the scientific name of the New World warbler family, Parulidae. Confusion between the two has led to common mispronunciation of the bird's common name, as parrula is pronounced with emphasis on the first syllable while Parulidae is pronounced with emphasis on the second syllable."
     ]
    },
    {
