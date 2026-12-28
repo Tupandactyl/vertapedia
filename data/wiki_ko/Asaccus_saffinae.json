@@ -2,15 +2,21 @@
  "sci": "Asaccus saffinae",
  "title": "Asaccus saffinae",
  "url": "https://en.wikipedia.org/wiki/Asaccus_saffinae",
- "revision": 1009920265,
+ "revision": 1388511506,
  "translator": "Claude",
- "date": "2026-11-17",
+ "date": "2026-12-29",
  "names": {
   "Asaccus saffinae": [
-   "사핀거미발부치"
+   "사핀죽마부치"
   ],
   "Phyllodactylidae": [
    "잎가락부치과"
+  ],
+  "Asaccus": [
+   "죽마부치속"
+  ],
+  "Squamata": [
+   "유린목"
   ]
  },
  "sections": [
@@ -21,11 +27,61 @@
    "paras": [
     {
      "ref": "0.0",
-     "text": "사핀거미발부치(*Asaccus saffinae*)는 잎가락부치과(Phyllodactylidae)에 속하는 도마뱀의 한 종이다. 이라크 고유종이다."
+     "text": "사핀죽마부치(Mount Saffine leaf-toed gecko, *Asaccus saffinae*)는 잎가락부치과(Phyllodactylidae), 즉 잎가락부치에 속하는 도마뱀 종이다. 이라크 고유종이다."
+    }
+   ]
+  },
+  {
+   "h": "분류",
+   "en": "Taxonomy",
+   "level": 2,
+   "paras": [
+    {
+     "ref": "1.0",
+     "text": "사핀죽마부치는 2009년 이라크 동물학자 사만 R. 아프라시아브(Saman R. Afrasiab)와 사르바즈 I. 모하마드(Sarbaz I. Mohamad)가 처음 정식 기재했으며, 모식산지는 이라크 쿠르디스탄 아르빌(Irbil) 근처 사핀산(Saffine Mountain)의 셰라스와르 동굴(Shera Swar Cave)로, 좌표는 36°37′N, 44°45′E다. 사핀죽마부치는 죽마부치속(*Asaccus*)에 속하는데, 이 속은 1973년 미국 파충류학자 제임스 R. 딕슨(James R. Dixon)과 스티븐 C. 앤더슨(Steven C. Anderson)이 *Phyllodactylus elisae*를 모식종으로 삼아 처음 기재했다. 죽마부치속은 유린목(Squamata, 도마뱀과 뱀) 도마뱀부치아목(Gekkota) 안의 잎가락부치과로 분류된다. 일부 학자는 *A. saffinae*를 *A. griseonotus*의 동물이명으로 본다."
+    }
+   ]
+  },
+  {
+   "h": "어원",
+   "en": "Etymology",
+   "level": 2,
+   "paras": [
+    {
+     "ref": "2.0",
+     "text": "사핀죽마부치는 죽마부치속의 한 종이다. 속명은 '주머니가 없다'는 뜻으로, *A. elisae*에 총배설강 주머니가 없는 것을 가리킨다. 종소명 *saffinae*는 '사핀의'라는 뜻으로, 모식산지가 이라크 쿠르디스탄의 사핀산에 있기 때문이다."
+    }
+   ]
+  },
+  {
+   "h": "형태",
+   "en": "Description",
+   "level": 2,
+   "paras": [
+    {
+     "ref": "3.0",
+     "text": "사핀죽마부치는 속 안에서 비교적 작은 종이다. 등의 비늘은 매끄럽고, 아래턱의 턱 뒤쪽에 분리된 비늘이 있다. 결절에는 용골이 없고 크기가 귓구멍 지름의 절반보다 작으며, 지하판(lamellae)은 귓구멍 지름과 크기가 같다. 꼬리에는 흐릿한 어두운 띠 9개가, 등에는 반점 6개가 있다. 이 속의 전형적인 특징대로 총배설강 주머니가 없다. 몸은 비교적 가늘다. 원 기재자들은 이 종을 *A. kermanshahensis*와 비교해 차이점을 강조했지만, 이후 학자들은 이 분류군이 *A. griseonotus*의 변이 범위 안에 든다는 것을 확인하고 동물이명 처리를 제안했다."
+    }
+   ]
+  },
+  {
+   "h": "분포",
+   "en": "Distribution",
+   "level": 2,
+   "paras": [
+    {
+     "ref": "4.0",
+     "text": "사핀죽마부치는 이라크 고유종으로, 모식산지인 아르빌 근처 사핀산의 셰라스와르 동굴에서만 알려져 있다."
     }
    ]
   }
  ],
  "skipped": [],
- "notes": []
+ "notes": [
+  {
+   "ref": "1.0",
+   "type": "수정",
+   "text": "원문 좌표는 '44°45’N, 36°37’E'로 위도와 경도가 뒤바뀐 오기가 분명해(아르빌 일대와 맞지 않는다) 36°37′N, 44°45′E로 고쳤다."
+  }
+ ]
 }

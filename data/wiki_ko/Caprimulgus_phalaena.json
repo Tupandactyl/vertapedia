@@ -2,15 +2,21 @@
  "sci": "Caprimulgus phalaena",
  "title": "Palau nightjar",
  "url": "https://en.wikipedia.org/wiki/Palau_nightjar",
- "revision": 1337482774,
+ "revision": 1384652482,
  "translator": "Claude",
- "date": "2026-11-13",
+ "date": "2026-12-29",
  "names": {
   "Caprimulgus phalaena": [
    "팔라우쏙독새"
   ],
+  "Caprimulgus indicus": [
+   "남방쏙독새"
+  ],
   "Caprimulgus jotaka": [
    "쏙독새"
+  ],
+  "Caprimulgus": [
+   "쏙독새속"
   ]
  },
  "sections": [
@@ -21,17 +27,82 @@
    "paras": [
     {
      "ref": "0.0",
-     "text": "팔라우쏙독새(Palau nightjar, *Caprimulgus phalaena*)는 팔라우에 고유한 쏙독새의 한 종이다. 예전에는 쏙독새(grey nightjar, *Caprimulgus jotaka*)의 아종으로 여겨졌다."
+     "text": "팔라우쏙독새(Palau nightjar, *Caprimulgus phalaena*)는 팔라우의 고유종인 쏙독새의 한 종이다. 예전에는 남방쏙독새(jungle nightjar) 및 쏙독새(grey nightjar)와 같은 종으로 여겼다. 1872년 구스타프 하르틀라우프(Gustav Hartlaub)와 오토 핀슈(Otto Finsch)가 기재했으며 단형종이다."
+    }
+   ]
+  },
+  {
+   "h": "어원",
+   "en": "Etymology",
+   "level": 2,
+   "paras": [
+    {
+     "ref": "1.0",
+     "text": "속명 *Caprimulgus*는 라틴어 capra('암염소')와 mulgere('젖을 짜다')에서 유래했으며, 쏙독새가 염소의 젖을 빤다는 옛 미신을 가리킨다."
+    },
+    {
+     "ref": "1.1",
+     "text": "종소명 *phalaena*는 '나방'을 뜻하는 그리스어 phalaina(φαλαινα)에서 왔으며, 나방을 닮은 이 종의 회색과 갈색 깃털을 가리킨다."
+    }
+   ]
+  },
+  {
+   "h": "형태",
+   "en": "Description",
+   "level": 2,
+   "paras": [
+    {
+     "ref": "2.0",
+     "text": "몸길이 28~32 cm의 크고 회갈색인 쏙독새로, 암수의 모습이 다르다."
+    },
+    {
+     "ref": "2.1",
+     "text": "이 종의 이마, 정수리, 뒷목은 회갈색이고, 윗등, 등, 허리, 위꼬리덮깃에는 갈색 잔점이 있다. 뒷목에는 옅은 색 또는 황갈색의 흐릿한 목띠가 있다. 목 양옆에는 커다란 흰 반점이 있고, 턱, 배, 옆구리는 황갈색이다. 부리는 갈색빛이나 거무스름하고 다리는 갈색빛이다. 암컷은 수컷과 비슷하지만 흔히 적갈색을 더 짙게 띤다."
+    },
+    {
+     "ref": "2.2",
+     "text": "미성숙새는 암컷과 비슷하다. 유조는 미성숙새와 비슷하지만 색이 더 옅다. 새끼는 기재된 바 없다."
+    }
+   ]
+  },
+  {
+   "h": "현황과 분포",
+   "en": "Status and distribution",
+   "level": 2,
+   "paras": [
+    {
+     "ref": "3.0",
+     "text": "이 종은 팔라우의 네 섬, 곧 아라카베산(Arakabesan), 바벨다오브(Babelthuap), 코로르(Koror), 펠렐리우(Peleliu)에서만 볼 수 있다. IUCN은 관심대상(LC)으로 분류하며, 개체 수는 1,000~2,499마리로 안정적이다."
+    }
+   ]
+  },
+  {
+   "h": "번식",
+   "en": "Breeding",
+   "level": 2,
+   "paras": [
+    {
+     "ref": "4.0",
+     "text": "번식기는 4월에서 8월까지라는 보고가 있다. 이 종은 둥지를 만들지 않고 맨땅이나 낙엽층에 알을 낳는다. 한 번에 낳는 알은 1~2개이다."
+    }
+   ]
+  },
+  {
+   "h": "습성",
+   "en": "Habits",
+   "level": 2,
+   "paras": [
+    {
+     "ref": "5.0",
+     "text": "대부분의 쏙독새류처럼 박명성이며, 땅 위의 낙엽층이나 나뭇가지에서 자주 눈에 띈다. 밤에는 도로와 오솔길에 자주 앉는다. 먹이는 나방, 귀뚜라미, 딱정벌레이다."
+    },
+    {
+     "ref": "5.1",
+     "text": "쏙독새(grey nightjar)와 비슷하게 '톡 톡 톡' 하는 큰 소리를 14번 이상까지 이어서 내지만, 속도가 더 느리다."
     }
    ]
   }
  ],
  "skipped": [],
- "notes": [
-  {
-   "ref": "0.0",
-   "type": "번역 메모",
-   "text": "원문의 grey nightjar는 glossary에 따라 쏙독새(*Caprimulgus jotaka*)로 옮겼다. 다만 과거 분류의 grey nightjar가 실제로 이 종을 가리키는지는 대조하지 못했다."
-  }
- ]
+ "notes": []
 }

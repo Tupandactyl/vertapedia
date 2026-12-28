@@ -2,12 +2,21 @@
  "sci": "Melanochelys tricarinata",
  "title": "Tricarinate hill turtle",
  "url": "https://en.wikipedia.org/wiki/Tricarinate_hill_turtle",
- "revision": 1315363265,
+ "revision": 1386443049,
  "translator": "Claude",
- "date": "2026-11-11",
+ "date": "2026-12-29",
  "names": {
   "Melanochelys tricarinata": [
    "세줄검은거북"
+  ],
+  "Geoemyda": [
+   "검은배잎거북속"
+  ],
+  "Melanochelys": [
+   "검은거북속"
+  ],
+  "Melanochelys trijuga": [
+   "인도검은거북"
   ]
  },
  "sections": [
@@ -18,11 +27,62 @@
    "paras": [
     {
      "ref": "0.0",
-     "text": "세줄검은거북(tricarinate hill turtle, three-keeled land turtle, *Melanochelys tricarinata*)은 인도 북동부, 방글라데시, 네팔에서 발견되는 거북이다."
+     "text": "세줄검은거북(tricarinate hill turtle 또는 three-keeled land turtle, *Melanochelys tricarinata*)은 인도 북동부, 방글라데시, 네팔에 분포하는 거북의 한 종이다."
+    }
+   ]
+  },
+  {
+   "h": "분류",
+   "en": "Systematics",
+   "level": 2,
+   "paras": [
+    {
+     "ref": "1.0",
+     "text": "이 종은 1856년 에드워드 블라이스(Edward Blyth)가 *Geomyda tricarinata*라는 이름으로 처음 기재했으며, 이 속명은 이후 1870년 존 에드워드 그레이(John Edward Gray)가 *Geoemyda*로 바로잡았다. 기준 산지는 자르칸드주의 차이바사(Chaibasa)이며, 완모식표본은 인도동물조사국(Zoological Survey of India)이 보관한다(식별번호 ZSI 816). 종소명 *tricarinata*는 라틴어 tri('셋')와 carinata('용골이 있는')에서 유래했으며, 등딱지의 세 줄 융기를 가리킨다."
+    },
+    {
+     "ref": "1.1",
+     "text": "이 종은 1879년 존 앤더슨(John Anderson)에 의해 독자적인 속 *Chaibassa*에 놓였다. *Chaibassa*는 이후 검은거북속(*Melanochelys*)의 동물이명이 되었으며, 이 속에는 다른 한 종인 인도검은거북(*Melanochelys trijuga*)이 있다. 2025년의 한 연구는 세줄검은거북의 계통 분석을 통해 이 종이 올리고세에 가장 가까운 근연종들로부터 갈라졌다는 결론을 내렸고, 이 종의 유전체는 반수체형 다양성이 낮다고 평가했다."
+    }
+   ]
+  },
+  {
+   "h": "형태",
+   "en": "Description",
+   "level": 2,
+   "paras": [
+    {
+     "ref": "2.0",
+     "text": "세줄검은거북은 등딱지가 길쭉하고 길이가 16.3 cm까지이며, 높은 돔 모양에 이 거북의 이름이 유래한 낮은 용골 세 줄이 있다. 등딱지는 주로 적갈색에서 검은색이지만 용골은 노란색에서 갈색이다. 배딱지는 길고 뒤쪽이 파여 있으며, 브리지와 함께 노르스름한 색에서 주황색을 띤다."
+    },
+    {
+     "ref": "2.1",
+     "text": "꼬리와 머리도 마찬가지로 적갈색에서 검은색이다. 머리에는 한 쌍의 가는 줄무늬가 있는데 보통 빨간색이지만 때로 노란색이나 주황색이며, 하나는 콧구멍에서 머리 위를 지나 목까지, 다른 하나는 입가에서 뒤로 뻗는다. 다리도 적갈색에서 검은색이며, 일부 개체에는 노란 점이 있다. 뒷발은 '곤봉 모양'이고 발가락에는 물갈퀴가 거의 또는 전혀 없다. 앞다리에는 앞을 향한 큰 '네모나거나 뾰족한 비늘'이 있고 발가락에는 물갈퀴가 반쯤 있다. 발톱은 길지만, 각 발의 가장 바깥쪽 발톱은 예외로 아주 작다."
+    }
+   ]
+  },
+  {
+   "h": "분포와 서식지",
+   "en": "Distribution and habitat",
+   "level": 2,
+   "paras": [
+    {
+     "ref": "3.0",
+     "text": "세줄검은거북은 인도 북부와 네팔 남부에서 볼 수 있으며, 방글라데시에도 분포할 가능성이 있다. 주로 갠지스강과 브라마푸트라강의 히말라야 구간을 따라 있는 초원과 인근 산기슭의 습한 숲에 살며, 해발 300 m까지 분포한다."
+    },
+    {
+     "ref": "3.1",
+     "text": "이 종은 여러 위협에 직면해 있다. 2018년 IUCN 적색목록 평가는 세줄검은거북을 위기(EN)종으로 올리면서 서식지 상실, 식용 사냥, 장식용 가면 제작 재료로의 이용, 이색 애완동물 거래를 위한 채집을 요인으로 들었다."
     }
    ]
   }
  ],
  "skipped": [],
- "notes": []
+ "notes": [
+  {
+   "ref": "3.0",
+   "type": "확인 필요",
+   "text": "도입부는 방글라데시를 분포지에 넣지만 분포 절은 방글라데시에는 '분포할 가능성'만 있다고 쓴다."
+  }
+ ]
 }

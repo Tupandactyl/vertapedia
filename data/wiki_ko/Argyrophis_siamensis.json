@@ -2,9 +2,9 @@
  "sci": "Argyrophis siamensis",
  "title": "Argyrophis siamensis",
  "url": "https://en.wikipedia.org/wiki/Argyrophis_siamensis",
- "revision": 1170212072,
+ "revision": 1383201600,
  "translator": "Claude",
- "date": "2026-12-05",
+ "date": "2026-12-29",
  "names": {
   "Typhlopidae": [
    "장님뱀과"
@@ -18,7 +18,51 @@
    "paras": [
     {
      "ref": "0.0",
-     "text": "*Argyrophis siamensis*(Siamese blind snake, Thailand worm snake)는 장님뱀과(Typhlopidae)의 뱀이다."
+     "text": "*Argyrophis siamensis*(Siamese blind snake 또는 Thailand worm snake)는 장님뱀과(Typhlopidae), 즉 장님뱀에 속하는 뱀 종이다. 동남아시아에서 발견된다."
+    }
+   ]
+  },
+  {
+   "h": "분류",
+   "en": "Taxonomy",
+   "level": 2,
+   "paras": [
+    {
+     "ref": "1.0",
+     "text": "*Argyrophis siamensis*는 1864년 독일 태생의 영국 어류학자이자 파충류학자 알베르트 귄터(Albert Günther)가 *Typhlops siamensis*라는 이름으로 처음 정식 기재했으며, 모식산지는 시암(Siam)으로 되어 있다. 2014년 *T. siamensis*는 새 속 *Asiatyphlops*로 재분류되었으나, 이 속은 *Argyrophis*의 후행 동물이명임이 밝혀졌다. *Argyrophis*는 1845년 존 에드워드 그레이(John Edward Gray)가 명명한 속으로, 모식종이 *Asiatyphlops*와 같은 *Typhlops muelleri* Schlegel, 1839였다. 이 속은 장님뱀과의 Asiatyphlopinae 아과로 분류된다."
+    }
+   ]
+  },
+  {
+   "h": "형태",
+   "en": "Description",
+   "level": 2,
+   "paras": [
+    {
+     "ref": "2.0",
+     "text": "*Argyrophis siamensis*는 길이 22 cm에 이르며 꼬리가 짧다. 등은 회색빛 올리브색에서 갈색이고 배는 노란색에서 옅은 갈색이다. 몸통 중앙의 둘레 비늘 열은 20~22줄이며, 콧구멍 뒤의 공간은 깊게 오목하지 않다."
+    }
+   ]
+  },
+  {
+   "h": "분포와 서식지",
+   "en": "Distribution and habitat",
+   "level": 2,
+   "paras": [
+    {
+     "ref": "3.0",
+     "text": "*Argyrophis siamensis*는 태국, 베트남 남부, 캄보디아에서 기록되었다. 라오스에도 있다는 주장이 있었으나 이 오래된 기록은 불확실하다. 태국에서는 모식산지가 불분명하며, 더 최근에 카오세밥(Khao Sebab) 국립공원에서 발견되었다. 베트남에서도 최근 깟띠엔(Cát Tiên) 국립공원에서 발견되었는데, 이전의 역사 기록은 하나뿐이었다. 캄보디아의 분포는 정확한 지점이 없는 역사 기록 하나에 근거하며, 이후 다시 발견되지 않았다."
+    }
+   ]
+  },
+  {
+   "h": "보전 상태",
+   "en": "Conservation status",
+   "level": 2,
+   "paras": [
+    {
+     "ref": "4.0",
+     "text": "*Argyrophis siamensis*는 분포가 거의 알려져 있지 않고 얼마 안 되는 기록 대부분이 오래된 것이며 *A. muelleri*와 매우 비슷하기 때문에 IUCN이 정보부족(DD)으로 평가했다. 이 종이 발견된 지역들은 벌목과 농경지 조성을 위한 산림 개간의 영향을 받아 왔다."
     }
    ]
   }
@@ -26,9 +70,14 @@
  "skipped": [],
  "notes": [
   {
-   "ref": "0.0",
+   "ref": "1.0",
+   "type": "수정",
+   "text": "원문의 아과명 'Asiatylophinae'와 과명 'Tylophidae'는 오타가 분명해 Asiatyphlopinae와 장님뱀과(Typhlopidae)로 고쳤다."
+  },
+  {
+   "ref": "1.0",
    "type": "번역 메모",
-   "text": "국명(ko)이 없어 영어 이름을 그대로 두었다."
+   "text": "원문의 'T. siamenses', 'Birtish' 오타는 바로잡아 옮겼다."
   }
  ]
 }

@@ -2,9 +2,9 @@
  "sci": "Pelodiscus maackii",
  "title": "Amur softshell turtle",
  "url": "https://en.wikipedia.org/wiki/Amur_softshell_turtle",
- "revision": 1354664288,
+ "revision": 1386410708,
  "translator": "Claude",
- "date": "2026-11-06",
+ "date": "2026-12-29",
  "names": {
   "Pelodiscus maackii": [
    "자라"
@@ -12,8 +12,17 @@
   "Trionychidae": [
    "자라과"
   ],
+  "Trionyx": [
+   "나일자라속"
+  ],
+  "Amyda": [
+   "얼룩자라속"
+  ],
   "Pelodiscus sinensis": [
    "중국자라"
+  ],
+  "Pelodiscus": [
+   "자라속"
   ]
  },
  "sections": [
@@ -24,18 +33,26 @@
    "paras": [
     {
      "ref": "0.0",
-     "text": "자라(Amur softshell turtle, *Pelodiscus maackii*)는 northern Chinese softshell turtle이라고도 불리며, 자라과(Trionychidae)에 속하는 거북이다. 아시아에 자연 분포한다."
+     "text": "자라(Amur softshell turtle, *Pelodiscus maackii*)는 northern Chinese softshell turtle이라고도 흔히 부르며, 자라과에 속하는 거북의 한 종이다. 원산지는 동아시아 끝 지역이다."
     }
    ]
   },
   {
-   "h": "분포",
-   "en": "Geographic range",
+   "h": "분류",
+   "en": "Systematics",
    "level": 2,
    "paras": [
     {
      "ref": "1.0",
-     "text": "러시아 극동, 중국 북동부, 한국, 일본에 분포한다. 일본의 개체군은 옛날에 사람이 들여온 결과일 가능성이 있다."
+     "text": "이 종은 1857년 요한 프리드리히 폰 브란트(Johann Friedrich von Brandt)가 나일자라속(*Trionyx*)에 넣어 처음 기재했다. 종소명 *maackii*는 아무르강을 탐사하고 이 종의 완모식표본을 채집한 박물학자 리하르트 마크(Richard Maack)를 기린 것이다. 1907년 레온하르트 스테이네거(Leonhard Stejneger)가 한정한 기준 산지는 '아무르강 남부와 우수리강'이다."
+    },
+    {
+     "ref": "1.1",
+     "text": "이 종은 1907년 스테이네거에 의해 얼룩자라속(*Amyda*)으로 옮겨졌으나, 이후 중국자라(*Pelodiscus sinensis*)의 동물이명으로 처리되다가 1987년 바체슬라프 미하일로비치 치크바제(Vyacheslav Mikhailovich Chkhikvadze)가 다시 살려 냈다. 그 뒤 1994년 패트릭 데이비드(Patrick David)가 자라속(*Pelodiscus*)으로 옮겼다."
+    },
+    {
+     "ref": "1.2",
+     "text": "이 종의 한 개체에서 미토콘드리아 유전체 전체를 해독한 2022년의 분자계통 연구는 *Pelodiscus maackii*와 *Pelodiscus sinensis*가 유전적으로 매우 가깝다는 것을 밝혔다."
     }
    ]
   },
@@ -46,29 +63,33 @@
    "paras": [
     {
      "ref": "2.0",
-     "text": "물에 사는 종으로, 등딱지의 직선 길이가 32.5 cm에 이를 수 있다."
+     "text": "자라는 형태가 중국자라(*Pelodiscus sinensis*)와 매우 비슷하지만, 최대 등딱지 길이가 더 크고(*P. maackii*는 35 cm 이상, *P. sinensis*는 23 cm) 무늬와 색에 여러 차이가 있어 구별할 수 있다."
     }
    ]
   },
   {
-   "h": "번식",
-   "en": "Breeding",
+   "h": "생태",
+   "en": "Ecology",
    "level": 2,
    "paras": [
     {
      "ref": "3.0",
-     "text": "특히 중국에서는 가까운 종인 중국자라(Chinese softshell turtle, *Pelodiscus sinensis*)를 2,400년 넘게 길러 왔으며, 수요에 따라 생산량이 해마다 340,000에 이르게 되었다."
+     "text": "자라의 생태는 2026년 이전에는 거의 연구되지 않았는데, 그해 허우샤오천(Hou Xiaochen)이 이 주제만을 다룬 첫 대규모 연구를 발표했다. 이 연구에 따르면 이 종의 먹이는 크기에 따라 크게 달라지며, 거북이 커질수록 물고기의 비율이 급격히 늘어난다. 어린 개체는 처음에 주로 무척추동물, 특히 민물 고둥으로 이루어진 다양한 먹이를 먹다가, 아성체와 성체 단계에서는 물고기를 주 먹이로 삼는다."
     }
    ]
   },
   {
-   "h": "어원",
-   "en": "Etymology",
+   "h": "분포와 서식지",
+   "en": "Distribution and habitat",
    "level": 2,
    "paras": [
     {
      "ref": "4.0",
-     "text": "종소명 *maackii*는 러시아 박물학자 리하르트 마크(Richard Maack)를 기린다."
+     "text": "자라는 동아시아 끝 지역이 원산지로, 러시아 극동, 중국 동북부, 북한, 한국, 일본에서 볼 수 있으며, 일본의 것은 사람이 도입한 결과일 수 있다. 미국에도 도입되어 하와이의 오아후(Oahu)섬에서 볼 수 있다."
+    },
+    {
+     "ref": "4.1",
+     "text": "물길이나 늪 같은 민물 서식지에 산다."
     }
    ]
   }
@@ -76,9 +97,14 @@
  "skipped": [],
  "notes": [
   {
-   "ref": "3.0",
+   "ref": "2.0",
    "type": "확인 필요",
-   "text": "생산량 '340,000'은 원문에 단위가 없고 다른 출처와 대조하지 못했다."
+   "text": "중국자라의 최대 등딱지 길이 23 cm라는 원문 수치는 대조하지 못했다."
+  },
+  {
+   "ref": "1.2",
+   "type": "번역 메모",
+   "text": "원문의 Pelodiscus mackii는 maackii의 오기여서 고쳐 썼다."
   }
  ]
 }

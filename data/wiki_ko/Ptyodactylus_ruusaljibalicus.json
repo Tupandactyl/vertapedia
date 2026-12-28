@@ -2,12 +2,21 @@
  "sci": "Ptyodactylus ruusaljibalicus",
  "title": "Ruus al Jibal fan-footed gecko",
  "url": "https://en.wikipedia.org/wiki/Ruus_al_Jibal_fan-footed_gecko",
- "revision": 1348441719,
+ "revision": 1392320837,
  "translator": "Claude",
- "date": "2026-11-24",
+ "date": "2026-12-29",
  "names": {
   "Ptyodactylus ruusaljibalicus": [
    "무산담부채발부치"
+  ],
+  "Phyllodactylidae": [
+   "잎가락부치과"
+  ],
+  "Ptyodactylus": [
+   "부채발부치속"
+  ],
+  "Squamata": [
+   "유린목"
   ]
  },
  "sections": [
@@ -18,7 +27,51 @@
    "paras": [
     {
      "ref": "0.0",
-     "text": "무산담부채발부치(Ruus al Jibal fan-footed gecko, *Ptyodactylus ruusaljibalicus*)는 도마뱀부치의 일종이다. 오만과 아랍에미리트가 나눠 가진 무산담(Musandam) 반도에 있는 하자르(Hajar) 산맥의 최북단 루우스알지발(Ru'us al-Jibal) 산지의 고유종이다."
+     "text": "무산담부채발부치(Ruus al Jibal fan-footed gecko, *Ptyodactylus ruusaljibalicus*)는 잎가락부치과 부채발부치속(*Ptyodactylus*)에 속하는 도마뱀의 한 종이다. 아라비아반도 남동쪽 모퉁이의 고유종이다."
+    }
+   ]
+  },
+  {
+   "h": "분류",
+   "en": "Taxonomy",
+   "level": 2,
+   "paras": [
+    {
+     "ref": "1.0",
+     "text": "무산담부채발부치는 2017년 Marc Simó-Riudalbas, Margarita Metallinou, Philip de Pous, Johannes Els, Sithum Jayasinghe, Erika Péntek-Zakar, Thomas Wilms, Saleh Al-Saadi, Salvador Carranza가 처음 정식 기재했으며, 기준 산지는 오만의 무산담(북위 26.04214도, 동경 56.36966도)이다. 이 종의 자매 분류군은 *P. orlovi*이며, 분포역도 이 종과 가장 가깝다. 부채발부치속은 유린목(Squamata, 도마뱀과 뱀)의 도마뱀부치 아목(Gekkota)에 속한 잎가락부치과로 분류된다."
+    }
+   ]
+  },
+  {
+   "h": "어원",
+   "en": "Etymology",
+   "level": 2,
+   "paras": [
+    {
+     "ref": "2.0",
+     "text": "무산담부채발부치는 *Ptyodactylus* 속에 속하는데, 이 이름은 '뱉다' 또는 '뱉어 내다'를 뜻하는 그리스어 동사 ptyo-와 '손가락' 또는 '발가락'을 뜻하는 그리스어 낱말 dactylos를 합친 것으로, 아마도 이 도마뱀부치의 벌어진 발가락을 가리키는 듯하다. 종소명 *ruusaljibalicus*는 '산의 머리들'을 뜻하는 루스 알 지발(Ruus Al Jibal)을 가리키며, 이 종은 그 지역의 고유종으로 보인다."
+    }
+   ]
+  },
+  {
+   "h": "형태",
+   "en": "Description",
+   "level": 2,
+   "paras": [
+    {
+     "ref": "3.0",
+     "text": "무산담부채발부치는 부채발부치속에서 큰 편에 속하며, 기록된 최대 주둥이-총배설강 길이는 수컷 90.01 mm이고, 알려진 유일한 암컷은 85.94 mm였다. 머리는 가늘고 주둥이가 길다. 아랫입술비늘은 12~13개, 윗입술비늘은 12~14개이다. 등에는 크고 둥글며 약간 용골이 있는 확대된 돌기비늘이 불규칙한 세로줄 9~11개를 이룬다. 발 윗면에는 확대된 돌기비늘이 없고, 꼬리 밑동 양쪽에는 뚜렷한 총배설강 돌기가 두 개 있다. 몸 윗면은 고르게 옅은 회색이며, 일부 개체는 꼬리까지 이어지는 짙은 갈색 가로띠가 있다. 몸 아랫면은 흰색이다."
+    }
+   ]
+  },
+  {
+   "h": "분포와 서식지",
+   "en": "Distribution and habitat",
+   "level": 2,
+   "paras": [
+    {
+     "ref": "4.0",
+     "text": "무산담부채발부치는 아라비아 남동부의 오만과 아랍에미리트에 걸친 무산담(Musandam)반도(루스 알 지발이라고도 한다)의 고유종이다. 절벽, 동굴, 바위와 큰 돌이 있는 바위 산악 지대에서 볼 수 있다."
     }
    ]
   }
@@ -26,9 +79,9 @@
  "skipped": [],
  "notes": [
   {
-   "ref": "0.0",
-   "type": "번역 메모",
-   "text": "무산담, 하자르, 루우스알지발의 한글 표기는 임시이다."
+   "ref": "2.0",
+   "type": "확인 필요",
+   "text": "원문은 속명 Ptyodactylus의 앞부분을 '뱉다'라는 뜻의 동사로 설명하지만, 이 속의 영어 이름(fan-footed gecko, 부채발)과 맞지 않는다. 어원은 대조하지 못했다."
   }
  ]
 }

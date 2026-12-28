@@ -187,7 +187,7 @@ def queue():
 
 
 def grown():
-    """번역본과 같은 위키 문서인데, 지금 원문 문단이 번역본보다 2개 이상 많고 번역본이 원문 문단의 70%에 못 미치는 종"""
+    """번역본과 같은 위키 문서이고 그 뒤 원문 판이 바뀌었는데, 지금 원문 문단이 번역본보다 2개 이상 많고 번역본이 원문 문단의 70%에 못 미치는 종"""
     out = []
     for t in load(DATA / "names.json", []):
         if t.get("rank") != "species":
@@ -196,7 +196,8 @@ def grown():
         if not tr:
             continue
         w = wiki_of(t["sci"])
-        if not w.get("sections") or tr.get("title") != w.get("title"):
+        # 지금 원문 판을 이미 번역했으면 넘어간다(번역하며 문단을 일부러 합치거나 뺀 문서가 다시 잡히지 않게)
+        if not w.get("sections") or tr.get("title") != w.get("title") or tr.get("revision") == w.get("revision"):
             continue
         n_src = sum(len(s["paras"]) for s in w["sections"])
         n_tr = sum(len(s.get("paras", [])) for s in tr.get("sections", []))

@@ -2,9 +2,9 @@
  "sci": "Elgaria panamintina",
  "title": "Panamint alligator lizard",
  "url": "https://en.wikipedia.org/wiki/Panamint_alligator_lizard",
- "revision": 1314598799,
+ "revision": 1390201933,
  "translator": "Claude",
- "date": "2026-12-05",
+ "date": "2026-12-29",
  "names": {
   "Anguidae": [
    "굼벵이도마뱀과"
@@ -18,7 +18,7 @@
    "paras": [
     {
      "ref": "0.0",
-     "text": "*Elgaria panamintina*(Panamint alligator lizard)는 굼벵이도마뱀과(Anguidae)에 속하는 도마뱀 종이다."
+     "text": "*Elgaria panamintina*(Panamint alligator lizard)는 굼벵이도마뱀과(Anguidae)의 도마뱀 종이다."
     }
    ]
   },
@@ -29,7 +29,7 @@
    "paras": [
     {
      "ref": "1.0",
-     "text": "*Elgaria panamintina*는 캘리포니아 고유종이며 인요 카운티와 모노 카운티의 사막 산맥, 해발 762-2,290 m에서 발견된다. 여기에는 데스밸리 국립공원의 파나민트산맥(Panamint Range), 인요산맥(Inyo Mountains), 화이트산맥(White Mountains), 코소산맥(Coso Mountains)이 포함된다."
+     "text": "*Elgaria panamintina*는 캘리포니아 고유종으로, 인요(Inyo) 카운티와 모노(Mono) 카운티의 사막 산맥에서 해발 762~2,290 m에 산다. 데스밸리 국립공원의 패너민트(Panamint) 산맥, 인요 산맥, 화이트(White) 산맥, 코소(Coso) 산맥 등이 여기에 포함된다."
     }
    ]
   },
@@ -40,31 +40,37 @@
    "paras": [
     {
      "ref": "2.0",
-     "text": "머리몸길이는 92-152 mm이다. 이 종의 꼬리 길이는 보통 몸보다 길다."
+     "text": "주둥이에서 총배설강까지의 길이는 92~152 mm다. 이 종의 꼬리는 대개 몸통보다 길다."
     },
     {
      "ref": "2.1",
-     "text": "이 종은 매우 공격적이어서 위협을 받으면 문다고도 알려져 있다."
+     "text": "이 종은 꽤 공격적인 것으로도 알려져 있으며 위협을 받으면 문다. 체색은 옅은 노란색, 베이지색, 갈색, 흰색에 이른다. 몸에는 옅은 갈색과 짙은 갈색 띠가 번갈아 몸을 두르고 있고, 옆구리의 각 띠 뒤에는 흰 무늬가 있다. 몸 아랫면은 크림색이며 회색 잔점이 있다. 수컷은 암컷에 비해 머리가 더 넓고 삼각형에 가까운 경향이 있다."
+    }
+   ]
+  },
+  {
+   "h": "서식지",
+   "en": "Habitat",
+   "level": 2,
+   "paras": [
+    {
+     "ref": "3.0",
+     "text": "*Elgaria panamintina*는 협곡 바닥처럼 사막 산지 환경의 개울과 샘 근처에 산다. 물에서 떨어진 곳의 빽빽한 식생과 축축한 흙에서도 발견된다."
+    }
+   ]
+  },
+  {
+   "h": "보전",
+   "en": "Conservation",
+   "level": 2,
+   "paras": [
+    {
+     "ref": "4.0",
+     "text": "*Elgaria panamintina*는 캘리포니아에서 특별 관심종(Species of Special Concern)으로 지정되어 있다. 광업, 가축 방목, 비포장도로 주행 차량 같은 서식지의 변화가 이 종의 위협 요인이다."
     }
    ]
   }
  ],
  "skipped": [],
- "notes": [
-  {
-   "ref": "0.0",
-   "type": "번역 메모",
-   "text": "사이트 국명(ko)이 없어 학명을 쓰고 영어 이름을 괄호로 두었다. 'alligator lizard'는 glossary의 앨리게이터와 도마뱀을 이은 임시 번역어이다."
-  },
-  {
-   "ref": "1.0",
-   "type": "번역 메모",
-   "text": "피트 병기를 빼고 미터법만 남겼다."
-  },
-  {
-   "ref": "2.0",
-   "type": "번역 메모",
-   "text": "인치 병기를 빼고 미터법만 남겼다."
-  }
- ]
+ "notes": []
 }

@@ -2,10 +2,13 @@
  "sci": "Lepidodactylus tepukapili",
  "title": "Lepidodactylus tepukapili",
  "url": "https://en.wikipedia.org/wiki/Lepidodactylus_tepukapili",
- "revision": 1377715637,
+ "revision": 1383340284,
  "translator": "Claude",
- "date": "2026-11-25",
+ "date": "2026-12-29",
  "names": {
+  "Gekkonidae": [
+   "도마뱀부치과"
+  ],
   "Lepidodactylus": [
    "애도부치속"
   ]
@@ -18,15 +21,62 @@
    "paras": [
     {
      "ref": "0.0",
-     "text": "*Lepidodactylus tepukapili*는 투발루숲도마뱀부치(Tuvalu forest gecko)로 알려진 도마뱀부치의 한 종이며, 투발루어로는 moko 또는 pili라고 한다. 투발루에서만 사는 것으로 기록된 유일한 척추동물이다. 푸아게아(Fuagea, Fuakea라고도 함)와 테푸카(Tepuka)에서 확인되었다."
-    },
+     "text": "*Lepidodactylus tepukapili*(Tuvalu forest gecko 또는 Funafuti scaly-toed gecko)는 도마뱀부치과(Gekkonidae), 즉 도마뱀부치에 속하는 도마뱀 종이다. 투발루 고유종이다."
+    }
+   ]
+  },
+  {
+   "h": "분류",
+   "en": "Taxonomy",
+   "level": 2,
+   "paras": [
     {
-     "ref": "0.1",
-     "text": "*Lepidodactylus tepukapili*라는 이름은 '작은 도마뱀'을 뜻하는 투발루어 낱말과, 표본이 처음 발견된 테푸카섬에서 따왔다."
-    },
+     "ref": "1.0",
+     "text": "*Lepidodactylus tepukapili*는 2003년 조지 로버트 저그(George Robert Zug), 딕 와틀링(Dick Watling), 타타우아 알레파이오(Tataua Alefaio), 세메세 알레파이오(Semese Alefaio), 클라우디아 루데셔(Claudia Ludescher)가 처음 정식 기재했으며, 모식산지는 폴리네시아 투발루의 푸나푸티 환초(8°34′S, 179°04′E)다. 이 종은 애도부치속(*Lepidodactylus*)에 속하며, 이 속은 도마뱀부치과 안의 Gekkoninae 아과로 분류된다."
+    }
+   ]
+  },
+  {
+   "h": "어원",
+   "en": "Etymology",
+   "level": 2,
+   "paras": [
     {
-     "ref": "0.2",
-     "text": "2021년 IUCN은 투발루숲도마뱀부치의 평가를 발표하며, 인위적 기후변화에 따른 해수면 상승의 위협이 계속되고 있어 이 종을 위급(CR)으로 분류했다. 이 종이 사는 낮은 두 작은 섬은 평균 해발 2 m에 불과하다. IUCN 적색목록."
+     "ref": "2.0",
+     "text": "*Lepidodactylus tepukapili*의 종소명은 '작은 도마뱀'을 뜻하는 투발루어 낱말과, 표본이 처음 발견된 테푸카(Tepuka)섬에서 온 것이다. 투발루어로 이 도마뱀부치는 moko 또는 pili라고 한다."
+    }
+   ]
+  },
+  {
+   "h": "형태",
+   "en": "Description",
+   "level": 2,
+   "paras": [
+    {
+     "ref": "3.0",
+     "text": "*Lepidodactylus tepukapili*는 등이 짙은 초콜릿색이고 옆구리의 옅은 얼룩이나 반점이 이를 끊어 놓으며, 아랫면은 밝은 노란색이다. 눈과 입술 주위의 비늘은 옅은 색이다. 완모식표본의 주둥이-총배설강 길이는 50.3 mm였다."
+    }
+   ]
+  },
+  {
+   "h": "분포",
+   "en": "Distribution",
+   "level": 2,
+   "paras": [
+    {
+     "ref": "4.0",
+     "text": "*Lepidodactylus tepukapili*는 기록된 투발루 고유 척추동물로는 유일하다. 푸아게아(Fuagea, Fuakea라고도 함)와 테푸카에서 발견되었다."
+    }
+   ]
+  },
+  {
+   "h": "보전 상태",
+   "en": "Conservation status",
+   "level": 2,
+   "paras": [
+    {
+     "ref": "5.0",
+     "text": "*Lepidodactylus tepukapili*는 인위적 기후변화에 따른 해수면 상승의 지속적인 위협 때문에 국제자연보전연맹(IUCN)이 위급(CR)으로 평가했다. 이 종이 사는 낮고 작은 두 섬은 평균 해발고도가 2 m에 불과하다."
     }
    ]
   }
@@ -34,9 +84,9 @@
  "skipped": [],
  "notes": [
   {
-   "ref": "0.0",
+   "ref": "5.0",
    "type": "번역 메모",
-   "text": "'Tuvalu forest gecko'는 사이트에 국명이 없어 임시로 '투발루숲도마뱀부치'라 옮겼다."
+   "text": "문단 끝의 'IUCN Red List.' 인용 잔여 문구는 뺐다."
   }
  ]
 }
