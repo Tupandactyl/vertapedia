@@ -810,6 +810,17 @@ def main():
         t["synonyms"] = syn + [x for x in olds if x not in syn and x != t["sci"]] or None
         if notes:
             t["avilist_change"] = f"AviList v{m[1]}: " + " · ".join(notes)
+    # 1속 1종: 속 이름이 '종 이름+속'(또는 종 이름)인데 근거가 비어 있으면 사이트 자료에만 문구를 채운다(시트 원문은 그대로).
+    # 시트에 적으려면 scripts/sync_monotypic_rationale.py 를 돌린다.
+    one_sp = defaultdict(list)
+    for t in sheet:
+        if t["rank"] == "species":
+            one_sp[t["group"], t["sci"].split()[0]].append(t)
+    for t in sheet:
+        L = one_sp.get((t["group"], t["sci"])) if t["rank"] == "genus" else None
+        if L and len(L) == 1 and L[0].get("name") and t.get("name") and not t.get("rationale") \
+                and re.sub(r"\s", "", t["name"]) in (re.sub(r"\s", "", L[0]["name"]) + "속", re.sub(r"\s", "", L[0]["name"])):
+            t["rationale"] = "1종만을 포함하므로 종명을 그대로 사용함"
     (DATA / "names.json").write_text(json.dumps(sheet, ensure_ascii=False, indent=1), encoding="utf-8")
     (DATA / "review.json").write_text(json.dumps(review, ensure_ascii=False, indent=1), encoding="utf-8")
     (DATA / "conflicts.json").write_text(json.dumps(conflicts, ensure_ascii=False, indent=1), encoding="utf-8")
