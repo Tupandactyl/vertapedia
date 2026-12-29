@@ -68,6 +68,9 @@ def main():
         i_rng = avilist_index(h, ("RANGE",))["RANGE"]
         rng = {r[ix["Scientific_name"]]: str(r[i_rng]).strip() for r in rows[1:]
                if r[ix["Taxon_rank"]] == "species" and r[i_rng]}
+        # 원본 표에 다른 종의 분포가 잘못 든 종은 바로잡은 설명으로
+        fixes = json.loads((DATA / "bird_range_fix.json").read_text(encoding="utf-8"))
+        rng.update({k: v for k, v in fixes.items() if not k.startswith("_")})
         (DATA / "bird_range.json").write_text(json.dumps(rng, ensure_ascii=False, indent=0, sort_keys=True), encoding="utf-8")
     except ValueError:
         pass
