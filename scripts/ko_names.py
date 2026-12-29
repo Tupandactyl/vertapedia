@@ -222,6 +222,10 @@ LIST_SEP = re.compile(r"^(?:\s*[,·]\s*|\s+및\s+|\s*(?:와|과|나|이나|또�
 GROUP_WORDS = ("새", "조류", "맹금", "명금", "물새", "섭금", "거북", "뱀", "도마뱀", "도마뱀부치", "앵무", "앵무새", "파충류", "동물", "종")
 FAMILY_AFTER = re.compile(r"과(?:\s*\(\s*\*?[A-Z][a-z]+idae\b|\s+(?:" + "|".join(sorted(GROUP_WORDS, key=len, reverse=True))
                           + r")(?:류|들)?(?:" + "|".join(JOSA) + r")?(?![가-힣]))")
+# 여러 종 이름의 끝말이기도 한 이름('갈매기'·'어치'·'솔새')이 병기 없이 무리를 가리키는 꼴: '다른 어치가', '북아메리카의 중형 갈매기로', '솔새의 한 종', "'까마귀'를 뜻하는"
+GENERIC_ENDS = 3  # 이 수 이상의 종 이름이 그 말로 끝나면 일반명사로도 쓰인다고 본다
+GENERIC_BEFORE = re.compile(r"(?:(?<![가-힣])(?:다른|이|한|모든|여러|많은|대부분의|죽은|어린|고유종인|대형|중형|중소형|소형|큰|작은)|[가-힣](?:한|산|의 (?:대형|중형|소형|큰|작은))) $|['\"‘“]$")
+GENERIC_AFTER = re.compile(r"의 (?:한 종|일종|하나)|이다(?![가-힣])|(?:이며|이고),? |(?:로|으로), |\s*종(?:과|의|은|들|이|을|에|보다)?(?![가-힣])|\s*무리")
 LINK_JOSA = r"(?:은|는|이|가|을|를|의|에|와|과|도|로|만|으로|에서|에게|보다|처럼|까지|부터|이다|이며|이고|였다|라고)?(?![가-힣])"
 
 
@@ -330,6 +334,12 @@ class DocLinks:
             if t.get("name"):
                 self.ko_sp.setdefault(t["name"], t["sci"])
         self.fam_ko = {t["name"]: t["sci"] for t in families if (t.get("name") or "").endswith("과")}
+        ends = {}
+        for n in self.ko_sp:
+            for i in range(1, len(n) - 1):
+                if n[i:] in self.ko_sp:
+                    ends[n[i:]] = ends.get(n[i:], 0) + 1
+        self.generic = {n for n, c in ends.items() if c >= GENERIC_ENDS}
         self.stats = {}
 
     def _count(self, k, n=1):
@@ -417,6 +427,14 @@ class DocLinks:
             return None
         return name
 
+    def _generic_use(self, text, a, b, name):
+        """병기 없는 자리의 이름이 그 종이 아니라 무리(또는 동사 '보아')를 가리키는가"""
+        if SCI_TOKEN.match(text[b:].lstrip()):  # '도마뱀부치 *Gekko japonicus*'
+            return False
+        if name == "보아":  # 병기가 없으면 보아류 전체이거나 동사다('친척으로 보아 …')
+            return True
+        return bool(GENERIC_BEFORE.search(text[:a]) or GENERIC_AFTER.match(text, b))
+
     def link(self, texts, spans, names, subject):
         """국명·학명 자리 가운데 대상마다 한 자리만 링크한다.
         국명 바로 뒤에 그 종을 가리키는 병기 괄호('물총새(common kingfisher, *Alcedo atthis*)')가 붙은 자리를 먼저, 없으면 처음 자리.
@@ -457,6 +475,9 @@ class DocLinks:
                             self._count("gloss_other")
                             continue
                         pri = 0 if g == "self" else 1
+                    if pri and name in self.generic and self._generic_use(text, a, b, name):
+                        self._count("generic_use")
+                        continue
                     offer(("s", sci), pri, i, a, b, [name, name, "s", sci, 0])
                 elif rk == "f":
                     offer(("f", sci), 0 if re.match(r"\(\s*\*?[A-Z][a-z]+idae", text[b:]) else 1, i, a, b, [name, name, "f", sci, 0])
