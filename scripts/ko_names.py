@@ -206,3 +206,283 @@ def fix_coined(text, name_of):
         head = "" if pre and pre in cur else (pre + " " if pre else "")
         return head + cur + paren + (fit(josa, cur) if josa else "")
     return COINED.sub(sub, text)
+
+
+# ── 본문 속 학명: 문서 맥락으로 풀고, 처음 뒤로는 국명으로 읽게 한다 ──
+# *Genus epithet*, *G. epithet*, 삼명법 *G. e. sub*·*Genus e sub*, 속명만 *Genus*
+SCI_TOKEN = re.compile(r"\*([A-Z][a-z]+|[A-Z]\.)(?: ([a-z][a-z-]*)\.?(?: ([a-z][a-z-]+))?)?\*")
+# 학명이 명명·분류 이야기 속에 있는 자리(그대로 둔다). 강한 낱말(과 삼명법·속 이동·「/」「–」로 이은 학명)은 같은 문장 전체에서, 약한 낱말은 앞뒤 몇 글자에서 찾는다
+NOMEN_STRONG = re.compile(r"\*[A-Z][a-z]*\.? [a-z]+\.? [a-z-]+\*|\*[A-Z][a-z]+\*속(?:에|으로|의|에서|로)|\*\s*[/–—×-]\s*\*|기재|의 아종|아종으로|분류군|명명|이명|학명|종소명|속명|동의어|모식|기준 ?표본|인쇄|바로잡|오기|철자|syn\.|sensu|nomen|described|originally")
+NOMEN_CTX = re.compile(r"당시|옛|예전|이전에|이전의|현재|지금의|지금은|옮기|옮겨|옮긴|이동하|이동되|이동시|"
+                       r"분리|통합|합쳐|합치|묶|아종|분류|지위|포함|분기군|계통|부르|부른|불리|불렸|불린|불러|라고|라는|이름|여겨|여기|간주|취급|다루|인정|대체|복합체|"
+                       r"별개의 종|독립된 종|complex")
+AUTHOR_AFTER = re.compile(r"\)?,? ?\(?(?:[A-Z][^\s()*,]*|[가-힣]+)(?: (?:&|and|et|및|와|과) ?(?:[A-Z][^\s()*,]*|[가-힣]+))?(?: (?:et al\.|등))?,? (?:1[6-9]\d\d|20[0-3]\d)(?![\d년])")
+LIST_SEP = re.compile(r"^(?:\s*[,·]\s*|\s+및\s+|\s*(?:와|과|나|이나|또는|그리고)\s+|,\s*(?:그리고|또는)\s+)$")
+# 'X과' 뒤에 오면 X 는 종이 아니라 과 이름의 일부다('까마귀과 새', '자라과 거북')
+GROUP_WORDS = ("새", "조류", "맹금", "명금", "물새", "섭금", "거북", "뱀", "도마뱀", "도마뱀부치", "앵무", "앵무새", "파충류", "동물", "종")
+FAMILY_AFTER = re.compile(r"과(?:\s*\(\s*\*?[A-Z][a-z]+idae\b|\s+(?:" + "|".join(sorted(GROUP_WORDS, key=len, reverse=True))
+                          + r")(?:류|들)?(?:" + "|".join(JOSA) + r")?(?![가-힣]))")
+LINK_JOSA = r"(?:은|는|이|가|을|를|의|에|와|과|도|로|만|으로|에서|에게|보다|처럼|까지|부터|이다|이며|이고|였다|라고)?(?![가-힣])"
+
+
+def _close(text, i):
+    """text[i] 의 '(' 에 맞는 ')' 자리. 없으면 -1"""
+    depth = 0
+    for j in range(i, len(text)):
+        if text[j] == "(":
+            depth += 1
+        elif text[j] == ")":
+            depth -= 1
+            if depth == 0:
+                return j
+    return -1
+
+
+def _depth(text, i):
+    """text[:i] 에서 열려 있는 괄호 수"""
+    return max(0, text.count("(", 0, i) - text.count(")", 0, i))
+
+
+SENT_END = re.compile(r"(?<=[가-힣)\]\"'”’\d])\.\s|\n")  # 문장 끝('*P. m.*' 같은 축약 점은 아니다)
+
+
+def _sentence(text, a, b, before=30, after=25):
+    """a..b 를 둘러싼 같은 문장의 앞부분과 뒷부분(앞 before 자, 뒤 after 자까지)"""
+    pre = text[max(0, a - before):a]
+    ends = list(SENT_END.finditer(pre))
+    if ends:
+        pre = pre[ends[-1].end():]
+    post = text[b:b + after]
+    end = SENT_END.search(post)
+    return pre, post[:end.start()] if end else post
+
+
+class SciContext:
+    """한 문서 안에서 학명을 차례로 읽으며 축약형(*P. montanus*)을 앞서 나온 속으로 푼다.
+    축약형은 앞서 나온(문서 주제 종의 속은 처음부터 안다고 본다) 같은 첫 글자 속 가운데 '속 종소명'이 사이트에 있는 것만 후보로 삼는다.
+    후보가 하나이면 그 종, 여럿이면 주제 종의 속이 가장 최근 속이기도 할 때만 그 속, 아니면 풀지 않는다."""
+
+    def __init__(self, species_set, subject):
+        self.species = species_set
+        self.subject_genus = subject.split()[0]
+        self.genera = [self.subject_genus]  # 오래된 것부터
+
+    def see(self, genus):
+        if genus in self.genera:
+            self.genera.remove(genus)
+        self.genera.append(genus)
+
+    def resolve(self, m):
+        """SCI_TOKEN 일치 하나 → (학명 또는 None, 삼명법인가). 속 맥락도 갱신한다."""
+        g, e, s3 = m.group(1), m.group(2), m.group(3)
+        if not g.endswith("."):
+            self.see(g)
+            if not e:
+                return None, False
+            if s3:
+                return None, True
+            full = f"{g} {e}"
+            return (full if full in self.species else None), False
+        if not e:
+            return None, False
+        if s3:
+            return None, True
+        recent = [x for x in reversed(self.genera) if x[0] == g[0]]
+        ok = [x for x in recent if f"{x} {e}" in self.species]
+        if len(ok) == 1:
+            return f"{ok[0]} {e}", False
+        if len(ok) > 1 and recent[0] == self.subject_genus:
+            return f"{self.subject_genus} {e}", False
+        return None, False
+
+
+def _gloss(content, t, sp):
+    """국명 뒤 괄호(또는 대괄호) 안 병기가 이 종(t)을 가리키면 'self', 분명히 다른 종 학명이면 'other', 알 수 없으면 None"""
+    genus, _, epithet = t["sci"].partition(" ")
+    verdict = None
+    for m in SCI_TOKEN.finditer(content):
+        g, e = m.group(1), m.group(2)
+        if not e or m.group(3):
+            continue
+        if g.endswith("."):
+            if g[0] == genus[0] and e == epithet:
+                return "self"
+            verdict = verdict or "other"
+        elif f"{g} {e}" == t["sci"]:
+            return "self"
+        elif f"{g} {e}" in sp:
+            verdict = verdict or "other"
+    en = (t.get("en") or "").casefold().replace("grey", "gray")
+    if en and en in content.casefold().replace("grey", "gray"):
+        return "self"
+    return verdict
+
+
+class DocLinks:
+    """한 번역 문서의 학명 → 국명 바꾸기(처음 나온 자리만 학명으로)와 본문 링크 고르기.
+    stats 에 바꾼 자리·링크 수를 모은다."""
+
+    def __init__(self, species, families=()):
+        self.by_sci = {t["sci"]: t for t in species}
+        self.sp = set(self.by_sci)
+        self.ko_sp = {}
+        for t in species:
+            if t.get("name"):
+                self.ko_sp.setdefault(t["name"], t["sci"])
+        self.fam_ko = {t["name"]: t["sci"] for t in families if (t.get("name") or "").endswith("과")}
+        self.stats = {}
+
+    def _count(self, k, n=1):
+        self.stats[k] = self.stats.get(k, 0) + n
+
+    def rename(self, texts, subject):
+        """texts: 문단 글 목록(문서 차례). 종마다 학명이 처음 나온 자리는 두고, 그 뒤 학명은 사이트 국명으로 바꾼다.
+        → (새 문단 목록, 문단마다 남은 학명 자리 [(시작, 끝, 학명)], 이 문서에서 학명으로 푼 종 집합)"""
+        ctx = SciContext(self.sp, subject)
+        first = set()
+        out_texts, out_spans, found = [], [], set()
+        for text in texts:
+            occ = []
+            for m in SCI_TOKEN.finditer(text):
+                sci, tri = ctx.resolve(m)
+                occ.append([m.start(), m.end(), sci, tri])
+            # 목록으로 이어진 학명 무리: 셋 이상이면 모두 그대로, 둘이면 둘 다 바꿀 수 있을 때만 바꾼다
+            runs, run = [], []
+            for o in occ:
+                if run and LIST_SEP.match(text[run[-1][1]:o[0]]):
+                    run.append(o)
+                else:
+                    run = [o]
+                    runs.append(run)
+            decide = {}
+            for run in runs:
+                verdicts = []
+                for a, b, sci, tri in run:
+                    if not sci:
+                        verdicts.append(None)
+                        continue
+                    found.add(sci)
+                    if sci not in first:
+                        first.add(sci)
+                        verdicts.append(None)
+                        continue
+                    verdicts.append(self._eligible(text, a, b, sci))
+                if len(run) >= 3:
+                    if any(verdicts):
+                        self._count("keep_list", sum(1 for v in verdicts if v))
+                    continue
+                if len(run) == 2 and not all(verdicts):
+                    if any(verdicts):
+                        self._count("keep_list")
+                    continue
+                for o, v in zip(run, verdicts):
+                    if v:
+                        decide[o[0]] = v
+            new, spans, pos, shift = [], [], 0, 0
+            for a, b, sci, tri in occ:
+                if a in decide:
+                    name = decide[a]
+                    p = PARTICLE.match(text, b)
+                    rep = name + (fit(p[0], name) if p else "")
+                    end = p.end() if p else b
+                    new.append(text[pos:a])
+                    new.append(rep)
+                    shift += len(rep) - (end - a)
+                    pos = end
+                    self._count("renamed")
+                elif sci:
+                    spans.append((a + shift, b + shift, sci))
+            new.append(text[pos:])
+            out_texts.append("".join(new))
+            out_spans.append(spans)
+        return out_texts, out_spans, found
+
+    def _eligible(self, text, a, b, sci):
+        """처음 뒤로 나온 학명 자리를 국명으로 바꿔도 되면 그 국명, 아니면 None"""
+        name = (self.by_sci.get(sci) or {}).get("name")
+        if not name:
+            self._count("keep_noname")
+            return None
+        if _depth(text, a) > 0 or text[b:b + 1] == "(":
+            self._count("keep_paren")
+            return None
+        if text[:a].rstrip().endswith(name):
+            self._count("keep_paren")
+            return None
+        pre, post = _sentence(text, a, b, 30, 40)
+        wpre, wpost = _sentence(text, a, b, 400, 400)
+        whole = wpre + text[a:b] + wpost
+        if NOMEN_STRONG.search(whole) or NOMEN_CTX.search(pre) or NOMEN_CTX.search(post) or AUTHOR_AFTER.match(text, b):
+            self._count("keep_nomen")
+            return None
+        return name
+
+    def link(self, texts, spans, names, subject):
+        """국명·학명 자리 가운데 대상마다 한 자리만 링크한다.
+        국명 바로 뒤에 그 종을 가리키는 병기 괄호('물총새(common kingfisher, *Alcedo atthis*)')가 붙은 자리를 먼저, 없으면 처음 자리.
+        names: {국명: (계급, 학명)}. 'X과 새'·'X과(…idae)' 의 X 는 종이 아니라 과로 본다."""
+        words = sorted(names, key=len, reverse=True)
+        pat = re.compile(r"(?<![가-힣])(" + "|".join(map(re.escape, words)) + r")(?=" + LINK_JOSA + ")") if words else None
+        cands = {}  # 대상 → (우선순위, 문단, 시작, 끝, 조각)
+
+        def offer(key, pri, i, a, b, piece):
+            old = cands.get(key)
+            if not old or (pri, i, a) < old[:3]:
+                cands[key] = (pri, i, a, b, piece)
+
+        for i, text in enumerate(texts):
+            for m in pat.finditer(text) if pat else []:
+                name = m.group(1)
+                rk, sci = names[name]
+                a, b = m.start(), m.end()
+                if rk == "s":
+                    fam = FAMILY_AFTER.match(text, b)
+                    if fam:
+                        self._count("family_cue")
+                        f = self.fam_ko.get(name + "과")
+                        if f:
+                            offer(("f", f), 1, i, a, b + 1, [name + "과", name + "과", "f", f, 0])
+                        continue
+                    prev = re.search(r"([가-힣]+) $", text[:a])
+                    if prev and self.ko_sp.get(prev[1] + name, sci) != sci:
+                        self._count("prefixed_other")
+                        continue
+                    if sci == subject:
+                        continue
+                    pri = 1
+                    if text[b:b + 1] in ("(", "["):
+                        c = _close(text, b) if text[b] == "(" else text.find("]", b)
+                        g = _gloss(text[b + 1:c] if c > 0 else text[b + 1:], self.by_sci.get(sci) or dict(sci=sci), self.sp)
+                        if g == "other":
+                            self._count("gloss_other")
+                            continue
+                        pri = 0 if g == "self" else 1
+                    offer(("s", sci), pri, i, a, b, [name, name, "s", sci, 0])
+                elif rk == "f":
+                    offer(("f", sci), 0 if re.match(r"\(\s*\*?[A-Z][a-z]+idae", text[b:]) else 1, i, a, b, [name, name, "f", sci, 0])
+            for a, b, sci in spans[i]:
+                if sci == subject:
+                    continue
+                t = self.by_sci.get(sci) or {}
+                offer(("s", sci), 1, i, a, b, [t.get("name") or sci, text[a + 1:b - 1], "S", sci, 0])
+        per = [[] for _ in texts]
+        for pri, i, a, b, piece in cands.values():
+            per[i].append((a, b, piece))
+            self._count("link_" + piece[2])
+            if pri == 0:
+                self._count("link_glossed")
+        out = []
+        for text, chosen in zip(texts, per):
+            if not chosen:
+                out.append(text)
+                continue
+            parts, pos = [], 0
+            for a, b, piece in sorted(chosen):
+                if a > pos:
+                    parts.append(text[pos:a])
+                parts.append(piece)
+                pos = b
+            if pos < len(text):
+                parts.append(text[pos:])
+            out.append(parts)
+        return out

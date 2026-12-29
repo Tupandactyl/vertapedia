@@ -202,6 +202,7 @@ def subgenus_of(t):
     return t["subgenus"] if _has_sub(t) else NOSUB
 species = [t for t in names if t["rank"] == "species"]
 species_mentions = ko_names.SpeciesMentions(species)
+doc_links = ko_names.DocLinks(species, [t for t in names if t["rank"] == "family"])
 linker = Linker(names)
 
 
@@ -261,7 +262,7 @@ def wiki_of(t, m):
 
 def wiki_ko_of(t, wiki):
     """data/wiki_ko 의 한국어 번역 → 종 문서용. 공개 주석만 싣고 번호를 매긴다.
-    본문 속 국명은 원문 링크(ko_link)로 찾은 이름만, 문서에서 처음 나올 때 링크한다."""
+    본문 속 국명은 원문 링크(ko_link)로 찾은 이름과 본문 학명으로 찾은 종만 링크한다(ko_names.DocLinks)."""
     p = DATA / "wiki_ko" / (t["sci"].replace(" ", "_") + ".json")
     for o in t.get("old_sci") or []:
         if not p.exists():
@@ -285,32 +286,17 @@ def wiki_ko_of(t, wiki):
                     names.setdefault(x[0], ("s" if x[2] == "S" else x[2], x[3]))
     if t.get("name"):
         names[t["name"]] = ("s", t["sci"])
-    words = sorted(names, key=len, reverse=True)
-    # 이름 뒤에는 한글이 아니거나 조사만 오게 한다('매'가 '매우'에, '황새'가 '황새과'에 걸리지 않게)
-    josa = r"(?:은|는|이|가|을|를|의|에|와|과|도|로|만|으로|에서|에게|보다|처럼|까지|부터|이다|이며|이고|였다|라고)?(?![가-힣])"
-    pat = re.compile(r"(?<![가-힣])(" + "|".join(map(re.escape, words)) + r")(?=" + josa + ")") if words else None
-    seen = set()
-
-    def link(text):
-        out, pos = [], 0
-        for m in pat.finditer(text) if pat else []:
-            if m.group(1) in seen:
-                continue
-            seen.add(m.group(1))
-            if m.start() > pos:
-                out.append(text[pos:m.start()])
-            rk, sci = names[m.group(1)]
-            out.append([m.group(1), m.group(1), rk, sci, 0])
-            pos = m.end()
-        if not out:
-            return text
-        if pos < len(text):
-            out.append(text[pos:])
-        return out
-
     notes = [n for n in k.get("notes", []) if n.get("type") != "번역 메모"]
+    paras = [q for s in k["sections"] for q in s["paras"]]
+    texts = [species_mentions.apply(fix(q["text"]), t["sci"], k.get("title"), lead=q["ref"] == "0.0") for q in paras]
+    # 종마다 학명은 처음 나온 자리에만 두고 뒤로는 사이트 국명으로, 그다음 대상마다 한 자리만 링크(병기 괄호가 붙은 자리 먼저)
+    texts, spans, found = doc_links.rename(texts, t["sci"])
+    for sci in sorted(found):
+        if (_by_sci.get(sci) or {}).get("name"):
+            names.setdefault(_by_sci[sci]["name"], ("s", sci))
+    linked = iter(doc_links.link(texts, spans, names, t["sci"]))
     secs = [dict(h=s.get("h"), level=s.get("level") or 2,
-                 paras=[dict(p=link(species_mentions.apply(fix(q["text"]), t["sci"], k.get("title"), lead=q["ref"] == "0.0")), n=[i + 1 for i, n in enumerate(notes) if n["ref"] == q["ref"]]) for q in s["paras"]])
+                 paras=[dict(p=next(linked), n=[i + 1 for i, n in enumerate(notes) if n["ref"] == q["ref"]]) for q in s["paras"]])
             for s in k["sections"]]
     raw = json.dumps([k["sections"], k.get("notes")], ensure_ascii=False, sort_keys=True)
     ko_hash[t["sci"]] = [hashlib.sha1(raw.encode("utf-8")).hexdigest()[:10],
@@ -405,8 +391,11 @@ def rich_html(p, e, self_sci):
             out.append(re.sub(r"\*([^*]+)\*", r"<i>\1</i>", e(x)))
         else:
             txt, rk, sci = x[0], x[2], x[3]
-            if rk == "s" and sci != self_sci:
-                out.append(f'<a href="sp/{quote(sci.replace(" ", "_"))}.html">{e(txt)}</a>')
+            if rk in ("s", "S") and sci != self_sci:
+                shown = f"<i>{e(x[1])}</i>" if rk == "S" else e(txt)
+                out.append(f'<a href="sp/{quote(sci.replace(" ", "_"))}.html">{shown}</a>')
+            elif rk == "S":
+                out.append(f"<i>{e(x[1])}</i>")
             elif rk == "f":
                 out.append(f'<a href="fam/{quote(sci)}.html">{e(txt)}</a>')
             else:
@@ -933,6 +922,7 @@ home = dict(
 
 (DATA / "name_changes.json").write_text(json.dumps(name_changes, ensure_ascii=False, indent=0), encoding="utf-8")  # 검토 페이지에서 읽는다
 (DATA / "translation_stale.json").write_text(json.dumps(stale_docs, ensure_ascii=False, indent=0), encoding="utf-8")
+print("번역 본문 학명·링크", ", ".join(f"{k} {v}" for k, v in sorted(doc_links.stats.items())))
 print("번역 국명 자동 교체", len(name_changes), "· 본문에 이 종 국명이 없는 문서", len(stale_docs))
 
 # --- 분포 지도 ---
