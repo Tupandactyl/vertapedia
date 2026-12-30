@@ -343,6 +343,18 @@ def plain_paras(rec, n=2):
     return out
 
 
+def hero_text(rec, n=440):
+    """메인 대표 사진 옆 설명: 번역 앞부분을 꾸밈 없는 글로. 첫 이름 뒤 괄호(영명·학명)는 바로 위에 나오므로 뺀다"""
+    out = ""
+    for sec in (rec.get("wiki_ko") or {}).get("sections") or []:
+        out = " ".join([out] + plain_paras({"wiki_ko": {"sections": [sec]}}, 9)).strip()
+        if len(out) > n:
+            break
+    out = re.sub(r"\s+", " ", out)
+    out = re.sub(r"^([^(]{1,40}?)\s?\((?:[^()]|\([^()]*\))*\)", r"\1", out, count=1)
+    return out if len(out) <= n else out[:n].rstrip() + "…"
+
+
 def cut(txt, n):
     txt = re.sub(r"\s+", " ", txt or "").strip()
     if len(txt) <= n:
@@ -638,7 +650,7 @@ home_lite = {}  # 메인 화면에 쓸 종 요약
 def home_entry(rec):
     ph = rec.get("photos") or []
     return dict(sci=rec["sci"], g=rec["group"][0], name=rec.get("name"), en=rec.get("en"), status=rec["status"],
-                fam=(rec.get("family") or {}).get("sci"), ph=ph[0]["url"] if ph else None,
+                fam=(rec.get("family") or {}).get("sci"), ph=ph[0]["url"] if ph else None, tx=hero_text(rec) if ph and rec.get("wiki_ko") else "",
                 cr=ph[0].get("attribution") if ph else None, obs=(rec.get("inat") or {}).get("observations") or 0,
                 ko=(rec.get("wiki_ko") or {}).get("date") if rec.get("wiki_ko") else None,
                 kr="KR" in ((rec.get("dist") or {}).get("m") or []),
@@ -838,6 +850,11 @@ for f in fams_all:
 cands = sorted((e for e in HL if e["ph"] and e["name"] and e["ko"] and e["obs"] > 500), key=lambda e: e["sci"])
 import random as _rnd
 hero = [dict(home_card(e), cr=e["cr"]) for e in _rnd.Random(now_kst.strftime("%Y-%m-%d")).sample(cands, min(300, len(cands)))]  # 메인 첫 사진: 들어올 때마다 이 가운데 무작위
+# 첫 사진 옆 설명은 화면에 뜬 종 것만 따로 받는다(PC 만)
+shutil.rmtree(SITE / "data" / "hero", ignore_errors=True)
+(SITE / "data" / "hero").mkdir(parents=True)
+for e in hero:
+    (SITE / "data" / "hero" / (e["sci"].replace(" ", "_") + ".txt")).write_text(home_lite[e["sci"]]["tx"], encoding="utf-8")
 dated = newest_first([(v[1], k) for k, v in proposals.items() if v[1]], lambda x: x[0], lambda x: x[1])
 prop_list = [home_card(home_lite[k], d) for d, k in dated if home_lite.get(k, {}).get("ph")][:5]
 if len(prop_list) < 5:  # 날짜가 쌓이기 전에는 관찰이 많은 제안으로 채운다(날짜 없음)

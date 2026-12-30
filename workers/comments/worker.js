@@ -2,7 +2,7 @@
 // 익명 글은 닉네임과 IP 앞 두 자리로 표시한다. IP 원문은 저장하지 않고 솔트를 친 해시만 둔다(도배 막기·차단용).
 // 관리자는 구글 로그인(ID 토큰)으로 확인하고, 메일이 편집진 시트 편집자 목록(admins 표, 해시)에 있으면 관리자로 표시한다.
 //
-// 바인딩: DB(D1) · 변수: ORIGINS(쉼표), GOOGLE_CLIENT_ID · 비밀값: IP_SALT, TURNSTILE_SECRET, SYNC_TOKEN
+// 바인딩: DB(D1) · 변수: ORIGINS(쉼표), GOOGLE_CLIENT_ID · 비밀값: IP_SALT, TURNSTILE_SECRET, SYNC_TOKEN, BADWORDS(비속어 목록 JSON)
 const KINDS = ["opinion", "error", "info"];
 const STATUSES = ["open", "review", "done", "wontfix"];
 const LIMIT_GAP = 20;      // 같은 IP 연속 글 간격(초)
@@ -25,6 +25,36 @@ function ipPrefix(ip) {
 }
 const now = () => Math.floor(Date.now() / 1000);
 const clean = (s, n) => String(s == null ? "" : s).replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/g, "").trim().slice(0, n);
+
+// 비속어·비하 표현 거르기. 목록은 저장소에 두지 않고 비밀값 BADWORDS 로 넣는다(scripts/sync_badwords.py).
+// { pre: 앞에 붙는 말, start: 낱말 첫머리에서만, any: 어디서든 } — 모두 정규식 조각. 목록이 없거나 깨졌으면 거르지 않는다
+let BAD = null, BAD_SRC = null;
+function badRe(src) {
+  if (src === BAD_SRC) return BAD;
+  BAD_SRC = src; BAD = null;
+  try {
+    const d = JSON.parse(src);
+    BAD = new RegExp(`(?<![가-힣])(?:${d.pre.join("|")})*(?:${d.start.join("|")})|${d.any.join("|")}`, "i");
+  } catch (e) {}
+  return BAD;
+}
+function hasBad(text, src) {
+  const re = src && badRe(src);
+  if (!re) return false;
+  const t = String(text || "").normalize("NFC").replace(/[\uff01-\uff5e]/g, c => String.fromCharCode(c.charCodeAt(0) - 0xfee0)).replace(/[\u00ad\u034f\u115f\u1160\u200b-\u200f\u2060-\u2064\u3164\ufeff\uffa0]/g, "").toLowerCase();
+  if (re.test(t)) return true;
+  const words = t.split(/\s+/);
+  // 글자 사이에 숫자·기호를 끼운 것: 첫 글자 바로 뒤에 기호가 오는 낱말만 붙여 본다('7시.발견' 같은 글은 건드리지 않는다)
+  // 한 글자씩 띄어 쓴 것: 한 글자 낱말이 이어질 때만 붙여 본다('다시 발견'은 건드리지 않는다)
+  let run = "";
+  for (const w of [...words, ""]) {
+    if (/^[가-힣ㄱ-ㅎ][^가-힣ㄱ-ㅎa-z]{1,3}[가-힣ㄱ-ㅎ]/.test(w) && re.test(w.replace(/[^가-힣ㄱ-ㅎ]/g, ""))) return true;
+    if (/^[가-힣ㄱ-ㅎ]$/.test(w)) { run += w; continue; }
+    if (run.length > 1 && re.test(run)) return true;
+    run = "";
+  }
+  return false;
+}
 
 function cors(req, env) {
   const o = req.headers.get("Origin") || "";
@@ -113,6 +143,7 @@ async function post(req, env) {
   if (!/^(sp|fam):[A-Za-z_ -]+$/.test(page)) return fail(req, env, "문서를 알 수 없습니다");
   if (!body) return fail(req, env, "내용을 적어 주세요");
   if (!admin) {
+    if ([body, nick, title].some(x => hasBad(x, env.BADWORDS))) return fail(req, env, "비속어나 비하 표현이 있어 등록할 수 없습니다", 422);
     if (await env.DB.prepare("SELECT 1 FROM bans WHERE ip_hash=?").bind(ipHash).first()) return fail(req, env, "이 주소에서는 글을 쓸 수 없습니다", 403);
     const pw = String(b.pw || "");
     if (pw.length < 4) return fail(req, env, "비밀번호를 4자 이상 적어 주세요");

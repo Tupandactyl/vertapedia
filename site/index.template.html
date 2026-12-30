@@ -48,6 +48,7 @@ body.home{background:var(--bg);color:var(--ink);--moss:var(--ink);overflow-x:cli
 .bigs input{flex:1;border:0;background:none;font:inherit;color:var(--ink);outline:none;min-width:0}
 .bigs button{align-self:stretch;border:0;background:none;font:inherit;font-size:17px;font-weight:700;cursor:pointer}
 .quick>*{font-weight:700;word-break:keep-all}
+.today .ds{display:none}
 /* 아래 칸 */
 .sec h2{margin:0;display:flex;align-items:baseline;gap:8px}
 .sec h2 a.all{margin-left:auto;font-weight:500}
@@ -121,6 +122,7 @@ body.home{background:var(--bg);color:var(--ink);--moss:var(--ink);overflow-x:cli
   .today .cap b{display:block;font-size:26px;line-height:30px;letter-spacing:-.012em;margin-top:-4px}
   .today .cap i,.today .en{display:block;font-size:15px;line-height:21px;color:var(--muted)}
   .today .cap i{margin:3px 0 0 -2px} /* 기울임체가 들어가 보이는 만큼 왼쪽으로 */
+  .today .ds{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:1;overflow:hidden;margin-top:18px;font-size:15.5px;line-height:26px;color:var(--muted)}
   .today:hover .cap b{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
   .quick{grid-area:4/2;z-index:1;margin:0;border-top:1px solid var(--line)}
   .quick>*:last-child{border-bottom:0;padding-bottom:0}
@@ -223,7 +225,14 @@ function fitIm(i){const b=i.parentElement;if(!b||!i.naturalWidth||!b.clientHeigh
   const f=m<.62||m>1.4,c=b.querySelector('.cr');b.classList.toggle('fit',f);
   // 자르지 않은 사진은 옆(위아래)이 비므로 출처를 사진 안쪽에 맞춘다
   if(c){const x=f&&m<1?(1-m)*50:0,y=f&&m>1?(1-1/m)*50:0;c.style.left=c.style.right=`calc(${x}% + 8px)`;c.style.bottom=`calc(${y}% + 6px)`}}
-addEventListener('resize',()=>{const i=document.querySelector('#today img');if(i)fitIm(i)});
+// PC: 사진 오른쪽 빈자리에 설명 첫머리. 들어갈 줄 수만큼만 보이고 …으로 끝난다
+const wide=matchMedia('(min-width:900px)');let hT=null;
+function heroText(T){hT=T;if(!wide.matches||T.got)return;T.got=1;
+  fetch('data/hero/'+encodeURIComponent(T.sci.replace(/ /g,'_'))+'.txt').then(r=>r.ok?r.text():'').then(t=>{document.querySelector('.today .ds').textContent=t;fitText()}).catch(()=>{})}
+function fitText(){const s=document.querySelector('.today .ds'),q=document.querySelector('.quick');if(!s||!wide.matches)return;
+  const n=Math.floor((q.getBoundingClientRect().top-24-s.getBoundingClientRect().top)/parseFloat(getComputedStyle(s).lineHeight));
+  s.style.webkitLineClamp=Math.max(n,1);s.style.visibility=n<2?'hidden':''}
+addEventListener('resize',()=>{if(hT)heroText(hT);fitText();const i=document.querySelector('#today img');if(i)fitIm(i)});
 const HOME=/*HOME*/null;
 const esc=t=>String(t==null?'':t).replace(/[<>&"]/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'}[c]));
 const sp=s=>'sp/'+encodeURIComponent(s.replace(/ /g,'_'))+'.html';
@@ -236,7 +245,7 @@ const $=id=>document.getElementById(id);
   // 첫 사진: 들어올 때마다 사진·이름·한국어 설명이 있는 종 가운데 무작위
   const T=D.hero[Math.floor(Math.random()*D.hero.length)];
   if(T){const a=$('today');a.href=sp(T.sci);
-    a.innerHTML=`<div class="im"><img src="${esc(img(T.ph,'large'))}" alt="${esc(T.name)}" onload="fitIm(this)"><span class="cr">${esc(cr(T.cr))}</span></div><span class="cap"><b>${esc(T.name)}</b><i>${esc(T.sci)}</i><span class="en">${esc(T.en)}</span></span>`}
+    a.innerHTML=`<div class="im"><img src="${esc(img(T.ph,'large'))}" alt="${esc(T.name)}" onload="fitIm(this)"><span class="cr">${esc(cr(T.cr))}</span></div><span class="cap"><b>${esc(T.name)}</b><i>${esc(T.sci)}</i><span class="en">${esc(T.en)}</span><span class="ds"></span></span>`;heroText(T)}
   const C=D.counts;
   const fam=g=>D.fams[g].map(f=>`<a class="oc" href="fam/${encodeURIComponent(f.sci)}.html"><div class="im"><img src="${esc(img(f.rep,'medium'))}" alt="" loading="lazy"></div><b>${esc(f.name||f.sci)}</b><span>${esc(f.sci)} · ${n(f.n)}종</span></a>`).join('');
   // 과 카드: 처음엔 무작위 순서, 섞기 단추로 다시 섞고 종 수 순으로도 볼 수 있다
