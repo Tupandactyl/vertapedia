@@ -134,17 +134,16 @@ body.home{background:var(--bg);color:var(--ink);--moss:var(--ink);overflow-x:cli
 .hsbtn svg{width:22px;height:22px}
 @media (max-width:640px){
   .hm{padding:0 0 60px}
-  .home .today{background:#0b0b0b;color:#fff}
   .today .im{background:none}
   .today .im img{height:auto;aspect-ratio:16/10}
   .today .cr{font-size:10px}
   .today .cap{display:block;padding:9px 16px 11px}
-  .today .cap b{font-size:16px;letter-spacing:-.01em}.today .cap i{color:#bbb;font-size:13px;margin-left:7px}
+  .today .cap b{font-size:16px;letter-spacing:-.01em}.today .cap i{color:var(--muted);font-size:13px;margin-left:7px}
   .today .en,.ri .dt{display:none}
   .intro{padding:20px 16px 0}
   .intro h1{font-size:min(27px,7.6vw);line-height:1.3;letter-spacing:-.02em}
-  .bigs{background:var(--ink);color:var(--bg);height:60px;padding-left:18px;margin-top:20px}
-  .bigs input{color:var(--bg);font-size:18px}.bigs input::placeholder{color:var(--bg);opacity:.65}.bigs button{color:var(--bg);padding:0 18px}
+  .bigs{border-bottom:3px solid var(--ink);height:54px;margin-top:12px}
+  .bigs input{font-size:18px}.bigs button{color:var(--ink);padding:0 2px 0 16px}
   .quick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:6px;border-bottom:1px solid var(--line)}
   .quick>*{padding:15px 0;font-size:16px;line-height:1.25;text-align:center}
   .sec{margin-top:36px}
@@ -221,7 +220,10 @@ body.home{background:var(--bg);color:var(--ink);--moss:var(--ink);overflow-x:cli
 <script src="suggest.js"></script>
 <script>
 function fitIm(i){const b=i.parentElement;if(!b||!i.naturalWidth||!b.clientHeight)return;const m=(i.naturalWidth/i.naturalHeight)/(b.clientWidth/b.clientHeight);
-  if(m<.62||m>1.4)b.classList.add('fit')}
+  const f=m<.62||m>1.4,c=b.querySelector('.cr');b.classList.toggle('fit',f);
+  // 자르지 않은 사진은 옆(위아래)이 비므로 출처를 사진 안쪽에 맞춘다
+  if(c){const x=f&&m<1?(1-m)*50:0,y=f&&m>1?(1-1/m)*50:0;c.style.left=c.style.right=`calc(${x}% + 8px)`;c.style.bottom=`calc(${y}% + 6px)`}}
+addEventListener('resize',()=>{const i=document.querySelector('#today img');if(i)fitIm(i)});
 const HOME=/*HOME*/null;
 const esc=t=>String(t==null?'':t).replace(/[<>&"]/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'}[c]));
 const sp=s=>'sp/'+encodeURIComponent(s.replace(/ /g,'_'))+'.html';
