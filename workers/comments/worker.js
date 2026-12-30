@@ -56,6 +56,20 @@ function hasBad(text, src) {
   return false;
 }
 
+// 광고 글 막기: 출처로 흔히 쓰는 곳(학술·공공·생물 자료)이 아닌 링크가 LINK_MAX 개를 넘으면 받지 않는다. 닉네임에는 링크를 쓸 수 없다
+const LINK_MAX = 2;
+const LINK_RE = /(?:https?:\/\/|www\.)[\x21-\x7e]+|(?<![\w@.\/-])(?:[a-z0-9-]+\.)+(?:com|net|org|kr|shop|xyz|top|site|online|vip|bet|io|me|cc|link|click|info|biz|store|club|live|pro|ru|cn)(?![\w-])/gi;
+const SOURCES = ("vertapedia.org doi.org inaturalist.org gbif.org ebird.org birdsoftheworld.org xeno-canto.org macaulaylibrary.org wikipedia.org wikimedia.org " +
+  "wikispecies.org iucnredlist.org birdlife.org reptarium.cz avilist.org worldbirdnames.org zoobank.org biodiversitylibrary.org archive.org researchgate.net jstor.org " +
+  "mapress.com pensoft.net sciencedirect.com springer.com wiley.com tandfonline.com nature.com science.org plos.org mdpi.com bioone.org oup.com cambridge.org " +
+  "biorxiv.org nih.gov kci.go.kr riss.kr dbpia.co.kr go.kr ac.kr re.kr edu gov ac.uk ac.jp go.jp").split(" ");
+function linkHosts(text) {
+  return (String(text || "").replace(/https?:\/\//gi, " $&").match(LINK_RE) || []).map(u => {
+    try { return new URL(/^https?:/i.test(u) ? u : "http://" + u).hostname.toLowerCase(); } catch (e) { return ""; }
+  });
+}
+const isAd = text => linkHosts(text).filter(h => !SOURCES.some(d => h === d || h.endsWith("." + d))).length > LINK_MAX;
+
 function cors(req, env) {
   const o = req.headers.get("Origin") || "";
   const ok = (env.ORIGINS || "").split(",").map(s => s.trim()).filter(Boolean);
@@ -144,6 +158,8 @@ async function post(req, env) {
   if (!body) return fail(req, env, "내용을 적어 주세요");
   if (!admin) {
     if ([body, nick, title].some(x => hasBad(x, env.BADWORDS))) return fail(req, env, "비속어나 비하 표현이 있어 등록할 수 없습니다", 422);
+    if (linkHosts(nick).length) return fail(req, env, "닉네임에는 링크를 쓸 수 없습니다", 422);
+    if (isAd(body)) return fail(req, env, `광고 글을 막기 위해 링크는 ${LINK_MAX}개까지 쓸 수 있습니다(논문·공공기관 등 출처 링크는 제외)`, 422);
     if (await env.DB.prepare("SELECT 1 FROM bans WHERE ip_hash=?").bind(ipHash).first()) return fail(req, env, "이 주소에서는 글을 쓸 수 없습니다", 403);
     const pw = String(b.pw || "");
     if (pw.length < 4) return fail(req, env, "비밀번호를 4자 이상 적어 주세요");
