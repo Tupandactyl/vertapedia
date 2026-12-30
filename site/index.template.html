@@ -3,6 +3,10 @@
 <meta charset="utf-8">
 <link rel="icon" type="image/svg+xml" sizes="16x16" href="icon16.svg?v=2">
 <link rel="icon" type="image/svg+xml" sizes="32x32" href="icon32.svg?v=2">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/app-touch-180.png">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#141619" media="(prefers-color-scheme:dark)">
 <script src="theme.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Vertapedia · 세계 척추동물 온라인 사전</title>
@@ -36,7 +40,7 @@ body.home{background:var(--bg);color:var(--ink);--moss:var(--ink);overflow-x:cli
 .hero,.today{display:block}
 .today .im{position:relative;overflow:hidden;background:var(--moss-soft)}
 .today img{width:100%;height:100%;object-fit:cover;display:block}
-.today .cr{font-size:10.5px;color:#fff}
+.today .cr{position:absolute;left:8px;bottom:6px;font-size:10.5px;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.7)}
 .intro h1{font-family:"Noto Serif KR",var(--body),serif;font-weight:700;margin:0;word-break:keep-all}
 .intro h1 span{display:inline-block;max-width:100%}
 .bigs{display:flex;align-items:center;gap:10px}
@@ -86,7 +90,6 @@ body.home{background:var(--bg);color:var(--ink);--moss:var(--ink);overflow-x:cli
   .bigs input{font-size:19px}.bigs button{padding:0 4px 0 18px;color:var(--ink)}
   .today{order:2;margin:18px -16px 0}
   .today .im{aspect-ratio:3/2}
-  .today .cr{position:absolute;left:8px;bottom:6px;text-shadow:0 1px 3px rgba(0,0,0,.7)}
   .today .cap{display:block;padding:9px 16px 0}
   .today .cap b{font-size:19px}.today .cap i{color:var(--muted);font-size:15px;margin-left:6px}
   .today .en{display:none}
@@ -108,11 +111,12 @@ body.home{background:var(--bg);color:var(--ink);--moss:var(--ink);overflow-x:cli
 }
 @media (min-width:900px){
   .hm{padding:0 24px 60px}
-  .hero{display:grid;grid-template-columns:minmax(0,1fr) 300px;grid-template-rows:auto auto 1fr auto;column-gap:36px;margin-top:34px}
+  .hero{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(300px,1fr);grid-template-rows:auto auto 1fr auto;column-gap:36px;margin-top:34px}
   .brand,.bigs{grid-column:1/-1;padding:0}
   .bigs{margin:20px 0 24px}
   /* 사진 오른쪽: 위에 종 이름, 아래에 바로가기 */
-  .today{grid-area:3/1/5/3;margin:0;display:grid;grid-template-columns:minmax(0,1fr) 300px;column-gap:36px;align-items:start}
+  .today{grid-area:3/1/5/3;margin:0;display:grid;grid-template-columns:minmax(0,1.45fr) minmax(300px,1fr);column-gap:36px;align-items:start}
+  .today .im{aspect-ratio:4/3}
   .today .cap{padding:0}
   .today .cap b{display:block;font-size:26px;line-height:30px;letter-spacing:-.012em;margin-top:-4px}
   .today .cap i,.today .en{display:block;font-size:15px;line-height:21px;color:var(--muted)}
@@ -131,27 +135,29 @@ body.home{background:var(--bg);color:var(--ink);--moss:var(--ink);overflow-x:cli
 @media (max-width:640px){
   .hm{padding:0 0 60px}
   .home .today{background:#0b0b0b;color:#fff}
-  .today .im{display:flex;flex-direction:column;background:none}
-  .today .im img{width:auto;max-width:100%;height:auto;max-height:70vh;object-fit:contain;margin:0 auto}
-  .today .cr{padding:8px 16px 0;font-size:11.5px;color:#aaa}
-  .today .cap{display:block;padding:6px 16px 14px}
-  .today .cap b{font-size:20px;letter-spacing:-.02em}.today .cap i{color:#bbb;font-size:16px;margin-left:10px}
+  .today .im{background:none}
+  .today .im img{height:auto;aspect-ratio:16/10}
+  .today .cr{font-size:10px}
+  .today .cap{display:block;padding:9px 16px 11px}
+  .today .cap b{font-size:16px;letter-spacing:-.01em}.today .cap i{color:#bbb;font-size:13px;margin-left:7px}
   .today .en,.ri .dt{display:none}
-  .intro{padding:24px 16px 0}
+  .intro{padding:20px 16px 0}
   .intro h1{font-size:min(27px,7.6vw);line-height:1.3;letter-spacing:-.02em}
   .bigs{background:var(--ink);color:var(--bg);height:60px;padding-left:18px;margin-top:20px}
   .bigs input{color:var(--bg);font-size:18px}.bigs input::placeholder{color:var(--bg);opacity:.65}.bigs button{color:var(--bg);padding:0 18px}
   .quick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:6px;border-bottom:1px solid var(--line)}
   .quick>*{padding:15px 0;font-size:16px;line-height:1.25;text-align:center}
-  .sec{margin-top:44px}
-  .sec h2,.sec .tabs{padding:0 16px}.sec h2{font-size:26px;letter-spacing:-.025em;margin-bottom:8px}.sec h2 a.all{font-size:13px}
-  .oc{flex:0 0 170px}.oc .im{aspect-ratio:4/5}.oc b{font-size:17px;margin:9px 12px 0}.oc span{display:block;margin:0 12px;font-size:13px}
-  .kr{flex:0 0 120px}.kr .im{aspect-ratio:1}.kr b{margin:6px 8px 0;font-size:14px}
-  .rc{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 2px}
+  .sec{margin-top:36px}
+  .sec h2,.sec .tabs{padding:0 16px}.sec h2{font-size:21px;letter-spacing:-.025em;margin-bottom:8px}.sec h2 a.all{font-size:13px}
+  .rail{gap:8px;padding:0 16px;scroll-padding-inline:16px}
+  .oc{flex:0 0 124px}.oc .im,.kr .im{aspect-ratio:1}.oc b{font-size:14px;margin-top:6px}.oc span{display:block;font-size:11.5px}
+  .kr{flex:0 0 92px}.kr b{margin-top:5px;font-size:12.5px}
+  .rc{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 10px;padding:0 16px}
   /* 두 칸씩 짝이 맞게: 바뀐 문서 6, 명칭 제안 4 */
   #recent .ri:nth-child(n+7),#props .ri:nth-child(n+5){display:none}
-  .ri .th{aspect-ratio:3/2}.ri .tx{padding:8px 12px 0}
-  .ri em{font-size:12.5px}.ri b{font-size:17px}.ri i{font-size:12.5px}
+  .ri .th{width:80%;aspect-ratio:5/4}.ri .tx{padding-top:6px}
+  .ri em{font-size:11px}.ri b{font-size:14.5px}
+  .ri i{display:block;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ri i+i{display:none}
   .foot{margin-inline:16px}
   .top-in{min-height:48px;padding-block:0;gap:8px}
   .top .logo{font-size:20px}
@@ -215,7 +221,7 @@ body.home{background:var(--bg);color:var(--ink);--moss:var(--ink);overflow-x:cli
 <script src="suggest.js"></script>
 <script>
 function fitIm(i){const b=i.parentElement;if(!b||!i.naturalWidth||!b.clientHeight)return;const m=(i.naturalWidth/i.naturalHeight)/(b.clientWidth/b.clientHeight);
-  if(m<.72||m>1.4)b.classList.add('fit')}
+  if(m<.62||m>1.4)b.classList.add('fit')}
 const HOME=/*HOME*/null;
 const esc=t=>String(t==null?'':t).replace(/[<>&"]/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'}[c]));
 const sp=s=>'sp/'+encodeURIComponent(s.replace(/ /g,'_'))+'.html';
