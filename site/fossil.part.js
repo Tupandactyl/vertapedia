@@ -3,9 +3,9 @@
 const PERIODS=/*PERIODS*/null,TABS=/*TABS*/null,EPOCHS=/*EPOCHS*/null;
 const maK=x=>{const n=Math.round(x*100),r=n%10000;return n>=10000?`${Math.floor(n/10000)}억${r?` ${r}만`:''}`:`${n}만`};
 const gPage=(sci,t)=>`<a href="genus/${encodeURIComponent(sci.split(' ')[0])}.html">${t}</a>`;
-function crumbsOf(d){const t=TABS[d.fossil.tab],a=[`<a href="fossil.html">${t[1]} <i>${t[1]==='익룡'?'Pterosauria':'Dinosauria'}</i></a>`];
-  if(t[1]!==d.fossil.tab)a.push(`<a href="fossil.html#g-${t[0]}">${esc(d.fossil.tab)} <i>${t[0]}</i></a>`);
-  if(d.fam)a.push(`${d.fam[1]?esc(d.fam[1])+' ':''}<i>${esc(d.fam[0])}</i>`);return a}
+function crumbsOf(d){const f=d.fossil,t=TABS[f.tab];
+  return [`<a href="fossil.html">${t[1]}</a>`].concat(f.line.map((x,i)=>{const s=x[1],k=f.lineko[i],l=`${esc(k)} <i>${s}</i>`;
+    return k===s?`<i>${s}</i>`:x[0]==='s'?l:`<a href="fossil.html#${x[0]==='o'||s==='Sauropodomorpha'||s==='Theropoda'?'g-'+(s==='Saurischia'?t[0]:s):s}">${l}</a>`}))}
 function chipsOf(d){const f=d.fossil,c=[];
   if(f.epoch.length)c.push(`<span class="chip">${esc(f.epoch.length>1?f.epoch[0]+'–'+f.epoch[f.epoch.length-1]:f.epoch[0])}</span>`);
   if(f.species.length)c.push(`<span class="chip">${f.species.length}종</span>`);

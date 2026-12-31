@@ -41,6 +41,7 @@
 .genus header a{color:inherit;text-decoration:none;display:inline-flex;align-items:baseline;gap:4px 10px;flex-wrap:wrap}.genus header a:hover b{text-decoration:underline}
 .tsp{font-size:11px;padding:1px 6px;border-radius:999px;background:var(--ok-bg,#24382c);color:var(--ok,#8cc4a5);margin-left:6px}
 .fgrp .genus:first-child{border-top:0}.fgrp .genus:first-child>header{padding-top:0}
+.fgrp .rk{font-family:var(--body);font-size:14px;font-weight:600;color:var(--muted);line-height:1.6;margin:34px 0 6px}.fgrp .rk:first-child{margin-top:0}.fgrp .rk span:last-of-type{color:var(--ink)}.fgrp .rk i{font-weight:400}
 .genus li.syn .ko{color:var(--muted);font-weight:500}.genus li .st.age{color:var(--muted)}
 </style>
 <link rel="stylesheet" href="vp.css">
@@ -64,7 +65,7 @@
     document.querySelectorAll('.fgrp').forEach(function(x){x.hidden=x.id!=='list-'+id});
     document.querySelectorAll('.ftabs button').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.g===id))})};
   document.querySelectorAll('.ftabs button').forEach(function(b){b.onclick=function(){show(b.dataset.g);history.replaceState(null,'','#'+b.dataset.g)}});
-  var h=function(){var id=location.hash.slice(1),c=id&&document.getElementById(id);if(c&&c.className==='genus'){show(c.parentNode.id.slice(5));c.scrollIntoView()}else if(id){show(id);scrollTo(0,0)}};addEventListener('hashchange',h);h();
+  var h=function(){var id=location.hash.slice(1),c=id&&document.getElementById(id);if(c&&c.closest('.fgrp')){show(c.closest('.fgrp').id.slice(5));c.scrollIntoView()}else if(id){show(id);scrollTo(0,0)}};addEventListener('hashchange',h);h();
 })();
 </script>
 </html>

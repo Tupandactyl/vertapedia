@@ -281,12 +281,21 @@ def body(d):
             + f'<nav><a href="genus/{d["prev"]["sci"]}.html">{e(d["prev"]["name"])}</a> <a href="fossil.html">공룡·익룡</a> <a href="genus/{d["next"]["sci"]}.html">{e(d["next"]["name"])}</a></nav>')
 
 
+# 속마다 위에서부터의 분류 자리 [(단위, 학명)]
+PARENT = load(DATA / "fossil_tree.json")["parent"]
+KO_OF = fossil_tree.namer({**{k: v for k, v in KO.items() if " " not in k and not re.search("(ia|idae|inae|ini|oidea|formes)$", k)}, **{d["sci"]: d["name"] for d in recs}}, fam_ko)
+LINE = fossil_tree.lines(PARENT, recs)
+LINE_KO = {s: fossil_tree.RANKS[s][1] if s in fossil_tree.RANKS else KO_OF(s) or s for L in LINE.values() for _, s in L}
+for d in recs:
+    d["fossil"]["line"] = LINE[d["sci"]]
+    d["fossil"]["lineko"] = [LINE_KO[s] for _, s in LINE[d["sci"]]]
+
 shutil.rmtree(SITE / "genus", ignore_errors=True)
 (SITE / "genus").mkdir(parents=True)
 for d in recs:
     ph = (d["photos"] or [None])[0]
     data = '<script type="application/json" id="spd">' + dump(d).replace("</", "<\\/") + "</script>\n"
-    page = shell.replace("<title>Vertapedia</title>", tags(d, f"genus/{d['sci']}.html", f"{d['name']} ({d['sci']})", d["sum"], ph), 1)
+    page = shell.replace("<title>Vertapedia</title>", tags(d, f"genus/{d['sci']}.html", f"{d['name']} {d['sci']}", d["sum"], ph), 1)
     page = page.replace(EMPTY, '<main class="wrap" id="main">' + body(d) + "</main>", 1).replace('<script src="fossil.js"></script>', data + '<script src="fossil.js"></script>', 1)
     (SITE / "genus" / f"{d['sci']}.html").write_text(page, encoding="utf-8")
 
@@ -315,14 +324,57 @@ def item(d, typ):
             + ('<span class="tsp">모식속</span>' if typ else "") + f'</span>{right}<span class="s"><i>{e(d["sci"])}</i>' + (f' · {e(d["author"])}' if d["author"] else "") + "</span></a></li>")
 
 
+def fam_card(tab, k, v):
+    head = (f"<b>{e(k[1])}</b><i>{e(k[0])}</i>" if k[1] else f"<b>{e(k[0])}</b>") if k else "<b>과 미정</b>"
+    return (f'<article class="genus"{f' id="{e(k[0])}"' if k else ""}><header>{head}<span class="n">{len(v)}속</span></header>{span_p(tab, k)}<ul>'
+            + "".join(item(d, bool(k) and TYPEG.get(k[0]) == d["sci"]) for d in v) + "</ul></article>")
+
+
+# 분류군 창(tree.js)의 서랍과 목록이 함께 쓰는 짜임: 목 > 아목 > 하목 > 소목 > 상과 > 과 > 아과 > 속. 같은 자리끼리는 출현 시기가 오래된 순, 과 미정은 끝
+def put(root, d):
+    n = root
+    for key in d["fossil"]["line"] + ([] if d["fam"] else [("f", "")]):
+        n = n["kids"].setdefault(tuple(key), dict(kids={}, recs=[]))
+    n["recs"].append(d)
+
+
+def every(n):
+    return n["recs"] + [d for k in n["kids"].values() for d in every(k)]
+
+
+def oldest(n):
+    ds = every(n)
+    return -max([d["fossil"]["age"][0] for d in ds if d["fossil"]["age"] and valid(d)] or [d["fossil"]["age"][0] for d in ds if d["fossil"]["age"]] or [0])
+
+
+def ordered(n):
+    return sorted(n["kids"].items(), key=lambda x: (x[0][1] == "", oldest(x[1])))
+
+
+def cards(tab, n, path=()):
+    """단위가 바뀔 때마다 그 자리까지의 이름을 한 줄로 적고 과 칸을 잇는다"""
+    out, said = "", False
+    # 과를 먼저, 그 아래 단위를 뒤에 놓아 같은 이름줄이 되풀이되지 않게 한다
+    for (rank, sci), k in sorted(ordered(n), key=lambda x: x[0][0] != "f"):
+        if rank == "f":
+            if path and not said:
+                out += '<h2 class="rk">' + " › ".join(f"<span{f' id="{s}"' if (s not in SEEN and not SEEN.add(s)) else ''}>{e(LINE_KO[s])}</span>" for s in path) + f" <i>{path[-1]}</i></h2>"
+                said = True
+            ds = every(k)
+            out += fam_card(tab, tuple(ds[0]["fam"]) if sci else None, sorted(ds, key=lambda d: AT[d["sci"]]))
+        else:
+            out += cards(tab, k, path + (() if rank == "o" else (sci,)))
+            said = False
+    return out
+
+
+SEEN, AT = set(), {d["sci"]: i for i, d in enumerate(recs)}
 for tab, (sci, _) in TABS.items():
+    root = dict(kids={}, recs=[])
     ds = [d for d in recs if d["fossil"]["tab"] == tab]
-    by = collections.OrderedDict()
     for d in ds:
-        by.setdefault(tuple(d["fam"]) if d["fam"] else None, []).append(d)
-    fams = "".join(f'<article class="genus"{f' id="{e(k[0])}"' if k else ""}><header>{(f"<b>{e(k[1])}</b><i>{e(k[0])}</i>" if k[1] else f"<b>{e(k[0])}</b>") if k else "<b>과 미정</b>"}<span class="n">{len(v)}속</span></header>{span_p(tab, k)}<ul>'
-                   + "".join(item(d, bool(k) and TYPEG.get(k[0]) == d["sci"]) for d in v) + "</ul></article>" for k, v in by.items())
-    parts.append((tab, len(ds), f'<div class="fgrp" id="list-g-{sci}" data-t="{e(tab)}"{"" if not parts else " hidden"}>{fams}</div>'))
+        put(root, d)
+    parts.append((tab, len(ds), f'<div class="fgrp" id="list-g-{sci}" data-t="{e(tab)}"{"" if not parts else " hidden"}>{cards(tab, root)}</div>'))
 tabs = "".join(f'<button type="button" data-g="g-{TABS[t][0]}" aria-pressed="{"true" if i == 0 else "false"}">{t} <small>{n}</small></button>' for i, (t, n, _) in enumerate(parts))
 desc = f"공룡과 익룡 {len(recs):,}속. 속마다 화석 사진, 발굴지 연대, 화석 산지, 종 목록을 싣는다."
 idx = (SITE / "fossil.template.html").read_text(encoding="utf-8")
@@ -334,7 +386,7 @@ for a, b in {"{{TAGS}}": tags(None, "fossil.html", "공룡·익룡", desc), "{{T
 (SITE / "fossil.html").write_text(idx, encoding="utf-8")
 
 # --- 분기도 ---
-trees, lost = fossil_tree.build(load(DATA / "fossil_tree.json")["parent"], recs, KO, fam_ko)
+trees, lost = fossil_tree.build(PARENT, recs, KO, fam_ko)
 if lost:
     print("분기도에 자리가 없는 속(scripts/fetch_fossil_tree.py 를 다시 돌린다):", ", ".join(lost))
 per = [[u["ko"], u["full"], u["color"], u["base"], u["top"], u["rank"]] for u in UNITS if u["rank"] in ("period", "epoch") and u["base"] < 253 and u["top"] >= 66]
@@ -347,21 +399,23 @@ tree_page = tree_page[:a] + '<script src="fossil-tree.js"></script>\n</html>\n'
 tree_page = tree_page.replace("</style>", '</style>\n<link rel="stylesheet" href="fossil-tree.css">', 1)
 (SITE / "fossil-tree.html").write_text(tree_page, encoding="utf-8")
 
-# --- 분류군 창(tree.js)의 서랍: 목 > (용각류·수각류) > 과 > 속. 이름을 누르면 목록의 그 자리로 간다 ---
-drawer = []
-for tab, (sci, _) in TABS.items():
-    by = collections.OrderedDict()
-    for d in recs:
-        if d["fossil"]["tab"] == tab:
-            by.setdefault(tuple(d["fam"]) if d["fam"] else None, []).append([d["sci"], d["name"], None, 1 if d["photos"] else 0])
-    kids = [["f", k[0] if k else "", (k[1] or None) if k else "과 미정", v, f"fossil.html#{k[0]}" if k else None] for k, v in by.items()]
-    to = f"fossil.html#g-{sci}"
-    if tab in ("용각류", "수각류"):
-        if not drawer or drawer[-1][1] != "Saurischia":
-            drawer.append(["o", "Saurischia", "용반목", [], to])
-        drawer[-1][3].append(["c", sci, tab, kids, to])
-    else:
-        drawer.append(["o", sci, tab[:-1] + "목" if tab.endswith("류") else tab + "목", kids, to])
+# --- 분류군 창(tree.js)의 서랍. 이름을 누르면 목록의 그 자리로 간다 ---
+TOP = {"Pterosauria": "g-Pterosauria", "Saurischia": "g-Sauropodomorpha", "Ornithischia": "g-Ornithischia", "Sauropodomorpha": "g-Sauropodomorpha", "Theropoda": "g-Theropoda"}
+
+
+def nodes(n):
+    out = []
+    for (rank, sci), k in ordered(n):
+        kids = nodes(k) + [[d["sci"], d["name"], None, 1 if d["photos"] else 0] for d in sorted(k["recs"], key=lambda d: AT[d["sci"]])]
+        to = None if not sci or rank == "s" else "fossil.html#" + TOP.get(sci, sci)
+        out.append([rank, sci, (LINE_KO.get(sci) or None) if sci else "과 미정", kids, to])
+    return out
+
+
+root = dict(kids={}, recs=[])
+for d in recs:
+    put(root, d)
+drawer = nodes(root)
 (SITE / "data" / "fossil.drawer.json").write_text(dump(drawer), encoding="utf-8")
 
 # --- 검색 목록(names.min.json 과 같은 모양. 군 F, 계급 g) ---

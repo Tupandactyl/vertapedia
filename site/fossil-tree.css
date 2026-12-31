@@ -13,3 +13,5 @@ svg.ft{display:block;font-family:var(--body)}
 .ft .hb{fill:transparent}.ft .rw:hover .hb{fill:var(--moss-soft)}.ft a{text-decoration:none}
 .ft .bar{fill:var(--moss)}.ft .rg{fill:var(--moss);opacity:.22}.ft .dn{fill:var(--moss);opacity:.3}
 .ftnote{font-size:12.5px;color:var(--muted);line-height:1.6;margin:14px 0 0;max-width:80ch}
+.ft.sm .rw text{font-size:15px}.ft.sm .rw .n{font-size:12.5px}.ft.sm .nl{font-size:11.5px}
+@media(max-width:619px){.ftseg button{min-height:42px}.ftax .tk{font-size:12px}.ftax text{font-size:12px}}

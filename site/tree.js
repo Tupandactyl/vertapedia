@@ -9,7 +9,7 @@
       return { "<": "&lt;", ">": "&gt;", "&": "&amp;", '"': "&quot;" }[c];
     });
   };
-  var RANK = { o: "목", u: "아목", p: "상과", f: "과", s: "아과", g: "속", h: "아속", c: "", fg: "속" };
+  var RANK = { o: "목", u: "아목", p: "상과", f: "과", s: "아과", g: "속", h: "아속", i: "하목", v: "소목", c: "", fg: "속" };
   var GROUP = { A: "조류", R: "파충류", F: "공룡·익룡" };  // F: data/fossil.drawer.json. 잎이 속이고, 마디의 n[4]는 이어질 주소
   var OPEN_FIRST = { Squamata: 1 };  // 처음부터 펴 두는 목(유린목)
   var isLeaf = function (n) { return !Array.isArray(n[3]); };
@@ -115,7 +115,7 @@
     IDX = out; IDX_OF = data;
     return out;
   }
-  var RORD = { o: 0, u: 1, p: 2, f: 3, s: 4, g: 5, h: 6, sp: 7, c: 1, fg: 5 };
+  var RORD = { o: 0, u: 1, p: 2, f: 3, s: 4, g: 5, h: 6, sp: 7, i: 1, v: 1, fg: 5 };
   function search(data, q) {
     q = q.trim().toLowerCase();
     if (!q) return [];
