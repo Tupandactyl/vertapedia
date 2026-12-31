@@ -44,7 +44,7 @@ LAND = {"US": "미국", "CN": "중국", "CA": "캐나다", "MX": "멕시코", "A
         "IN": "인도", "ID": "인도네시아", "RU": "러시아", "EC": "에콰도르", "AQ": "남극", "O2": "공해"}
 # 이름이 유래한 속의 철자가 과 이름과 다르거나 시트에 없는 과
 FAM = {"Anchiornithidae": "Anchiornis", "Caudipterygidae": "Caudipteryx", "Ctenochasmatidae": "Ctenochasma", "Dimorphodontidae": "Dimorphodon", "Euhelopodidae": "Euhelopus",
-       "Fabrosauridae": "Fabrosaurus", "Hypsilophodontidae": "Hypsilophodon", "Lonchodraconidae": "Lonchodraco", "Protazhdarchidae": "Protazhdarcho", "Pteranodontidae": "Pteranodon",
+       "Fabrosauridae": "Fabrosaurus", "Sauropodidae": "Sauropus", "Hypsilophodontidae": "Hypsilophodon", "Lonchodraconidae": "Lonchodraco", "Protazhdarchidae": "Protazhdarcho", "Pteranodontidae": "Pteranodon",
        "Rhabdodontidae": "Rhabdodon", "Iguanodontidae": "Iguanodon", "Ceratopsidae": "Ceratops", "Troodontidae": "Troodon", "Scansoriopterygidae": "Scansoriopteryx", "Sinosauropterygidae": "Sinosauropteryx", "Caenagnathidae": "Caenagnathus", "Plateosauridae": "Plateosaurus"}
 
 
@@ -78,16 +78,20 @@ def ko_sp(s):
     return SPKO.get(s) or auto
 
 
+TYPEG = {}  # 과 → 모식속(이름이 유래한 속)
+
+
 def fam_ko(f):
     """과 이름: 이름이 유래한 속의 한글 표기 + 과"""
     stem = f[:-4]
     if f in FAM:
+        TYPEG[f] = FAM[f]
         k = NAME.get(FAM[f]) or KO.get(FAM[f]) or {"Fabrosaurus": "파브로사우루스", "Ceratops": "케라톱스", "Troodon": "트로돈", "Protazhdarcho": "프로타즈다르코"}.get(FAM[f])
         return k and k + "과"
     c = [g for g in set(NAME) | {k for k in KO if " " not in k} if g.startswith(stem) and len(g) - len(stem) <= 4 and (g in NAME or not re.search("(ia|idae|inae|ini|oidea)$", g))]
     if not c:
         return None
-    g = min(c, key=lambda g: (len(g), g))
+    g = TYPEG[f] = min(c, key=lambda g: (len(g), g))
     return NAME.get(g, KO.get(g)) + "과"
 
 
@@ -285,9 +289,15 @@ for d in recs:
 parts = []
 
 
-def when(tab, k):
-    a = SPAN.get((tab, k and k[0]))
-    return f" · {ma(a[0])}~{ma(a[1])} 년 전" if a else ""
+def item(d, typ):
+    """과 문서의 종 칸(spItem)과 같은 모양. 오른쪽 칸에는 살았던 시대, 이명·의문명이면 그 사실"""
+    ep, note = d["fossil"]["epoch"], d["fossil"]["note"] or ""
+    if valid(d):
+        right = f'<span class="st age">{e(ep[0] if len(ep) == 1 else ep[0] + "~" + (ep[-1].split()[-1] if ep[0].split()[0] == ep[-1].split()[0] else ep[-1]))}</span>' if ep else ""
+    else:
+        right = f'<span class="st none">{e(re.split(r"[ (→]", note)[0] if not note.startswith("유효한") else "유효한 종 없음")}</span>'
+    return (f'<li{"" if valid(d) else " class=syn"}><a href="genus/{d["sci"]}.html"><span class="ko">{e(d["name"])}' + ('<span class="pic" title="사진 있음">●</span>' if d["photos"] else "")
+            + ('<span class="tsp">모식속</span>' if typ else "") + f'</span>{right}<span class="s"><i>{e(d["sci"])}</i>' + (f' · {e(d["author"])}' if d["author"] else "") + "</span></a></li>")
 
 
 for tab, (sci, _) in TABS.items():
@@ -295,8 +305,8 @@ for tab, (sci, _) in TABS.items():
     by = collections.OrderedDict()
     for d in ds:
         by.setdefault(tuple(d["fam"]) if d["fam"] else None, []).append(d)
-    fams = "".join(f'<section><h3>{(e(k[1]) + " <i>" + e(k[0]) + "</i>" if k[1] else e(k[0])) if k else "과 미정"} <small>{len(v)}{when(tab, k)}</small></h3><ul>'
-                   + "".join(f'<li{" class=syn" if not valid(d) else ""}><a href="genus/{d["sci"]}.html">{e(d["name"])}</a> <i>{e(d["sci"])}</i></li>' for d in v) + "</ul></section>" for k, v in by.items())
+    fams = "".join(f'<article class="genus"><header>{(f"<b>{e(k[1])}</b><i>{e(k[0])}</i>" if k[1] else f"<b>{e(k[0])}</b>") if k else "<b>과 미정</b>"}<span class="n">{len(v)}속</span></header><ul>'
+                   + "".join(item(d, bool(k) and TYPEG.get(k[0]) == d["sci"]) for d in v) + "</ul></article>" for k, v in by.items())
     parts.append((tab, len(ds), f'<div class="fgrp" id="list-g-{sci}" data-t="{e(tab)}"{"" if not parts else " hidden"}>{fams}</div>'))
 tabs = "".join(f'<button type="button" data-g="g-{TABS[t][0]}" aria-pressed="{"true" if i == 0 else "false"}">{t} <small>{n}</small></button>' for i, (t, n, _) in enumerate(parts))
 desc = f"공룡과 익룡 {len(recs):,}속. 속마다 화석 사진, 살았던 시대, 화석 산지, 종 목록을 싣는다."
