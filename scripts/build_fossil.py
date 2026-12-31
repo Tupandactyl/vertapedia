@@ -289,6 +289,16 @@ for d in recs:
 parts = []
 
 
+def span_p(tab, k):
+    """과 문서에서 속의 명칭 근거가 놓이는 줄(.genus>p)에 과의 서식시기를 적는다(유효한 속들의 시기를 합친 것)"""
+    s = SPAN.get((tab, k[0])) if k else None
+    if not s:
+        return ""
+    ep = epochs(ages(*s))
+    ko = ep[0] if len(ep) == 1 else ep[0] + "~" + (ep[-1].split()[-1] if ep[0].split()[0] == ep[-1].split()[0] else ep[-1]) if ep else ""
+    return f"<p>서식시기: {ko} ({ma(s[0])}~{ma(s[1])} 년 전)</p>"
+
+
 def item(d, typ):
     """과 문서의 종 칸(spItem)과 같은 모양. 오른쪽 칸에는 발굴지 연대, 이명·의문명이면 그 사실"""
     ep, note = d["fossil"]["epoch"], d["fossil"]["note"] or ""
@@ -305,7 +315,7 @@ for tab, (sci, _) in TABS.items():
     by = collections.OrderedDict()
     for d in ds:
         by.setdefault(tuple(d["fam"]) if d["fam"] else None, []).append(d)
-    fams = "".join(f'<article class="genus"><header>{(f"<b>{e(k[1])}</b><i>{e(k[0])}</i>" if k[1] else f"<b>{e(k[0])}</b>") if k else "<b>과 미정</b>"}<span class="n">{len(v)}속</span></header><ul>'
+    fams = "".join(f'<article class="genus"><header>{(f"<b>{e(k[1])}</b><i>{e(k[0])}</i>" if k[1] else f"<b>{e(k[0])}</b>") if k else "<b>과 미정</b>"}<span class="n">{len(v)}속</span></header>{span_p(tab, k)}<ul>'
                    + "".join(item(d, bool(k) and TYPEG.get(k[0]) == d["sci"]) for d in v) + "</ul></article>" for k, v in by.items())
     parts.append((tab, len(ds), f'<div class="fgrp" id="list-g-{sci}" data-t="{e(tab)}"{"" if not parts else " hidden"}>{fams}</div>'))
 tabs = "".join(f'<button type="button" data-g="g-{TABS[t][0]}" aria-pressed="{"true" if i == 0 else "false"}">{t} <small>{n}</small></button>' for i, (t, n, _) in enumerate(parts))
