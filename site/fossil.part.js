@@ -31,7 +31,7 @@ function siteCard(d){const f=d.fossil,n=f.pts.length,u=f.pts.filter(p=>p[4]).len
   <div class="fmap" id="fmap"></div>
   <p class="distleg">${n-u?`<span class="lg"><span class="fd"></span>산출 ${n-u}건</span>`:''}${u?`<span class="lg"><span class="fd un"></span>불확실한 동정(?, cf.) ${u}건</span>`:''}</p>
   ${f.fm.length?`<p class="fms"><b>지층</b> ${f.fm.map(x=>`${esc(x[0])} <span class="src">${x[1]}</span>`).join(' · ')}</p>`:''}
-  <p class="src">산지: Paleobiology Database(CC BY 4.0) · 옛 지형: PALEOMAP, Scotese &amp; Wright 2018(CC BY 4.0)</p></div>`}
+  <p class="src">Paleobiology Database · Scotese &amp; Wright 2018 (CC BY 4.0)</p></div>`}
 let FWORLD=null;
 function drawSites(d){const f=d.fossil,box=document.getElementById('fmap');if(!box)return;
   const draw=async m=>{const k=m==='p'?2:0;let bg;
