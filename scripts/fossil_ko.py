@@ -5,7 +5,7 @@
     python scripts/fossil_ko.py next --chars 300000  # 다음 작업 준비(translation_review/fossil_in/, fossil_batches.json)
     python scripts/fossil_ko.py check                # 검사 후 합치기(translation_review/fossil_out/ → data/fossil_ko/)
 
-검사·합치기·조각 합산은 종 문서와 같은 scripts/wiki_ko.py 를 쓴다. 순서: 관용명이 있는 속(국립국어원·한국 산) → 사진이 있는 속 → 나머지, 각각 시트 순서.
+검사·합치기·조각 합산은 종 문서와 같은 scripts/wiki_ko.py 를 쓴다. 순서: 일부만 옮긴 속 → 관용명이 있는 속(국립국어원·한국 산) → 사진이 있는 속 → 나머지, 각각 시트 순서.
 일부만 옮긴 옛 번역(partial)은 전문으로 다시 옮긴다.
 """
 import json
@@ -36,7 +36,7 @@ def queue():
         done = W.load(W.FINAL / W.fname(g))
         if done and not done.get("partial"):
             continue
-        out.append((0 if trade else 1 if m.get("photos") else 2, g, size(w)))
+        out.append((-1 if done else 0 if trade else 1 if m.get("photos") else 2, g, size(w)))
     return [(g, c) for _, g, c in sorted(out, key=lambda x: x[0])]
 
 
