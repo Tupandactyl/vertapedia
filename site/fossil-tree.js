@@ -33,7 +33,7 @@
       return '<rect x="'+a+'" y="2" width="'+(b-a)+'" height="17" fill="'+p[2]+'"/><text x="'+(a+b)/2+'" y="15">'+(tw(p[0],11)<b-a?p[0]:p[0].slice(0,sm?2:9))+'</text>'}).join('')+
       (sm?'':ep.map(function(p){var a=x(p[3]),b=x(p[4]);return '<rect x="'+a+'" y="20" width="'+(b-a)+'" height="15" fill="'+p[2]+'"/>'+(b-a>24?'<text x="'+(a+b)/2+'" y="31.5" style="font-weight:400">'+p[0]+'</text>':'')}).join(''))+
       [250,200,150,100].concat(sm?[]:[225,175,125,75]).map(function(m){return '<text class="tk" x="'+Math.max(CX+9,x(m))+'" y="'+(sm?31:47)+'">'+m+'</text>'}).join('')+
-      '<text class="tk" style="text-anchor:start" x="'+X0+'" y="'+(sm?31:47)+'">'+(sm?'단위 백만 년 전':'막대: 살았던 시대(백만 년 전)')+'</text></svg>';
+      '<text class="tk" style="text-anchor:start" x="'+X0+'" y="'+(sm?31:47)+'">'+(sm?'단위 백만 년 전':'막대: 발굴지 연대(백만 년 전)')+'</text></svg>';
     var g=[251.9,201.4,143.1,66].map(function(m){return '<line class="gd" x1="'+x(m)+'" x2="'+x(m)+'" y1="0" y2="'+H+'"/>'}).join('');
     var br='',nd=[],id=0,N={};
     (function e(v,px){var nx=v.tip?X1:X0+step*v.d;br+='M'+px.toFixed(1)+' '+v.y+'H'+nx.toFixed(1);if(v.tip)return;

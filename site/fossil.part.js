@@ -11,19 +11,14 @@ function chipsOf(d){const f=d.fossil,c=[];
   if(f.species.length)c.push(`<span class="chip">${f.species.length}종</span>`);
   if(f.note){const m=/^이명\(synonym\) → (\w+)$/.exec(f.note);c.push(`<span class="chip">${m?`이명 → ${gPage(m[1],`<i>${esc(m[1])}</i>`)}`:esc(f.note)}</span>`)}
   return c}
-// 살았던 시대: 보전 현황 칸과 같은 모양. 칸은 층서표의 세(전기·중기·후기), 산 시기에 걸친 칸만 켠다
+// 발굴지 연대: 보전 현황(iucnCard)과 같은 칸(.iucnscale .lv)을 쓴다. 해당 시대만 색을 채우고 나머지는 위 줄만.
+// 시대는 칸이, 출처는 산지 지도와 더 보기가 보여 주므로 이름 줄에는 절만, 작은 줄에는 연대만 적는다
 function ageCard(d){const f=d.fossil;if(!f.age)return '';
-  const [a,b]=f.age,on=e=>e[4]>b+.05&&e[5]<a-.05,hit=[];
-  const cells=PERIODS.map(p=>{const es=EPOCHS.filter(e=>e[0]===p[0]);
-    return `<div class="agep" style="flex:${es.length}"><b>${esc(p[0])}</b><div>${es.map(e=>{const o=on(e);if(o)hit.push(e);return `<span class="ae${o?' on':''}" style="--c:${e[3]}" title="${esc(e[0]+' '+e[1])} · ${maK(e[4])}~${maK(e[5])} 년 전">${esc(e[1])}</span>`}).join('')}</div></div>`}).join('');
-  const F=hit[0],L=hit[hit.length-1],one=F===L;
-  const ko=!F?'':one?`${F[0]} ${F[1]}`:F[0]===L[0]?`${F[0]} ${F[1]}~${L[1]}`:`${F[0]} ${F[1]}~${L[0]} ${L[1]}`,en=!F?'':one?F[2]:`${F[2]} – ${L[2]}`;
-  return `<div class="card iucncard agecard"><h3 class="iucnh">살았던 시대 <span>Geological age</span></h3>
-    <div class="agescale" role="img" aria-label="${esc(ko)}, ${maK(a)}~${maK(b)} 년 전">${cells}</div>
-    <p class="iucnname">${F?`<span class="dot" style="background:${F[3]}"></span><b>${esc(ko)}</b> <i>${esc(en)}</i>`:''}</p>
-    <p class="agema">${maK(a)}~${maK(b)} 년 전</p>
-    ${f.stages.length?`<p class="stg">${f.stages.map(s=>`<span><i style="background:${s[1]}"></i>${esc(s[0])}</span>`).join('')}</p>`:''}
-    <small class="iucnsrc">Paleobiology Database · 국제지질연대층서표 한글판</small></div>`}
+  const [a,b]=f.age,S=f.stages,on=e=>e[4]>b+.05&&e[5]<a-.05,A=S[0],Z=S[S.length-1],K=!A?[]:A===Z?[A[0]]:[A[0]+'~',Z[0]];
+  return `<div class="card iucncard agecard"><h3 class="iucnh">발굴지 연대 <span>Age of localities</span></h3>
+    <div class="iucnscale" role="img" aria-label="${esc(f.epoch.join(', '))}">${PERIODS.map(p=>`<span class="agep" style="grid-column:span ${EPOCHS.filter(e=>e[0]===p[0]).length}">${esc(p[0])}</span>`).join('')}${EPOCHS.map(e=>`<span class="lv${on(e)?' on':''}${e[2]==='Early Triassic'?' dk':''}" style="--c:${e[3]}" title="${esc(e[0]+' '+e[1])} · ${maK(e[4])}~${maK(e[5])} 년 전">${esc(e[1])}</span>`).join('')}</div>
+    ${A?`<p class="iucnname"><b>${K.map(s=>`<span>${esc(s)}</span>`).join('')}</b> <i>${(A===Z?[A[2]]:[A[2]+'–',Z[2]]).map(s=>`<span>${esc(s)}</span>`).join('')}</i></p>`:''}
+    <small class="iucnsrc">${maK(a)}~${maK(b)} 년 전</small></div>`}
 const auYear=s=>s?` <span class="src">${esc(s)}</span>`:'';
 function spCard(d){const f=d.fossil;
   if(f.species.length)return `<div class="card"><h3>종 <span class="src">${f.species.length}종</span></h3><ul class="fsp">${f.species.map(s=>`<li><b>${esc(s.ko)}</b>${s.type?' <span class="ty">모식종</span>':''}<br><i>${esc(s.sci)}</i>${auYear(s.author)}${s.syn.length?`<details><summary>이명 ${s.syn.length}개</summary><ul class="syn">${s.syn.map(n=>`<li><i>${esc(n[0])}</i>${auYear(n[1])}</li>`).join('')}</ul></details>`:''}</li>`).join('')}</ul></div>`;

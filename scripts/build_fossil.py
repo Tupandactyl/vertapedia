@@ -148,7 +148,7 @@ def rec(r, i):
     moved = [dict(sci=n, ko=ko_sp(n), author=au, to=a, rel=("의문명" if "nomen dubium" in d else "무효명" if "nomen" in d else "이명" if "synonym" in d else "옮김"), page=a.split()[0] in NAME, rk=rk)
              for n, au, a, d, rk in x.get("moved", []) if "subgroup" not in d] if not sp else []
     fam = r["과"] or None
-    f = dict(age=age, stages=[[u["ko"], u["color"]] for u in st], epoch=epochs(st), pts=[o[:5] for o in occ], ma=at, cc=cc.most_common(), fm=fm.most_common(8),
+    f = dict(age=age, stages=[[u["ko"], u["color"], u["en"], UID[u["parent"]]["full"]] for u in st], epoch=epochs(st), pts=[o[:5] for o in occ], ma=at, cc=cc.most_common(), fm=fm.most_common(8),
              species=species, moved=moved, note=note or None, tab=tab)
     w, k = m.get("wiki"), load(DATA / "fossil_ko" / f"{g}.json")
     d = dict(group="FOSSIL", sci=g, name=NAME[g], status="translit", en=None, author=r["명명자"] or x.get("au"), rationale=r.get("명칭 근거") or None,
@@ -290,7 +290,7 @@ parts = []
 
 
 def item(d, typ):
-    """과 문서의 종 칸(spItem)과 같은 모양. 오른쪽 칸에는 살았던 시대, 이명·의문명이면 그 사실"""
+    """과 문서의 종 칸(spItem)과 같은 모양. 오른쪽 칸에는 발굴지 연대, 이명·의문명이면 그 사실"""
     ep, note = d["fossil"]["epoch"], d["fossil"]["note"] or ""
     if valid(d):
         right = f'<span class="st age">{e(ep[0] if len(ep) == 1 else ep[0] + "~" + (ep[-1].split()[-1] if ep[0].split()[0] == ep[-1].split()[0] else ep[-1]))}</span>' if ep else ""
@@ -309,7 +309,7 @@ for tab, (sci, _) in TABS.items():
                    + "".join(item(d, bool(k) and TYPEG.get(k[0]) == d["sci"]) for d in v) + "</ul></article>" for k, v in by.items())
     parts.append((tab, len(ds), f'<div class="fgrp" id="list-g-{sci}" data-t="{e(tab)}"{"" if not parts else " hidden"}>{fams}</div>'))
 tabs = "".join(f'<button type="button" data-g="g-{TABS[t][0]}" aria-pressed="{"true" if i == 0 else "false"}">{t} <small>{n}</small></button>' for i, (t, n, _) in enumerate(parts))
-desc = f"공룡과 익룡 {len(recs):,}속. 속마다 화석 사진, 살았던 시대, 화석 산지, 종 목록을 싣는다."
+desc = f"공룡과 익룡 {len(recs):,}속. 속마다 화석 사진, 발굴지 연대, 화석 산지, 종 목록을 싣는다."
 idx = (SITE / "fossil.template.html").read_text(encoding="utf-8")
 tree_page = idx
 for a, b in {"{{TAGS}}": tags(None, "fossil.html", "공룡·익룡", desc), "{{TABS}}": tabs, "{{LIST}}": "".join(p[2] for p in parts), "{{N}}": f"{len(recs):,}",
@@ -324,7 +324,7 @@ if lost:
     print("분기도에 자리가 없는 속(scripts/fetch_fossil_tree.py 를 다시 돌린다):", ", ".join(lost))
 per = [[u["ko"], u["full"], u["color"], u["base"], u["top"], u["rank"]] for u in UNITS if u["rank"] in ("period", "epoch") and u["base"] < 253 and u["top"] >= 66]
 (SITE / "data" / "fossil.tree.json").write_text(dump(dict(t=trees, per=per)), encoding="utf-8")
-tree_page = tree_page.replace("{{TAGS}}", tags(None, "fossil-tree.html", "공룡·익룡 분기도", "공룡과 익룡의 속을 분류 체계에 따라 그린 분기도. 속마다 살았던 시대를 막대로 보인다."))
+tree_page = tree_page.replace("{{TAGS}}", tags(None, "fossil-tree.html", "공룡·익룡 분기도", "공룡과 익룡의 속을 분류 체계에 따라 그린 분기도. 속마다 발굴지 연대를 막대로 보인다."))
 a, b = tree_page.index('  <div class="fview">'), tree_page.index("</main>")
 tree_page = tree_page[:a] + '  <div class="fview"><a href="fossil.html">목록</a><b>분기도</b></div>\n  <div id="ft"></div>\n' + tree_page[b:]
 a = tree_page.index("<script>\n(function")

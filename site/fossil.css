@@ -1,14 +1,13 @@
 /* 공룡·익룡 속 문서와 모아보기에서만 읽는다 */
 body.sp .cols>.distsec .distcard.fsite{display:block}.fsite .fmap{max-width:900px}
 .kd{font-weight:700}.navtree{display:none!important}
-.stg{margin:0 0 8px;font-size:13px;display:flex;flex-wrap:wrap;gap:4px 12px}.stg i{display:inline-block;width:10px;height:10px;margin-right:5px}
 .fsp{list-style:none;margin:0;padding:0}.fsp li{padding:8px 0;border-top:1px solid var(--line);line-height:1.5}.fsp li:first-child{border-top:0;padding-top:0}.fsp .ty{font-size:11.5px;color:var(--moss)}.fsp details{font-size:12.5px;color:var(--muted)}.fsp summary{cursor:pointer}
 .mtabs{display:flex;gap:16px;margin:0 0 8px}.mtabs button{font:inherit;font-size:13.5px;background:none;border:0;border-bottom:2px solid transparent;padding:3px 0;color:var(--muted);cursor:pointer}.mtabs button[aria-pressed=true]{color:var(--ink);font-weight:700;border-color:var(--moss)}
 .fmap svg{display:block;width:100%;height:auto}.fmap .sea{fill:var(--sea)}.fmap .land{fill:var(--land);stroke:var(--sea);stroke-width:.25}.fmap circle{fill:#e0412b;stroke:#fff;stroke-width:.45}.fmap circle.un{fill:none;stroke:#e0412b;stroke-width:.7}
 .fd{display:inline-block;width:10px;height:10px;border-radius:50%;background:#e0412b;margin-right:6px}.fd.un{background:none;box-shadow:inset 0 0 0 2px #e0412b}.fms{font-size:13.5px;margin:6px 0}
 .fsp .syn{list-style:none;margin:4px 0 0;padding:0}.fsp .syn li{border:0;padding:2px 0}.fsum{font-size:16px}.chip a{color:inherit}
-/* 살았던 시대: 보전 현황(.iucnscale) 과 같은 칸 */
-.agescale{display:flex;gap:9px}.agep{min-width:0}.agep>b{display:block;font-size:11.5px;font-weight:600;color:var(--muted);margin:0 0 4px;white-space:nowrap}
-.agep>div{display:flex;gap:3px}.ae{flex:1;min-width:0;text-align:center;font-size:11px;font-weight:700;line-height:1.2;padding:7px 0;border-radius:5px;color:var(--muted);background:color-mix(in srgb,var(--c) 22%,transparent)}
-.ae.on{background:var(--c);color:#1b1b1b;transform:translateY(-1px);box-shadow:0 2px 6px rgba(0,0,0,.25);outline:2px solid rgba(0,0,0,.08)}
-.agecard .iucnname i{font-size:14px}.agema{margin:0 0 6px;font-size:14px}.agecard .stg{color:var(--muted)}
+/* 발굴지 연대: 보전 현황(.iucnscale .lv, vp.css)과 같은 칸. 색만 층서표 색 */
+.agecard .iucnscale{grid-template-columns:repeat(8,1fr)}.agep{font-size:11px;color:var(--muted);padding-bottom:2px}
+.agecard .iucnscale .lv{border-color:var(--c)}.agecard .iucnscale .lv.on{background:var(--c);color:#1d1a12!important}.agecard .iucnscale .lv.on.dk{color:#fff!important}
+.agecard .iucnname span{display:inline-block;white-space:nowrap}
+.agecard .iucnname{line-height:1.35;row-gap:1px;margin-bottom:5px}
