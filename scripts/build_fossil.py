@@ -9,6 +9,7 @@ import html
 import json
 import re
 import shutil
+import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import unquote
@@ -188,6 +189,8 @@ if (ROOT / "translation_review").exists():
         ko=ALLKO, order=[[r["학명"], bool(r["관용명"]), not r.get("비고", "").startswith(fossil_tree.INVALID)] for r in rows],
         info={d["sci"]: dict(group=d["fossil"]["tab"], family=d["fam"], age_ma=d["fossil"]["age"], epoch=d["fossil"]["epoch"], stages=[s[0] for s in d["fossil"]["stages"]],
                              species=[[s["sci"], s["ko"], s["author"]] for s in d["fossil"]["species"]], author=d["author"], status=d["fossil"]["note"]) for d in recs})), encoding="utf-8")
+if "--names" in sys.argv:  # 번역용 이름표만 만들고 끝낸다(사이트를 짓지 않은 클라우드 세션)
+    sys.exit(print("이름표", len(recs)))
 # 순서: 탭 → 과(가장 이른 출현 시기가 오래된 순, 과 미정은 끝) → 속(출현 시기 순, 시대 자료가 없으면 끝).
 # 과의 시기는 유효한 속으로만 잰다(이명·의문명뿐인 과는 그 속들로)
 valid = lambda d: not (d["fossil"]["note"] or "").startswith(fossil_tree.INVALID)
