@@ -24,7 +24,7 @@ from sheets_api import Sheet
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
-SKIP_TABS = {"과단위 번역", "지정관리종목록", "통합목록"}
+SKIP_TABS = {"과단위 번역", "지정관리종목록", "통합목록", "익룡", "용각류", "수각류", "조반류"}
 HEADS = dict(sci="학명", genus="속명", ep="종명", ssp="Subspecies", author="Author")  # 열 번호는 머리글로 찾는다(열이 끼어도 어긋나지 않게)
 EN_H, NOTE_H = "영명", "비고 (Reptile Database 대조)"
 TODAY = date.today().isoformat()

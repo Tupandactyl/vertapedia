@@ -23,7 +23,7 @@ from sheets_api import API, Sheet
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 PINK = {"red": 0.98823529, "green": 0.89411765, "blue": 0.9254902}  # #FCE4EC
-SKIP_TABS = {"과단위 번역", "지정관리종목록", "통합목록"}
+SKIP_TABS = {"과단위 번역", "지정관리종목록", "통합목록", "익룡", "용각류", "수각류", "조반류"}
 UNPLACED = "미분류"
 OLD_UNPLACED = ("(아속 미정)",)  # 옛 꼴
 SUB_RE = re.compile(r"^([A-Z][a-z]+) \(([^)]+)\)$")
