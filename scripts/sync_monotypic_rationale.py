@@ -25,7 +25,7 @@ from sheets_api import Sheet
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parent.parent
 TEXT = "1종만을 포함하므로 종명을 그대로 사용함"
-SKIP_TABS = ("통합목록", "지정관리종목록", "과단위 번역")
+SKIP_TABS = ("통합목록", "지정관리종목록", "과단위 번역", "익룡", "용각류", "수각류", "조반류")
 
 
 def col_letter(i):

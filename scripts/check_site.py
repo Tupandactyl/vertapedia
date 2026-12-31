@@ -42,7 +42,7 @@ def check_js():
         return
     targets = [p for p in SITE.glob("*.js")]
     pages = [p for p in SITE.glob("*.html") if ".template." not in p.name and ".mock." not in p.name]
-    for sub in ("sp", "fam"):  # 같은 껍데기를 쓰므로 하나씩만
+    for sub in ("sp", "fam", "genus"):  # 같은 껍데기를 쓰므로 하나씩만
         first = next((SITE / sub).glob("*.html"), None)
         if first:
             pages.append(first)
@@ -91,9 +91,20 @@ def check_data():
         c = d.get("iucn")
         if c and c.split(" ")[0] not in IUCN:
             bad_iucn.append(f"{d.get('sci')}={c}")
+    fossils = list((SITE / "genus").glob("*.html"))
+    if len(fossils) < 1500:
+        fail(f"공룡·익룡 속 문서가 {len(fossils)}개뿐 (최소 1500)")
+    for f in fossils:
+        m = SPD.search(f.read_text(encoding="utf-8"))
+        d = json.loads(m.group(1)) if m else {}
+        if d.get("sci") != f.stem or not d.get("name") or not re.search("[가-힣]", d["name"]):
+            fail(f"genus/{f.name}: 속 자료나 이름이 없음")
+        for x in (d.get("prev"), d.get("next")):
+            if x and not (SITE / "genus" / f"{x['sci']}.html").exists():
+                fail(f"genus/{f.name}: 이웃 문서 {x['sci']} 가 없음")
     if bad_iucn:
         fail(f"알 수 없는 IUCN 등급 {len(bad_iucn)}종: " + ", ".join(bad_iucn[:5]))
-    for name in ("index.html", "sp.js", "sp.css", "data"):
+    for name in ("index.html", "sp.js", "sp.css", "fossil.js", "fossil.css", "fossil.html", "fossil-tree.html", "data/fossil.tree.json", "data"):
         if not (SITE / name).exists():
             fail(f"{name} 가 없음")
     print(f"  종 문서 {len(files)}개 검사", flush=True)

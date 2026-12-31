@@ -12,9 +12,10 @@ load = lambda name, default=None: json.loads((DATA / name).read_text(encoding="u
 e = html.escape
 
 
-def guideline():
-    """지침 원문(data/naming_guideline.md) → (HTML, 조 목차)"""
-    lines = (DATA / "naming_guideline.md").read_text(encoding="utf-8").splitlines()
+def guideline(name="naming_guideline.md", pre="a"):
+    """지침 원문(data/*.md) → (HTML, 조 목차). *학명* 은 기울여 적는다"""
+    e = lambda s: re.sub(r"\*([^*]+)\*", r"<i>\1</i>", html.escape(s))
+    lines = (DATA / name).read_text(encoding="utf-8").splitlines()
     body, toc = [], []
     for raw in lines[1:]:
         line = raw.strip()
@@ -24,13 +25,13 @@ def guideline():
         if m:
             if toc:
                 body.append("</section>")
-            toc.append(f'<a href="#a{m[1]}"><span class="no">제{m[1]}조</span><span class="t">{e(m[2])}</span></a>')
-            body.append(f'<section id="a{m[1]}"><h3>제{m[1]}조 <span>{e(m[2])}</span></h3>')
+            toc.append(f'<a href="#{pre}{m[1]}"><span class="no">제{m[1]}조</span><span class="t">{e(m[2])}</span></a>')
+            body.append(f'<section id="{pre}{m[1]}"><h3>제{m[1]}조 <span>{e(m[2])}</span></h3>')
         elif re.match(r"[가나다라]\. ", line):
             body.append(f'<p class="rank">{e(line)}</p>')
         elif raw.startswith("  "):
             body.append(f'<p class="item">{e(line)}</p>')
-        elif line[0] in "①②③④⑤":
+        elif line[0] in "①②③④⑤⑥⑦⑧⑨⑩⑪⑫":
             body.append(f'<p class="clause">{e(line)}</p>')
         else:
             body.append(f"<p>{e(line)}</p>")
@@ -76,9 +77,10 @@ if ambiguous:
 refs = "\n".join(f'<li id="ref-{e(r["id"])}">{e(r["text"])}{f" <a href=\"{e(r["url"])}\">↗</a>" if r.get("url") else ""}<small>{e(r["use"])}</small></li>'
                  for r in load("references.json", []) if r["id"] != "ebird")
 body, toc = guideline()
+body2, toc2 = guideline("naming_guideline_sci.md", "s")
 built = datetime.now(timezone(timedelta(hours=9))).strftime("%Y-%m-%d %H:%M KST")
 out = (SITE / "review.template.html").read_text(encoding="utf-8")
-for key, val in dict(GUIDELINE=body, TOC=toc, ROWS=table, NROWS=str(len(rows)), CHANGES=changes_html, REFS=refs, BUILT=built).items():
+for key, val in dict(GUIDELINE=body, TOC=toc, GUIDELINE2=body2, TOC2=toc2, ROWS=table, NROWS=str(len(rows)), CHANGES=changes_html, REFS=refs, BUILT=built).items():
     out = out.replace("{{" + key + "}}", val)
 (SITE / "review.html").write_text(out, encoding="utf-8")
 print("site/review.html", len(out) // 1024, "KB · 분류 변동", len(rows), "· 국명 변경", len(changes))

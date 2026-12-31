@@ -36,6 +36,9 @@ h3 span{font-weight:500}
 .toc a:hover .t{color:var(--moss);text-decoration:underline}
 .toc .no{flex:none;width:3.4em;color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
 .toc .t{min-width:0}
+.gtabs{display:flex;gap:22px;border-bottom:1px solid var(--line);margin:0 0 16px}
+.gtabs button{font:inherit;font-size:16px;background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;padding:6px 0;color:var(--muted);cursor:pointer}
+.gtabs button[aria-pressed=true]{color:var(--ink);font-weight:700;border-color:var(--moss)}
 .law p{margin:8px 0}
 .law .clause{padding-left:1.3em;text-indent:-1.3em}
 .law .rank{font-weight:600;margin:12px 0 2px 1.3em}
@@ -63,10 +66,20 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--moss);outline-offs
   </header>
 
   <h1>명칭 부여 기준</h1>
+  <div class="gtabs" role="group" aria-label="지침 고르기"><button type="button" data-g="a" aria-pressed="true">국명 표기 지침</button><button type="button" data-g="s" aria-pressed="false">학명 표기 지침</button></div>
+  <div id="ga">
   <p class="lead">생물 국명의 채택 및 제정에 관한 편집 지침</p>
   <nav class="box toc" aria-label="조 목차">{{TOC}}</nav>
   <div class="law">
 {{GUIDELINE}}
+  </div>
+  </div>
+  <div id="gs" hidden>
+  <p class="lead">생물 학명의 한글 표기에 관한 편집 지침</p>
+  <nav class="box toc" aria-label="조 목차">{{TOC2}}</nav>
+  <div class="law">
+{{GUIDELINE2}}
+  </div>
   </div>
 
   <h2>분류 변동이 있는 종</h2>
@@ -90,4 +103,16 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--moss);outline-offs
   <ol class="refs">{{REFS}}</ol>
   <p class="built">자료 기준: {{BUILT}}</p>
 </div>
+<script>
+// 국명 지침(#a1…)과 학명 지침(#s1…)을 고른다. 주소에 조 번호가 있으면 그 지침을 연다
+(function(){
+  var show=function(g){['a','s'].forEach(function(k){document.getElementById('g'+k).hidden=k!==g});
+    document.querySelectorAll('.gtabs button').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.g===g))})};
+  var byHash=function(){var h=location.hash.slice(1);if(!h)return;if(h==='sci'){show('s');return}
+    if(/^s\d+$/.test(h))show('s');else if(/^a\d+$/.test(h))show('a');else return;
+    var x=document.getElementById(h);if(x)x.scrollIntoView()};
+  document.querySelectorAll('.gtabs button').forEach(function(b){b.onclick=function(){show(b.dataset.g);history.replaceState(null,'',b.dataset.g==='s'?'#sci':location.pathname)}});
+  addEventListener('hashchange',byHash);byHash();
+})();
+</script>
 </html>

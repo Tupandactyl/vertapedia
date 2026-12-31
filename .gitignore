@@ -57,3 +57,8 @@ site/sitemap-all.xml
 
 # 로컬 파이썬 가상환경
 .venv/
+# scripts/build_fossil.py 가 만드는 공룡·익룡 문서
+site/genus/
+site/fossil.html
+site/fossil-tree.html
+site/fossil.js

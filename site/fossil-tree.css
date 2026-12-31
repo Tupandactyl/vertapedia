@@ -1,0 +1,15 @@
+/* 공룡·익룡 분기도(fossil-tree.html)에서만 읽는다 */
+.ftbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin:0 0 6px;font-size:14px}
+.ftseg{display:flex;border:1px solid var(--line);border-radius:4px}
+.ftseg button{font:inherit;background:none;border:0;color:var(--muted);padding:0 13px;min-height:36px;cursor:pointer}
+.ftseg button+button{border-left:1px solid var(--line)}.ftseg button[aria-pressed=true]{color:var(--ink);font-weight:700;background:var(--moss-soft)}
+.ftcr{font-size:14px;margin:4px 0 8px;line-height:1.7}.ftcr button{font:inherit;background:none;border:0;padding:0;color:var(--moss);cursor:pointer;text-decoration:underline}.ftcr b{font-weight:700}
+.ftax{position:sticky;top:0;z-index:5;background:var(--bg);display:block}
+.ftax text{font:600 11px var(--body);fill:#1d2621;text-anchor:middle}.ftax .tk{font-weight:400;font-size:10.5px;fill:var(--muted)}
+svg.ft{display:block;font-family:var(--body)}
+.ft .br{fill:none;stroke:var(--muted);stroke-width:1.1;opacity:.75}.ft .gd{stroke:var(--line);stroke-width:1}
+.ft .nd{fill:var(--moss);cursor:pointer}.ft .nl{font-size:11px;fill:var(--moss);cursor:pointer;paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.ft .rw text{font-size:13px;fill:var(--ink)}.ft .rw .n{font-size:11px;fill:var(--muted)}.ft .rw.g text{font-weight:600;cursor:pointer}.ft .rw.o text{fill:var(--muted);font-weight:400}
+.ft .hb{fill:transparent}.ft .rw:hover .hb{fill:var(--moss-soft)}.ft a{text-decoration:none}
+.ft .bar{fill:var(--moss)}.ft .rg{fill:var(--moss);opacity:.22}.ft .dn{fill:var(--moss);opacity:.3}
+.ftnote{font-size:12.5px;color:var(--muted);line-height:1.6;margin:14px 0 0;max-width:80ch}

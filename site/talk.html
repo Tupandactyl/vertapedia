@@ -54,7 +54,7 @@
     }
     return current;
   }).catch(()=>new Map());
-  const href=c=>{const [t,s]=c.page.split(':');return (t==='sp'?`sp/${encodeURIComponent(s)}.html`:`fam.html#${encodeURIComponent(s)}`)+'#talk'};
+  const href=c=>{const [t,s]=c.page.split(':');return (t==='sp'?`${s.includes('_')||s.includes(' ')?'sp':'genus'}/${encodeURIComponent(s)}.html`:`fam.html#${encodeURIComponent(s)}`)+'#talk'};
   const famHref=c=>`fam/${encodeURIComponent(c.page.slice(4))}.html`;
   function row(c,current){
     const url=c.page.startsWith('fam:')?famHref(c):href(c);

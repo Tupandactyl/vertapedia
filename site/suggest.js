@@ -21,8 +21,9 @@
   var rows = null, loading = null;
   function load() {
     if (rows || loading) return loading;
-    loading = fetch("data/names.min.json", {cache: 'no-cache'}).then(function (r) { return r.json(); }).then(function (d) {
-      rows = d.map(function (r) {
+    var get = function (u) { return fetch(u, {cache: 'no-cache'}).then(function (r) { return r.json(); }); };
+    loading = Promise.all([get("data/names.min.json"), get("data/fossil.min.json").catch(function () { return []; })]).then(function (d) {
+      rows = d[0].concat(d[1]).map(function (r) {
         var al = function (label) { return (r[10] || []).filter(function (x) { return x[0] === label; }).map(function (x) { return key(x[1]); }); };
         var nk = al("북한 동물명"), tr = al("국내 관용명"), mo = al("국가기관 지정명"), ss = (r[7] || []).map(function (x) { return key(x[1]); }).filter(Boolean);
         var a = nk.concat(tr, mo, ss).filter(Boolean);
@@ -67,6 +68,7 @@
   }
   var href = function (r) {
     var s = encodeURIComponent(r[2].replace(/ /g, "_"));
+    if (r[0] === "F") return "genus/" + s + ".html";
     if (r[1] === "s" || r[1] === "f") return (r[1] === "s" ? "sp/" : "fam/") + s + ".html";
     return "find.html?q=" + encodeURIComponent(r[2]);
   };

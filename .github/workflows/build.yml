@@ -89,6 +89,7 @@ jobs:
           python scripts/cover_picks.py candidates
           python scripts/build_phylo.py
           python scripts/build_review.py
+          python scripts/build_fossil.py
       - name: 배포 전 점검 (자바스크립트 문법·종 문서 자료)
         if: steps.plan.outputs.deploy == 'true'
         run: |

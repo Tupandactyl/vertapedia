@@ -52,3 +52,10 @@ Vertapedia(한국어 조류·파충류 이름 사전)의 종 문서에 실을 �
 
 ## 마무리
 다른 파일은 고치지 않고, git 명령도 쓰지 않는다. 사용량을 아끼려고 입력은 한 파일씩 읽고, 스크립트 검사는 돌리지 않는다(작업 끝에 따로 돌린다). 끝나면 "완료 N종"과 정말 눈에 띄는 문제만 세 줄 안으로 보고한다.
+
+## 지질 시대 이름
+국제지질연대층서표 한글판(대한지질학회 옮김, v2023/04·v2024/12)의 표기만 쓴다. 한자식 옛 이름(중신세, 선신세, 갱신세, 홍적세, 점신세, 완신세, 고제3기, 신제3기)이나 임의 음역(캄파니아절, 젤라시안절, 알브절)은 쓰지 않는다.
+- 기: 제4기(Quaternary), 신진기(Neogene), 고진기(Paleogene), 백악기(Cretaceous), 쥐라기(Jurassic), 트라이아스기(Triassic), 페름기(Permian), 석탄기(Carboniferous), 데본기(Devonian), 실루리아기(Silurian), 오르도비스기(Ordovician), 캄브리아기(Cambrian)
+- 세: 홀로세(Holocene), 플라이스토세(Pleistocene), 플라이오세(Pliocene), 마이오세(Miocene), 올리고세(Oligocene), 에오세(Eocene), 팔레오세(Paleocene). 백악기·쥐라기·트라이아스기는 '백악기 후기'처럼 기 이름 뒤에 전기·중기·후기를 붙인다.
+- 절: 메갈라야절(Meghalayan), 노스그립절(Northgrippian), 그린란드절(Greenlandian), 후기(Upper Pleistocene), 지바절(Chibanian), 칼라브리아절(Calabrian), 젤라절(Gelasian), 피아첸차절(Piacenzian), 장클레절(Zanclean), 메시나절(Messinian), 토르토나절(Tortonian), 세라발레절(Serravallian), 랑게절(Langhian), 부르디갈라절(Burdigalian), 아킨텐절(Aquitanian), 카티절(Chattian), 루펠절(Rupelian), 프리아보나절(Priabonian), 바턴절(Bartonian), 루테티아절(Lutetian), 이퍼르절(Ypresian), 타넷절(Thanetian), 셀란절(Selandian), 다니아절(Danian), 마스트리히트절(Maastrichtian), 캄파이나절(Campanian), 산토눔절(Santonian), 코냑절(Coniacian), 투로니아절(Turonian), 세노마눔절(Cenomanian), 알바절(Albian), 압트절(Aptian), 바렘절(Barremian), 오트리브절(Hauterivian), 발랑절(Valanginian), 베리아절(Berriasian), 티토누스절(Tithonian), 킴머리지절(Kimmeridgian), 옥스퍼드절(Oxfordian), 칼로비움절(Callovian), 바토니움절(Bathonian), 바조카에절(Bajocian), 알렌절(Aalenian), 토아르시움절(Toarcian), 플린스바흐절(Pliensbachian), 시네무룸절(Sinemurian), 에탕주절(Hettangian), 래티아절(Rhaetian), 노릭절(Norian), 카닉절(Carnian), 라딘절(Ladinian), 아니수스절(Anisian), 올레네크절(Olenekian), 인더스절(Induan), 창싱절(Changhsingian), 우지아핑절(Wuchiapingian), 캐피탄절(Capitanian), 워드절(Wordian), 로드절(Roadian), 쿤구르절(Kungurian), 아르틴스크절(Artinskian), 사크마라절(Sakmarian), 아셀절(Asselian)
+- 표에 없는 지역 시대(북아메리카 육상 포유류 시대 등)는 음역하고 처음에 원어를 함께 적는다.

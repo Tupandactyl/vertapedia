@@ -63,7 +63,7 @@ def main(apply):
     for which, g, h_sci, h_why in (("birds", "AVES", "SCIENTIFIC NAME", "해설"), ("reptiles", "REPTILIA", "학명", "명칭 근거")):
         sh = Sheet(which)
         tabs = [s["properties"]["title"] for s in sh.meta()["sheets"]]
-        tabs = [x for x in tabs if x not in ("통합목록", "지정관리종목록", "과단위 번역") and not x.startswith("과단위")]
+        tabs = [x for x in tabs if x not in ("통합목록", "지정관리종목록", "과단위 번역", "익룡", "용각류", "수각류", "조반류") and not x.startswith("과단위")]
         cells, seen, stat = [], set(), collections.Counter()
         for tab, vals in sh.values_many(tabs).items():
             h = [str(x).strip() for x in vals[0]] if vals else []
