@@ -9,13 +9,13 @@
       return { "<": "&lt;", ">": "&gt;", "&": "&amp;", '"': "&quot;" }[c];
     });
   };
-  var RANK = { o: "목", u: "아목", p: "상과", f: "과", s: "아과", g: "속", h: "아속" };
-  var GROUP = { A: "조류", R: "파충류" };
+  var RANK = { o: "목", u: "아목", p: "상과", f: "과", s: "아과", g: "속", h: "아속", c: "", fg: "속" };
+  var GROUP = { A: "조류", R: "파충류", F: "공룡·익룡" };  // F: data/fossil.drawer.json. 잎이 속이고, 마디의 n[4]는 이어질 주소
   var OPEN_FIRST = { Squamata: 1 };  // 처음부터 펴 두는 목(유린목)
   var isLeaf = function (n) { return !Array.isArray(n[3]); };
   var href = function (page, sci) {
     var s = encodeURIComponent(sci.replace(/ /g, "_"));
-    return page === "sp" ? "sp/" + s + ".html" : page === "fam" ? "fam/" + s + ".html" : page + ".html#" + s;
+    return page === "sp" ? (sci.indexOf(" ") < 0 ? "genus/" : "sp/") + s + ".html" : page === "fam" ? "fam/" + s + ".html" : page + ".html#" + s;
   };
 
   function count(n) {
@@ -46,8 +46,9 @@
       (ko ? '<span class="torig">' + (italic ? "<i>" + esc(sci) + "</i>" : esc(sci)) + "</span>" : "");
     // 과 이름 → 과 문서, 속 이름 → 그 속의 모식종 문서(n[4])
     var typeSp = rank === "g" ? n[4] : null;
-    var linked = (rank === "f" && /^[A-Z]/.test(sci)) || !!typeSp;
-    var to = typeSp ? href("sp", typeSp) : href("fam", sci);
+    var own = rank !== "g" && n[4];
+    var linked = !!own || (rank === "f" && /^[A-Z]/.test(sci)) || !!typeSp;
+    var to = own ? own : typeSp ? href("sp", typeSp) : href("fam", sci);
     el.innerHTML = '<div class="trow' + (isCur ? " current" : "") + '">' +
       '<button type="button" class="ttog" aria-expanded="false" aria-label="펼치기">▸</button>' +
       '<span class="trank">' + RANK[rank] + "</span>" +
@@ -101,11 +102,11 @@
   function index(data) {
     if (IDX && IDX_OF === data) return IDX;
     var out = [];
-    ["A", "R"].forEach(function (g) {
+    ["A", "R", "F"].forEach(function (g) {
       (function walk(list, path) {
         list.forEach(function (n, i) {
-          if (isLeaf(n)) { out.push({ g: g, r: "sp", sci: n[0], ko: n[1] || "", en: n[2] || "" }); return; }
-          if (n[0] !== "h" || n[2]) out.push({ g: g, r: n[0], sci: n[1], ko: n[2] || "", en: "", path: path.concat(i) });
+          if (isLeaf(n)) { out.push({ g: g, r: g === "F" ? "fg" : "sp", sci: n[0], ko: n[1] || "", en: n[2] || "" }); return; }
+          if (n[1] && (n[0] !== "h" || n[2])) out.push({ g: g, r: n[0], sci: n[1], ko: n[2] || "", en: "", path: path.concat(i) });
           walk(n[3], path.concat(i));
         });
       })(data[g] || [], []);
@@ -114,7 +115,7 @@
     IDX = out; IDX_OF = data;
     return out;
   }
-  var RORD = { o: 0, u: 1, p: 2, f: 3, s: 4, g: 5, h: 6, sp: 7 };
+  var RORD = { o: 0, u: 1, p: 2, f: 3, s: 4, g: 5, h: 6, sp: 7, c: 1, fg: 5 };
   function search(data, q) {
     q = q.trim().toLowerCase();
     if (!q) return [];
@@ -206,7 +207,8 @@
   window.VTree = function (box, data, opts) {
     opts = opts || {};
     var pg = null;  // 분기도에서 보고 있는 무리(A·R·X)
-    var mode = getMode();
+    var mode = getMode(), only = (opts.groups || []).join("") === "F";
+    if (only) mode = "drawer";  // 공룡·익룡의 분기도는 fossil-tree.html 에 있다
     box.innerHTML = '<div class="tbar"><div class="tmode" role="group" aria-label="분류군 보기">' +
       '<button type="button" data-m="drawer" aria-pressed="' + (mode === "drawer") + '">서랍</button>' +
       '<button type="button" data-m="phylo" aria-pressed="' + (mode === "phylo") + '">분기도</button></div>' +
@@ -216,7 +218,7 @@
       var inp = box.querySelector(".tsearch"), sug = box.querySelector(".tsugg"), list = [], sel = -1;
       var go = function (x) {
         var o2 = {}; for (var k in opts) o2[k] = opts[k];
-        if (x.r === "h" && mode === "phylo") { try { localStorage.setItem(MODE_KEY, "drawer"); } catch (e) {} }
+        if ((x.r === "h" || x.g === "F") && mode === "phylo") { try { localStorage.setItem(MODE_KEY, "drawer"); } catch (e) {} }
         o2.focus = x; o2.phyloGroup = pg === "X" ? "X" : x.g;
         o2.folded = (opts.folded || []).filter(function (g) { return g !== x.g; });
         window.VTree(box, data, o2);
@@ -248,7 +250,8 @@
     })();
     box.querySelectorAll(".tmode button").forEach(function (b) {
       b.onclick = function () {
-        if (b.dataset.m === getMode()) return;
+        if (only && b.dataset.m === "phylo") { location.href = BASE + "fossil-tree.html"; return; }
+        if (b.dataset.m === mode) return;
         try { localStorage.setItem(MODE_KEY, b.dataset.m); } catch (e) {}
         window.VTree(box, data, opts);
       };
@@ -256,7 +259,7 @@
     var inner = document.createElement("div");
     box.appendChild(inner);
     if (mode === "phylo") {
-      var groups = (opts.groups || ["A", "R"]).filter(function (g) { return data[g]; });
+      var groups = (opts.groups || ["A", "R"]).filter(function (g) { return data[g] && g !== "F"; });
       if (groups.length > 1) groups.push("X");  // X: 조류+파충류 한 계통수(주룡류 마디에서 악어목과 조류가 갈라짐)
       var GKEY = "vp-phylo-group";
       pg = groups[0];
@@ -265,10 +268,12 @@
       if (groups.length > 1) {
         var gs = document.createElement("div");
         gs.className = "tmode tgrp"; gs.setAttribute("role", "group"); gs.setAttribute("aria-label", "분기도 무리");
-        gs.innerHTML = groups.map(function (g) { return '<button type="button" data-g="' + g + '" aria-pressed="' + (g === pg) + '">' + (g === "X" ? "전체" : GROUP[g]) + "</button>"; }).join("");
+        gs.innerHTML = groups.map(function (g) { return '<button type="button" data-g="' + g + '" aria-pressed="' + (g === pg) + '">' + (g === "X" ? "전체" : GROUP[g]) + "</button>"; }).join("") +
+          (data.F ? '<button type="button" data-g="F" aria-pressed="false">' + GROUP.F + "</button>" : "");
         inner.appendChild(gs);
         gs.querySelectorAll("button").forEach(function (b) {
           b.onclick = function () {
+            if (b.dataset.g === "F") { location.href = BASE + "fossil-tree.html"; return; }
             if (b.dataset.g === pg) return;
             try { localStorage.setItem(GKEY, b.dataset.g); } catch (e) {}
             var o2 = {}; for (var k in opts) o2[k] = opts[k];
@@ -302,7 +307,7 @@
       var total = data[g].reduce(function (s, o) { return s + count(o); }, 0);
       var folded = (opts.folded || []).indexOf(g) >= 0;
       head.innerHTML = '<button type="button" class="ttog" aria-expanded="' + !folded + '">' + (folded ? "▸" : "▾") + "</button><b>" +
-        GROUP[g] + '</b> <small class="tn">' + total.toLocaleString() + "종</small>";
+        GROUP[g] + '</b> <small class="tn">' + total.toLocaleString() + (g === "F" ? "속</small>" : "종</small>");
       box.appendChild(head);
       var body = document.createElement("div");
       body.hidden = folded;

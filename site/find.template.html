@@ -88,7 +88,7 @@ button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(-
   <div class="search">
     <input id="q" type="search" placeholder="국명·학명·영명·초성 (예: 두견이, ㄷㄹㅁ, Gekko)" autocomplete="off">
     <div class="seg" role="group" aria-label="동물군">
-      <button aria-pressed="true" data-g="">전체</button><button aria-pressed="false" data-g="A">조류</button><button aria-pressed="false" data-g="R">파충류</button><a href="fossil.html">공룡·익룡</a>
+      <button aria-pressed="true" data-g="">전체</button><button aria-pressed="false" data-g="A">조류</button><button aria-pressed="false" data-g="R">파충류</button><button aria-pressed="false" data-g="F">공룡·익룡</button>
     </div>
   </div>
   <p class="count" id="count">목록을 불러오는 중입니다.</p>
@@ -164,7 +164,7 @@ function render(){
   if(!k){
     document.getElementById('count').textContent='';
     document.getElementById('more').hidden=true;
-    if(TREE)VTree(tb,TREE,{groups:g?[g]:['A','R']});
+    if(TREE)VTree(tb,TREE,{groups:g?[g]:['A','R','F']});
     return;
   }
   document.getElementById('count').textContent=`${hits.length.toLocaleString()}건`;
@@ -182,8 +182,8 @@ function render(){
   }).join(''):'<li class="empty">검색 결과 없음 · 학명·영명·초성(ㄷㄹㅁ)으로도 검색</li>';
   document.getElementById('more').hidden=hits.length<=limit;
 }
-fetch('data/tree.json', {cache: 'no-cache'}).then(r=>r.json()).then(d=>{TREE=d;if(!key(q))render()});
 const getJ=u=>fetch(u, {cache: 'no-cache'}).then(r=>r.json());
+Promise.all([getJ('data/tree.json'),getJ('data/fossil.drawer.json').catch(()=>null)]).then(([d,f])=>{TREE=d;if(f)TREE.F=f;if(!key(q))render()});
 Promise.all([getJ('data/names.min.json'),getJ('data/fossil.min.json').catch(()=>[])]).then(([a,b])=>{
   rows=a.concat(b).map(r=>Object.assign(r,{_n:key(r[3]),_k:key([r[3],r[2],r[4]].join(' '))+key((r[7]||[]).map(x=>x[1]+x[0]).join('')),
     _w:[r[2],r[4]].join(' ').toLowerCase().split(/[\s\-']+/).filter(Boolean),_c:cho(key(r[3])),

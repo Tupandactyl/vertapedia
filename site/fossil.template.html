@@ -64,7 +64,7 @@
     document.querySelectorAll('.fgrp').forEach(function(x){x.hidden=x.id!=='list-'+id});
     document.querySelectorAll('.ftabs button').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.g===id))})};
   document.querySelectorAll('.ftabs button').forEach(function(b){b.onclick=function(){show(b.dataset.g);history.replaceState(null,'','#'+b.dataset.g)}});
-  var h=function(){if(location.hash){show(location.hash.slice(1));scrollTo(0,0)}};addEventListener('hashchange',h);h();
+  var h=function(){var id=location.hash.slice(1),c=id&&document.getElementById(id);if(c&&c.className==='genus'){show(c.parentNode.id.slice(5));c.scrollIntoView()}else if(id){show(id);scrollTo(0,0)}};addEventListener('hashchange',h);h();
 })();
 </script>
 </html>

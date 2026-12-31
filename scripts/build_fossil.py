@@ -232,6 +232,8 @@ sub("<figcaption>${esc(credit(p))}", "<figcaption>${p.kind?`<b class=\"kd\">${es
 sub("  drawDist(d);", "  drawSites(d);")
 sub("'‹ 이전 종'", "'‹ 이전 속'")
 sub("'다음 종 ›'", "'다음 속 ›'")
+sub("then(t=>{TREE=t;drawTree()})", "then(t=>fetch('data/fossil.drawer.json').then(r=>r.json()).then(f=>{t.F=f;TREE=t;drawTree()}))")
+sub("const g=CUR.group==='AVES'?['A','R']:['R','A'];VTree(document.getElementById('tree'),TREE,{groups:g,folded:[g[1]],", "VTree(document.getElementById('tree'),TREE,{groups:['F','R','A'],folded:['R','A'],")
 sub("  if(w)links.push(", "  links.push(`<li><a href=\"https://paleobiodb.org/classic/basicTaxonInfo?taxon_name=${encodeURIComponent(d.sci)}\" target=\"_blank\" rel=\"noopener\">Paleobiology Database ↗</a><small>분류, 산지, 문헌</small></li>`);if(ph.length)links.push(`<li><a href=\"https://commons.wikimedia.org/wiki/Category:${encodeURIComponent(d.sci)}\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons ↗</a><small>화석 사진, 복원도</small></li>`);\n  if(w)links.push(")
 sub("function admCover(){", "function admCover(){return;")
 sub("fetch(`sp/${encodeURIComponent(sci)}.html`", "fetch(`genus/${encodeURIComponent(sci)}.html`")
@@ -315,7 +317,7 @@ for tab, (sci, _) in TABS.items():
     by = collections.OrderedDict()
     for d in ds:
         by.setdefault(tuple(d["fam"]) if d["fam"] else None, []).append(d)
-    fams = "".join(f'<article class="genus"><header>{(f"<b>{e(k[1])}</b><i>{e(k[0])}</i>" if k[1] else f"<b>{e(k[0])}</b>") if k else "<b>과 미정</b>"}<span class="n">{len(v)}속</span></header>{span_p(tab, k)}<ul>'
+    fams = "".join(f'<article class="genus"{f' id="{e(k[0])}"' if k else ""}><header>{(f"<b>{e(k[1])}</b><i>{e(k[0])}</i>" if k[1] else f"<b>{e(k[0])}</b>") if k else "<b>과 미정</b>"}<span class="n">{len(v)}속</span></header>{span_p(tab, k)}<ul>'
                    + "".join(item(d, bool(k) and TYPEG.get(k[0]) == d["sci"]) for d in v) + "</ul></article>" for k, v in by.items())
     parts.append((tab, len(ds), f'<div class="fgrp" id="list-g-{sci}" data-t="{e(tab)}"{"" if not parts else " hidden"}>{fams}</div>'))
 tabs = "".join(f'<button type="button" data-g="g-{TABS[t][0]}" aria-pressed="{"true" if i == 0 else "false"}">{t} <small>{n}</small></button>' for i, (t, n, _) in enumerate(parts))
@@ -341,6 +343,23 @@ a = tree_page.index("<script>\n(function")
 tree_page = tree_page[:a] + '<script src="fossil-tree.js"></script>\n</html>\n'
 tree_page = tree_page.replace("</style>", '</style>\n<link rel="stylesheet" href="fossil-tree.css">', 1)
 (SITE / "fossil-tree.html").write_text(tree_page, encoding="utf-8")
+
+# --- 분류군 창(tree.js)의 서랍: 목 > (용각류·수각류) > 과 > 속. 이름을 누르면 목록의 그 자리로 간다 ---
+drawer = []
+for tab, (sci, _) in TABS.items():
+    by = collections.OrderedDict()
+    for d in recs:
+        if d["fossil"]["tab"] == tab:
+            by.setdefault(tuple(d["fam"]) if d["fam"] else None, []).append([d["sci"], d["name"], None, 1 if d["photos"] else 0])
+    kids = [["f", k[0] if k else "", (k[1] or None) if k else "과 미정", v, f"fossil.html#{k[0]}" if k else None] for k, v in by.items()]
+    to = f"fossil.html#g-{sci}"
+    if tab in ("용각류", "수각류"):
+        if not drawer or drawer[-1][1] != "Saurischia":
+            drawer.append(["o", "Saurischia", "용반목", [], to])
+        drawer[-1][3].append(["c", sci, tab, kids, to])
+    else:
+        drawer.append(["o", sci, tab[:-1] + "목" if tab.endswith("류") else tab + "목", kids, to])
+(SITE / "data" / "fossil.drawer.json").write_text(dump(drawer), encoding="utf-8")
 
 # --- 검색 목록(names.min.json 과 같은 모양. 군 F, 계급 g) ---
 out = []
