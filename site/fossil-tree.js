@@ -33,7 +33,7 @@
       return '<rect x="'+a+'" y="2" width="'+(b-a)+'" height="17" fill="'+p[2]+'"/><text x="'+(a+b)/2+'" y="15">'+(tw(p[0],11)<b-a?p[0]:p[0].slice(0,sm?2:9))+'</text>'}).join('')+
       (sm?'':ep.map(function(p){var a=x(p[3]),b=x(p[4]);return '<rect x="'+a+'" y="20" width="'+(b-a)+'" height="15" fill="'+p[2]+'"/>'+(b-a>24?'<text x="'+(a+b)/2+'" y="31.5" style="font-weight:400">'+p[0]+'</text>':'')}).join(''))+
       [250,200,150,100].concat(sm?[]:[225,175,125,75]).map(function(m){return '<text class="tk" x="'+Math.max(CX+9,x(m))+'" y="'+(sm?31:47)+'">'+m+'</text>'}).join('')+
-      '<text class="tk" style="text-anchor:start" x="'+X0+'" y="'+(sm?31:47)+'">'+(sm?'단위 백만 년 전':'막대: 발굴지 연대(백만 년 전)')+'</text></svg>';
+      '<text class="tk" style="text-anchor:start" x="'+X0+'" y="'+(sm?31:47)+'">'+'백만 년 전'+'</text></svg>';
     var g=[251.9,201.4,143.1,66].map(function(m){return '<line class="gd" x1="'+x(m)+'" x2="'+x(m)+'" y1="0" y2="'+H+'"/>'}).join('');
     var br='',nd=[],id=0,N={};
     (function e(v,px){var nx=v.tip?X1:X0+step*v.d;br+='M'+px.toFixed(1)+' '+v.y+'H'+nx.toFixed(1);if(v.tip)return;
@@ -55,7 +55,7 @@
         // 산 시대별 속 수에 따라 진하게(500만 년 칸)
         var bins=[],mx=0;for(var m=A;m>B;m-=5){var k=gs.filter(function(q){return q.a>m-5&&q.b<m}).length;bins.push([m,k]);mx=Math.max(mx,k)}
         b+=bins.filter(function(q){return q[1]}).map(function(q){var s=Math.min(q[0],a0),t=Math.max(q[0]-5,b0);return s>t?'<rect class="dn" style="opacity:'+(.12+.75*q[1]/mx).toFixed(2)+'" x="'+x(s).toFixed(1)+'" y="'+(y-5)+'" width="'+(x(t)-x(s)+.3).toFixed(1)+'" height="10"/>':''}).join('')}
-      var tt=(r.rest?L+' '+c+'속(더 자세한 자리는 정해지지 않음)':nm(n)+' ('+n.s+')'+(n.c?' '+n.n+'속':''))+(gs.length?' · '+Math.max.apply(null,gs.map(function(q){return q.a})).toFixed(1)+'~'+Math.min.apply(null,gs.map(function(q){return q.b})).toFixed(1)+' 백만 년 전':' · 시대 자료 없음');
+      var tt=(r.rest?L+' '+c+'속':nm(n)+' ('+n.s+')'+(n.c?' '+n.n+'속':''))+(gs.length?' · '+Math.max.apply(null,gs.map(function(q){return q.a})).toFixed(1)+'~'+Math.min.apply(null,gs.map(function(q){return q.b})).toFixed(1)+' 백만 년 전':' · 시대 자료 없음');
       var room=LW-10-(c?tw(' '+c,11)+4:0),inn='<rect class="hb" x="'+X1+'" y="'+(y-ROW/2)+'" width="'+(W-X1)+'" height="'+ROW+'"/><text x="'+(X1+6)+'" y="'+(y+4.5)+'">'+esc(clip(L,room))+ci+'</text>'+b+'<title>'+esc(tt)+'</title>';
       return n.c?'<g class="rw g'+(r.rest?' o':'')+'" data-i="'+i+'"'+(r.rest?' data-r="1"':'')+'>'+inn+'</g>':'<a class="rw" href="genus/'+n.s+'.html">'+inn+'</a>'}).join('');
     var top=root;while(top.up)top=top.up;
@@ -65,7 +65,7 @@
       '<div class="ftseg" role="group" aria-label="끝 단계">'+[['m','큰 갈래'],['f','과'],['g','속']].map(function(l){return '<button type="button" data-l="'+l[0]+'" aria-pressed="'+(l[0]===level)+'">'+l[1]+'</button>'}).join('')+'</div></div>'+
       '<div class="ftcr">'+cr.map(function(c,i){N['c'+i]=c;return c===root?'<b>'+esc(nm(c))+'</b> '+c.n+'속':'<button type="button" data-c="c'+i+'">'+esc(nm(c))+'</button>'}).join(' › ')+'</div>'+ax+
       '<svg class="ft" width="'+W+'" height="'+H+'" role="img" aria-label="'+esc(nm(root))+' 분기도">'+g+'<path class="br" d="'+br+'"/>'+lb+rs+'</svg>'+
-      '<p class="ftnote">분류 체계에 따른 배치이며 계통 분석 결과가 아니다. 한 마디에서 나란히 갈라진 무리는 서로의 관계가 정해지지 않은 것이다. 가지 길이에는 뜻이 없고, 이명과 의문명은 뺐다. 자료: Paleobiology Database(CC BY 4.0), 네 무리는 정의에 맞게 옮김 · 시대: 국제지질연대층서표 한글판</p>';
+      '<p class="ftnote">Paleobiology Database 분류, 일부 수정 (CC BY 4.0) · 국제지질연대층서표</p>';
     var go=function(n,l){root=n;level=l||(n.n<=60||!has2(n)?'g':level==='m'&&deeper(n,'m')?'m':deeper(n,'f')?'f':'g');draw();if(box.getBoundingClientRect().top<0)box.scrollIntoView()};
     var deeper=function(n,k){return n.c.some(function(c){return has(c,k)})},has2=function(n){return deeper(n,'m')||deeper(n,'f')};
     box.querySelectorAll('[data-i]').forEach(function(e){e.onclick=function(){go(N[e.dataset.i],e.dataset.r?'g':0)}});

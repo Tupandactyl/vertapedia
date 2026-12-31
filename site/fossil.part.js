@@ -23,13 +23,13 @@ const auYear=s=>s?` <span class="src">${esc(s)}</span>`:'';
 function spCard(d){const f=d.fossil;
   if(f.species.length)return `<div class="card"><h3>종 <span class="src">${f.species.length}종</span></h3><ul class="fsp">${f.species.map(s=>`<li><b>${esc(s.ko)}</b>${s.type?' <span class="ty">모식종</span>':''}<br><i>${esc(s.sci)}</i>${auYear(s.author)}${s.syn.length?`<details><summary>이명 ${s.syn.length}개</summary><ul class="syn">${s.syn.map(n=>`<li><i>${esc(n[0])}</i>${auYear(n[1])}</li>`).join('')}</ul></details>`:''}</li>`).join('')}</ul></div>`;
   if(!f.moved.length)return '';
-  return `<div class="card"><h3>이 속으로 기재된 종 <span class="src">${f.moved.length}종</span></h3><ul class="fsp">${f.moved.map(s=>`<li><b>${esc(s.ko)}</b><br><i>${esc(s.sci)}</i>${auYear(s.author)}<br><span class="src">${s.rel==='의문명'||s.rel==='무효명'?s.rel:`→ ${s.page&&s.to.split(' ')[0]!==d.sci?gPage(s.to,`<i>${esc(s.to)}</i>`):`<i>${esc(s.to)}</i>`}`}</span></li>`).join('')}</ul><p class="src">Paleobiology Database 기준</p></div>`}
+  return `<div class="card"><h3>이 속으로 기재된 종 <span class="src">${f.moved.length}종</span></h3><ul class="fsp">${f.moved.map(s=>`<li><b>${esc(s.ko)}</b><br><i>${esc(s.sci)}</i>${auYear(s.author)}<br><span class="src">${s.rel==='의문명'||s.rel==='무효명'?s.rel:`→ ${s.page&&s.to.split(' ')[0]!==d.sci?gPage(s.to,`<i>${esc(s.to)}</i>`):`<i>${esc(s.to)}</i>`}`}</span></li>`).join('')}</ul></div>`}
 function siteCard(d){const f=d.fossil,n=f.pts.length,u=f.pts.filter(p=>p[4]).length;if(!n)return '';
   const FEW=12,names=f.cc.map(c=>`<span class="nm">${esc(c[0])}</span>`);
   return `<div class="card distcard fsite"><h3>화석 산지<small class="distnames">${names.slice(0,FEW).join(', ')}${names.length>FEW?` 외 ${names.length-FEW}곳`:''}</small></h3>
   <div class="mtabs" role="group" aria-label="지도"><button type="button" data-m="p" aria-pressed="true">${maK(f.ma)} 년 전</button><button type="button" data-m="n" aria-pressed="false">오늘날</button></div>
   <div class="fmap" id="fmap"></div>
-  <p class="distleg">${n-u?`<span class="lg"><span class="fd"></span>산출 ${n-u}건</span>`:''}${u?`<span class="lg"><span class="fd un"></span>불확실한 동정(?, cf.) ${u}건</span>`:''}</p>
+  <p class="distleg">${n-u?`<span class="lg"><span class="fd"></span>산출 ${n-u}건</span>`:''}${u?`<span class="lg"><span class="fd un"></span>불확실한 동정 ${u}건</span>`:''}</p>
   ${f.fm.length?`<p class="fms"><b>지층</b> ${f.fm.map(x=>`${esc(x[0])} <span class="src">${x[1]}</span>`).join(' · ')}</p>`:''}
   <p class="src">Paleobiology Database · Scotese &amp; Wright 2018 (CC BY 4.0)</p></div>`}
 let FWORLD=null;

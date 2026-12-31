@@ -296,7 +296,7 @@ def span_p(tab, k):
         return ""
     ep = epochs(ages(*s))
     ko = ep[0] if len(ep) == 1 else ep[0] + "~" + (ep[-1].split()[-1] if ep[0].split()[0] == ep[-1].split()[0] else ep[-1]) if ep else ""
-    return f"<p>서식시기: {ko} ({ma(s[0])}~{ma(s[1])} 년 전)</p>"
+    return f"<p>{ko} ({ma(s[0])}~{ma(s[1])} 년 전)</p>"
 
 
 def item(d, typ):
@@ -323,7 +323,7 @@ desc = f"공룡과 익룡 {len(recs):,}속. 속마다 화석 사진, 발굴지 �
 idx = (SITE / "fossil.template.html").read_text(encoding="utf-8")
 tree_page = idx
 for a, b in {"{{TAGS}}": tags(None, "fossil.html", "공룡·익룡", desc), "{{TABS}}": tabs, "{{LIST}}": "".join(p[2] for p in parts), "{{N}}": f"{len(recs):,}",
-             "{{DATE}}": PBDB["fetched"]}.items():
+             }.items():
     assert a in idx, a
     idx = idx.replace(a, b)
 (SITE / "fossil.html").write_text(idx, encoding="utf-8")
